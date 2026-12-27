@@ -1,0 +1,5857 @@
+[
+ {
+  "id": "artificial-intelligence",
+  "title": "Artificial Intelligence",
+  "path": [
+   "Artificial Intelligence"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ai-foundations",
+  "title": "AI: Foundations",
+  "path": [
+   "Artificial Intelligence",
+   "AI: Foundations"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ai-foundations-what-is-artificial-intelligence",
+  "title": "What is Artificial Intelligence",
+  "path": [
+   "Artificial Intelligence",
+   "AI: Foundations",
+   "What is Artificial Intelligence"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ai-foundations-history-of-artificial-intellige",
+  "title": "History of Artificial Intelligence",
+  "path": [
+   "Artificial Intelligence",
+   "AI: Foundations",
+   "History of Artificial Intelligence"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ai-foundations-turing-test",
+  "title": "Turing Test",
+  "path": [
+   "Artificial Intelligence",
+   "AI: Foundations",
+   "Turing Test"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ai-foundations-narrow-general-and-super-intell",
+  "title": "Narrow, General and Super Intelligence",
+  "path": [
+   "Artificial Intelligence",
+   "AI: Foundations",
+   "Narrow, General and Super Intelligence"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ai-foundations-symbolic-ai-and-expert-systems",
+  "title": "Symbolic AI and Expert Systems",
+  "path": [
+   "Artificial Intelligence",
+   "AI: Foundations",
+   "Symbolic AI and Expert Systems"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ai-foundations-intelligent-agents",
+  "title": "Intelligent Agents",
+  "path": [
+   "Artificial Intelligence",
+   "AI: Foundations",
+   "Intelligent Agents"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ai-foundations-ai-winters",
+  "title": "AI Winters",
+  "path": [
+   "Artificial Intelligence",
+   "AI: Foundations",
+   "AI Winters"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ai-foundations-moore-s-law-and-compute-in-ai",
+  "title": "Moore's Law and Compute in AI",
+  "path": [
+   "Artificial Intelligence",
+   "AI: Foundations",
+   "Moore's Law and Compute in AI"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-machine-learning",
+  "title": "Machine Learning",
+  "path": [
+   "Artificial Intelligence",
+   "Machine Learning"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-machine-learning-machine-learning",
+  "title": "Machine Learning",
+  "path": [
+   "Artificial Intelligence",
+   "Machine Learning",
+   "Machine Learning"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-machine-learning-supervised-learning",
+  "title": "Supervised Learning",
+  "path": [
+   "Artificial Intelligence",
+   "Machine Learning",
+   "Supervised Learning"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-machine-learning-unsupervised-learning",
+  "title": "Unsupervised Learning",
+  "path": [
+   "Artificial Intelligence",
+   "Machine Learning",
+   "Unsupervised Learning"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-machine-learning-self-supervised-learning",
+  "title": "Self-Supervised Learning",
+  "path": [
+   "Artificial Intelligence",
+   "Machine Learning",
+   "Self-Supervised Learning"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-machine-learning-reinforcement-learning",
+  "title": "Reinforcement Learning",
+  "path": [
+   "Artificial Intelligence",
+   "Machine Learning",
+   "Reinforcement Learning"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-machine-learning-overfitting-and-regularizatio",
+  "title": "Overfitting and Regularization",
+  "path": [
+   "Artificial Intelligence",
+   "Machine Learning",
+   "Overfitting and Regularization"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-machine-learning-cross-validation",
+  "title": "Cross-Validation",
+  "path": [
+   "Artificial Intelligence",
+   "Machine Learning",
+   "Cross-Validation"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-machine-learning-feature-engineering",
+  "title": "Feature Engineering",
+  "path": [
+   "Artificial Intelligence",
+   "Machine Learning",
+   "Feature Engineering"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-machine-learning-decision-trees-and-random-for",
+  "title": "Decision Trees and Random Forests",
+  "path": [
+   "Artificial Intelligence",
+   "Machine Learning",
+   "Decision Trees and Random Forests"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-machine-learning-gradient-boosting",
+  "title": "Gradient Boosting",
+  "path": [
+   "Artificial Intelligence",
+   "Machine Learning",
+   "Gradient Boosting"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-machine-learning-support-vector-machines",
+  "title": "Support Vector Machines",
+  "path": [
+   "Artificial Intelligence",
+   "Machine Learning",
+   "Support Vector Machines"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-machine-learning-k-means-clustering",
+  "title": "k-Means Clustering",
+  "path": [
+   "Artificial Intelligence",
+   "Machine Learning",
+   "k-Means Clustering"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-machine-learning-dimensionality-reduction-pca",
+  "title": "Dimensionality Reduction (PCA)",
+  "path": [
+   "Artificial Intelligence",
+   "Machine Learning",
+   "Dimensionality Reduction (PCA)"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-machine-learning-bias-variance-tradeoff",
+  "title": "Bias-Variance Tradeoff",
+  "path": [
+   "Artificial Intelligence",
+   "Machine Learning",
+   "Bias-Variance Tradeoff"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-deep-learning",
+  "title": "Deep Learning",
+  "path": [
+   "Artificial Intelligence",
+   "Deep Learning"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-deep-learning-artificial-neural-network",
+  "title": "Artificial Neural Network",
+  "path": [
+   "Artificial Intelligence",
+   "Deep Learning",
+   "Artificial Neural Network"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-deep-learning-backpropagation",
+  "title": "Backpropagation",
+  "path": [
+   "Artificial Intelligence",
+   "Deep Learning",
+   "Backpropagation"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-deep-learning-gradient-descent",
+  "title": "Gradient Descent",
+  "path": [
+   "Artificial Intelligence",
+   "Deep Learning",
+   "Gradient Descent"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-deep-learning-convolutional-neural-network",
+  "title": "Convolutional Neural Network",
+  "path": [
+   "Artificial Intelligence",
+   "Deep Learning",
+   "Convolutional Neural Network"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-deep-learning-recurrent-neural-network-and-lst",
+  "title": "Recurrent Neural Network and LSTM",
+  "path": [
+   "Artificial Intelligence",
+   "Deep Learning",
+   "Recurrent Neural Network and LSTM"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-deep-learning-transformer-deep-learning",
+  "title": "Transformer (deep learning)",
+  "path": [
+   "Artificial Intelligence",
+   "Deep Learning",
+   "Transformer (deep learning)"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-deep-learning-attention-mechanism",
+  "title": "Attention Mechanism",
+  "path": [
+   "Artificial Intelligence",
+   "Deep Learning",
+   "Attention Mechanism"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-deep-learning-autoencoders",
+  "title": "Autoencoders",
+  "path": [
+   "Artificial Intelligence",
+   "Deep Learning",
+   "Autoencoders"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-deep-learning-generative-adversarial-network",
+  "title": "Generative Adversarial Network",
+  "path": [
+   "Artificial Intelligence",
+   "Deep Learning",
+   "Generative Adversarial Network"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-deep-learning-diffusion-models",
+  "title": "Diffusion Models",
+  "path": [
+   "Artificial Intelligence",
+   "Deep Learning",
+   "Diffusion Models"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-deep-learning-batch-normalization",
+  "title": "Batch Normalization",
+  "path": [
+   "Artificial Intelligence",
+   "Deep Learning",
+   "Batch Normalization"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-deep-learning-activation-functions",
+  "title": "Activation Functions",
+  "path": [
+   "Artificial Intelligence",
+   "Deep Learning",
+   "Activation Functions"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-deep-learning-embeddings",
+  "title": "Embeddings",
+  "path": [
+   "Artificial Intelligence",
+   "Deep Learning",
+   "Embeddings"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-deep-learning-mixture-of-experts",
+  "title": "Mixture of Experts",
+  "path": [
+   "Artificial Intelligence",
+   "Deep Learning",
+   "Mixture of Experts"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-language-models",
+  "title": "Language Models",
+  "path": [
+   "Artificial Intelligence",
+   "Language Models"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-language-models-natural-language-processing",
+  "title": "Natural Language Processing",
+  "path": [
+   "Artificial Intelligence",
+   "Language Models",
+   "Natural Language Processing"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-language-models-tokenization",
+  "title": "Tokenization",
+  "path": [
+   "Artificial Intelligence",
+   "Language Models",
+   "Tokenization"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-language-models-word-embeddings",
+  "title": "Word Embeddings",
+  "path": [
+   "Artificial Intelligence",
+   "Language Models",
+   "Word Embeddings"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-language-models-large-language-model",
+  "title": "Large Language Model",
+  "path": [
+   "Artificial Intelligence",
+   "Language Models",
+   "Large Language Model"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-language-models-pre-training-and-fine-tuning",
+  "title": "Pre-training and Fine-tuning",
+  "path": [
+   "Artificial Intelligence",
+   "Language Models",
+   "Pre-training and Fine-tuning"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-language-models-instruction-tuning-and-rlhf",
+  "title": "Instruction Tuning and RLHF",
+  "path": [
+   "Artificial Intelligence",
+   "Language Models",
+   "Instruction Tuning and RLHF"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-language-models-prompt-engineering",
+  "title": "Prompt Engineering",
+  "path": [
+   "Artificial Intelligence",
+   "Language Models",
+   "Prompt Engineering"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-language-models-retrieval-augmented-generation",
+  "title": "Retrieval-Augmented Generation",
+  "path": [
+   "Artificial Intelligence",
+   "Language Models",
+   "Retrieval-Augmented Generation"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-language-models-in-context-learning",
+  "title": "In-Context Learning",
+  "path": [
+   "Artificial Intelligence",
+   "Language Models",
+   "In-Context Learning"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-language-models-hallucination-ai",
+  "title": "Hallucination (AI)",
+  "path": [
+   "Artificial Intelligence",
+   "Language Models",
+   "Hallucination (AI)"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-language-models-context-window",
+  "title": "Context Window",
+  "path": [
+   "Artificial Intelligence",
+   "Language Models",
+   "Context Window"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-language-models-quantization-of-models",
+  "title": "Quantization of Models",
+  "path": [
+   "Artificial Intelligence",
+   "Language Models",
+   "Quantization of Models"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-language-models-small-language-models",
+  "title": "Small Language Models",
+  "path": [
+   "Artificial Intelligence",
+   "Language Models",
+   "Small Language Models"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-language-models-reasoning-models",
+  "title": "Reasoning Models",
+  "path": [
+   "Artificial Intelligence",
+   "Language Models",
+   "Reasoning Models"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-vision-audio-multimodal",
+  "title": "Vision, Audio, Multimodal",
+  "path": [
+   "Artificial Intelligence",
+   "Vision, Audio, Multimodal"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-vision-audio-multimodal-computer-vision",
+  "title": "Computer Vision",
+  "path": [
+   "Artificial Intelligence",
+   "Vision, Audio, Multimodal",
+   "Computer Vision"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-vision-audio-multimodal-image-classification",
+  "title": "Image Classification",
+  "path": [
+   "Artificial Intelligence",
+   "Vision, Audio, Multimodal",
+   "Image Classification"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-vision-audio-multimodal-object-detection",
+  "title": "Object Detection",
+  "path": [
+   "Artificial Intelligence",
+   "Vision, Audio, Multimodal",
+   "Object Detection"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-vision-audio-multimodal-image-segmentation",
+  "title": "Image Segmentation",
+  "path": [
+   "Artificial Intelligence",
+   "Vision, Audio, Multimodal",
+   "Image Segmentation"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-vision-audio-multimodal-optical-character-reco",
+  "title": "Optical Character Recognition",
+  "path": [
+   "Artificial Intelligence",
+   "Vision, Audio, Multimodal",
+   "Optical Character Recognition"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-vision-audio-multimodal-speech-recognition",
+  "title": "Speech Recognition",
+  "path": [
+   "Artificial Intelligence",
+   "Vision, Audio, Multimodal",
+   "Speech Recognition"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-vision-audio-multimodal-text-to-speech",
+  "title": "Text-to-Speech",
+  "path": [
+   "Artificial Intelligence",
+   "Vision, Audio, Multimodal",
+   "Text-to-Speech"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-vision-audio-multimodal-multimodal-ai",
+  "title": "Multimodal AI",
+  "path": [
+   "Artificial Intelligence",
+   "Vision, Audio, Multimodal",
+   "Multimodal AI"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-vision-audio-multimodal-video-generation",
+  "title": "Video Generation",
+  "path": [
+   "Artificial Intelligence",
+   "Vision, Audio, Multimodal",
+   "Video Generation"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-vision-audio-multimodal-text-to-image-models",
+  "title": "Text-to-Image Models",
+  "path": [
+   "Artificial Intelligence",
+   "Vision, Audio, Multimodal",
+   "Text-to-Image Models"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-agents-and-robotics",
+  "title": "Agents and Robotics",
+  "path": [
+   "Artificial Intelligence",
+   "Agents and Robotics"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-agents-and-robotics-ai-agent",
+  "title": "AI Agent",
+  "path": [
+   "Artificial Intelligence",
+   "Agents and Robotics",
+   "AI Agent"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-agents-and-robotics-tool-use-in-llms",
+  "title": "Tool Use in LLMs",
+  "path": [
+   "Artificial Intelligence",
+   "Agents and Robotics",
+   "Tool Use in LLMs"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-agents-and-robotics-model-context-protocol",
+  "title": "Model Context Protocol",
+  "path": [
+   "Artificial Intelligence",
+   "Agents and Robotics",
+   "Model Context Protocol"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-agents-and-robotics-multi-agent-systems",
+  "title": "Multi-Agent Systems",
+  "path": [
+   "Artificial Intelligence",
+   "Agents and Robotics",
+   "Multi-Agent Systems"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-agents-and-robotics-robotics",
+  "title": "Robotics",
+  "path": [
+   "Artificial Intelligence",
+   "Agents and Robotics",
+   "Robotics"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-agents-and-robotics-autonomous-vehicles",
+  "title": "Autonomous Vehicles",
+  "path": [
+   "Artificial Intelligence",
+   "Agents and Robotics",
+   "Autonomous Vehicles"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-agents-and-robotics-planning-and-search-in-ai",
+  "title": "Planning and Search in AI",
+  "path": [
+   "Artificial Intelligence",
+   "Agents and Robotics",
+   "Planning and Search in AI"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-agents-and-robotics-monte-carlo-tree-search",
+  "title": "Monte Carlo Tree Search",
+  "path": [
+   "Artificial Intelligence",
+   "Agents and Robotics",
+   "Monte Carlo Tree Search"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-agents-and-robotics-embodied-ai",
+  "title": "Embodied AI",
+  "path": [
+   "Artificial Intelligence",
+   "Agents and Robotics",
+   "Embodied AI"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-mathematics-for-ai",
+  "title": "Mathematics for AI",
+  "path": [
+   "Artificial Intelligence",
+   "Mathematics for AI"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-mathematics-for-ai-linear-algebra-for-machine-",
+  "title": "Linear Algebra for Machine Learning",
+  "path": [
+   "Artificial Intelligence",
+   "Mathematics for AI",
+   "Linear Algebra for Machine Learning"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-mathematics-for-ai-probability-theory",
+  "title": "Probability Theory",
+  "path": [
+   "Artificial Intelligence",
+   "Mathematics for AI",
+   "Probability Theory"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-mathematics-for-ai-bayes-theorem",
+  "title": "Bayes' Theorem",
+  "path": [
+   "Artificial Intelligence",
+   "Mathematics for AI",
+   "Bayes' Theorem"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-mathematics-for-ai-information-entropy",
+  "title": "Information Entropy",
+  "path": [
+   "Artificial Intelligence",
+   "Mathematics for AI",
+   "Information Entropy"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-mathematics-for-ai-cross-entropy-loss",
+  "title": "Cross-Entropy Loss",
+  "path": [
+   "Artificial Intelligence",
+   "Mathematics for AI",
+   "Cross-Entropy Loss"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-mathematics-for-ai-optimization-mathematics",
+  "title": "Optimization (mathematics)",
+  "path": [
+   "Artificial Intelligence",
+   "Mathematics for AI",
+   "Optimization (mathematics)"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-mathematics-for-ai-matrix-calculus",
+  "title": "Matrix Calculus",
+  "path": [
+   "Artificial Intelligence",
+   "Mathematics for AI",
+   "Matrix Calculus"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-mathematics-for-ai-statistics-for-machine-lear",
+  "title": "Statistics for Machine Learning",
+  "path": [
+   "Artificial Intelligence",
+   "Mathematics for AI",
+   "Statistics for Machine Learning"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-mathematics-for-ai-softmax-function",
+  "title": "Softmax Function",
+  "path": [
+   "Artificial Intelligence",
+   "Mathematics for AI",
+   "Softmax Function"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-mathematics-for-ai-kullback-leibler-divergence",
+  "title": "Kullback-Leibler Divergence",
+  "path": [
+   "Artificial Intelligence",
+   "Mathematics for AI",
+   "Kullback-Leibler Divergence"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-hardware-and-systems",
+  "title": "Hardware and Systems",
+  "path": [
+   "Artificial Intelligence",
+   "Hardware and Systems"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-hardware-and-systems-graphics-processing-unit",
+  "title": "Graphics Processing Unit",
+  "path": [
+   "Artificial Intelligence",
+   "Hardware and Systems",
+   "Graphics Processing Unit"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-hardware-and-systems-tensor-processing-unit",
+  "title": "Tensor Processing Unit",
+  "path": [
+   "Artificial Intelligence",
+   "Hardware and Systems",
+   "Tensor Processing Unit"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-hardware-and-systems-ai-accelerators",
+  "title": "AI Accelerators",
+  "path": [
+   "Artificial Intelligence",
+   "Hardware and Systems",
+   "AI Accelerators"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-hardware-and-systems-cuda",
+  "title": "CUDA",
+  "path": [
+   "Artificial Intelligence",
+   "Hardware and Systems",
+   "CUDA"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-hardware-and-systems-distributed-training",
+  "title": "Distributed Training",
+  "path": [
+   "Artificial Intelligence",
+   "Hardware and Systems",
+   "Distributed Training"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-hardware-and-systems-inference-optimization",
+  "title": "Inference Optimization",
+  "path": [
+   "Artificial Intelligence",
+   "Hardware and Systems",
+   "Inference Optimization"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-hardware-and-systems-vector-database",
+  "title": "Vector Database",
+  "path": [
+   "Artificial Intelligence",
+   "Hardware and Systems",
+   "Vector Database"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-hardware-and-systems-mlops",
+  "title": "MLOps",
+  "path": [
+   "Artificial Intelligence",
+   "Hardware and Systems",
+   "MLOps"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-hardware-and-systems-edge-ai",
+  "title": "Edge AI",
+  "path": [
+   "Artificial Intelligence",
+   "Hardware and Systems",
+   "Edge AI"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-hardware-and-systems-energy-use-of-ai",
+  "title": "Energy Use of AI",
+  "path": [
+   "Artificial Intelligence",
+   "Hardware and Systems",
+   "Energy Use of AI"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ethics-safety-law",
+  "title": "Ethics, Safety, Law",
+  "path": [
+   "Artificial Intelligence",
+   "Ethics, Safety, Law"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ethics-safety-law-ai-ethics",
+  "title": "AI Ethics",
+  "path": [
+   "Artificial Intelligence",
+   "Ethics, Safety, Law",
+   "AI Ethics"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ethics-safety-law-ai-alignment",
+  "title": "AI Alignment",
+  "path": [
+   "Artificial Intelligence",
+   "Ethics, Safety, Law",
+   "AI Alignment"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ethics-safety-law-ai-safety",
+  "title": "AI Safety",
+  "path": [
+   "Artificial Intelligence",
+   "Ethics, Safety, Law",
+   "AI Safety"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ethics-safety-law-algorithmic-bias",
+  "title": "Algorithmic Bias",
+  "path": [
+   "Artificial Intelligence",
+   "Ethics, Safety, Law",
+   "Algorithmic Bias"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ethics-safety-law-explainable-ai",
+  "title": "Explainable AI",
+  "path": [
+   "Artificial Intelligence",
+   "Ethics, Safety, Law",
+   "Explainable AI"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ethics-safety-law-privacy-and-ai",
+  "title": "Privacy and AI",
+  "path": [
+   "Artificial Intelligence",
+   "Ethics, Safety, Law",
+   "Privacy and AI"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ethics-safety-law-deepfake",
+  "title": "Deepfake",
+  "path": [
+   "Artificial Intelligence",
+   "Ethics, Safety, Law",
+   "Deepfake"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ethics-safety-law-copyright-and-ai",
+  "title": "Copyright and AI",
+  "path": [
+   "Artificial Intelligence",
+   "Ethics, Safety, Law",
+   "Copyright and AI"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ethics-safety-law-eu-ai-act",
+  "title": "EU AI Act",
+  "path": [
+   "Artificial Intelligence",
+   "Ethics, Safety, Law",
+   "EU AI Act"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ethics-safety-law-ai-governance",
+  "title": "AI Governance",
+  "path": [
+   "Artificial Intelligence",
+   "Ethics, Safety, Law",
+   "AI Governance"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ethics-safety-law-autonomous-weapons",
+  "title": "Autonomous Weapons",
+  "path": [
+   "Artificial Intelligence",
+   "Ethics, Safety, Law",
+   "Autonomous Weapons"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ethics-safety-law-watermarking-ai-content",
+  "title": "Watermarking AI Content",
+  "path": [
+   "Artificial Intelligence",
+   "Ethics, Safety, Law",
+   "Watermarking AI Content"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ai-applications",
+  "title": "AI Applications",
+  "path": [
+   "Artificial Intelligence",
+   "AI Applications"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ai-applications-ai-in-healthcare",
+  "title": "AI in Healthcare",
+  "path": [
+   "Artificial Intelligence",
+   "AI Applications",
+   "AI in Healthcare"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ai-applications-ai-in-education",
+  "title": "AI in Education",
+  "path": [
+   "Artificial Intelligence",
+   "AI Applications",
+   "AI in Education"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ai-applications-ai-in-finance",
+  "title": "AI in Finance",
+  "path": [
+   "Artificial Intelligence",
+   "AI Applications",
+   "AI in Finance"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ai-applications-ai-in-law",
+  "title": "AI in Law",
+  "path": [
+   "Artificial Intelligence",
+   "AI Applications",
+   "AI in Law"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ai-applications-ai-in-science",
+  "title": "AI in Science",
+  "path": [
+   "Artificial Intelligence",
+   "AI Applications",
+   "AI in Science"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ai-applications-ai-in-agriculture",
+  "title": "AI in Agriculture",
+  "path": [
+   "Artificial Intelligence",
+   "AI Applications",
+   "AI in Agriculture"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ai-applications-ai-in-manufacturing",
+  "title": "AI in Manufacturing",
+  "path": [
+   "Artificial Intelligence",
+   "AI Applications",
+   "AI in Manufacturing"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ai-applications-ai-in-software-development",
+  "title": "AI in Software Development",
+  "path": [
+   "Artificial Intelligence",
+   "AI Applications",
+   "AI in Software Development"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ai-applications-ai-recommendation-systems",
+  "title": "AI Recommendation Systems",
+  "path": [
+   "Artificial Intelligence",
+   "AI Applications",
+   "AI Recommendation Systems"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-ai-applications-fraud-detection",
+  "title": "Fraud Detection",
+  "path": [
+   "Artificial Intelligence",
+   "AI Applications",
+   "Fraud Detection"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-people-and-milestones",
+  "title": "People and Milestones",
+  "path": [
+   "Artificial Intelligence",
+   "People and Milestones"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-people-and-milestones-alan-turing",
+  "title": "Alan Turing",
+  "path": [
+   "Artificial Intelligence",
+   "People and Milestones",
+   "Alan Turing"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-people-and-milestones-geoffrey-hinton",
+  "title": "Geoffrey Hinton",
+  "path": [
+   "Artificial Intelligence",
+   "People and Milestones",
+   "Geoffrey Hinton"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-people-and-milestones-yann-lecun",
+  "title": "Yann LeCun",
+  "path": [
+   "Artificial Intelligence",
+   "People and Milestones",
+   "Yann LeCun"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-people-and-milestones-yoshua-bengio",
+  "title": "Yoshua Bengio",
+  "path": [
+   "Artificial Intelligence",
+   "People and Milestones",
+   "Yoshua Bengio"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-people-and-milestones-demis-hassabis",
+  "title": "Demis Hassabis",
+  "path": [
+   "Artificial Intelligence",
+   "People and Milestones",
+   "Demis Hassabis"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-people-and-milestones-ilya-sutskever",
+  "title": "Ilya Sutskever",
+  "path": [
+   "Artificial Intelligence",
+   "People and Milestones",
+   "Ilya Sutskever"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-people-and-milestones-dartmouth-workshop",
+  "title": "Dartmouth Workshop",
+  "path": [
+   "Artificial Intelligence",
+   "People and Milestones",
+   "Dartmouth Workshop"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-people-and-milestones-deep-blue",
+  "title": "Deep Blue",
+  "path": [
+   "Artificial Intelligence",
+   "People and Milestones",
+   "Deep Blue"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-people-and-milestones-alphago",
+  "title": "AlphaGo",
+  "path": [
+   "Artificial Intelligence",
+   "People and Milestones",
+   "AlphaGo"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-people-and-milestones-alphafold",
+  "title": "AlphaFold",
+  "path": [
+   "Artificial Intelligence",
+   "People and Milestones",
+   "AlphaFold"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-people-and-milestones-imagenet",
+  "title": "ImageNet",
+  "path": [
+   "Artificial Intelligence",
+   "People and Milestones",
+   "ImageNet"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-people-and-milestones-attention-is-all-you-nee",
+  "title": "Attention Is All You Need",
+  "path": [
+   "Artificial Intelligence",
+   "People and Milestones",
+   "Attention Is All You Need"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-people-and-milestones-gpt-language-model",
+  "title": "GPT (language model)",
+  "path": [
+   "Artificial Intelligence",
+   "People and Milestones",
+   "GPT (language model)"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "artificial-intelligence-people-and-milestones-bert-language-model",
+  "title": "BERT (language model)",
+  "path": [
+   "Artificial Intelligence",
+   "People and Milestones",
+   "BERT (language model)"
+  ],
+  "domain": "Artificial Intelligence",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "antiquity",
+  "title": "Antiquity",
+  "path": [
+   "Antiquity"
+  ],
+  "domain": "Antiquity",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "antiquity-ancient-egypt",
+  "title": "Ancient Egypt",
+  "path": [
+   "Antiquity",
+   "Ancient Egypt"
+  ],
+  "domain": "Antiquity",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "antiquity-egyptian-pharaohs",
+  "title": "Egyptian Pharaohs",
+  "path": [
+   "Antiquity",
+   "Egyptian Pharaohs"
+  ],
+  "domain": "Antiquity",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "antiquity-mesopotamia-and-sumer",
+  "title": "Mesopotamia and Sumer",
+  "path": [
+   "Antiquity",
+   "Mesopotamia and Sumer"
+  ],
+  "domain": "Antiquity",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "antiquity-babylon-and-assyria",
+  "title": "Babylon and Assyria",
+  "path": [
+   "Antiquity",
+   "Babylon and Assyria"
+  ],
+  "domain": "Antiquity",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "antiquity-ancient-greece",
+  "title": "Ancient Greece",
+  "path": [
+   "Antiquity",
+   "Ancient Greece"
+  ],
+  "domain": "Antiquity",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "antiquity-athens-and-sparta",
+  "title": "Athens and Sparta",
+  "path": [
+   "Antiquity",
+   "Athens and Sparta"
+  ],
+  "domain": "Antiquity",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "antiquity-alexander-the-great-and-the-hellenistic-world",
+  "title": "Alexander the Great and the Hellenistic World",
+  "path": [
+   "Antiquity",
+   "Alexander the Great and the Hellenistic World"
+  ],
+  "domain": "Antiquity",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "antiquity-roman-republic",
+  "title": "Roman Republic",
+  "path": [
+   "Antiquity",
+   "Roman Republic"
+  ],
+  "domain": "Antiquity",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "antiquity-roman-empire-rise-and-fall",
+  "title": "Roman Empire Rise and Fall",
+  "path": [
+   "Antiquity",
+   "Roman Empire Rise and Fall"
+  ],
+  "domain": "Antiquity",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "antiquity-ancient-persia",
+  "title": "Ancient Persia",
+  "path": [
+   "Antiquity",
+   "Ancient Persia"
+  ],
+  "domain": "Antiquity",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "antiquity-ancient-india",
+  "title": "Ancient India",
+  "path": [
+   "Antiquity",
+   "Ancient India"
+  ],
+  "domain": "Antiquity",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "antiquity-ancient-china",
+  "title": "Ancient China",
+  "path": [
+   "Antiquity",
+   "Ancient China"
+  ],
+  "domain": "Antiquity",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "antiquity-phoenicians-and-carthage",
+  "title": "Phoenicians and Carthage",
+  "path": [
+   "Antiquity",
+   "Phoenicians and Carthage"
+  ],
+  "domain": "Antiquity",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "antiquity-celts-and-germanic-tribes",
+  "title": "Celts and Germanic Tribes",
+  "path": [
+   "Antiquity",
+   "Celts and Germanic Tribes"
+  ],
+  "domain": "Antiquity",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "antiquity-ancient-philosophy",
+  "title": "Ancient Philosophy",
+  "path": [
+   "Antiquity",
+   "Ancient Philosophy"
+  ],
+  "domain": "Antiquity",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "antiquity-ancient-science-and-medicine",
+  "title": "Ancient Science and Medicine",
+  "path": [
+   "Antiquity",
+   "Ancient Science and Medicine"
+  ],
+  "domain": "Antiquity",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "antiquity-ancient-engineering-and-technology",
+  "title": "Ancient Engineering and Technology",
+  "path": [
+   "Antiquity",
+   "Ancient Engineering and Technology"
+  ],
+  "domain": "Antiquity",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "antiquity-ancient-warfare",
+  "title": "Ancient Warfare",
+  "path": [
+   "Antiquity",
+   "Ancient Warfare"
+  ],
+  "domain": "Antiquity",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "antiquity-ancient-trade-and-economy",
+  "title": "Ancient Trade and Economy",
+  "path": [
+   "Antiquity",
+   "Ancient Trade and Economy"
+  ],
+  "domain": "Antiquity",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "antiquity-ancient-religion-and-mythology",
+  "title": "Ancient Religion and Mythology",
+  "path": [
+   "Antiquity",
+   "Ancient Religion and Mythology"
+  ],
+  "domain": "Antiquity",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "antiquity-daily-life-in-antiquity",
+  "title": "Daily Life in Antiquity",
+  "path": [
+   "Antiquity",
+   "Daily Life in Antiquity"
+  ],
+  "domain": "Antiquity",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "antiquity-writing-systems-of-antiquity",
+  "title": "Writing Systems of Antiquity",
+  "path": [
+   "Antiquity",
+   "Writing Systems of Antiquity"
+  ],
+  "domain": "Antiquity",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "middle-ages",
+  "title": "Middle Ages",
+  "path": [
+   "Middle Ages"
+  ],
+  "domain": "Middle Ages",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "middle-ages-early-middle-ages",
+  "title": "Early Middle Ages",
+  "path": [
+   "Middle Ages",
+   "Early Middle Ages"
+  ],
+  "domain": "Middle Ages",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "middle-ages-high-middle-ages",
+  "title": "High Middle Ages",
+  "path": [
+   "Middle Ages",
+   "High Middle Ages"
+  ],
+  "domain": "Middle Ages",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "middle-ages-late-middle-ages",
+  "title": "Late Middle Ages",
+  "path": [
+   "Middle Ages",
+   "Late Middle Ages"
+  ],
+  "domain": "Middle Ages",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "middle-ages-byzantine-empire",
+  "title": "Byzantine Empire",
+  "path": [
+   "Middle Ages",
+   "Byzantine Empire"
+  ],
+  "domain": "Middle Ages",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "middle-ages-islamic-golden-age",
+  "title": "Islamic Golden Age",
+  "path": [
+   "Middle Ages",
+   "Islamic Golden Age"
+  ],
+  "domain": "Middle Ages",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "middle-ages-vikings-and-norse-culture",
+  "title": "Vikings and Norse Culture",
+  "path": [
+   "Middle Ages",
+   "Vikings and Norse Culture"
+  ],
+  "domain": "Middle Ages",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "middle-ages-feudalism-and-manorialism",
+  "title": "Feudalism and Manorialism",
+  "path": [
+   "Middle Ages",
+   "Feudalism and Manorialism"
+  ],
+  "domain": "Middle Ages",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "middle-ages-the-crusades",
+  "title": "The Crusades",
+  "path": [
+   "Middle Ages",
+   "The Crusades"
+  ],
+  "domain": "Middle Ages",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "middle-ages-medieval-monasticism",
+  "title": "Medieval Monasticism",
+  "path": [
+   "Middle Ages",
+   "Medieval Monasticism"
+  ],
+  "domain": "Middle Ages",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "middle-ages-medieval-guilds-and-towns",
+  "title": "Medieval Guilds and Towns",
+  "path": [
+   "Middle Ages",
+   "Medieval Guilds and Towns"
+  ],
+  "domain": "Middle Ages",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "middle-ages-romanesque-and-gothic-architecture",
+  "title": "Romanesque and Gothic Architecture",
+  "path": [
+   "Middle Ages",
+   "Romanesque and Gothic Architecture"
+  ],
+  "domain": "Middle Ages",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "middle-ages-medieval-universities-and-scholasticism",
+  "title": "Medieval Universities and Scholasticism",
+  "path": [
+   "Middle Ages",
+   "Medieval Universities and Scholasticism"
+  ],
+  "domain": "Middle Ages",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "middle-ages-medieval-science-and-technology",
+  "title": "Medieval Science and Technology",
+  "path": [
+   "Middle Ages",
+   "Medieval Science and Technology"
+  ],
+  "domain": "Middle Ages",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "middle-ages-medieval-warfare-and-castles",
+  "title": "Medieval Warfare and Castles",
+  "path": [
+   "Middle Ages",
+   "Medieval Warfare and Castles"
+  ],
+  "domain": "Middle Ages",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "middle-ages-daily-life-in-the-middle-ages",
+  "title": "Daily Life in the Middle Ages",
+  "path": [
+   "Middle Ages",
+   "Daily Life in the Middle Ages"
+  ],
+  "domain": "Middle Ages",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "middle-ages-the-black-death",
+  "title": "The Black Death",
+  "path": [
+   "Middle Ages",
+   "The Black Death"
+  ],
+  "domain": "Middle Ages",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "middle-ages-medieval-literature",
+  "title": "Medieval Literature",
+  "path": [
+   "Middle Ages",
+   "Medieval Literature"
+  ],
+  "domain": "Middle Ages",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "middle-ages-medieval-law-and-kingship",
+  "title": "Medieval Law and Kingship",
+  "path": [
+   "Middle Ages",
+   "Medieval Law and Kingship"
+  ],
+  "domain": "Middle Ages",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "middle-ages-medieval-agriculture",
+  "title": "Medieval Agriculture",
+  "path": [
+   "Middle Ages",
+   "Medieval Agriculture"
+  ],
+  "domain": "Middle Ages",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "middle-ages-medieval-medicine",
+  "title": "Medieval Medicine",
+  "path": [
+   "Middle Ages",
+   "Medieval Medicine"
+  ],
+  "domain": "Middle Ages",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "middle-ages-medieval-trade-and-the-hanseatic-league",
+  "title": "Medieval Trade and the Hanseatic League",
+  "path": [
+   "Middle Ages",
+   "Medieval Trade and the Hanseatic League"
+  ],
+  "domain": "Middle Ages",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "middle-ages-illuminated-manuscripts-and-scriptoria",
+  "title": "Illuminated Manuscripts and Scriptoria",
+  "path": [
+   "Middle Ages",
+   "Illuminated Manuscripts and Scriptoria"
+  ],
+  "domain": "Middle Ages",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades",
+  "title": "Crafts and Trades",
+  "path": [
+   "Crafts and Trades"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-blacksmithing",
+  "title": "Blacksmithing",
+  "path": [
+   "Crafts and Trades",
+   "Blacksmithing"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-blacksmithing-forge-and-tools",
+  "title": "Forge and Tools",
+  "path": [
+   "Crafts and Trades",
+   "Blacksmithing",
+   "Forge and Tools"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-blacksmithing-iron-and-steel-making",
+  "title": "Iron and Steel Making",
+  "path": [
+   "Crafts and Trades",
+   "Blacksmithing",
+   "Iron and Steel Making"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-blacksmithing-forge-welding",
+  "title": "Forge Welding",
+  "path": [
+   "Crafts and Trades",
+   "Blacksmithing",
+   "Forge Welding"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-blacksmithing-heat-treatment-of-steel",
+  "title": "Heat Treatment of Steel",
+  "path": [
+   "Crafts and Trades",
+   "Blacksmithing",
+   "Heat Treatment of Steel"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-blacksmithing-swordsmithing",
+  "title": "Swordsmithing",
+  "path": [
+   "Crafts and Trades",
+   "Blacksmithing",
+   "Swordsmithing"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-carpentry-and-woodworking",
+  "title": "Carpentry and Woodworking",
+  "path": [
+   "Crafts and Trades",
+   "Carpentry and Woodworking"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-carpentry-and-woodworking-wood-joints",
+  "title": "Wood Joints",
+  "path": [
+   "Crafts and Trades",
+   "Carpentry and Woodworking",
+   "Wood Joints"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-carpentry-and-woodworking-timber-framing",
+  "title": "Timber Framing",
+  "path": [
+   "Crafts and Trades",
+   "Carpentry and Woodworking",
+   "Timber Framing"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-carpentry-and-woodworking-wood-species-and-propertie",
+  "title": "Wood Species and Properties",
+  "path": [
+   "Crafts and Trades",
+   "Carpentry and Woodworking",
+   "Wood Species and Properties"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-carpentry-and-woodworking-hand-tools-for-wood",
+  "title": "Hand Tools for Wood",
+  "path": [
+   "Crafts and Trades",
+   "Carpentry and Woodworking",
+   "Hand Tools for Wood"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-carpentry-and-woodworking-furniture-making",
+  "title": "Furniture Making",
+  "path": [
+   "Crafts and Trades",
+   "Carpentry and Woodworking",
+   "Furniture Making"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-masonry-and-stonework",
+  "title": "Masonry and Stonework",
+  "path": [
+   "Crafts and Trades",
+   "Masonry and Stonework"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-masonry-and-stonework-stone-cutting",
+  "title": "Stone Cutting",
+  "path": [
+   "Crafts and Trades",
+   "Masonry and Stonework",
+   "Stone Cutting"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-masonry-and-stonework-brick-laying",
+  "title": "Brick Laying",
+  "path": [
+   "Crafts and Trades",
+   "Masonry and Stonework",
+   "Brick Laying"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-masonry-and-stonework-lime-mortar",
+  "title": "Lime Mortar",
+  "path": [
+   "Crafts and Trades",
+   "Masonry and Stonework",
+   "Lime Mortar"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-masonry-and-stonework-arches-and-vaults",
+  "title": "Arches and Vaults",
+  "path": [
+   "Crafts and Trades",
+   "Masonry and Stonework",
+   "Arches and Vaults"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-pottery-and-ceramics",
+  "title": "Pottery and Ceramics",
+  "path": [
+   "Crafts and Trades",
+   "Pottery and Ceramics"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-weaving-and-textiles",
+  "title": "Weaving and Textiles",
+  "path": [
+   "Crafts and Trades",
+   "Weaving and Textiles"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-spinning-and-dyeing",
+  "title": "Spinning and Dyeing",
+  "path": [
+   "Crafts and Trades",
+   "Spinning and Dyeing"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-leatherworking-and-tanning",
+  "title": "Leatherworking and Tanning",
+  "path": [
+   "Crafts and Trades",
+   "Leatherworking and Tanning"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-glassmaking",
+  "title": "Glassmaking",
+  "path": [
+   "Crafts and Trades",
+   "Glassmaking"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-baking-and-bread",
+  "title": "Baking and Bread",
+  "path": [
+   "Crafts and Trades",
+   "Baking and Bread"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-brewing-and-winemaking",
+  "title": "Brewing and Winemaking",
+  "path": [
+   "Crafts and Trades",
+   "Brewing and Winemaking"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-cooperage-and-barrel-making",
+  "title": "Cooperage and Barrel Making",
+  "path": [
+   "Crafts and Trades",
+   "Cooperage and Barrel Making"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-shipbuilding",
+  "title": "Shipbuilding",
+  "path": [
+   "Crafts and Trades",
+   "Shipbuilding"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-papermaking-and-printing",
+  "title": "Papermaking and Printing",
+  "path": [
+   "Crafts and Trades",
+   "Papermaking and Printing"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-goldsmithing-and-jewelry",
+  "title": "Goldsmithing and Jewelry",
+  "path": [
+   "Crafts and Trades",
+   "Goldsmithing and Jewelry"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-clock-and-watchmaking",
+  "title": "Clock and Watchmaking",
+  "path": [
+   "Crafts and Trades",
+   "Clock and Watchmaking"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-roofing-and-thatching",
+  "title": "Roofing and Thatching",
+  "path": [
+   "Crafts and Trades",
+   "Roofing and Thatching"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-plumbing",
+  "title": "Plumbing",
+  "path": [
+   "Crafts and Trades",
+   "Plumbing"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-electrical-trades",
+  "title": "Electrical Trades",
+  "path": [
+   "Crafts and Trades",
+   "Electrical Trades"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-welding",
+  "title": "Welding",
+  "path": [
+   "Crafts and Trades",
+   "Welding"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-machining-and-metalworking",
+  "title": "Machining and Metalworking",
+  "path": [
+   "Crafts and Trades",
+   "Machining and Metalworking"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-cooking-and-culinary-arts",
+  "title": "Cooking and Culinary Arts",
+  "path": [
+   "Crafts and Trades",
+   "Cooking and Culinary Arts"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-butchery-and-food-preservation",
+  "title": "Butchery and Food Preservation",
+  "path": [
+   "Crafts and Trades",
+   "Butchery and Food Preservation"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-gardening-and-horticulture",
+  "title": "Gardening and Horticulture",
+  "path": [
+   "Crafts and Trades",
+   "Gardening and Horticulture"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "crafts-and-trades-basket-weaving-and-rope-making",
+  "title": "Basket Weaving and Rope Making",
+  "path": [
+   "Crafts and Trades",
+   "Basket Weaving and Rope Making"
+  ],
+  "domain": "Crafts and Trades",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "medieval-and-ancient-technology",
+  "title": "Medieval and Ancient Technology",
+  "path": [
+   "Medieval and Ancient Technology"
+  ],
+  "domain": "Medieval and Ancient Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "medieval-and-ancient-technology-water-mills-and-wind-mills",
+  "title": "Water Mills and Wind Mills",
+  "path": [
+   "Medieval and Ancient Technology",
+   "Water Mills and Wind Mills"
+  ],
+  "domain": "Medieval and Ancient Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "medieval-and-ancient-technology-the-plough-and-medieval-farming-tools",
+  "title": "The Plough and Medieval Farming Tools",
+  "path": [
+   "Medieval and Ancient Technology",
+   "The Plough and Medieval Farming Tools"
+  ],
+  "domain": "Medieval and Ancient Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "medieval-and-ancient-technology-roman-concrete",
+  "title": "Roman Concrete",
+  "path": [
+   "Medieval and Ancient Technology",
+   "Roman Concrete"
+  ],
+  "domain": "Medieval and Ancient Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "medieval-and-ancient-technology-aqueducts-and-roads",
+  "title": "Aqueducts and Roads",
+  "path": [
+   "Medieval and Ancient Technology",
+   "Aqueducts and Roads"
+  ],
+  "domain": "Medieval and Ancient Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "medieval-and-ancient-technology-siege-engines",
+  "title": "Siege Engines",
+  "path": [
+   "Medieval and Ancient Technology",
+   "Siege Engines"
+  ],
+  "domain": "Medieval and Ancient Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "medieval-and-ancient-technology-medieval-armor",
+  "title": "Medieval Armor",
+  "path": [
+   "Medieval and Ancient Technology",
+   "Medieval Armor"
+  ],
+  "domain": "Medieval and Ancient Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "medieval-and-ancient-technology-navigation-and-the-astrolabe",
+  "title": "Navigation and the Astrolabe",
+  "path": [
+   "Medieval and Ancient Technology",
+   "Navigation and the Astrolabe"
+  ],
+  "domain": "Medieval and Ancient Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "medieval-and-ancient-technology-the-printing-press",
+  "title": "The Printing Press",
+  "path": [
+   "Medieval and Ancient Technology",
+   "The Printing Press"
+  ],
+  "domain": "Medieval and Ancient Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "medieval-and-ancient-technology-early-clocks",
+  "title": "Early Clocks",
+  "path": [
+   "Medieval and Ancient Technology",
+   "Early Clocks"
+  ],
+  "domain": "Medieval and Ancient Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "medieval-and-ancient-technology-medieval-bridges-and-cathedrals",
+  "title": "Medieval Bridges and Cathedrals",
+  "path": [
+   "Medieval and Ancient Technology",
+   "Medieval Bridges and Cathedrals"
+  ],
+  "domain": "Medieval and Ancient Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "medieval-and-ancient-technology-ancient-metallurgy",
+  "title": "Ancient Metallurgy",
+  "path": [
+   "Medieval and Ancient Technology",
+   "Ancient Metallurgy"
+  ],
+  "domain": "Medieval and Ancient Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "medieval-and-ancient-technology-egyptian-pyramid-construction",
+  "title": "Egyptian Pyramid Construction",
+  "path": [
+   "Medieval and Ancient Technology",
+   "Egyptian Pyramid Construction"
+  ],
+  "domain": "Medieval and Ancient Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "medieval-and-ancient-technology-greek-mechanics-archimedes-hero",
+  "title": "Greek Mechanics (Archimedes, Hero)",
+  "path": [
+   "Medieval and Ancient Technology",
+   "Greek Mechanics (Archimedes, Hero)"
+  ],
+  "domain": "Medieval and Ancient Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "medieval-and-ancient-technology-chinese-inventions-paper-gunpowder-com",
+  "title": "Chinese Inventions (paper, gunpowder, compass)",
+  "path": [
+   "Medieval and Ancient Technology",
+   "Chinese Inventions (paper, gunpowder, compass)"
+  ],
+  "domain": "Medieval and Ancient Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "catholicism",
+  "title": "Catholicism",
+  "path": [
+   "Catholicism"
+  ],
+  "domain": "Catholicism",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "catholicism-catholic-church-history",
+  "title": "Catholic Church History",
+  "path": [
+   "Catholicism",
+   "Catholic Church History"
+  ],
+  "domain": "Catholicism",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "catholicism-popes",
+  "title": "Popes",
+  "path": [
+   "Catholicism",
+   "Popes"
+  ],
+  "domain": "Catholicism",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "catholicism-saints",
+  "title": "Saints",
+  "path": [
+   "Catholicism",
+   "Saints"
+  ],
+  "domain": "Catholicism",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "catholicism-vatican",
+  "title": "Vatican",
+  "path": [
+   "Catholicism",
+   "Vatican"
+  ],
+  "domain": "Catholicism",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "catholicism-catholic-sacraments",
+  "title": "Catholic Sacraments",
+  "path": [
+   "Catholicism",
+   "Catholic Sacraments"
+  ],
+  "domain": "Catholicism",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "catholicism-catholic-theology",
+  "title": "Catholic Theology",
+  "path": [
+   "Catholicism",
+   "Catholic Theology"
+  ],
+  "domain": "Catholicism",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "catholicism-catholic-liturgy-and-mass",
+  "title": "Catholic Liturgy and Mass",
+  "path": [
+   "Catholicism",
+   "Catholic Liturgy and Mass"
+  ],
+  "domain": "Catholicism",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "catholicism-canon-law",
+  "title": "Canon Law",
+  "path": [
+   "Catholicism",
+   "Canon Law"
+  ],
+  "domain": "Catholicism",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "catholicism-catholic-social-teaching",
+  "title": "Catholic Social Teaching",
+  "path": [
+   "Catholicism",
+   "Catholic Social Teaching"
+  ],
+  "domain": "Catholicism",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "catholicism-church-fathers",
+  "title": "Church Fathers",
+  "path": [
+   "Catholicism",
+   "Church Fathers"
+  ],
+  "domain": "Catholicism",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "catholicism-monastic-orders",
+  "title": "Monastic Orders",
+  "path": [
+   "Catholicism",
+   "Monastic Orders"
+  ],
+  "domain": "Catholicism",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "catholicism-ecumenical-councils",
+  "title": "Ecumenical Councils",
+  "path": [
+   "Catholicism",
+   "Ecumenical Councils"
+  ],
+  "domain": "Catholicism",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "catholicism-catholic-art-and-music",
+  "title": "Catholic Art and Music",
+  "path": [
+   "Catholicism",
+   "Catholic Art and Music"
+  ],
+  "domain": "Catholicism",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "catholicism-marian-devotion",
+  "title": "Marian Devotion",
+  "path": [
+   "Catholicism",
+   "Marian Devotion"
+  ],
+  "domain": "Catholicism",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "catholicism-catholic-prayer-and-spirituality",
+  "title": "Catholic Prayer and Spirituality",
+  "path": [
+   "Catholicism",
+   "Catholic Prayer and Spirituality"
+  ],
+  "domain": "Catholicism",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "religions-and-philosophy",
+  "title": "Religions and Philosophy",
+  "path": [
+   "Religions and Philosophy"
+  ],
+  "domain": "Religions and Philosophy",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "religions-and-philosophy-judaism",
+  "title": "Judaism",
+  "path": [
+   "Religions and Philosophy",
+   "Judaism"
+  ],
+  "domain": "Religions and Philosophy",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "religions-and-philosophy-christianity",
+  "title": "Christianity",
+  "path": [
+   "Religions and Philosophy",
+   "Christianity"
+  ],
+  "domain": "Religions and Philosophy",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "religions-and-philosophy-islam",
+  "title": "Islam",
+  "path": [
+   "Religions and Philosophy",
+   "Islam"
+  ],
+  "domain": "Religions and Philosophy",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "religions-and-philosophy-hinduism",
+  "title": "Hinduism",
+  "path": [
+   "Religions and Philosophy",
+   "Hinduism"
+  ],
+  "domain": "Religions and Philosophy",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "religions-and-philosophy-buddhism",
+  "title": "Buddhism",
+  "path": [
+   "Religions and Philosophy",
+   "Buddhism"
+  ],
+  "domain": "Religions and Philosophy",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "religions-and-philosophy-taoism-and-confucianism",
+  "title": "Taoism and Confucianism",
+  "path": [
+   "Religions and Philosophy",
+   "Taoism and Confucianism"
+  ],
+  "domain": "Religions and Philosophy",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "religions-and-philosophy-greek-philosophy",
+  "title": "Greek Philosophy",
+  "path": [
+   "Religions and Philosophy",
+   "Greek Philosophy"
+  ],
+  "domain": "Religions and Philosophy",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "religions-and-philosophy-medieval-philosophy",
+  "title": "Medieval Philosophy",
+  "path": [
+   "Religions and Philosophy",
+   "Medieval Philosophy"
+  ],
+  "domain": "Religions and Philosophy",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "religions-and-philosophy-modern-philosophy",
+  "title": "Modern Philosophy",
+  "path": [
+   "Religions and Philosophy",
+   "Modern Philosophy"
+  ],
+  "domain": "Religions and Philosophy",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "religions-and-philosophy-ethics",
+  "title": "Ethics",
+  "path": [
+   "Religions and Philosophy",
+   "Ethics"
+  ],
+  "domain": "Religions and Philosophy",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "religions-and-philosophy-logic",
+  "title": "Logic",
+  "path": [
+   "Religions and Philosophy",
+   "Logic"
+  ],
+  "domain": "Religions and Philosophy",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "religions-and-philosophy-epistemology",
+  "title": "Epistemology",
+  "path": [
+   "Religions and Philosophy",
+   "Epistemology"
+  ],
+  "domain": "Religions and Philosophy",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "religions-and-philosophy-political-philosophy",
+  "title": "Political Philosophy",
+  "path": [
+   "Religions and Philosophy",
+   "Political Philosophy"
+  ],
+  "domain": "Religions and Philosophy",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "religions-and-philosophy-philosophy-of-mind",
+  "title": "Philosophy of Mind",
+  "path": [
+   "Religions and Philosophy",
+   "Philosophy of Mind"
+  ],
+  "domain": "Religions and Philosophy",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "religions-and-philosophy-mythology-of-the-world",
+  "title": "Mythology of the World",
+  "path": [
+   "Religions and Philosophy",
+   "Mythology of the World"
+  ],
+  "domain": "Religions and Philosophy",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "mathematics",
+  "title": "Mathematics",
+  "path": [
+   "Mathematics"
+  ],
+  "domain": "Mathematics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "mathematics-arithmetic",
+  "title": "Arithmetic",
+  "path": [
+   "Mathematics",
+   "Arithmetic"
+  ],
+  "domain": "Mathematics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "mathematics-algebra",
+  "title": "Algebra",
+  "path": [
+   "Mathematics",
+   "Algebra"
+  ],
+  "domain": "Mathematics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "mathematics-geometry",
+  "title": "Geometry",
+  "path": [
+   "Mathematics",
+   "Geometry"
+  ],
+  "domain": "Mathematics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "mathematics-trigonometry",
+  "title": "Trigonometry",
+  "path": [
+   "Mathematics",
+   "Trigonometry"
+  ],
+  "domain": "Mathematics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "mathematics-calculus",
+  "title": "Calculus",
+  "path": [
+   "Mathematics",
+   "Calculus"
+  ],
+  "domain": "Mathematics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "mathematics-linear-algebra",
+  "title": "Linear Algebra",
+  "path": [
+   "Mathematics",
+   "Linear Algebra"
+  ],
+  "domain": "Mathematics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "mathematics-probability-and-statistics",
+  "title": "Probability and Statistics",
+  "path": [
+   "Mathematics",
+   "Probability and Statistics"
+  ],
+  "domain": "Mathematics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "mathematics-number-theory",
+  "title": "Number Theory",
+  "path": [
+   "Mathematics",
+   "Number Theory"
+  ],
+  "domain": "Mathematics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "mathematics-discrete-mathematics",
+  "title": "Discrete Mathematics",
+  "path": [
+   "Mathematics",
+   "Discrete Mathematics"
+  ],
+  "domain": "Mathematics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "mathematics-graph-theory",
+  "title": "Graph Theory",
+  "path": [
+   "Mathematics",
+   "Graph Theory"
+  ],
+  "domain": "Mathematics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "mathematics-mathematical-logic",
+  "title": "Mathematical Logic",
+  "path": [
+   "Mathematics",
+   "Mathematical Logic"
+  ],
+  "domain": "Mathematics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "mathematics-history-of-mathematics",
+  "title": "History of Mathematics",
+  "path": [
+   "Mathematics",
+   "History of Mathematics"
+  ],
+  "domain": "Mathematics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "mathematics-famous-formulas",
+  "title": "Famous Formulas",
+  "path": [
+   "Mathematics",
+   "Famous Formulas"
+  ],
+  "domain": "Mathematics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "mathematics-financial-mathematics",
+  "title": "Financial Mathematics",
+  "path": [
+   "Mathematics",
+   "Financial Mathematics"
+  ],
+  "domain": "Mathematics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "physics",
+  "title": "Physics",
+  "path": [
+   "Physics"
+  ],
+  "domain": "Physics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "physics-classical-mechanics",
+  "title": "Classical Mechanics",
+  "path": [
+   "Physics",
+   "Classical Mechanics"
+  ],
+  "domain": "Physics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "physics-thermodynamics",
+  "title": "Thermodynamics",
+  "path": [
+   "Physics",
+   "Thermodynamics"
+  ],
+  "domain": "Physics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "physics-electromagnetism",
+  "title": "Electromagnetism",
+  "path": [
+   "Physics",
+   "Electromagnetism"
+  ],
+  "domain": "Physics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "physics-optics",
+  "title": "Optics",
+  "path": [
+   "Physics",
+   "Optics"
+  ],
+  "domain": "Physics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "physics-quantum-mechanics",
+  "title": "Quantum Mechanics",
+  "path": [
+   "Physics",
+   "Quantum Mechanics"
+  ],
+  "domain": "Physics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "physics-relativity",
+  "title": "Relativity",
+  "path": [
+   "Physics",
+   "Relativity"
+  ],
+  "domain": "Physics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "physics-nuclear-physics",
+  "title": "Nuclear Physics",
+  "path": [
+   "Physics",
+   "Nuclear Physics"
+  ],
+  "domain": "Physics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "physics-particle-physics",
+  "title": "Particle Physics",
+  "path": [
+   "Physics",
+   "Particle Physics"
+  ],
+  "domain": "Physics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "physics-fluid-dynamics",
+  "title": "Fluid Dynamics",
+  "path": [
+   "Physics",
+   "Fluid Dynamics"
+  ],
+  "domain": "Physics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "physics-astrophysics",
+  "title": "Astrophysics",
+  "path": [
+   "Physics",
+   "Astrophysics"
+  ],
+  "domain": "Physics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "physics-history-of-physics",
+  "title": "History of Physics",
+  "path": [
+   "Physics",
+   "History of Physics"
+  ],
+  "domain": "Physics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "physics-units-and-measurement",
+  "title": "Units and Measurement",
+  "path": [
+   "Physics",
+   "Units and Measurement"
+  ],
+  "domain": "Physics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "chemistry",
+  "title": "Chemistry",
+  "path": [
+   "Chemistry"
+  ],
+  "domain": "Chemistry",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "chemistry-periodic-table",
+  "title": "Periodic Table",
+  "path": [
+   "Chemistry",
+   "Periodic Table"
+  ],
+  "domain": "Chemistry",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "chemistry-chemical-bonds",
+  "title": "Chemical Bonds",
+  "path": [
+   "Chemistry",
+   "Chemical Bonds"
+  ],
+  "domain": "Chemistry",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "chemistry-chemical-reactions",
+  "title": "Chemical Reactions",
+  "path": [
+   "Chemistry",
+   "Chemical Reactions"
+  ],
+  "domain": "Chemistry",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "chemistry-organic-chemistry",
+  "title": "Organic Chemistry",
+  "path": [
+   "Chemistry",
+   "Organic Chemistry"
+  ],
+  "domain": "Chemistry",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "chemistry-inorganic-chemistry",
+  "title": "Inorganic Chemistry",
+  "path": [
+   "Chemistry",
+   "Inorganic Chemistry"
+  ],
+  "domain": "Chemistry",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "chemistry-biochemistry",
+  "title": "Biochemistry",
+  "path": [
+   "Chemistry",
+   "Biochemistry"
+  ],
+  "domain": "Chemistry",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "chemistry-materials-science",
+  "title": "Materials Science",
+  "path": [
+   "Chemistry",
+   "Materials Science"
+  ],
+  "domain": "Chemistry",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "chemistry-alchemy-and-the-history-of-chemistry",
+  "title": "Alchemy and the History of Chemistry",
+  "path": [
+   "Chemistry",
+   "Alchemy and the History of Chemistry"
+  ],
+  "domain": "Chemistry",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "chemistry-acids-and-bases",
+  "title": "Acids and Bases",
+  "path": [
+   "Chemistry",
+   "Acids and Bases"
+  ],
+  "domain": "Chemistry",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "chemistry-metals-and-alloys",
+  "title": "Metals and Alloys",
+  "path": [
+   "Chemistry",
+   "Metals and Alloys"
+  ],
+  "domain": "Chemistry",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "biology-and-nature",
+  "title": "Biology and Nature",
+  "path": [
+   "Biology and Nature"
+  ],
+  "domain": "Biology and Nature",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "biology-and-nature-cell-biology",
+  "title": "Cell Biology",
+  "path": [
+   "Biology and Nature",
+   "Cell Biology"
+  ],
+  "domain": "Biology and Nature",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "biology-and-nature-genetics-and-dna",
+  "title": "Genetics and DNA",
+  "path": [
+   "Biology and Nature",
+   "Genetics and DNA"
+  ],
+  "domain": "Biology and Nature",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "biology-and-nature-evolution",
+  "title": "Evolution",
+  "path": [
+   "Biology and Nature",
+   "Evolution"
+  ],
+  "domain": "Biology and Nature",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "biology-and-nature-human-anatomy",
+  "title": "Human Anatomy",
+  "path": [
+   "Biology and Nature",
+   "Human Anatomy"
+  ],
+  "domain": "Biology and Nature",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "biology-and-nature-neuroscience",
+  "title": "Neuroscience",
+  "path": [
+   "Biology and Nature",
+   "Neuroscience"
+  ],
+  "domain": "Biology and Nature",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "biology-and-nature-microbiology",
+  "title": "Microbiology",
+  "path": [
+   "Biology and Nature",
+   "Microbiology"
+  ],
+  "domain": "Biology and Nature",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "biology-and-nature-ecology",
+  "title": "Ecology",
+  "path": [
+   "Biology and Nature",
+   "Ecology"
+  ],
+  "domain": "Biology and Nature",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "biology-and-nature-botany",
+  "title": "Botany",
+  "path": [
+   "Biology and Nature",
+   "Botany"
+  ],
+  "domain": "Biology and Nature",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "biology-and-nature-zoology",
+  "title": "Zoology",
+  "path": [
+   "Biology and Nature",
+   "Zoology"
+  ],
+  "domain": "Biology and Nature",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "biology-and-nature-marine-biology",
+  "title": "Marine Biology",
+  "path": [
+   "Biology and Nature",
+   "Marine Biology"
+  ],
+  "domain": "Biology and Nature",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "biology-and-nature-mycology",
+  "title": "Mycology",
+  "path": [
+   "Biology and Nature",
+   "Mycology"
+  ],
+  "domain": "Biology and Nature",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "biology-and-nature-paleontology",
+  "title": "Paleontology",
+  "path": [
+   "Biology and Nature",
+   "Paleontology"
+  ],
+  "domain": "Biology and Nature",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "earth-and-space",
+  "title": "Earth and Space",
+  "path": [
+   "Earth and Space"
+  ],
+  "domain": "Earth and Space",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "earth-and-space-solar-system",
+  "title": "Solar System",
+  "path": [
+   "Earth and Space",
+   "Solar System"
+  ],
+  "domain": "Earth and Space",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "earth-and-space-stars-and-galaxies",
+  "title": "Stars and Galaxies",
+  "path": [
+   "Earth and Space",
+   "Stars and Galaxies"
+  ],
+  "domain": "Earth and Space",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "earth-and-space-black-holes",
+  "title": "Black Holes",
+  "path": [
+   "Earth and Space",
+   "Black Holes"
+  ],
+  "domain": "Earth and Space",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "earth-and-space-cosmology",
+  "title": "Cosmology",
+  "path": [
+   "Earth and Space",
+   "Cosmology"
+  ],
+  "domain": "Earth and Space",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "earth-and-space-space-exploration",
+  "title": "Space Exploration",
+  "path": [
+   "Earth and Space",
+   "Space Exploration"
+  ],
+  "domain": "Earth and Space",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "earth-and-space-geology",
+  "title": "Geology",
+  "path": [
+   "Earth and Space",
+   "Geology"
+  ],
+  "domain": "Earth and Space",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "earth-and-space-plate-tectonics",
+  "title": "Plate Tectonics",
+  "path": [
+   "Earth and Space",
+   "Plate Tectonics"
+  ],
+  "domain": "Earth and Space",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "earth-and-space-weather-and-climate",
+  "title": "Weather and Climate",
+  "path": [
+   "Earth and Space",
+   "Weather and Climate"
+  ],
+  "domain": "Earth and Space",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "earth-and-space-climate-change",
+  "title": "Climate Change",
+  "path": [
+   "Earth and Space",
+   "Climate Change"
+  ],
+  "domain": "Earth and Space",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "earth-and-space-oceans",
+  "title": "Oceans",
+  "path": [
+   "Earth and Space",
+   "Oceans"
+  ],
+  "domain": "Earth and Space",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "earth-and-space-natural-disasters",
+  "title": "Natural Disasters",
+  "path": [
+   "Earth and Space",
+   "Natural Disasters"
+  ],
+  "domain": "Earth and Space",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "earth-and-space-mapping-and-cartography",
+  "title": "Mapping and Cartography",
+  "path": [
+   "Earth and Space",
+   "Mapping and Cartography"
+  ],
+  "domain": "Earth and Space",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "medicine-and-health",
+  "title": "Medicine and Health",
+  "path": [
+   "Medicine and Health"
+  ],
+  "domain": "Medicine and Health",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "medicine-and-health-human-physiology",
+  "title": "Human Physiology",
+  "path": [
+   "Medicine and Health",
+   "Human Physiology"
+  ],
+  "domain": "Medicine and Health",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "medicine-and-health-common-diseases",
+  "title": "Common Diseases",
+  "path": [
+   "Medicine and Health",
+   "Common Diseases"
+  ],
+  "domain": "Medicine and Health",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "medicine-and-health-infectious-diseases-and-vaccines",
+  "title": "Infectious Diseases and Vaccines",
+  "path": [
+   "Medicine and Health",
+   "Infectious Diseases and Vaccines"
+  ],
+  "domain": "Medicine and Health",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "medicine-and-health-nutrition",
+  "title": "Nutrition",
+  "path": [
+   "Medicine and Health",
+   "Nutrition"
+  ],
+  "domain": "Medicine and Health",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "medicine-and-health-sleep",
+  "title": "Sleep",
+  "path": [
+   "Medicine and Health",
+   "Sleep"
+  ],
+  "domain": "Medicine and Health",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "medicine-and-health-mental-health",
+  "title": "Mental Health",
+  "path": [
+   "Medicine and Health",
+   "Mental Health"
+  ],
+  "domain": "Medicine and Health",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "medicine-and-health-first-aid",
+  "title": "First Aid",
+  "path": [
+   "Medicine and Health",
+   "First Aid"
+  ],
+  "domain": "Medicine and Health",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "medicine-and-health-pharmacology",
+  "title": "Pharmacology",
+  "path": [
+   "Medicine and Health",
+   "Pharmacology"
+  ],
+  "domain": "Medicine and Health",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "medicine-and-health-history-of-medicine",
+  "title": "History of Medicine",
+  "path": [
+   "Medicine and Health",
+   "History of Medicine"
+  ],
+  "domain": "Medicine and Health",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "medicine-and-health-herbal-and-traditional-medicine",
+  "title": "Herbal and Traditional Medicine",
+  "path": [
+   "Medicine and Health",
+   "Herbal and Traditional Medicine"
+  ],
+  "domain": "Medicine and Health",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "medicine-and-health-public-health",
+  "title": "Public Health",
+  "path": [
+   "Medicine and Health",
+   "Public Health"
+  ],
+  "domain": "Medicine and Health",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "medicine-and-health-sports-medicine",
+  "title": "Sports Medicine",
+  "path": [
+   "Medicine and Health",
+   "Sports Medicine"
+  ],
+  "domain": "Medicine and Health",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "engineering-and-technology",
+  "title": "Engineering and Technology",
+  "path": [
+   "Engineering and Technology"
+  ],
+  "domain": "Engineering and Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "engineering-and-technology-mechanical-engineering",
+  "title": "Mechanical Engineering",
+  "path": [
+   "Engineering and Technology",
+   "Mechanical Engineering"
+  ],
+  "domain": "Engineering and Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "engineering-and-technology-civil-engineering",
+  "title": "Civil Engineering",
+  "path": [
+   "Engineering and Technology",
+   "Civil Engineering"
+  ],
+  "domain": "Engineering and Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "engineering-and-technology-electrical-engineering",
+  "title": "Electrical Engineering",
+  "path": [
+   "Engineering and Technology",
+   "Electrical Engineering"
+  ],
+  "domain": "Engineering and Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "engineering-and-technology-electronics",
+  "title": "Electronics",
+  "path": [
+   "Engineering and Technology",
+   "Electronics"
+  ],
+  "domain": "Engineering and Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "engineering-and-technology-chemical-engineering",
+  "title": "Chemical Engineering",
+  "path": [
+   "Engineering and Technology",
+   "Chemical Engineering"
+  ],
+  "domain": "Engineering and Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "engineering-and-technology-materials-and-manufacturing",
+  "title": "Materials and Manufacturing",
+  "path": [
+   "Engineering and Technology",
+   "Materials and Manufacturing"
+  ],
+  "domain": "Engineering and Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "engineering-and-technology-energy-and-power-generation",
+  "title": "Energy and Power Generation",
+  "path": [
+   "Engineering and Technology",
+   "Energy and Power Generation"
+  ],
+  "domain": "Engineering and Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "engineering-and-technology-renewable-energy",
+  "title": "Renewable Energy",
+  "path": [
+   "Engineering and Technology",
+   "Renewable Energy"
+  ],
+  "domain": "Engineering and Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "engineering-and-technology-transportation-technology",
+  "title": "Transportation Technology",
+  "path": [
+   "Engineering and Technology",
+   "Transportation Technology"
+  ],
+  "domain": "Engineering and Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "engineering-and-technology-aerospace-engineering",
+  "title": "Aerospace Engineering",
+  "path": [
+   "Engineering and Technology",
+   "Aerospace Engineering"
+  ],
+  "domain": "Engineering and Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "engineering-and-technology-3d-printing",
+  "title": "3D Printing",
+  "path": [
+   "Engineering and Technology",
+   "3D Printing"
+  ],
+  "domain": "Engineering and Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "engineering-and-technology-robotics-engineering",
+  "title": "Robotics Engineering",
+  "path": [
+   "Engineering and Technology",
+   "Robotics Engineering"
+  ],
+  "domain": "Engineering and Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "engineering-and-technology-telecommunications",
+  "title": "Telecommunications",
+  "path": [
+   "Engineering and Technology",
+   "Telecommunications"
+  ],
+  "domain": "Engineering and Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "engineering-and-technology-construction-technology",
+  "title": "Construction Technology",
+  "path": [
+   "Engineering and Technology",
+   "Construction Technology"
+  ],
+  "domain": "Engineering and Technology",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "computing-and-programming",
+  "title": "Computing and Programming",
+  "path": [
+   "Computing and Programming"
+  ],
+  "domain": "Computing and Programming",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "computing-and-programming-history-of-computing",
+  "title": "History of Computing",
+  "path": [
+   "Computing and Programming",
+   "History of Computing"
+  ],
+  "domain": "Computing and Programming",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "computing-and-programming-algorithms-and-data-structures",
+  "title": "Algorithms and Data Structures",
+  "path": [
+   "Computing and Programming",
+   "Algorithms and Data Structures"
+  ],
+  "domain": "Computing and Programming",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "computing-and-programming-programming-languages",
+  "title": "Programming Languages",
+  "path": [
+   "Computing and Programming",
+   "Programming Languages"
+  ],
+  "domain": "Computing and Programming",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "computing-and-programming-python",
+  "title": "Python",
+  "path": [
+   "Computing and Programming",
+   "Python"
+  ],
+  "domain": "Computing and Programming",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "computing-and-programming-javascript-and-the-web",
+  "title": "JavaScript and the Web",
+  "path": [
+   "Computing and Programming",
+   "JavaScript and the Web"
+  ],
+  "domain": "Computing and Programming",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "computing-and-programming-databases",
+  "title": "Databases",
+  "path": [
+   "Computing and Programming",
+   "Databases"
+  ],
+  "domain": "Computing and Programming",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "computing-and-programming-operating-systems",
+  "title": "Operating Systems",
+  "path": [
+   "Computing and Programming",
+   "Operating Systems"
+  ],
+  "domain": "Computing and Programming",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "computing-and-programming-computer-networks",
+  "title": "Computer Networks",
+  "path": [
+   "Computing and Programming",
+   "Computer Networks"
+  ],
+  "domain": "Computing and Programming",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "computing-and-programming-cybersecurity",
+  "title": "Cybersecurity",
+  "path": [
+   "Computing and Programming",
+   "Cybersecurity"
+  ],
+  "domain": "Computing and Programming",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "computing-and-programming-cryptography",
+  "title": "Cryptography",
+  "path": [
+   "Computing and Programming",
+   "Cryptography"
+  ],
+  "domain": "Computing and Programming",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "computing-and-programming-software-engineering",
+  "title": "Software Engineering",
+  "path": [
+   "Computing and Programming",
+   "Software Engineering"
+  ],
+  "domain": "Computing and Programming",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "computing-and-programming-version-control-and-git",
+  "title": "Version Control and Git",
+  "path": [
+   "Computing and Programming",
+   "Version Control and Git"
+  ],
+  "domain": "Computing and Programming",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "computing-and-programming-cloud-computing",
+  "title": "Cloud Computing",
+  "path": [
+   "Computing and Programming",
+   "Cloud Computing"
+  ],
+  "domain": "Computing and Programming",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "computing-and-programming-blockchain",
+  "title": "Blockchain",
+  "path": [
+   "Computing and Programming",
+   "Blockchain"
+  ],
+  "domain": "Computing and Programming",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "computing-and-programming-quantum-computing",
+  "title": "Quantum Computing",
+  "path": [
+   "Computing and Programming",
+   "Quantum Computing"
+  ],
+  "domain": "Computing and Programming",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "computing-and-programming-vibe-coding",
+  "title": "Vibe Coding",
+  "path": [
+   "Computing and Programming",
+   "Vibe Coding"
+  ],
+  "domain": "Computing and Programming",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "economics-finance-business",
+  "title": "Economics, Finance, Business",
+  "path": [
+   "Economics, Finance, Business"
+  ],
+  "domain": "Economics, Finance, Business",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "economics-finance-business-microeconomics",
+  "title": "Microeconomics",
+  "path": [
+   "Economics, Finance, Business",
+   "Microeconomics"
+  ],
+  "domain": "Economics, Finance, Business",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "economics-finance-business-macroeconomics",
+  "title": "Macroeconomics",
+  "path": [
+   "Economics, Finance, Business",
+   "Macroeconomics"
+  ],
+  "domain": "Economics, Finance, Business",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "economics-finance-business-money-and-banking",
+  "title": "Money and Banking",
+  "path": [
+   "Economics, Finance, Business",
+   "Money and Banking"
+  ],
+  "domain": "Economics, Finance, Business",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "economics-finance-business-stock-markets",
+  "title": "Stock Markets",
+  "path": [
+   "Economics, Finance, Business",
+   "Stock Markets"
+  ],
+  "domain": "Economics, Finance, Business",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "economics-finance-business-investing-basics",
+  "title": "Investing Basics",
+  "path": [
+   "Economics, Finance, Business",
+   "Investing Basics"
+  ],
+  "domain": "Economics, Finance, Business",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "economics-finance-business-insurance",
+  "title": "Insurance",
+  "path": [
+   "Economics, Finance, Business",
+   "Insurance"
+  ],
+  "domain": "Economics, Finance, Business",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "economics-finance-business-taxes",
+  "title": "Taxes",
+  "path": [
+   "Economics, Finance, Business",
+   "Taxes"
+  ],
+  "domain": "Economics, Finance, Business",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "economics-finance-business-accounting",
+  "title": "Accounting",
+  "path": [
+   "Economics, Finance, Business",
+   "Accounting"
+  ],
+  "domain": "Economics, Finance, Business",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "economics-finance-business-entrepreneurship",
+  "title": "Entrepreneurship",
+  "path": [
+   "Economics, Finance, Business",
+   "Entrepreneurship"
+  ],
+  "domain": "Economics, Finance, Business",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "economics-finance-business-marketing",
+  "title": "Marketing",
+  "path": [
+   "Economics, Finance, Business",
+   "Marketing"
+  ],
+  "domain": "Economics, Finance, Business",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "economics-finance-business-management",
+  "title": "Management",
+  "path": [
+   "Economics, Finance, Business",
+   "Management"
+  ],
+  "domain": "Economics, Finance, Business",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "economics-finance-business-economic-history",
+  "title": "Economic History",
+  "path": [
+   "Economics, Finance, Business",
+   "Economic History"
+  ],
+  "domain": "Economics, Finance, Business",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "economics-finance-business-behavioral-economics",
+  "title": "Behavioral Economics",
+  "path": [
+   "Economics, Finance, Business",
+   "Behavioral Economics"
+  ],
+  "domain": "Economics, Finance, Business",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "economics-finance-business-retirement-and-pensions",
+  "title": "Retirement and Pensions",
+  "path": [
+   "Economics, Finance, Business",
+   "Retirement and Pensions"
+  ],
+  "domain": "Economics, Finance, Business",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "economics-finance-business-cryptocurrencies",
+  "title": "Cryptocurrencies",
+  "path": [
+   "Economics, Finance, Business",
+   "Cryptocurrencies"
+  ],
+  "domain": "Economics, Finance, Business",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "law-and-politics",
+  "title": "Law and Politics",
+  "path": [
+   "Law and Politics"
+  ],
+  "domain": "Law and Politics",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "law-and-politics-constitutional-law",
+  "title": "Constitutional Law",
+  "path": [
+   "Law and Politics",
+   "Constitutional Law"
+  ],
+  "domain": "Law and Politics",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "law-and-politics-civil-law",
+  "title": "Civil Law",
+  "path": [
+   "Law and Politics",
+   "Civil Law"
+  ],
+  "domain": "Law and Politics",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "law-and-politics-criminal-law",
+  "title": "Criminal Law",
+  "path": [
+   "Law and Politics",
+   "Criminal Law"
+  ],
+  "domain": "Law and Politics",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "law-and-politics-international-law",
+  "title": "International Law",
+  "path": [
+   "Law and Politics",
+   "International Law"
+  ],
+  "domain": "Law and Politics",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "law-and-politics-contract-law",
+  "title": "Contract Law",
+  "path": [
+   "Law and Politics",
+   "Contract Law"
+  ],
+  "domain": "Law and Politics",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "law-and-politics-intellectual-property",
+  "title": "Intellectual Property",
+  "path": [
+   "Law and Politics",
+   "Intellectual Property"
+  ],
+  "domain": "Law and Politics",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "law-and-politics-data-protection-law",
+  "title": "Data Protection Law",
+  "path": [
+   "Law and Politics",
+   "Data Protection Law"
+  ],
+  "domain": "Law and Politics",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "law-and-politics-political-systems",
+  "title": "Political Systems",
+  "path": [
+   "Law and Politics",
+   "Political Systems"
+  ],
+  "domain": "Law and Politics",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "law-and-politics-elections-and-democracy",
+  "title": "Elections and Democracy",
+  "path": [
+   "Law and Politics",
+   "Elections and Democracy"
+  ],
+  "domain": "Law and Politics",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "law-and-politics-the-european-union",
+  "title": "The European Union",
+  "path": [
+   "Law and Politics",
+   "The European Union"
+  ],
+  "domain": "Law and Politics",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "law-and-politics-the-united-nations",
+  "title": "The United Nations",
+  "path": [
+   "Law and Politics",
+   "The United Nations"
+  ],
+  "domain": "Law and Politics",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "law-and-politics-history-of-law",
+  "title": "History of Law",
+  "path": [
+   "Law and Politics",
+   "History of Law"
+  ],
+  "domain": "Law and Politics",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "law-and-politics-roman-law",
+  "title": "Roman Law",
+  "path": [
+   "Law and Politics",
+   "Roman Law"
+  ],
+  "domain": "Law and Politics",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "law-and-politics-human-rights",
+  "title": "Human Rights",
+  "path": [
+   "Law and Politics",
+   "Human Rights"
+  ],
+  "domain": "Law and Politics",
+  "status": "planned",
+  "tier": "sensitive"
+ },
+ {
+  "id": "languages-and-linguistics",
+  "title": "Languages and Linguistics",
+  "path": [
+   "Languages and Linguistics"
+  ],
+  "domain": "Languages and Linguistics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "languages-and-linguistics-linguistics",
+  "title": "Linguistics",
+  "path": [
+   "Languages and Linguistics",
+   "Linguistics"
+  ],
+  "domain": "Languages and Linguistics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "languages-and-linguistics-phonetics-and-phonology",
+  "title": "Phonetics and Phonology",
+  "path": [
+   "Languages and Linguistics",
+   "Phonetics and Phonology"
+  ],
+  "domain": "Languages and Linguistics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "languages-and-linguistics-grammar",
+  "title": "Grammar",
+  "path": [
+   "Languages and Linguistics",
+   "Grammar"
+  ],
+  "domain": "Languages and Linguistics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "languages-and-linguistics-etymology",
+  "title": "Etymology",
+  "path": [
+   "Languages and Linguistics",
+   "Etymology"
+  ],
+  "domain": "Languages and Linguistics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "languages-and-linguistics-writing-systems",
+  "title": "Writing Systems",
+  "path": [
+   "Languages and Linguistics",
+   "Writing Systems"
+  ],
+  "domain": "Languages and Linguistics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "languages-and-linguistics-latin",
+  "title": "Latin",
+  "path": [
+   "Languages and Linguistics",
+   "Latin"
+  ],
+  "domain": "Languages and Linguistics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "languages-and-linguistics-ancient-greek",
+  "title": "Ancient Greek",
+  "path": [
+   "Languages and Linguistics",
+   "Ancient Greek"
+  ],
+  "domain": "Languages and Linguistics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "languages-and-linguistics-german",
+  "title": "German",
+  "path": [
+   "Languages and Linguistics",
+   "German"
+  ],
+  "domain": "Languages and Linguistics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "languages-and-linguistics-english",
+  "title": "English",
+  "path": [
+   "Languages and Linguistics",
+   "English"
+  ],
+  "domain": "Languages and Linguistics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "languages-and-linguistics-spanish",
+  "title": "Spanish",
+  "path": [
+   "Languages and Linguistics",
+   "Spanish"
+  ],
+  "domain": "Languages and Linguistics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "languages-and-linguistics-french",
+  "title": "French",
+  "path": [
+   "Languages and Linguistics",
+   "French"
+  ],
+  "domain": "Languages and Linguistics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "languages-and-linguistics-italian",
+  "title": "Italian",
+  "path": [
+   "Languages and Linguistics",
+   "Italian"
+  ],
+  "domain": "Languages and Linguistics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "languages-and-linguistics-croatian",
+  "title": "Croatian",
+  "path": [
+   "Languages and Linguistics",
+   "Croatian"
+  ],
+  "domain": "Languages and Linguistics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "languages-and-linguistics-arabic",
+  "title": "Arabic",
+  "path": [
+   "Languages and Linguistics",
+   "Arabic"
+  ],
+  "domain": "Languages and Linguistics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "languages-and-linguistics-mandarin-chinese",
+  "title": "Mandarin Chinese",
+  "path": [
+   "Languages and Linguistics",
+   "Mandarin Chinese"
+  ],
+  "domain": "Languages and Linguistics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "languages-and-linguistics-language-learning-methods",
+  "title": "Language Learning Methods",
+  "path": [
+   "Languages and Linguistics",
+   "Language Learning Methods"
+  ],
+  "domain": "Languages and Linguistics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "languages-and-linguistics-translation",
+  "title": "Translation",
+  "path": [
+   "Languages and Linguistics",
+   "Translation"
+  ],
+  "domain": "Languages and Linguistics",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "literature-and-arts",
+  "title": "Literature and Arts",
+  "path": [
+   "Literature and Arts"
+  ],
+  "domain": "Literature and Arts",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "literature-and-arts-world-literature",
+  "title": "World Literature",
+  "path": [
+   "Literature and Arts",
+   "World Literature"
+  ],
+  "domain": "Literature and Arts",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "literature-and-arts-poetry",
+  "title": "Poetry",
+  "path": [
+   "Literature and Arts",
+   "Poetry"
+  ],
+  "domain": "Literature and Arts",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "literature-and-arts-drama-and-theatre",
+  "title": "Drama and Theatre",
+  "path": [
+   "Literature and Arts",
+   "Drama and Theatre"
+  ],
+  "domain": "Literature and Arts",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "literature-and-arts-classical-painting",
+  "title": "Classical Painting",
+  "path": [
+   "Literature and Arts",
+   "Classical Painting"
+  ],
+  "domain": "Literature and Arts",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "literature-and-arts-sculpture",
+  "title": "Sculpture",
+  "path": [
+   "Literature and Arts",
+   "Sculpture"
+  ],
+  "domain": "Literature and Arts",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "literature-and-arts-architecture",
+  "title": "Architecture",
+  "path": [
+   "Literature and Arts",
+   "Architecture"
+  ],
+  "domain": "Literature and Arts",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "literature-and-arts-photography",
+  "title": "Photography",
+  "path": [
+   "Literature and Arts",
+   "Photography"
+  ],
+  "domain": "Literature and Arts",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "literature-and-arts-film-history",
+  "title": "Film History",
+  "path": [
+   "Literature and Arts",
+   "Film History"
+  ],
+  "domain": "Literature and Arts",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "literature-and-arts-design-and-typography",
+  "title": "Design and Typography",
+  "path": [
+   "Literature and Arts",
+   "Design and Typography"
+  ],
+  "domain": "Literature and Arts",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "literature-and-arts-mythic-and-epic-literature",
+  "title": "Mythic and Epic Literature",
+  "path": [
+   "Literature and Arts",
+   "Mythic and Epic Literature"
+  ],
+  "domain": "Literature and Arts",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "literature-and-arts-art-history-periods",
+  "title": "Art History Periods",
+  "path": [
+   "Literature and Arts",
+   "Art History Periods"
+  ],
+  "domain": "Literature and Arts",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "literature-and-arts-comics-and-graphic-novels",
+  "title": "Comics and Graphic Novels",
+  "path": [
+   "Literature and Arts",
+   "Comics and Graphic Novels"
+  ],
+  "domain": "Literature and Arts",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "music",
+  "title": "Music",
+  "path": [
+   "Music"
+  ],
+  "domain": "Music",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "music-music-theory",
+  "title": "Music Theory",
+  "path": [
+   "Music",
+   "Music Theory"
+  ],
+  "domain": "Music",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "music-history-of-music",
+  "title": "History of Music",
+  "path": [
+   "Music",
+   "History of Music"
+  ],
+  "domain": "Music",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "music-classical-composers",
+  "title": "Classical Composers",
+  "path": [
+   "Music",
+   "Classical Composers"
+  ],
+  "domain": "Music",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "music-instruments",
+  "title": "Instruments",
+  "path": [
+   "Music",
+   "Instruments"
+  ],
+  "domain": "Music",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "music-gregorian-chant",
+  "title": "Gregorian Chant",
+  "path": [
+   "Music",
+   "Gregorian Chant"
+  ],
+  "domain": "Music",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "music-jazz",
+  "title": "Jazz",
+  "path": [
+   "Music",
+   "Jazz"
+  ],
+  "domain": "Music",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "music-rock-and-pop",
+  "title": "Rock and Pop",
+  "path": [
+   "Music",
+   "Rock and Pop"
+  ],
+  "domain": "Music",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "music-electronic-music",
+  "title": "Electronic Music",
+  "path": [
+   "Music",
+   "Electronic Music"
+  ],
+  "domain": "Music",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "music-music-production",
+  "title": "Music Production",
+  "path": [
+   "Music",
+   "Music Production"
+  ],
+  "domain": "Music",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "music-opera",
+  "title": "Opera",
+  "path": [
+   "Music",
+   "Opera"
+  ],
+  "domain": "Music",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "food-farming-and-home",
+  "title": "Food, Farming and Home",
+  "path": [
+   "Food, Farming and Home"
+  ],
+  "domain": "Food, Farming and Home",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "food-farming-and-home-agriculture",
+  "title": "Agriculture",
+  "path": [
+   "Food, Farming and Home",
+   "Agriculture"
+  ],
+  "domain": "Food, Farming and Home",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "food-farming-and-home-animal-husbandry",
+  "title": "Animal Husbandry",
+  "path": [
+   "Food, Farming and Home",
+   "Animal Husbandry"
+  ],
+  "domain": "Food, Farming and Home",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "food-farming-and-home-soil-and-fertilizer",
+  "title": "Soil and Fertilizer",
+  "path": [
+   "Food, Farming and Home",
+   "Soil and Fertilizer"
+  ],
+  "domain": "Food, Farming and Home",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "food-farming-and-home-cooking-techniques",
+  "title": "Cooking Techniques",
+  "path": [
+   "Food, Farming and Home",
+   "Cooking Techniques"
+  ],
+  "domain": "Food, Farming and Home",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "food-farming-and-home-world-cuisines",
+  "title": "World Cuisines",
+  "path": [
+   "Food, Farming and Home",
+   "World Cuisines"
+  ],
+  "domain": "Food, Farming and Home",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "food-farming-and-home-fermentation",
+  "title": "Fermentation",
+  "path": [
+   "Food, Farming and Home",
+   "Fermentation"
+  ],
+  "domain": "Food, Farming and Home",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "food-farming-and-home-bread-cheese-and-wine",
+  "title": "Bread, Cheese and Wine",
+  "path": [
+   "Food, Farming and Home",
+   "Bread, Cheese and Wine"
+  ],
+  "domain": "Food, Farming and Home",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "food-farming-and-home-beekeeping",
+  "title": "Beekeeping",
+  "path": [
+   "Food, Farming and Home",
+   "Beekeeping"
+  ],
+  "domain": "Food, Farming and Home",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "food-farming-and-home-forestry",
+  "title": "Forestry",
+  "path": [
+   "Food, Farming and Home",
+   "Forestry"
+  ],
+  "domain": "Food, Farming and Home",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "food-farming-and-home-home-repair",
+  "title": "Home Repair",
+  "path": [
+   "Food, Farming and Home",
+   "Home Repair"
+  ],
+  "domain": "Food, Farming and Home",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "food-farming-and-home-sustainable-living",
+  "title": "Sustainable Living",
+  "path": [
+   "Food, Farming and Home",
+   "Sustainable Living"
+  ],
+  "domain": "Food, Farming and Home",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "food-farming-and-home-survival-skills",
+  "title": "Survival Skills",
+  "path": [
+   "Food, Farming and Home",
+   "Survival Skills"
+  ],
+  "domain": "Food, Farming and Home",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "geography-and-cultures",
+  "title": "Geography and Cultures",
+  "path": [
+   "Geography and Cultures"
+  ],
+  "domain": "Geography and Cultures",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "geography-and-cultures-continents-and-countries",
+  "title": "Continents and Countries",
+  "path": [
+   "Geography and Cultures",
+   "Continents and Countries"
+  ],
+  "domain": "Geography and Cultures",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "geography-and-cultures-cities-of-the-world",
+  "title": "Cities of the World",
+  "path": [
+   "Geography and Cultures",
+   "Cities of the World"
+  ],
+  "domain": "Geography and Cultures",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "geography-and-cultures-rivers-mountains-and-deserts",
+  "title": "Rivers, Mountains and Deserts",
+  "path": [
+   "Geography and Cultures",
+   "Rivers, Mountains and Deserts"
+  ],
+  "domain": "Geography and Cultures",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "geography-and-cultures-indigenous-cultures",
+  "title": "Indigenous Cultures",
+  "path": [
+   "Geography and Cultures",
+   "Indigenous Cultures"
+  ],
+  "domain": "Geography and Cultures",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "geography-and-cultures-cultural-festivals",
+  "title": "Cultural Festivals",
+  "path": [
+   "Geography and Cultures",
+   "Cultural Festivals"
+  ],
+  "domain": "Geography and Cultures",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "geography-and-cultures-migration",
+  "title": "Migration",
+  "path": [
+   "Geography and Cultures",
+   "Migration"
+  ],
+  "domain": "Geography and Cultures",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "geography-and-cultures-languages-of-the-world",
+  "title": "Languages of the World",
+  "path": [
+   "Geography and Cultures",
+   "Languages of the World"
+  ],
+  "domain": "Geography and Cultures",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "geography-and-cultures-travel-and-exploration",
+  "title": "Travel and Exploration",
+  "path": [
+   "Geography and Cultures",
+   "Travel and Exploration"
+  ],
+  "domain": "Geography and Cultures",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "geography-and-cultures-maps-and-navigation",
+  "title": "Maps and Navigation",
+  "path": [
+   "Geography and Cultures",
+   "Maps and Navigation"
+  ],
+  "domain": "Geography and Cultures",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "geography-and-cultures-demography",
+  "title": "Demography",
+  "path": [
+   "Geography and Cultures",
+   "Demography"
+  ],
+  "domain": "Geography and Cultures",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "modern-history",
+  "title": "Modern History",
+  "path": [
+   "Modern History"
+  ],
+  "domain": "Modern History",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "modern-history-renaissance",
+  "title": "Renaissance",
+  "path": [
+   "Modern History",
+   "Renaissance"
+  ],
+  "domain": "Modern History",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "modern-history-reformation",
+  "title": "Reformation",
+  "path": [
+   "Modern History",
+   "Reformation"
+  ],
+  "domain": "Modern History",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "modern-history-age-of-discovery",
+  "title": "Age of Discovery",
+  "path": [
+   "Modern History",
+   "Age of Discovery"
+  ],
+  "domain": "Modern History",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "modern-history-scientific-revolution",
+  "title": "Scientific Revolution",
+  "path": [
+   "Modern History",
+   "Scientific Revolution"
+  ],
+  "domain": "Modern History",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "modern-history-enlightenment",
+  "title": "Enlightenment",
+  "path": [
+   "Modern History",
+   "Enlightenment"
+  ],
+  "domain": "Modern History",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "modern-history-industrial-revolution",
+  "title": "Industrial Revolution",
+  "path": [
+   "Modern History",
+   "Industrial Revolution"
+  ],
+  "domain": "Modern History",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "modern-history-french-revolution",
+  "title": "French Revolution",
+  "path": [
+   "Modern History",
+   "French Revolution"
+  ],
+  "domain": "Modern History",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "modern-history-world-war-i",
+  "title": "World War I",
+  "path": [
+   "Modern History",
+   "World War I"
+  ],
+  "domain": "Modern History",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "modern-history-world-war-ii",
+  "title": "World War II",
+  "path": [
+   "Modern History",
+   "World War II"
+  ],
+  "domain": "Modern History",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "modern-history-cold-war",
+  "title": "Cold War",
+  "path": [
+   "Modern History",
+   "Cold War"
+  ],
+  "domain": "Modern History",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "modern-history-decolonization",
+  "title": "Decolonization",
+  "path": [
+   "Modern History",
+   "Decolonization"
+  ],
+  "domain": "Modern History",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "modern-history-the-digital-revolution",
+  "title": "The Digital Revolution",
+  "path": [
+   "Modern History",
+   "The Digital Revolution"
+  ],
+  "domain": "Modern History",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "psychology-society-education",
+  "title": "Psychology, Society, Education",
+  "path": [
+   "Psychology, Society, Education"
+  ],
+  "domain": "Psychology, Society, Education",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "psychology-society-education-cognitive-psychology",
+  "title": "Cognitive Psychology",
+  "path": [
+   "Psychology, Society, Education",
+   "Cognitive Psychology"
+  ],
+  "domain": "Psychology, Society, Education",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "psychology-society-education-developmental-psychology",
+  "title": "Developmental Psychology",
+  "path": [
+   "Psychology, Society, Education",
+   "Developmental Psychology"
+  ],
+  "domain": "Psychology, Society, Education",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "psychology-society-education-social-psychology",
+  "title": "Social Psychology",
+  "path": [
+   "Psychology, Society, Education",
+   "Social Psychology"
+  ],
+  "domain": "Psychology, Society, Education",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "psychology-society-education-learning-and-memory",
+  "title": "Learning and Memory",
+  "path": [
+   "Psychology, Society, Education",
+   "Learning and Memory"
+  ],
+  "domain": "Psychology, Society, Education",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "psychology-society-education-motivation",
+  "title": "Motivation",
+  "path": [
+   "Psychology, Society, Education",
+   "Motivation"
+  ],
+  "domain": "Psychology, Society, Education",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "psychology-society-education-sociology",
+  "title": "Sociology",
+  "path": [
+   "Psychology, Society, Education",
+   "Sociology"
+  ],
+  "domain": "Psychology, Society, Education",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "psychology-society-education-anthropology",
+  "title": "Anthropology",
+  "path": [
+   "Psychology, Society, Education",
+   "Anthropology"
+  ],
+  "domain": "Psychology, Society, Education",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "psychology-society-education-pedagogy",
+  "title": "Pedagogy",
+  "path": [
+   "Psychology, Society, Education",
+   "Pedagogy"
+  ],
+  "domain": "Psychology, Society, Education",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "psychology-society-education-study-techniques",
+  "title": "Study Techniques",
+  "path": [
+   "Psychology, Society, Education",
+   "Study Techniques"
+  ],
+  "domain": "Psychology, Society, Education",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "psychology-society-education-communication-skills",
+  "title": "Communication Skills",
+  "path": [
+   "Psychology, Society, Education",
+   "Communication Skills"
+  ],
+  "domain": "Psychology, Society, Education",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "psychology-society-education-leadership",
+  "title": "Leadership",
+  "path": [
+   "Psychology, Society, Education",
+   "Leadership"
+  ],
+  "domain": "Psychology, Society, Education",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "psychology-society-education-decision-making",
+  "title": "Decision Making",
+  "path": [
+   "Psychology, Society, Education",
+   "Decision Making"
+  ],
+  "domain": "Psychology, Society, Education",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "sports-and-games",
+  "title": "Sports and Games",
+  "path": [
+   "Sports and Games"
+  ],
+  "domain": "Sports and Games",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "sports-and-games-football-soccer",
+  "title": "Football (Soccer)",
+  "path": [
+   "Sports and Games",
+   "Football (Soccer)"
+  ],
+  "domain": "Sports and Games",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "sports-and-games-athletics",
+  "title": "Athletics",
+  "path": [
+   "Sports and Games",
+   "Athletics"
+  ],
+  "domain": "Sports and Games",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "sports-and-games-swimming",
+  "title": "Swimming",
+  "path": [
+   "Sports and Games",
+   "Swimming"
+  ],
+  "domain": "Sports and Games",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "sports-and-games-martial-arts",
+  "title": "Martial Arts",
+  "path": [
+   "Sports and Games",
+   "Martial Arts"
+  ],
+  "domain": "Sports and Games",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "sports-and-games-chess",
+  "title": "Chess",
+  "path": [
+   "Sports and Games",
+   "Chess"
+  ],
+  "domain": "Sports and Games",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "sports-and-games-board-games",
+  "title": "Board Games",
+  "path": [
+   "Sports and Games",
+   "Board Games"
+  ],
+  "domain": "Sports and Games",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "sports-and-games-video-games",
+  "title": "Video Games",
+  "path": [
+   "Sports and Games",
+   "Video Games"
+  ],
+  "domain": "Sports and Games",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "sports-and-games-olympic-games",
+  "title": "Olympic Games",
+  "path": [
+   "Sports and Games",
+   "Olympic Games"
+  ],
+  "domain": "Sports and Games",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "sports-and-games-fitness-and-training",
+  "title": "Fitness and Training",
+  "path": [
+   "Sports and Games",
+   "Fitness and Training"
+  ],
+  "domain": "Sports and Games",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "sports-and-games-mountaineering",
+  "title": "Mountaineering",
+  "path": [
+   "Sports and Games",
+   "Mountaineering"
+  ],
+  "domain": "Sports and Games",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "curiosities-and-legends",
+  "title": "Curiosities and Legends",
+  "path": [
+   "Curiosities and Legends"
+  ],
+  "domain": "Curiosities and Legends",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "curiosities-and-legends-titanic-disaster",
+  "title": "Titanic Disaster",
+  "path": [
+   "Curiosities and Legends",
+   "Titanic Disaster"
+  ],
+  "domain": "Curiosities and Legends",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "curiosities-and-legends-jack-the-ripper-case",
+  "title": "Jack the Ripper Case",
+  "path": [
+   "Curiosities and Legends",
+   "Jack the Ripper Case"
+  ],
+  "domain": "Curiosities and Legends",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "curiosities-and-legends-bermuda-triangle-legend",
+  "title": "Bermuda Triangle Legend",
+  "path": [
+   "Curiosities and Legends",
+   "Bermuda Triangle Legend"
+  ],
+  "domain": "Curiosities and Legends",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "curiosities-and-legends-famous-unsolved-mysteries",
+  "title": "Famous Unsolved Mysteries",
+  "path": [
+   "Curiosities and Legends",
+   "Famous Unsolved Mysteries"
+  ],
+  "domain": "Curiosities and Legends",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "curiosities-and-legends-urban-legends",
+  "title": "Urban Legends",
+  "path": [
+   "Curiosities and Legends",
+   "Urban Legends"
+  ],
+  "domain": "Curiosities and Legends",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "curiosities-and-legends-lost-civilizations",
+  "title": "Lost Civilizations",
+  "path": [
+   "Curiosities and Legends",
+   "Lost Civilizations"
+  ],
+  "domain": "Curiosities and Legends",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "curiosities-and-legends-great-inventors",
+  "title": "Great Inventors",
+  "path": [
+   "Curiosities and Legends",
+   "Great Inventors"
+  ],
+  "domain": "Curiosities and Legends",
+  "status": "planned",
+  "tier": "normal"
+ },
+ {
+  "id": "curiosities-and-legends-famous-hoaxes",
+  "title": "Famous Hoaxes",
+  "path": [
+   "Curiosities and Legends",
+   "Famous Hoaxes"
+  ],
+  "domain": "Curiosities and Legends",
+  "status": "planned",
+  "tier": "normal"
+ }
+]
