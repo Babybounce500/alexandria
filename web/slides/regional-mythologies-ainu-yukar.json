@@ -1,0 +1,140 @@
+{
+ "v": 1,
+ "id": "regional-mythologies-ainu-yukar",
+ "title": "Ainu Yukar",
+ "hook": "Ainu epic songs were carried by memory for generations, and a young woman's 1923 book of thirteen god-songs became the first of its kind written by an Ainu.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1903",
+     "label": "birth year of Chiri Yukie"
+    },
+    {
+     "value": "1923",
+     "label": "year Ainu Shin'yōshū was published"
+    },
+    {
+     "value": "thirteen",
+     "label": "kamuy yukar in her book"
+    },
+    {
+     "value": "1998",
+     "label": "year Kayano Shigeru's ten-volume collection appeared"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Two kinds of song",
+   "columns": [
+    {
+     "head": "Yukar",
+     "points": [
+      "Long epics about human heroes.",
+      "Traditionally sung by men, then by women by the mid-twentieth century."
+     ]
+    },
+    {
+     "head": "Kamuy yukar",
+     "points": [
+      "A nature god speaks in the first person.",
+      "Customarily sung by women.",
+      "Each has its own sakehe refrain."
+     ]
+    }
+   ],
+   "src": "Two kinds of song"
+  },
+  {
+   "type": "bullets",
+   "title": "Performing an epic",
+   "bullets": [
+    {
+     "term": "memory",
+     "text": "Singers deliver long monologues from memory, often beside the hearth."
+    },
+    {
+     "term": "repni",
+     "text": "Singers and listeners may tap simple wooden blocks called repni to keep time."
+    },
+    {
+     "term": "unaccompanied",
+     "text": "The epic is normally unaccompanied."
+    }
+   ],
+   "src": "How a performance works"
+  },
+  {
+   "type": "timeline",
+   "title": "From voice to page",
+   "events": [
+    {
+     "when": "1918",
+     "what": "Kindaichi Kyōsuke visits and encourages Chiri Yukie to write the songs down."
+    },
+    {
+     "when": "1921",
+     "what": "She sends him her manuscript."
+    },
+    {
+     "when": "1922",
+     "what": "She travels to Tokyo and dies at nineteen."
+    },
+    {
+     "when": "1923",
+     "what": "Ainu Shin'yōshū appears with thirteen kamuy yukar."
+    }
+   ],
+   "src": "Writing the songs down"
+  },
+  {
+   "type": "bullets",
+   "title": "Later preservation",
+   "bullets": [
+    {
+     "term": "Kayano Shigeru",
+     "text": "Kayano Shigeru recorded elderly bards reciting."
+    },
+    {
+     "term": "1998",
+     "text": "His ten-volume Collection of Ainu Mythology was published in 1998."
+    },
+    {
+     "term": "assimilation",
+     "text": "Meiji assimilation policies after 1869 weakened the settings in which epics were told."
+    }
+   ],
+   "src": "Later preservation"
+  },
+  {
+   "type": "quiz",
+   "question": "What is a kamuy yukar?",
+   "choices": [
+    "A song in which a nature god speaks in the first person",
+    "A prose folk tale",
+    "A long epic only about human heroes",
+    "A wooden block used to keep time"
+   ],
+   "answer": "A kamuy yukar is a song of the gods in which, in principle, a nature god speaks in the first person."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Yukar are Ainu oral epics, sung from memory in patterned Ainu.",
+    "Kamuy yukar are god-voiced songs with a sakehe refrain.",
+    "Chiri Yukie's 1923 book and Kayano Shigeru's recordings helped preserve them."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

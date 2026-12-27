@@ -1,0 +1,23 @@
+{
+ "id": "seafaring-and-navigation-thames-sailing-barge",
+ "title": "Thames Sailing Barge",
+ "path": [
+  "Seafaring and Navigation",
+  "Ships and Boats",
+  "Thames Sailing Barge"
+ ],
+ "tier": "normal",
+ "markdown": "The Thames sailing barge is a flat-bottomed wooden cargo vessel of the Thames estuary and the nearby coasts of Essex, Kent and Suffolk. It carries a spritsail rig on two masts, with sails stretched by a long diagonal spar called a sprit, and it needs only a small crew. Its shallow draught let it reach creeks, mudflats and small quays that larger ships could not enter, which made it a main carrier of bulk goods around London from the nineteenth century to the mid-twentieth century.\n\n## Hull, leeboards and rig\n\nThe hull is wide and flat, so the barge can sit on the mud as the tide falls and float off again on the next one. Because a flat bottom has no keel to resist sideways drift, the barge carries two large leeboards, pivoting boards hung from each side. The crew lowers the board on the downwind side when sailing and raises both in shallow water. With the leeboards up and no ballast, a barge draws only about three feet.\n\nBoth the spritsail and the leeboards are of Dutch origin, and similar boats can be seen on the London river by about 1600. The spritsail rig is handled with ropes from the deck, so a few people can work a large barge. The mainmast is made so that it can be lowered, which allows the barge to pass under bridges on the way upriver.\n\n## Carrying goods around the estuary\n\nBarges carried bulk cargoes such as grain, bricks, cement and hay between London and the ports and creeks of the estuary. Accounts of loads vary, but a figure of about 150 tons of loose cargo is quoted for the larger barges. Some barges took London refuse back out to the estuary on the return trip.\n\nThe crew was small. Sources give two men, or a skipper and a mate, and some mention a dog. Larger barges might add a boy, or the skipper's wife. This small crew was one reason sailing barges stayed competitive: they needed no coal and no engine room, and a barge could earn money on trips that would have been uneconomic for a steamer.\n\n## Decline and the last sailing trade\n\nBy the start of the Second World War, about 600 sailing barges were still trading, a large fleet but already shrinking. After the war, motor lorries and diesel coasters took over most of the freight, and the commercial sailing trade ended step by step. The barge Cambria is usually named as the last to carry cargo under sail, in about 1970 or 1971, depending on the source. Many barges were then converted to houseboats or left to rot on the mud, and a smaller number were saved.\n\n## Racing and preservation\n\nBarge matches, in which owners raced their working craft against one another, became a regular feature of life on the Thames and the Medway. Today these races are a main reason that so many barges still sail. Preserved vessels are used for races, charters and sail training. Cambria is now a sail-training vessel, and she won the coasting class at the 2011 match.\n\nThe barge Pudge was built in 1922 by the London and Rochester Trading Company and was bought out of trade in 1968 by the Thames Barge Sailing Club for 750 pounds. It is now looked after by the Thames Sailing Barge Trust. As of the early 2020s, a few dozen barges are still active, kept afloat by trusts, owners and volunteers.",
+ "related": [
+  "Clipper Ship",
+  "Paddle Steamer",
+  "Lightship"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 16:09:39",
+ "gate_problems": [],
+ "reviewed_by_claude": "2026-12-27"
+}

@@ -1,0 +1,57 @@
+{
+ "id": "artificial-intelligence-people-and-milestones-alan-turing",
+ "title": "Alan Turing",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T14:16:29Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Alan_Turing",
+ "wikipediaTitle": "Alan Turing",
+ "file": "File:Alan turing header.jpg",
+ "w": 960,
+ "h": 1279,
+ "license": "Public domain",
+ "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Alan_turing_header.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Alan_turing_header.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "",
+ "usageTerms": "Public domain",
+ "author": "Elliott & Fry",
+ "credit": "",
+ "description": "Photograph portrait of Alan Turing, taken on 29 March 1951.",
+ "date": "1951-03-29",
+ "attributionRequired": "false",
+ "attributionText": "Foto/Bild: Elliott & Fry, Public domain, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Alan_turing_header.jpg",
+ "origW": 752,
+ "origH": 1002,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:20130808 Kings College Front Court Fountain Crop 03.jpg",
+   "w": 960,
+   "h": 640,
+   "license": "CC BY-SA 3.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/20130808_Kings_College_Front_Court_Fountain_Crop_03.jpg/960px-20130808_Kings_College_Front_Court_Fountain_Crop_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/4/46/20130808_Kings_College_Front_Court_Fountain_Crop_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "usageTerms": "Creative Commons Attribution-Share Alike 3.0",
+   "author": "Dmitry Tonkonog",
+   "credit": "Own work",
+   "description": "Statue to King Henry VI on the fountain of the Front Court of King's College, Cambridge. Background: King'College Chapel and Great St Mary's Church.",
+   "date": "2013-08-10 03:07:56",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: Dmitry Tonkonog, CC BY-SA 3.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:20130808_Kings_College_Front_Court_Fountain_Crop_03.jpg",
+   "origW": 5023,
+   "origH": 3349,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Alan Turing's House from 1950 to 1954.jpg",
+   "reason": "keine Namensnennung moeglich (Urheber fehlt)",
+   "license": "CC BY 4.0"
+  }
+ ]
+}

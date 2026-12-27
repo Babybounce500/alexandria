@@ -1,0 +1,57 @@
+{
+ "id": "seafaring-and-navigation-lighthouse",
+ "title": "Lighthouse",
+ "domain": "Seafaring and Navigation",
+ "checkedAt": "2026-12-27T15:49:23Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Lighthouse",
+ "wikipediaTitle": "Lighthouse",
+ "file": "File:Aerial photograph 60D 2012 05 13 8760 DxO retusche.jpg",
+ "w": 960,
+ "h": 1415,
+ "license": "CC BY-SA 3.0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Aerial_photograph_60D_2012_05_13_8760_DxO_retusche.jpg/960px-Aerial_photograph_60D_2012_05_13_8760_DxO_retusche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Aerial_photograph_60D_2012_05_13_8760_DxO_retusche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+ "usageTerms": "Creative Commons Attribution-Share Alike 3.0",
+ "author": "Walter Rademacher, derivative work Lämpel",
+ "credit": "Own work",
+ "description": "A aerial photograph of the Roter Sand lighthouse.",
+ "date": "2012-05-13",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: Walter Rademacher, derivative work Lämpel, CC BY-SA 3.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_60D_2012_05_13_8760_DxO_retusche.jpg",
+ "origW": 1376,
+ "origH": 2028,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Btv1b10572088s phare de Cordouan retouche.jpg",
+   "w": 960,
+   "h": 1283,
+   "license": "Public domain",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Btv1b10572088s_phare_de_Cordouan_retouche.jpg/960px-Btv1b10572088s_phare_de_Cordouan_retouche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/7/79/Btv1b10572088s_phare_de_Cordouan_retouche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "",
+   "usageTerms": "Public domain",
+   "author": "Charles Mercereau",
+   "credit": "This file comes from Gallica Digital Library and is available under the digital ID btv1b10572088s",
+   "description": "Le Phare de Cordouan à l'embouchure de la Gironde.",
+   "date": "between 1853 and 1876date QS:P571,+1850-00-00T00:00:00Z/7,P1319,+1853-00-00T00:00:00Z/9,P1326,+1876-00-00T00:00:00Z/9",
+   "attributionRequired": "false",
+   "attributionText": "Foto/Bild: Charles Mercereau, Public domain, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Btv1b10572088s_phare_de_Cordouan_retouche.jpg",
+   "origW": 2344,
+   "origH": 3132,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Brier Island Lighthouse (3) - cropped.jpg",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY 2.0"
+  }
+ ]
+}

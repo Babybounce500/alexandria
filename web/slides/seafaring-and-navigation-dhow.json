@@ -1,0 +1,168 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-dhow",
+ "title": "Dhow",
+ "hook": "Sewn with coconut rope and driven by the monsoon, the dhow linked Arabia, India and East Africa for centuries.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "Sur",
+     "label": "Omani port still building wooden dhows"
+    },
+    {
+     "value": "Beypore",
+     "label": "Malabar yard with deep water and nearby teak"
+    },
+    {
+     "value": "uru",
+     "label": "Malayalam name for Beypore dhows"
+    },
+    {
+     "value": "baghlah",
+     "label": "traditional deep-sea dhow, no longer built"
+    },
+    {
+     "value": "Bandar Abbas",
+     "label": "Iranian port served by dhows from Dubai"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "From plank to sail",
+   "steps": [
+    {
+     "head": "Sewn planks",
+     "text": "Planks were joined with coir rope through drilled holes."
+    },
+    {
+     "head": "Sealing",
+     "text": "Seams were sealed with fibre and oil or fat."
+    },
+    {
+     "head": "Lighter hull",
+     "text": "A light, flexible hull suited the shallow, sandy Gulf."
+    },
+    {
+     "head": "Lateen sail",
+     "text": "A long yard slung from a short mast swings across when the ship changes tack."
+    }
+   ],
+   "src": "Hull and sail"
+  },
+  {
+   "type": "compare",
+   "title": "Two monsoons, one round trip",
+   "columns": [
+    {
+     "head": "Northeast monsoon",
+     "points": [
+      "Northern winter",
+      "Carried ships from Arabia and India toward East Africa"
+     ]
+    },
+    {
+     "head": "Southwest monsoon",
+     "points": [
+      "Summer",
+      "Brought ships home",
+      "Cargoes included mangrove poles and ivory"
+     ]
+    }
+   ],
+   "src": "Routes and cargo"
+  },
+  {
+   "type": "bullets",
+   "title": "Where dhows were built",
+   "bullets": [
+    {
+     "term": "Sur",
+     "text": "Sur in Oman still builds wooden dhows and trains younger builders."
+    },
+    {
+     "term": "Beypore",
+     "text": "Beypore combined deep water, a port and good teak from nearby forests."
+    },
+    {
+     "term": "apprentice",
+     "text": "The craft passed from master to apprentice, without written plans."
+    }
+   ],
+   "src": "Building yards"
+  },
+  {
+   "type": "list",
+   "title": "Four dhow families",
+   "items": [
+    {
+     "label": "Baghlah",
+     "text": "Deep-sea ship with a squared, windowed stern; no longer built."
+    },
+    {
+     "label": "Boom",
+     "text": "Large, symmetrical hull with a tapering stern."
+    },
+    {
+     "label": "Sambuk",
+     "text": "Tapered bow and high squared stern, used for fishing and cargo."
+    },
+    {
+     "label": "Jalibut",
+     "text": "Broad-hulled all-purpose coastal boat."
+    }
+   ],
+   "src": "Kinds of dhow"
+  },
+  {
+   "type": "bullets",
+   "title": "Engines and survival",
+   "bullets": [
+    {
+     "term": "Diesel",
+     "text": "Diesel engines freed ships from the seasonal monsoon winds."
+    },
+    {
+     "term": "Dubai",
+     "text": "Wooden dhows still shuttle between Dubai and Iranian ports."
+    },
+    {
+     "term": "Zanzibar",
+     "text": "Dhows also ferry passengers and tourists around Zanzibar and the Gulf."
+    }
+   ],
+   "src": "Engine and decline"
+  },
+  {
+   "type": "quiz",
+   "question": "Why did diesel engines change dhow trade?",
+   "choices": [
+    "They made ships less reliant on the monsoon winds",
+    "They replaced teak with iron",
+    "They ended trade with India",
+    "They made the lateen sail larger"
+   ],
+   "answer": "Engines let ships sail in any season, so they depended less on the monsoon winds.",
+   "src": "Engine and decline"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Dhows is a family of sewn-plank sailing ships worked by the monsoon winds.",
+    "Yards such as Sur and Beypore built them from teak and mangrove with inherited skill.",
+    "Engines changed the trade, yet wooden dhows still sail from Dubai and Sur."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

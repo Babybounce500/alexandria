@@ -1,0 +1,57 @@
+{
+ "id": "seafaring-and-navigation-dhow",
+ "title": "Dhow",
+ "domain": "Seafaring and Navigation",
+ "checkedAt": "2026-12-27T15:35:05Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Dhow",
+ "wikipediaTitle": "Dhow",
+ "file": "File:Another Dhow.JPG",
+ "w": 960,
+ "h": 537,
+ "license": "CC BY-SA 3.0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Another_Dhow.JPG/960px-Another_Dhow.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Another_Dhow.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+ "usageTerms": "Creative Commons Attribution-Share Alike 3.0",
+ "author": "SajjadF",
+ "credit": "Own work",
+ "description": "Dhow seen in the Indian Ocean",
+ "date": "2009-06-15 01:22:30",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: SajjadF, CC BY-SA 3.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Another_Dhow.JPG",
+ "origW": 3017,
+ "origH": 1689,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Ayajh6.jpg",
+   "w": 960,
+   "h": 720,
+   "license": "CC BY 2.5",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ayajh6.jpg/960px-Ayajh6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/8/84/Ayajh6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "usageTerms": "Creative Commons Attribution 2.5",
+   "author": "9591353082 at English Wikipedia",
+   "credit": "I am the author.",
+   "description": "Sur, Oman",
+   "date": "17 November 2006 (original upload date)",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: 9591353082 at English Wikipedia, CC BY 2.5, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Ayajh6.jpg",
+   "origW": 2816,
+   "origH": 2112,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Dhow znz.jpg",
+   "reason": "Lizenz nicht in Whitelist",
+   "license": "GFDL 1.2"
+  }
+ ]
+}

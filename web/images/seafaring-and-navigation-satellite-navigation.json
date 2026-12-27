@@ -1,0 +1,57 @@
+{
+ "id": "seafaring-and-navigation-satellite-navigation",
+ "title": "Satellite Navigation",
+ "domain": "Seafaring and Navigation",
+ "checkedAt": "2026-12-27T15:51:49Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Satellite_navigation",
+ "wikipediaTitle": "Satellite navigation",
+ "file": "File:GPS Block IIIA.jpg",
+ "w": 960,
+ "h": 960,
+ "license": "Public domain",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/GPS_Block_IIIA.jpg/960px-GPS_Block_IIIA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/4/49/GPS_Block_IIIA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "",
+ "usageTerms": "Public domain",
+ "author": "U.S. Air Force",
+ "credit": "",
+ "description": "Artist's impression of a GPS Block IIIA satellite in orbit",
+ "date": "2010-08-25",
+ "attributionRequired": "false",
+ "attributionText": "Foto/Bild: U.S. Air Force, Public domain, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:GPS_Block_IIIA.jpg",
+ "origW": 3150,
+ "origH": 3150,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Launched GNSS 2014.jpg",
+   "w": 960,
+   "h": 567,
+   "license": "CC BY-SA 3.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Launched_GNSS_2014.jpg/960px-Launched_GNSS_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Launched_GNSS_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "usageTerms": "Creative Commons Attribution-Share Alike 3.0",
+   "author": "Kontrollstellekundl",
+   "credit": "This file was derived from: Launched GNSS 2012.jpg: , original uploader=Satnav, original upload date=2012-12-22",
+   "description": "launched GNSS satellites until 2014",
+   "date": "2015-09-19",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: Kontrollstellekundl, CC BY-SA 3.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Launched_GNSS_2014.jpg",
+   "origW": 986,
+   "origH": 582,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:GPSTest screenshot (2025).webp",
+   "reason": "Lizenz nicht in Whitelist",
+   "license": "Apache License 2.0"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "seafaring-and-navigation-paddle-steamer",
+ "title": "Paddle Steamer",
+ "path": [
+  "Seafaring and Navigation",
+  "Ships and Boats",
+  "Paddle Steamer"
+ ],
+ "tier": "normal",
+ "markdown": "A paddle steamer is a ship driven by one or two large paddle wheels turned by a steam engine. Paddle steamers were the first successful steam vessels, working on rivers and coasts from the early nineteenth century, and for a few decades they also crossed oceans. A paddle wheel pushes water backward as it turns, so the ship moves forward without needing wind or oars.\n\n## The wheel and the engine\n\nA paddle wheel is a broad wheel with flat blades, or floats, fixed around its rim. As the wheel turns, each blade dips into the water, pushes against it and lifts out again. A steam engine turns the wheel through a crank. Boilers heat water into steam, which expands in a cylinder and pushes a piston back and forth. Early marine engines used low-pressure steam and needed large boilers and plenty of fuel, usually wood or coal. Later high-pressure engines were smaller and more powerful, but their boilers could burst if the pressure was not controlled.\n\n## Early trials and ocean crossings\n\nSeveral inventors built working steamboats before the first lasting services began. William Symington's Charlotte Dundas, tried on the Forth and Clyde Canal in the early 1800s, is usually called the first practical steamboat; in trials she towed two heavy barges along the canal, and Robert Fulton was among those who watched. Fulton's own North River Steamboat, later known as Clermont, carried passengers between New York City and Albany from 1807. In Scotland, Henry Bell's Comet, launched in 1812, began a passenger service on the Clyde.\n\nOcean crossings came later. The American ship Savannah crossed the Atlantic in 1819 using steam and sail, and engines were used for only part of the voyage. In 1838 the Sirius reached New York from Britain largely under steam, with the Great Western, which had been built for the route, arriving the next day. These voyages showed that scheduled steam service across the Atlantic was possible.\n\n## River life and coastal trade\n\nPaddle steamers were especially useful on rivers. On the Mississippi and its tributaries, they carried cotton, passengers and mail from the 1810s onward, and their shallow draft let them work far inland. Boats with high-pressure engines could make headway against the current, which flatboats and keelboats could do only slowly. Fixed schedules turned river landings into regular stops. On coasts and short sea routes in Britain and the United States, paddle steamers carried goods and passengers without waiting for a fair wind.\n\n## Side wheels and stern wheels\n\nSide-wheel steamers carry a wheel on each side of the hull. A pilot can turn the ship sharply by driving one wheel faster than the other, or even running them in opposite directions, which helps in busy harbours and on winding rivers. Stern-wheel steamers have a single wheel at the rear, protected from banks and debris, and they became common on shallow western rivers in North America. Iron hulls gradually replaced wooden ones through the nineteenth century, allowing larger vessels.\n\n## The screw propeller takes over\n\nThe screw propeller sits under the stern and pushes water straight back. It is protected from waves and works better in heavy seas, where a paddle wheel can lift partly out of the water and lose grip. SS Archimedes, completed in 1839, was the first steamship successfully driven by a screw, and her trials helped convince the British Admiralty. In a widely cited trial in 1845, the screw-driven HMS Rattler out-pulled the paddle ship HMS Alecto in a tug-of-war. By the middle of the nineteenth century, navies and ocean liners were choosing screw propulsion, because the engine and propeller sat below the waterline and out of reach of enemy fire.\n\nPaddle steamers continued on rivers, lakes and short ferry routes well into the twentieth century, where their shallow draft and easy handling remained useful. A few survive today as preserved vessels and tourist boats.",
+ "related": [
+  "Sea Shanty",
+  "Umiak",
+  "Junk (Ship)",
+  "Coracle",
+  "Hovercraft",
+  "Catamaran",
+  "Galleon",
+  "Carrack",
+  "Trireme",
+  "Steam Turbine",
+  "Clipper Ship",
+  "Icebreaker",
+  "Felucca",
+  "Lightship"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 16:14:34",
+ "gate_problems": [],
+ "reviewed_by_claude": "2026-12-27"
+}

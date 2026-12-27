@@ -1,0 +1,57 @@
+{
+ "id": "seafaring-and-navigation-caravel",
+ "title": "Caravel",
+ "domain": "Seafaring and Navigation",
+ "checkedAt": "2026-12-27T15:36:11Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Caravel",
+ "wikipediaTitle": "Caravel",
+ "file": "File:LaPinta.jpg",
+ "w": 960,
+ "h": 1056,
+ "license": "CC BY-SA 2.5",
+ "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/64/LaPinta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/6/64/LaPinta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+ "usageTerms": "Creative Commons Attribution-Share Alike 2.5",
+ "author": "Miguel Ángel \"fotógrafo\"",
+ "credit": "Own work",
+ "description": "Reproducción de la Carabela \"La Pinta\" en el Muelle de las Carabelas del Paraje de La Rábida, en Palos de la Frontera.",
+ "date": "2007-05-20",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: Miguel Ángel \"fotógrafo\", CC BY-SA 2.5, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:LaPinta.jpg",
+ "origW": 480,
+ "origH": 528,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Boa Esperança Caravel - Lagos, Portugal.jpg",
+   "w": 960,
+   "h": 704,
+   "license": "CC BY-SA 3.0",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Boa_Esperan%C3%A7a_Caravel_-_Lagos%2C_Portugal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Boa_Esperan%C3%A7a_Caravel_-_Lagos%2C_Portugal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "usageTerms": "Creative Commons Attribution-Share Alike 3.0",
+   "author": "Lacobrigo",
+   "credit": "Own work",
+   "description": "Boa Esperança Caravel",
+   "date": "",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: Lacobrigo, CC BY-SA 3.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Boa_Esperan%C3%A7a_Caravel_-_Lagos,_Portugal.jpg",
+   "origW": 863,
+   "origH": 633,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Caravela Latina - Museu Arte Antiga.jpg",
+   "reason": "unter 400 px Breite",
+   "license": "Public domain"
+  }
+ ]
+}

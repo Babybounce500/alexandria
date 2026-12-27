@@ -1,0 +1,57 @@
+{
+ "id": "chess-culture-lewis-chessmen",
+ "title": "Lewis Chessmen",
+ "domain": "Chess Culture",
+ "checkedAt": "2026-12-27T16:01:09Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Lewis_chessmen",
+ "wikipediaTitle": "Lewis chessmen",
+ "file": "File:NMSLewisChessmen28.jpg",
+ "w": 960,
+ "h": 1026,
+ "license": "CC BY-SA 4.0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/NMSLewisChessmen28.jpg/960px-NMSLewisChessmen28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NMSLewisChessmen28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+ "usageTerms": "Creative Commons Attribution-Share Alike 4.0",
+ "author": "National Museums Scotland",
+ "credit": "National Museums Scotland",
+ "description": "This file was uploaded as part of a partnership between Wikimedia UK and the National Museum of Scotland. This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing. .mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--",
+ "date": "",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: National Museums Scotland, CC BY-SA 4.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:NMSLewisChessmen28.jpg",
+ "origW": 1872,
+ "origH": 2000,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:British Museum (81) - geograph.org.uk - 7415620.jpg",
+   "w": 960,
+   "h": 640,
+   "license": "CC BY-SA 2.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/British_Museum_%2881%29_-_geograph.org.uk_-_7415620.jpg/960px-British_Museum_%2881%29_-_geograph.org.uk_-_7415620.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/8/80/British_Museum_%2881%29_-_geograph.org.uk_-_7415620.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "usageTerms": "Creative Commons Attribution-Share Alike 2.0",
+   "author": "Michael Dibb",
+   "credit": "Geograph Britain and Ireland",
+   "description": "British Museum",
+   "date": "2023-02-05",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: Michael Dibb, CC BY-SA 2.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:British_Museum_(81)_-_geograph.org.uk_-_7415620.jpg",
+   "origW": 3891,
+   "origH": 2594,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Chess01.jpg",
+   "reason": "keine Namensnennung moeglich (Urheber fehlt)",
+   "license": "CC BY-SA 2.0 de"
+  }
+ ]
+}

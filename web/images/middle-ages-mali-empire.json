@@ -1,0 +1,57 @@
+{
+ "id": "middle-ages-mali-empire",
+ "title": "Mali Empire",
+ "domain": "Middle Ages",
+ "checkedAt": "2026-12-27T14:16:29Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Mali_Empire",
+ "wikipediaTitle": "Mali Empire",
+ "file": "File:Map of the Mali Empire.png",
+ "w": 960,
+ "h": 677,
+ "license": "CC BY 4.0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Map_of_the_Mali_Empire.png/960px-Map_of_the_Mali_Empire.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/4/47/Map_of_the_Mali_Empire.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+ "usageTerms": "Creative Commons Attribution 4.0",
+ "author": "HetmanTheResearcher",
+ "credit": "Own work",
+ "description": "Own work, based off of Gomez, M. (2018). African Dominion: A New History of Empire in Early and Medieval West Africa (1st ed.). Princeton University Press. P.95 https://doi.org/10.1515/9781400888160",
+ "date": "2024-01-09",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: HetmanTheResearcher, CC BY 4.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Map_of_the_Mali_Empire.png",
+ "origW": 2030,
+ "origH": 1431,
+ "mime": "image/png",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Brooklyn Museum 1989.51.39 Nommo Figure with Raised Arms.jpg",
+   "w": 960,
+   "h": 1280,
+   "license": "CC BY 3.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Brooklyn_Museum_1989.51.39_Nommo_Figure_with_Raised_Arms.jpg/960px-Brooklyn_Museum_1989.51.39_Nommo_Figure_with_Raised_Arms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/9/97/Brooklyn_Museum_1989.51.39_Nommo_Figure_with_Raised_Arms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "usageTerms": "Creative Commons Attribution 3.0",
+   "author": "Unknown author",
+   "credit": "",
+   "description": "The Tellem are thought to have occupied the region of the Bandiagara escarpment until the sixteenth century. The human form with raised arms is a common pose for Tellem sculptures and is said to refer to prayers for rain, crucial in this dry region.",
+   "date": "11th-15th century (possibly)",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: Unknown author, CC BY 3.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_1989.51.39_Nommo_Figure_with_Raised_Arms.jpg",
+   "origW": 1152,
+   "origH": 1536,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Djenne Terracotta Archer (13th-15th cent).jpg",
+   "reason": "unter 400 px Breite",
+   "license": "Public domain"
+  }
+ ]
+}

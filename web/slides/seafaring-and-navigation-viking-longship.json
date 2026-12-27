@@ -1,0 +1,183 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-viking-longship",
+ "title": "Viking Longship",
+ "hook": "Light enough to land on a beach and strong enough to cross the North Atlantic, the longship was built to flex rather than crack.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1880",
+     "label": "year the Gokstad ship was found in a mound in Norway"
+    },
+    {
+     "value": "Gokstad",
+     "label": "ship about twenty-three metres long, now in Oslo"
+    },
+    {
+     "value": "Oseberg",
+     "label": "ship that held the grave of two women"
+    },
+    {
+     "value": "Skuldelev 2",
+     "label": "larger ship with about thirty rowing benches"
+    },
+    {
+     "value": "2016",
+     "label": "year the Draken Harald Hårfagre crossed the Atlantic"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "How the hull was made",
+   "steps": [
+    {
+     "head": "Keel and stem",
+     "text": "Builders began with a keel and stem."
+    },
+    {
+     "head": "Overlapping strakes",
+     "text": "Planks overlapped in clinker construction."
+    },
+    {
+     "head": "Rivets",
+     "text": "Iron rivets joined the planks."
+    },
+    {
+     "head": "Sealing",
+     "text": "Tarred animal hair or wool sealed the seams."
+    },
+    {
+     "head": "Result",
+     "text": "A hull that flexes in waves and draws little water."
+    }
+   ],
+   "src": "Hull and sail"
+  },
+  {
+   "type": "bullets",
+   "title": "Oars, shields and speed",
+   "bullets": [
+    {
+     "term": "oar ports",
+     "text": "Oars passed through ports cut in the planking."
+    },
+    {
+     "term": "shields",
+     "text": "On the Gokstad ship, shields covered the oar ports, so they were not up while rowing."
+    },
+    {
+     "term": "knots",
+     "text": "Averages of roughly five to ten knots are often quoted for replicas."
+    },
+    {
+     "term": "Rowing",
+     "text": "Rowing was slower and tiring, and mostly used for short distances."
+    }
+   ],
+   "src": "Oars and rowing"
+  },
+  {
+   "type": "timeline",
+   "title": "Reach of Norse ships",
+   "events": [
+    {
+     "when": "Ninth century",
+     "what": "Oseberg ship dated by tree rings to the early ninth century."
+    },
+    {
+     "when": "About 900",
+     "what": "The Gokstad ship was buried with a man."
+    },
+    {
+     "when": "About 1000",
+     "what": "L'Anse aux Meadows in Newfoundland shows a short Norse presence."
+    },
+    {
+     "when": "2007",
+     "what": "The Sea Stallion from Glendalough sailed from Denmark to Dublin."
+    },
+    {
+     "when": "2016",
+     "what": "The Draken Harald Hårfagre crossed the Atlantic."
+    }
+   ],
+   "src": "Voyages and raids"
+  },
+  {
+   "type": "list",
+   "title": "Who built and owned ships",
+   "items": [
+    {
+     "label": "Materials",
+     "text": "Oak and pine, with planks split along the grain."
+    },
+    {
+     "label": "Owners",
+     "text": "Kings and powerful chieftains owned the biggest ships."
+    },
+    {
+     "label": "Crews",
+     "text": "Bound by loyalty and by a share in plunder or pay."
+    },
+    {
+     "label": "Burials",
+     "text": "Oseberg and Gokstad were buried in mounds in southeastern Norway."
+    }
+   ],
+   "src": "Building and ownership"
+  },
+  {
+   "type": "compare",
+   "title": "Longship and its successor",
+   "columns": [
+    {
+     "head": "Longship",
+     "points": [
+      "Light, flexible, shallow draught",
+      "Optimised for speed and troop movement"
+     ]
+    },
+    {
+     "head": "Cog",
+     "points": [
+      "Deep, round-bellied cargo ship",
+      "Carried more freight"
+     ]
+    }
+   ],
+   "src": "Later forms and successors"
+  },
+  {
+   "type": "quiz",
+   "question": "Why was a clinker-built hull well suited to open water?",
+   "choices": [
+    "It could flex in waves instead of cracking",
+    "It was very heavy",
+    "It had a deep keel",
+    "It was fastened without iron"
+   ],
+   "answer": "Overlapping planks joined with rivets let the hull flex in waves instead of cracking. Its shallow draught also allowed river travel.",
+   "src": "Hull and sail"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Clinker planking made a light, flexible hull with a shallow draught.",
+    "Sail and oars together allowed ocean voyages and surprise landings.",
+    "Burial finds and replicas are the main evidence we have today."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

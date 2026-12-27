@@ -1,0 +1,164 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-portolan-chart",
+ "title": "Portolan Chart",
+ "hook": "Medieval pilots drew their coastlines on vellum and crossed them with compass lines, producing charts that guided Mediterranean sailors without any grid of latitude.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1375",
+     "label": "Catalan Atlas produced in Majorca"
+    },
+    {
+     "value": "1569",
+     "label": "Mercator projection published"
+    },
+    {
+     "value": "Carta Pisana",
+     "label": "oldest surviving chart, held in Paris"
+    },
+    {
+     "value": "Majorca",
+     "label": "centre of chartmaking with Genoa and Venice"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "Plotting a course",
+   "src": "How the chart is read",
+   "steps": [
+    {
+     "head": "Rose",
+     "text": "Lines radiate from compass roses in sixteen or thirty-two directions."
+    },
+    {
+     "head": "Ruler",
+     "text": "Lay a straightedge from one port to another."
+    },
+    {
+     "head": "Bearing",
+     "text": "Read off the constant compass bearing to steer."
+    },
+    {
+     "head": "Measure",
+     "text": "Use the scale bar and dividers for distance."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Where and how they were made",
+   "src": "Making the chart",
+   "items": [
+    {
+     "label": "Ports",
+     "text": "Majorca, Genoa and Venice."
+    },
+    {
+     "label": "Vellum",
+     "text": "Prepared animal skin that survived damp."
+    },
+    {
+     "label": "Carta Pisana",
+     "text": "Unsigned, dated to the late thirteenth century, debated."
+    },
+    {
+     "label": "Catalan Atlas",
+     "text": "Majorcan work of 1375 linked to Abraham Cresques."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Mappaemundi and portolan",
+   "src": "What earlier charts could not do",
+   "columns": [
+    {
+     "head": "Mappaemundi",
+     "points": [
+      "Made in monasteries",
+      "Religious and classical ideas",
+      "Jerusalem often at the centre"
+     ]
+    },
+    {
+     "head": "Portolan chart",
+     "points": [
+      "Records what pilots observed",
+      "Shows bearings between headlands",
+      "Little about the open ocean"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "On ship and ashore",
+   "src": "Use on board and ashore",
+   "bullets": [
+    {
+     "term": "rhumb lines",
+     "text": "A master followed rhumb lines from one known port to the next."
+    },
+    {
+     "term": "Portuguese",
+     "text": "Portuguese navigators added new headlands down the coast of Africa."
+    },
+    {
+     "term": "corrected",
+     "text": "A vellum sheet could be corrected with fresh ink."
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "From portolan to printed chart",
+   "src": "Successors and what replaced it",
+   "events": [
+    {
+     "when": "Sixteenth century",
+     "what": "Chartmakers add a grid of latitude and longitude."
+    },
+    {
+     "when": "1569",
+     "what": "The Mercator projection shows rhumb lines as straight lines."
+    },
+    {
+     "when": "Seventeenth century",
+     "what": "Portolan charts are still copied for the Mediterranean and Black Sea."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "What did the rhumb lines on a portolan chart let a navigator do?",
+   "choices": [
+    "Read the constant compass bearing from one port to another",
+    "Read latitude from a printed grid",
+    "Find longitude from time",
+    "Mark the depth of the sea"
+   ],
+   "answer": "Each line shows a constant compass bearing, so a straightedge between two ports gave the course to steer."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Portolan charts drew coasts from pilots' observation and crossed them with rhumb lines.",
+    "They grew from workshop traditions in Majorca, Genoa and Venice.",
+    "The Mercator projection and printed charts gradually replaced them."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

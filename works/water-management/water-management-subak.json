@@ -1,0 +1,25 @@
+{
+ "id": "water-management-subak",
+ "title": "Subak",
+ "path": [
+  "Water Management",
+  "Shared Water",
+  "Subak"
+ ],
+ "tier": "normal",
+ "markdown": "Subak is the traditional system of water sharing among rice farmers on the Indonesian island of Bali. Each subak is a farmers' association that manages a canal or weir and the terraced fields it serves, and its work is tied to rituals at water temples. Sources date the tradition to somewhere between the ninth and twelfth centuries, and it remains in use as of the early 2020s, though under pressure.\n\n## A shared canal and a shared decision\n\nWater for Bali's rice fields comes from rain, mountain springs and crater lakes, then moves downhill through tunnels, canals and weirs. A subak is made up of the farmers whose fields take water from the same source, and its size ranges from a few dozen to several hundred members. Members meet to decide when water is released, how repairs are shared and when each plot is flooded. They contribute labour for clearing silt and repairing channels, and rules about turns are set by the group and not imposed from outside. Because irrigation flows from upstream to downstream, a farmer at the top of a system depends on neighbours not taking too much, and the downstream fields depend on the upstream ones in turn.\n\n## Leaders and water temples\n\nEach subak chooses a leader, usually called the pekaseh, who coordinates planting schedules and settles disputes over water. The pekaseh is supported by assistants who handle tasks such as keeping records and passing on messages. Every subak maintains its own temple, and larger temples stand where canals divide. At the top of the temple network stands Pura Ulun Danu Batur on the rim of the Batur caldera, which is dedicated to Dewi Danu, the goddess of the crater lake. Farmers bring offerings to these temples at stages of the rice cycle, and priests take part in deciding when planting should start. Water is treated as a gift, not only as a resource to be divided.\n\n## Rice, rituals and the calendar\n\nCeremonies mark each stage of the rice season, from opening the sluices and preparing the fields to the harvest. Offerings at temples ask for water and give thanks for it, and the timing of the work follows both the agricultural year and the Balinese ritual calendars. The American anthropologist J. Stephen Lansing studied the temple networks from the 1970s and argued that they also coordinate the timing of planting across large areas. When neighbouring fields are planted and harvested together, pests such as rats and insects find fewer green crops to move to, and water demand is spread out. Lansing described a period when national agricultural programmes of the 1970s pushed farmers toward continuous planting of new high-yield rice varieties, which disrupted these schedules and was followed by pest outbreaks and water shortages in some areas. Researchers continue to debate how much of the system's success comes from ritual and how much from practical bargaining among farmers.\n\n## Recognition and pressure\n\nIn 2012 UNESCO added the Cultural Landscape of Bali Province: the Subak System as a Manifestation of the Tri Hita Karana Philosophy to its World Heritage List. Tri Hita Karana is the Balinese principle of balance among people, nature and the divine. The listing covers five sites with a total area of about 19,500 hectares, including the Batur temple and lake, the Pakerisan valley, the Catur Angga Batukaru area with the Jatiluwih rice terraces, and the royal temple of Taman Ayun.\n\nSince then, tourism and urban growth have increased pressure on the system. Hotels, villas and roads have been built on or near irrigated land, and fields have been converted to other uses. Many young Balinese choose work in tourism or construction instead of farming, so some subaks struggle to keep enough members to maintain their channels. Government programmes and regional rules support subak, but the balance between irrigation, temple life and visitors is still debated.",
+ "related": [
+  "Water Management",
+  "Dujiangyan Irrigation System",
+  "Acequia",
+  "Dutch Water Board",
+  "Water Tribunal of Valencia"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/culture-practice",
+ "created": "2026-12-27 15:35:03",
+ "gate_problems": [],
+ "reviewed_by_claude": "2026-12-27"
+}

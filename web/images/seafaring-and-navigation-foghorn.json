@@ -1,0 +1,62 @@
+{
+ "id": "seafaring-and-navigation-foghorn",
+ "title": "Foghorn",
+ "domain": "Seafaring and Navigation",
+ "checkedAt": "2026-12-27T15:49:55Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Foghorn",
+ "wikipediaTitle": "Foghorn",
+ "file": "File:SplitRockFogSignal.jpg",
+ "w": 960,
+ "h": 720,
+ "license": "CC BY 2.5",
+ "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/60/SplitRockFogSignal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/6/60/SplitRockFogSignal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+ "usageTerms": "Creative Commons Attribution 2.5",
+ "author": "Peter J. Markham",
+ "credit": "Own work",
+ "description": "Split Rock Lighthouse Fog Signal Building.",
+ "date": "Summer 2004date QS:P,+2004-00-00T00:00:00Z/9,P4241,Q40720564",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: Peter J. Markham, CC BY 2.5, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:SplitRockFogSignal.jpg",
+ "origW": 640,
+ "origH": 480,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Foghorn On Ailsa Craig.jpg",
+   "w": 960,
+   "h": 720,
+   "license": "CC BY-SA 2.0",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/76/Foghorn_On_Ailsa_Craig.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/7/76/Foghorn_On_Ailsa_Craig.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "usageTerms": "Creative Commons Attribution-Share Alike 2.0",
+   "author": "https://www.geograph.org.uk/profile/7257 Mary and Angus Hogg",
+   "credit": "Geograph",
+   "description": "One of two disused foghorns on Ailsa Craig.",
+   "date": "2007-08-20",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: https://www.geograph.org.uk/profile/7257 Mary and Angus Hogg, CC BY-SA 2.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Foghorn_On_Ailsa_Craig.jpg",
+   "origW": 640,
+   "origH": 480,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Brier Island Lighthouse (3) - cropped.jpg",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY 2.0"
+  },
+  {
+   "file": "File:East Brother Light Diaphone Foghorn.oga",
+   "reason": "Format application/ogg",
+   "license": "CC BY-SA 3.0"
+  }
+ ]
+}

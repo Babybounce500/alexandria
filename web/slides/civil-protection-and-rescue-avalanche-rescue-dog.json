@@ -1,0 +1,143 @@
+{
+ "v": 1,
+ "id": "civil-protection-and-rescue-avalanche-rescue-dog",
+ "title": "Avalanche Rescue Dog",
+ "hook": "A dog's nose can find a buried person by scent that rises through the snow, and Swiss rescue services have trained such dogs since the 1940s.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1937",
+     "label": "Moritzli leads rescuers to a boy found alive"
+    },
+    {
+     "value": "1945",
+     "label": "Swiss Alpine Club takes over specialised training"
+    },
+    {
+     "value": "1 hectare",
+     "label": "area one dog searches in about thirty minutes, per a 2016 paper"
+    },
+    {
+     "value": "1982",
+     "label": "Alpine Meadows avalanche in California"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Swiss training milestones",
+   "events": [
+    {
+     "when": "Early 1800s",
+     "what": "Barry of the Great St Bernard Hospice is credited with saving more than forty travellers."
+    },
+    {
+     "when": "1937",
+     "what": "Moritzli leads rescuers to a schoolboy found alive in the Bernese Oberland."
+    },
+    {
+     "when": "1940",
+     "what": "Ferdinand Smutz proposes training dogs for the army."
+    },
+    {
+     "when": "1945",
+     "what": "The Swiss Alpine Club takes over specialised training."
+    },
+    {
+     "when": "1951",
+     "what": "The Federal Council decides dogs should be trained, with yearly courses."
+    }
+   ],
+   "src": "From monastery dogs to army training"
+  },
+  {
+   "type": "compare",
+   "title": "Dog against probe line",
+   "columns": [
+    {
+     "head": "One dog",
+     "points": [
+      "Searches a hectare in about thirty minutes.",
+      "Burial times were shorter with dogs."
+     ]
+    },
+    {
+     "head": "Probe line",
+     "points": [
+      "Needs twenty people for the same ground in the same time.",
+      "Slower than dogs in the paper's findings."
+     ]
+    }
+   ],
+   "src": "Why a nose beats a probe line"
+  },
+  {
+   "type": "bullets",
+   "title": "How teams are built",
+   "bullets": [
+    {
+     "term": "reward",
+     "text": "Training uses play and reward, so finding a hidden person leads to a game or food."
+    },
+    {
+     "term": "breeds",
+     "text": "German Shepherds, Labrador Retrievers and Golden Retrievers are among the breeds now used."
+    },
+    {
+     "term": "recertify",
+     "text": "In Canada, handlers recertify as a team each year."
+    }
+   ],
+   "src": "Training and teams"
+  },
+  {
+   "type": "bullets",
+   "title": "Alpine Meadows, 1982",
+   "bullets": [
+    {
+     "term": "1982",
+     "text": "The Alpine Meadows avalanche struck on 31 March 1982 and killed seven people."
+    },
+    {
+     "term": "Bridget",
+     "text": "One account says the German Shepherd Bridget found survivor Anna Conrad five days later."
+    },
+    {
+     "term": "claim",
+     "text": "Local sources mainly report this, so it is a claim rather than a settled record."
+    }
+   ],
+   "src": "A turning point in North America"
+  },
+  {
+   "type": "quiz",
+   "question": "What does an avalanche rescue dog indicate when it searches the debris?",
+   "choices": [
+    "Any human scent under the surface",
+    "Only the scent of a named victim",
+    "Only items belonging to the victim",
+    "Only the signal of a transceiver"
+   ],
+   "answer": "Any human scent. The dog is not looking for a particular person, so no personal item from the victim is needed."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Dogs find buried people by scent, whoever they are.",
+    "Swiss army and Alpine Club training shaped organised avalanche dog work.",
+    "A dog can cover a hectare in about the time twenty probers need."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

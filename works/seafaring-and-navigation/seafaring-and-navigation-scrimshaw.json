@@ -1,0 +1,26 @@
+{
+ "id": "seafaring-and-navigation-scrimshaw",
+ "title": "Scrimshaw",
+ "path": [
+  "Seafaring and Navigation",
+  "Maritime Life and Lore",
+  "Scrimshaw"
+ ],
+ "tier": "normal",
+ "markdown": "Scrimshaw is the engraving and carving of whale teeth, whalebone and walrus ivory, done mostly by crews of deepwater whaling ships in the nineteenth century. The earliest dated piece is a sperm whale tooth showing the whaleship Adam of London, marked 1817, and the craft was at its height in the 1830s and 1840s. Surviving pieces are valued today as maritime folk art and as records of life aboard whalers.\n\n## Raw materials from the hunt\n\nThe material came from the animals the ships were hunting. Sperm whale teeth were the favourite surface for pictures, while jawbone and baleen, the plates a baleen whale uses to filter food, were cut and shaped into practical objects. Walrus tusks were also worked. A whaling voyage could last up to four years, and a successful one might take dozens of whales, so a crew had a large supply of teeth and a great deal of idle time between hunts.\n\nThe tools were simple. Sailors used a sailmaker's needle or a knife to scratch designs into the surface, and a tooth was first prepared by sawing the base flat and polishing the rough outer layer. Ink was then pushed into the scratched lines so that the picture stood out against the pale ivory.\n\n## Origins of the word and the craft\n\nThe word scrimshaw first appears in writing in an 1826 ship's log, which describes the crew as employed scrimshonting during a calm, foggy spell. Its origin is uncertain. By then the craft had already been practiced aboard ships for several years, which is why the 1817 tooth is the oldest dated example rather than the beginning of the story. Carving of bone and ivory is also an Arctic tradition, so scrimshaw is one branch of a wider practice.\n\nKnowledge passed by watching and imitation, mostly between shipmates, and the people who made the work were whalemen, sailors and others who lived at sea.\n\n## What sailors made\n\nThe most common subjects were ships, flags, anchors and whale hunts, drawn from what the carvers saw around them. Alongside decorated teeth came useful objects. Busks were stiffeners for corsets, swifts were frames for winding yarn, and pie crimpers were wheels for sealing pastry.\n\nA few makers are known by name. Edward Burdett of Nantucket began whaling as a teenager in 1822, and Frederick Myrick, also of Nantucket, is described as the first known artist to sign and date his work. Nathaniel Sylvester Finney of Plymouth, Massachusetts, went to sea on whalers from 1830 until the late 1850s and then opened a studio in San Francisco. He is reported to be the first scrimshaw artist to earn a decent living from the craft. Most pieces, however, are anonymous.\n\n## Decline and later attention\n\nThe work continued into the 1850s and after, but it faded as the era of American whaling ended. For a long time the pieces interested mostly maritime museums and a few collectors. Everett Crosby's 1955 book on the subject helped draw attention, and the collecting of John F. Kennedy, which began around 1960, raised its public profile.\n\nWhaling also left a legal mark. In the United States, the Marine Mammal Protection Act of 1972 and the Endangered Species Act of 1973 limit the sale of items made from protected species. Antique scrimshaw may be sold when it meets the rules on age and condition, but a piece repaired with protected material may not. Rules differ between countries and change, so owners are advised to check current guidance.\n\n## Judging a piece\n\nBecause the market is mixed, collectors are advised to buy from established dealers and to ask for provenance, such as an estate sale record, an auction history or a link to a particular ship. A signed and dated work by a known artist is the easiest to place. Most scrimshaw carries no name at all, which makes a documented history the best protection.",
+ "related": [
+  "Sailor Knots",
+  "Sailors' Superstitions",
+  "Sea Shanty",
+  "Message in a Bottle",
+  "Ship in a Bottle",
+  "Figurehead (Ship)"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/technique-craft",
+ "created": "2026-12-27 16:31:09",
+ "gate_problems": [],
+ "reviewed_by_claude": "2026-12-27"
+}

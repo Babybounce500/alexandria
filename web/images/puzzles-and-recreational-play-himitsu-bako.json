@@ -1,0 +1,22 @@
+{
+ "id": "puzzles-and-recreational-play-himitsu-bako",
+ "title": "Himitsu-Bako",
+ "domain": "Puzzles and Recreational Play",
+ "checkedAt": "2026-12-27T16:01:14Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Puzzle_box",
+ "wikipediaTitle": "Puzzle box",
+ "status": "rejected",
+ "rejected": [
+  {
+   "file": "File:Yosegi 3.jpg",
+   "reason": "Lizenz nicht in Whitelist",
+   "license": "CeCILL"
+  },
+  {
+   "file": "File:Yosegi 5.jpg",
+   "reason": "Lizenz nicht in Whitelist",
+   "license": "CeCILL"
+  }
+ ],
+ "note": ""
+}

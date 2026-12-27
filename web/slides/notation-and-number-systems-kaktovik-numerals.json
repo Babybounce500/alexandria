@@ -1,0 +1,126 @@
+{
+ "v": 1,
+ "id": "notation-and-number-systems-kaktovik-numerals",
+ "title": "Kaktovik Numerals",
+ "hook": "Iñupiaq schoolchildren invented a way to write base-twenty numbers so that each digit shows how the number is built.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1994",
+     "label": "most-cited year of the invention"
+    },
+    {
+     "value": "1997",
+     "label": "year classes began teaching the numerals"
+    },
+    {
+     "value": "2022",
+     "label": "year Unicode 15.0 added them"
+    },
+    {
+     "value": "iñuiññaq",
+     "label": "Iñupiaq word for twenty, meaning a whole person"
+    }
+   ]
+  },
+  {
+   "type": "definition",
+   "title": "Counting in twenties",
+   "term": "Quinary-vigesimal",
+   "text": "Iñupiaq counts with a base of twenty and a sub-base of five, built on the body.",
+   "example": "The word for five comes from the word for arm.",
+   "src": "Counting in twenties"
+  },
+  {
+   "type": "process",
+   "title": "Reading a digit",
+   "steps": [
+    {
+     "head": "Bars",
+     "text": "Bars for groups of five sit above."
+    },
+    {
+     "head": "Strokes",
+     "text": "Single unit strokes sit below."
+    },
+    {
+     "head": "Add",
+     "text": "Eighteen is fifteen plus three: three bars over three strokes."
+    }
+   ],
+   "src": "How the digits are built"
+  },
+  {
+   "type": "bullets",
+   "title": "A shared class project",
+   "bullets": [
+    {
+     "term": "Bartley",
+     "text": "Middle school students worked with teacher William Clark Bartley."
+    },
+    {
+     "term": "Circumpolar",
+     "text": "The numerals spread along the Arctic coast and were endorsed by the Inuit Circumpolar Council."
+    },
+    {
+     "term": "scores",
+     "text": "Students who learned both systems reportedly raised their standardized math scores."
+    }
+   ],
+   "src": "A class project in Kaktovik"
+  },
+  {
+   "type": "timeline",
+   "title": "Decline and revival",
+   "events": [
+    {
+     "when": "1997",
+     "what": "Classes begin teaching the numerals."
+    },
+    {
+     "when": "2002-2015",
+     "what": "No Child Left Behind pressure pushes them to the margins."
+    },
+    {
+     "when": "2020",
+     "what": "A fire damages the Kaktovik school and early records are lost."
+    },
+    {
+     "when": "2022",
+     "what": "Unicode 15.0 adds a block for the numerals."
+    }
+   ],
+   "src": "Decline and a digital revival"
+  },
+  {
+   "type": "quiz",
+   "question": "Why was a new written system needed for Iñupiaq counting?",
+   "choices": [
+    "Decimal digits did not match the structure of the number words",
+    "Iñupiaq has no number words",
+    "Decimal digits cannot show zero",
+    "Computers could not display decimal digits"
+   ],
+   "answer": "The Iñupiaq number words follow a base of twenty with a sub-base of five, and standard decimal digits did not line up with them."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Kaktovik numerals write base-twenty numbers using bars for fives and strokes for ones.",
+    "Students and teacher William Clark Bartley created them in the 1990s.",
+    "Unicode 15.0 in 2022 gave them a digital home."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

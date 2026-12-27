@@ -1,0 +1,156 @@
+{
+ "v": 1,
+ "id": "history-of-astronomy-ulugh-beg-observatory",
+ "title": "Ulugh Beg Observatory",
+ "hook": "In 1908 Vasily Vyatkin uncovered a trench in Samarkand holding the remains of a forty-metre astronomical instrument.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1,018",
+     "label": "stars in most accounts of the Zij-i Sultani"
+    },
+    {
+     "value": "40 m",
+     "label": "approximate radius of the meridian sextant"
+    },
+    {
+     "value": "1449",
+     "label": "year Ulugh Beg was put to death"
+    },
+    {
+     "value": "1908",
+     "label": "year Vyatkin uncovered the remains"
+    },
+    {
+     "value": "1648",
+     "label": "year John Greaves published material at Oxford"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "A ruler who loved the stars",
+   "bullets": [
+    {
+     "term": "Maragha",
+     "text": "As a youth he is said to have visited the remains of the Maragha Observatory."
+    },
+    {
+     "term": "Babur",
+     "text": "Babur later described the Samarkand observatory as three storeys high."
+    },
+    {
+     "term": "directors",
+     "text": "Jamshid al-Kashi was first director; Ali Qushji was the last."
+    }
+   ],
+   "src": "A scholar-ruler's observatory"
+  },
+  {
+   "type": "process",
+   "title": "Using the Fakhri sextant",
+   "steps": [
+    {
+     "head": "Meridian",
+     "text": "A star was measured as it crossed the north-south line through the point overhead."
+    },
+    {
+     "head": "Large arc",
+     "text": "The radius of about 40 metres allowed fine division of the scale."
+    },
+    {
+     "head": "Trench",
+     "text": "The surviving part is a trench with two marble-faced walls about fifty centimetres apart."
+    }
+   ],
+   "src": "The Fakhri sextant"
+  },
+  {
+   "type": "list",
+   "title": "Figures from the observatory",
+   "items": [
+    {
+     "label": "Zij-i Sultani",
+     "text": "The star catalogue, completed around 1437 to 1439."
+    },
+    {
+     "label": "Sidereal year",
+     "text": "365 days, 6 hours, 10 minutes and 8 seconds, about 58 seconds too long."
+    },
+    {
+     "label": "Tropical year",
+     "text": "365 days, 5 hours, 49 minutes and 15 seconds, about 25 seconds too long."
+    },
+    {
+     "label": "Obliquity",
+     "text": "23 degrees 30 minutes 17 seconds, close to the true value."
+    }
+   ],
+   "src": "The star catalogue and its numbers"
+  },
+  {
+   "type": "timeline",
+   "title": "Ruin and rediscovery",
+   "events": [
+    {
+     "when": "1429",
+     "what": "Jamshid al-Kashi dies."
+    },
+    {
+     "when": "1449",
+     "what": "Ulugh Beg is put to death on the orders of his son, Abd al-Latif."
+    },
+    {
+     "when": "1648",
+     "what": "John Greaves publishes material from the work at Oxford."
+    },
+    {
+     "when": "1665",
+     "what": "Thomas Hyde issues a Latin edition of the star catalogue."
+    },
+    {
+     "when": "1908",
+     "what": "Vasily Vyatkin uncovers the remains."
+    }
+   ],
+   "src": "Murder, decline and rediscovery"
+  },
+  {
+   "type": "callout",
+   "variant": "remember",
+   "text": "The catalogue, rather than the building, is Ulugh Beg's lasting contribution.",
+   "src": "What remains"
+  },
+  {
+   "type": "quiz",
+   "question": "Why was the Fakhri sextant not recognised at first?",
+   "choices": [
+    "Vyatkin thought the remains belonged to a quadrant",
+    "It was buried by a flood",
+    "It had no stone scale",
+    "It was thought to be a madrasa"
+   ],
+   "answer": "When Vyatkin uncovered the remains in 1908 he thought they belonged to a quadrant; later study showed they were the Fakhri sextant.",
+   "src": "The Fakhri sextant"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Ulugh Beg built an observatory at Samarkand around a forty-metre meridian sextant.",
+    "Its Zij-i Sultani catalogue, with 1,018 stars in most accounts, later reached Europe through Oxford editions.",
+    "After his death in 1449 the site was lost until 1908."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

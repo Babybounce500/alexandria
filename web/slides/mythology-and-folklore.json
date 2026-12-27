@@ -1,0 +1,164 @@
+{
+ "v": 1,
+ "id": "mythology-and-folklore",
+ "title": "Mythology and Folklore",
+ "hook": "Myths and folktales were carried by voice for generations, so every written version is a snapshot of a story that kept changing.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2400 BCE",
+     "label": "Approximate date of the Pyramid Texts that allude to Osiris"
+    },
+    {
+     "value": "100 CE",
+     "label": "Approximate date of Plutarch's account of Osiris"
+    },
+    {
+     "value": "1812",
+     "label": "First volume of the Brothers Grimm tales appears"
+    },
+    {
+     "value": "Osiris",
+     "label": "Egyptian ruler of the dead"
+    },
+    {
+     "value": "Persephone",
+     "label": "Greek figure tied to the seasons"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "The Osiris story",
+   "src": "Stories that explain the world",
+   "steps": [
+    {
+     "head": "Killed",
+     "text": "Seth kills Osiris and puts his body into the Nile"
+    },
+    {
+     "head": "Cut up",
+     "text": "Seth later cuts the body into pieces"
+    },
+    {
+     "head": "Restored",
+     "text": "His wife Isis gathers and restores the body"
+    },
+    {
+     "head": "Ruler of the dead",
+     "text": "Osiris becomes ruler of the dead"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Folktales: ordinary world, lively characters",
+   "src": "Tales told for entertainment and warning",
+   "bullets": [
+    {
+     "term": "Raven",
+     "text": "Raven steals daylight kept hidden in a box, in Pacific Northwest Coast stories."
+    },
+    {
+     "term": "tanuki",
+     "text": "The tanuki is a shape-shifting trickster that fools merchants and monks."
+    },
+    {
+     "term": "Grimm",
+     "text": "The Brothers Grimm fixed German tales that had existed only in speech."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Beings between story and belief",
+   "src": "Spirits and beings between belief and story",
+   "items": [
+    {
+     "label": "Jinn",
+     "text": "Beings of smokeless fire who can help or harm"
+    },
+    {
+     "label": "Kappa",
+     "text": "Japanese water spirits with a dish-shaped hollow on the head"
+    },
+    {
+     "label": "Black dog",
+     "text": "Ghostly British hound, such as Black Shuck in East Anglia"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Evidence is late and one-sided",
+   "src": "How the material survives",
+   "bullets": [
+    {
+     "term": "speech",
+     "text": "Most myths and folklore existed only in speech, performance and custom."
+    },
+    {
+     "term": "Plutarch",
+     "text": "The fullest account of Osiris comes from a Greek author, Plutarch."
+    },
+    {
+     "term": "snapshot",
+     "text": "Scholars treat each record as a snapshot of a changing tradition."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "How scholars have read myths",
+   "src": "Why scholars still disagree",
+   "columns": [
+    {
+     "head": "Nineteenth-century views",
+     "points": [
+      "Myths as failed science",
+      "Myths as corrupted history"
+     ]
+    },
+    {
+     "head": "Later views",
+     "points": [
+      "Expressions of social structure",
+      "Expressions of psychological need"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Check yourself",
+   "question": "Why is written evidence for myths and folklore often one-sided?",
+   "choices": [
+    "Most of it existed only in speech and was recorded late, often by outsiders",
+    "Myths were never told aloud",
+    "Folktales were always written first",
+    "Only gods appear in folklore"
+   ],
+   "answer": "Most of it existed only in speech, performance and custom, so records are often late and made by outsiders such as administrators or missionaries.",
+   "src": "How the material survives"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Myths concern gods and origins; folklore covers everyday tales, sayings and rituals.",
+    "Spirits such as jinn, kappa and black dogs sit between story and belief.",
+    "Each written record is a snapshot of a changing tradition, so comparisons need caution."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

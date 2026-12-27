@@ -118,3 +118,18 @@ Die Musterartikel sind aus Modellwissen geschrieben und nicht gegen Quellen gepr
 ## Test
 
 Am 27.12.2026 auf einer Kopie mit simuliertem Modell durchgespielt: Eintragen, erneutes Eintragen, 50 Themen schreiben mit 429-Fehlern (nie mehr als 2 Anfragen gleichzeitig), Neuschreiben zu kurzer Texte, STOP, Sperre, Faktencheck mit Ausfall, 2 Sonnet-Aufträge, Übernahme von 18 Korrekturen, Ablehnung einer Totalumschreibung, Bau der Website-Daten. Mit echten Modellen ist nur das Schreiben getestet (3 Aufrufe, siehe `docs/PROMPT-TEST.md`).
+
+## Stufe `slides` (Aufruf 2, direkt nach `write`)
+
+Seit 27.12. gibt es nach dem Schreiben einen zweiten, eigenen Modellaufruf für die Lehr-Folien. Aufruf 1 liefert den Fließtext (Gate wie bisher). Aufruf 2 bekommt den **fertigen Artikeltext komplett im User-Prompt** und liefert pro `##`-Abschnitt eine Folie als JSON. Details und Schema: `docs/SLIDES.md`. Systemprompt: `prompts/system/slides.md` (Katalog `prompts/catalog.json`, Id `system-slides`, Stufe `slides`).
+
+| Schritt | Befehl |
+|---|---|
+| Artikel + Folien in einem Lauf | `py tools/alex_run.py run --prompt-set v3 --domains-new --limit 100 --with-slides` |
+| Nur Folien nachträglich für Bestand | `py tools/alex_slides.py --all --resume` |
+| Eine Folienserie | `py tools/alex_slides.py one --id <id>` |
+| Offene Folien ansehen | `work/slides_pending.json`, `py tools/alex_slides.py status` |
+
+Regeln des Laufs: ein Worker (`--with-slides` erzwingt `--workers 1`), nie parallel; 429/503 mit Pause 20/40/80/160 s; Notbremse `work/STOP`. Je Artikel wird ins `run.log` geschrieben (`run:`, `n/N id: Status`, `slides id: ai|auto`). Fortsetzen: einfach denselben Befehl erneut starten, nur noch `planned`-Themen werden genommen; Folien-Fortschritt steht in `work/slides_progress.json`. **`catalog.json` wird nur von `alex_run.py` selbst fortgeschrieben (Status), nie von Hand. Fehlende oder ungültige Folien stehen in `work/slides_pending.json`, nicht im Katalog.**
+
+Themenauswahl: `--domains-new` (nur Themen der 66 neuen Domänen, `ext`, nur Tier `normal`; Reihenfolge nach Priorität, also zuerst die 40 mit Priorität 1), `--from-list datei.txt` (Id oder Titel je Zeile), `--priority`, `--domain`, `--type`, `--limit`. Vorher immer `--dry-run`.

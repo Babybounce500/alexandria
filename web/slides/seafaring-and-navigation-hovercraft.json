@@ -1,0 +1,162 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-hovercraft",
+ "title": "Hovercraft",
+ "hook": "A craft that floats on its own cushion of air crossed the English Channel in 1959, yet never replaced the ferry.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1955",
+     "label": "Cockerell applies for a patent"
+    },
+    {
+     "value": "1959",
+     "label": "SR.N1 crosses the Channel"
+    },
+    {
+     "value": "1968",
+     "label": "SR.N4 enters Channel service"
+    },
+    {
+     "value": "2000",
+     "label": "last regular Channel service ends"
+    },
+    {
+     "value": "60",
+     "label": "tons carried by the LCAC"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "From fan to flight",
+   "src": "How the cushion works",
+   "steps": [
+    {
+     "head": "Lift",
+     "text": "A fan forces air beneath the craft."
+    },
+    {
+     "head": "Trap",
+     "text": "A flexible skirt holds the air and lifts the hull clear."
+    },
+    {
+     "head": "Thrust",
+     "text": "A second fan or propeller pushes air backward."
+    },
+    {
+     "head": "Steer",
+     "text": "Rudders or vanes steer the stream."
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "From coffee tin to Channel",
+   "src": "The British invention",
+   "events": [
+    {
+     "when": "1955",
+     "what": "Cockerell tests tins and a blower, then applies for a patent."
+    },
+    {
+     "when": "June 1959",
+     "what": "The SR.N1 first hovers."
+    },
+    {
+     "when": "25 July 1959",
+     "what": "The SR.N1 crosses from Calais to Dover in a little over two hours."
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "A short-lived Channel service",
+   "src": "Passenger service across the Channel",
+   "bullets": [
+    {
+     "term": "SR.N4",
+     "text": "The SR.N4 entered Channel service in 1968."
+    },
+    {
+     "term": "costs",
+     "text": "Fuel use, noise and skirt damage kept costs high."
+    },
+    {
+     "term": "1 October 2000",
+     "text": "The last regular Channel service ended on 1 October 2000."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Where hovercraft still work",
+   "src": "Military and rescue craft",
+   "items": [
+    {
+     "label": "Landing",
+     "text": "Navies put troops and vehicles on beaches without a port."
+    },
+    {
+     "label": "LCAC",
+     "text": "The US Navy craft carries an M1 Abrams tank at more than 40 knots."
+    },
+    {
+     "label": "Rescue",
+     "text": "Hovercraft cross submerged roads, mud and debris."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Why it stayed a niche",
+   "src": "What replaced it",
+   "columns": [
+    {
+     "head": "Hovercraft",
+     "points": [
+      "Burn far more fuel per passenger",
+      "Need frequent skirt repairs"
+     ]
+    },
+    {
+     "head": "Alternatives",
+     "points": [
+      "Catamarans offer fast travel at lower cost",
+      "Aircraft cover long distances"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Why did the last regular Channel hovercraft service end in 2000?",
+   "choices": [
+    "Ferries became faster and the Channel Tunnel opened",
+    "The skirt could no longer be made",
+    "Navies bought all the craft",
+    "The fans were banned for noise"
+   ],
+   "answer": "Faster ferries, the Channel Tunnel and the end of duty-free sales removed the advantage, while costs stayed high."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A hovercraft rides on air trapped under a flexible skirt.",
+    "Cockerell's idea became a working craft in 1959 with the SR.N1.",
+    "High running costs left it a niche vehicle for landing and rescue."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

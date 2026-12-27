@@ -1,0 +1,17 @@
+{
+ "id": "oceanography-marine-snow",
+ "title": "Marine Snow",
+ "domain": "Oceanography",
+ "checkedAt": "2026-12-27T15:56:13Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Sukima_Switch",
+ "wikipediaTitle": "Sukima Switch",
+ "status": "rejected",
+ "rejected": [
+  {
+   "file": "File:Sukima switch-live-countdownjapan2011crop.jpg",
+   "reason": "Restrictions: personality",
+   "license": "CC BY-SA 3.0"
+  }
+ ],
+ "note": ""
+}

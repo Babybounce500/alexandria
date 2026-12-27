@@ -1,0 +1,173 @@
+{
+ "v": 1,
+ "id": "ceramic-traditions-onggi",
+ "title": "Onggi",
+ "hook": "Korean cooks ferment kimchi and soy sauce in coarse clay jars whose walls stay slightly porous after firing.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "Ulsan",
+     "label": "home of the Oegosan Onggi Village"
+    },
+    {
+     "value": "2013",
+     "label": "UNESCO lists kimjang"
+    },
+    {
+     "value": "2024",
+     "label": "related listing for jang-making"
+    },
+    {
+     "value": "1,200",
+     "label": "degrees Celsius, upper firing estimate"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "Clay, fire and a glaze of ash",
+   "steps": [
+    {
+     "head": "Clay",
+     "text": "Coarse clay with sand and iron gives a reddish-brown to dark body."
+    },
+    {
+     "head": "Glaze",
+     "text": "Wood or plant ash mixed with soil forms the glaze."
+    },
+    {
+     "head": "Firing",
+     "text": "Wood-fired climbing kilns on a slope; temperatures vary by workshop."
+    },
+    {
+     "head": "Result",
+     "text": "The walls stay slightly porous."
+    }
+   ],
+   "src": "Clay, fire and a glaze of ash"
+  },
+  {
+   "type": "process",
+   "title": "Coils and paddles",
+   "steps": [
+    {
+     "head": "Build",
+     "text": "The wall rises from coils or slabs of clay."
+    },
+    {
+     "head": "Beat",
+     "text": "A wooden paddle on the outside and an anvil inside consolidate the clay."
+    },
+    {
+     "head": "Turn",
+     "text": "A turntable keeps the form even."
+    },
+    {
+     "head": "Shape",
+     "text": "A wide body and narrow mouth make pressing vegetables under a weight easy."
+    }
+   ],
+   "src": "Coils and paddles"
+  },
+  {
+   "type": "bullets",
+   "title": "Fermentation in the yard",
+   "bullets": [
+    {
+     "term": "jangdokdae",
+     "text": "Jars sat on a raised platform in the yard called a jangdokdae."
+    },
+    {
+     "term": "Kimchi",
+     "text": "Kimchi ferments in onggi over weeks or months."
+    },
+    {
+     "term": "Soy sauce",
+     "text": "Soy sauce and soybean paste mature over a year or longer."
+    },
+    {
+     "term": "studies",
+     "text": "Scientific studies of the porous-clay claims are less settled."
+    }
+   ],
+   "src": "Fermentation in the yard"
+  },
+  {
+   "type": "timeline",
+   "title": "From household craft to workshop",
+   "events": [
+    {
+     "when": "Past",
+     "what": "Local potters in many regions, each favouring its own clay and glaze."
+    },
+    {
+     "when": "Later twentieth century",
+     "what": "Plastic, glass and refrigerators reduce demand; many workshops close."
+    },
+    {
+     "when": "2013",
+     "what": "UNESCO lists kimjang, the making and sharing of kimchi."
+    },
+    {
+     "when": "2024",
+     "what": "A related listing for jang-making follows."
+    }
+   ],
+   "src": "From household craft to workshop"
+  },
+  {
+   "type": "compare",
+   "title": "Porous jars elsewhere",
+   "columns": [
+    {
+     "head": "Botijo",
+     "points": [
+      "Spanish water jug",
+      "Cools contents by evaporation",
+      "Meant for drinking water"
+     ]
+    },
+    {
+     "head": "Onggi",
+     "points": [
+      "Korean fermentation jar",
+      "Closed with a lid",
+      "Used for long fermentation"
+     ]
+    }
+   ],
+   "src": "Porous jars elsewhere"
+  },
+  {
+   "type": "quiz",
+   "question": "How are large onggi usually built?",
+   "choices": [
+    "From coils or slabs consolidated with a paddle and anvil",
+    "In one piece thrown on a fast wheel",
+    "By pouring liquid clay into moulds",
+    "By carving them from solid stone"
+   ],
+   "answer": "Potters build the wall from coils or slabs and beat the outside with a wooden paddle while holding an anvil against the inside.",
+   "src": "Coils and paddles"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Onggi are porous, ash-glazed Korean jars for kimchi, soy sauce and pastes.",
+    "They are coil-built and paddled, not thrown whole on a wheel.",
+    "Factory containers cut demand, yet handmade jars survive, for example in Ulsan."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

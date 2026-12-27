@@ -1,0 +1,57 @@
+{
+ "id": "polar-exploration-fram-ship",
+ "title": "Fram (Ship)",
+ "domain": "Polar Exploration",
+ "checkedAt": "2026-12-27T15:56:27Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Fram_%28ship%29",
+ "wikipediaTitle": "Fram (ship)",
+ "file": "File:Amundsen-Fram.jpg",
+ "w": 960,
+ "h": 736,
+ "license": "Public domain",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Amundsen-Fram.jpg/960px-Amundsen-Fram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Amundsen-Fram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "",
+ "usageTerms": "Public domain",
+ "author": "UnknownUnknown ,, Archival Photograph by Mr. Steve Nicklas, NOS, NGS",
+ "credit": "photolib.noaa.gov, From Amundsen, Roald: The South Pole, Vol. I, first published by John Murray, London 1912. Photo facing page 170",
+ "description": "A photograph Roald Amundsen's South Pole expedition ship Fram, under sail in Antarctic waters",
+ "date": "December 1911",
+ "attributionRequired": "false",
+ "attributionText": "Foto/Bild: UnknownUnknown ,, Archival Photograph by Mr. Steve Nicklas, NOS, NGS, Public domain, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Amundsen-Fram.jpg",
+ "origW": 1472,
+ "origH": 1128,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Fram 1893-1896 engineering drawing.jpg",
+   "w": 960,
+   "h": 467,
+   "license": "Public domain",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Fram_1893-1896_engineering_drawing.jpg/960px-Fram_1893-1896_engineering_drawing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Fram_1893-1896_engineering_drawing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "",
+   "usageTerms": "Public domain",
+   "author": "Dr. Mirko Junge",
+   "credit": "Own work",
+   "description": "Engineering drawing Fram. Fram Museum, Oslo, Norway.",
+   "date": "2010-07-15",
+   "attributionRequired": "false",
+   "attributionText": "Foto/Bild: Dr. Mirko Junge, Public domain, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Fram_1893-1896_engineering_drawing.jpg",
+   "origW": 5416,
+   "origH": 2632,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Fram on the high seas, 1910.webp",
+   "reason": "keine imageinfo",
+   "license": ""
+  }
+ ]
+}

@@ -116,7 +116,7 @@ def overlap(a, b, n=8):
     wa = a.lower().split(); wb = b.lower().split()
     g = {" ".join(wb[i:i + n]) for i in range(len(wb) - n + 1)}
     return sum(1 for i in range(len(wa) - n + 1) if " ".join(wa[i:i + n]) in g) / max(1, len(wa) - n + 1)
-def one(w, prompt_set="v2"):
+def one(w, prompt_set="v2", with_slides=False):
     src = built = None
     if w.get("source"):
         try: src, rev = wp_extract(w["source"]["wikipedia"]); w["source"]["revid"] = rev
@@ -133,6 +133,11 @@ def one(w, prompt_set="v2"):
     rec = dict(id=w["id"], title=w["title"], path=w["path"], tier=w["tier"], markdown=body, related=[x.strip() for x in rel.group(1).split("|")] if rel else [],
                ai_generated=True, source=w.get('source'), model=MODEL, prompt_version=built["version"] if built else PROMPT_VERSION, created=time.strftime("%F %T"), gate_problems=prob)
     (d / (w["id"] + ".json")).write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
+    if with_slides and not prob and not STOP.is_set():   # Aufruf 2 (Stufe slides): fertiger Artikeltext komplett im User-Prompt
+        try:
+            import alex_slides as S
+            S.make_for_record(w["id"], w["title"], body)
+        except Exception as e: log(f"slides {w['id']}: {str(e)[:80]}")
     return w["id"], ("gate_failed" if prob else "drafted")
 def run(a):
     if STOPFILE.exists(): sys.exit("work/STOP vorhanden, nichts gestartet")
@@ -140,6 +145,11 @@ def run(a):
     with lock("run"): _run(a)
 def pick(cat, a):
     t = [w for w in cat if w["status"] == "planned" and (not a.domain or w["domain"] == a.domain) and (not a.priority or w.get("priority") == a.priority) and (not a.type or w.get("type") == a.type)]
+    if getattr(a, "domains_new", False): t = [w for w in t if w.get("ext") and w.get("tier") == "normal"]   # nur neue Domaenen, nur normal
+    if getattr(a, "from_list", None):   # Datei mit Id oder Titel je Zeile; Reihenfolge der Datei gilt
+        want = [x.strip() for x in pathlib.Path(a.from_list).read_text(encoding="utf-8").splitlines() if x.strip() and not x.startswith("#")]
+        key = {w["id"]: w for w in t}; key.update({w["title"]: w for w in t})
+        return [key[x] for x in want if x in key][: a.limit]
     return sorted(t, key=lambda w: w.get("priority", 2))[: a.limit]   # stabil: gleiche Prioritaet = Katalogreihenfolge
 def dry(a):
     todo = pick(load_catalog(), a); n = 0
@@ -152,8 +162,10 @@ def dry(a):
 def _run(a):
     cat = load_catalog(); todo = pick(cat, a)
     by = {w["id"]: w for w in cat}; fails = 0
+    if a.with_slides: a.workers = 1   # Folien-Aufruf immer einzeln, nie parallel
+    log(f"run: {len(todo)} Themen, prompt-set {a.prompt_set}, with-slides {a.with_slides}")
     with cf.ThreadPoolExecutor(max(1, min(MAX_WORKERS, a.workers))) as ex:
-        for n, (i, st) in enumerate(ex.map(lambda w: one(w, a.prompt_set), todo), 1):
+        for n, (i, st) in enumerate(ex.map(lambda w: one(w, a.prompt_set, a.with_slides), todo), 1):
             beat()
             if STOP.is_set() and st is None: log("Halt"); ex.shutdown(wait=False, cancel_futures=True); break
             if st is None: fails += 1; log("keine Antwort " + i)
@@ -173,6 +185,9 @@ def status():
     from collections import Counter
     c = load_catalog(); print(len(c), dict(Counter(w["status"] for w in c))); print(dict(Counter(w["tier"] for w in c)))
 if __name__ == "__main__":
+    try: sys.stdout.reconfigure(encoding="utf-8")
+    except Exception: pass
     ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["init", "run", "status", "regate"]); ap.add_argument("--limit", type=int, default=10**9); ap.add_argument("--domain"); ap.add_argument("--workers", type=int, default=2)
     ap.add_argument("--prompt-set", choices=["v2", "v3"], default="v2"); ap.add_argument("--priority", type=int); ap.add_argument("--type"); ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--with-slides", action="store_true", help="nach jedem bestandenen Gate sofort Aufruf 2 (Folien) einzeln ausfuehren"); ap.add_argument("--domains-new", action="store_true", help="nur Themen der neuen Domaenen (ext), nur Tier normal"); ap.add_argument("--from-list", help="Datei mit Themen-Id oder Titel je Zeile")
     a = ap.parse_args(); {"init": init, "status": status, "regate": regate}.get(a.cmd, lambda: run(a))() if a.cmd != "run" else run(a)

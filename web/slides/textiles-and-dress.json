@@ -1,0 +1,182 @@
+{
+ "v": 1,
+ "id": "textiles-and-dress",
+ "title": "Textiles and Dress",
+ "hook": "Every garment starts as a fibre from a plant, an animal or a laboratory, and the technique that joins it decides how the cloth behaves.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "6500 BCE",
+     "label": "Approximate date of the oldest nalbinding fragment"
+    },
+    {
+     "value": "1856",
+     "label": "Perkin makes mauveine, an early synthetic dye"
+    },
+    {
+     "value": "1873",
+     "label": "Patent for riveted work trousers"
+    },
+    {
+     "value": "Cotton",
+     "label": "Seed fibre separated by ginning"
+    },
+    {
+     "value": "Flax",
+     "label": "Stem plant that gives linen after retting"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Fibres from plants and animals",
+   "src": "Fibres and how they are prepared",
+   "items": [
+    {
+     "label": "Cotton",
+     "text": "Cling to the seed; separated by ginning"
+    },
+    {
+     "label": "Linen",
+     "text": "From the flax stem, loosened by retting"
+    },
+    {
+     "label": "Ramie",
+     "text": "Strong but stiff; often blended with cotton"
+    },
+    {
+     "label": "Wool",
+     "text": "Shorn from sheep"
+    },
+    {
+     "label": "Qiviut",
+     "text": "Underwool of the musk ox, combed out"
+    },
+    {
+     "label": "Silk",
+     "text": "Reeled from the silkworm cocoon"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "From fibre to cloth",
+   "src": "Spinning, dyeing and weaving",
+   "steps": [
+    {
+     "head": "Spin",
+     "text": "Twist fibres into a continuous yarn by spindle or wheel"
+    },
+    {
+     "head": "Dye",
+     "text": "Colour the yarn or the finished cloth"
+    },
+    {
+     "head": "Weave",
+     "text": "Interlace warp and weft threads on a loom"
+    },
+    {
+     "head": "Choose a structure",
+     "text": "Plain weave goes over one thread; twill gives a diagonal rib"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Knitting and nalbinding",
+   "src": "Knitting, nalbinding and other techniques",
+   "columns": [
+    {
+     "head": "Knitting",
+     "points": [
+      "Loops formed with two or more needles",
+      "Can be unravelled row by row",
+      "Earliest accepted socks date to about the eleventh century"
+     ]
+    },
+    {
+     "head": "Nalbinding",
+     "points": [
+      "One large needle and short lengths of yarn",
+      "Fabric does not run if a thread breaks",
+      "Oldest fragment dated to about 6500 BCE"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Garments and what they signal",
+   "src": "Garments and their meanings",
+   "items": [
+    {
+     "label": "Toga",
+     "text": "Wool drape worn by male Roman citizens"
+    },
+    {
+     "label": "Kimono",
+     "text": "T-shaped robe closed left over right"
+    },
+    {
+     "label": "Jeans",
+     "text": "Cotton twill workwear, patented in 1873"
+    },
+    {
+     "label": "Mourning dress",
+     "text": "Black crepe in Victorian Britain; white in parts of East Asia"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Why little cloth survives",
+   "src": "Preservation and surviving evidence",
+   "bullets": [
+    {
+     "term": "rot",
+     "text": "Textiles rot quickly in damp soil."
+    },
+    {
+     "term": "deserts",
+     "text": "Cloth survives mainly in dry deserts, frozen graves or waterlogged sites."
+    },
+    {
+     "term": "fibulae",
+     "text": "Loom weights, spindle whorls and fibulae last longer than the cloth."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Check yourself",
+   "question": "What is a practical difference between nalbound fabric and knitting?",
+   "choices": [
+    "Nalbound fabric does not run if a thread breaks",
+    "Nalbinding needs a loom",
+    "Nalbinding uses felting",
+    "Knitting uses a single large needle"
+   ],
+   "answer": "Each nalbound loop is passed through earlier ones, so the fabric does not run if a thread breaks; knitting can be unravelled row by row.",
+   "src": "Knitting, nalbinding and other techniques"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Fibres are prepared, spun, dyed and joined by weaving, knitting, nalbinding or felting.",
+    "Garments such as the toga, kimono and jeans mark status, occupation and belief.",
+    "Cloth rots, so ancient evidence comes from dry, frozen or waterlogged sites and from durable tools."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

@@ -34,6 +34,36 @@ ok(D.stats.total === ids.length && D.stats.domains.reduce((a, d) => a + d.total,
 let size = 0; (function walk(d) { for (const f of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, f.name); f.isDirectory() ? walk(p) : size += fs.statSync(p).size; } })(W(''));
 ok(size < 15e6, 'web/ gesamt ' + (size / 1e6).toFixed(1) + ' MB (< 15 MB)');
 
+// ---------- 1b. Lehr-Folien-JSON ----------
+console.log('\n== Lehr-Folien (web/slides) ==');
+{
+  const TYPES = new Set(['keyfacts', 'timeline', 'bullets', 'definition', 'compare', 'process', 'callout', 'list', 'quiz', 'summary']);
+  const sd = path.join(ROOT, 'web', 'slides'); const sf = fs.existsSync(sd) ? fs.readdirSync(sd).filter(f => f.endsWith('.json')) : [];
+  ok(sf.length >= 3, 'web/slides: ' + sf.length + ' Folien-JSON');
+  for (const f of sf) {
+    let j; try { j = J(path.join(sd, f)); } catch (e) { ok(false, f + ' gueltiges JSON'); continue; }
+    const id = f.replace(/\.json$/, '');
+    ok(j.id === id && j.hook && Array.isArray(j.slides) && j.slides.length >= 4 && j.slides.every(s => TYPES.has(s.type)), id + ': Schema (id, hook, Typen bekannt, >= 4 Folien)');
+    ok(j.slides.some(s => s.type === 'quiz') && j.slides.some(s => s.type === 'summary'), id + ': Quiz + Zusammenfassung vorhanden');
+    ok(!/https?:\/\/|<[a-z\/][^>]*>/i.test(JSON.stringify(j)), id + ': keine URLs/HTML');
+    const jsf = path.join(sd, id + '.js'); const sb = { window: {} };
+    try { vm.runInNewContext(fs.readFileSync(jsf, 'utf8'), sb); ok(JSON.stringify(sb.window.ALEX_SLIDES[id]) === JSON.stringify(j), id + ': .js (file://-Fallback) = .json'); } catch (e) { ok(false, id + '.js: ' + e.message); }
+  }
+}
+
+// ---------- 1c. Bilder (Wikimedia Commons) ----------
+console.log('\n== Bilder (web/data/images.json) ==');
+{
+  let im = {}; try { im = J(W('data/images.json')); ok(true, 'images.json gueltig (' + Object.keys(im).length + ' Eintraege)'); } catch (e) { ok(false, 'images.json: ' + e.message); }
+  try { const sb = { window: {} }; vm.runInNewContext(fs.readFileSync(W('data/images.js'), 'utf8'), sb); ok(JSON.stringify(sb.window.ALEX.images) === JSON.stringify(im), 'images.js (file://-Fallback) = images.json'); } catch (e) { ok(false, 'images.js: ' + e.message); }
+  const all = []; for (const [k, v] of Object.entries(im)) { all.push([k, v]); (v.more || []).forEach(m => all.push([k + '#more', m])); }
+  const hostOk = u => { try { const x = new URL(u); return x.protocol === 'https:' && (x.hostname === 'upload.wikimedia.org' || x.hostname === 'thumb.wikimedia.org') && /^\/wikipedia\/(commons|en)\//.test(x.pathname); } catch (e) { return false; } };
+  ok(all.every(([k, v]) => hostOk(v.thumb) && v.w >= 50 && v.h >= 50 && v.license && v.commonsUrl && /^https:\/\/commons\.wikimedia\.org\//.test(v.commonsUrl)), 'images.json: nur Wikimedia-Thumbs, Masse, Lizenz, Commons-Link');
+  ok(Object.keys(im).every(k => ids.includes(k)), 'images.json: nur Artikel, die es gibt');
+  const SENS = new Set(cat.filter(c => c.tier === 'sensitive').map(c => c.id));
+  ok(Object.keys(im).every(k => !SENS.has(k)), 'images.json: kein Bild bei sensiblen Artikeln');
+}
+
 // ---------- 2. search quality ----------
 console.log('\n== Suchtests ==');
 const S = require(W('search.js'));
@@ -124,6 +154,41 @@ async function smoke() {
     // ---------- Slides-Lesemodus ----------
     const key = async (k, code) => { await c.send('Input.dispatchKeyEvent', { type: 'keyDown', key: k, text: k.length === 1 ? k : undefined, code: code || k }); await c.send('Input.dispatchKeyEvent', { type: 'keyUp', key: k, code: code || k }); await sl(250); };
     const AID = 'artificial-intelligence-ai-foundations-turing-test';
+    // ---------- Bilder im Artikel (Wikimedia Commons) ----------
+    const IM = J(W('data/images.json')); const SENSID = (cat.find(c => c.tier === 'sensitive' && !IM[c.id]) || {}).id;
+    const imgWait = async () => { for (let i = 0; i < 25; i++) { if (await c.ev(`(function(){var i=document.querySelector('.aimg-i');return !i||i.complete})()`)) break; await sl(300); } };
+    for (const iid of ['middle-ages-al-jazari', 'biology-and-nature-welwitschia']) {
+      await nav('#/a/' + iid, 1500); await imgWait();
+      const o = JSON.parse(await c.ev(`(function(){var f=document.querySelector('.abody figure.aimg-fig, .aimg figure');var i=document.querySelector('.aimg-i');var cap=f&&f.querySelector('figcaption');var lic=cap&&cap.querySelector('a.lic');var cm=cap&&cap.querySelector('a.cm');var wp=document.querySelector('.aimg .wpbtn');var nt=document.querySelector('.aimg-note a');
+        return JSON.stringify({fig:!!f,lazy:i&&i.getAttribute('loading'),w:i&&i.getAttribute('width'),h:i&&i.getAttribute('height'),alt:i&&i.alt,h1:document.querySelector('h1').textContent,lic:lic&&lic.href,licT:cap&&cap.querySelector('.lic')&&cap.querySelector('.lic').textContent,licRel:lic&&lic.rel,cm:cm&&cm.href,cmT:cm&&cm.textContent,cmTarget:cm&&cm.target,cmRel:cm&&cm.rel,ref:i&&i.getAttribute('referrerpolicy'),wp:wp&&wp.href,wpT:wp&&wp.textContent,wpRel:wp&&wp.rel,note:nt&&nt.href,noteT:document.querySelector('.aimg-note')&&document.querySelector('.aimg-note').textContent,thx:(document.querySelector('.aimg-thx')||{}).textContent,donate:!!document.querySelector('.aimg-thx a[href="https://donate.wikimedia.org"]'),src:i&&i.src})})()`));
+      const e = IM[iid];
+      ok(o.fig && o.lazy === 'lazy' && o.w == e.w && o.h == e.h && o.alt === o.h1, iid + ': Bild als figure, loading=lazy, width/height aus Daten, alt = Titel');
+      ok(/^https:\/\/upload\.wikimedia\.org\//.test(o.src), iid + ': Bild-Host upload.wikimedia.org');
+      ok((e.licenseUrl ? (o.lic && /noopener/.test(o.licRel)) : true) && o.licT === e.license && o.cm === e.commonsUrl && o.cmT === 'Wikimedia Commons' && o.cmTarget === '_blank' && /noopener noreferrer/.test(o.cmRel), iid + ': Caption mit verlinkter Lizenz (' + o.licT + ') und Commons-Link (neuer Tab, noopener)');
+      ok(o.wp === e.wikipediaUrl && o.wpT === 'Auf Wikipedia lesen \u2197' && /noopener/.test(o.wpRel), iid + ': Button "Auf Wikipedia lesen" -> ' + e.wikipediaUrl);
+      ok(/Bildzuordnung automatisch/.test(o.noteT) && o.note === 'https://github.com/Babybounce500/alexandria/issues' && /Danke an die Freiwilligen/.test(o.thx) && o.donate && o.ref === 'no-referrer-when-downgrade', iid + ': Hinweis "Bildzuordnung automatisch", Dank-Text, Spendenlink, referrerpolicy');
+      ok(await c.ev(`!document.querySelector('.aimg img[src*="wikipedia.org/static"], img[src*="logo"]') && !/Wikipedia-Logo/.test(document.body.innerHTML)`), iid + ': kein Wikipedia-Logo');
+      if (iid === 'middle-ages-al-jazari') {
+        ok(await c.ev(`(function(){var a=document.querySelector('.aimg').getBoundingClientRect(),b=document.querySelector('.abody > p, .abody p').getBoundingClientRect();return a.left>=b.left+b.width*0.5-2 || getComputedStyle(document.querySelector('.aimg')).float==='right'})()`), 'Artikelbild liegt rechts neben dem Intro (Desktop)'); await c.shot(out + '/alex-img-article-1280.png');
+        await c.ev(`document.querySelector('.aimg-open').click()`); await sl(600);
+        ok(await c.ev(`!!document.querySelector('.lb .lb-img') && document.querySelector('.lb .lb-cap a.cm') && document.querySelector('.lb .lb-cap').textContent.length>10 && document.body.classList.contains('lb-on')`), 'Lightbox: Klick oeffnet Bild + Caption bleibt sichtbar'); await c.shot(out + '/alex-img-lightbox-1280.png');
+        await key('Escape', 'Escape'); await sl(300);
+        ok(await c.ev(`!document.querySelector('.lb') && !document.body.classList.contains('lb-on') && !!document.querySelector('.abody')`), 'Lightbox: Esc schliesst (Artikel bleibt)');
+        // onerror: Bild ausblenden, Layout stabil
+        await c.ev(`document.querySelector('.aimg-i').dispatchEvent(new Event('error'))`); await sl(200);
+        ok(await c.ev(`document.querySelector('.aimg-fig').hidden && document.querySelector('.aimg').classList.contains('noimg') && getComputedStyle(document.querySelector('.aimg')).float==='none' && document.documentElement.scrollWidth<=window.innerWidth+2`), 'onerror: Bild + Caption ausgeblendet, Wikipedia-Knopf bleibt, kein Layoutbruch');
+        await c.send('Emulation.setDeviceMetricsOverride', { width: 390, height: 800, deviceScaleFactor: 2, mobile: true });
+        await nav('#/', 600); await nav('#/a/' + iid, 1500); await imgWait();
+        ok(await c.ev(`(function(){var a=document.querySelector('.aimg').getBoundingClientRect(),h=document.querySelector('.ahead').getBoundingClientRect();return getComputedStyle(document.querySelector('.aimg')).float==='none' && a.top>=h.bottom-2 && a.top<window.innerHeight*2 && document.documentElement.scrollWidth<=window.innerWidth+2})()`), 'Mobil 390 px: Bild oben ueber dem Text, kein horizontaler Scroll'); await c.shot(out + '/alex-img-article-390.png');
+        await c.send('Emulation.setDeviceMetricsOverride', { width: 1280, height: 860, deviceScaleFactor: 1, mobile: false });
+      }
+    }
+    if (SENSID) {
+      await nav('#/a/' + SENSID, 1500);
+      ok(await c.ev(`!document.querySelector('.aimg') && !document.querySelector('.abody img') && !document.querySelector('.aimg-thx') && !!document.querySelector('.abody h2')`), 'Sensibler Artikel (' + SENSID + '): kein Bild, keine Luecke, Seite wie bisher');
+    }
+    await nav('#/a/' + 'artificial-intelligence-ai-foundations-turing-test', 1500);
+
     ok(await c.ev(`!!document.getElementById('slbtn')`), 'Slides: Button "Als Slides lesen" auf Artikelseite');
     await c.ev(`document.activeElement&&document.activeElement.blur()`); await key('s', 'KeyS'); await sl(900);
     ok(await c.ev(`!!document.querySelector('.slv')`), 'Slides: Taste S oeffnet Folienmodus');
@@ -147,6 +212,98 @@ async function smoke() {
     await key('Escape', 'Escape'); await sl(900);
     ok(await c.ev(`!document.querySelector('.slv') && location.hash==='#/a/${AID}' && !!document.querySelector('.abody')`), 'Slides: Esc -> zurueck zum normalen Artikel');
     ok(await c.ev(`document.querySelectorAll('.slv script, .slv [onerror], .slv iframe').length===0`), 'Slides: kein Skript-Inhalt im DOM');
+    // ---------- Lehr-Folien (Layouts, Fragmente, Animationen, Rueckfall) ----------
+    const LID = 'middle-ages-al-jazari';
+    const lgo = async n => { await c.ev(`location.hash='#/a/${LID}/slides/${n}'`); await sl(1300); };
+    await c.ev(`localStorage.removeItem('alex-sl-mode')`);
+    await lgo(1);
+    ok(await c.ev(`document.querySelector('.sl-card').getAttribute('data-mode')==='teach' && !!document.querySelector('.sl-hook') && /KI-erstellt/.test(document.querySelector('.sl-card').textContent)`), 'Lehr-Folien: Titelfolie mit Hook + "KI-erstellt"-Hinweis'); await c.shot(out + '/alex-lehr-title-1280.png');
+    const NL = await c.ev(`+(document.querySelector('.sl-count').textContent.split('/')[1])`);
+    const types = []; const seenLayout = {};
+    for (let n = 2; n < NL; n++) {
+      await lgo(n);
+      const o = JSON.parse(await c.ev(`(function(){var c=document.querySelector('.sl-card');return JSON.stringify({t:c.getAttribute('data-type'),ov:c.scrollWidth>c.clientWidth+2,h:!!c.querySelector('.sl-h'),txt:c.textContent.length})})()`));
+      types.push(o.t);
+      ok(o.t && o.h && !o.ov && o.txt > 20, `Lehr-Folie ${n}/${NL}: Layout "${o.t}" rendert ohne Ueberlauf`);
+      if (!seenLayout[o.t]) { seenLayout[o.t] = 1; await c.shot(out + '/alex-lehr-' + o.t + '-1280.png'); }
+    }
+    ok(['keyfacts', 'timeline', 'compare', 'quiz', 'summary'].every(x => types.includes(x)), 'Lehr-Folien: Layouts keyfacts, timeline, compare, quiz, summary vorhanden (' + types.join(',') + ')');
+    await lgo(2);
+    ok(await c.ev(`document.querySelectorAll('.sl-fact').length>=3`), 'Key Facts: >= 3 Kacheln');
+    ok(await c.ev(`[...document.querySelectorAll('.sl-fact .v')].every(v=>v.textContent===v.getAttribute('data-count'))`), 'Key Facts: Zaehler endet auf dem exakten Wert');
+    ok(await c.ev(`getComputedStyle(document.querySelector('.sl-fact')).animationName!=='none'`), 'Animation: Kacheln blenden gestaffelt ein (CSS-Animation aktiv)');
+    let fragSlide = 0;
+    for (let n = 2; n < NL && !fragSlide; n++) { await lgo(n); if (await c.ev(`document.querySelectorAll('.frag').length>=2`)) fragSlide = n; }
+    ok(fragSlide > 0, 'Fragmente: Folie mit Schritten gefunden (Folie ' + fragSlide + ')');
+    if (fragSlide) {
+      await lgo(fragSlide - 1); await lgo(fragSlide);
+      const tot = await c.ev(`document.querySelectorAll('.frag').length`);
+      ok(await c.ev(`document.querySelectorAll('.frag.frag-off').length`) === tot, 'Fragmente: beim Vorwaerts-Blaettern zunaechst alle verborgen (' + tot + ')'); await c.shot(out + '/alex-lehr-frag0-1280.png');
+      const h0 = await c.ev(`location.hash`);
+      await key('ArrowRight', 'ArrowRight');
+      ok(await c.ev(`document.querySelectorAll('.frag.frag-off').length`) === tot - 1 && await c.ev(`location.hash`) === h0, 'Fragmente: Pfeil rechts blendet genau einen Schritt ein, Folie bleibt');
+      await key('a', 'KeyA'); ok(await c.ev(`document.querySelectorAll('.frag.frag-off').length===0`), 'Fragmente: Taste A zeigt alles'); await c.shot(out + '/alex-lehr-frag-all-1280.png');
+      await key('ArrowRight', 'ArrowRight'); await sl(500); ok(await c.ev(`location.hash`) !== h0, 'Fragmente: danach geht Pfeil rechts zur naechsten Folie');
+      await key('ArrowLeft', 'ArrowLeft'); await sl(400); ok(await c.ev(`document.querySelectorAll('.frag.frag-off').length===0`), 'Fragmente: Rueckwaerts zeigt Folie vollstaendig');
+    }
+    const qi = types.indexOf('quiz') + 2; await lgo(qi);
+    ok(await c.ev(`!!document.querySelector('.qbtn') && document.querySelector('.qa').classList.contains('frag-off') && document.querySelector('.qbtn').getAttribute('aria-expanded')==='false'`), 'Quiz: Antwort zunaechst verborgen'); await c.shot(out + '/alex-lehr-quiz-zu-1280.png');
+    await c.ev(`document.querySelector('.qbtn').click()`); await sl(500);
+    ok(await c.ev(`!document.querySelector('.qa').classList.contains('frag-off') && document.querySelector('.qa').textContent.length>12`), 'Quiz: Aufdecken zeigt die Antwort'); await c.shot(out + '/alex-lehr-quiz-auf-1280.png');
+    ok(await c.ev(`parseFloat(document.querySelector('.sl-ring .fg').getAttribute('stroke-dashoffset'))<parseFloat(document.querySelector('.sl-ring .fg').getAttribute('stroke-dasharray'))`), 'Fortschrittsring zeigt Fortschritt');
+    await key('v', 'KeyV'); await sl(900);
+    ok(await c.ev(`document.querySelector('.sl-card').getAttribute('data-mode')==='text' && location.hash.endsWith('/slides/1')`), 'Volltext-Modus (Taste V) schaltbar'); await key('ArrowRight', 'ArrowRight'); await sl(500);
+    ok(await c.ev(`!!document.querySelector('.sl-body') && document.querySelectorAll('.sl-body p').length>0`), 'Volltext-Modus: bisherige Textfolien (Fliesstext)'); await c.shot(out + '/alex-lehr-volltext-1280.png');
+    await key('v', 'KeyV'); await sl(900); ok(await c.ev(`document.querySelector('.sl-card').getAttribute('data-mode')==='teach'`), 'Zurueck in den Lehr-Modus');
+    await c.ev(`location.hash='#/a/${AID}/slides/1'`); await sl(1000);
+    ok(await c.ev(`/automatisch/.test(document.querySelector('.sl-card').textContent) && !!document.querySelector('.sl-hook')`), 'Rueckfall "auto": Artikel ohne Folien-JSON bekommt automatische Lehr-Folien');
+    const nAuto = await c.ev(`+(document.querySelector('.sl-count').textContent.split('/')[1])`); ok(nAuto >= 5, 'Rueckfall: ' + nAuto + ' Folien');
+    await c.ev(`location.hash='#/a/${AID}/slides/3'`); await sl(900); await c.shot(out + '/alex-lehr-auto-1280.png');
+    ok(await c.ev(`!!document.querySelector('.sl-card').getAttribute('data-type')`), 'Rueckfall: Lehr-Layout statt Rohtext');
+    // ---------- Bilder in Folien ----------
+    await lgo(1);
+    for (let i = 0; i < 25 && !(await c.ev(`(function(){var i=document.querySelector('.sl-card .sl-img');return !i||i.complete})()`)); i++) await sl(300);
+    {
+      const o = JSON.parse(await c.ev(`(function(){var c=document.querySelector('.sl-card'),f=c.querySelector('.sl-fig'),i=f&&f.querySelector('img');var r=i&&i.getBoundingClientRect();
+        var overlay=false;if(r){[...c.children].forEach(function(n){if(n===f)return;var q=n.getBoundingClientRect();if(q.width&&q.height&&q.left<r.right-1&&q.right>r.left+1&&q.top<r.bottom-1&&q.bottom>r.top+1)overlay=true});}
+        var cap=f&&f.querySelector('figcaption');
+        return JSON.stringify({has:c.classList.contains('has-img'),f:!!f,overlay:overlay,cap:cap&&cap.textContent,lic:!!(cap&&cap.querySelector('a.lic')),cm:!!(cap&&cap.querySelector('a.cm')),pos:getComputedStyle(i).position,bg:getComputedStyle(c).backgroundImage.indexOf('url('),loading:i&&i.getAttribute('loading'),inCard:!!(i&&c.contains(i)),w:r&&r.width})})()`));
+      ok(o.has && o.f && !o.overlay && o.bg < 0 && o.pos === 'static', 'Folien-Titelbild: eigener Bereich, kein Text ueber dem Bild, kein Hintergrundbild');
+      ok(/Wikimedia Commons/.test(o.cap || '') && o.cm && / \u00b7 /.test(o.cap), 'Folien-Titelbild: Caption "Urheber \u00b7 Lizenz \u00b7 Commons" mit Links (' + (o.cap || '').slice(0, 70) + ')');
+      await c.shot(out + '/alex-img-slide-title-1280.png');
+      await c.ev(`document.querySelector('.sl-card .sl-img').dispatchEvent(new Event('error'))`); await sl(200);
+      ok(await c.ev(`!document.querySelector('.sl-card.has-img') && document.querySelector('.sl-fig').hidden && document.querySelector('.sl-card').scrollWidth<=document.querySelector('.sl-card').clientWidth+2`), 'Folien onerror: Bild ausgeblendet, Layout stabil');
+      await key('v', 'KeyV'); await sl(900);
+      ok(await c.ev(`document.querySelector('.sl-card').getAttribute('data-mode')==='text' && !!document.querySelector('.sl-card .sl-fig img')`), 'Volltext-Folien (V): Titelfolie hat ebenfalls das Bild'); await c.shot(out + '/alex-img-slide-text-1280.png');
+      await key('v', 'KeyV'); await sl(900);
+      let secFig = 0;
+      for (let n = 2; n < NL; n++) { await lgo(n); if (await c.ev(`!!document.querySelector('.sl-row .sl-fig')`)) { secFig = n; break; } }
+      ok(secFig > 0 && await c.ev(`(function(){var f=document.querySelector('.sl-row .sl-fig'),i=f.querySelector('img'),m=document.querySelector('.sl-rowmain').getBoundingClientRect(),r=f.getBoundingClientRect();return r.left>=m.right-2 && i.getBoundingClientRect().width<=700 && /Wikimedia Commons/.test(f.textContent)})()`), 'Abschnittsfolie mit kleinem Bild (more[]) neben dem Text, Caption (Folie ' + secFig + ')'); await c.shot(out + '/alex-img-slide-section-1280.png');
+      await key('End', 'End'); await sl(500);
+      ok(await c.ev(`(function(){var b=document.querySelector('.sl-card[data-kind=end] a.wpbtn');return !!b&&b.textContent==='Auf Wikipedia lesen \u2197'&&b.href.indexOf('https://en.wikipedia.org/')===0&&/Danke an die Freiwilligen/.test(document.querySelector('.sl-thx').textContent)})()`), 'Schlussfolie: Wikipedia-Button + Dankzeile'); await c.shot(out + '/alex-img-slide-end-1280.png');
+      ok(await c.ev(`(function(){var h=new Set();document.querySelectorAll('img').forEach(function(i){h.add(new URL(i.src).hostname)});return [...h].every(function(x){return x==='upload.wikimedia.org'})})()`), 'Alle <img> laden nur von upload.wikimedia.org');
+      ok(await c.ev(`performance.getEntriesByType('resource').every(function(e){var h=new URL(e.name).hostname;return h===''||h==='upload.wikimedia.org'})`), 'Netzwerk: keine Ressource ausser upload.wikimedia.org (und lokal)');
+      await c.send('Emulation.setDeviceMetricsOverride', { width: 390, height: 800, deviceScaleFactor: 2, mobile: true });
+      await lgo(1); await sl(800);
+      ok(await c.ev(`document.documentElement.scrollWidth<=window.innerWidth+2 && document.querySelector('.sl-card').scrollWidth<=document.querySelector('.sl-card').clientWidth+2 && !!document.querySelector('.sl-fig')`), 'Folien-Titelbild 390 px: Bild vorhanden, kein horizontaler Scroll'); await c.shot(out + '/alex-img-slide-title-390.png');
+      if (secFig) { await lgo(secFig); ok(await c.ev(`document.querySelector('.sl-card').scrollWidth<=document.querySelector('.sl-card').clientWidth+2`), 'Abschnittsfolie mit Bild 390 px: kein horizontaler Scroll'); await c.shot(out + '/alex-img-slide-section-390.png'); }
+      await c.send('Emulation.setDeviceMetricsOverride', { width: 1280, height: 860, deviceScaleFactor: 1, mobile: false });
+    }
+    await c.ev(`location.hash='#/a/${AID}/slides/1'`); await sl(500);
+    await c.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }] });
+    await c.ev(`location.hash='#/a/${LID}/slides/1'`); await sl(500); await lgo(2);
+    ok(await c.ev(`getComputedStyle(document.querySelector('.sl-fact')).animationName==='none'`), 'reduced motion: keine Animation auf Kennzahlen');
+    ok(await c.ev(`[...document.querySelectorAll('.sl-fact .v')].every(v=>v.textContent===v.getAttribute('data-count'))`), 'reduced motion: Zaehler zeigt sofort den Endwert');
+    if (fragSlide) { await lgo(fragSlide - 1); await lgo(fragSlide); ok(await c.ev(`document.querySelectorAll('.frag.frag-off').length===0 && document.querySelectorAll('.frag').length>=2`), 'reduced motion: Fragmente sofort vollstaendig sichtbar'); }
+    await c.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'no-preference' }] });
+    ok(await c.ev(`document.querySelectorAll('.slv iframe, .slv script, .slv [onerror], .slv img:not(.sl-img)').length===0 && [...document.querySelectorAll('.slv img')].every(i=>/^https:\\/\\/upload\\.wikimedia\\.org\\//.test(i.src))`), 'Lehr-Folien: kein HTML-Inhalt im DOM (Bilder nur sl-img von upload.wikimedia.org)');
+    await c.send('Emulation.setDeviceMetricsOverride', { width: 390, height: 800, deviceScaleFactor: 2, mobile: true });
+    for (const [n, nm] of [[1, 'title'], [2, 'keyfacts'], [4, 'timeline'], [5, 'compare']]) { await lgo(n); ok(await c.ev(`document.documentElement.scrollWidth<=window.innerWidth+2 && document.querySelector('.sl-card').scrollWidth<=document.querySelector('.sl-card').clientWidth+2`), 'Lehr-Folie 390 px (' + nm + '): kein horizontaler Scroll'); await c.shot(out + '/alex-lehr-' + nm + '-390.png'); }
+    await c.send('Emulation.setDeviceMetricsOverride', { width: 3840, height: 2160, deviceScaleFactor: 1, mobile: false });
+    for (const [n, nm] of [[1, 'title'], [2, 'keyfacts'], [4, 'timeline'], [5, 'compare']]) { await lgo(n); ok(await c.ev(`document.documentElement.scrollWidth<=window.innerWidth+2`), 'Lehr-Folie 4K (' + nm + '): kein horizontaler Scroll'); await c.shot(out + '/alex-lehr-' + nm + '-4k.png'); }
+    await c.ev(`document.documentElement.setAttribute('data-theme','light')`); await lgo(2); await c.shot(out + '/alex-lehr-keyfacts-hell-4k.png'); await c.ev(`document.documentElement.setAttribute('data-theme','dark')`);
+    await c.send('Emulation.setDeviceMetricsOverride', { width: 1280, height: 860, deviceScaleFactor: 1, mobile: false });
+    await c.ev(`location.hash='#/a/${AID}/slides/1'`); await sl(500);
     await c.send('Emulation.setDeviceMetricsOverride', { width: 390, height: 800, deviceScaleFactor: 2, mobile: true });
     await c.ev(`location.hash='#/a/${AID}/slides/3'`); await sl(900); await c.shot(out + '/alex-slides-mobile.png');
     ok(await c.ev(`document.documentElement.scrollWidth<=window.innerWidth+2 && document.querySelector('.sl-card').scrollWidth<=document.querySelector('.sl-card').clientWidth+2`), 'Slides mobil 390 px: kein horizontaler Scroll');

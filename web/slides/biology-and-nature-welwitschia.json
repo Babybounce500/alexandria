@@ -1,0 +1,158 @@
+{
+ "v": 1,
+ "id": "biology-and-nature-welwitschia",
+ "title": "Welwitschia",
+ "hook": "A desert plant with just two leaves that never shed can live for about 2,000 years.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "Namib Desert",
+     "label": "only place where it grows"
+    },
+    {
+     "value": "2",
+     "label": "permanent leaves for its whole life"
+    },
+    {
+     "value": "4 metres",
+     "label": "leaf length"
+    },
+    {
+     "value": "2,000 years",
+     "label": "possible oldest age"
+    },
+    {
+     "value": "1859",
+     "label": "documented by Friedrich Welwitsch"
+    },
+    {
+     "value": "6.8 gigabases",
+     "label": "genome size"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Two leaves for a lifetime",
+   "bullets": [
+    {
+     "term": "leaves",
+     "text": "The two leaves grow from a disc-shaped woody crown and can reach 4 metres in length."
+    },
+    {
+     "term": "crown",
+     "text": "The crown can be up to a metre wide, and the largest known individual is 2.77 metres across."
+    },
+    {
+     "term": "age",
+     "text": "Many individuals are hundreds of years old, and the oldest may be about 2,000 years old."
+    }
+   ],
+   "src": "Two leaves for a lifetime"
+  },
+  {
+   "type": "process",
+   "title": "Living on fog and groundwater",
+   "steps": [
+    {
+     "head": "Fog",
+     "text": "Fog drifting in from the Atlantic Ocean contributes about 50 millimetres of water a year."
+    },
+    {
+     "head": "Groundwater",
+     "text": "Populations often grow near ephemeral water sources, suggesting dependence on groundwater as well as fog."
+    }
+   ],
+   "src": "Living on fog and groundwater"
+  },
+  {
+   "type": "compare",
+   "title": "Male and female plants",
+   "columns": [
+    {
+     "head": "Male",
+     "points": [
+      "Male and female plants are separate.",
+      "It produces cones."
+     ]
+    },
+    {
+     "head": "Pollination",
+     "points": [
+      "Insects carry the pollen, among them flies and a few species of bees and wasps.",
+      "A role for true bugs has been suggested but not demonstrated."
+     ]
+    }
+   ],
+   "src": "Male and female plants"
+  },
+  {
+   "type": "timeline",
+   "title": "History and names",
+   "events": [
+    {
+     "when": "1859",
+     "what": "Friedrich Welwitsch documented the plant in Angola."
+    },
+    {
+     "when": "1910",
+     "what": "The name was formally conserved at the International Botanical Congress in Brussels."
+    },
+    {
+     "when": "2021",
+     "what": "The genome was reported to be about 98 percent sequenced."
+    }
+   ],
+   "src": "History and names"
+  },
+  {
+   "type": "bullets",
+   "title": "Threats and protection",
+   "bullets": [
+    {
+     "term": "Threats",
+     "text": "Threats include overgrazing, disease, off-road vehicles and collection."
+    },
+    {
+     "term": "CITES",
+     "text": "Trade is regulated under CITES, the convention on international trade in endangered species."
+    },
+    {
+     "term": "coat of arms",
+     "text": "The plant appears on Namibia's coat of arms."
+    }
+   ],
+   "src": "Threats and protection"
+  },
+  {
+   "type": "quiz",
+   "question": "Why is Welwitschia not wind pollinated?",
+   "choices": [
+    "Because insects carry the pollen",
+    "Because the wind is too strong",
+    "Because it has no cones",
+    "Because it grows near water"
+   ],
+   "answer": "Botanists report that insects carry the pollen, among them flies and a few species of bees and wasps.",
+   "src": "Male and female plants"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Welwitschia grows only in the Namib Desert and has two permanent leaves.",
+    "It can live for hundreds of years and may reach about 2,000 years old.",
+    "It is dioecious, insect pollinated, and its trade is regulated under CITES."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 15:11:29",
+  "tries": 1
+ }
+}

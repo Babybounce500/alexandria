@@ -1,0 +1,62 @@
+{
+ "id": "earth-and-space-jantar-mantar",
+ "title": "Jantar Mantar",
+ "domain": "Earth and Space",
+ "checkedAt": "2026-12-27T14:16:29Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Jantar_Mantar",
+ "wikipediaTitle": "Jantar Mantar",
+ "file": "File:Jantar Mantar at Jaipur.jpg",
+ "w": 960,
+ "h": 604,
+ "license": "Public domain",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Jantar_Mantar_at_Jaipur.jpg/960px-Jantar_Mantar_at_Jaipur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Jantar_Mantar_at_Jaipur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "",
+ "usageTerms": "Public domain",
+ "author": "Knowledge Seeker",
+ "credit": "Own work (I, Knowledge Seeker, took this photograph on December 26, 2002.)",
+ "description": "Taken from the observation platform at the top of the Jantar Mantar, showing smaller architectural sundials. The Jantar Mantar is a collection of architectural astronomical instruments, built by Maharaja Jai Singh II at his then new capital of Jaipur between 1727 and 1733. The City Palace behind then Govindji Temple. Nahargarh Fort on Hill.",
+ "date": "2002-12-26",
+ "attributionRequired": "false",
+ "attributionText": "Foto/Bild: Knowledge Seeker, Public domain, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Jantar_Mantar_at_Jaipur.jpg",
+ "origW": 1984,
+ "origH": 1248,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Crab Nebula.jpg",
+   "w": 960,
+   "h": 960,
+   "license": "Public domain",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Crab_Nebula.jpg/960px-Crab_Nebula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/0/00/Crab_Nebula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "",
+   "usageTerms": "Public domain",
+   "author": "NASA, ESA, J. Hester and A. Loll (Arizona State University)",
+   "credit": "A Giant Hubble Mosaic of the Crab Nebula",
+   "description": "This is a mosaic image, one of the largest ever taken by NASA's Hubble Space Telescope, of the Crab Nebula, a six-light-year-wide expanding remnant of a star's supernova explosion. Japanese and Chinese astronomers recorded this violent event in 1054 CE. The orange filaments are the tattered remains of the star and consist mostly of hydrogen. The rapidly spinning neutron star embedded in the center",
+   "date": "2005-12-01",
+   "attributionRequired": "false",
+   "attributionText": "Foto/Bild: NASA, ESA, J. Hester and A. Loll (Arizona State University), Public domain, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg",
+   "origW": 3864,
+   "origH": 3864,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:He1523a.jpg",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY 4.0"
+  },
+  {
+   "file": "File:Jantar Mantar Delhi 27-05-2005.jpg",
+   "reason": "keine Namensnennung moeglich (Urheber fehlt)",
+   "license": "CC BY-SA 3.0"
+  }
+ ]
+}

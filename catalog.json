@@ -5861,7 +5861,7 @@
    "Seafaring and Navigation"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "concept",
   "purpose": "overview: ships, navigation and life at sea",
@@ -5875,7 +5875,7 @@
    "Textiles and Dress"
   ],
   "domain": "Textiles and Dress",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "concept",
   "purpose": "overview: fibres, techniques and clothing",
@@ -5889,7 +5889,7 @@
    "Mythology and Folklore"
   ],
   "domain": "Mythology and Folklore",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "concept",
   "purpose": "overview: myths, spirits and tales as cultural history",
@@ -5903,7 +5903,7 @@
    "Everyday Things and Inventions"
   ],
   "domain": "Everyday Things and Inventions",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "concept",
   "purpose": "overview: histories of ordinary objects",
@@ -5917,7 +5917,7 @@
    "Buildings and Monuments"
   ],
   "domain": "Buildings and Monuments",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "concept",
   "purpose": "overview: structures, building types and waterworks",
@@ -5931,7 +5931,7 @@
    "Trade Routes and Commodities"
   ],
   "domain": "Trade Routes and Commodities",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "concept",
   "purpose": "overview: routes, goods and money objects",
@@ -5945,7 +5945,7 @@
    "Time, Calendars and Measures"
   ],
   "domain": "Time, Calendars and Measures",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "concept",
   "purpose": "overview: how people count time and size",
@@ -5959,7 +5959,7 @@
    "Writing, Scripts and Books"
   ],
   "domain": "Writing, Scripts and Books",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "concept",
   "purpose": "overview: scripts, writing materials and books",
@@ -5975,7 +5975,7 @@
    "Outrigger Canoe"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "lateral float that opened the Pacific",
@@ -5991,7 +5991,7 @@
    "Junk (Ship)"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "battened sails and bulkheads of China",
@@ -6007,7 +6007,7 @@
    "Dhow"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "lateen-rigged traders of the Indian Ocean",
@@ -6023,7 +6023,7 @@
    "Viking Longship"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "clinker hull for river and open sea",
@@ -6039,7 +6039,7 @@
    "Knarr"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "Norse cargo ship behind the sagas",
@@ -6055,7 +6055,7 @@
    "Cog (Ship)"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "bulk carrier of the Hanseatic world",
@@ -6071,7 +6071,7 @@
    "Caravel"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "small Iberian explorer of the fifteenth century",
@@ -6087,7 +6087,7 @@
    "Carrack"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "ocean-going bulk ship before the galleon",
@@ -6103,7 +6103,7 @@
    "Galleon"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "armed merchantman of the Atlantic and Pacific",
@@ -6119,7 +6119,7 @@
    "Trireme"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "three-banked oared warship of Greece",
@@ -6135,7 +6135,7 @@
    "Clipper Ship"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "fast sail in the tea and wool trades",
@@ -6151,7 +6151,7 @@
    "Kayak"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "skin-covered hunting boat of the Arctic",
@@ -6167,7 +6167,7 @@
    "Umiak"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "open skin boat for families and freight",
@@ -6183,7 +6183,7 @@
    "Coracle"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "round basket boat of rivers and lakes",
@@ -6199,7 +6199,7 @@
    "Totora Reed Boat"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "reed craft of Lake Titicaca",
@@ -6215,7 +6215,7 @@
    "Felucca"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "river and coastal sailer of the Nile",
@@ -6231,7 +6231,7 @@
    "Thames Sailing Barge"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "flat-bottomed coastal trader with small crew",
@@ -6247,7 +6247,7 @@
    "Icebreaker"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "hull form that breaks ice by weight",
@@ -6263,7 +6263,7 @@
    "Lightship"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "floating lighthouse where towers were impossible",
@@ -6279,7 +6279,7 @@
    "Bathyscaphe"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "free-diving deep-sea vessel of the Piccards",
@@ -6295,7 +6295,7 @@
    "Catamaran"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "twin-hull principle from Tamil and Polynesian craft",
@@ -6311,7 +6311,7 @@
    "Turtle Ship"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "Korean armoured warship of the Imjin War",
@@ -6327,7 +6327,7 @@
    "Paddle Steamer"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "early steam propulsion on rivers and seas",
@@ -6343,7 +6343,7 @@
    "Container Ship"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "standard box that reshaped world trade",
@@ -6359,7 +6359,7 @@
    "Hovercraft"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "air-cushion vehicle between ship and aircraft",
@@ -6375,7 +6375,7 @@
    "Polynesian Wayfinding"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "science-method",
   "purpose": "stars, swells and birds without instruments",
@@ -6424,7 +6424,7 @@
    "Dead Reckoning"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "science-method",
   "purpose": "position from speed, course and time",
@@ -6440,7 +6440,7 @@
    "Celestial Navigation"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "science-method",
   "purpose": "fixing position by sun and stars",
@@ -6456,7 +6456,7 @@
    "Longitude Problem"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "concept",
   "purpose": "why east-west position was so hard",
@@ -6472,7 +6472,7 @@
    "Marine Chronometer"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "Harrison's portable time for longitude",
@@ -6488,7 +6488,7 @@
    "Sextant"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "reflecting instrument for measuring altitudes",
@@ -6504,7 +6504,7 @@
    "Mariner's Compass"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "dry card and liquid compass at sea",
@@ -6520,7 +6520,7 @@
    "Portolan Chart"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "medieval coastal charts with rhumb lines",
@@ -6536,7 +6536,7 @@
    "Mercator Projection"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "concept",
   "purpose": "why straight lines keep a constant bearing",
@@ -6552,7 +6552,7 @@
    "Rhumb Line"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "concept",
   "purpose": "course of constant bearing on a sphere",
@@ -6568,7 +6568,7 @@
    "Chip Log"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "measuring ship speed with knots in a line",
@@ -6584,7 +6584,7 @@
    "Sounding Line"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "depth and seabed samples by lead and tallow",
@@ -6600,7 +6600,7 @@
    "Sunstone (Navigation)"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "curiosity-legend",
   "purpose": "disputed Viking polarisation compass",
@@ -6616,7 +6616,7 @@
    "Traverse Board"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "peg board for recording a watch",
@@ -6632,7 +6632,7 @@
    "Tide Table"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "science-method",
   "purpose": "predicting tides from harmonic constituents",
@@ -6648,7 +6648,7 @@
    "Lighthouse"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "towers, lenses and keepers",
@@ -6664,7 +6664,7 @@
    "Fresnel Lens"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "stepped lens that extended lighthouse range",
@@ -6680,7 +6680,7 @@
    "Foghorn"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "sound signals in poor visibility",
@@ -6696,7 +6696,7 @@
    "Buoyage System"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "concept",
   "purpose": "colour and shape codes for safe channels",
@@ -6712,7 +6712,7 @@
    "International Maritime Signal Flags"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "concept",
   "purpose": "flag alphabet and coded messages",
@@ -6728,7 +6728,7 @@
    "LORAN"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "hyperbolic radio navigation before satellites",
@@ -6744,7 +6744,7 @@
    "Satellite Navigation"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "timing signals and position fixing",
@@ -6760,7 +6760,7 @@
    "Kamal (Navigation)"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "knotted-cord latitude tool of Arab sailors",
@@ -6776,7 +6776,7 @@
    "Backstaff"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "solar altitude measured with the back to the sun",
@@ -6792,7 +6792,7 @@
    "Sea Shanty"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "gate_failed",
   "tier": "normal",
   "type": "culture-practice",
   "purpose": "work songs that timed hauling and heaving",
@@ -6808,7 +6808,7 @@
    "Scrimshaw"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "technique-craft",
   "purpose": "engraved whalebone by sailors at sea",
@@ -6824,7 +6824,7 @@
    "Crossing the Line Ceremony"
   ],
   "domain": "Seafaring and Navigation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "culture-practice",
   "purpose": "equator initiation rites on ships",
@@ -51807,7 +51807,7 @@
    "Otto Lilienthal"
   ],
   "domain": "Aviation and Flight",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "person",
   "purpose": "systematic glider experiments of the 1890s",
@@ -51968,7 +51968,7 @@
    "Ekiben"
   ],
   "domain": "Railways",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "culture-practice",
   "purpose": "Japanese station lunch boxes and regional identity",
@@ -52561,7 +52561,7 @@
    "Daisugi"
   ],
   "domain": "Forests and Woodlands",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "technique-craft",
   "purpose": "Japanese technique of growing straight shoots on a cedar base",
@@ -52674,7 +52674,7 @@
    "Budj Bim Eel Traps"
   ],
   "domain": "Fisheries and Aquaculture",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "place",
   "purpose": "Aboriginal aquaculture in volcanic country",
@@ -52917,7 +52917,7 @@
    "Struve Geodetic Arc"
   ],
   "domain": "Cartography and Surveying",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "place",
   "purpose": "survey chain from Norway to the Black Sea",
@@ -53014,7 +53014,7 @@
    "Ulugh Beg Observatory"
   ],
   "domain": "History of Astronomy",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "place",
   "purpose": "large sextant of fifteenth-century Samarkand",
@@ -53223,7 +53223,7 @@
    "Shipping Forecast"
   ],
   "domain": "Weather Observation and Forecasting",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "culture-practice",
   "purpose": "British radio bulletin for sailors",
@@ -53336,7 +53336,7 @@
    "Marine Snow"
   ],
   "domain": "Oceanography",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "concept",
   "purpose": "falling particles that feed the deep",
@@ -53433,7 +53433,7 @@
    "Fram (Ship)"
   ],
   "domain": "Polar Exploration",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "hull shaped to survive the ice",
@@ -53562,7 +53562,7 @@
    "Birth of Parícutin"
   ],
   "domain": "Volcanoes and Earthquakes",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "event",
   "purpose": "a volcano that grew in a Mexican field",
@@ -53675,7 +53675,7 @@
    "Sơn Đoòng Cave"
   ],
   "domain": "Caves and Speleology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "place",
   "purpose": "vast passage with its own forest in Vietnam",
@@ -53821,7 +53821,7 @@
    "Experimental Archaeology"
   ],
   "domain": "Archaeological Methods and Sites",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "science-method",
   "purpose": "testing the past by doing",
@@ -53966,7 +53966,7 @@
    "Zora Neale Hurston"
   ],
   "domain": "Anthropology and Ethnography",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "person",
   "purpose": "writer and collector of Black folklore",
@@ -54224,7 +54224,7 @@
    "Subak"
   ],
   "domain": "Water Management",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "culture-practice",
   "purpose": "Balinese irrigation communities and water temples",
@@ -54402,7 +54402,7 @@
    "Monte Testaccio"
   ],
   "domain": "Waste, Recycling and Sanitation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "place",
   "purpose": "Roman hill made of broken oil jars",
@@ -54467,7 +54467,7 @@
    "Moreška"
   ],
   "domain": "Dance",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "culture-practice",
   "purpose": "sword dance of Korčula",
@@ -54740,7 +54740,7 @@
    "Ultramarine"
   ],
   "domain": "Painting Techniques and Pigments",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "costly blue from Afghan stone",
@@ -55047,7 +55047,7 @@
    "Onggi"
   ],
   "domain": "Ceramic Traditions",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "breathing jars for Korean fermentation",
@@ -55224,7 +55224,7 @@
    "Minute Repeater"
   ],
   "domain": "Watchmaking and Precision Timekeeping",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "watch that chimes the time",
@@ -55401,7 +55401,7 @@
    "Gamelan Gong Forging"
   ],
   "domain": "Instrument Making and Acoustics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "technique-craft",
   "purpose": "hammering bronze gongs in Java",
@@ -55482,7 +55482,7 @@
    "Lewis Chessmen"
   ],
   "domain": "Chess Culture",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "medieval gaming pieces found in Scotland",
@@ -55659,7 +55659,7 @@
    "Himitsu-Bako"
   ],
   "domain": "Puzzles and Recreational Play",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "Japanese secret boxes opened by hidden moves",
@@ -55820,7 +55820,7 @@
    "Flea Circus"
   ],
   "domain": "Circus and Stage Magic",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "curiosity-legend",
   "purpose": "tiny performers and mechanical tricks",
@@ -55901,7 +55901,7 @@
    "Istro-Romanian Language"
   ],
   "domain": "Endangered Languages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "concept",
   "purpose": "small Romance language of Istria",
@@ -56190,7 +56190,7 @@
    "Yam (Postal System)"
   ],
   "domain": "Philately and Postal History",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "concept",
   "purpose": "relay stations of the Mongol Empire",
@@ -56240,7 +56240,7 @@
    "Flag of Nepal"
   ],
   "domain": "Flags, Heraldry and Emblems",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "non-rectangular national flag",
@@ -56401,7 +56401,7 @@
    "Akan Day Names"
   ],
   "domain": "Names and Genealogy",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "culture-practice",
   "purpose": "names given by weekday of birth",
@@ -56530,7 +56530,7 @@
    "Biblioburro"
   ],
   "domain": "Libraries and Archives",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "culture-practice",
   "purpose": "travelling donkey library of Colombia",
@@ -56867,7 +56867,7 @@
    "Doves Type"
   ],
   "domain": "Printing and Typography",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "curiosity-legend",
   "purpose": "typeface thrown into the Thames",
@@ -56917,7 +56917,7 @@
    "Autochrome"
   ],
   "domain": "Photography Techniques and Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "technique-craft",
   "purpose": "colour photographs with potato starch",
@@ -57062,7 +57062,7 @@
    "Foley (Sound Design)"
   ],
   "domain": "Cinema Technology and Animation",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "technique-craft",
   "purpose": "making everyday sounds for film",
@@ -57303,7 +57303,7 @@
    "Heliograph"
   ],
   "domain": "Telegraphy and Signals",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "flashing messages by sunlight",
@@ -57464,7 +57464,7 @@
    "Floating Gardens of Inle Lake"
   ],
   "domain": "Gardens and Landscape Design",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "place",
   "purpose": "vegetable beds on water in Myanmar",
@@ -57594,7 +57594,7 @@
    "Avalanche Rescue Dog"
   ],
   "domain": "Civil Protection and Rescue",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "culture-practice",
   "purpose": "trained noses in the snow",
@@ -57915,7 +57915,7 @@
    "Frankfurt Kitchen"
   ],
   "domain": "Household and Domestic Life",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "compact kitchen designed for efficiency",
@@ -58077,7 +58077,7 @@
    "Petrichor"
   ],
   "domain": "Perfume and Scent",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "concept",
   "purpose": "smell of rain on dry earth",
@@ -58206,7 +58206,7 @@
    "Licitar Heart"
   ],
   "domain": "Regional Handicrafts",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "decorated honey dough of northern Croatia",
@@ -58319,7 +58319,7 @@
    "Thonet Chair No. 14"
   ],
   "domain": "Furniture and Interiors",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "object-invention",
   "purpose": "bentwood café chair shipped in parts",
@@ -58448,7 +58448,7 @@
    "Kaktovik Numerals"
   ],
   "domain": "Notation and Number Systems",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "concept",
   "purpose": "Iñupiaq base-twenty digits made by pupils",
@@ -58657,7 +58657,7 @@
    "Ainu Yukar"
   ],
   "domain": "Regional Mythologies",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal",
   "type": "work-text",
   "purpose": "epic songs told in the voice of gods and animals",

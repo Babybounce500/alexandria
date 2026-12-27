@@ -1,0 +1,26 @@
+{
+ "id": "seafaring-and-navigation-sextant",
+ "title": "Sextant",
+ "path": [
+  "Seafaring and Navigation",
+  "Navigation Methods",
+  "Sextant"
+ ],
+ "tier": "normal",
+ "markdown": "The sextant is a reflecting instrument used at sea to measure the angle between a celestial body and the horizon. Sailors use that angle to work out their latitude and, with an accurate clock, their longitude. It became the standard tool of celestial navigation from the later eighteenth century onward.\n\n## Mirrors and arc\n\nThe sextant takes its name from its arc, which spans 60 degrees, one sixth of a circle. A fixed mirror on the frame and a movable mirror on an index arm reflect the light twice before it reaches the observer's eye. Because the angle between the mirrors is half the angle being measured, the arc of 60 degrees can measure angles up to 120 degrees.\n\nA small telescope along the line of sight brings the two images together. The observer moves the index arm until the reflected image of the Sun or a star sits exactly on the horizon, then reads the angle from the scale. Since the image and the horizon are seen together, the reading is steady even on a moving deck, which is why the design replaced older tools that needed the observer to watch two separate marks.\n\n## Finding position\n\nA noon sight measures the Sun's highest angle above the horizon. Corrected for the date and the height of the observer's eye, it gives latitude directly. A sight taken at twilight, when both horizon and stars are visible, can fix position by crossing lines from several stars.\n\nTo find longitude, the navigator compares the observed local time of a sight with the time kept by a marine chronometer set to a reference meridian, where each hour of difference equals 15 degrees. Errors come from index error in the instrument, dip of the horizon, atmospheric refraction and the motion of the ship.\n\n## From octant to sextant\n\nJohn Hadley in England and Thomas Godfrey in Philadelphia independently developed reflecting octants around 1731. The octant measured angles up to 90 degrees and was enough for latitude by the Sun. The sextant, with its wider arc, allowed lunar distance observations, in which the angle between the Moon and a star is compared with tables to find Greenwich time before reliable chronometers existed. The first sextant of this kind was built by the instrument maker John Bird in 1757, after sea trials led by Admiral John Campbell.\n\nCaptain James Cook carried reflecting instruments of this type on his Pacific voyages. By the early nineteenth century the sextant had largely replaced the octant for deep-ocean navigation, though backstaffs and cross-staves lingered in coastal work.\n\n## Makers, cost and routine\n\nLondon makers such as Jesse Ramsden built sextants of brass with finely divided scales. Ramsden's dividing engine, developed in the late 1760s with support from the Board of Longitude, cut the scales mechanically and made good instruments faster to produce and cheaper than hand-divided ones. A quality sextant was still a costly possession, so it usually belonged to the captain or the ship's owners.\n\nNavigators took sights at dawn, noon and dusk, recorded the angles in a logbook and worked the calculations by hand with nautical almanacs and sight-reduction tables. The sextant was kept in a fitted case and handled with care, because a knock could shift the mirrors and add a permanent error to every sight.\n\n## Radio and satellites\n\nRadio direction finding and hyperbolic systems such as LORAN reduced dependence on celestial sights in the twentieth century, and satellite navigation made position fixing automatic from the late twentieth century. The sextant remains in use as a backup because it needs no power, no external signal and no satellite. Many maritime training schools still require students to demonstrate a noon sight, and some ocean yachts carry a sextant alongside electronic chartplotters.",
+ "related": [
+  "Marine Chronometer",
+  "Longitude Problem",
+  "Backstaff",
+  "Kamal (Navigation)",
+  "Dead Reckoning",
+  "Satellite Navigation"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 16:20:14",
+ "gate_problems": [],
+ "reviewed_by_claude": "2026-12-27"
+}

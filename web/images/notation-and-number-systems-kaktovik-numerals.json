@@ -1,0 +1,36 @@
+{
+ "id": "notation-and-number-systems-kaktovik-numerals",
+ "title": "Kaktovik Numerals",
+ "domain": "Notation and Number Systems",
+ "checkedAt": "2026-12-27T16:07:08Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaktovik_numerals",
+ "wikipediaTitle": "Kaktovik numerals",
+ "file": "File:Abacus Inuit.jpg",
+ "w": 960,
+ "h": 624,
+ "license": "CC BY-SA 4.0",
+ "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Abacus_Inuit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Abacus_Inuit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+ "usageTerms": "Creative Commons Attribution-Share Alike 4.0",
+ "author": "Akrasia25",
+ "credit": "Own work",
+ "description": "Inupiaq abacus is one of the most important aspects of using the Kaktovik numerals in the classroom. Under \"Abacus\" you have a picture of the Chinese dual-base abacus used for base-10 and base-16 calculations. The Inupiaq abacus is made for rapid calculation with the base-20.",
+ "date": "2010-06-26 23:48:21",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: Akrasia25, CC BY-SA 4.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Abacus_Inuit.jpg",
+ "origW": 888,
+ "origH": 577,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [],
+ "rejected": [
+  {
+   "file": "File:Kaktovik digit table.svg",
+   "reason": "unter 400 px Breite",
+   "license": "Public domain"
+  }
+ ]
+}

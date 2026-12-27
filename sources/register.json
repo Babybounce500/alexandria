@@ -31,6 +31,24 @@
    "checked": "2026-12-27"
   },
   {
+   "id": "wikimedia_commons",
+   "name": "Wikimedia Commons (MediaWiki API, imageinfo/extmetadata)",
+   "url": "https://commons.wikimedia.org",
+   "access": "API (action=query, prop=imageinfo, iiprop=url|size|mime|extmetadata)",
+   "license": "Je Datei: CC0, Public Domain, CC BY, CC BY-SA u. a.; nur Whitelist-Lizenzen (CC0, PD, CC BY, CC BY-SA, klare 'Attribution'); NC/ND, Fair use, Restrictions und Marken-Logos ausgeschlossen",
+   "license_source": "https://commons.wikimedia.org/wiki/Commons:Licensing; https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+   "rate_limits": "Seriell, max. 1 Anfrage je 1,5 s, User-Agent mit Kontakt Pflicht, 429 mit Retry-After beachten (Wikimedia API/User-Agent-Policy; Zahlen nicht verifiziert). Thumbs von upload.wikimedia.org: moderate Nutzung, feste Thumb-Groessen, lazy loading",
+   "attribution": "Ja: Urheber, Lizenz (Link), Quelle 'Wikimedia Commons' (Link zur Dateiseite). Bild-Zeile: 'Foto/Bild: <Urheber>, <Lizenz>, via Wikimedia Commons'. ShareAlike gilt fuer das Bild, nicht fuer den Alexandria-Text; Bild nicht bearbeiten/ueberlagern",
+   "suitable_for": [
+    "Titelbilder und Abschnittsbilder (Fliesstext, Folien) mit Lizenzzeile"
+   ],
+   "domains": "alle ausser sensible Domaenen und lebende Personen (kein automatisches Bild)",
+   "risk": "mittel (Fehlzuordnung, Urheber-Angaben nutzergepflegt, Rechte Dritter/Personality moeglich)",
+   "status": "partially-verified",
+   "notes": "Siehe docs/IMAGES.md; Pipeline tools/alex_images.py; Takedown ueber GitHub-Issues. Offizielle Hotlink-Limits aktuell nachlesen.",
+   "checked": "2026-12-27"
+  },
+  {
    "id": "wikidata",
    "name": "Wikidata",
    "url": "https://www.wikidata.org",
@@ -522,6 +540,11 @@
    "id": "open_books",
    "de": "Gliederung angelehnt an <Buch> (<Autor>, <Lizenz>), <Repo-URL>.",
    "en": "Outline based on <book> (<author>, <license>), <repo URL>."
+  },
+  {
+   "id": "wikimedia_commons",
+   "de": "Foto/Bild: <Urheber>, <Lizenz>, via Wikimedia Commons (<Dateiseiten-URL>).",
+   "en": "Photo/Image: <author>, <license>, via Wikimedia Commons (<file page URL>)."
   }
  ]
 }

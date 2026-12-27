@@ -1,0 +1,172 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-cog-ship",
+ "title": "Cog (Ship)",
+ "hook": "Flat-bottomed, high-sided and slow, the cog carried the bulk trade that made the Hanseatic League rich.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1962",
+     "label": "year the Bremen cog was found in the Weser"
+    },
+    {
+     "value": "1978",
+     "label": "year the Kollerup wreck was found in Denmark"
+    },
+    {
+     "value": "about 1380",
+     "label": "date of the Bremen cog from tree rings"
+    },
+    {
+     "value": "23 m",
+     "label": "approximate length of the Bremen cog"
+    },
+    {
+     "value": "thirty",
+     "label": "low estimate of tons of cargo for seagoing cogs"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Bottom and sides",
+   "columns": [
+    {
+     "head": "Bottom",
+     "points": [
+      "Planks edge to edge",
+      "Flat floor settled upright on mud"
+     ]
+    },
+    {
+     "head": "Sides",
+     "points": [
+      "Clinker-built, overlapping planks",
+      "Fastened with iron nails",
+      "Oak was the main timber"
+     ]
+    }
+   ],
+   "src": "Hull and sail"
+  },
+  {
+   "type": "bullets",
+   "title": "Origins of the type",
+   "bullets": [
+    {
+     "term": "Frisian",
+     "text": "The cog probably developed first in the Frisian and Danish tidal flats."
+    },
+    {
+     "term": "Kollerup",
+     "text": "The Kollerup wreck is often seen as an early stage of the type."
+    },
+    {
+     "term": "castles",
+     "text": "Later cogs often had raised castles at bow and stern for fighting."
+    },
+    {
+     "term": "Elbing",
+     "text": "The seal of the Baltic town of Elbing shows a cog."
+    }
+   ],
+   "src": "From river craft to sea trader"
+  },
+  {
+   "type": "list",
+   "title": "Hanseatic cargoes and posts",
+   "items": [
+    {
+     "label": "Cargoes",
+     "text": "Grain, salt, cloth, timber, furs, wax and salted herring."
+    },
+    {
+     "label": "Kontors",
+     "text": "Trading posts in London, Bruges, Bergen and Novgorod."
+    },
+    {
+     "label": "Economy",
+     "text": "A large hold suited low-value goods in bulk."
+    },
+    {
+     "label": "War",
+     "text": "Towns armed merchant cogs to carry soldiers and archers."
+    }
+   ],
+   "src": "The Hanseatic workhorse"
+  },
+  {
+   "type": "timeline",
+   "title": "The Bremen cog",
+   "events": [
+    {
+     "when": "1378 to 1379",
+     "what": "The oak timbers were felled in the winter."
+    },
+    {
+     "when": "About 1380",
+     "what": "Tree rings date the ship to this time."
+    },
+    {
+     "when": "1962",
+     "what": "The wreck was found during dredging in the Weser near Bremen."
+    }
+   ],
+   "src": "The Bremen cog"
+  },
+  {
+   "type": "process",
+   "title": "From cog to later ships",
+   "steps": [
+    {
+     "head": "Hulk",
+     "text": "A rounded cargo ship of similar role became common."
+    },
+    {
+     "head": "Carvel planking",
+     "text": "Planks meeting flush spread from the Mediterranean."
+    },
+    {
+     "head": "Better ships",
+     "text": "More sail, strength and handling in open water."
+    },
+    {
+     "head": "End of the cog",
+     "text": "It survived in the Baltic into the fifteenth century, then disappeared."
+    }
+   ],
+   "src": "Successors and disappearance"
+  },
+  {
+   "type": "quiz",
+   "question": "What made the cog useful in ports without deep quays?",
+   "choices": [
+    "Its flat bottom let it settle upright on mud",
+    "Its keel cut through ice",
+    "Its oars moved it into harbour",
+    "Its castles held cranes"
+   ],
+   "answer": "The flat floor let the ship rest upright on mud at low tide, so no deep quay was needed.",
+   "src": "Hull and sail"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The cog had a flat floor, clinker sides and a stern rudder.",
+    "It carried grain, salt, cloth and herring for the Hanseatic League.",
+    "The Bremen cog, about 1380, shows its construction best."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

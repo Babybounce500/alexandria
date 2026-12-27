@@ -1,0 +1,150 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-sea-shanty",
+ "title": "Sea Shanty",
+ "hook": "Before engines did the lifting, a song told a crew exactly when to pull.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1834",
+     "label": "Dana describes shipboard singing"
+    },
+    {
+     "value": "1856",
+     "label": "Nordhoff uses the term chanty-man"
+    },
+    {
+     "value": "1914",
+     "label": "Cecil Sharp publishes English Folk Chanteys"
+    },
+    {
+     "value": "Hugill",
+     "label": "shantyman who learned songs from West Indian shipmates"
+    },
+    {
+     "value": "2021",
+     "label": "Wellerman wave of shanty videos on TikTok"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "How a shanty set the pace",
+   "steps": [
+    {
+     "head": "Solo line",
+     "text": "The shantyman sang a line, often improvised."
+    },
+    {
+     "head": "Refrain",
+     "text": "The crew answered together."
+    },
+    {
+     "head": "Effort",
+     "text": "They put weight on the rope or capstan bar at a fixed point in each verse."
+    }
+   ],
+   "src": "A song that keeps a crew pulling together"
+  },
+  {
+   "type": "compare",
+   "title": "Hauling and heaving",
+   "columns": [
+    {
+     "head": "Hauling shanties",
+     "points": [
+      "Pulling on ropes to change sails",
+      "Short-drag: quick bursts",
+      "Halyard: longer pulls on lines that raised sails"
+     ]
+    },
+    {
+     "head": "Heaving shanties",
+     "points": [
+      "Steady work on machinery",
+      "Capstan: winding in an anchor cable",
+      "Windlass and pump songs"
+     ]
+    }
+   ],
+   "src": "Hauling songs and heaving songs"
+  },
+  {
+   "type": "list",
+   "title": "Roots of the repertoire",
+   "items": [
+    {
+     "label": "Folk song",
+     "text": "British and Irish traditions fed the shanties."
+    },
+    {
+     "label": "Work songs",
+     "text": "African American and Afro-Caribbean spirituals and field hollers contributed."
+    },
+    {
+     "label": "Cargo ships",
+     "text": "Mostly commercial vessels; naval crews did not sing them."
+    },
+    {
+     "label": "The word",
+     "text": "Its origin is unsettled, with no proposal proved."
+    }
+   ],
+   "src": "Where the music came from"
+  },
+  {
+   "type": "bullets",
+   "title": "From deck to stage",
+   "bullets": [
+    {
+     "term": "steamships",
+     "text": "Steamships and engines replaced hand labour, so the songs lost their purpose."
+    },
+    {
+     "term": "Sharp",
+     "text": "Cecil Sharp collected songs from retired sailors such as John Short."
+    },
+    {
+     "term": "revival",
+     "text": "The folk revival moved shanties onto concert stages and records."
+    },
+    {
+     "term": "Wellerman",
+     "text": "The Library of Congress found no evidence the Wellerman was ever sung as a shanty."
+    }
+   ],
+   "src": "Collectors, decline and revival"
+  },
+  {
+   "type": "quiz",
+   "question": "What makes a sea song a shanty rather than a forebitter?",
+   "choices": [
+    "It was used to time shipboard labour",
+    "It was sung off duty about home",
+    "It was sung by naval crews",
+    "It had no refrain"
+   ],
+   "answer": "A shanty was a work song that coordinated crew effort. Forebitters were sung off duty and were not used to time labour.",
+   "src": "Hauling songs and heaving songs"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Shanties were work songs whose call and response set the pace of shipboard labour.",
+    "They were sorted into hauling and heaving types by the work they matched.",
+    "Steam ended their working life, and collectors and revivals kept them alive as heritage."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "v": 1,
+ "id": "caves-and-speleology-son-doong-cave",
+ "title": "Sơn Đoòng Cave",
+ "hook": "A cave so large that clouds form inside it and a forest grows on its floor was found by a local man looking for fragrant wood.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "nine km",
+     "label": "approximate length of the cave"
+    },
+    {
+     "value": "200",
+     "label": "metres, height in places"
+    },
+    {
+     "value": "150",
+     "label": "metres, width in places"
+    },
+    {
+     "value": "70",
+     "label": "metres, reported height of some stalagmites"
+    },
+    {
+     "value": "2009",
+     "label": "first mapping begins"
+    },
+    {
+     "value": "2013",
+     "label": "tours begin"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "Discovery and first survey",
+   "steps": [
+    {
+     "head": "Find",
+     "text": "Hồ Khanh found a cliff entrance while searching for agarwood."
+    },
+    {
+     "head": "Lost",
+     "text": "He could not find the place again for many years."
+    },
+    {
+     "head": "Mapping",
+     "text": "Howard Limbert's team began mapping the passage in 2009."
+    },
+    {
+     "head": "Barrier",
+     "text": "A calcite wall, the Great Wall of Vietnam, blocked the way until later expeditions."
+    }
+   ],
+   "src": "Discovery and first survey"
+  },
+  {
+   "type": "process",
+   "title": "How the cave formed",
+   "steps": [
+    {
+     "head": "Limestone",
+     "text": "Old limestone formed from marine sediments hundreds of millions of years ago."
+    },
+    {
+     "head": "Dissolving",
+     "text": "Weakly acidic rainwater dissolved the rock along cracks."
+    },
+    {
+     "head": "River",
+     "text": "A river widened the cracks into tunnels."
+    },
+    {
+     "head": "Collapse",
+     "text": "Floods and collapses enlarged the passage further."
+    }
+   ],
+   "src": "Scale and geology"
+  },
+  {
+   "type": "bullets",
+   "title": "The forest inside",
+   "bullets": [
+    {
+     "term": "dolines",
+     "text": "Two collapsed openings, called dolines, let light reach the floor."
+    },
+    {
+     "term": "forest",
+     "text": "A forest of trees and ferns grows in rubble and river sediment."
+    },
+    {
+     "term": "cloud",
+     "text": "Cloud forms where warm, moist air meets cooler rock."
+    }
+   ],
+   "src": "The forest inside"
+  },
+  {
+   "type": "bullets",
+   "title": "Exploration and access",
+   "bullets": [
+    {
+     "term": "Oxalis",
+     "text": "Since 2013 a single company, Oxalis, has been licensed to take visitors."
+    },
+    {
+     "term": "permits",
+     "text": "The number of permits is limited each season."
+    },
+    {
+     "term": "camp",
+     "text": "Small groups camp on the cave floor for several days."
+    }
+   ],
+   "src": "Exploration and access"
+  },
+  {
+   "type": "list",
+   "title": "Protection and threats",
+   "items": [
+    {
+     "label": "2001",
+     "text": "Phong Nha-Kẻ Bàng becomes a national park."
+    },
+    {
+     "label": "2003",
+     "text": "The area joins the World Heritage List."
+    },
+    {
+     "label": "Tourism",
+     "text": "Proposed infrastructure, including a cable car, drew objections."
+    },
+    {
+     "label": "Quarrying",
+     "text": "Nearby quarrying and changes to streams add pressure."
+    }
+   ],
+   "src": "Protection and threats"
+  },
+  {
+   "type": "quiz",
+   "question": "What lets sunlight reach the floor of Sơn Đoòng so that plants can grow?",
+   "choices": [
+    "Collapsed sections of the ceiling called dolines",
+    "Artificial lamps installed by tour operators",
+    "A glass roof built over the entrance",
+    "Reflections from the river"
+   ],
+   "answer": "Parts of the ceiling fell in, leaving two large openings called dolines through which light reaches the floor.",
+   "src": "The forest inside"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Sơn Đoòng is roughly nine kilometres long, with passages about 200 metres high in places.",
+    "Collapsed ceilings let light in, so a forest grows on the cave floor.",
+    "Access is limited to licensed small groups, and the surrounding park is protected."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

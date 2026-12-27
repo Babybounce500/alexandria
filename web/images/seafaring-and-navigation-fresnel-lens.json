@@ -1,0 +1,62 @@
+{
+ "id": "seafaring-and-navigation-fresnel-lens",
+ "title": "Fresnel Lens",
+ "domain": "Seafaring and Navigation",
+ "checkedAt": "2026-12-27T15:49:46Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Fresnel_lens",
+ "wikipediaTitle": "Fresnel lens",
+ "file": "File:1st order Fresnel lighthouse lens.jpg",
+ "w": 960,
+ "h": 1440,
+ "license": "CC BY 3.0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/1st_order_Fresnel_lighthouse_lens.jpg/960px-1st_order_Fresnel_lighthouse_lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/0/0f/1st_order_Fresnel_lighthouse_lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+ "usageTerms": "Creative Commons Attribution 3.0",
+ "author": "Gabelstaplerfahrer at English Wikipedia",
+ "credit": "Own work",
+ "description": "My own work. Shot at Point Arena, CA Gabelstaplerfahrer (talk) 02:11, 24 August 2010 (UTC)",
+ "date": "24 August 2010 (original upload date)",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: Gabelstaplerfahrer at English Wikipedia, CC BY 3.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:1st_order_Fresnel_lighthouse_lens.jpg",
+ "origW": 2000,
+ "origH": 3000,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Block Island Southeast Light, Spring Street and Mohegan Trail at Mohegan Bluffs, New Shoreham, Washington County, RI HAER RI,5-NESH,1- (sheet 8 of 12).png",
+   "w": 960,
+   "h": 1439,
+   "license": "Public domain",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Block_Island_Southeast_Light%2C_Spring_Street_and_Mohegan_Trail_at_Mohegan_Bluffs%2C_New_Shoreham%2C_Washington_County%2C_RI_HAER_RI%2C5-NESH%2C1-_%28sheet_8_of_12%29.png/960px-Block_Island_Southeast_Light%2C_Spring_Street_and_Mohegan_Trail_at_Mohegan_Bluffs%2C_New_Shoreham%2C_Washington_County%2C_RI_HAER_RI%2C5-NESH%2C1-_%28sheet_8_of_12%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/2/20/Block_Island_Southeast_Light%2C_Spring_Street_and_Mohegan_Trail_at_Mohegan_Bluffs%2C_New_Shoreham%2C_Washington_County%2C_RI_HAER_RI%2C5-NESH%2C1-_%28sheet_8_of_12%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "",
+   "usageTerms": "Public domain",
+   "author": "Mabel A. Baiges",
+   "credit": "This image is available from the United States Library of Congress's Prints and Photographs division, under the digital ID hhh.ri0392/sheet.00008a., This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+   "description": "Ball, Nicholas; Woodruff, I C; Tynan, T H; Paulding,Kemble and Company; Bailey and Debevoise",
+   "date": "1988date QS:P571,+1988-00-00T00:00:00Z/9",
+   "attributionRequired": "false",
+   "attributionText": "Foto/Bild: Mabel A. Baiges, Public domain, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Block_Island_Southeast_Light,_Spring_Street_and_Mohegan_Trail_at_Mohegan_Bluffs,_New_Shoreham,_Washington_County,_RI_HAER_RI,5-NESH,1-_(sheet_8_of_12).png",
+   "origW": 9632,
+   "origH": 14442,
+   "mime": "image/png"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:MuseeMarine-phareFresnel-p1000466.jpg",
+   "reason": "Lizenz nicht in Whitelist",
+   "license": "CeCILL"
+  },
+  {
+   "file": "File:Brier Island Lighthouse (3) - cropped.jpg",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY 2.0"
+  }
+ ]
+}

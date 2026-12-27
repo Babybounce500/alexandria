@@ -5,6 +5,7 @@
  "stages": [
   "plan",
   "write",
+  "slides",
   "gate",
   "factcheck",
   "fix",
@@ -587,6 +588,18 @@
     "markdown",
     "title"
    ]
+  },
+  {
+   "id": "system-slides",
+   "kind": "system",
+   "type": "all",
+   "stage": "slides",
+   "purpose": "Aufruf 2: Nemotron macht aus dem fertigen Artikeltext (komplett im User-Prompt) Lehr-Folien als JSON, eine Folie je Abschnitt",
+   "file": "system/slides.md",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "temperature": 0.2,
+   "max_tokens": 5000,
+   "enable_thinking": false
   }
  ]
 }

@@ -1,0 +1,180 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-marine-chronometer",
+ "title": "Marine Chronometer",
+ "hook": "A clock that keeps home-port time through heat, damp and rolling decks turned longitude from guesswork into calculation.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "15",
+     "label": "degrees of longitude per hour of time difference"
+    },
+    {
+     "value": "1759",
+     "label": "Harrison completes H4"
+    },
+    {
+     "value": "1761",
+     "label": "H4 trial voyage to Jamaica"
+    },
+    {
+     "value": "1773",
+     "label": "Harrison receives his money after appealing to Parliament"
+    },
+    {
+     "value": "K1",
+     "label": "Kendall's copy of H4, taken by Cook"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "Time becomes position",
+   "src": "The longitude problem",
+   "steps": [
+    {
+     "head": "Compare",
+     "text": "Match time at a fixed meridian with local time."
+    },
+    {
+     "head": "Convert",
+     "text": "Each hour of difference equals 15 degrees of longitude."
+    },
+    {
+     "head": "Problem",
+     "text": "Dead reckoning accumulated errors over long voyages."
+    },
+    {
+     "head": "Prize",
+     "text": "The Longitude Act of 1714 offered rewards of up to £20,000."
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Harrison's machines",
+   "src": "Harrison's clocks",
+   "events": [
+    {
+     "when": "1730s",
+     "what": "Harrison begins a sea clock; H1 uses two linked balances."
+    },
+    {
+     "when": "1759",
+     "what": "H3 is finished after many years of work, and H4 is completed."
+    },
+    {
+     "when": "1761",
+     "what": "H4 keeps time well enough on a voyage to Jamaica."
+    },
+    {
+     "when": "1764",
+     "what": "A second trial to Barbados follows."
+    },
+    {
+     "when": "1773",
+     "what": "Harrison is paid after appealing to Parliament."
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "What goes wrong with watches",
+   "src": "Why an ordinary watch fails at sea",
+   "bullets": [
+    {
+     "term": "temperature",
+     "text": "Temperature changes alter the balance spring and the size of the balance wheel."
+    },
+    {
+     "term": "escapement",
+     "text": "Humidity and motion disturb the escapement."
+    },
+    {
+     "term": "oil",
+     "text": "Oil thickens in the cold and thins in the heat."
+    },
+    {
+     "term": "detent",
+     "text": "The detent escapement later became standard in marine chronometers."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Moon versus clock",
+   "src": "Trials and rivals",
+   "columns": [
+    {
+     "head": "Lunar distance",
+     "points": [
+      "Favoured by Maskelyne",
+      "Needs clear skies and complex tables",
+      "Hours of calculation"
+     ]
+    },
+    {
+     "head": "Chronometer",
+     "points": [
+      "Gives the time at a glance",
+      "K1 praised by Captain James Cook",
+      "Standard on British ships by the early nineteenth century"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Keeping time afloat",
+   "src": "From sea clock to radio signal",
+   "items": [
+    {
+     "label": "Box",
+     "text": "A gimballed wooden box kept the chronometer level."
+    },
+    {
+     "label": "Winding",
+     "text": "It was wound at the same time each day."
+    },
+    {
+     "label": "Time balls",
+     "text": "Balls dropped at Greenwich and Portsmouth let ships check clocks."
+    },
+    {
+     "label": "Radio",
+     "text": "Radio signals, then LORAN and satellites, took over."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Why does a chronometer allow a navigator to find longitude?",
+   "choices": [
+    "It holds the time of a reference port, which is compared with local noon",
+    "It measures the Sun's height",
+    "It measures the height of a star",
+    "It records the ship's speed"
+   ],
+   "answer": "It keeps the time at a fixed reference meridian. The difference from local noon converts to longitude at 15 degrees per hour."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Longitude follows from the gap between reference time and local noon.",
+    "Harrison's timekeepers solved the problems of motion and temperature.",
+    "Chronometers became standard on ships before radio and satellites replaced them."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

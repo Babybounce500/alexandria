@@ -1,0 +1,160 @@
+{
+ "v": 1,
+ "id": "libraries-and-archives-biblioburro",
+ "title": "Biblioburro",
+ "hook": "A teacher with about seventy books and two donkeys named Alfa and Beto built one of Latin America's best-known mobile libraries.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1997",
+     "label": "start year given in most accounts"
+    },
+    {
+     "value": "1990",
+     "label": "start year given in at least one account"
+    },
+    {
+     "value": "seventy",
+     "label": "books Soriano began with, about"
+    },
+    {
+     "value": "fifteen",
+     "label": "villages on the circuit by 2010, about"
+    },
+    {
+     "value": "2010",
+     "label": "year Jeanette Winter's picture book appeared"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "How the library began",
+   "src": "Books on donkeys",
+   "steps": [
+    {
+     "head": "Collection",
+     "text": "Soriano starts with about seventy books of his own."
+    },
+    {
+     "head": "Donkeys",
+     "text": "He loads them onto Alfa and Beto, names that recall alfabeto."
+    },
+    {
+     "head": "Villages",
+     "text": "He visits villages where children have few books or no nearby school."
+    },
+    {
+     "head": "Rotation",
+     "text": "Visits repeat on a rotating basis."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "What the library holds",
+   "src": "What the library carries",
+   "items": [
+    {
+     "label": "Stories",
+     "text": "Children's stories and novels."
+    },
+    {
+     "label": "School texts",
+     "text": "Textbooks and reference works."
+    },
+    {
+     "label": "Growth",
+     "text": "More than seven thousand books in reports from the 2010s."
+    },
+    {
+     "label": "Classroom",
+     "text": "Visits double as informal teaching."
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "What the visits give",
+   "src": "Meaning to the villages",
+   "bullets": [
+    {
+     "term": "reading practice",
+     "text": "Teachers in small schools use borrowed books for reading practice."
+    },
+    {
+     "term": "gap",
+     "text": "Soriano sees it as narrowing the gap between rural and urban education."
+    },
+    {
+     "term": "schools",
+     "text": "It is not meant to replace schools."
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "From village to world stage",
+   "src": "Attention and risk",
+   "events": [
+    {
+     "when": "2010",
+     "what": "Jeanette Winter's picture book Biblioburro: A True Story from Colombia appears."
+    },
+    {
+     "when": "2010s",
+     "what": "Carlos Rendón Zipagauta's film Biblioburro: The Donkey Library brings wider attention."
+    },
+    {
+     "when": "Ongoing",
+     "what": "Soriano speaks of the danger of areas affected by armed groups."
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Still running, still fragile",
+   "src": "Later years",
+   "bullets": [
+    {
+     "term": "donations",
+     "text": "The project depends on donations, volunteers and Soriano's own time."
+    },
+    {
+     "term": "early 2020s",
+     "text": "As of the early 2020s it is described as still active."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "What does the name Biblioburro refer to?",
+   "choices": [
+    "A library carried by donkeys",
+    "A school bus library",
+    "A river boat library",
+    "A library in a mountain town"
+   ],
+   "answer": "It combines the Spanish words for library and donkey, because the books travel on donkeys."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Luis Soriano brought books to rural children with two donkeys, Alfa and Beto.",
+    "The collection grew through donations to thousands of books and led to schools and a digital room.",
+    "Its scale still depends on donations, volunteers and Soriano's time."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

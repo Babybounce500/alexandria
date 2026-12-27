@@ -1,0 +1,67 @@
+{
+ "id": "music-mbira",
+ "title": "Mbira",
+ "domain": "Music",
+ "checkedAt": "2026-12-27T14:16:29Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Mbira",
+ "wikipediaTitle": "Mbira",
+ "file": "File:Ene mbira.jpg",
+ "w": 960,
+ "h": 980,
+ "license": "Public domain",
+ "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Ene_mbira.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Ene_mbira.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "",
+ "usageTerms": "Public domain",
+ "author": "Zanzambira at English Wikipedia",
+ "credit": "Transferred from en.wikipedia to Commons.",
+ "description": "Mbira Dza Vadzimu \"Kanuchi\" by Fradreck Mujuru",
+ "date": "11 September 2006 (original upload date)",
+ "attributionRequired": "false",
+ "attributionText": "Foto/Bild: Zanzambira at English Wikipedia, Public domain, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Ene_mbira.jpg",
+ "origW": 440,
+ "origH": 449,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Gravikord.JPG",
+   "w": 960,
+   "h": 2085,
+   "license": "CC BY-SA 3.0",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Gravikord.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Gravikord.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "usageTerms": "Creative Commons Attribution-Share Alike 3.0",
+   "author": "Robert Grawi",
+   "credit": "Own work",
+   "description": "Electric double harp invented and patented by Robert Grawi.",
+   "date": "2011-01-24",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: Robert Grawi, CC BY-SA 3.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Gravikord.JPG",
+   "origW": 425,
+   "origH": 923,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Kalimba Alto Tuning.png",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "file": "File:Marimbol-haitiano.jpg",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "file": "File:Matepe.jpg",
+   "reason": "keine imageinfo",
+   "license": ""
+  }
+ ]
+}

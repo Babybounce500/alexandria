@@ -1,0 +1,57 @@
+{
+ "id": "flags-heraldry-and-emblems-flag-of-nepal",
+ "title": "Flag of Nepal",
+ "domain": "Flags, Heraldry and Emblems",
+ "checkedAt": "2026-12-27T16:03:03Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Flag_of_Nepal",
+ "wikipediaTitle": "Flag of Nepal",
+ "file": "File:Krishna Arjuna Gita.jpg",
+ "w": 960,
+ "h": 1200,
+ "license": "Public domain",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Krishna_Arjuna_Gita.jpg/960px-Krishna_Arjuna_Gita.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Krishna_Arjuna_Gita.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "",
+ "usageTerms": "Public domain",
+ "author": "Unknown author",
+ "credit": "https://www.britishmuseum.org/collection/object/A_1992-0410-0-1-15",
+ "description": "\"Part of an album of seventy paintings of Indian deities. Arjuna, dressed in courtly costume with a quiver slung over his shoulder and sword and buckler at his side, folds his hands in anjali mudra and kneels before his charioteer, Kṛṣṇa. The god sits holding the horses’ bridles, with his right hand raised in the teaching gesture, jnana mudra. Their conveyance is drawn by four horses, and its roof",
+ "date": "circa 1830date QS:P571,+1830-00-00T00:00:00Z/9,P1480,Q5727902",
+ "attributionRequired": "false",
+ "attributionText": "Foto/Bild: Unknown author, Public domain, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Krishna_Arjuna_Gita.jpg",
+ "origW": 3316,
+ "origH": 4144,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Nepal Flag Construction.png",
+   "w": 960,
+   "h": 384,
+   "license": "CC0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Nepal_Flag_Construction.png/960px-Nepal_Flag_Construction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/a/af/Nepal_Flag_Construction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "usageTerms": "Creative Commons Zero, Public Domain Dedication",
+   "author": "HorstGerhard",
+   "credit": "Own work",
+   "description": "The geometrical construction of the national flag of Nepal by ruler and compass is specified in the Nepalese constitution. The image provides an overview about the 24 steps of the process.",
+   "date": "2024-02-27",
+   "attributionRequired": "false",
+   "attributionText": "Foto/Bild: HorstGerhard, CC0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Nepal_Flag_Construction.png",
+   "origW": 3000,
+   "origH": 1200,
+   "mime": "image/png"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Flag of Nepal.svg",
+   "reason": "Restrictions: insignia",
+   "license": "Public domain"
+  }
+ ]
+}

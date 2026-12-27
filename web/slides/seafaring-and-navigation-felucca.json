@@ -1,0 +1,141 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-felucca",
+ "title": "Felucca",
+ "hook": "On a river that flows north under a north wind, a triangular sail lets boats travel upstream, and the felucca has done it for generations.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "Lateen",
+     "label": "triangular sail hung from a long yard"
+    },
+    {
+     "value": "Nile",
+     "label": "river where the felucca is best known"
+    },
+    {
+     "value": "320",
+     "label": "feluccas in Luxor, according to a syndicate head in the mid-2020s"
+    },
+    {
+     "value": "400",
+     "label": "motorised tourist boats in Luxor, same estimate"
+    },
+    {
+     "value": "Aswan",
+     "label": "starting point for trips to Luxor"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Parts and name",
+   "src": "Rig, hull and name",
+   "items": [
+    {
+     "label": "Lateen sail",
+     "text": "One sail, or two in Egypt, Iraq and Sudan."
+    },
+    {
+     "label": "Hull",
+     "text": "Older boats were wood; many modern ones are steel."
+    },
+    {
+     "label": "Name",
+     "text": "From Italian feluca, traced to Arabic falūka."
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "Using wind and current",
+   "src": "Sailing with the river",
+   "steps": [
+    {
+     "head": "North wind",
+     "text": "For much of the year the wind blows from the north."
+    },
+    {
+     "head": "Upstream",
+     "text": "Heading south, the boat sets its sail and uses the wind."
+    },
+    {
+     "head": "Downstream",
+     "text": "Heading north, it can drift with the current."
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "One name, many boats",
+   "src": "Mediterranean cousins",
+   "bullets": [
+    {
+     "term": "lateen-rigged",
+     "text": "Mediterranean feluccas were lateen-rigged and could also be rowed."
+    },
+    {
+     "term": "messages",
+     "text": "They suited short trips, carrying messages and small cargoes between harbours."
+    },
+    {
+     "term": "single design",
+     "text": "The term covered local craft, so there was no single design."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Then and now on the Nile",
+   "src": "From working boat to tourist craft",
+   "columns": [
+    {
+     "head": "Working boat",
+     "points": [
+      "Carried cargo under lateen sail",
+      "Depended on wind and current"
+     ]
+    },
+    {
+     "head": "Tourist craft",
+     "points": [
+      "Trips between Aswan and Luxor",
+      "Sunrise and sunset rides",
+      "Competes with motorised boats"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Why can a sailing boat on the Nile travel upstream without an engine?",
+   "choices": [
+    "The prevailing north wind pushes it south against the northward current",
+    "The current flows south",
+    "The lateen sail is square",
+    "It is always towed"
+   ],
+   "answer": "The Nile flows north while the wind usually blows from the north, so a boat heading south can use its sail and one heading north can drift.",
+   "src": "Sailing with the river"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The felucca is a small wooden sailing boat with one or two lateen sails.",
+    "On the Nile the north wind and northward current suit sailing upstream and drifting downstream.",
+    "Trips between Aswan and Luxor now keep the sailing felucca in use."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-mercator-projection",
+ "title": "Mercator Projection",
+ "hook": "A 1569 map stretched the globe so that a ship's constant compass course became a straight line, at the cost of distorting size.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1512",
+     "label": "Mercator born in Rupelmonde"
+    },
+    {
+     "value": "1569",
+     "label": "Mercator publishes his world map"
+    },
+    {
+     "value": "1599",
+     "label": "Wright's Certaine Errors in Navigation"
+    },
+    {
+     "value": "14",
+     "label": "times larger Africa is than Greenland, roughly"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "From course to compass",
+   "src": "Why a straight line keeps one bearing",
+   "steps": [
+    {
+     "head": "Stretch",
+     "text": "Parallels are spaced farther apart away from the equator."
+    },
+    {
+     "head": "Straighten",
+     "text": "A rhumb line cuts every meridian at the same angle and appears straight."
+    },
+    {
+     "head": "Read",
+     "text": "The navigator reads one compass bearing from the chart."
+    },
+    {
+     "head": "Steer",
+     "text": "The ship steers that bearing without recalculation."
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Making it practical",
+   "src": "How Mercator built it",
+   "events": [
+    {
+     "when": "1512",
+     "what": "Gerard de Kremer is born in Rupelmonde."
+    },
+    {
+     "when": "1569",
+     "what": "Mercator publishes his world map without explaining the spacing."
+    },
+    {
+     "when": "1599",
+     "what": "Edward Wright publishes tables and the construction in Certaine Errors in Navigation."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Two routes between ports",
+   "src": "A voyage on the chart",
+   "columns": [
+    {
+     "head": "Straight line on the chart",
+     "points": [
+      "One compass bearing held day after day",
+      "Usually longer than the shortest path"
+     ]
+    },
+    {
+     "head": "Great circle",
+     "points": [
+      "Shorter distance",
+      "Bearing changes constantly",
+      "Hard to follow with compass and log alone"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Where size goes wrong",
+   "src": "What the map gets wrong",
+   "bullets": [
+    {
+     "term": "Greenland",
+     "text": "Greenland looks about as large as Africa."
+    },
+    {
+     "term": "Africa",
+     "text": "Africa is roughly 14 times bigger."
+    },
+    {
+     "term": "poles",
+     "text": "The poles cannot be shown, so maps cut the projection off short of them."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Mercator today",
+   "src": "Cases in use",
+   "items": [
+    {
+     "label": "Nautical charts",
+     "text": "A straight line still matches a constant bearing."
+    },
+    {
+     "label": "Great-circle legs",
+     "text": "Ocean passages are plotted as curves on the chart."
+    },
+    {
+     "label": "Web Mercator",
+     "text": "Online maps cut into square tiles at any zoom level."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Why was the Mercator projection valuable to navigators?",
+   "choices": [
+    "A line of constant compass bearing appears straight",
+    "It shows true sizes of countries",
+    "It displays the shortest route as a straight line",
+    "It places the poles at the map's centre"
+   ],
+   "answer": "Lines of constant bearing appear straight, so one compass bearing read from the chart can be steered for the whole voyage."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Mercator preserves angles, so rhumb lines are straight on the chart.",
+    "Wright's tables made the projection practical for sailors.",
+    "Its price is exaggerated size toward the poles."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

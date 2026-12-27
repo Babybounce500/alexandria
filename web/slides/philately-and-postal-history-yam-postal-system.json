@@ -1,0 +1,145 @@
+{
+ "v": 1,
+ "id": "philately-and-postal-history-yam-postal-system",
+ "title": "Yam (Postal System)",
+ "hook": "Fresh horses every day's ride let Mongol couriers carry orders across a continent, paid for by the households along the road.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "Ögedei",
+     "label": "khan credited by Persian sources with the permanent stations"
+    },
+    {
+     "value": "paiza",
+     "label": "tablet entitling envoys to horses and food"
+    },
+    {
+     "value": "örtöö",
+     "label": "Mongolian name for the stations"
+    },
+    {
+     "value": "Gavrilov-Yam",
+     "label": "Russian place name that still contains the word"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Horses, fodder, households",
+   "src": "Stations and horses",
+   "bullets": [
+    {
+     "term": "day's ride",
+     "text": "Stations stood roughly a day's ride apart, often put at 25 to 30 miles."
+    },
+    {
+     "term": "households",
+     "text": "Nearby households supplied animals, food and labour as a duty to the state."
+    },
+    {
+     "term": "estimates",
+     "text": "Express rides of 200 to 300 kilometres a day are modern estimates."
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "A message on the road",
+   "src": "How a message moved",
+   "steps": [
+    {
+     "head": "Authority",
+     "text": "An envoy carries a paiza that entitles him to horses and shelter."
+    },
+    {
+     "head": "Seal",
+     "text": "A courier leaves with a sealed document."
+    },
+    {
+     "head": "Relay",
+     "text": "Horses are changed at each stop along the road."
+    },
+    {
+     "head": "Arrival",
+     "text": "News of a rebellion or a tax order reaches the khan faster than one traveller could carry it."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Who founded the yam?",
+   "src": "Ögedei and earlier posts",
+   "columns": [
+    {
+     "head": "Ögedei",
+     "points": [
+      "Credited by Persian sources",
+      "Credited by the Secret History of the Mongols",
+      "Set up permanent stations"
+     ]
+    },
+    {
+     "head": "Earlier roots",
+     "points": [
+      "Simpler couriers under Genghis Khan",
+      "Posts of the Song, Liao and Jin dynasties",
+      "Jin posts folded into the yam"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "After the empire split",
+   "src": "Beyond Mongol rule",
+   "events": [
+    {
+     "when": "Mid-thirteenth century",
+     "what": "The empire divides into separate khanates, each running its own post."
+    },
+    {
+     "when": "Fifteenth century",
+     "what": "The Golden Horde breaks up."
+    },
+    {
+     "when": "After that",
+     "what": "Moscow keeps the stations, with a yamshchik driver and a yamskoy prikaz office."
+    },
+    {
+     "when": "Today",
+     "what": "The Mongol Derby is modelled on the yam, with horse changes every 25 miles."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Why was the paiza important in the yam system?",
+   "choices": [
+    "It entitled holders to horses, food and shelter",
+    "It was a letter of tax exemption",
+    "It marked the end of a route",
+    "It recorded a message's content"
+   ],
+   "answer": "It was a tablet showing authority and entitling envoys to horses, food and shelter, which also made it open to abuse."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The yam was a state relay network, not a public mail service.",
+    "Its stations were maintained by nearby households as a duty.",
+    "Its roots and founder are debated, and the word survives in Russian place names."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

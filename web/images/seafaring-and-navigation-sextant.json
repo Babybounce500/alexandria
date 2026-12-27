@@ -1,0 +1,57 @@
+{
+ "id": "seafaring-and-navigation-sextant",
+ "title": "Sextant",
+ "domain": "Seafaring and Navigation",
+ "checkedAt": "2026-12-27T15:45:19Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Sextant",
+ "wikipediaTitle": "Sextant",
+ "file": "File:Sextant.jpg",
+ "w": 960,
+ "h": 1274,
+ "license": "Public domain",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Sextant.jpg/960px-Sextant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Sextant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "",
+ "usageTerms": "Public domain",
+ "author": "",
+ "credit": "",
+ "description": "",
+ "date": "",
+ "attributionRequired": "false",
+ "attributionText": "Bild: Public domain, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Sextant.jpg",
+ "origW": 1044,
+ "origH": 1386,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Crab Nebula.jpg",
+   "w": 960,
+   "h": 960,
+   "license": "Public domain",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Crab_Nebula.jpg/960px-Crab_Nebula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/0/00/Crab_Nebula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "",
+   "usageTerms": "Public domain",
+   "author": "NASA, ESA, J. Hester and A. Loll (Arizona State University)",
+   "credit": "A Giant Hubble Mosaic of the Crab Nebula",
+   "description": "This is a mosaic image, one of the largest ever taken by NASA's Hubble Space Telescope, of the Crab Nebula, a six-light-year-wide expanding remnant of a star's supernova explosion. Japanese and Chinese astronomers recorded this violent event in 1054 CE. The orange filaments are the tattered remains of the star and consist mostly of hydrogen. The rapidly spinning neutron star embedded in the center",
+   "date": "2005-12-01",
+   "attributionRequired": "false",
+   "attributionText": "Foto/Bild: NASA, ESA, J. Hester and A. Loll (Arizona State University), Public domain, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg",
+   "origW": 3864,
+   "origH": 3864,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:He1523a.jpg",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY 4.0"
+  }
+ ]
+}

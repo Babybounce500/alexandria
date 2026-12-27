@@ -1,0 +1,181 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-carrack",
+ "title": "Carrack",
+ "hook": "Tall castles, a deep hold and three masts let the carrack carry pepper, silk and soldiers between Lisbon and India.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1498",
+     "label": "year Vasco da Gama's fleet reached India"
+    },
+    {
+     "value": "1592",
+     "label": "year English ships captured the Madre de Deus near the Azores"
+    },
+    {
+     "value": "1545",
+     "label": "year the Mary Rose sank in the Solent"
+    },
+    {
+     "value": "1982",
+     "label": "year the Mary Rose was raised"
+    },
+    {
+     "value": "1552",
+     "label": "year the São João was wrecked off southern Africa"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Parts of the carrack",
+   "items": [
+    {
+     "label": "Hull",
+     "text": "Rounded and bulging, with high freeboard and a deep hold."
+    },
+    {
+     "label": "Fore and main masts",
+     "text": "Square sails for power before the wind."
+    },
+    {
+     "label": "Mizzen",
+     "text": "A lateen sail for balance and steering."
+    },
+    {
+     "label": "Bonaventure mizzen",
+     "text": "A fourth mast on larger ships."
+    },
+    {
+     "label": "Castles",
+     "text": "High forecastle and sterncastle for archers and gunners."
+    }
+   ],
+   "src": "Hull and rigging"
+  },
+  {
+   "type": "bullets",
+   "title": "Strengths and handling",
+   "bullets": [
+    {
+     "term": "square sails",
+     "text": "Square sails drove the ship efficiently with the wind behind."
+    },
+    {
+     "term": "draught",
+     "text": "The deep draught kept it steady in open water but barred shallow harbours."
+    },
+    {
+     "term": "castles",
+     "text": "The high castles made it slow to respond to the helm."
+    },
+    {
+     "term": "tons",
+     "text": "By the sixteenth century a standard carrack might measure five to six hundred tons."
+    }
+   ],
+   "src": "How it sailed"
+  },
+  {
+   "type": "timeline",
+   "title": "Carracks reach India",
+   "events": [
+    {
+     "when": "Fifteenth century",
+     "what": "Portuguese ships work down the African coast."
+    },
+    {
+     "when": "1497",
+     "what": "Vasco da Gama sets out for India with four ships, two of them carracks."
+    },
+    {
+     "when": "1498",
+     "what": "The expedition reaches India."
+    },
+    {
+     "when": "Early sixteenth century",
+     "what": "The Portuguese crown sends carrack fleets from Lisbon nearly every year."
+    }
+   ],
+   "src": "From northern waters to ocean routes"
+  },
+  {
+   "type": "compare",
+   "title": "Cargo out and back",
+   "columns": [
+    {
+     "head": "From Asia",
+     "points": [
+      "Pepper",
+      "Cloves, nutmeg and cinnamon",
+      "Silk"
+     ]
+    },
+    {
+     "head": "To Asia",
+     "points": [
+      "Silver",
+      "Textiles",
+      "Manufactured goods"
+     ]
+    }
+   ],
+   "src": "Cargo, trade and war"
+  },
+  {
+   "type": "process",
+   "title": "Why the galleon won",
+   "steps": [
+    {
+     "head": "Castles",
+     "text": "Tall castles made the carrack less handy."
+    },
+    {
+     "head": "Broadsides",
+     "text": "Fleets moved toward broadside gunnery."
+    },
+    {
+     "head": "Galleon",
+     "text": "Lower, faster, easier with a smaller crew."
+    },
+    {
+     "head": "New builds",
+     "text": "By the early seventeenth century, galleons were favoured."
+    }
+   ],
+   "src": "Survivals and replacements"
+  },
+  {
+   "type": "quiz",
+   "question": "Why did the carrack give way to the galleon?",
+   "choices": [
+    "The galleon was lower, faster and easier to handle",
+    "The carrack had no sails",
+    "Galleons carried tall castles",
+    "Carracks were never armed"
+   ],
+   "answer": "The galleon was lower, faster and easier to handle with a smaller crew, and fleets moved toward broadside gunnery.",
+   "src": "Survivals and replacements"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The carrack was a broad, deep ocean freighter with tall castles.",
+    "Portuguese naus carried spices and silk between India and Lisbon.",
+    "Galleons replaced it as gunnery and handling mattered more."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

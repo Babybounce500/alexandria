@@ -1,0 +1,163 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-chip-log",
+ "title": "Chip Log",
+ "hook": "A weighted piece of wood on a knotted line gave sailors their speed, and the unit it used, the knot, is still how ships measure it.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1574",
+     "label": "William Bourne describes the log in print"
+    },
+    {
+     "value": "28",
+     "label": "second sandglass used with later knot spacing"
+    },
+    {
+     "value": "47",
+     "label": "feet 3 inches between knots in later practice"
+    },
+    {
+     "value": "42",
+     "label": "feet between knots with the older half-minute rule"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Parts of the log",
+   "src": "Parts of the log",
+   "items": [
+    {
+     "label": "Chip",
+     "text": "A quarter-circle board, weighted along its curved edge to float upright."
+    },
+    {
+     "label": "Bridle",
+     "text": "Lines joining the board's corners to the main line."
+    },
+    {
+     "label": "Line and reel",
+     "text": "The main line, with knots at set intervals, wound on a reel."
+    },
+    {
+     "label": "Sandglass",
+     "text": "Measures the time while the line runs free."
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "Casting the log",
+   "src": "How speed was found",
+   "steps": [
+    {
+     "head": "Cast",
+     "text": "Throw the chip over the stern, clear of the wake."
+    },
+    {
+     "head": "Turn",
+     "text": "When a marker passes the rail, turn the glass."
+    },
+    {
+     "head": "Stop",
+     "text": "When the sand runs out, stop the line."
+    },
+    {
+     "head": "Count",
+     "text": "The knots run out give the speed in nautical miles per hour."
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Spacing the knots",
+   "src": "Marks on the line",
+   "bullets": [
+    {
+     "term": "matched pair",
+     "text": "The log and glass had to be treated as a matched pair."
+    },
+    {
+     "term": "checked",
+     "text": "Sailors checked the spacing against a measured length before a voyage."
+    },
+    {
+     "term": "false speed",
+     "text": "A stretched or shrunken line gave a false speed."
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Speed for dead reckoning",
+   "src": "Use aboard ship",
+   "bullets": [
+    {
+     "term": "dead reckoning",
+     "text": "Speed is one of the two elements of dead reckoning."
+    },
+    {
+     "term": "estimate",
+     "text": "Currents and leeway meant the log gave only an estimate."
+    },
+    {
+     "term": "logbook",
+     "text": "The word logbook comes from recording the log's readings."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Chip log and what followed",
+   "src": "Successors and limits",
+   "columns": [
+    {
+     "head": "Chip log",
+     "points": [
+      "Worked best in open water and moderate weather",
+      "Misleading in strong currents or shallow water"
+     ]
+    },
+    {
+     "head": "Later methods",
+     "points": [
+      "Mechanical logs towed a spinner",
+      "Doppler logs and satellites are more precise",
+      "The knot remains the standard unit"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Why did sailors check the spacing of the knots before a voyage?",
+   "choices": [
+    "A stretched or shrunken line gave a false speed",
+    "The knots carried the ship's name",
+    "The chip would otherwise sink",
+    "The sandglass would not turn"
+   ],
+   "answer": "A line that had stretched or shrunk gave a false speed, so the knot spacing was checked against a measured length."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The chip log timed a knotted line to give speed in knots.",
+    "Its readings fed dead reckoning and the logbook.",
+    "Mechanical logs, Doppler logs and satellites later replaced it, but the knot stayed."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

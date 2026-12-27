@@ -1,0 +1,57 @@
+{
+ "id": "seafaring-and-navigation-turtle-ship",
+ "title": "Turtle Ship",
+ "domain": "Seafaring and Navigation",
+ "checkedAt": "2026-12-27T15:41:26Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Turtle_ship",
+ "wikipediaTitle": "Turtle ship",
+ "file": "File:CORÉE DU SUD 5 Won représentant le Geobukseon (bateau tortue).jpg",
+ "w": 960,
+ "h": 476,
+ "license": "CC BY-SA 3.0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/COR%C3%89E_DU_SUD_5_Won_repr%C3%A9sentant_le_Geobukseon_%28bateau_tortue%29.jpg/960px-COR%C3%89E_DU_SUD_5_Won_repr%C3%A9sentant_le_Geobukseon_%28bateau_tortue%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/a/af/COR%C3%89E_DU_SUD_5_Won_repr%C3%A9sentant_le_Geobukseon_%28bateau_tortue%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+ "usageTerms": "Creative Commons Attribution-Share Alike 3.0",
+ "author": "cgb",
+ "credit": "http://www.cgb.fr/coree-du-sud-5-won-geobukseon-bateau-tortue-1983,fwo_156223,a.html",
+ "description": "CORÉE DU SUD 5 Won représentant le Geobukseon (bateau tortue), 1983. Le bateau tortiue est un navire de guerre coréen inventé par l’amiral Yi Sun-sin en 1598. Utilisé pour défendre la Corée contre une attaque japonaise, il est le premier cuirassé de haute mer de l’histoire. .",
+ "date": "2013-11-26 09:54:34",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: cgb, CC BY-SA 3.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:COR%C3%89E_DU_SUD_5_Won_repr%C3%A9sentant_le_Geobukseon_(bateau_tortue).jpg",
+ "origW": 1200,
+ "origH": 595,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Chongtongs-Jinju Castle.jpg",
+   "w": 960,
+   "h": 644,
+   "license": "CC BY 3.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Chongtongs-Jinju_Castle.jpg/960px-Chongtongs-Jinju_Castle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/1/11/Chongtongs-Jinju_Castle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "usageTerms": "Creative Commons Attribution 3.0",
+   "author": "Kang Byeong Kee",
+   "credit": "self-made at the National Jinju Museum",
+   "description": "Three kind of Chongtong at the Jinju Castle. The largest is Cheonjachongtong(天字). The middle size cannon is Hyunjachongton(玄字). The smallest is Jijachongtong(地字).",
+   "date": "2008-12-14",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: Kang Byeong Kee, CC BY 3.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Chongtongs-Jinju_Castle.jpg",
+   "origW": 2896,
+   "origH": 1944,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Turtle boat.jpg",
+   "reason": "Lizenz nicht in Whitelist",
+   "license": "GPL"
+  }
+ ]
+}

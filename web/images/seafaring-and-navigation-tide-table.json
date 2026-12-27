@@ -1,0 +1,36 @@
+{
+ "id": "seafaring-and-navigation-tide-table",
+ "title": "Tide Table",
+ "domain": "Seafaring and Navigation",
+ "checkedAt": "2026-12-27T15:49:07Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Tide_table",
+ "wikipediaTitle": "Tide table",
+ "file": "File:Tidal Wordwave - Riley-Welford.jpg",
+ "w": 960,
+ "h": 720,
+ "license": "CC BY-SA 4.0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tidal_Wordwave_-_Riley-Welford.jpg/960px-Tidal_Wordwave_-_Riley-Welford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/1/13/Tidal_Wordwave_-_Riley-Welford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+ "usageTerms": "Creative Commons Attribution-Share Alike 4.0",
+ "author": "Electric angel",
+ "credit": "Own work",
+ "description": "Tidal Wordwave artwork by Adrian Riley and Rachel Welford",
+ "date": "2014-10-05",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: Electric angel, CC BY-SA 4.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Tidal_Wordwave_-_Riley-Welford.jpg",
+ "origW": 1920,
+ "origH": 1440,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [],
+ "rejected": [
+  {
+   "file": "File:Tide table 01.jpg",
+   "reason": "Lizenz fehlt",
+   "license": ""
+  }
+ ]
+}

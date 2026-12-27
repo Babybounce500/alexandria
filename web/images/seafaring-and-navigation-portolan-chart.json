@@ -1,0 +1,57 @@
+{
+ "id": "seafaring-and-navigation-portolan-chart",
+ "title": "Portolan Chart",
+ "domain": "Seafaring and Navigation",
+ "checkedAt": "2026-12-27T15:46:21Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Portolan_chart",
+ "wikipediaTitle": "Portolan chart",
+ "file": "File:Mediterranean chart fourteenth century2.jpg",
+ "w": 960,
+ "h": 702,
+ "license": "Public domain",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Mediterranean_chart_fourteenth_century2.jpg/960px-Mediterranean_chart_fourteenth_century2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Mediterranean_chart_fourteenth_century2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "",
+ "usageTerms": "Public domain",
+ "author": "anonymous, probably Genoan",
+ "credit": "Library of Congress",
+ "description": "Anonymous nautical chart in portolan style probably drawn in Genoa. Covers Mediterranean Sea from the Balearic Islands to the Levantine coast; also covers western part of Black Sea. Oldest original cartographic artifact in the Library of Congress. Title from printed label on box in which the map is housed. Pen-and-ink (red/green/brown). Matted and mounted between sheets of transparent lucite. Shee",
+ "date": "between circa 1320 and circa 1350date QS:P,+1350-00-00T00:00:00Z/7,P1319,+1320-00-00T00:00:00Z/9,P1326,+1350-00-00T00:00:00Z/9,P1480,Q5727902",
+ "attributionRequired": "false",
+ "attributionText": "Foto/Bild: anonymous, probably Genoan, Public domain, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Mediterranean_chart_fourteenth_century2.jpg",
+ "origW": 5486,
+ "origH": 4009,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Eastern Azov, 1466 Portolan chart.jpg",
+   "w": 960,
+   "h": 761,
+   "license": "Public domain",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/20/Eastern_Azov%2C_1466_Portolan_chart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/2/20/Eastern_Azov%2C_1466_Portolan_chart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "",
+   "usageTerms": "Public domain",
+   "author": "Grazioso Benincasa",
+   "credit": "This image has an extracted file: 1466 Portolan chart of the Black Sea, Sea of Marmara and the Eastern Mediterrenean by Grazioso Benincasa.jpg.",
+   "description": "Eastern Azov, 1466 Portolan chart",
+   "date": "1466",
+   "attributionRequired": "false",
+   "attributionText": "Foto/Bild: Grazioso Benincasa, Public domain, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Eastern_Azov,_1466_Portolan_chart.jpg",
+   "origW": 924,
+   "origH": 732,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Gabriel Vallseca. Museo Marítimo, Barcelona.1439.jpg",
+   "reason": "Marken-Logo (Kategorie)",
+   "license": "Public domain"
+  }
+ ]
+}

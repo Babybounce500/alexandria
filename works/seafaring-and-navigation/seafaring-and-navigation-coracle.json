@@ -1,0 +1,24 @@
+{
+ "id": "seafaring-and-navigation-coracle",
+ "title": "Coracle",
+ "path": [
+  "Seafaring and Navigation",
+  "Ships and Boats",
+  "Coracle"
+ ],
+ "tier": "normal",
+ "markdown": "A coracle is a small, round or oval boat made of a light wooden frame covered with a waterproof skin, and it is paddled by one person. It is best known from the rivers of Wales, though similar boats were used on rivers in England, Scotland and Ireland, and comparable round skin boats exist as far away as India and Iraq. Its defining trait is its weight: a fisherman can carry it on his back to the water and home again.\n\n## Frame and skin\n\nThe frame is a basket of thin wooden strips. On the Teifi in west Wales, builders use willow laths for the body and woven hazel for the weave, while boats of the Tywi near Carmarthen have traditionally been built from sawn ash. The covering was once animal hide. In later centuries it became calico, a plain cotton cloth, or canvas, painted or coated with pitch to keep the water out, and many working boats today are covered with fibreglass or similar modern materials.\n\nThe craftsmanship lies in getting a light frame to hold its shape while staying strong enough to take a person afloat. A museum example from the Teifi, made of hazel, willow, pine and pitch under a calico cover, was built for fly fishing, which shows how the same design was adapted to different jobs.\n\n## One boat for each river\n\nThe Coracle Society lists more than twenty types within the United Kingdom, usually named after the river on which they worked. The Teifi coracle is flat-bottomed, which suits shallow, rapid stretches. The Tywi, or Carmarthen, coracle is rounder and deeper, as it is used on tidal water. Other recorded types come from the Severn at Ironbridge and Shrewsbury, the Teme, the Boyne in Ireland and the Spey in Scotland.\n\nBecause the boat was shaped by local water, no single design can be called the standard coracle. A builder from one river might find the boat of the next valley awkward to handle.\n\n## Fishing with a net between two boats\n\nThe classic use of the Welsh coracle is net fishing for salmon and for sewin, the Welsh name for sea trout. Two fishermen work as a pair, each in his own coracle, with a net stretched between the boats. They drift downstream together, paddling with one hand and holding the net with the other, and haul in the fish that run into it.\n\nThe method is licensed. Recent counts of licences put the total at around twenty a year across the Tywi, Teifi and Taf, with roughly twelve on the Teifi, where netting is restricted to a tidal stretch between Cardigan and Llechryd. One trade source reports that coracle and seine-net fisheries on the Tywi and Teifi together account for about 95 per cent of the sewin netted in Wales. Salmon numbers in Welsh rivers have fallen, and that has put pressure on the remaining fisheries.\n\n## Origins and survival\n\nWriters in antiquity, including Julius Caesar, describe boats of wicker covered with hide, and some sources date the coracle to pre-Roman times. Whether those boats were coracles in the modern sense cannot be settled from the texts, and the oldest dates quoted for the Welsh types are loose. The living tradition is better documented: coracle fishing continues on the Welsh rivers under licence, but on a much reduced scale, with only about twenty licences a year in recent counts.\n\nThe craft has survived as a heritage skill. The National Coracle Centre at Cenarth in Carmarthenshire opened in 1991 in a restored mill and shows coracles from Wales and from other parts of the world. A few makers still teach the work of weaving and covering a frame.",
+ "related": [
+  "Basket Weaving and Rope Making",
+  "Umiak",
+  "Kayak",
+  "Coracle Building"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 16:07:22",
+ "gate_problems": [],
+ "reviewed_by_claude": "2026-12-27"
+}

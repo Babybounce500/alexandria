@@ -1,0 +1,33 @@
+{
+ "id": "textiles-and-dress",
+ "title": "Textiles and Dress",
+ "path": [
+  "Textiles and Dress"
+ ],
+ "tier": "normal",
+ "markdown": "Textiles and dress cover the fibres, techniques and garments that clothe human bodies. Fibres are spun into yarns, which are woven, knitted or otherwise joined into cloth, then cut and sewn into clothing. Dress includes both everyday wear and garments made for ceremony, mourning or work. The field spans plant fibres such as cotton and linen, animal fibres such as wool and silk, and, since the twentieth century, synthetic fibres.\n\n## Fibres and how they are prepared\n\nPlant fibres grow around seeds or inside stems. Cotton fibres cling to the seed of the cotton plant and are separated by ginning before spinning. Linen comes from the flax stem, which must be retted, soaked or left to rot slightly, so that the fibres loosen from the woody core. Ramie, another stem fibre, is strong but stiff and brittle, and it is often blended with cotton to make it easier to handle.\n\nAnimal fibres include wool, shorn from sheep, and qiviut, the fine underwool of the musk ox, which is combed out rather than shorn. Silk is reeled from the cocoon of the silkworm. Lotus silk is drawn by hand from the stem of the lotus plant and is produced only in small quantities. Before spinning, fibres are cleaned, combed and drawn into a loose strand called a roving.\n\n## Spinning, dyeing and weaving\n\nSpinning twists fibres into a continuous yarn. A drop spindle does this by hand, while the spinning wheel, in use in Europe from the later Middle Ages, produces yarn faster and more evenly. Dyes colour the yarn or the finished cloth. Weld, a yellow dye plant, was grown across Europe. Cochineal, a red dye made from insects that live on cacti in Mexico, became a major export after the Spanish conquest. In 1856 the young English chemist William Perkin made mauveine from a coal-tar chemical, and it is counted among the first synthetic dyes.\n\nWeaving interlaces warp threads, which run lengthwise, with weft threads, which cross them, on a loom. In plain weave the weft passes over one warp thread and under the next. Twill, the structure used for denim, passes the weft over several warp threads before going under, which produces a diagonal rib.\n\n## Knitting, nalbinding and other techniques\n\nKnitting forms loops of yarn with two or more needles, so a knitted garment can stretch and be unravelled row by row. The earliest knitted objects generally accepted by scholars are socks from Islamic Egypt, dated to about the eleventh century.\n\nNalbinding is older. It uses a single large needle and short lengths of yarn, and each loop is passed through earlier ones, so the fabric does not run if a thread breaks. The oldest known fragment, from Nahal Hemar Cave in the Judean Desert, is dated to about 6500 BCE, though the dating is not settled. Later examples include nalbound socks from Egypt dated to late antiquity, which early researchers mistook for knitting, and a sock from tenth-century Coppergate in York. Felting mats animal fibres together with heat, moisture and pressure, and needs no spinning or weaving at all. Lace, embroidery and passementerie, a decorative trim of braid and cord, add surface decoration after the cloth is made.\n\n## Garments and their meanings\n\nA toga was a large piece of wool, cut in a rounded shape and draped around the body, worn by male Roman citizens for public business. A kimono is a T-shaped robe of silk or cotton, closed with the left side over the right and held by an obi sash. It has been worn in Japan for centuries and is still worn at weddings and funerals; for the dead, the wrap is reversed.\n\nJeans are cotton twill trousers made as workwear in the nineteenth century. A tailor, Jacob Davis, and the merchant Levi Strauss received a United States patent in 1873 for riveting the stress points of work trousers, and jeans are now worn worldwide. Mourning dress follows strict rules in many cultures. In Victorian Britain, widows wore black crepe for set periods, while in parts of East Asia white is the colour of grief. Clothes mark status, occupation and belief as much as they protect from weather.\n\n## Preservation and surviving evidence\n\nTextiles rot quickly in damp soil, so most ancient cloth survives only in dry deserts, frozen graves or waterlogged sites such as peat bogs. Linen from Egyptian tombs and wool from Scandinavian bogs give direct evidence of ancient weaving, while loom weights, spindle whorls and metal brooches called fibulae, used to fasten cloaks, last longer than the cloth they once held. Mola textiles from Panama are made by layering and cutting coloured cloth, a technique still practised by Guna women as of the early 2020s. Museums store surviving garments in controlled light and humidity because fibres fade and become brittle with age.",
+ "related": [
+  "Hemp Fibre",
+  "Weaving and Textiles",
+  "Mola (Textile)",
+  "Indigo Dye",
+  "Wool",
+  "Lotus Silk",
+  "Spinning Wheel",
+  "Kimono",
+  "Nalbinding",
+  "Ramie",
+  "Toga",
+  "Weld (Dye Plant)",
+  "Cochineal",
+  "Jeans",
+  "Cotton"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 15:54:36",
+ "gate_problems": [],
+ "reviewed_by_claude": "2026-12-27"
+}

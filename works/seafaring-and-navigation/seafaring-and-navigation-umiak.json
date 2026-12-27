@@ -1,0 +1,25 @@
+{
+ "id": "seafaring-and-navigation-umiak",
+ "title": "Umiak",
+ "path": [
+  "Seafaring and Navigation",
+  "Ships and Boats",
+  "Umiak"
+ ],
+ "tier": "normal",
+ "markdown": "The umiak is a large, open boat made by Arctic peoples, with a light wooden frame covered in animal skin. It is known above all from the Iñupiat and Yupik of Alaska and from the Inuit of Canada and Greenland, who used it to carry families and cargo along coasts and to hunt large sea animals. Unlike the closed, one-person kayak, the umiak is broad and open, so a whole household and its belongings can travel in it.\n\n## Frame and skin\n\nBuilders made the frame from driftwood or whalebone, since trees are scarce on the Arctic coast, and lashed the pieces together with sinew or hide thongs rather than nails. This flexible joinery lets the hull give slightly in rough water or against ice instead of cracking. Over the frame goes a cover of skins from bearded seal or walrus. For an Iñupiat boat, accounts describe five to seven skins, sewn together and stretched tight over the frame.\n\nThe skins are the short-lived part. They are usually replaced every two to four years, depending on the source and on how hard the boat is used. In northern Alaska, bearded seals are taken for their hides at the start of summer, and the skins are then packed in seal oil and stored until the following March, when the boats are re-covered before the spring whale hunt. Reports on size vary: a length of about six to ten metres is common, a boat of about 9 metres needing roughly seven skins, and some early explorers described much longer craft.\n\n## Paddles, oars and steering\n\nThe umiak was moved by several people at once, but the method differed from region to region. Museum sources describe single-bladed paddles when hunters took the boat after whales, and oars for family transport, with women often doing the rowing. A Greenland museum model shows women at the oars while an older man steers. Because accounts differ, it is safest to say that the crew and the way they propelled the boat followed local custom and the job at hand, not one fixed rule.\n\nBecause it sits shallow and light, the umiak can be dragged up on a beach or over ice by a small group of people. Its name is sometimes translated as \"woman's boat\", although modern Inuit dictionaries translate the word differently, and the label should not be taken as the only meaning.\n\n## Family travel and hunting\n\nIn the Eastern Arctic the umiak was rarely a hunting boat. It served as the family vessel for summer journeys, with children, dogs, tents and clothing loaded aboard, while men hunted from kayaks. Some sources describe capacity for more than twenty people, and one museum account gives a load of up to four tons.\n\nIn northern Alaska the umiak had a second role as a whaling boat. Crews wait at the edge of the shore ice for bowhead whales on their spring migration, and the skin boat has the advantage of being strong, light, flexible and quiet. Hunters haul it across the ice to open water by hand or, in recent decades, with snowmobiles. A successful hunt is followed by sharing of the meat across the community and by summer festivals such as Nalukataq in Utqiaġvik, formerly called Barrow.\n\n## What replaced it, and what remains\n\nOver the twentieth century, boats built of wood and later of aluminium and fibreglass, driven by outboard motors, took over most of the everyday transport that the umiak had once handled. Their main advantage was speed. Even so, whalers in northern Alaska continued to use skin boats in the spring hunt into the 2020s, and hunters give a practical reason: the bowhead whale is said to avoid the metallic noise of aluminium hulls, while a skin boat is quiet on the water.\n\nToday the umiak is best seen as a working tool in a few communities and as a living craft tradition elsewhere. Boatbuilding organisations in North America also build umiaks as part of heritage programmes, using the same basic design of a flexible frame covered in hide.",
+ "related": [
+  "Umiak",
+  "Outrigger Canoe",
+  "Coracle",
+  "Knarr",
+  "Catamaran"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 16:06:56",
+ "gate_problems": [],
+ "reviewed_by_claude": "2026-12-27"
+}

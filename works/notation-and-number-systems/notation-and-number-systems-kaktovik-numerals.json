@@ -1,0 +1,26 @@
+{
+ "id": "notation-and-number-systems-kaktovik-numerals",
+ "title": "Kaktovik Numerals",
+ "path": [
+  "Notation and Number Systems",
+  "Numerals",
+  "Kaktovik Numerals"
+ ],
+ "tier": "normal",
+ "markdown": "Kaktovik numerals are a set of written digits for counting in base twenty, invented in the 1990s by Iñupiaq schoolchildren in Kaktovik, a community on the Arctic coast of Alaska. The digits match the structure of the Iñupiaq counting system, in which numbers are built from fives and twenties. In 2022 they became part of the Unicode standard, so they can now be typed and displayed on computers in principle, although font and keyboard support has been catching up.\n\n## Counting in twenties\n\nIñupiaq counts from zero to nineteen with a base of twenty and a sub-base of five, a pattern mathematicians call quinary-vigesimal. The traditional system is built on the body. According to Scientific American, the word for five comes from the word for arm, and quantities are grouped by fives, tens and fifteens before a full twenty. The word for twenty, iñuiññaq, represents \"a whole person\", as reported by the Anchorage Daily News.\n\nWritten in standard decimal digits, these number words did not line up with the symbols. That mismatch was the problem the Kaktovik students set out to solve. Reports state that American schools had suppressed the Iñupiaq language in the nineteenth and twentieth centuries, and by the 1990s the old counting system was close to being forgotten.\n\n## How the digits are built\n\nThe digits are based on tally marks and run from zero to nineteen. Strokes for single units sit below, and bars for groups of five sit above. The shape of a number therefore shows its structure: the digit for eighteen, described as fifteen plus three, has three bars over three single strokes. Sixteen is built from fifteen and one. Digits are made of straight strokes meeting at sharp angles, so a writer can form them without lifting the pen.\n\nZero has its own symbol, a cross-like mark. Accounts credit a student's suggestion, inspired by the gesture of crossing the arms above the head. The visual design is also said to make addition, subtraction and long division almost geometric, since the parts of a number can be seen.\n\n## A class project in Kaktovik\n\nMiddle school students in Kaktovik created the system together with their math teacher William Clark Bartley. The most-cited date is 1994, though some sources say only the early 1990s, and the students worked in the school that bears the name of Harold Kaveolook. A student later recalled that the whole math class did it together. Classes began teaching the numerals in 1997.\n\nThe numerals spread about five hundred miles along the Arctic coast and were endorsed by the Inuit Circumpolar Council, according to Scientific American. The same report says that students who learned both systems raised their standardized math scores significantly. Teachers across the North Slope used them in the years after their invention.\n\n## Decline and a digital revival\n\nUse declined from the late 1990s. Scientific American connects this to pressure to meet standardised-testing targets under the No Child Left Behind law, which ran from 2002 to 2015, and reports that the numerals are today used mainly in Iñupiaq language classrooms. The Kaktovik school building was also badly damaged by a fire in February 2020, and early records were lost.\n\nUnicode 15.0, released on 13 September 2022, added a block for the Kaktovik numerals. When it was released, ordinary devices still lacked a font able to display them. Google was developing a free font, and a digital keyboard was available for early users. The North Slope Borough School District had plans for pilot immersion classes that teach mathematics with the numerals. They already form part of the Iñupiaq curriculum for counting, dates and ages.",
+ "related": [
+  "Maya Numerals",
+  "Hindu-Arabic Numerals",
+  "Cistercian Numerals",
+  "Roman Numerals",
+  "Babylonian Numerals",
+  "Suzhou Numerals"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 15:52:19",
+ "gate_problems": [],
+ "reviewed_by_claude": "2026-12-27"
+}

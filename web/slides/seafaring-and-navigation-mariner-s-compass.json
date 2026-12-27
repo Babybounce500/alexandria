@@ -1,0 +1,152 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-mariner-s-compass",
+ "title": "Mariner's Compass",
+ "hook": "A magnetised needle gave sailors a direction in fog and darkness, and it still sits in a binnacle on modern ships as a backup.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1906",
+     "label": "Anschütz-Kaempfe makes the gyrocompass practical"
+    },
+    {
+     "value": "alcohol",
+     "label": "mixed with water in a liquid compass bowl"
+    },
+    {
+     "value": "Kelvin",
+     "label": "lightweight dry card adopted by the Royal Navy"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "The early dry card",
+   "src": "Dry card compass",
+   "bullets": [
+    {
+     "term": "needle",
+     "text": "Early needles were floated on straw or in water, later balanced on a pin."
+    },
+    {
+     "term": "card",
+     "text": "A card fixed to the needle let the helmsman read the heading."
+    },
+    {
+     "term": "friction",
+     "text": "Friction at the pivot wore the point, and the card swung on a rolling deck."
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "Why a liquid helps",
+   "src": "Liquid compass",
+   "steps": [
+    {
+     "head": "Fill",
+     "text": "The bowl holds a mixture of alcohol and water."
+    },
+    {
+     "head": "Damp",
+     "text": "The liquid stops the card swinging quickly after the ship rolls."
+    },
+    {
+     "head": "Float",
+     "text": "The card is partly buoyed, so friction at the pivot falls."
+    },
+    {
+     "head": "Expand",
+     "text": "A diaphragm or chamber lets the liquid expand and contract."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Variation and deviation",
+   "src": "Correction and deviation",
+   "columns": [
+    {
+     "head": "Variation",
+     "points": [
+      "Gap between magnetic and geographic north",
+      "Changes from place to place",
+      "Printed on navigation charts"
+     ]
+    },
+    {
+     "head": "Deviation",
+     "points": [
+      "Pull of iron in hull, engines and cargo",
+      "Differs on every heading",
+      "Corrected with magnets and a deviation card"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Parts on deck",
+   "src": "Use on the bridge",
+   "items": [
+    {
+     "label": "Lubber line",
+     "text": "A fixed mark inside the bowl that shows the ship's head."
+    },
+    {
+     "label": "Repeater",
+     "text": "Carries the reading to the bridge."
+    },
+    {
+     "label": "Binnacle",
+     "text": "Housing that holds the compass and shields it from rain and sunlight."
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "After the magnet",
+   "src": "Successors",
+   "bullets": [
+    {
+     "term": "gyrocompass",
+     "text": "The gyrocompass seeks true north and is unaffected by the ship's iron."
+    },
+    {
+     "term": "backup",
+     "text": "Magnetic compasses remain a backup because they need no power."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "What problem does deviation describe?",
+   "choices": [
+    "Iron in the ship pulls the needle, differing on every heading",
+    "The needle points to the geographic North Pole",
+    "The card swings after the ship rolls",
+    "The liquid grows cloudy"
+   ],
+   "answer": "Iron in the hull, engines and cargo pulls the needle, so the error differs on each heading and has to be recorded on a deviation card."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The compass shows direction by settling on magnetic north.",
+    "Liquid bowls steadied the card, and magnets corrected the ship's own iron.",
+    "The gyrocompass took over steering, with the magnetic compass as a reserve."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

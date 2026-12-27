@@ -1,0 +1,153 @@
+{
+ "v": 1,
+ "id": "volcanoes-and-earthquakes-birth-of-paricutin",
+ "title": "Birth of Parícutin",
+ "hook": "A farmer's cornfield cracked open one afternoon, and scientists were able to follow a new volcano from its first day to its last.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "20 February 1943",
+     "label": "fissure opens near Parícutin"
+    },
+    {
+     "value": "336",
+     "label": "metres of cone height after a year"
+    },
+    {
+     "value": "1944",
+     "label": "San Juan Parangaricutiro buried"
+    },
+    {
+     "value": "320",
+     "label": "kilometres to Mexico City, which received ash"
+    },
+    {
+     "value": "1952",
+     "label": "year the eruption ended"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "A farmer watches the ground open",
+   "steps": [
+    {
+     "head": "Warning",
+     "text": "Residents felt many small earthquakes in the days before."
+    },
+    {
+     "head": "The crack",
+     "text": "Dionisio Pulido saw smoke and a sulphurous smell come from the ground."
+    },
+    {
+     "head": "The cone",
+     "text": "By the next morning a cinder cone stood several metres high."
+    }
+   ],
+   "src": "A farmer watches the ground open"
+  },
+  {
+   "type": "bullets",
+   "title": "The cone rises within months",
+   "bullets": [
+    {
+     "term": "Explosions",
+     "text": "Explosions hurled blocks and cinders hundreds of metres into the air."
+    },
+    {
+     "term": "Scientists",
+     "text": "Scientists from Mexico and the United States arrived within weeks."
+    },
+    {
+     "term": "Dr. Atl",
+     "text": "The painter Gerardo Murillo, known as Dr. Atl, painted the volcano repeatedly."
+    }
+   ],
+   "src": "The cone rises within months"
+  },
+  {
+   "type": "timeline",
+   "title": "Lava reaches the villages",
+   "events": [
+    {
+     "when": "1943",
+     "what": "The village of Parícutin is overrun by lava."
+    },
+    {
+     "when": "1944",
+     "what": "San Juan Parangaricutiro is buried."
+    },
+    {
+     "when": "Afterwards",
+     "what": "Residents resettle at Nuevo San Juan Parangaricutiro."
+    }
+   ],
+   "src": "Lava reaches the villages"
+  },
+  {
+   "type": "bullets",
+   "title": "Nine years of eruption",
+   "bullets": [
+    {
+     "term": "silica",
+     "text": "Lava became richer in silica as the eruption went on."
+    },
+    {
+     "term": "monogenetic",
+     "text": "A monogenetic volcano forms in a single eruptive episode."
+    },
+    {
+     "term": "ash",
+     "text": "Ash reached Mexico City, about 320 kilometres away."
+    }
+   ],
+   "src": "Nine years of eruption"
+  },
+  {
+   "type": "bullets",
+   "title": "What the eruption taught scientists",
+   "bullets": [
+    {
+     "term": "cinder cone",
+     "text": "Observers could record how a cinder cone grows from the first day."
+    },
+    {
+     "term": "magma",
+     "text": "They also recorded how the chemistry of the magma shifts."
+    }
+   ],
+   "src": "What the eruption taught scientists"
+  },
+  {
+   "type": "quiz",
+   "question": "Why was Parícutin so valuable to volcanologists?",
+   "choices": [
+    "It was observed from its very first day through the whole eruption",
+    "It was the largest volcano ever recorded",
+    "It erupted again every year after 1952",
+    "It formed beneath the sea"
+   ],
+   "answer": "Scientists could follow how a cinder cone grows, how explosions give way to lava flows and how the magma chemistry changes.",
+   "src": "What the eruption taught scientists"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A fissure opened in a farmer's field in 1943 and built a cone within a day.",
+    "Lava buried Parícutin and San Juan Parangaricutiro, yet people had time to leave.",
+    "The nine-year eruption became a reference case for cinder cone volcanoes."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

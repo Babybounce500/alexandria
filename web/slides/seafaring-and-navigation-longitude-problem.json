@@ -1,0 +1,165 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-longitude-problem",
+ "title": "Longitude Problem",
+ "hook": "Sailors could find how far north they were with a simple angle, but knowing how far east or west took a clock that did not yet exist.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "15",
+     "label": "degrees of longitude the Earth turns each hour"
+    },
+    {
+     "value": "1707",
+     "label": "Shovell's fleet strikes rocks off the Isles of Scilly"
+    },
+    {
+     "value": "1714",
+     "label": "Longitude Act passed"
+    },
+    {
+     "value": "£20,000",
+     "label": "top prize offered"
+    },
+    {
+     "value": "1759",
+     "label": "Harrison finishes his fourth timekeeper"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Latitude from an angle",
+   "src": "Why latitude was easy",
+   "bullets": [
+    {
+     "term": "angle",
+     "text": "The Sun's angle at noon or Polaris's height gave latitude."
+    },
+    {
+     "term": "no clock",
+     "text": "No clock was needed, and the same sight worked every clear day or night."
+    },
+    {
+     "term": "latitude",
+     "text": "Captains often sailed to the latitude of a destination first and then ran along it."
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "Why time equals position",
+   "src": "Why longitude resisted measurement",
+   "steps": [
+    {
+     "head": "Earth turns",
+     "text": "The Earth turns 15 degrees of longitude each hour."
+    },
+    {
+     "head": "Compare",
+     "text": "The navigator compares local noon with the time at the reference meridian."
+    },
+    {
+     "head": "Error",
+     "text": "A one-hour error is a 15-degree error, about 1,670 kilometres at the equator."
+    },
+    {
+     "head": "Clocks fail",
+     "text": "Pendulum clocks were thrown off by the ship's motion."
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Guessing position at sea",
+   "src": "Dead reckoning and its limits",
+   "bullets": [
+    {
+     "term": "dead reckoning",
+     "text": "Dead reckoning records course, speed and elapsed time from the last known point."
+    },
+    {
+     "term": "log line",
+     "text": "A log line with knots, timed with a sandglass, measured speed."
+    },
+    {
+     "term": "accumulated",
+     "text": "Errors accumulated, so the estimate could be wrong by hundreds of kilometres."
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "From wreck to prize",
+   "src": "The disasters that drove the search",
+   "events": [
+    {
+     "when": "22 October 1707",
+     "what": "Shovell's fleet strikes rocks off the Isles of Scilly; four ships are lost."
+    },
+    {
+     "when": "1714",
+     "what": "The Longitude Act offers £20,000 for a method accurate to half a degree."
+    },
+    {
+     "when": "Decades",
+     "what": "The Board of Longitude judges claims from astronomers, makers and inventors."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Two ways to find the time",
+   "src": "Two routes to a solution",
+   "columns": [
+    {
+     "head": "Lunar distance",
+     "points": [
+      "Angle between the Moon and a star or the Sun",
+      "Compared with observatory tables",
+      "Needs clear skies and long calculation",
+      "Requires no clock at sea"
+     ]
+    },
+    {
+     "head": "Chronometer",
+     "points": [
+      "Precision timekeeper set to reference time",
+      "Harrison's fourth was finished in 1759",
+      "Tested on a voyage to Jamaica in 1761"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Why could longitude not be found as simply as latitude?",
+   "choices": [
+    "It needed the time at a reference meridian, and no reliable clock existed",
+    "The Sun is never visible at noon",
+    "Polaris cannot be seen at sea",
+    "Latitude lines are not parallel"
+   ],
+   "answer": "Longitude depends on comparing local noon with the time at a reference meridian, and ship-borne pendulum clocks could not keep reliable time."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Latitude needed only an angle, but longitude needed accurate time.",
+    "The Earth turns 15 degrees each hour, so small time errors became huge position errors.",
+    "Lunar distances and Harrison's timekeepers offered two answers."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

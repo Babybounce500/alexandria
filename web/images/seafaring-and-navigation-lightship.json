@@ -1,0 +1,57 @@
+{
+ "id": "seafaring-and-navigation-lightship",
+ "title": "Lightship",
+ "domain": "Seafaring and Navigation",
+ "checkedAt": "2026-12-27T15:40:05Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Lightship",
+ "wikipediaTitle": "Lightship",
+ "file": "File:Lightship Finngrundet.jpg",
+ "w": 960,
+ "h": 720,
+ "license": "CC BY-SA 3.0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Lightship_Finngrundet.jpg/960px-Lightship_Finngrundet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Lightship_Finngrundet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+ "usageTerms": "Creative Commons Attribution-Share Alike 3.0",
+ "author": "The original uploader was Jll at English Wikipedia.",
+ "credit": "Transferred from en.wikipedia to Commons.",
+ "description": "The Lightship Finngrundet, now a museum ship, moored in Stockholm, Sweden adjacent to the Vasa Museum. It operated off Finngrundet banks in the Baltic Sea during the ice free months from 1903 until replaced with an automated lighthouse in 1969. Digital photograph taken by Jll on 23 July 2005",
+ "date": "30 July 2005 (original upload date)",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: The original uploader was Jll at English Wikipedia., CC BY-SA 3.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Lightship_Finngrundet.jpg",
+ "origW": 2048,
+ "origH": 1536,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Calshot Spit Lightship.jpg",
+   "w": 960,
+   "h": 628,
+   "license": "Public domain",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Calshot_Spit_Lightship.jpg/960px-Calshot_Spit_Lightship.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/1/15/Calshot_Spit_Lightship.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "",
+   "usageTerms": "Public domain",
+   "author": "Dashers at English Wikipedia",
+   "credit": "Transferred from en.wikipedia to Commons by Fluteflute using CommonsHelper.",
+   "description": "Calshot Spit Lightship Photo by Paul Dashwood 1997",
+   "date": "2 July 2006 (original upload date)",
+   "attributionRequired": "false",
+   "attributionText": "Foto/Bild: Dashers at English Wikipedia, Public domain, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Calshot_Spit_Lightship.jpg",
+   "origW": 1024,
+   "origH": 670,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Brier Island Lighthouse (3) - cropped.jpg",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY 2.0"
+  }
+ ]
+}

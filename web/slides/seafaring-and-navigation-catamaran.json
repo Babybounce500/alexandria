@@ -1,0 +1,159 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-catamaran",
+ "title": "Catamaran",
+ "hook": "The word catamaran comes from a Tamil raft of lashed logs, yet the two-hulled form behind it is best known from the Pacific.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1697",
+     "label": "year William Dampier recorded the word catamaran"
+    },
+    {
+     "value": "1876",
+     "label": "year Herreshoff built the racing catamaran Amaryllis"
+    },
+    {
+     "value": "1949",
+     "label": "year the Prout brothers began experimenting with catamarans"
+    },
+    {
+     "value": "AC72",
+     "label": "class raced in the America's Cup in 2013"
+    },
+    {
+     "value": "Tamil",
+     "label": "language the word comes from, kattumaram"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Two hulls, two trade-offs",
+   "src": "Hulls and balance",
+   "columns": [
+    {
+     "head": "Advantages",
+     "points": [
+      "Stable without a heavy ballast keel",
+      "Shallow draft; can be beached"
+     ]
+    },
+    {
+     "head": "Drawbacks",
+     "points": [
+      "More wetted surface, so more drag at low speed",
+      "Tends to stay upside down once capsized"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Word and form",
+   "src": "A name from Tamil, a form from the Pacific",
+   "bullets": [
+    {
+     "term": "kattumaram",
+     "text": "Kattumaram means logs bound together, a single raft, not a double-hulled boat."
+    },
+    {
+     "term": "Dampier",
+     "text": "William Dampier recorded the word in 1697 on the Coromandel coast."
+    },
+    {
+     "term": "double canoes",
+     "text": "Polynesian double canoes joined two hulls with a platform for voyages between islands."
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Ban and revival",
+   "src": "A banned design and its return",
+   "events": [
+    {
+     "when": "1876",
+     "what": "Nathanael Herreshoff builds Amaryllis, said to beat single-hulled boats."
+    },
+    {
+     "when": "1949",
+     "what": "Roland and Francis Prout begin experimenting with catamarans."
+    },
+    {
+     "when": "1970s",
+     "what": "One account says the bar on regular racing classes lasted until then."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Sail and power",
+   "src": "Sailing and power",
+   "items": [
+    {
+     "label": "Sailing",
+     "text": "Mast on the bridge deck or a crossbeam; fast but gust-sensitive."
+    },
+    {
+     "label": "Power",
+     "text": "An engine in each hull spreads the weight."
+    },
+    {
+     "label": "Ferries",
+     "text": "Wide deck for passengers and vehicles; shallow hulls suit small harbours."
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Wing sails and foils",
+   "src": "Racing and what monohulls keep",
+   "bullets": [
+    {
+     "term": "AC72",
+     "text": "The AC72 class raced in the America's Cup in 2013."
+    },
+    {
+     "term": "wing sails",
+     "text": "Boats used rigid wing sails in place of cloth sails."
+    },
+    {
+     "term": "hydrofoils",
+     "text": "Hydrofoils are wing-shaped blades that lift the hulls above the water at speed."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "What did the original kattumaram of the Coromandel coast look like?",
+   "choices": [
+    "A raft of lashed logs, not a double-hulled boat",
+    "A double canoe with a platform",
+    "A modern foiling yacht",
+    "A wing-sailed racing boat"
+   ],
+   "answer": "It was a raft of lashed logs; the two-hulled form is better known from the Pacific.",
+   "src": "A name from Tamil, a form from the Pacific"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A catamaran uses two widely spaced hulls for stability and shallow draft, at the cost of drag and capsize risk.",
+    "The name is Tamil, while the double-hulled form is known from Pacific double canoes.",
+    "Monohulls still dominate most work, but catamarans excel where speed or deck space matters."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

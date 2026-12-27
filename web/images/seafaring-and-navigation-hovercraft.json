@@ -1,0 +1,57 @@
+{
+ "id": "seafaring-and-navigation-hovercraft",
+ "title": "Hovercraft",
+ "domain": "Seafaring and Navigation",
+ "checkedAt": "2026-12-27T15:42:24Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Hovercraft",
+ "wikipediaTitle": "Hovercraft",
+ "file": "File:Formel1 hovercraft.jpg",
+ "w": 960,
+ "h": 630,
+ "license": "CC BY-SA 3.0",
+ "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/05/Formel1_hovercraft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/0/05/Formel1_hovercraft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+ "usageTerms": "Creative Commons Attribution-Share Alike 3.0",
+ "author": "Thomas Philipp",
+ "credit": "Self-photographed",
+ "description": "Tunisee Freiburg im Breisgau, Formel 1 Hovercraft Rennboot",
+ "date": "06.10.2007",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: Thomas Philipp, CC BY-SA 3.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Formel1_hovercraft.jpg",
+ "origW": 640,
+ "origH": 420,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:2012 Bandar Abbas new equipment induction ceremony - Tondar hovercraft (17).jpg",
+   "w": 960,
+   "h": 669,
+   "license": "CC BY 4.0",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/07/2012_Bandar_Abbas_new_equipment_induction_ceremony_-_Tondar_hovercraft_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/0/07/2012_Bandar_Abbas_new_equipment_induction_ceremony_-_Tondar_hovercraft_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "usageTerms": "Creative Commons Attribution 4.0",
+   "author": "Ebrahim Noroozi",
+   "credit": "Fars News",
+   "description": "This photo is from a ceremony for several new pieces of military equipment joining the Islamic Republic of Iran Navy in Bandar Abbas.",
+   "date": "2012-11-30",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: Ebrahim Noroozi, CC BY 4.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:2012_Bandar_Abbas_new_equipment_induction_ceremony_-_Tondar_hovercraft_(17).jpg",
+   "origW": 600,
+   "origH": 418,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Coussin d'air 1.JPG",
+   "reason": "unter 400 px Breite",
+   "license": "Public domain"
+  }
+ ]
+}

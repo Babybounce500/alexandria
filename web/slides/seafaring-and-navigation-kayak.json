@@ -1,0 +1,172 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-kayak",
+ "title": "Kayak",
+ "hook": "A sealskin jacket, a body-fitted frame and a double-bladed paddle let Arctic hunters slip close to seals and roll upright after a capsize.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "qajaq",
+     "label": "Inuktitut word that gave kayak its name"
+    },
+    {
+     "value": "1577",
+     "label": "date of the oldest kayak often cited, in Munich"
+    },
+    {
+     "value": "iqyax",
+     "label": "Aleut name for the skin-covered kayak"
+    },
+    {
+     "value": "tuilik",
+     "label": "watertight sealskin jacket worn by the hunter"
+    },
+    {
+     "value": "umiak",
+     "label": "larger open skin boat for families and loads"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Age and range",
+   "bullets": [
+    {
+     "term": "four thousand",
+     "text": "Some reference works claim at least four thousand years of kayak use."
+    },
+    {
+     "term": "Inuit oral tradition",
+     "text": "Inuit oral tradition points to more than two thousand years."
+    },
+    {
+     "term": "Munich",
+     "text": "The oldest surviving kayaks date from the sixteenth century; one in Munich is dated 1577."
+    },
+    {
+     "term": "Greenland",
+     "text": "Kayaks were used from the Russian Far East across the Arctic to Greenland."
+    }
+   ],
+   "src": "Age and origins"
+  },
+  {
+   "type": "compare",
+   "title": "Eastern and western frames",
+   "columns": [
+    {
+     "head": "Eastern Arctic",
+     "points": [
+      "Whalebone frame",
+      "Dried seal skin cover"
+     ]
+    },
+    {
+     "head": "Western Arctic",
+     "points": [
+      "Mostly driftwood frame",
+      "Aleut iqyax lashed with sinew",
+      "Skin sewn and treated against water"
+     ]
+    }
+   ],
+   "src": "Skin and frame"
+  },
+  {
+   "type": "process",
+   "title": "Staying upright and dry",
+   "steps": [
+    {
+     "head": "Sit low",
+     "text": "The paddler sits low with legs stretched forward."
+    },
+    {
+     "head": "Double blade",
+     "text": "Alternating strokes on both sides drive the boat."
+    },
+    {
+     "head": "Tuilik",
+     "text": "A sealskin jacket seals around face, wrists and cockpit rim."
+    },
+    {
+     "head": "Roll",
+     "text": "A skilled paddler capsizes deliberately and rolls back up."
+    }
+   ],
+   "src": "How it moves"
+  },
+  {
+   "type": "list",
+   "title": "What the hunt provided",
+   "items": [
+    {
+     "label": "Seals",
+     "text": "Food, oil and skins."
+    },
+    {
+     "label": "Caribou",
+     "text": "Hunted as they crossed water."
+    },
+    {
+     "label": "Sea otters",
+     "text": "Pursued by Aleut kayak hunters."
+    },
+    {
+     "label": "Umiak",
+     "text": "A larger open boat carried families and heavy loads."
+    }
+   ],
+   "src": "Hunters of the coast"
+  },
+  {
+   "type": "bullets",
+   "title": "Kayaks go global",
+   "bullets": [
+    {
+     "term": "MacGregor",
+     "text": "Scottish lawyer John MacGregor popularised touring with his decked canoe, the Rob Roy."
+    },
+    {
+     "term": "Olympic",
+     "text": "Paddling became a competitive sport and later an Olympic one."
+    },
+    {
+     "term": "plastic",
+     "text": "Modern kayaks use plastic, fibreglass and composites."
+    }
+   ],
+   "src": "From hunting craft to sport"
+  },
+  {
+   "type": "quiz",
+   "question": "What did the tuilik allow a kayak hunter to do?",
+   "choices": [
+    "Roll upright after capsizing without letting water in",
+    "Carry caribou",
+    "Replace the paddle",
+    "Float without a hull"
+   ],
+   "answer": "The watertight jacket sealed around the face, wrists and cockpit rim, so a skilled paddler could capsize deliberately and roll back up.",
+   "src": "How it moves"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Kayaks were skin-on-frame hunting boats made to fit their owner.",
+    "A low seat, double paddle and tuilik gave control and let a hunter roll.",
+    "The design became the basis of recreational and Olympic paddling."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

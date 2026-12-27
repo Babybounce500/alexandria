@@ -18,6 +18,7 @@ Status: **verified** = an der Quelle gesehen; **partially-verified** = nur Teile
 | Quelle | Zugriff | Lizenz / Bedingungen | Rate Limits | Attribution | Eignung | Domaenen | Risiko | Status |
 |---|---|---|---|---|---|---|---|---|
 | [Wikipedia (MediaWiki Action/REST API)](https://www.wikipedia.org) | API (action API, REST), Dumps (dumps.wikimedia.org) | Text: CC BY-SA 4.0 und GFDL; Fakten fuer sich 'may be reused freely without attribution'; Medien einzeln (Commons) | Kein festes Limit, seriell abfragen; informativer User-Agent mit Kontakt Pflicht; globale Limits werden eingefuehrt, Zahlen unverified (mediawiki.org/wiki/API:Etiquette, Wikimedia APIs/Access policy) | Ja bei Textuebernahme: Autor/Artikel-Link, Lizenz-Link (CC BY-SA 4.0), Aenderungen kennzeichnen. Share-Alike fuer abgeleitete Texte. Reine Fakten frei. | Fakten, Zitat (kurz, mit Attribution), Medien (nur ueber Commons-Lizenz je Datei) | alle | mittel (Share-Alike bei Textuebernahme) | **partially-verified** |
+| [Wikimedia Commons](https://commons.wikimedia.org) | API (imageinfo/extmetadata), Thumbs upload.wikimedia.org | Je Datei; nur CC0, Public Domain, CC BY, CC BY-SA, klare 'Attribution' (kein NC/ND, Fair use, Restrictions, Marken-Logos) | Seriell, max. 1 Anfrage/1,5 s, User-Agent Pflicht, 429 beachten; Thumbs: moderate Nutzung, feste Groessen, lazy loading (Zahlen unverified) | Ja: 'Foto/Bild: <Urheber>, <Lizenz>, via Wikimedia Commons' + Link zur Dateiseite; ShareAlike gilt fuers Bild, nicht fuer unseren Text; Bild nicht ueberlagern | Titel-/Abschnittsbilder in Fliesstext und Folien (siehe docs/IMAGES.md) | alle ausser sensible Domaenen/lebende Personen | mittel (Fehlzuordnung, Rechte Dritter) | **partially-verified** |
 | [Wikidata](https://www.wikidata.org) | API (wbgetentities, SPARQL), Dumps | CC0 (alle Daten) | SPARQL/API: faire Nutzung, User-Agent Pflicht (siehe Wikimedia-Policy); konkrete Zahlen unverified | Nicht erforderlich (CC0); Hinweis 'Wikidata' trotzdem sauber | Fakten (Daten, Lebensdaten, IDs) | alle | niedrig | **partially-verified** |
 | [Wiktionary](https://www.wiktionary.org) | API, Dumps | CC BY-SA 4.0 (Wikimedia-Terms; GFDL parallel) | wie Wikipedia | Ja (BY-SA) | Zitat (Glossar, kurz) | Sprache, Glossar | mittel | **partially-verified** |
 | [PubMed / NCBI E-utilities](https://pubmed.ncbi.nlm.nih.gov) | API (E-utilities), Download (FTP/baseline) | Metadaten (PMID, Titel, Autoren, Journal) frei nutzbar mit Nennung der NLM; Abstracts koennen dem Verlag/Autoren gehoeren | 3 Anfragen/s ohne API-Key, 10/s mit Key; Grossjobs nachts/Wochenende (NCBI Bookshelf NBK25497, laut Suchergebnis) | Ja: NLM als Quelle nennen, keine Zustimmung/Empfehlung der NLM suggerieren | Fakten (Metadaten), Verweis; Abstracts nur kurz zitieren | Medizin, Biologie, Biotechnologie | mittel (Abstract-Urheberrecht) | **partially-verified** |
@@ -48,6 +49,7 @@ Status: **verified** = an der Quelle gesehen; **partially-verified** = nur Teile
 ## Quelle der Pruefung je Eintrag
 
 - **Wikipedia (MediaWiki Action/REST API)**: https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use (abgerufen) - Alexandria-Artikel nicht aus Wikipedia kopieren; Wikipedia als Referenz/Fakten-Gegencheck. Rate-Zahlen nicht verifiziert.
+- **Wikimedia Commons**: https://commons.wikimedia.org/wiki/Commons:Licensing, https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use - Pipeline `tools/alex_images.py`, Regeln `docs/IMAGES.md`; Hotlink-Limits aktuell nachlesen.
 - **Wikidata**: https://www.wikidata.org/wiki/Wikidata:Licensing (abgerufen) - Gut als Faktenbasis fuer Autoren-Sterbejahre, Geburtsorte, Kennungen.
 - **Wiktionary**: https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use (abgerufen, gilt fuer Wikimedia-Projekte allgemein) - Nur verlinken oder kurze Definition zitieren.
 - **PubMed / NCBI E-utilities**: https://www.nlm.nih.gov/databases/download.html ; https://ncbi.nlm.nih.gov/home/about/policies (Suchergebnisse, Inhalt bestaetigt; Seitenabruf blockiert) - Abstracts nicht uebernehmen; PMID + Titel als Weiterlesen. Medizin-Domaene: 100 % Review.
@@ -124,6 +126,10 @@ Status: **verified** = an der Quelle gesehen; **partially-verified** = nur Teile
 **europeana**
 - DE: Objekt: <Titel>, <Institution> via Europeana, Rechtehinweis: <edm:rights>.
 - EN: Object: <title>, <institution> via Europeana, rights: <edm:rights>.
+
+**wikimedia_commons**
+- DE: Foto/Bild: <Urheber>, <Lizenz>, via Wikimedia Commons (<Dateiseiten-URL>).
+- EN: Photo/Image: <author>, <license>, via Wikimedia Commons (<file page URL>).
 
 **met**
 - DE: Bild/Daten: The Metropolitan Museum of Art, Open Access (CC0).

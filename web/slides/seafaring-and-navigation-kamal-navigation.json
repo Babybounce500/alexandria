@@ -1,0 +1,129 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-kamal-navigation",
+ "title": "Kamal (Navigation)",
+ "hook": "A knotted cord held in the teeth and a small board were enough to read latitude from the pole star.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "ninth century",
+     "label": "late period when Arab navigators are credited with the kamal"
+    },
+    {
+     "value": "tenth century",
+     "label": "use in the Indian Ocean begins"
+    },
+    {
+     "value": "Polaris",
+     "label": "star measured to find latitude"
+    },
+    {
+     "value": "isba",
+     "label": "traditional unit for star height"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "Taking a sight",
+   "steps": [
+    {
+     "head": "Teeth",
+     "text": "Hold the knot in the teeth."
+    },
+    {
+     "head": "Stretch",
+     "text": "Extend the cord to arm's length."
+    },
+    {
+     "head": "Slide",
+     "text": "Move the board until the horizon touches the lower edge."
+    },
+    {
+     "head": "Star",
+     "text": "The upper edge covers the pole star; the knot gives the height."
+    }
+   ],
+   "src": "A board and a cord"
+  },
+  {
+   "type": "bullets",
+   "title": "Latitude sailing",
+   "bullets": [
+    {
+     "term": "Ports",
+     "text": "Pilots recorded the star height that matched each port."
+    },
+    {
+     "term": "Parallel",
+     "text": "They sailed to the right height, then kept it while going east or west."
+    },
+    {
+     "term": "Handling",
+     "text": "The kamal was easier to use on a rolling dhow than a heavy brass astrolabe."
+    }
+   ],
+   "src": "Sailing along a parallel"
+  },
+  {
+   "type": "list",
+   "title": "Limits of the method",
+   "items": [
+    {
+     "label": "Latitude only",
+     "text": "Longitude needed dead reckoning or a landfall."
+    },
+    {
+     "label": "Equator",
+     "text": "Polaris sinks lower near the equator and cannot be seen south of it."
+    },
+    {
+     "label": "Pole offset",
+     "text": "The star does not sit exactly on the pole."
+    },
+    {
+     "label": "Cord",
+     "text": "Damp or stretched cord changes the reading."
+    }
+   ],
+   "src": "Where the kamal fails"
+  },
+  {
+   "type": "callout",
+   "variant": "remember",
+   "text": "The kamal's principle lives on in the sextant, which measures the angle between a celestial body and the horizon.",
+   "src": "A long afterlife"
+  },
+  {
+   "type": "quiz",
+   "question": "Why does measuring the height of Polaris give latitude in the northern hemisphere?",
+   "choices": [
+    "Polaris is close to the celestial pole, so its height approximates latitude",
+    "Polaris is always overhead",
+    "The knots show longitude",
+    "Polaris moves with the ship"
+   ],
+   "answer": "Polaris is close to the celestial pole, so its height above the horizon is a good approximation of the observer's latitude.",
+   "src": "A board and a cord"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The kamal measures the height of the pole star with a board and a knotted cord.",
+    "Pilots sailed along a parallel by keeping that height steady.",
+    "It gives latitude only, and the sextant later took over the same principle."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

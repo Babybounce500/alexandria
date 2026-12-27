@@ -1,0 +1,140 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-lighthouse",
+ "title": "Lighthouse",
+ "hook": "From open fires on headlands to automated beacons, lighthouses have guided ships for over two thousand years.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1811",
+     "label": "Bell Rock lighthouse completed"
+    },
+    {
+     "value": "1823",
+     "label": "first Fresnel lens enters service at Cordouan"
+    },
+    {
+     "value": "1858",
+     "label": "electric light trial at South Foreland"
+    },
+    {
+     "value": "1998",
+     "label": "North Foreland automated, last manned UK lighthouse"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Early towers",
+   "items": [
+    {
+     "label": "Pharos of Alexandria",
+     "text": "Built in the early third century BCE, counted among the Seven Wonders."
+    },
+    {
+     "label": "Tower of Hercules",
+     "text": "Roman tower at A Coruña that still carries a light."
+    },
+    {
+     "label": "Dover Castle",
+     "text": "A ruined Roman tower stands beside the church."
+    }
+   ],
+   "src": "Fires on headlands and the Pharos"
+  },
+  {
+   "type": "timeline",
+   "title": "Brighter light",
+   "events": [
+    {
+     "when": "1780s",
+     "what": "Argand introduces a lamp with a hollow circular wick and chimney."
+    },
+    {
+     "when": "1811",
+     "what": "Bell Rock lighthouse is completed, with a clockwork revolving light."
+    },
+    {
+     "when": "1823",
+     "what": "Fresnel's lens first enters service at Cordouan."
+    }
+   ],
+   "src": "Lamps, lenses and clockwork"
+  },
+  {
+   "type": "bullets",
+   "title": "Life of a keeper",
+   "bullets": [
+    {
+     "term": "Duties",
+     "text": "Keepers trimmed wicks, refilled oil, wound clockwork and cleaned the glass."
+    },
+    {
+     "term": "Eddystone",
+     "text": "Four towers were built there between 1698 and 1882."
+    },
+    {
+     "term": "Minot's Ledge",
+     "text": "A storm swept away the iron tower in April 1851."
+    }
+   ],
+   "src": "Keepers and their towers"
+  },
+  {
+   "type": "process",
+   "title": "From keeper to automation",
+   "steps": [
+    {
+     "head": "Fog",
+     "text": "Bells, guns, whistles and sirens sounded when fog hid the light."
+    },
+    {
+     "head": "Electric",
+     "text": "Electric lamps gradually replaced oil lamps."
+    },
+    {
+     "head": "Automatic",
+     "text": "Lamp changers, remote monitoring and solar power replaced resident keepers."
+    }
+   ],
+   "src": "Fog signals and electric light"
+  },
+  {
+   "type": "callout",
+   "variant": "remember",
+   "text": "Satellite navigation and radio beacons gave ships a fix in any weather, yet many lights still flash for coastal traffic.",
+   "src": "What replaced the beam"
+  },
+  {
+   "type": "quiz",
+   "question": "What did Fresnel's glass lens add to lighthouse design?",
+   "choices": [
+    "It gathered light that earlier reflectors lost, so the beam could be seen much farther",
+    "It rotated the lamp by clockwork",
+    "It replaced oil with electricity",
+    "It sounded a signal in fog"
+   ],
+   "answer": "Its concentric rings gathered light that earlier reflectors lost, so the light could be seen much farther.",
+   "src": "Lamps, lenses and clockwork"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Lighthouses grew from watched fires to lamps with lenses and clockwork.",
+    "Keepers once lived at the towers; automation ended that at most stations.",
+    "Satellite navigation replaced the beam as the main aid, but many lights still operate."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

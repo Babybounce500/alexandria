@@ -1,0 +1,57 @@
+{
+ "id": "cartography-and-surveying-struve-geodetic-arc",
+ "title": "Struve Geodetic Arc",
+ "domain": "Cartography and Surveying",
+ "checkedAt": "2026-12-27T15:55:19Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Struve_Geodetic_Arc",
+ "wikipediaTitle": "Struve Geodetic Arc",
+ "file": "File:Hammerfest, fuglenes, memoriale per l'arco geodetico di struve, misurato a partire da qui, colonna 02.jpg",
+ "w": 960,
+ "h": 1445,
+ "license": "CC BY-SA 4.0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Hammerfest%2C_fuglenes%2C_memoriale_per_l%27arco_geodetico_di_struve%2C_misurato_a_partire_da_qui%2C_colonna_02.jpg/960px-Hammerfest%2C_fuglenes%2C_memoriale_per_l%27arco_geodetico_di_struve%2C_misurato_a_partire_da_qui%2C_colonna_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Hammerfest%2C_fuglenes%2C_memoriale_per_l%27arco_geodetico_di_struve%2C_misurato_a_partire_da_qui%2C_colonna_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+ "usageTerms": "Creative Commons Attribution-Share Alike 4.0",
+ "author": "Francesco Bini",
+ "credit": "Own work",
+ "description": "Meridianstøtten, Fuglenes",
+ "date": "2025-07-24 13:49:04",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: Francesco Bini, CC BY-SA 4.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Hammerfest,_fuglenes,_memoriale_per_l%27arco_geodetico_di_struve,_misurato_a_partire_da_qui,_colonna_02.jpg",
+ "origW": 3248,
+ "origH": 4888,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:GoglandZ.jpg",
+   "w": 960,
+   "h": 720,
+   "license": "CC BY 3.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/GoglandZ.jpg/960px-GoglandZ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/3/3a/GoglandZ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "usageTerms": "Creative Commons Attribution 3.0",
+   "author": "Islander",
+   "credit": "Own work",
+   "description": "Memorial site on Hogland for Struve's arc",
+   "date": "2007-05-23",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: Islander, CC BY 3.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:GoglandZ.jpg",
+   "origW": 1536,
+   "origH": 1152,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Tartu asv2022-04 img06 Old Observatory.jpg",
+   "reason": "Lizenz nicht in Whitelist",
+   "license": "FAL"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation",
+ "title": "Seafaring and Navigation",
+ "hook": "Sailors crossed oceans for thousands of years with stars, swells and seabirds before chronometers and satellites gave them exact positions.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "3000 BCE",
+     "label": "Date of the sewn-plank boats found at Abydos"
+    },
+    {
+     "value": "1190",
+     "label": "Neckam writes of sailors using a magnetic needle"
+    },
+    {
+     "value": "1492",
+     "label": "Columbus leaves Palos with three ships"
+    },
+    {
+     "value": "1498",
+     "label": "Da Gama reaches Calicut"
+    },
+    {
+     "value": "1795",
+     "label": "Royal Navy starts routine lemon juice issue"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Ship designs and their regions",
+   "src": "Ships through time",
+   "items": [
+    {
+     "label": "Abydos boats",
+     "text": "Oldest known planked hulls, sewn together with cord"
+    },
+    {
+     "label": "Cog",
+     "text": "High-sided northern ship for bulk cargo"
+    },
+    {
+     "label": "Chinese junk",
+     "text": "Battened sails, known from the Han dynasty"
+    },
+    {
+     "label": "Caravel",
+     "text": "Lateen-sailed ship that could sail closer to the wind"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "From landmarks to chronometers",
+   "src": "Finding a course",
+   "steps": [
+    {
+     "head": "Natural signs",
+     "text": "Landmarks, sun, stars, swells and seabirds guided early sailors"
+    },
+    {
+     "head": "Compass and charts",
+     "text": "Magnetic needle and portolan charts with compass lines"
+    },
+    {
+     "head": "Latitude",
+     "text": "Astrolabe and cross-staff measured the height of sun or star"
+    },
+    {
+     "head": "Longitude",
+     "text": "Accurate marine chronometers solved it in the 1760s"
+    },
+    {
+     "head": "Daily method",
+     "text": "Dead reckoning from course, speed and time"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Hard living on board",
+   "src": "Life aboard",
+   "bullets": [
+    {
+     "term": "Scurvy",
+     "text": "Scurvy, caused by lack of vitamin C, killed many on long voyages."
+    },
+    {
+     "term": "bell",
+     "text": "The ship's bell marked four-hour watches, up to eight bells."
+    },
+    {
+     "term": "shanties",
+     "text": "Sailors sang shanties to coordinate hauling ropes and turning the capstan."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Columbus, da Gama and Cook",
+   "src": "Three voyages compared",
+   "columns": [
+    {
+     "head": "Columbus",
+     "points": [
+      "Left Palos in 1492 with three ships",
+      "Sought a western route to Asia",
+      "Reached lands unknown to Europeans"
+     ]
+    },
+    {
+     "head": "Da Gama",
+     "points": [
+      "Left Lisbon in 1497 with four ships",
+      "Reached Calicut in 1498",
+      "Opened a direct route to the spice trade"
+     ]
+    },
+    {
+     "head": "Cook",
+     "points": [
+      "Voyages between 1768 and 1779",
+      "Charted New Zealand and Hawaii",
+      "Used chronometers and lunar observations"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "Powered by steam, guided by satellite",
+   "src": "From sail to satellite",
+   "steps": [
+    {
+     "head": "Steam and steel",
+     "text": "Steam engines freed ships from wind; iron and steel allowed larger hulls"
+    },
+    {
+     "head": "Liners",
+     "text": "Fixed Atlantic schedules by the early twentieth century"
+    },
+    {
+     "head": "Radio and radar",
+     "text": "Safer travel in fog and at night"
+    },
+    {
+     "head": "Satellites",
+     "text": "Position to within a few metres; electronic charts"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Check yourself",
+   "question": "Why was longitude harder to find than latitude?",
+   "choices": [
+    "It depends on knowing the time at a reference place",
+    "It needs a compass rhumb line",
+    "It can only be measured with a cross-staff",
+    "It changes with the seasons"
+   ],
+   "answer": "Longitude depends on knowing the time at a reference place. Accurate marine chronometers solved this in the 1760s.",
+   "src": "Finding a course"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Each ship design answered the winds, materials and distances of its region.",
+    "Navigation moved from natural signs to compass, charts, chronometers and satellites.",
+    "Columbus, da Gama and Cook all relied on wind, muscle and observation."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "seafaring-and-navigation-portolan-chart",
+ "title": "Portolan Chart",
+ "path": [
+  "Seafaring and Navigation",
+  "Navigation Methods",
+  "Portolan Chart"
+ ],
+ "tier": "normal",
+ "markdown": "A portolan chart is a medieval sea chart of coastlines and harbours, drawn on vellum and crossed by a network of compass lines called rhumb lines. The oldest surviving example dates from the late thirteenth century, and charts of this type guided Mediterranean sailors through the fourteenth and fifteenth centuries. Its coastlines were drawn from pilots' experience, not from astronomical measurement, and it carried no grid of latitude and longitude.\n\n## How the chart is read\n\nThe surface of a portolan chart is covered by a web of lines radiating from compass roses, usually in sixteen or thirty-two directions. Each line shows a constant compass bearing, so a navigator could lay a straightedge from one port to another and read off the course to steer. The lines do not follow meridians or parallels.\n\nCoastal outlines are drawn with care for bays, headlands and river mouths, with place names written at right angles to the shore, while the interior is left blank or lightly sketched. A scale bar allowed distances between harbours to be measured with dividers, which made the chart useful for plotting a voyage leg by leg.\n\n## Making the chart\n\nChartmakers worked in the ports of the western Mediterranean, above all in Majorca, Genoa and Venice, from the late thirteenth century onward. They drew on vellum, a prepared animal skin that could survive damp and rough handling, and used ink and pigments for land, sea and decorative compass roses.\n\nThe oldest surviving chart is the Carta Pisana, generally dated to the late thirteenth century and now held in Paris; its date is debated, and some scholars place it as early as about 1270. It is unsigned. Majorcan workshops, including one associated with the Jewish cartographer Abraham Cresques, produced the Catalan Atlas in 1375, which combined portolan detail with wider geographical knowledge. No single person invented the form; it emerged from the accumulated practice of seamen and the workshop traditions of several cities.\n\n## What earlier charts could not do\n\nEarlier medieval world maps, the mappaemundi made in monasteries, arranged the world according to religious and classical ideas, often with Jerusalem at the centre. They were not built for laying off a course between two harbours. A portolan chart instead recorded what pilots had observed: the shape of a coastline as seen from offshore, the bearings between headlands and the anchorages at named ports.\n\nIt said little about the open ocean or about lands beyond the Mediterranean, because its information came from coastal voyages rather than from astronomical observation.\n\n## Use on board and ashore\n\nA ship's master would plot a route by following rhumb lines from one known port to the next, adjusting for leeway and current by eye. The chart could be rolled and stowed in a cabin, and its vellum surface resisted salt air better than paper. Owners and merchants also displayed large charts to show the reach of their trade routes, and rulers commissioned them as prestige objects.\n\nBy the fifteenth century Portuguese navigators carried portolan-style charts down the Atlantic coast of Africa, adding new headlands as they were passed. The form stayed in use because a hand-drawn vellum sheet could be corrected with fresh ink as new information came in.\n\n## Successors and what replaced it\n\nFrom the sixteenth century, chartmakers began to combine portolan coastal detail with a grid of latitude and longitude. The Mercator projection, published in 1569, showed rhumb lines as straight lines, which made long ocean voyages easier to plot. Printed charts gradually replaced vellum sheets because they could be issued in identical copies and corrected in new editions. Portolan charts did not vanish at once. They continued to be copied for the Mediterranean and the Black Sea into the seventeenth century, and surviving examples are now studied as records of medieval seafaring and workshop practice.",
+ "related": [
+  "Rhumb Line",
+  "Mariner's Compass",
+  "Sounding Line",
+  "Medieval Trade and the Hanseatic League",
+  "Medieval and Ancient Technology"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 16:21:10",
+ "gate_problems": [],
+ "reviewed_by_claude": "2026-12-27"
+}

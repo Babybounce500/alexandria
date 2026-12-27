@@ -1,0 +1,171 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-celestial-navigation",
+ "title": "Celestial Navigation",
+ "hook": "By measuring how high the Sun or a star stands above the horizon, a navigator can fix a ship's place on an empty ocean.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1590s",
+     "label": "John Davis introduces the backstaff"
+    },
+    {
+     "value": "15",
+     "label": "degrees of longitude the Earth turns per hour"
+    },
+    {
+     "value": "40",
+     "label": "degrees of Polaris altitude means about 40 degrees north"
+    },
+    {
+     "value": "1990s",
+     "label": "satellite navigation largely replaces celestial methods"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Measuring altitude",
+   "src": "Measuring the sky",
+   "bullets": [
+    {
+     "term": "sextant",
+     "text": "The sextant uses two mirrors to bring a body down to the horizon."
+    },
+    {
+     "term": "minute of arc",
+     "text": "One minute of arc corresponds to one nautical mile."
+    },
+    {
+     "term": "corrected",
+     "text": "The observed altitude is corrected for eye height, refraction and the body's size."
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "From sight to position",
+   "src": "From angle to line on the chart",
+   "steps": [
+    {
+     "head": "Look up",
+     "text": "The Nautical Almanac gives the body's declination and Greenwich Hour Angle."
+    },
+    {
+     "head": "Calculate",
+     "text": "Work out the altitude for an assumed position."
+    },
+    {
+     "head": "Intercept",
+     "text": "The difference from the observed altitude is the intercept in nautical miles."
+    },
+    {
+     "head": "Line",
+     "text": "Draw a line of position at right angles to the body's bearing."
+    },
+    {
+     "head": "Cross",
+     "text": "Two lines crossing give the estimated position."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Latitude versus longitude",
+   "src": "Finding latitude and longitude",
+   "columns": [
+    {
+     "head": "Latitude",
+     "points": [
+      "Altitude of the Sun at local noon",
+      "Altitude of Polaris at night"
+     ]
+    },
+    {
+     "head": "Longitude",
+     "points": [
+      "Needs exact time at Greenwich",
+      "Chronometer compared with local apparent noon",
+      "Lunar distances gave an earlier check"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Between the sights",
+   "src": "Keeping a course between observations",
+   "bullets": [
+    {
+     "term": "dead reckoning",
+     "text": "Dead reckoning advances a known position by course and distance run."
+    },
+    {
+     "term": "drift",
+     "text": "Currents, leeway and steering errors make the estimate drift."
+    },
+    {
+     "term": "latitude sailing",
+     "text": "Sailing along a known latitude, called latitude sailing, reached a destination."
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Tools over time",
+   "src": "From the astrolabe to GPS",
+   "events": [
+    {
+     "when": "Early",
+     "what": "The mariner's astrolabe and cross-staff measure the Sun's height."
+    },
+    {
+     "when": "1590s",
+     "what": "John Davis's backstaff lets the observer face away from the Sun."
+    },
+    {
+     "when": "Eighteenth century",
+     "what": "The octant and sextant replace the older tools."
+    },
+    {
+     "when": "Mid-twentieth century",
+     "what": "Radio systems such as LORAN supplement celestial fixes."
+    },
+    {
+     "when": "1990s",
+     "what": "Satellite navigation largely replaces celestial navigation."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Why does finding longitude need an accurate clock?",
+   "choices": [
+    "The Earth turns 15 degrees of longitude per hour, so time reveals east-west position",
+    "The Sun moves faster near the equator",
+    "Polaris moves with longitude",
+    "The sextant measures time directly"
+   ],
+   "answer": "Because the Earth turns 15 degrees of longitude each hour, comparing Greenwich time with local noon gives the east-west position."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Celestial navigation turns measured angles and tables into lines of position.",
+    "Latitude comes from the Sun or Polaris, while longitude needs exact Greenwich time.",
+    "Satellites have replaced it for most uses, though it remains a backup."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

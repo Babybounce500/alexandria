@@ -1,0 +1,179 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-outrigger-canoe",
+ "title": "Outrigger Canoe",
+ "hook": "A narrow hull and a single log beside it let Austronesian sailors cross open ocean, long before compasses or decked ships.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "ama",
+     "label": "the float that keeps the hull upright"
+    },
+    {
+     "value": "aka",
+     "label": "the poles joining float and hull"
+    },
+    {
+     "value": "Taiwan",
+     "label": "starting region of the Austronesian expansion"
+    },
+    {
+     "value": "Madagascar",
+     "label": "western end of the outrigger world"
+    },
+    {
+     "value": "proa",
+     "label": "Marshall Islands boat that shunts instead of turning"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "How a float keeps the boat upright",
+   "steps": [
+    {
+     "head": "Narrow hull",
+     "text": "A slim single hull rolls easily when weight shifts or wind presses on the sail."
+    },
+    {
+     "head": "Float to one side",
+     "text": "A buoyant log held out on poles resists the roll."
+    },
+    {
+     "head": "Lifting is resisted",
+     "text": "If the hull lifts, the float is forced down into the water and pushes back."
+    },
+    {
+     "head": "Windward side",
+     "text": "A single float is usually sailed to windward as a counterweight."
+    }
+   ],
+   "src": "How the float works"
+  },
+  {
+   "type": "bullets",
+   "title": "Origins and open questions",
+   "bullets": [
+    {
+     "term": "Austronesian",
+     "text": "Outriggers are tied to the Austronesian expansion outward from Taiwan and Island Southeast Asia."
+    },
+    {
+     "term": "twin-hulled",
+     "text": "Doran and Mahdi argued that a twin-hulled canoe came first and one hull shrank into a float."
+    },
+    {
+     "term": "Madagascar",
+     "text": "Outrigger sailors reached Madagascar in the first millennium AD and also moved east into the Pacific."
+    },
+    {
+     "term": "dugout",
+     "text": "Plain dugout canoes served rivers and sheltered coasts, not open ocean."
+    }
+   ],
+   "src": "Where it came from"
+  },
+  {
+   "type": "list",
+   "title": "Parts and craft",
+   "items": [
+    {
+     "label": "Hull",
+     "text": "Cut from a single log, or planks sewn together with coconut fibre."
+    },
+    {
+     "label": "Lashings",
+     "text": "Cord instead of nails lets the frame flex and absorb shock in waves."
+    },
+    {
+     "label": "Crab-claw sail",
+     "text": "A triangular sail held by two curved spars, common in the Pacific."
+    },
+    {
+     "label": "Steering",
+     "text": "A paddle at the stern, with weight shifted to keep the float in the water."
+    },
+    {
+     "label": "Navigation",
+     "text": "Stars, swells, winds and seabirds replaced instruments."
+    }
+   ],
+   "src": "Building and sailing one"
+  },
+  {
+   "type": "compare",
+   "title": "Two ways to change direction",
+   "columns": [
+    {
+     "head": "Single-float canoe",
+     "points": [
+      "Usually sailed with the float on the windward side",
+      "Wrong way round, capsizing is far more likely"
+     ]
+    },
+    {
+     "head": "Marshall Islands proa",
+     "points": [
+      "Float always stays on the windward side",
+      "Shunting makes the stern the new bow"
+     ]
+    }
+   ],
+   "src": "What it carried and changed"
+  },
+  {
+   "type": "list",
+   "title": "Outriggers today",
+   "items": [
+    {
+     "label": "Philippines",
+     "text": "The bangka, usually with a float on each side."
+    },
+    {
+     "label": "Indonesia",
+     "text": "The jukung of Bali, a fishing canoe with floats."
+    },
+    {
+     "label": "Catamaran",
+     "text": "Possibly older than the outrigger, built worldwide for cruising and racing."
+    },
+    {
+     "label": "Modern materials",
+     "text": "Fibreglass hulls and synthetic sails sit beside lashed traditional versions."
+    }
+   ],
+   "src": "Later forms and what followed"
+  },
+  {
+   "type": "quiz",
+   "question": "Why can the hull of an outrigger canoe stay so slender?",
+   "choices": [
+    "The float provides the stability",
+    "Cord lashings make it heavy",
+    "A rudder replaces the paddle",
+    "Nails hold it rigid"
+   ],
+   "answer": "The float gives the stability, so the hull does not need width. A slender hull moves easily through water.",
+   "src": "How the float works"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A float on poles lets a narrow hull stay upright and carry a sail.",
+    "The design travelled with Austronesian settlers to Madagascar and across the Pacific.",
+    "Lashed frames, stars and swells made long crossings possible, and outriggers still sail today."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

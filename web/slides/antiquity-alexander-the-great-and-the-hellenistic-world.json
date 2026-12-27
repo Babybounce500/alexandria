@@ -1,0 +1,193 @@
+{
+ "v": 1,
+ "id": "antiquity-alexander-the-great-and-the-hellenistic-world",
+ "title": "Alexander the Great and the Hellenistic World",
+ "hook": "In little more than a decade Alexander conquered the Persian Empire and extended Macedonian rule from Greece and Egypt to the Indus River.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "356 BCE",
+     "label": "Alexander born in Pella"
+    },
+    {
+     "value": "336 BCE",
+     "label": "became king of Macedon"
+    },
+    {
+     "value": "323 BCE",
+     "label": "died in Babylon"
+    },
+    {
+     "value": "30 BCE",
+     "label": "Hellenistic period conventionally ended"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Early life and accession",
+   "bullets": [
+    {
+     "term": "Alexander",
+     "text": "born in Pella in 356 BCE, son of Philip II and Olympias."
+    },
+    {
+     "term": "Aristotle",
+     "text": "educated Alexander at Mieza in rhetoric, literature, medicine, and natural philosophy."
+    },
+    {
+     "term": "Philip II",
+     "text": "reformed the Macedonian army around the phalanx armed with the sarissa and Companion cavalry."
+    },
+    {
+     "term": "League of Corinth",
+     "text": "recognized Alexander as hegemon after Philip's assassination in 336 BCE."
+    }
+   ],
+   "src": "Early life and accession"
+  },
+  {
+   "type": "timeline",
+   "title": "Conquest of the Persian Empire",
+   "events": [
+    {
+     "when": "334 BCE",
+     "what": "crossed the Hellespont into Asia Minor and won at the Granicus River."
+    },
+    {
+     "when": "333 BCE",
+     "what": "defeated Darius III in person at Issus."
+    },
+    {
+     "when": "332 BCE",
+     "what": "captured Tyre after a siege of seven months and entered Egypt."
+    },
+    {
+     "when": "331 BCE",
+     "what": "defeated Darius III at Gaugamela near modern Mosul in Iraq."
+    },
+    {
+     "when": "327 BCE",
+     "what": "controlled the eastern satrapies of the former Persian Empire."
+    }
+   ],
+   "src": "Conquest of the Persian Empire"
+  },
+  {
+   "type": "process",
+   "title": "Campaigns in India and return",
+   "steps": [
+    {
+     "head": "Hydaspes",
+     "text": "in 326 BCE Alexander defeated King Porus in the Punjab region."
+    },
+    {
+     "head": "Hyphasis",
+     "text": "the exhausted army refused to march farther east, so Alexander turned back."
+    },
+    {
+     "head": "Gedrosia",
+     "text": "the army marched through Gedrosia and suffered severe losses from heat and lack of water."
+    },
+    {
+     "head": "Susa",
+     "text": "forces reunited in 324 BCE for mass marriages and training of Persian youths called Epigoni."
+    },
+    {
+     "head": "Babylon",
+     "text": "Alexander died in 323 BCE after a brief illness, leaving no undisputed adult heir."
+    }
+   ],
+   "src": "Campaigns in India and return"
+  },
+  {
+   "type": "list",
+   "title": "Hellenistic kingdoms",
+   "items": [
+    {
+     "label": "Ptolemaic Kingdom",
+     "text": "ruled Egypt and parts of the Levant from Alexandria."
+    },
+    {
+     "label": "Seleucid Empire",
+     "text": "controlled Mesopotamia, Syria, and Iran at its greatest extent."
+    },
+    {
+     "label": "Antigonid dynasty",
+     "text": "ruled Macedon and parts of Greece."
+    },
+    {
+     "label": "Attalid kingdom of Pergamon",
+     "text": "a smaller kingdom in western Anatolia."
+    },
+    {
+     "label": "Greco-Bactrian and Indo-Greek kingdoms",
+     "text": "located in Central Asia and the Indian subcontinent."
+    }
+   ],
+   "src": "Hellenistic kingdoms"
+  },
+  {
+   "type": "bullets",
+   "title": "Culture and society",
+   "bullets": [
+    {
+     "term": "Koine Greek",
+     "text": "became the common language of government, trade, and high culture."
+    },
+    {
+     "term": "Library of Alexandria",
+     "text": "was supported by royal patronage along with the Mouseion research institution."
+    },
+    {
+     "term": "Stoicism",
+     "text": "Epicureanism, and Skepticism flourished as Hellenistic philosophy schools."
+    },
+    {
+     "term": "Serapis",
+     "text": "combined Greek and Egyptian attributes and was promoted by the Ptolemies."
+    }
+   ],
+   "src": "Culture and society"
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "The Pharos lighthouse at Alexandria was counted among the Seven Wonders of the Ancient World.",
+   "src": "Culture and society"
+  },
+  {
+   "type": "quiz",
+   "question": "What happened to Alexander's empire after his death in 323 BCE?",
+   "choices": [
+    "It passed intact to his son Alexander IV",
+    "It fragmented through the Wars of the Diadochi",
+    "It was immediately conquered by Rome",
+    "It was divided equally among his Greek allies"
+   ],
+   "answer": "His generals, the Diadochi, initially ruled as regents, but the empire soon fragmented through the Wars of the Diadochi.",
+   "src": "Campaigns in India and return"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Alexander built an empire from Greece to the Indus in little more than a decade.",
+    "His conquests launched the Hellenistic period and spread Greek culture eastward.",
+    "After his death his generals split the empire into Hellenistic kingdoms that shaped Rome and later Western civilization."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 15:11:33",
+  "tries": 1,
+  "warnings": [
+   "Abschnitt ohne Folie: Legacy (src muss die Abschnittsueberschrift sein)"
+  ]
+ }
+}

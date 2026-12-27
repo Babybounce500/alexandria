@@ -1,0 +1,165 @@
+{
+ "v": 1,
+ "id": "polar-exploration-fram-ship",
+ "title": "Fram (Ship)",
+ "hook": "A Norwegian wooden ship was shaped to be lifted by ice instead of crushed, and it worked in both the Arctic and Antarctic waters.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1892",
+     "label": "launched at Larvik"
+    },
+    {
+     "value": "39 metres",
+     "label": "approximate length"
+    },
+    {
+     "value": "1893",
+     "label": "Nansen's drift began"
+    },
+    {
+     "value": "1898",
+     "label": "Sverdrup's expedition started"
+    },
+    {
+     "value": "14 December 1911",
+     "label": "Amundsen's party at the South Pole"
+    },
+    {
+     "value": "1936",
+     "label": "Fram Museum opened"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "A hull made to ride the ice",
+   "bullets": [
+    {
+     "term": "Colin Archer",
+     "text": "Colin Archer designed the ship with a rounded hull and sloping sides."
+    },
+    {
+     "term": "greenheart",
+     "text": "A sheathing of greenheart could be scraped off by ice without harming the hull."
+    },
+    {
+     "term": "rudder",
+     "text": "The rudder and propeller could be hoisted out of the water."
+    }
+   ],
+   "src": "A hull made to ride the ice"
+  },
+  {
+   "type": "timeline",
+   "title": "Nansen's Arctic drift",
+   "events": [
+    {
+     "when": "June 1893",
+     "what": "The Fram leaves Christiania."
+    },
+    {
+     "when": "September 1893",
+     "what": "The ship is frozen in near the New Siberian Islands."
+    },
+    {
+     "when": "March 1895",
+     "what": "Nansen and Hjalmar Johansen leave to try for the pole on foot."
+    },
+    {
+     "when": "August 1896",
+     "what": "The Fram breaks free near Spitsbergen, undamaged."
+    }
+   ],
+   "src": "Nansen's Arctic drift"
+  },
+  {
+   "type": "list",
+   "title": "Sverdrup's Canadian voyages",
+   "items": [
+    {
+     "label": "Axel Heiberg Island",
+     "text": "Named after a supporter of the expedition."
+    },
+    {
+     "label": "Ellef Ringnes Island",
+     "text": "Named after a brewing family sponsor."
+    },
+    {
+     "label": "Amund Ringnes Island",
+     "text": "Also named after a brewing family sponsor."
+    }
+   ],
+   "src": "Sverdrup's Canadian voyages"
+  },
+  {
+   "type": "process",
+   "title": "Amundsen's southern voyage",
+   "steps": [
+    {
+     "head": "Change of goal",
+     "text": "Reports in 1909 led Amundsen to switch from the North to the South Pole."
+    },
+    {
+     "head": "Departure",
+     "text": "The ship sailed in June 1910; the crew learned the new aim at Madeira."
+    },
+    {
+     "head": "Bay of Whales",
+     "text": "The Fram entered it in January 1911 and unloaded men, dogs and supplies."
+    },
+    {
+     "head": "The pole",
+     "text": "Amundsen and four companions arrived on 14 December 1911."
+    }
+   ],
+   "src": "Amundsen's southern voyage"
+  },
+  {
+   "type": "bullets",
+   "title": "From dry dock to museum",
+   "bullets": [
+    {
+     "term": "museum",
+     "text": "A museum building was erected over the ship at Bygdøy."
+    },
+    {
+     "term": "steel",
+     "text": "Later polar ships were built of steel and powered for icebreaking."
+    }
+   ],
+   "src": "From dry dock to museum"
+  },
+  {
+   "type": "quiz",
+   "question": "Why was the Fram's hull shaped with rounded, sloping sides?",
+   "choices": [
+    "So that ice pressure would lift the ship instead of crushing it",
+    "So that the ship could sail faster in open water",
+    "So that the crew could drag it across the ice",
+    "So that it could carry more dogs"
+   ],
+   "answer": "The rounded hull was meant to push the vessel up onto the pack ice, which answered a problem that had destroyed earlier wooden vessels.",
+   "src": "A hull made to ride the ice"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Fram was built by Colin Archer to rise onto ice rather than be crushed.",
+    "It carried Nansen, Sverdrup and Amundsen on three major expeditions.",
+    "It is preserved in a museum at Bygdøy, opened in 1936."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

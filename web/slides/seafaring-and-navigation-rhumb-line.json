@@ -1,0 +1,152 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-rhumb-line",
+ "title": "Rhumb Line",
+ "hook": "A ship that holds one compass bearing follows a curve that crosses every meridian at the same angle, yet it is not the shortest way across the sea.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1537",
+     "label": "Pedro Nunes discusses the rhumb line"
+    },
+    {
+     "value": "1569",
+     "label": "Mercator publishes his world map"
+    },
+    {
+     "value": "Equator",
+     "label": "the only east-west line that is also a great circle"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Special courses",
+   "src": "How the line behaves",
+   "items": [
+    {
+     "label": "Due north or south",
+     "text": "The course follows a meridian."
+    },
+    {
+     "label": "Due east or west",
+     "text": "The course follows a parallel of latitude."
+    },
+    {
+     "label": "Other bearings",
+     "text": "The line winds ever more tightly around a pole."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Two ways across",
+   "src": "Rhumb line against great circle",
+   "columns": [
+    {
+     "head": "Rhumb line",
+     "points": [
+      "Fixed compass bearing",
+      "Simple to steer",
+      "Longer on long passages"
+     ]
+    },
+    {
+     "head": "Great circle",
+     "points": [
+      "Shortest route on a sphere",
+      "Bearing changes continuously",
+      "Saves distance on long crossings"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "Using the Mercator chart",
+   "src": "Why Mercator made it straight",
+   "steps": [
+    {
+     "head": "Draw",
+     "text": "Draw a straight line from one port to another."
+    },
+    {
+     "head": "Measure",
+     "text": "Measure its angle against the compass rose."
+    },
+    {
+     "head": "Steer",
+     "text": "Steer that bearing for the whole passage."
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Naming the curve",
+   "src": "Early study and the name",
+   "events": [
+    {
+     "when": "Earlier",
+     "what": "Portolan charts carry lines radiating from compass roses."
+    },
+    {
+     "when": "1537",
+     "what": "Pedro Nunes shows that a fixed bearing does not follow a great circle."
+    },
+    {
+     "when": "Later",
+     "what": "Writers name the curve the loxodrome."
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Still useful in small craft",
+   "src": "Limits and the modern day",
+   "bullets": [
+    {
+     "term": "coastal",
+     "text": "Rhumb lines suit coastal waters where changing course is impractical or dangerous."
+    },
+    {
+     "term": "great-circle",
+     "text": "Long ocean crossings are usually planned as great-circle legs."
+    },
+    {
+     "term": "autopilots",
+     "text": "Autopilots can follow changing bearings automatically."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Why is a rhumb line usually not the shortest route?",
+   "choices": [
+    "It keeps one bearing instead of following a great circle",
+    "It runs along a meridian",
+    "It crosses the equator",
+    "Mercator changed its length"
+   ],
+   "answer": "The shortest route is an arc of a great circle, whose bearing changes continuously. A rhumb line keeps a fixed bearing and so takes a longer curve."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A rhumb line keeps a constant bearing across every meridian.",
+    "It is straight on a Mercator chart but longer than a great circle.",
+    "Modern ships plan great-circle legs, while small craft still use rhumb lines."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

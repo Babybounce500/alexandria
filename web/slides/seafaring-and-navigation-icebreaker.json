@@ -1,0 +1,161 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-icebreaker",
+ "title": "Icebreaker",
+ "hook": "An icebreaker does not smash its way through: it rides up onto the ice and lets its own weight crack the sheet.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1957",
+     "label": "launch year of the nuclear icebreaker Lenin"
+    },
+    {
+     "value": "1959",
+     "label": "year Lenin was commissioned"
+    },
+    {
+     "value": "1977",
+     "label": "year Arktika reached the North Pole"
+    },
+    {
+     "value": "1976",
+     "label": "year the heavy icebreaker Polar Star entered service"
+    },
+    {
+     "value": "2000",
+     "label": "year the medium icebreaker Healy entered service"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "How the bow breaks ice",
+   "src": "Hull form and propulsion",
+   "steps": [
+    {
+     "head": "Ride up",
+     "text": "The sloping bow rides up onto the ice sheet."
+    },
+    {
+     "head": "Bend",
+     "text": "The ship's own weight bends the ice until it cracks."
+    },
+    {
+     "head": "Clear",
+     "text": "The rounded hull lets pushed ice squeeze the ship upward, not grip it."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Early and famous ships",
+   "src": "Early icebreakers",
+   "items": [
+    {
+     "label": "Pilot",
+     "text": "Steamer used near Kronstadt in the 1860s; often called the first icebreaker."
+    },
+    {
+     "label": "Yermak",
+     "text": "Built in Newcastle in 1898 and 1899; design supervised by Stepan Makarov."
+    },
+    {
+     "label": "Krasin",
+     "text": "Launched in 1916 as Svyatogor, renamed in 1927; now a museum ship."
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Nuclear steps",
+   "src": "Nuclear power in the Arctic",
+   "events": [
+    {
+     "when": "1957",
+     "what": "The Soviet Union launches the Lenin."
+    },
+    {
+     "when": "1959",
+     "what": "Lenin is commissioned, generally the first nuclear-powered surface ship."
+    },
+    {
+     "when": "1971",
+     "what": "Lenin's reactors are replaced."
+    },
+    {
+     "when": "1977",
+     "what": "Arktika becomes the first surface ship to reach the North Pole, on 17 August."
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "What icebreakers do",
+   "src": "Icebreaking work today",
+   "bullets": [
+    {
+     "term": "escort",
+     "text": "They escort tankers and cargo ships through ice in the Baltic Sea and on the Northern Sea Route."
+    },
+    {
+     "term": "search and rescue",
+     "text": "Coast guards use them for search and rescue and for remote supply runs."
+    },
+    {
+     "term": "Polar Security Cutter",
+     "text": "The Polar Security Cutter programme to replace United States ships has suffered delays."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Other ice-going craft",
+   "src": "Variants and successors",
+   "items": [
+    {
+     "label": "Icebreaking tugs",
+     "text": "Small vessels that work in harbours and rivers."
+    },
+    {
+     "label": "Ice-strengthened cargo ships",
+     "text": "They follow a channel but cannot make their own."
+    },
+    {
+     "label": "Heavy polar icebreakers",
+     "text": "The largest and most expensive; only a few countries operate them."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Why does an icebreaker's bow slope upward at the waterline?",
+   "choices": [
+    "So it can ride onto the ice and break it with its weight",
+    "So it can cut ice with a sharp blade",
+    "So the propellers stay dry",
+    "So it can sail faster in open water"
+   ],
+   "answer": "The sloping bow rides up onto the ice sheet, and the ship's own weight bends the ice until it cracks.",
+   "src": "Hull form and propulsion"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "An icebreaker uses a sloping bow and its own weight to crack ice, not a cutting edge.",
+    "Early ships such as Pilot and Yermak led to nuclear vessels like Lenin and Arktika.",
+    "Nothing has replaced icebreakers for opening channels in thick ice."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

@@ -36,3 +36,20 @@ Zeit je v3-Aufruf: 11 bis 13 Sekunden. Alle sechs Texte bestehen die Strukturpr�
 v3 wird übernommen, wenn von den 30 Artikeln mindestens 25 über 600 Wörter haben, höchstens 3 eine Schablonen-Überschrift tragen und der Faktencheck nicht schlechter ausfällt als bisher (98,6 % bestätigt). Sonst zuerst das Muster weglassen (`build_write(w, shots=0)`) und erneut mit wenigen Themen testen.
 
 Die drei v3-Texte und das Vergleichsskript liegen lokal in `work/prompt-test/`.
+
+## Test Fließband `write` + `slides` (27.12., zwei getrennte Aufrufe)
+
+Ablauf: Aufruf 1 schreibt den Artikel (Prompt-Satz v3, Gate wie bisher), Aufruf 2 (`tools/alex_slides.py`, `prompts/system/slides.md`) bekommt den fertigen Artikeltext komplett im User-Prompt. Drei neue Priorität-1-Themen aus neuen Domänen, je 1 Artikelaufruf und 1 Folienaufruf (6 Aufrufe, einzeln, kein Neuversuch). Ausgabe nur in `work/v4-test/` (`articles/`, `slides/`, `result.json`), kein Eintrag in `catalog.json`, `works/` oder `web/`.
+
+| Thema (Typ, Domäne) | Wörter | Gate | Abschnitte | Folien | Folien-JSON | Validierung | Dauer Artikel / Folien |
+|---|---|---|---|---|---|---|---|
+| Otto Lilienthal (person, Aviation and Flight) | 482 | ok | 5 | 11 (Rückfall `auto`) | gültig | **durchgefallen**: Quiz-Antwortoption „Germany“ steht nicht im Artikel | 19,7 s / 14,3 s |
+| Daisugi (technique-craft, Forests and Woodlands) | 562 | ok | 5 | 8 | gültig | bestanden | 14,2 s / 14,6 s |
+| Budj Bim Eel Traps (place, Fisheries and Aquaculture) | 409 | ok | 5 | 8 | gültig | bestanden | 9,7 s / 18,6 s |
+
+Befunde:
+- Alle drei Antworten waren gültiges JSON, kein Abbruch durch Länge. Zwei von drei bestanden die Validierung im ersten Versuch. Der dritte scheiterte an einer erfundenen Quiz-Antwortoption; im Produktivlauf geht der Befund mit zwei Neuversuchen zurück ans Modell, erst danach greift der Rückfall `auto`.
+- Jede Folienserie hat je Abschnitt genau eine Folie (5 von 5) plus Key Facts, Quiz und Zusammenfassung. Die Layouts passen zum Inhalt: Daisugi und Budj Bim nutzen `process` (Beschneiden, Steinkanäle), Budj Bim zusätzlich `timeline` und `list`. Das Modell wählt nicht überall Spezial-Layouts; `bullets` überwiegt.
+- Folientexte sind kurz und lehrend (Schritte mit Stichwort, ein Satz je Punkt) und halten Zahlen und Namen des Artikels ein. Der Hook ist ein ganzer Satz mit Neugier-Moment.
+- Zum Vergleich der drei bestehenden Artikel (Al-Jazari, Welwitschia, Alexander der Große): beim ersten Versuch scheiterten die Prüfungen nacheinander an (1) Kleinigkeiten im Schema (Modell nannte die Liste `items` statt `bullets`, jetzt per Alias akzeptiert), (2) dem Possessiv „Mahmud's“ als angeblich fehlender Name (Prüfung ignoriert jetzt `'s`), (3) der Ziffer „2“ für das Zahlwort „Two“ (Ziffern 1 bis 12 sind erlaubt, wenn der Artikel das Zahlwort schreibt), (4) einem fehlenden Abschnitt („Legacy“). Der vierte Fall ist ein echter Befund und steht in `work/slides_pending.json`.
+- Dauer: im Mittel 15 bis 30 s je Folienaufruf, plus Neuversuche. Hochrechnung in `docs/SLIDES.md` / `alex_slides.py estimate`.

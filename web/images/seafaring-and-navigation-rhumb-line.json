@@ -1,0 +1,67 @@
+{
+ "id": "seafaring-and-navigation-rhumb-line",
+ "title": "Rhumb Line",
+ "domain": "Seafaring and Navigation",
+ "checkedAt": "2026-12-27T15:46:53Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Rhumb_line",
+ "wikipediaTitle": "Rhumb line",
+ "file": "File:Loxodrome.png",
+ "w": 960,
+ "h": 961,
+ "license": "CC BY-SA 2.5",
+ "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Loxodrome.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Loxodrome.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+ "usageTerms": "Creative Commons Attribution-Share Alike 2.5",
+ "author": "Alvesgaspar",
+ "credit": "Own work",
+ "description": "Image of a loxodrome, or rhumb-line, spiraling towards the north pole",
+ "date": "26 April 2006 (original upload date)",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: Alvesgaspar, CC BY-SA 2.5, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Loxodrome.png",
+ "origW": 693,
+ "origH": 694,
+ "mime": "image/png",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Rhumb line vs great-circle arc.png",
+   "w": 960,
+   "h": 1167,
+   "license": "CC BY-SA 4.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Rhumb_line_vs_great-circle_arc.png/960px-Rhumb_line_vs_great-circle_arc.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Rhumb_line_vs_great-circle_arc.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usageTerms": "Creative Commons Attribution-Share Alike 4.0",
+   "author": "Jacob Rus",
+   "credit": "Own work",
+   "description": "A rhumb line (blue) compared to a great-circle arc (red) between Lisbon, Portugal and Havana, Cuba. Top: orthographic projection. Bottom: Mercator projection. The rhumb line (constant compass bearing; straight line on the Mercator projection) is slightly longer than the great-circle arc (shortest distance on the sphere), but is a close enough approximation to be used in marine navigation, especial",
+   "date": "2022-07-20",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: Jacob Rus, CC BY-SA 4.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Rhumb_line_vs_great-circle_arc.png",
+   "origW": 1854,
+   "origH": 2254,
+   "mime": "image/png"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Loxodrome-1.gif",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "file": "File:Loxodrome-2.gif",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "file": "File:Loxodrome-3.gif",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY-SA 3.0"
+  }
+ ]
+}

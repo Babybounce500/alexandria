@@ -1,0 +1,150 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-totora-reed-boat",
+ "title": "Totora Reed Boat",
+ "hook": "Reed boats float without any sealing: the dry stems hold air, and on Lake Titicaca even the islands are built from the same plant.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "Totora",
+     "label": "the reed used for hulls and islands"
+    },
+    {
+     "value": "3,800 m",
+     "label": "approximate height of Lake Titicaca above sea level"
+    },
+    {
+     "value": "1970",
+     "label": "year Ra II sailed from Morocco to Barbados"
+    },
+    {
+     "value": "Huanchaco",
+     "label": "Peruvian coastal town using the caballito de totora"
+    },
+    {
+     "value": "1960s",
+     "label": "time until which Uru people used smaller single-hull reed rafts"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "From reed to hull",
+   "src": "Building the hull",
+   "steps": [
+    {
+     "head": "Cut and dry",
+     "text": "Builders cut the reeds and dry them."
+    },
+    {
+     "head": "Bundle",
+     "text": "Reeds are tied into long bundles with rope."
+    },
+    {
+     "head": "Lash",
+     "text": "Several bundles are lashed side by side to form the base."
+    },
+    {
+     "head": "Shape",
+     "text": "More bundles go on top, with bow and stern curving upward."
+    },
+    {
+     "head": "Renew",
+     "text": "Reeds take up water, so the boat must be rebuilt or topped up."
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "Building an island",
+   "src": "The Uros and their floating islands",
+   "steps": [
+    {
+     "head": "Root mat",
+     "text": "A mat of totora roots is tied together."
+    },
+    {
+     "head": "Layers",
+     "text": "Many layers of cut reeds are laid over it."
+    },
+    {
+     "head": "Rot",
+     "text": "Lower layers rot in the water."
+    },
+    {
+     "head": "Top up",
+     "text": "New reeds are added on top to keep the island above the surface."
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "The little horse of reeds",
+   "src": "Caballitos on the Peruvian coast",
+   "bullets": [
+    {
+     "term": "caballito de totora",
+     "text": "The caballito de totora is a narrow one-person craft ridden facing forward."
+    },
+    {
+     "term": "paddling",
+     "text": "The fisherman is paddling with a split cane."
+    },
+    {
+     "term": "wetlands",
+     "text": "Its reeds grow in nearby wetlands, whose shrinking supply limits makers."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Reed craft around the world",
+   "src": "Comparable craft elsewhere",
+   "items": [
+    {
+     "label": "Ancient Egypt",
+     "text": "Papyrus boats shown in tomb paintings."
+    },
+    {
+     "label": "Lake Tana",
+     "text": "Papyrus boats are still known in Ethiopia."
+    },
+    {
+     "label": "Ra II",
+     "text": "Thor Heyerdahl's 1970 voyage, built by Aymara builders from Suriqui."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Why must a reed boat be rebuilt or topped up with fresh reeds over time?",
+   "choices": [
+    "The reeds slowly take up water and lose buoyancy",
+    "The tar sealing wears off",
+    "The rope rots first",
+    "The reeds grow back into the hull"
+   ],
+   "answer": "Totora stems float because they hold air, but they slowly take up water, so the boat loses buoyancy with time.",
+   "src": "Building the hull"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Totora reed boats float because the dry stems hold air; no tar or sealing is used.",
+    "The Uros people also build islands from layers of the same reed, adding fresh reeds as the lower ones rot.",
+    "Reed craft appear in many places, but none is known to descend from the Titicaca type."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

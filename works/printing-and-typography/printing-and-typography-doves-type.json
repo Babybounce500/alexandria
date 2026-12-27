@@ -1,0 +1,24 @@
+{
+ "id": "printing-and-typography-doves-type",
+ "title": "Doves Type",
+ "path": [
+  "Printing and Typography",
+  "People and Oddities",
+  "Doves Type"
+ ],
+ "tier": "normal",
+ "markdown": "Doves Type is a serif typeface made for the Doves Press, a private press that Thomas James Cobden-Sanderson and Emery Walker founded in Hammersmith, London, in 1900. It is best known for what happened to its metal: in 1916 and 1917 Cobden-Sanderson dropped the punches and matrices into the River Thames. For a century the face survived only in printed books, until a designer recovered part of the lost metal from the riverbed in 2014.\n\n## The press and its partners\n\nCobden-Sanderson came to printing from bookbinding and the Arts and Crafts movement, and Walker brought technical knowledge of type and printing, gained partly through his association with William Morris. Together they set up the Doves Press as a private press, producing books in small editions in which the typography itself provided the decoration, without illustrations or ornate borders. Its best-known work is a five-volume Bible, published between 1903 and 1905.\n\n## The design of the type\n\nDoves Type is a roman serif that draws on the type of Nicolas Jenson, the Venetian printer of the fifteenth century. Its letters have a restrained, even colour on the page and fairly low contrast between thick and thin strokes. The punches, the hardened steel masters from which the matrices are struck, were cut under Walker's guidance, and the type was cast for hand composition. Printed in black on handmade paper, it gave the books their quiet and balanced look.\n\n## The partnership breaks down\n\nThe two men disagreed about the future of the press and the ownership of its type, and their partnership ended around 1909 in a bitter dispute. Cobden-Sanderson kept control of the printing, and an agreement gave Walker some claim to the type after Cobden-Sanderson's death. The older man was unwilling to leave the type to him.\n\nBetween August 1916 and January 1917 Cobden-Sanderson made about 170 trips to Hammersmith Bridge and dropped the punches and matrices into the river. His journals record where he did so. The press closed in 1916, and Walker was left without the means to cast the type again. Accounts vary slightly on dates and details, and a few sources place the dumping earlier.\n\n## Recovery and revival\n\nRobert Green, a London designer, began redrawing the face from printed books in the mid-2000s and released a digital version in 2013. Using Cobden-Sanderson's journals to locate the site, he searched the foreshore near Hammersmith Bridge at low tide in October 2014 and found the first pieces of type within minutes. Divers from the Port of London Authority then recovered about 150 pieces. Counts differ by source, from 147 to 151.\n\nThe recovered metal was compared with printed pages and allowed the digital design to be checked against the originals. Pieces of the type have been shown in exhibitions, and the face is available for modern use, while the original Doves Press books remain in library and private collections.",
+ "related": [
+  "Aldus Manutius",
+  "Garamond",
+  "Helvetica",
+  "Printing and Typography"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/curiosity-legend",
+ "created": "2026-12-27 15:46:14",
+ "gate_problems": [],
+ "reviewed_by_claude": "2026-12-27"
+}

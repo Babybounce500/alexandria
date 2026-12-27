@@ -1,0 +1,57 @@
+{
+ "id": "seafaring-and-navigation-galleon",
+ "title": "Galleon",
+ "domain": "Seafaring and Navigation",
+ "checkedAt": "2026-12-27T15:37:06Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Galleon",
+ "wikipediaTitle": "Galleon",
+ "file": "File:Padre Eterno em gravura de 1683.jpg",
+ "w": 960,
+ "h": 1558,
+ "license": "Public domain",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Padre_Eterno_em_gravura_de_1683.jpg/960px-Padre_Eterno_em_gravura_de_1683.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Padre_Eterno_em_gravura_de_1683.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "",
+ "usageTerms": "Public domain",
+ "author": "Desconhecido",
+ "credit": "https://archive.org/details/descriptiondelun01mall/page/257/mode/2up?view=theater",
+ "description": "Padre eterno em gravura de 1683",
+ "date": "1683",
+ "attributionRequired": "false",
+ "attributionText": "Foto/Bild: Desconhecido, Public domain, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Padre_Eterno_em_gravura_de_1683.jpg",
+ "origW": 1736,
+ "origH": 2818,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Cornelis Verbeeck, A Naval Encounter between Dutch and Spanish Warships, 156252 original.jpg",
+   "w": 960,
+   "h": 332,
+   "license": "Public domain",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Cornelis_Verbeeck%2C_A_Naval_Encounter_between_Dutch_and_Spanish_Warships%2C_156252_original.jpg/960px-Cornelis_Verbeeck%2C_A_Naval_Encounter_between_Dutch_and_Spanish_Warships%2C_156252_original.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Cornelis_Verbeeck%2C_A_Naval_Encounter_between_Dutch_and_Spanish_Warships%2C_156252_original.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "",
+   "usageTerms": "Public domain",
+   "author": "Cornelis Verbeeck",
+   "credit": "National Gallery of Art, Washington, D. C., online collection",
+   "description": "A Naval Encounter between Dutch and Spanish Warships",
+   "date": "between 1618 and 1620date QS:P571,+1650-00-00T00:00:00Z/7,P1319,+1618-00-00T00:00:00Z/9,P1326,+1620-00-00T00:00:00Z/9",
+   "attributionRequired": "false",
+   "attributionText": "Foto/Bild: Cornelis Verbeeck, Public domain, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Cornelis_Verbeeck,_A_Naval_Encounter_between_Dutch_and_Spanish_Warships,_156252_original.jpg",
+   "origW": 14323,
+   "origH": 4949,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:English Galleon Model.jpg",
+   "reason": "unter 400 px Breite",
+   "license": "Public domain"
+  }
+ ]
+}

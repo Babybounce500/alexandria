@@ -1,0 +1,23 @@
+{
+ "id": "seafaring-and-navigation-knarr",
+ "title": "Knarr",
+ "path": [
+  "Seafaring and Navigation",
+  "Ships and Boats",
+  "Knarr"
+ ],
+ "tier": "normal",
+ "markdown": "The knarr was a Norse cargo ship of the Viking Age and the following centuries. Wider, deeper and shorter than a longship, it carried bulk goods and could be sailed by a small crew. It is closely linked with the settlement of Iceland and Greenland, although the word knarr is known mainly from written sources, and archaeologists still debate which excavated wrecks truly belong to this type.\n\n## Hull and sailing gear\n\nLike the longship, the knarr was clinker-built, meaning that planks were laid so each one overlapped the plank below and joined with iron rivets. Gaps were sealed with tarred animal hair or wool. The hull was broader and rode deeper in the water, giving more room for freight than the narrow warship hull. A single square sail of woven wool drove the vessel. It was steered by a side rudder or steering oar at the right-hand side, near the stern.\n\nRowing was a minor means of propulsion, compared with the longship, and the knarr relied mainly on its sail. Because its crew could be small, with sources suggesting six to eight men for the Skuldelev 1 ship, a trading voyage needed fewer people than a warship of similar length.\n\n## What it carried and how it sailed\n\nAn open cargo area amidships held timber, grain, iron, wool, household goods and live animals such as sheep and cattle. Settlers used such ships to bring tools, supplies and livestock to new farms in Iceland and Greenland. Some estimates give a capacity of up to thirty tons for a ship of about sixteen metres, though figures differ between sources and should be treated as approximate.\n\nThe hull was slower and less manoeuvrable than that of a longship, but it was more stable and could carry far more weight. Norse navigators steered by the sun, stars, coastlines, ocean swells and bird flight, and they could not rely on charts. In sheltered places the ship could be beached to load and unload where there was no harbour.\n\n## Voyages to the west\n\nNorse settlement of Iceland began in the later ninth century, and the sagas place the founding of Greenland settlements in the late tenth. Cargo ships capable of carrying people, animals and supplies were needed for both, and the knarr fits that role, although the sagas do not always say which ship type was used. The Icelandic sagas tell of Norse voyages from Greenland to a land they called Vinland. At L'Anse aux Meadows in Newfoundland, archaeologists have found the remains of a short-lived Norse base dated to about the year 1000.\n\nGoods that travelled eastward from the western settlements included walrus ivory, furs and hides, and live falcons, which were prized in Europe. A reconstruction of a knarr, built after Skuldelev 1, sailed from Greenland to Newfoundland in the late 1990s with a crew of nine.\n\n## Finds in the ground\n\nThe best-known evidence comes from Skuldelev, Denmark, where five ships were deliberately sunk in the eleventh century to block a channel in Roskilde Fjord. Skuldelev 1 is a seagoing cargo vessel about sixteen metres long and almost five metres wide, built around the year 1030, probably in western Norway, mainly of pine. Researchers identify it as a probable knarr. Skuldelev 3, a smaller ship about fourteen metres long, was a coastal trader built of oak in Denmark.\n\nA larger wreck from the harbour of Hedeby, a trading town in the Danish-German border region, shows that bigger cargo ships were also used. No fully complete knarr survives, so scholars reconstruct its form from partial finds, written descriptions and replicas.\n\n## Successors and memory\n\nFrom the twelfth and thirteenth centuries, the cog, a flat-bottomed ship with a straight sternpost and a stern rudder, became the main northern European cargo vessel. Cogs generally carried more freight than knarrs. The knarr gradually dropped out of use rather than disappearing on a single date.\n\nThe knarr matters because it carried the settlers, animals and cargoes that tied the North Atlantic islands to Scandinavia, a role that raiding ships could not fill.",
+ "related": [
+  "Viking Longship",
+  "Cog (Ship)",
+  "Caravel"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 16:01:09",
+ "gate_problems": [],
+ "reviewed_by_claude": "2026-12-27"
+}

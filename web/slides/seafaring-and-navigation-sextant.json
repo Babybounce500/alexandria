@@ -1,0 +1,155 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-sextant",
+ "title": "Sextant",
+ "hook": "Two mirrors let a navigator hold a star and the horizon in the same view and read the angle between them.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "60",
+     "label": "degrees in the sextant's arc"
+    },
+    {
+     "value": "120",
+     "label": "degrees it can measure"
+    },
+    {
+     "value": "1731",
+     "label": "Hadley and Godfrey develop the octant, around this date"
+    },
+    {
+     "value": "1757",
+     "label": "John Bird builds the first sextant of this kind"
+    },
+    {
+     "value": "15",
+     "label": "degrees of longitude per hour of difference"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "Taking a sight",
+   "src": "Mirrors and arc",
+   "steps": [
+    {
+     "head": "Reflect",
+     "text": "Light reflects off a fixed mirror and a movable mirror on the index arm."
+    },
+    {
+     "head": "Double",
+     "text": "The angle between the mirrors is half the angle measured."
+    },
+    {
+     "head": "Align",
+     "text": "Move the arm until the Sun or star sits on the horizon."
+    },
+    {
+     "head": "Read",
+     "text": "Read the angle from the scale."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "What a sight gives",
+   "src": "Finding position",
+   "items": [
+    {
+     "label": "Noon sight",
+     "text": "The Sun's highest angle gives latitude directly."
+    },
+    {
+     "label": "Twilight",
+     "text": "Lines from several stars can fix position."
+    },
+    {
+     "label": "Longitude",
+     "text": "A chronometer's time is compared with local time."
+    },
+    {
+     "label": "Errors",
+     "text": "Index error, dip, refraction and ship motion add error."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Octant and sextant",
+   "src": "From octant to sextant",
+   "columns": [
+    {
+     "head": "Octant",
+     "points": [
+      "Developed around 1731",
+      "Measures angles up to 90 degrees",
+      "Enough for latitude by the Sun"
+     ]
+    },
+    {
+     "head": "Sextant",
+     "points": [
+      "Wider arc",
+      "Allows lunar distance observations",
+      "Largely replaced the octant by the early nineteenth century"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Instrument making",
+   "src": "Makers, cost and routine",
+   "bullets": [
+    {
+     "term": "Ramsden",
+     "text": "Jesse Ramsden's dividing engine cut scales mechanically."
+    },
+    {
+     "term": "almanacs",
+     "text": "Navigators worked sights by hand with nautical almanacs and tables."
+    },
+    {
+     "term": "case",
+     "text": "A knock could shift the mirrors, so the sextant was kept in a fitted case."
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "variant": "remember",
+   "text": "The sextant needs no power, no external signal and no satellite, so it remains a backup today.",
+   "src": "Radio and satellites"
+  },
+  {
+   "type": "quiz",
+   "question": "Why can a 60-degree arc measure angles up to 120 degrees?",
+   "choices": [
+    "The angle between the mirrors is half the angle being measured",
+    "The telescope magnifies the arc",
+    "The index arm doubles the scale on purpose",
+    "The horizon is always at 60 degrees"
+   ],
+   "answer": "The angle between the two mirrors is half the angle being measured, so the arc covers twice its own span."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The sextant brings a celestial body and the horizon together with two mirrors.",
+    "It grew from the octant and allowed lunar distance observations.",
+    "Satellites replaced it for routine use, but it still serves as a backup."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "v": 1,
+ "id": "forests-and-woodlands-daisugi",
+ "title": "Daisugi",
+ "hook": "In northern Kyoto, foresters grew straight timber from the top of a living cedar instead of felling it.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "600",
+     "label": "years of refinement of Kitayama forestry, per a Kyoto booklet"
+    },
+    {
+     "value": "Muromachi",
+     "label": "period to which the method is usually dated"
+    },
+    {
+     "value": "Sugi",
+     "label": "the Japanese cedar used"
+    },
+    {
+     "value": "Kitayama",
+     "label": "district north of Kyoto"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Why daisugi began",
+   "bullets": [
+    {
+     "term": "seedlings",
+     "text": "Local foresters developed it to cope with a shortage of seedlings."
+    },
+    {
+     "term": "taruki",
+     "text": "Demand stayed high for taruki, straight and knot-free timber."
+    },
+    {
+     "term": "date",
+     "text": "Sources place it in the fourteenth or fifteenth century; the exact date is uncertain."
+    }
+   ],
+   "src": "A solution to a shortage of seedlings"
+  },
+  {
+   "type": "process",
+   "title": "From platform to pole",
+   "steps": [
+    {
+     "head": "Prune",
+     "text": "Cut a mature cedar back heavily so shoots rise from the crown."
+    },
+    {
+     "head": "Train",
+     "text": "Guide each shoot upward and remove side branches carefully."
+    },
+    {
+     "head": "Harvest",
+     "text": "Fell the shoots while the parent tree stays alive and keeps thickening."
+    }
+   ],
+   "src": "How the platform and shoots work"
+  },
+  {
+   "type": "list",
+   "title": "Where the logs went",
+   "items": [
+    {
+     "label": "Tea rooms",
+     "text": "Prized for building tea rooms."
+    },
+    {
+     "label": "Tokonoma",
+     "text": "The alcove where a scroll or flowers are displayed."
+    },
+    {
+     "label": "Sand polishing",
+     "text": "Logs were polished for a smooth, shiny finish."
+    },
+    {
+     "label": "Nakagawa",
+     "text": "Polished logs sold across the Kansai region from the Edo period."
+    }
+   ],
+   "src": "Logs for tea rooms and alcoves"
+  },
+  {
+   "type": "compare",
+   "title": "Three ways to cut a tree",
+   "columns": [
+    {
+     "head": "Daisugi",
+     "points": [
+      "Platform on a standing cedar",
+      "A few straight poles of fine timber"
+     ]
+    },
+    {
+     "head": "Pollarding",
+     "points": [
+      "Cut back to trunk or main limbs",
+      "New shoots at head height"
+     ]
+    },
+    {
+     "head": "Coppicing",
+     "points": [
+      "Cut back to the ground",
+      "New stems grow from the stump"
+     ]
+    }
+   ],
+   "src": "Daisugi compared with pollarding"
+  },
+  {
+   "type": "bullets",
+   "title": "A heritage craft today",
+   "bullets": [
+    {
+     "term": "plantations",
+     "text": "The Kitayama plantations no longer contribute much to the domestic timber market."
+    },
+    {
+     "term": "Nakagawa",
+     "text": "Efforts in the village of Nakagawa aim to preserve daisugi and sand polishing."
+    },
+    {
+     "term": "gardens",
+     "text": "Daisugi has been taken up in Japanese gardens as an ornament."
+    }
+   ],
+   "src": "Present condition"
+  },
+  {
+   "type": "quiz",
+   "question": "How does daisugi differ from coppicing?",
+   "choices": [
+    "The parent cedar stays standing while shoots are harvested",
+    "The tree is cut to the ground",
+    "Only fuel wood is produced",
+    "No pruning is done"
+   ],
+   "answer": "Coppicing cuts a tree to the ground and grows stems from the stump, while daisugi leaves a standing parent tree and raises a few straight poles.",
+   "src": "Daisugi compared with pollarding"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Daisugi grows straight, knot-free poles from the platform of a living Kitayama cedar.",
+    "It arose from a seedling shortage and demand for fine timber, and its logs served tea rooms.",
+    "Today it survives as a heritage craft rather than mainstream forestry."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

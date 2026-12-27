@@ -1,0 +1,169 @@
+{
+ "v": 1,
+ "id": "seafaring-and-navigation-paddle-steamer",
+ "title": "Paddle Steamer",
+ "hook": "Before the screw propeller, a wheel on each side of the hull carried steam power across rivers, coasts and even the Atlantic.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1807",
+     "label": "year Fulton's steamboat began carrying passengers between New York City and Albany"
+    },
+    {
+     "value": "1812",
+     "label": "year Henry Bell's Comet was launched"
+    },
+    {
+     "value": "1819",
+     "label": "year the Savannah crossed the Atlantic using steam and sail"
+    },
+    {
+     "value": "1838",
+     "label": "year the Sirius crossed the Atlantic largely under steam"
+    },
+    {
+     "value": "1839",
+     "label": "year SS Archimedes, the first successful screw steamer, was completed"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "From fuel to motion",
+   "src": "The wheel and the engine",
+   "steps": [
+    {
+     "head": "Boiler",
+     "text": "Boilers heat water into steam."
+    },
+    {
+     "head": "Cylinder",
+     "text": "Steam expands and pushes a piston back and forth."
+    },
+    {
+     "head": "Crank",
+     "text": "A crank turns the paddle wheel."
+    },
+    {
+     "head": "Blades",
+     "text": "Each blade dips in, pushes the water and lifts out."
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Steam firsts",
+   "src": "Early trials and ocean crossings",
+   "events": [
+    {
+     "when": "1807",
+     "what": "Fulton's North River Steamboat, later Clermont, carries passengers from New York City to Albany."
+    },
+    {
+     "when": "1812",
+     "what": "Henry Bell's Comet begins a passenger service on the Clyde."
+    },
+    {
+     "when": "1819",
+     "what": "The Savannah crosses the Atlantic, using steam for only part of the voyage."
+    },
+    {
+     "when": "1838",
+     "what": "Sirius reaches New York largely under steam; Great Western arrives the next day."
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Why rivers loved them",
+   "src": "River life and coastal trade",
+   "bullets": [
+    {
+     "term": "shallow draft",
+     "text": "Shallow draft let paddle steamers work far inland on the Mississippi."
+    },
+    {
+     "term": "high-pressure",
+     "text": "High-pressure engines made headway against the current."
+    },
+    {
+     "term": "schedules",
+     "text": "Fixed schedules turned river landings into regular stops."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Side wheel or stern wheel",
+   "src": "Side wheels and stern wheels",
+   "columns": [
+    {
+     "head": "Side wheels",
+     "points": [
+      "One wheel on each side",
+      "Turn sharply by driving one wheel faster",
+      "Suit busy harbours and winding rivers"
+     ]
+    },
+    {
+     "head": "Stern wheel",
+     "points": [
+      "One wheel at the rear",
+      "Protected from banks and debris",
+      "Common on western North American rivers"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Screw beats wheel",
+   "src": "The screw propeller takes over",
+   "bullets": [
+    {
+     "term": "screw propeller",
+     "text": "The screw propeller sits under the stern and works better in heavy seas."
+    },
+    {
+     "term": "Archimedes",
+     "text": "SS Archimedes, completed in 1839, helped convince the British Admiralty."
+    },
+    {
+     "term": "Rattler",
+     "text": "In a widely cited 1845 trial, HMS Rattler out-pulled the paddle ship HMS Alecto."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Why did navies and ocean liners switch from paddle wheels to screw propellers?",
+   "choices": [
+    "The screw works better in heavy seas, where paddle wheels can lose grip",
+    "The screw was needed for shallow rivers",
+    "Paddle wheels burned more wood than coal",
+    "Screws were used only on canals"
+   ],
+   "answer": "A paddle wheel can lift partly out of the water in rough seas and lose grip, while a screw sits under the stern and keeps pushing.",
+   "src": "The screw propeller takes over"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Paddle steamers turned wheels with steam engines and gave rivers and coasts regular service.",
+    "Early firsts include Clermont in 1807 and Sirius in 1838.",
+    "The screw propeller won at sea, but paddle steamers lasted on rivers and short routes."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "v": 1,
+ "id": "names-and-genealogy-akan-day-names",
+ "title": "Akan Day Names",
+ "hook": "For the Akan of Ghana, the day of the week on which a child is born gives that child a name tied to the soul.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "kra din",
+     "label": "Akan term for the day name, 'soul name'"
+    },
+    {
+     "value": "1739",
+     "label": "year Cudjoe is said to have signed a treaty with the British"
+    },
+    {
+     "value": "1957",
+     "label": "year Ghana became independent under Kwame Nkrumah"
+    },
+    {
+     "value": "1997",
+     "label": "year Kofi Annan became UN secretary-general"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Day names for boys",
+   "src": "The day and the soul",
+   "items": [
+    {
+     "label": "Monday",
+     "text": "Kwadwo or Kojo"
+    },
+    {
+     "label": "Tuesday",
+     "text": "Kwabena or Kobina"
+    },
+    {
+     "label": "Wednesday",
+     "text": "Kwaku or Kweku"
+    },
+    {
+     "label": "Thursday",
+     "text": "Yaw"
+    },
+    {
+     "label": "Friday",
+     "text": "Kofi"
+    },
+    {
+     "label": "Saturday",
+     "text": "Kwame"
+    },
+    {
+     "label": "Sunday",
+     "text": "Kwasi or Akwasi"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "More than one name",
+   "src": "Other Akan names",
+   "bullets": [
+    {
+     "term": "Baako",
+     "text": "Baako is the name for a first child of either sex."
+    },
+    {
+     "term": "Mensah",
+     "text": "Mensah or Mansa names a third-born boy or girl."
+    },
+    {
+     "term": "Kaakyire",
+     "text": "Kaakyire is given later when parents expect no more children."
+    },
+    {
+     "term": "surname",
+     "text": "Many Ghanaians also carry a European-style surname."
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "A name crosses the ocean",
+   "src": "Names across the Atlantic",
+   "steps": [
+    {
+     "head": "Akan day names",
+     "text": "Kojo, Kwaku and Kofi are male names for Monday, Wednesday and Friday."
+    },
+    {
+     "head": "Caribbean records",
+     "text": "British records wrote them as Cudjoe, Quaco and Cuffee."
+    },
+    {
+     "head": "Maroon leader",
+     "text": "Cudjoe led the Maroons of Jamaica and is said to have signed a treaty in 1739."
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Two Ghanaian leaders",
+   "src": "Day names in public life",
+   "bullets": [
+    {
+     "term": "Kwame Nkrumah",
+     "text": "Kwame Nkrumah led the Gold Coast to independence as Ghana in 1957."
+    },
+    {
+     "term": "Kofi Annan",
+     "text": "Kofi Annan, born on a Friday, was UN secretary-general from 1997 to 2006."
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Choice today",
+   "src": "Change and choice",
+   "bullets": [
+    {
+     "term": "baptism",
+     "text": "Some families combine a day name with a name given at baptism."
+    },
+    {
+     "term": "informally",
+     "text": "Others use the day name only informally."
+    },
+    {
+     "term": "law",
+     "text": "No law requires a day name, and no Akan authority enforces one."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "What does the Akan term kra din tell us about day names?",
+   "choices": [
+    "The day name is a soul name tied to the day of birth",
+    "It is the family surname",
+    "It is given at baptism only",
+    "It names the third-born child"
+   ],
+   "answer": "Kra din means soul name. The soul is linked to the day of birth, so the day name is a soul name."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Akan day names follow the weekday of birth, with one name for boys and one for girls.",
+    "The day name is a soul name, one among several Akan names such as birth-order names.",
+    "Day names travelled to the Caribbean and still appear among public figures."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-review",
+  "created": "2026-12-27",
+  "tries": 1,
+  "warnings": []
+ }
+}

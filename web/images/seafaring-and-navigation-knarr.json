@@ -1,0 +1,57 @@
+{
+ "id": "seafaring-and-navigation-knarr",
+ "title": "Knarr",
+ "domain": "Seafaring and Navigation",
+ "checkedAt": "2026-12-27T15:35:15Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Knarr",
+ "wikipediaTitle": "Knarr",
+ "file": "File:Vidfamne2.JPG",
+ "w": 960,
+ "h": 640,
+ "license": "CC BY-SA 3.0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Vidfamne2.JPG/960px-Vidfamne2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Vidfamne2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+ "usageTerms": "Creative Commons Attribution-Share Alike 3.0",
+ "author": "Peter EA Lindström",
+ "credit": "Own work",
+ "description": "Vidfamne 2011",
+ "date": "2011-07-27 22:42:45",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: Peter EA Lindström, CC BY-SA 3.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Vidfamne2.JPG",
+ "origW": 5412,
+ "origH": 3608,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Aluett.JPG",
+   "w": 960,
+   "h": 698,
+   "license": "CC BY-SA 3.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Aluett.JPG/960px-Aluett.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Aluett.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "usageTerms": "Creative Commons Attribution-Share Alike 3.0",
+   "author": "Boatbuilder",
+   "credit": "Own work",
+   "description": "Aluett, a boat from Kalmar",
+   "date": "2009-07-18",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: Boatbuilder, CC BY-SA 3.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Aluett.JPG",
+   "origW": 2720,
+   "origH": 1978,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Modell Knorr.jpg",
+   "reason": "keine Namensnennung moeglich (Urheber fehlt)",
+   "license": "CC BY-SA 3.0"
+  }
+ ]
+}
