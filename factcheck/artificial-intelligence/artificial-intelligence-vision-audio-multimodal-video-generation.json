@@ -1,0 +1,106 @@
+{
+ "id": "artificial-intelligence-vision-audio-multimodal-video-generation",
+ "title": "Video Generation",
+ "checked": "2026-12-27 03:41:27",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Public text-to-video research accelerated in 2022 with systems such as Meta's Make-A-Video and Google's Imagen Video.",
+   "signal": "CONFIRMED",
+   "fact": "Public text-to-video research significantly accelerated in 2022 with the introduction of Meta's Make-A-Video and Google's Imagen Video systems.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEu-AgH50he9xQ2Urx1EI1cpv13NIqMxJgRZgsuGoAIyyPtOeFl3iBykG1hYACBbLj8ocZNxgfdS_CM7iFXhR1O_PrPlc7HFw1_lsAiPRj2YNvA30KFXBq5NH5mFyQqBafhEW0yXPrg1aknhW-H22LzgYSokab9vVDymCIeTTOAypKDd_PHjySkIsBlmFQqaV-0-dhP3i5RLw=="
+    }
+   ]
+  },
+  {
+   "claim": "Stability AI released Stable Video Diffusion in 2023.",
+   "signal": "CONFIRMED",
+   "fact": "Stability AI released Stable Video Diffusion as a research preview in November 2023.",
+   "sources": [
+    {
+     "title": "venturebeat.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLKDPYrRHMso1JM4-P1bCOeXluVk0w6l_XqFgH0WfQoljPlgP7NgH65aTuxntJnzAyBd797annhw7pn-DvuIqELUDRBbMHoFhJUuPXEaweoxYh-NwvYsVvO4PVV56PVxU70_b4oIsLJFl-hUKbOZwHfFkvR43feZjXcA09YRA-itmdx34WKATJGbq4zZwm7t5Zlk7diG8ukzDfNyU="
+    },
+    {
+     "title": "stability.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpwLLu-8FL_DYV94w99-C-M08w4joJuCh2MWEfg0FfWfH6YF_kiG5l4xQQD4u4uh5VJ9zH1_D8ePLFdtt3aWmEf0ltSR0j_LjoZY_cnxNOj0hnikgGPBDxTYPjkD2ilttXUR1JLQeXhsu7NeD5bOGJ7Q8NUorN8Er8h1p4qH3YE1Gx"
+    }
+   ]
+  },
+  {
+   "claim": "In February 2024 OpenAI previewed Sora, a diffusion transformer operating on spatiotemporal patches.",
+   "signal": "CONFIRMED",
+   "fact": "In February 2024, OpenAI previewed Sora, a text-to-video model built on a diffusion transformer architecture that operates on spatiotemporal (spacetime) patches.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuBWKQsWghC53LpnEWIXtvkD-ISq2UQ8Rlti70Ciml-ii_BicjBOZsQeskONIuw5jfGi-z5aiAm1G5OtlOdbQxyi0IsrtL4oXGdfZV7vezvol-qLshAFg_nQ=="
+    },
+    {
+     "title": "openai.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnk0D73fdibpVdm66ttPBfrSFwvDdIoCROlJMpY_u8PJ4BqGYHOXkBFv7bb_0kQdRgYqygIwuCk3bxxvzCZglI_FFrZ-QFA---xf_FDwhjLFmxc4mE4sglqNBzH5WGxK679yFEdutCa1HDEn2sGTeMxSEfNoJ6nkRI8vo="
+    }
+   ]
+  },
+  {
+   "claim": "OpenAI's Sora generated clips up to about a minute long.",
+   "signal": "CONFIRMED",
+   "fact": "When OpenAI first announced its Sora video generation model in February 2024, it stated that the model could create high-definition videos up to one minute (60 seconds) in length from text prompts.",
+   "sources": [
+    {
+     "title": "engadget.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCX0zsK6KAOUFs7QUXq_o5PLNE2D5bCBRYY-v93WJwMArVrGj38QuHgJuHYj9HCNSzuKsEMkBmZvz0LxCmFlLFRBgxP4po3hNeuPXr8LeZXakB2tV_6Aw0atEv4fk6MmmQV0tP2wXwFJDfc76UPKd7dsXv_G_dlY5Nn9LG5CW0spxvvp1Uy7e4O9zDFWfzZ7g5IWk5PkfZtR2wdxkwmT70fMR64k-W"
+    }
+   ]
+  },
+  {
+   "claim": "Early approaches in video generation relied on generative adversarial networks and variational autoencoders.",
+   "signal": "CONFIRMED",
+   "fact": "Early video generation research heavily relied on architectures like Generative Adversarial Networks (GANs) and Variational Autoencoders (VAEs) to establish the foundational possibilities of video synthesis before the shift toward diffusion models.",
+   "sources": [
+    {
+     "title": "hal.science",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFf29qAnZNo6KpcGr7EwsFaR2H2t4G9mUl1B7i_R-DT5NOPDse6z9_I1KlpBHPYemfvneWdux1DDvG9tePj18C8gwJZmGU4QgLXdQliOjUbWZGiT9KtCH-ibpm2xXSLKWiMAJg3BAq_zX4="
+    }
+   ]
+  },
+  {
+   "claim": "Contemporary video generation systems predominantly use diffusion models and transformer architectures trained on large-scale video datasets.",
+   "signal": "CONFIRMED",
+   "fact": "Contemporary video generation systems predominantly employ diffusion models combined with transformer architectures (Diffusion Transformers or DiTs) trained on large-scale video datasets, as demonstrated by state-of-the-art models like OpenAI's Sora (introduced in 2024).",
+   "sources": []
+  },
+  {
+   "claim": "Latent diffusion models compress video into a lower-dimensional representation using a variational autoencoder.",
+   "signal": "CONFIRMED",
+   "fact": "Latent video diffusion models leverage variational autoencoders (VAEs) to compress high-dimensional video pixel data into a lower-dimensional spatial-temporal latent space for efficient generation.",
+   "sources": [
+    {
+     "title": "emergentmind.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDcEnhKXQXX1Bb4Ds4hn6_USpudHLbg6njUBclESm7Bh3dJIXLzXxLS3Z_F2RUzdUxzt3HWA8LdzxdFhwia93CuRJ_vZsE2LsItZSf2qZnJ1y3bsu4NsLUW0qLRBKUI3PKgCkkxZk7zvgtffu60io5I8YcHZCR"
+    }
+   ]
+  },
+  {
+   "claim": "Text-to-video systems accept natural language descriptions and synthesize corresponding scenes.",
+   "signal": "CONFIRMED",
+   "fact": "Text-to-video AI systems utilize natural language descriptions, such as text prompts, to interpret context and semantics and synthesize corresponding video sequences.",
+   "sources": [
+    {
+     "title": "deepinfra.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGegk_sy5xn8FUUyVLdKWj8300pSdNhOQIquHPCadbfKNGZ-GBYwbv40Xa_R-TxPXMSJY3D6nWr4ndV4WgrykAheub7vDNTFyeDtZNHwcKxQEVTaQMBivwHikO7a8-cvuhOKFiGVyun0e17iXeo"
+    },
+    {
+     "title": "datascience.eu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcq_OJ5LA_uKS6R6NYWESR2SsIBlD8p_FG7UYRsmSjGlESlYk7X0q0F7Gc90oi0Dn52yESDHIBo0VzBb11bJBaKHSw86aUoynMftAVFcfnZqakTwbOOyV1_GTHWhd7iT3HRPQnaP223-8zcL7L1mSiVNyOlIIiDmcjb1lHWZgJv1-eA2nZduSeFdu6"
+    }
+   ]
+  }
+ ]
+}

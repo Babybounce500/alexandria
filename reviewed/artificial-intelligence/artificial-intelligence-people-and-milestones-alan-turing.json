@@ -1,0 +1,41 @@
+{
+  "id": "artificial-intelligence-people-and-milestones-alan-turing",
+  "title": "Alan Turing",
+  "path": [
+    "Artificial Intelligence",
+    "People and Milestones",
+    "Alan Turing"
+  ],
+  "tier": "normal",
+  "markdown": "Alan Turing was an English mathematician, logician, cryptanalyst, and computer scientist whose work laid foundations for theoretical computer science and artificial intelligence. He formalized the concept of algorithmic computation through the Turing machine and played a decisive role in breaking German ciphers during the Second World War. His later writings on machine intelligence introduced the imitation game, now widely known as the Turing test.\n\n## Early life and education\n\nAlan Mathison Turing was born in London in 1912 and spent part of his childhood in India before returning to England for schooling. He attended Sherborne School, where he showed early aptitude in mathematics and science. In 1931 he entered King's College, Cambridge, to study mathematics, graduating with distinction. He was elected a fellow of King's College in 1935 on the basis of his work in probability theory.\n\n## The Turing machine and computability\n\nIn 1936–37 Turing published \"On Computable Numbers, with an Application to the Entscheidungsproblem,\" in which he described an abstract computing device now called the Turing machine. The machine operates on an infinite tape divided into squares, reading and writing symbols according to a finite table of rules. Turing used this model to define what it means for a function to be computable and to prove that the Entscheidungsproblem, posed by David Hilbert, has no general algorithmic solution. Alonzo Church reached a similar conclusion independently using lambda calculus, and the equivalence of their approaches became known as the Church–Turing thesis. Turing spent the academic year 1936–1938 at Princeton University, where he completed a doctorate under Church.\n\n## Cryptanalysis during the Second World War\n\nAfter returning to Britain, Turing joined the Government Code and Cypher School at Bletchley Park in 1939. He worked on the decryption of messages enciphered with the German Enigma machine, particularly those used by the German navy. He designed an electromechanical device known as the bombe, building on the earlier Polish bomba, which searched through possible Enigma settings by exploiting weaknesses in cipher procedures and known plaintext. The bombe was refined and built in large numbers with contributions from other Bletchley Park staff, including Gordon Welchman. Intelligence derived from decrypted Enigma traffic, codenamed Ultra, supported Allied operations in the Atlantic and other theatres. Turing also worked on more complex German cipher systems and traveled to the United States in 1942 to consult on cryptographic collaboration.\n\n## Automatic Computing Engine and early computers\n\nAfter the war, Turing joined the National Physical Laboratory in London, where he designed the Automatic Computing Engine (ACE), one of the earliest detailed designs for a stored-program electronic computer. The project faced delays, and Turing left before a full-scale machine was completed. A smaller version, the Pilot ACE, ran at the National Physical Laboratory in 1950. In 1948 he moved to the University of Manchester, where he worked with the team developing the Manchester Mark 1 and wrote programming manuals for early computers. He also explored mathematical biology, publishing a 1952 paper on the chemical basis of morphogenesis that described how reaction–diffusion systems could generate patterns in biological organisms.\n\n## Artificial intelligence and the Turing test\n\nIn 1950 Turing published \"Computing Machinery and Intelligence\" in the journal Mind. The paper asked whether machines can think and proposed the imitation game as an operational criterion: a human interrogator communicates with a machine and a person without seeing either, and the machine passes if the interrogator cannot reliably distinguish it from the person. This proposal became known as the Turing test. Turing argued against several objections to machine intelligence, including theological, mathematical, and arguments from consciousness, and suggested that machines might be programmed to learn like children. The paper remains a foundational text in artificial intelligence.\n\n## Prosecution and death\n\nIn 1952 Turing was prosecuted for homosexual acts, which were then criminal offences in Britain. He was convicted and chose to undergo hormonal treatment rather than imprisonment. His security clearance was revoked, and he was barred from continuing cryptographic work. Turing died in 1954 at his home in Wilmslow, Cheshire, from cyanide poisoning; an inquest recorded a verdict of suicide. In 2013 he was granted a posthumous royal pardon under the royal prerogative of mercy, and a provision informally known as Turing's Law, in the Policing and Crime Act 2017, later extended pardons to other men convicted under historical homosexual offences. The circumstances of his death have been debated, and some biographers have argued that an accident cannot be ruled out.\n\n## Legacy\n\nTuring's contributions were recognized decades after his death. The Association for Computing Machinery established the A. M. Turing Award in 1966, often described as the highest distinction in computer science. The Turing machine remains a standard model in computability theory and complexity theory, and the Turing test continues to shape debates about machine intelligence. The Bank of England issued a fifty-pound polymer banknote featuring Turing in 2021.\n\n## See also\n\n- Turing Test\n- History of Artificial Intelligence\n- Dartmouth Workshop\n- People and Milestones\n- Symbolic AI and Expert Systems\n- What is Artificial Intelligence\n",
+  "related": [
+    "Computer science",
+    "Cryptanalysis",
+    "Enigma machine",
+    "Artificial intelligence",
+    "Stored-program computer",
+    "Church–Turing thesis"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 03:15:28",
+  "gate_problems": [],
+  "before_words": 772,
+  "status": "review-sonnet",
+  "review_notes": [
+    "Sachfehler korrigiert: Begnadigung 2013 erfolgte per Royal Prerogative, 'Turing's Law' steht im Policing and Crime Act 2017",
+    "Polnische bomba und Debatte zur Todesursache aus Fachwissen ergaenzt (ohne Quelle)",
+    "Uebrige Daten (1912, 1936, 1939, 1950, 1952, 1954, Turing Award 1966, 50-Pfund-Note 2021) geprueft",
+    "See also ergaenzt"
+  ],
+  "quality": "freigabefaehig",
+  "fix_notes": [
+    {
+      "was": "Veroeffentlichung 1936-37 (Proc. LMS)",
+      "warum": "Faktencheck (alex_factcheck) +Selbstpruefung",
+      "quelle": "Faktencheck; Proc. London Math. Soc. 2, 42 (1936-37)"
+    }
+  ],
+  "factfix": true
+}

@@ -1,0 +1,122 @@
+{
+ "id": "artificial-intelligence-deep-learning-gradient-descent",
+ "title": "Gradient Descent",
+ "checked": "2026-12-27 03:23:16",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The method of steepest descent was described by Augustin-Louis Cauchy in 1847.",
+   "signal": "CONFIRMED",
+   "fact": "The method of steepest descent (gradient descent) was first proposed by French mathematician Augustin-Louis Cauchy in his 1847 paper titled *\"Méthode générale pour la résolution des systèmes d'équations simultanées\"*.",
+   "sources": [
+    {
+     "title": "osti.gov",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeA6bf1Qy05QPHQpGV_UHlWd1idYKS27_O2OX4d3GTa3iWbUH-zoLuNwKWEVq-YeqnDdHHo01KcDLQ5KSqv700gcTu-Mh9V9XE3HgYjC7Hp6roUICv1VhiXUQ1PqcRIA=="
+    },
+    {
+     "title": "yaikhom.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJa53drXfDEJ_Zd6513_xik3s1WnwHAuV3NKUbFIFuPH6zwbGO1fSK0vV9n-ogoRVYf_7WPgju0wh3UR4eFXemNbpPpzCt-iN6hQ3Elfk6laJVB9YX8UsNfbuLyaErp-ITxsR-J5gt1ruSsXdvhre5bpG_vqw6xxtdeM2a8bE="
+    },
+    {
+     "title": "ems.press",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOJz0qAI0I97DrxVk51MAnxeMrZScRgZviJdpl_Ov_hfAj_AAgCozFkmu7yS1jpXkyq0-bY3i0WRs8M1PXNLGC6W_Ng5Ir71RjXomiNkX6sG1benHNSoMstQXxXio1HEUox5enBjNYuQ=="
+    }
+   ]
+  },
+  {
+   "claim": "The stochastic variant of gradient descent has roots in the stochastic approximation procedure of Herbert Robbins and Sutton Monro published in 1951.",
+   "signal": "CONFIRMED",
+   "fact": "The foundations of stochastic gradient descent trace back to the stochastic approximation procedure published in the 1951 paper \"A Stochastic Approximation Method\" by Herbert Robbins and Sutton Monro.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCIJ5yxSZoGjrqspAOBn8A8kmyCAFnzA1h2A1kPiBCAIUcazT4JJZ9JGg7dtewOqNP2oaompobGncgo_eN8BYx8uteoUwfBzW8lbKli9xbE1N-2WxusMnijbm87TTIn1HyuNmRs6sfUuU2AAijwHw="
+    },
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyjLRuJHzi-RWpg7gp8YdvmjJrAjpHjYMnzgT3jO-gV2IgIBG-fJjsuT3Cc9UHhFm5MDtUTwxHgpeGNF7cCRu08emOebBJM6p21VOeeQjd4pww6e-wDkJPVPumhFVCrcdt"
+    }
+   ]
+  },
+  {
+   "claim": "Batch gradient descent computes the gradient using the entire training dataset before each parameter update.",
+   "signal": "CONFIRMED",
+   "fact": "Batch gradient descent processes the entire training dataset to compute the gradient of the cost function before performing a single parameter update.",
+   "sources": [
+    {
+     "title": "codingnowai.in",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXm0NYVRrcZT7vRE6dEbF6pIW_HPQVRaQgi_Y_gtqq7EyGbcPMSFrmzigRVg2CaZ_bjS6KMAQUMowfXtWU_wVNql_jcLv5AXX_RVIUVP2DtMJvYJol7YlRTLmdA5HH9Ij0NptLKePSJg2b4f4="
+    }
+   ]
+  },
+  {
+   "claim": "Stochastic gradient descent computes the gradient using a single randomly selected training example per update.",
+   "signal": "CONFIRMED",
+   "fact": "Stochastic gradient descent (SGD) estimates the true gradient by evaluating the loss and computing the gradient using a single randomly selected training example (or a small mini-batch) at each iteration.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGl1JC9Cax3GJ-Uim1BvxP6HeyVLg78IR9mIcDuvAB9i6LCjQuj4LA0FhNYrPxWM9P7Pk0D83W7FM2cVB7NUl0Q3woKl1z0zS2n1iWYEb4EUXVB7J07U8C6FyC8qe6WXwr5iGQ1Haf6cUq_Iz9O6rw="
+    },
+    {
+     "title": "mbrenndoerfer.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzi-IFljMshQHlIs_0T1KWKnP7KaFnSE5XiPsC2WiSJ6X0PYc7Smu_ExDadMYiciJadIbi77n_WUCEW-blWPEPI7-mKvjJ-KgjzGPYcoufY6kqrDWJM0Hjj5DygQun6wc9dpmIOf7C3TLYKrbKGsWDPjqk2yqTXtZwxxdzxN6T2Bcj80k8-Ey4DAsrTPvWpw=="
+    }
+   ]
+  },
+  {
+   "claim": "Mini-batch sizes in gradient descent are commonly chosen as powers of two, such as 32, 64, or 128 examples.",
+   "signal": "CONFIRMED",
+   "fact": "In deep learning and gradient descent, mini-batch sizes are widely selected as powers of two—such as 32, 64, or 128—to align with hardware memory structures and parallel processing efficiency.",
+   "sources": [
+    {
+     "title": "sebastianraschka.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdllNlrIgMCx1hSpr01Kx4vfLZ4VOPXbl73kuTMWC1BkbEkhcc2z5bU9B8iswqmNVdOdMFHnDVMtSSrFHrO_cBEX37HoIDFboCziIgpeYOeaFFlxt6wMNgnqO-pKQK4c-nFk4nCb1K0xc_cf4NIg=="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJJcAyg6o4qHn0krKNRUb6lAuaV5nY_ZSH7L8J4Iwb9yb3FWUmeUMb13vqw51rZ5bZC7Xq7CNTFu0JN0P1TVKSgKxg_F_74lq5d_aRJyWJTR4PZT0whMXjCL_Ew6vSIWtJiV1Y9YXzE1u9kKqLFUEDevXGaebgW5hVnw68LGQAiNLWE7WzyiN0fvw="
+    }
+   ]
+  },
+  {
+   "claim": "The AdaGrad optimization method was introduced in 2011 to accumulate squared gradients and scale down updates for frequently occurring features.",
+   "signal": "CONFIRMED",
+   "fact": "The AdaGrad optimization method was introduced in 2011 by John Duchi, Elad Hazan, and Yoram Singer in their paper \"Adaptive Subgradient Methods for Online Learning and Stochastic Optimization,\" where it accumulates squared gradients to dynamically scale learning rates for parameters.",
+   "sources": [
+    {
+     "title": "deepai.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyq3lTPAZ-l1M577Hf7UR2MxMQb06nwrJ-ao9OajVMteOo5ImF8NGYXPEjYM7PsRDmSaaF-ZQUV6F0H5d8ypI-72OFf-lzjTsO33aPjHEgeC5662jEYipje1yZeoxb6hfQr-oIe5bsl9MXW-t0qZQfOma0PSYRhfiJEQQopPvZqDV0pSVcxVtUog=="
+    },
+    {
+     "title": "miraheze.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfOEmmwaeplQdf63U5arqODKk9J7jZ32rWZAtZ5kS4OrjxbjHj1ELjjfWEWpNT5PycEi63LdoWRwogyV84q0JS1oHR_bM0Q_VyT5qI9_7gaM1K7ffYQ_PUgLU="
+    }
+   ]
+  },
+  {
+   "claim": "RMSprop was proposed by Geoffrey Hinton in a 2012 lecture.",
+   "signal": "CONFIRMED",
+   "fact": "RMSprop was introduced by Geoffrey Hinton (along with Tijmen Tieleman) in Lecture 6.5 of his 2012 Coursera online course, *Neural Networks for Machine Learning*.",
+   "sources": []
+  },
+  {
+   "claim": "The Adam optimization method was introduced by Diederik Kingma and Jimmy Ba in 2014.",
+   "signal": "CONFIRMED",
+   "fact": "The Adam optimization method was introduced in December 2014 by researchers Diederik Kingma and Jimmy Ba in their arXiv paper titled \"Adam: A Method for Stochastic Optimization\".",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAljo2PVTShGF2CrK53RK0QjbcgoRSGexQtyG1x3ZYTvfRcaTr7ECgZjuTllt_w2fDheoRCPOtJCqZPnjyEKhL4vFA7YqIRoDnun4k1pvClISDyCQ="
+    },
+    {
+     "title": "jerrycards.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElXW9qwSlF9mBcw7cBdW08gEbbDjRd9D_v0vdLgBo82PaWxhsW9enW6TTgfgkFO8eyNMtbdN8VpqFGOe9Meqop-4s6Veh21xotYh3JiwnnFjru9YFUf7fiJBkSCwojjk7BCTdfIpOgELAomkI1sExzDPQB7lLH2zJMj-kZKR7hGzOSgtujp-73s5R94getH13F2CS9ZlfymvBaJXm-NnRHuzDtHxpDUCMkFQ=="
+    }
+   ]
+  }
+ ]
+}

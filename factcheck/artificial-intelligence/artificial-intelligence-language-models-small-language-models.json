@@ -1,0 +1,132 @@
+{
+ "id": "artificial-intelligence-language-models-small-language-models",
+ "title": "Small Language Models",
+ "checked": "2026-12-27 03:29:34",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 7,
+  "PARTLY": 1
+ },
+ "claims": [
+  {
+   "claim": "DistilBERT was released in 2019 and compressed BERT to roughly 66 million parameters through knowledge distillation.",
+   "signal": "CONFIRMED",
+   "fact": "Released by Hugging Face in August 2019, DistilBERT compressed BERT-base from 110 million to roughly 66 million parameters using knowledge distillation during pre-training.",
+   "sources": [
+    {
+     "title": "vivarium.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-bk6jm3kSOQtpN1L8Hn373XCJ7ueZSZU5AbIsezKfqk84jGiA-S68CIS0AsOl83L00LN5PlAg6Y91XQmQz4n084nRuSCBPNaCCoIpHf3o_6q5Q2txCYHa29cfPm6R080fp2Q="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH59KJAdNQobnH2yIERvhbnEy2m9iI6mhesgfZC3W-qPKa0Gkx5TRYHwlDQqHA1JtZ9Uj8WQlBEULgxEAo0Haar0ZWx8huBmUAha0Doj9A_ipTX0v1U18jHHZqs9N-5fNCBwdCijtBCn_i-Es8="
+    },
+    {
+     "title": "geeksforgeeks.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEs_w7_NgxrPUyWbXu0WGgTGux_F0fxwH3mQ4dWhlDt4z2gOO3Jm_6BXoY60MAfpCJcn7TPbVXAzHgZZts0JS1G2ixRSQXFuODjLJ8Kj8eMi-RqqjquWyLSiUsH9clAewo8GjqKhLECQ019DsCVwjSvTP7UfGd8kPnQ"
+    }
+   ]
+  },
+  {
+   "claim": "TinyLlama has 1.1 billion parameters and was trained on about three trillion tokens.",
+   "signal": "CONFIRMED",
+   "fact": "The TinyLlama project successfully pre-trained an open-source language model featuring 1.1 billion parameters on a dataset of 3 trillion tokens.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu2GXJ60LBcbZOzrt-n-eYODwXaCpHSDVL9rig5Pgm9Wdf8OXNdH-9JBca2EtkHmV2SM5oaxbAeEVPi_XAwg0ckra5jyl9u5ExlNomMg6f_7s2hZaoNOVjLEPSy5FtqwVPa9J_Z-jzmUp8R7LCS90cjkoXyVBV5r0jnY9r5AyR8JVTG3v6oSn4qB9mNLf-0alFfdu-ErVYd_LWxcO7Y3KMtMNtDg=="
+    },
+    {
+     "title": "lablab.build",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOy2L8Mn91mBV83BYhYzunsVzr2-JqiXAPkzOcqPiXjhLTmpLOvW7lLu0CAZBJ1VwOlOdB1WSX8myIZ0axANBOPqSQZDg9q_Ulp8XrCNXIpYye9w1g_lDRpY0="
+    }
+   ]
+  },
+  {
+   "claim": "Meta's Llama 3.2 includes 1-billion and 3-billion-parameter variants aimed explicitly at on-device use.",
+   "signal": "CONFIRMED",
+   "fact": "Released in September 2024, Meta's Llama 3.2 introduced lightweight 1-billion and 3-billion-parameter text-only models explicitly designed for local, on-device, and edge deployment.",
+   "sources": [
+    {
+     "title": "meta.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHA9CoLwBQzrmcwhKtDwJ7T80FYn4SfwVBULYJoVOTh3f3MYgTSLbe6WS9d06davDFuApSeiGQXYArmrfuI7D21DSlS7BTFPc_UmhMU2At0tMqy6lQb32C4it0Fgma9JkNiitTMYlyqe6TwMUUpnB8LM6sj6i3PE8oVzsFxb2_qQCY="
+    },
+    {
+     "title": "vivarium.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8RXqFJbWRvge_-F16jlX3BIm29g0NMu60c8MDq5-noRNkKXK56ih_Gi2kR06oHQxTVsGEMRG1cFrS8pA9YcqoWDuJNPzjkM0y4zzW5s3VuB488dOwPF_Qy4-u4RRjyw-HMw=="
+    }
+   ]
+  },
+  {
+   "claim": "Most small models use the same decoder-only transformer design as larger ones, featuring fewer layers and narrower hidden dimensions.",
+   "signal": "CONFIRMED",
+   "fact": "Most small language models use the same decoder-only transformer design as larger counterparts, scaled down primarily by utilizing fewer layers and narrower hidden dimensions.",
+   "sources": [
+    {
+     "title": "bytebytego.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQq-nHVzZb1l1LugGZgHx8FfgJy0efHzkxFzQ8uXQvPrMI0tXyQkEs_ZA2fwQJDhz18dxmXd7oAdwJFwFHe3qX6uFyguTJelNelEDjQkn1duIoshRTtn8YmePjXg6mEhD_HfQAmNBG7mhrUp84zwKqR7BL-J2fsMKKzg=="
+    },
+    {
+     "title": "emergentmind.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOSG5VlPqpXWYOrW96pQPiaFBBFPIoTe4IQYQMdBJxzuU30u4aSTn2ZuuU7TnGc1oLYMTCqbpGwTNrHkIL26fWLgdrGZLthKz-ITefT2byJwyhWs1OmWXe0c2aSYyr1FgjEvFJhrkYdSfBSj3RT87A"
+    }
+   ]
+  },
+  {
+   "claim": "A model with 1 to 4 billion parameters quantized to 4 bits occupies roughly 1 to 3 gigabytes of memory.",
+   "signal": "CONFIRMED",
+   "fact": "Quantized at 4 bits (using roughly 0.5 to 0.6 bytes per parameter), small language models ranging from 1 to 4 billion parameters occupy approximately 0.7 to 2.5 gigabytes of memory for their weights alone.",
+   "sources": [
+    {
+     "title": "llm-academy.dev",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwG7kg5dfiQ70KN2vXLiMy78enJVClOEens4Uz2yF274dMmtyhq9q61mIna8Xid0ZP9miegeXsLREiyNNlS25wFSp_sxtvRsQ2fXEL4xXzK7a9jgYP15LLRAEh3yikPB9Wixlg-h4="
+    },
+    {
+     "title": "gigagpu.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1ARZceR-f7AGdozS5qVUT-RiblFdNCL3DNeQpRIDB5ktWIuE1RwuTY6DVNnX83P9z3mBpyy9epCwascjuARr6Iev-VW3fWQK28T3-XjsPb6NtgirWE7-N30rNG462FpOwI-Zn"
+    }
+   ]
+  },
+  {
+   "claim": "Low-rank adaptation (LoRA) is a parameter-efficient fine-tuning method that allows a small base model to be specialized cheaply for a narrow task.",
+   "signal": "PARTLY",
+   "fact": "Introduced in a 2021 paper by Hu et al., Low-Rank Adaptation (LoRA) is a parameter-efficient fine-tuning method that freezes pre-trained model weights and injects trainable rank decomposition matrices to cheaply specialize models (most commonly large language models rather than specifically small base models) for downstream tasks.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG3m3BZdp58z7WFT0iQXwH7Y-rnqLipU4Cgc1JlNW_AWKLARnuACSNV7pKt7O8K8qSJ96Q7PtPBOs-tQj9Iw7_hnaUxW46tpMvSmAIUQjlTN_7Jc21oQ=="
+    },
+    {
+     "title": "emergentmind.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmanTajvKoxNE5tlxp89DBpopBGbCpH9cCQi3cLK6XmDB7z9T-c1Umevvyz8huyvBJBsuch5DldZPCHJOkeQQGrsYUt073qsa-DxOl1Vu3gRZkm98DVGA5HogDKtWyhdCC3RvNhUusagtq_Drh"
+    }
+   ]
+  },
+  {
+   "claim": "Runtimes such as llama.cpp, ONNX Runtime, and mobile frameworks enable local inference on CPUs and neural processing units.",
+   "signal": "CONFIRMED",
+   "fact": "Runtimes like llama.cpp and ONNX Runtime facilitate local model execution across varied hardware, leveraging execution paths for CPUs and neural processing units (NPUs).",
+   "sources": [
+    {
+     "title": "reddit.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnsxkYr5PjOXvEarVs6ryGjiAWFL6KPxAID2znwQfd_jBGGgfADUUKISgLakl4rScFh0F3qVdycCAxsc4sxizCitxz27sNQzbtLSbxxh-dLdAaBhcSXcWmq6UqW6WIJJnSe7i7_obIx9XbDr3zgCBzcMFzXw3IyCJWcQ-feoy4j0EiaxzGNLRXCEaDzZh0jIkjs_5QXkg_6tpF"
+    },
+    {
+     "title": "cascadia.to",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXjLi_l6z1_tVSjpJfIY40oKng_YCVPOJqvjoOJvcSesssC36Nb8OjKFeOdLVPcl1HkVyk5Yqn-uMIppclcm4Do_aJ7JxBKcG8d13k7cxl8klIVbHbZm-QvPxI4i3Wf4Prb7zOIS0AV-OoVSD9Ohlu"
+    }
+   ]
+  },
+  {
+   "claim": "Small language models are typically defined as having from tens of millions to a few billion parameters.",
+   "signal": "CONFIRMED",
+   "fact": "Small language models are typically defined as having sizes ranging from tens of millions up to a few billion parameters (or generally under 10 billion parameters).",
+   "sources": [
+    {
+     "title": "anaconda.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQED2hN_KjsZZK3v3H5Cioe_vN8yce-cXz8qvoX0a6x03IfLoyPN5wh8uZAu9_xF8K7xWsdz34CLMvv5b7eG1iTxveHf_QM6XX4jyRkEy1UKfGnQt7d8M_Z4Qzt6nUb59b9-kG1rDeVm97Sp2hh_ci3zYu4DyIdc-3s7WNZaJg=="
+    }
+   ]
+  }
+ ]
+}

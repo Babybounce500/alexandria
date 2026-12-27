@@ -1,0 +1,35 @@
+{
+  "id": "catholicism-catholic-sacraments",
+  "title": "Catholic Sacraments",
+  "path": [
+    "Catholicism",
+    "Catholic Sacraments"
+  ],
+  "tier": "sensitive",
+  "markdown": "Catholic sacraments are rites recognized by the Catholic Church as outward signs instituted by Christ to give grace. Catholic theology holds that there are seven sacraments, which are divided into three groups: sacraments of Christian initiation, sacraments of healing, and sacraments at the service of communion and the mission of the faithful. The Church teaches that sacraments are efficacious signs of grace, instituted by Christ and entrusted to the Church, by which divine life is dispensed to the faithful.\n\n## Sacraments of Christian Initiation\n\nThe sacraments of Christian initiation are Baptism, Confirmation, and the Eucharist. These sacraments lay the foundations of every Christian life.\n\nBaptism is the first sacrament of initiation and is understood as the gateway to life in the Spirit and the door which gives access to the other sacraments. It is ordinarily administered by pouring water over the head of the candidate or by immersion, accompanied by the Trinitarian formula. The Church teaches that Baptism removes original sin and all personal sins, incorporates the person into the Church, and confers an indelible spiritual mark.\n\nConfirmation is the sacrament by which the baptized person is more perfectly bound to the Church and is enriched with a special strength of the Holy Spirit. In the Latin Church, it is ordinarily administered by a bishop through the laying on of hands and anointing with chrism on the forehead. In the Eastern Catholic Churches, Confirmation is typically administered immediately after Baptism by a priest.\n\nThe Eucharist is the sacrament in which bread and wine are consecrated during the Mass and become, according to Catholic doctrine, the body and blood of Christ through transubstantiation. The Church teaches that the whole Christ is truly, really, and substantially present in the consecrated species. The Eucharist is described as the source and summit of the Christian life.\n\n## Sacraments of Healing\n\nThe sacraments of healing are Penance and the Anointing of the Sick.\n\nPenance, also called Reconciliation or Confession, is the sacrament by which the faithful obtain pardon from God's mercy for sins committed after Baptism and are reconciled with the Church. The penitent confesses sins to a priest, who, acting in the person of Christ, grants absolution. The sacrament requires contrition, confession of sins, and satisfaction or penance.\n\nThe Anointing of the Sick is administered to the faithful who are in danger of death from sickness or old age. A priest anoints the sick person with blessed oil, usually oil of the sick, and prays over them. The sacrament is intended to give strength, peace, and courage to endure the difficulties of serious illness or the frailty of old age, and may include the forgiveness of sins if the person is unable to make a confession.\n\n## Sacraments at the Service of Communion\n\nThe sacraments at the service of communion and the mission of the faithful are Holy Orders and Matrimony. These sacraments are directed toward the salvation of others and contribute to the ecclesial unity and the People of God.\n\nHoly Orders is the sacrament through which the mission entrusted by Christ to his apostles continues to be exercised in the Church until the end of time. It includes three degrees: episcopate, presbyterate, and diaconate. Bishops receive the fullness of the sacrament and are successors of the apostles. Priests are co-workers of the bishops and are configured to Christ the head. Deacons are ordained for service and may assist at liturgies, preach, and administer Baptism.\n\nMatrimony is the sacrament by which a man and a woman establish between themselves a partnership of the whole of life, ordered toward the good of the spouses and the procreation and education of offspring. In Catholic teaching, a valid marriage between two baptized persons is a sacrament. The spouses themselves are the ministers of the sacrament, expressing their consent before the Church, ordinarily in the presence of a priest or deacon and witnesses.\n\n## Celebration and Validity\n\nThe Catholic Church teaches that sacraments require valid matter, form, and intention to be celebrated validly. Matter refers to the physical element used, such as water in Baptism or bread and wine in the Eucharist. Form refers to the words spoken, such as the Trinitarian formula or the words of consecration. Intention refers to the minister's intention to do what the Church does.\n\nOrdinary ministers of the sacraments are bishops, priests, and deacons, though Baptism may be administered by anyone in case of necessity. The Church distinguishes between validity, which concerns whether a sacrament was truly celebrated, and liceity, which concerns whether it was celebrated according to Church law.\n\nSacramental records are maintained by parishes, including registers of Baptism, Confirmation, Marriage, and Holy Orders. These records document the reception of sacraments and are used to establish canonical status, such as freedom to marry or eligibility for ordination.\n\n## Historical Development\n\nThe number and nature of the sacraments were defined by the Church over centuries. The Council of Florence in the fifteenth century affirmed the seven sacraments, and the Council of Trent in the sixteenth century issued dogmatic decrees on Baptism, Confirmation, the Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony, responding to questions raised during the Protestant Reformation.\n\nThe Second Vatican Council in the twentieth century promoted liturgical reform, including the revision of the rites for the sacraments. The Rite of Christian Initiation of Adults was restored as the normative process for initiation into the Church, and the rites for Penance, Anointing of the Sick, and Matrimony were revised to emphasize their communal and pastoral dimensions.",
+  "related": [
+    "Baptism",
+    "Eucharist",
+    "Confirmation",
+    "Penance",
+    "Anointing of the Sick",
+    "Holy Orders",
+    "Matrimony"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 03:33:38",
+  "gate_problems": [],
+  "fix_notes": [
+    "quellen: keine URL und keine [1]-Zitate (Quellen fehlen)",
+    "sensibel: volle Prüfung nötig"
+  ],
+  "mech_gate": {
+    "words": 918,
+    "h2_sections": 5,
+    "has_url": false,
+    "has_citation_1": false,
+    "verify_count": 0
+  }
+}

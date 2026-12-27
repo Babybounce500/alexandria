@@ -1,0 +1,33 @@
+{
+  "id": "mathematics-number-theory",
+  "title": "Number Theory",
+  "path": [
+    "Mathematics",
+    "Number Theory"
+  ],
+  "tier": "normal",
+  "markdown": "Number theory is a branch of pure mathematics devoted primarily to the study of the integers and integer-valued functions. It examines properties of whole numbers, including divisibility, prime numbers, congruences, and the solutions of equations in integers. Although many of its problems are simple to state, they often require sophisticated methods drawn from algebra, analysis, and geometry. Number theory has both ancient roots and active modern research, with applications in cryptography, coding theory, and computer science.\n\n## Elementary number theory\n\nElementary number theory concerns properties of integers that can be studied without advanced analytical tools. Central topics include divisibility, greatest common divisors, the Euclidean algorithm, and the fundamental theorem of arithmetic, which states that every integer greater than one factors uniquely into prime numbers. Congruences, introduced by Carl Friedrich Gauss, provide a framework for working with remainders and modular arithmetic. Classical results include Fermat's little theorem, Euler's theorem, and the Chinese remainder theorem. Diophantine equations, named after Diophantus of Alexandria, are polynomial equations for which integer or rational solutions are sought; linear Diophantine equations are solvable by elementary methods, while general cases can be extremely difficult.\n\n## Analytic number theory\n\nAnalytic number theory uses methods from mathematical analysis to investigate the distribution of prime numbers and related arithmetic functions. The prime number theorem, proved independently by Jacques Hadamard and Charles Jean de la Vallée Poussin in 1896, describes the asymptotic density of primes among the integers. The Riemann zeta function, introduced by Leonhard Euler and later studied by Bernhard Riemann, encodes information about primes through its zeros; the Riemann hypothesis, concerning the location of these zeros, remains one of the most important unsolved problems in mathematics. Other topics include Dirichlet's theorem on arithmetic progressions, sieve methods, and the circle method developed by Hardy and Littlewood.\n\n## Algebraic number theory\n\nAlgebraic number theory extends the study of integers to algebraic number fields, which are finite extensions of the rational numbers. In these fields, the ring of integers generalizes the ordinary integers, but unique factorization into prime elements may fail. This led to the development of ideal theory by Richard Dedekind and the introduction of class groups to measure the failure of unique factorization. Galois theory, class field theory, and L-functions are central tools. The theory has deep connections with algebraic geometry and representation theory, and it played a crucial role in the proof of Fermat's Last Theorem by Andrew Wiles.\n\n## Geometry of numbers\n\nThe geometry of numbers, founded by Hermann Minkowski, studies lattice points in convex bodies and applies geometric methods to number-theoretic problems. Minkowski's theorem gives conditions under which a centrally symmetric convex body contains a nonzero lattice point, with applications to Diophantine approximation and the theory of quadratic forms. The geometry of numbers connects number theory with the geometry of lattices and has influenced the study of sphere packings and coding theory.\n\n## Computational number theory\n\nComputational number theory concerns algorithms for performing number-theoretic calculations and the complexity of such problems. It includes primality testing, integer factorization, discrete logarithms, and modular exponentiation. The difficulty of factoring large integers and computing discrete logarithms underlies public-key cryptosystems such as RSA and Diffie-Hellman key exchange. Modern computational number theory also involves elliptic curve methods, the number field sieve, and the verification of large prime numbers.\n\n## Diophantine geometry\n\nDiophantine geometry combines techniques from algebraic geometry and number theory to study rational and integral solutions to polynomial equations. It interprets Diophantine equations as geometric objects, such as curves and higher-dimensional varieties, and asks whether they have rational points and how those points are distributed. Major results include Faltings' theorem on the finiteness of rational points on curves of genus greater than one, and the modularity theorem relating elliptic curves to modular forms. The Birch and Swinnerton-Dyer conjecture, concerning the rank of elliptic curves, remains a central open problem.",
+  "related": [
+    "Prime number",
+    "Diophantine equation",
+    "Riemann hypothesis",
+    "Modular form",
+    "Cryptography",
+    "Algebraic geometry"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 03:39:08",
+  "gate_problems": [],
+  "fix_notes": [
+    "quellen: keine URL und keine [1]-Zitate (Quellen fehlen)"
+  ],
+  "mech_gate": {
+    "words": 636,
+    "h2_sections": 6,
+    "has_url": false,
+    "has_citation_1": false,
+    "verify_count": 0
+  }
+}

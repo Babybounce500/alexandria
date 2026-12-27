@@ -1,0 +1,24 @@
+{
+ "id": "artificial-intelligence-people-and-milestones-ilya-sutskever",
+ "title": "Ilya Sutskever",
+ "path": [
+  "Artificial Intelligence",
+  "People and Milestones",
+  "Ilya Sutskever"
+ ],
+ "tier": "normal",
+ "markdown": "Ilya Sutskever is a computer scientist known for his contributions to deep learning and artificial intelligence. He co-founded OpenAI and served as its chief scientist, where he helped shape research directions in large-scale neural networks. His work spans foundational advances in sequence modeling, optimization, and the development of generative models that influenced the modern AI field.\n\n## Early life and education\n\nIlya Sutskever was born in the Soviet Union and later moved to Israel before settling in Canada. He studied at the University of Toronto, where he completed graduate work under Geoffrey Hinton. His doctoral research focused on neural networks and machine learning, placing him within the Toronto group that helped revive interest in deep learning during the 2000s and early 2010s.\n\n## Research at Google and DNNResearch\n\nBefore co-founding OpenAI, Sutskever worked at Google, where he was part of the Google Brain team. He contributed to research on sequence-to-sequence learning, a method that allows neural networks to map input sequences to output sequences, which became foundational for machine translation and related tasks. He was also involved with DNNResearch, a company founded by Hinton and his students that was acquired by Google, further advancing the application of deep neural networks to computer vision and speech recognition.\n\n## OpenAI and generative models\n\nSutskever co-founded OpenAI in 2015 and served as its chief scientist. Under his involvement, the organization pursued research on generative pre-trained transformers, reinforcement learning, and large language models. He contributed to early work on generative models and helped establish technical priorities around scaling neural networks. His role included guiding research teams and shaping OpenAI’s approach to developing increasingly capable AI systems.\n\n## Technical contributions\n\nSutskever’s research has addressed optimization methods for training deep neural networks, sequence modeling, and the scaling behavior of large models. He co-authored influential papers on sequence-to-sequence learning with neural networks and on the training of deep convolutional networks. His work has been cited widely in machine learning literature and has informed the architecture and training procedures used in modern generative AI systems.\n\n## Later work and Safe Superintelligence\n\nIn 2024, Sutskever announced the founding of Safe Superintelligence Inc., a company focused on developing artificial superintelligence with an emphasis on safety. The venture represents a shift toward long-term AI alignment research, distinct from the broader generative AI products developed at OpenAI. Details about the company’s technical approach and timeline remain limited.\n\n## Recognition\n\nSutskever has been recognized within the machine learning community for his research contributions and leadership in AI development. He has been named among influential figures in artificial intelligence by various industry publications, though specific awards and honors vary by source.",
+ "related": [
+  "Geoffrey Hinton",
+  "OpenAI",
+  "Deep learning",
+  "Sequence-to-sequence model",
+  "Artificial general intelligence",
+  "Google Brain"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 03:15:58",
+ "gate_problems": []
+}

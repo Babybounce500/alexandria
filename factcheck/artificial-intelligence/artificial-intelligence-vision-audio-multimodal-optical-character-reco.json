@@ -1,0 +1,135 @@
+{
+ "id": "artificial-intelligence-vision-audio-multimodal-optical-character-reco",
+ "title": "Optical Character Recognition",
+ "checked": "2026-12-27 03:40:12",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Edmund Fournier d'Albe invented the optophone in 1913.",
+   "signal": "CONFIRMED",
+   "fact": "British physicist Dr. Edmund Edward Fournier d'Albe invented the optophone in 1913 (with its type-reading version announced in 1913 and published in 1914) to convert printed text into audible tones for blind individuals.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVw-v2c8_KOUdrd3gg0eR_uI3UIaVTJv4mJPc1E9O0SsxK3DX0PMeN6i8dreWzsqBFeUQts8fx-neWINpUBceZiSRa1Td3W37uA4rP8-WIEvgGBMCUuajL5i23JpI="
+    },
+    {
+     "title": "antikeychop.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6k457Y80iTEr47CEu8BTmEqCgiLa1v6d_89FpyKtVJGAkRjWkN4XaqOiuxH4gYWU_xxTBpPcs663wOLAhlYlAeWgbMtXFYb64pvj8bZENDkdfv58UYNV9mwN74r4O-XlM"
+    },
+    {
+     "title": "amodern.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQER8IHjlVSAfvn3rWEuocdava36QaqNL5q-TeEgFp5UF8NX_cfYx5_wETufj4Rz2_JmkjYtdjuetHoj-PcMMZ4r3byMY2x9zOlLW2toGXwOoMTQ_V-DDzkKhx4sfqTYSavDvW7ykA=="
+    }
+   ]
+  },
+  {
+   "claim": "Emanuel Goldberg built a machine around 1914 that read characters and converted them into telegraph code.",
+   "signal": "CONFIRMED",
+   "fact": "Around 1914, physicist and inventor Emanuel Goldberg developed an early reading machine that could scan characters and convert them into standard telegraph code.",
+   "sources": [
+    {
+     "title": "pitneybowes.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhF5Kj-p0MzZZ1ONJlRHZptcqUfovh02BIn6Mp3vBStc3-X_AQ8qrc3Lh72yklHtCBpeRmbBQBrVYY8QJQmzI7L1sqegVM8xyiLBpX3oJLWwMuSUpiIEcOdqeY8J3vFduagEbM62aEY60PiUWv2Ne10nfs"
+    },
+    {
+     "title": "computer-timeline.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeJQGznTcpAS5lzVcnaTxZOIbXQMDA0OfdYVq98U9Kws_FSDSV3KkcHbhWc-i0z0JpztTPx_jpGd3-id9wLp_SKvuNh4EvbwIPaLlR9ggwAVOT3_Y8udRc47833N8k8372PTT95ksz4VB_JwjBnoN-vw=="
+    }
+   ]
+  },
+  {
+   "claim": "Ray Kurzweil's reading machine was developed in the mid-1970s as an early commercial system able to read multiple fonts.",
+   "signal": "CONFIRMED",
+   "fact": "Developed in 1974–1975 and officially unveiled on January 13, 1976, the Kurzweil Reading Machine was the first commercial system to utilize omni-font optical character recognition (OCR) capable of reading normal text across multiple fonts.",
+   "sources": [
+    {
+     "title": "kurzweiltech.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9GoKnXwkI9bhLVJgQNVFkrR2LQloLc62XzO0AF62baeAoxqk61MDBroHWpiD2Qix5PwO3DpOBXRCXzrDBgIshv5SnyA3OrGCdpL753Vpgtkg4nbxmU45A-ZNY"
+    },
+    {
+     "title": "interfacemuseum.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTWFzNpM3eZURgxPF7DvWgp3xkXXWg9cXFMmYeBFnsKNfygs0vbQB5Kvb8qLx7dZF69iSvFCqMN_sY7r5HVtiZ_Fpl342sjtBylbIS3m1Ni4MChkr-enicn9WGArKgd-3_JZPnIfH74_7ckUrQhI3Z839hqQ=="
+    }
+   ]
+  },
+  {
+   "claim": "The open-source engine Tesseract was originally developed at Hewlett-Packard and released in 2005.",
+   "signal": "CONFIRMED",
+   "fact": "Tesseract was originally developed as a proprietary OCR engine at Hewlett-Packard between 1984 and 1994, and was subsequently released as open source by HP in 2005.",
+   "sources": [
+    {
+     "title": "github.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEclI-GzfFpGnTM2gA2mPXBZ8JaXCJfOSl9wBBz3oUDcI6WpK76GfX_BXpSkeSPmsLyFrs4FJUXQ2wPqm3fhA0Ik5G7cYcQC5ns8dBDctVzJsbAzZySLYcMGt2CGcPk6GY="
+    },
+    {
+     "title": "tesseractocr.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgB3Kr1-PU1n2zmSqfsKLMntiSP-Cu3GvdZOCNxRIRCArKH9_lFAgQiZTEFEXNDwU62bw0O9QVjfsdQYrgqCcnKwYP-j_3uyMbDTkaaoUcFgLYzJGE"
+    }
+   ]
+  },
+  {
+   "claim": "Optical character recognition is the electronic conversion of images of typed, handwritten, or printed text into machine-encoded text.",
+   "signal": "CONFIRMED",
+   "fact": "Optical character recognition (OCR) is the electronic conversion of images of printed or handwritten text into machine-readable or machine-encoded text.",
+   "sources": [
+    {
+     "title": "zebra.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxE6crJD1V5ldFDQrBx2GUzP5QJrjIMfYA5jJuVo4yD5nmcNpkLDax8ke2rAAi0UUXeXiSI9dYvJOvpjOOCMsBhTZd-F880slnVErD3kmj_MZKrG7OH1o2pz3vNq426TNgW5qXIUGRAfkFqOlCVyLKARzsu4CG"
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcJ4EBX9L1O6w9gWbuxqDiVqfQBcosT-J1WK1RkmNgJT_8X_hQ_aoVv23ASNEj3JqanSHMd_E3KaGS-FY0kqkPTkH26DBiNYtXxLWGcCTVisAl7vpYSMerlNDl098A2sbmy2otB_WjJ9_GHffKO6A7B4mnrNwS_FOCGXXar-gutnwG8N7V7udCBWrVhUSOJCcOv9KALrv9LXFM2b2KX-6pqumPteNwNSIft0b7I3v0"
+    }
+   ]
+  },
+  {
+   "claim": "Image preprocessing in optical character recognition improves the quality of the input by correcting skew, removing noise, and converting images into binary black-and-white representations.",
+   "signal": "CONFIRMED",
+   "fact": "In optical character recognition (OCR) systems, the preprocessing stage standardly incorporates binarization to convert images into black-and-white representations, alongside skew correction and noise removal to enhance input quality.",
+   "sources": [
+    {
+     "title": "pressbooks.pub",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE--5t10iGK1EUAmls7C0HRXPZ3bIU7b3rXd4ZzrHHlpH4KVJV4wUUx8gemnBjmUUDNyRmmuCvqBIdFtJpEtylmS4xUOMksFtst5oZzkFuoACBekncLmU5QfS_TrYs4EiBpe0dHTFgJ_rDC9vpfe2Fazqw0hH9YFQUt1bI_mCYHSrUBFOfWClg-bxdVrVtaGM4BjnaUU33m54YpAwAt5TTsaKiX7Xk="
+    },
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuS4tsml4qiJ8gUQlSXVhGOvSVSxhsVV_VUFr_0SppV3CjNhi0rWIEyFk-c_dMg8Pk4owg1MFCrkEMJZ-oaQLYmE5a5-HBKD-OJGgbQlycEDDM1knpvM0I3sSFJeXTgWi8hcradL1FPfwRbHZk9f_fjZGW0UPGpUHBotKXwBFt7Ia_YpeuZlzZTAPO0TLimbWl9yV3kYjCbSu-T5kmGAflMrIS7qbRsgOZIPfVmg=="
+    }
+   ]
+  },
+  {
+   "claim": "Character segmentation divides lines into glyphs during the optical character recognition process.",
+   "signal": "CONFIRMED",
+   "fact": "In optical character recognition (OCR), character segmentation (or character-level segmentation) is the process that decomposes text lines or words into individual subimages or glyphs representing separate characters.",
+   "sources": [
+    {
+     "title": "adaptive-vision.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECDqbZ4LUbCkr8oHauxw1NEN3Rrz8le0_dlc4OZGWUrLRTNppNUkCYO00zXuhBCTxO8cfOVaUNnXUURnyMvuNkhEgdD4b2HafjtyjO4C6djkxWVDoxY5bvafm0UuZofrzhgOxwm2q-2xdXUlOxLg9tnzL2Eq2XUvCZbb-oKOF1ONyuStnSHhOjxst8CghK_XL0sQ1Z"
+    },
+    {
+     "title": "scispace.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6vgEIAlKLquqXt94uyZv_vxqEsD74VdSoMq7Eq22qzTgxj98z5c1XFJ7DrdGb5ZbTw9NKUkbuFuR2tS0vqLefXs5NLKWKII1KqjubzyUI9SAx5H9hjNqNYR7CT_u3ynnZIugEwz2GDTGqGsnphZ7R3dsCDnrOy_3Tuq2lr9QRZN1NFYaMGvYHQONinSRb3m2TeOwWCkyQupvD"
+    }
+   ]
+  },
+  {
+   "claim": "Modern recognition approaches use convolutional neural networks and recurrent architectures combined with connectionist temporal classification.",
+   "signal": "CONFIRMED",
+   "fact": "Modern optical character recognition (OCR) architectures frequently integrate convolutional neural networks (CNNs) for visual feature extraction with recurrent neural networks (RNNs) and connectionist temporal classification (CTC) to decode unsegmented text sequences end-to-end.",
+   "sources": [
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdvMYRF21Tg3TUrJyuHKeRqwcW1AJyK-3Iez1yBtG_SHp7Re0lrpfcgTkow5IyOzWLWP6lN84DZBBvlE7zSTPxeql13Z0hpsHaWkh1U-m9qiwossFOiZ4VUMBwWR5WnhX-S7hmOlmHOYwdCr6Xqd3x0K0bpbKz724ajkg4gKrtgXpSnwlY19alYwEyOxReO4Z6E0Qelf4kXmGE9wa9V14o43gTwao5X1CY2IDHBIfKo-F-uIli2Mi9C_TTMH4="
+    },
+    {
+     "title": "ijrpr.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1k4csXvkc3f_RgJ-e1uy8kwoloHCTDIBg2rvw5Aw5CNSu3yhzKpUJV9zZtre2seFW405_FU4N5V-K54enpktkBqrCOYtJ4wtfijH17mypNMO9RUhNzTGKmrS8BL46Lvc6VkkuFgY="
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "artificial-intelligence-deep-learning-mixture-of-experts",
+  "title": "Mixture of Experts",
+  "path": [
+    "Artificial Intelligence",
+    "Deep Learning",
+    "Mixture of Experts"
+  ],
+  "tier": "normal",
+  "markdown": "Mixture of Experts is a machine learning architecture in which a model is divided into multiple expert subnetworks, and a gating network selects which experts process each input. Rather than activating all parameters for every example, only a subset of experts is engaged, allowing the total parameter count to grow while keeping computational cost per inference or training step relatively constant. The approach originated in the early 1990s as a method for combining specialized predictors and was later adapted to large-scale deep learning, particularly in natural language processing.\n\n## Origins and early formulation\n\nThe Mixture of Experts framework was introduced in 1991 by Robert Jacobs, Michael Jordan, Steven Nowlan and Geoffrey Hinton (\"Adaptive mixtures of local experts\") as a divide-and-conquer strategy for supervised learning. In the original formulation, several expert networks each modeled a different region of the input space, while a gating network learned to weight their outputs based on the input. Training used a probabilistic objective in which both experts and the gating function were optimized jointly, often through an expectation-maximization-style procedure. This early work established the core idea that different parts of a model could specialize in different types of data rather than every component learning the entire task.\n\n## Architecture and routing\n\nA modern Mixture of Experts layer consists of a set of feed-forward expert networks and a router, also called a gating network. For each input token or example, the router computes a score for each expert and selects the top-k experts, commonly k equals one or two. The selected experts process the input in parallel, and their outputs are combined using the router weights, typically through a weighted sum. Experts are usually implemented as dense layers within a transformer block, replacing or augmenting the standard feed-forward sublayer. Because only a small fraction of experts is active for any given input, the model can contain billions or trillions of parameters while the active parameter count per token remains manageable.\n\n## Training and load balancing\n\nTraining a Mixture of Experts model introduces challenges not present in dense networks. If the router consistently sends most inputs to the same few experts, those experts become overloaded while others remain undertrained, a problem known as load imbalance. To address this, auxiliary loss terms are added to encourage the router to distribute tokens evenly across experts. Another issue is expert capacity, which limits how many tokens each expert can process per batch; tokens exceeding capacity may be dropped or routed to a fallback expert. Optimization typically proceeds with stochastic gradient descent or Adam variants, with the router and expert parameters updated jointly. In large-scale distributed training, experts are often placed on separate devices, requiring all-to-all communication to move tokens to their assigned experts.\n\n## Notable models and applications\n\nNoam Shazeer and colleagues showed in 2017 that sparsely gated expert layers inserted between LSTM layers could greatly increase capacity for translation and language modelling at modest extra compute. Google's GShard (2020) and Switch Transformer (2021) applied the idea to transformers, the latter routing each token to a single expert. Mistral AI released Mixtral 8x7B in 2023, an open-weight model with eight experts per layer in which two are chosen per token, and DeepSeek's models use many fine-grained experts together with shared experts. The approach is valued where inference cost matters, because the computation per token does not grow in proportion to total parameter count.\n\n## Comparison with dense models\n\nCompared with a dense model of similar total size, a Mixture of Experts model reduces the number of floating-point operations per input by activating only a subset of parameters. This can improve throughput and lower latency at inference time, though it often increases memory requirements because all expert weights must typically be loaded even if only some are used. Training stability can be more difficult due to routing dynamics and load-balancing losses, and the communication overhead in distributed settings can offset some computational savings. Dense models remain simpler to implement and optimize, while Mixture of Experts offers a path to greater capacity under fixed compute budgets.\n\n## Variants and extensions\n\nSeveral variants have been developed to address limitations of the basic design. Hierarchical Mixture of Experts (Michael Jordan and Robert Jacobs, 1994) uses multiple layers of gating to route inputs through a tree of experts. Dense activation variants route every token to all experts but weight their contributions, blurring the line with standard mixture models. Some approaches replace the learned router with fixed or clustering-based assignment, while others introduce shared experts that always run alongside routed specialists. Recent research has also explored expert specialization, where different experts learn distinct linguistic or factual patterns, and fine-tuning methods that adapt only the router or selected experts for downstream tasks.\n\n## See also\n\n- Large Language Model\n- Transformer (deep learning)\n- Distributed Training\n- Inference Optimization\n- Artificial Neural Network\n- Quantization of Models\n",
+  "related": [
+    "Large Language Model",
+    "Transformer (deep learning)",
+    "Distributed Training",
+    "Inference Optimization",
+    "Artificial Neural Network",
+    "Quantization of Models"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 02:52:51",
+  "gate_problems": [
+    "KI-Selbstbezug"
+  ],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Fachlich im Kern korrekt. Autoren der Originalarbeit ergaenzt (Jacobs, Jordan, Nowlan, Hinton 1991) (Fachwissen, ohne Quelle).",
+    "Abschnitt \"Notable models\" war vage (kein einziges Modell genannt); ersetzt durch GShard, Switch Transformer, Mixtral, DeepSeek (Fachwissen, ohne Quelle; Detailzahlen bewusst weggelassen).",
+    "Gate-Treffer Fehlalarm."
+  ],
+  "quality": "freigabefaehig",
+  "review_words": {
+    "before": 773,
+    "after": 810
+  }
+}

@@ -1,0 +1,118 @@
+{
+ "id": "artificial-intelligence-ethics-safety-law-explainable-ai",
+ "title": "Explainable AI",
+ "checked": "2026-12-27 03:24:24",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Explainable AI is commonly abbreviated as XAI.",
+   "signal": "CONFIRMED",
+   "fact": "Explainable Artificial Intelligence is widely referred to by the standard abbreviation XAI, representing a set of processes and methods that allow human users to comprehend and trust the outputs of machine learning algorithms.",
+   "sources": [
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2_SOxK8r79xUnVymzZrFH212QPBfbNXK3xO72FBoMgCr3kYHsCT3s7vGWz8zj6iOWJjTYMIMlufdurovhxorzx8eUfGhjOZPkdf7L8Vw89cA3llUzAhKX-09L_gNOQpKboJD_SQ=="
+    },
+    {
+     "title": "nvidia.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeeaSUFuOkgIvspHvnr9x0QodDeCSaTIbf86HjK_cWI2z6F13KTVs6t1OEuENUWIpT6pxIau8PCiY2uBIgIGVGc215IYzvFzOgILRP0zsKC4FnqFqJHH9-fGEvYlmSHNJsw8E2FCihzt3dXA=="
+    }
+   ]
+  },
+  {
+   "claim": "Linear regression, decision trees, and rule-based systems are considered inherently interpretable models.",
+   "signal": "CONFIRMED",
+   "fact": "Linear regression, decision trees, and rule-based systems are widely recognized in Explainable AI literature (such as Christoph Molnar's foundational 2019 book *Interpretable Machine Learning*) as white-box or inherently interpretable models because their internal structures and decisions can be easily inspected and understood by humans.",
+   "sources": []
+  },
+  {
+   "claim": "LIME was introduced in 2016 to fit a local surrogate model around one prediction.",
+   "signal": "CONFIRMED",
+   "fact": "Introduced in 2016 by Marco Tulio Ribeiro, Sameer Singh, and Carlos Guestrin, LIME (Local Interpretable Model-agnostic Explanations) is an explanation technique designed to explain individual machine learning predictions by fitting a local surrogate model around a specific instance.",
+   "sources": [
+    {
+     "title": "github.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0T-pSH9BaKyrH4Ka3YnAG9DzRlJQ_UrUVWQDHJAI4QAAg2PEKmkwSEmYrWafz7Dt6AvaUbMIbBlhgdaPut0tVpwrCxFeh8PFaIboqd7Odfps96Wevt-d9WUUy8Afr1H1jAed4IRrUX1LMbapy70c1iic="
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwm-ucIsARoBj9PTnhjRwVWNkO6HHSUFyMxwJpNQ98utN0eUqi_uUXwaZlHWZY6hHX7wUcc-QAM85t3nStKf_nIdjsv4Xe-Jp5DGB5GGQpU9Fd0kxKiQ=="
+    }
+   ]
+  },
+  {
+   "claim": "SHAP was introduced in 2017 to derive attributions from Shapley values in cooperative game theory.",
+   "signal": "CONFIRMED",
+   "fact": "Introduced by Scott Lundberg and Su-In Lee in 2017, SHAP (SHapley Additive exPlanations) is a framework that derives feature attributions for machine learning models using Shapley values from cooperative game theory.",
+   "sources": [
+    {
+     "title": "deepchecks.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXaQabnyuPEXgpoqclshPBysbfO8EtL1n-RXnyaR_V_p9HwNXSgmwnfvwHCHdJ_x-ixA3E5BQb_WvSuR0ny2cNERxNmeWGUCP2vQ55M_eV4ccglJdqyNqWBkZ1JYdvFdxKH7lSYvJg5QjcGETzM8u4vU7uqmIzcvTdGi8LnsyF6eS4i3giBgDmuz1IOmD8hgFj"
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFO3lm33mF1LXQAfaYwOoH45asNGcCj9J_VTVipf2ajQgHTeKcMYPzz6vIAPe9-sUIPOFwWKZzGg-3Oyrr18FijoDsTFPkPT5K1H83GJFD20M6b1vxG"
+    }
+   ]
+  },
+  {
+   "claim": "Grad-CAM was introduced in 2017 to produce heatmaps for convolutional networks.",
+   "signal": "CONFIRMED",
+   "fact": "Gradient-weighted Class Activation Mapping (Grad-CAM) was introduced at ICCV in 2017 to generate visual explanation heatmaps for convolutional neural networks.",
+   "sources": [
+    {
+     "title": "thecvf.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdlpUvBtZFUbX_aNUYanPcgF8OEzxEi16aVpLOqLHYTqwrgTbQreoOonekOt1_V-OJaxb6jqkCFm8rIVx4ongoyMa5Mra3Wd6nY9KG3XBz3WFntnBopzfBTI4J7RHIRWOqT0xneKZIrhTsK_vh0VF5dQThjtOB4vQ0DLd7sZCShZq2uqCmGKjcKOYoNoqEdcDyyauHBHGPkCSORjgFUwPZyWZM2Exn"
+    }
+   ]
+  },
+  {
+   "claim": "Counterfactual explanations describe the smallest change to an input that would alter the model’s output.",
+   "signal": "CONFIRMED",
+   "fact": "Counterfactual explanations in machine learning describe the minimal or smallest change to an input instance's feature values required to alter a model's prediction to a desired output.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyZtBZZgDAYHUVORetT8NFvxyeHuthwFVpOU1uERVYqRjspqpYjnJPilrKzWb_dRpliBC_n8vixCU3gtnPA9wplN0QHYIDoqJznuoYWOj2AGGO6hVgpGrYbKiUSPT72NTtjt058y-1qAGq3jsPQeZkfe1U2ONL43BvIyOAzyDcq4B4Pme7GTm2jzzjCwklAGMLBrKW3_FWNznmFQKjyrquDo8lS4q1nCgj2NIw_YA="
+    },
+    {
+     "title": "emergentmind.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDcjdWMA5BwQfHQECcdFKJnnUng29ORIQfQugcJx1mcDSS7XTwghhtXbhrmN9xuBQ4PD8e-TKVbx_gdNDX0stMMWRGluyuoMJ3NDt_XRC9O_pPMk8BxrLe-j4LB8py5HCv6Ex6eM_x5Zrc0Tghv7OoHLQNU5gACYKP"
+    }
+   ]
+  },
+  {
+   "claim": "Activation maximization generates synthetic inputs that maximize the response of a particular neuron or layer in deep learning.",
+   "signal": "CONFIRMED",
+   "fact": "Activation maximization is a popular feature visualization technique in Explainable AI that optimizes an input image through gradient ascent to maximally excite a target neuron or layer within a deep neural network.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrq1rnafdwaLsCD7u-E6zL4QhVdBcLyNX6FdCIz0TknpQ6dlVSNNBmWOtADaCcvD5HGfaoXoo7Nglx3JrWtQdl0cmpb98HDLSUXa6Zh0IednXIgAKbzyHrXQ=="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0Sei87kdDDGhAgo0DqbBI3GDJs5RKS0ffCs5niHntrcgVuaRZJ95-3n8Be_8J_bReBmZ1mFqrC1Eltm1bLHroBn6mqc-2DeXju58qEve0Dwt-KBaXX0Ac_rsA3Zb53zDztAaejTwp5tG00anFhpJauxu_6SyzM7YA8dgm8SSbFxO1VB7FIwqabtSc0Ghsp3ZzhuXCy_sU22rbKgb9kqk9aC5rfnzUNzCoEtwIuY0IcugPfk46Zpit5qE="
+    }
+   ]
+  },
+  {
+   "claim": "Layer-wise relevance propagation redistributes the output prediction backward through the network to assign relevance to individual input features.",
+   "signal": "CONFIRMED",
+   "fact": "Layer-wise Relevance Propagation (LRP) is an explainable AI technique introduced in 2015 that explains neural network predictions by propagating the output score backward through the network's layers to attribute relevance to individual input features.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHR2vweWc66yD-4wzuOX5WqL1JcA0O27cplDliRFbfFmCYRgDS8n_09zXVJxheEo9MW8QxIu2btrpdYX0O0_gDFpENd8GzbNiLH4vKbGohrdVli74188r9M3zZTbZZWg3r3"
+    },
+    {
+     "title": "emergentmind.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSmxSYBY-shhxk4ES0e71qf42fdFGCTgtlbSVgz8CXroOCqs_Rd3E4o_WaBNb4-VJb5LL4AQxJJjaB5hs718TdQkAzNZxefHfI0wTRXM3Rb7d_M24d_74WiX22JwT26CfcmGvVyyiGqTqnSP3P_0h49kks25TcBMQ9yd3KGXQ="
+    }
+   ]
+  }
+ ]
+}

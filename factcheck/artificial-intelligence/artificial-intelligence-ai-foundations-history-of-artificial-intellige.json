@@ -1,0 +1,135 @@
+{
+ "id": "artificial-intelligence-ai-foundations-history-of-artificial-intellige",
+ "title": "History of Artificial Intelligence",
+ "checked": "2026-12-27 03:21:47",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "In the 1830s and 1840s, Charles Babbage designed the Analytical Engine, a programmable mechanical computer.",
+   "signal": "CONFIRMED",
+   "fact": "Beginning in 1834, English mathematician Charles Babbage designed the Analytical Engine, a proposed mechanical general-purpose computer that utilized punched cards for programmability.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWbWuwCB1Ykkajn2B6xO2tbKQ4-ZrSPILXUaQPQfRoHaiBKWFHSS4iGvIggElxh567bJSbGr1Y8805X5Uq0DOoo1snlPlAcwVE8EfxIWK563wlN6lDG8tCtgJzChRUPtUb7okh"
+    },
+    {
+     "title": "scribd.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3dgAt2V2qtggN2cic3ylqo0IoobuYL_ixqSdNj08UfoeuHSL15rLqJllpuYzk5DeVXlPNob06Tzd0UOXhNF26nVmlX7VkqLAwwL98cmRM2a7CvLGCNosDqkPCsw_Vb5-EZ2GL4mTYAvi-MT-a-wI6YIPHNQ=="
+    }
+   ]
+  },
+  {
+   "claim": "The term artificial intelligence comes from the proposal for a summer workshop at Dartmouth College in Hanover, New Hampshire, in 1956.",
+   "signal": "CONFIRMED",
+   "fact": "The term \"artificial intelligence\" was coined by John McCarthy in the 1955 proposal for the Dartmouth Summer Research Project on Artificial Intelligence, a workshop held at Dartmouth College in Hanover, New Hampshire, in the summer of 1956.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpIMo18LTx80RY6MwjNSOikNxn74sCqZU9pAmL51p97OxN338oU7yTVwxMvmrOTK6gWqR30Qg25wgSwYEfQiHNNSwxzK93KOJWIMFjRExlkw98FcR1FGklN2iQtA-Eep0="
+    },
+    {
+     "title": "puneettbhatnagr.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSQFhWWJ0mIPCCBXXB9R27Vx00mps43y5BPQwlN4dzAv5rglRs-426bJd8aB6xfP7BUObwi8vjcsSfS66qZ_aq1n7LF0irxxIxNUEV8iFSZOL1PAoc-Brx65GtX-zYHq8kJFWaR85qMQ5pa4AlCdLpjp9KnjLo2hHUPmvBxMoPFScvIOuWGzCOg3U241H4fpFEWdFXWU2zFQ=="
+    }
+   ]
+  },
+  {
+   "claim": "Alan Turing proposed what became known as the Turing test in 1950.",
+   "signal": "CONFIRMED",
+   "fact": "In his seminal 1950 paper \"Computing Machinery and Intelligence,\" mathematician Alan Turing introduced a test of machine intelligence originally called the \"imitation game,\" which later became known as the Turing test.",
+   "sources": [
+    {
+     "title": "turing.ac.uk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZGDpHCO3bIYkCE2x4JW5mJ-pX6PNHO9uDYRYf0xXuMY72kghVtu4f6AqM6d8hKzo8V_BG4XNpnzfc2MXyTdSs2N9DM1DVt8LwSKUkFTXLeBhafxDw5dOYElDWexRGyfxS"
+    },
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_HBqkKhYyoc9k96RPlZeWKtuU7EU2IR1zfwTv1bKHhu3oCGqlBFjstEGaLBsKEK7n6zClmFTC96ZdH9gnS4fmA1AXzbUkFhTfX5C5YELr9mtAvxen4LNDQwpBB3zseGnd"
+    }
+   ]
+  },
+  {
+   "claim": "Joseph Weizenbaum created ELIZA in 1966 at MIT to imitate a psychotherapist through simple pattern matching.",
+   "signal": "CONFIRMED",
+   "fact": "Joseph Weizenbaum developed the natural language processing program ELIZA between 1964 and 1967 at MIT, releasing it in 1966. Its most famous script, DOCTOR, utilized simple pattern matching and substitution to simulate a Rogerian psychotherapist.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjmK5-fIvy6qhFWhEf-UwLEk-55OEFNcFJAPk40g7AYcDSswItQcOKBIry2HLu8muRX2W2hbL1mjNaJKBNl56UiRzrE616bDSs6W74-DmgYwC3ma3Xq8GV"
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEODAnTdvLrvbAUZEYZGUuo_gMfbhBaKmBEVRj5RKqTeXmxfEuME1YJlqtw0Z-mrH5LoXuUvc5hGsxoyLNGB2wqvzPtrGbsj7dQ9vWQklurx3W45f96ewE9ES5FBbh1gUISL6FypuFR5VJUsJTNc6H1pyemPuhqrU4w08MzuBFuAW4-9BL-arWOk18MmYRJQKFb1FYqgu5FiG22UG-D"
+    }
+   ]
+  },
+  {
+   "claim": "In 1969, Marvin Minsky and Seymour Papert published the book Perceptrons, which proved that single-layer perceptrons cannot compute functions such as exclusive-or.",
+   "signal": "CONFIRMED",
+   "fact": "In 1969, Marvin Minsky and Seymour Papert published the book *Perceptrons*, which mathematically proved that single-layer perceptrons are incapable of computing functions like the exclusive-or (XOR).",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHS9HWLLrnyXkNY2iR6o01bhLH1VK9nEiZaMmIfQC2AH-d0a-WS_kGzU9F5ba3lK3pI1gynGws71P5VOna4XYXL2YeqG_hMdDgZTQlHk-TzPLITWbu0fSRKVrMEnXr0lxCHrRDThg=="
+    },
+    {
+     "title": "shapeofintelligence.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ285IhJnzMZbom4zj0VXZ9vMGLHbeYoxtwS64uJrLfhnFoJzazU2ixjYkPgtjgOivQBaOoe4Fy99F6AiolN_aktQe9Fe-Y887G_B1T6IlVuEVRrcKyhiZZMjBfveqtgTayKXfgcNWWu2GU_If0FYGV3NVXQ=="
+    }
+   ]
+  },
+  {
+   "claim": "David Rumelhart, Geoffrey Hinton, and Ronald Williams popularised backpropagation in 1986.",
+   "signal": "CONFIRMED",
+   "fact": "David Rumelhart, Geoffrey Hinton, and Ronald Williams published their landmark paper \"Learning representations by back-propagating errors\" in 1986, which popularized the backpropagation algorithm for training multi-layer neural networks.",
+   "sources": [
+    {
+     "title": "mbrenndoerfer.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErXpEL9LgHVY997p6jDlaiy4ETmxqqa7kfDku6s69s-wKWcyEQm1SxvY4Y5oGg-6nVWCcE1j1fljd1yxb2-JwLfHwlrFva6ikBJxGvQNelx61e0unKM-tkN7UEttz3TizeqacYkZJvFtMV_1-NvUpY3DvWKor7QmBxYi8DH5oQkEWsGuXFUMuNKMBCUPSa4JA5xJfWodQundenCQ=="
+    },
+    {
+     "title": "umontreal.ca",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhJSGULYwn2TxjyjrvhpruiqY8Nhkm7cTb8zwX84gBTjIcGIdOOZLRTQIhNtzEU_OvDUES_CqH5ktjkUnFdRgZoqLskVXf2HnrNt7f0bB7dS8LkoR4hmPTCt8pr_BZNpjwy6YU-1nNoWo_sdYY1Urx6_SOg6Hac5_d9VOTr5I="
+    }
+   ]
+  },
+  {
+   "claim": "In 1997, IBM's Deep Blue beat the chess world champion Garry Kasparov.",
+   "signal": "CONFIRMED",
+   "fact": "In May 1997, IBM's supercomputer Deep Blue defeated reigning world chess champion Garry Kasparov 3.5–2.5 in a six-game match, marking the first time a computer beat a world champion under standard tournament conditions.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExi9g1_ZiQiXo4pXcZ4fgmb2A3-cIPe6MLlZRAukWkR5wF1hsCxX3AlN6OHXX_90oLNd3Wlnw6crKvdP-5bhFx64JJVcfv1I2l-0beB2ZDP5VWAa0rHuJ1Cr7T5vVCPfup"
+    },
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQET2BkiQrEgNKFKlzf1N3cWTrIh5XZ6upKwzLT9Ty6gN22k5OgC6ZND72tsQGJ6m-YACFQQkyVv_PM97xowb9re7fsksmlEpNdB4JRH_cfSZhuiaZuyB3DAAqEC"
+    },
+    {
+     "title": "lichess.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMKNne4lleyDpztKNWELFTRSOY1ep4IUrCVadcpJuDZucPFw0oekmsobwVSdA9DCmhO9YLTM-HeAS1hI5ad_3_UkC2Jjkz9Rb1j9dCeOFaEL4-bwB_zH4uyBL7PwEyWmAE"
+    }
+   ]
+  },
+  {
+   "claim": "In 2016, DeepMind's AlphaGo defeated the professional Go player Lee Sedol.",
+   "signal": "CONFIRMED",
+   "fact": "In March 2016, Google DeepMind's artificial intelligence program AlphaGo defeated professional Go player Lee Sedol 4–1 in a historic five-game match held in Seoul, South Korea.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCsMp6MjJZ5Pu4wHfwuD2HojH3ZYpX_-cqMmj1LxB5zCOteRALMPSMM1UZtSw1h7rIjaeEu2xf0dU1olBm6k0gKnYOymoV28KiCXVAwz3rVP5mlv9qTQmU0yB-7MbIMzyl_we8d2wl2a5mNK8="
+    },
+    {
+     "title": "aiws.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3iC2SQIfeFDhxFqJ7wqVyZZSibIJsnhmEvVdoIcCpT4BsVz3WF2wJfIzAIb7fzLXcPwLk0ncazyE8UpgaWKVCNcKu9k_JESVSlFo1H5X6W8SLPeNT7oXqo-_llS8V8En3TOGyOdfL9XojbOg2H0Q7Hdp6MY3kHWqqTsbfXeDYQ8swAmzU_AR5dw=="
+    }
+   ]
+  }
+ ]
+}

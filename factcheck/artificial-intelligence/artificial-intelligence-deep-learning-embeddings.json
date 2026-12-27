@@ -1,0 +1,135 @@
+{
+ "id": "artificial-intelligence-deep-learning-embeddings",
+ "title": "Embeddings",
+ "checked": "2026-12-27 03:23:06",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Tomas Mikolov and colleagues at Google introduced word2vec in 2013.",
+   "signal": "CONFIRMED",
+   "fact": "In 2013, a team of researchers at Google led by Tomas Mikolov introduced word2vec, proposing novel architectures like continuous bag-of-words and skip-gram for computing vector representations of words.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeVKYftUvLBwpBih6VHw3ETez3Ffttff7-4AxQfQGqSrmg--FJJ9DWtJqKbTW7nSFJn7JYlu0tXiQKdBP-WRS_Y6yFsfh6SOVzEUszpeZalylUK5Wp"
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5y4M4JIK9QI4bsP2kU1FLUIlRbJEBURbBnYH6E_9J8sAvGG7gBh0klch4FTZ4wWtpwNoqI-4XG2oopS-abioEoJ9-cSmLbDzBC1aJ3cKrhsAJ4REnwoEwK-cQDw=="
+    },
+    {
+     "title": "syncedreview.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpLF7BM2SLeqMJJqDm7X5qPiyv5_-9lvRYCkV-U4sLvvA5zPiuZmzOufmN1E1tUZnqvrHiEY8abZCx7kAyYVVj2qyOqudLdNEuWDN9HuKwdG5OUm6Z3LLlNLccDiwIgkZz97rHFHXzAPLUaSsB2jisHXrX8yNbz5bL2M5hkvsJ2S48ilAPhcblMn24AoP4_2GYJXJZPd3vcsPEt99Uf3UuPLmyR_Hn"
+    }
+   ]
+  },
+  {
+   "claim": "Researchers at Stanford developed GloVe in 2014.",
+   "signal": "CONFIRMED",
+   "fact": "Researchers Jeffrey Pennington, Richard Socher, and Christopher D. Manning at Stanford University introduced GloVe (Global Vectors for Word Representation) in a 2014 research paper.",
+   "sources": [
+    {
+     "title": "aclanthology.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIZpwGNuqoaf38mCmsreast_myJ2xaZE-Lq5pTMppExTYiEv_0ihEj0W1LCgTrbFog42PHm8_BEBF4btN0ITvfH28NHUw6MxgAqiu7-6NVZiOKccahGWYh"
+    },
+    {
+     "title": "scribd.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWf7zCcg15P04JIxcsrH1UgTAfSvTr4pHPJS3e5by5lUUf-wx9t_fe2lxitDWfS2kWc1PnODpx-1-Y4IF7cPDOrto5n8qOtpWpjpw0ZIWDMxJfOYaGUwtxOG-ZHN33v9Uckljk3g=="
+    }
+   ]
+  },
+  {
+   "claim": "ELMo and BERT were both released in 2018 as contextual embedding models.",
+   "signal": "CONFIRMED",
+   "fact": "Both ELMo and BERT were introduced in 2018 (ELMo in February and BERT in October) as groundbreaking models capable of generating contextualized word representations.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFr6HmVkQPQBBhyBju34ij3UFfReEOKfD1KfFMHM6zi-lq4B0aX-iasq7lHSvfTQ_kJnTNlkAfb2LYa2djyLimz-hzAR2mJXJGBJMvkeS27QDZfP2mCnmsF"
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnYNtnG786zxEYjQctsJuIIRVvSN6Pc0CGaC-FX-LdzghSX9Yp0JDVi9FNfZDdJwEqprCwqQWsAvk5lIWnKYwX3_bjYvZXawWCKf1sBDRp4kdHoM2aoqcCu3CgDhVCFZomHTLxz1VGqJ0="
+    },
+    {
+     "title": "miraheze.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXur5RIT3eSVEDSr3HFZ2W-hgEA-xYbH9uuEROpTqVSB9piAtaFfBbXfMYc8079EF08VfnXI0o1lW2m6QPkBFwBFVpdmIUgqqGOs7fpez7A4Kc4VVnKPU="
+    }
+   ]
+  },
+  {
+   "claim": "OpenAI released CLIP in 2021 to place images and their captions in a shared vector space.",
+   "signal": "CONFIRMED",
+   "fact": "OpenAI released CLIP (Contrastive Language-Image Pre-training) in January 2021 to jointly train image and text encoders that project images and their captions into a shared vector space.",
+   "sources": [
+    {
+     "title": "roboflow.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUwmPUxQ2EJnWsLbfj3ZIlfqm3XVBBiH39Jvn5JA63iqp6vfixgu5Xn0XDYZrAo7V_eImqbPK9txj_YvpeFSPRdh3f8JvqmKEX-nfUOZULVAbfa-lZAFz7Apw7vSczrAGynpUtCtmGen_vFlzdjQ=="
+    },
+    {
+     "title": "vivarium.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrT7ynupiRH_m0tfEOXKOjdRE3eXR8QRowYZSBINLnHPYP_UGn_e_xlmG8wIPQhbqnWVxas71idideF0dizfRH9gQ5DFdV2EymZG-YAJlZavNPQiOkYcPbd_zLOg=="
+    }
+   ]
+  },
+  {
+   "claim": "Siamese networks process two inputs through the same encoder and compare their outputs.",
+   "signal": "CONFIRMED",
+   "fact": "Siamese neural networks consist of identical subnetworks with shared weights that process two inputs in parallel to generate output embeddings, which are then compared using a distance or similarity metric.",
+   "sources": [
+    {
+     "title": "geeksforgeeks.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwb0d11IHjQ3sIl2esTsvElA6J556qLcQrWjm-wmkn9lavUPNVX1_kcGWqsQDj-9vJ0BTk8SpMGieH-4VNYmZ1v6VWiq2rIiSunL-rRVjFir8Aasqy4C9RAU1f58ZnFiq7IsEGkvm3Ynoy-EIAcyPZDEpMEs0EW44EUDmPTkXqUA=="
+    },
+    {
+     "title": "emergent.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyNbc6twKqk0OdBMcLvUyDF77UKy4GPZcj5PepXOtPYbgt-iLVL6XN2jwgi0Y8dJDns1krLCXVQNyQxyUdX5T9WbSnIV3vb8JAnt6hm1m5ZDF4PXwSrr1OVMNeAy8LraylPw=="
+    }
+   ]
+  },
+  {
+   "claim": "Triplet loss uses an anchor, a positive example, and a negative example to enforce relative distances.",
+   "signal": "CONFIRMED",
+   "fact": "Triplet loss trains embedding models by using an anchor, a positive example (same class), and a negative example (different class) to enforce that the anchor-positive distance is smaller than the anchor-negative distance by at least a specified margin.",
+   "sources": [
+    {
+     "title": "beingneuron.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEn3IksMbU_dEMckE3aTwuLvXGSi4g2CdOBtz2Ab3l3cS5jz9pqzsOq0wnWqHy0wIWWiLCS1m_4A402rJjgI6NhXc8zOSoJ3h1ogZHJiO-M_qjIiwAKptczJgYieOKq68KG_xgrg=="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHc9FyDzvZceJyRti0UNNr-V_h31aYC5sSab4L_66hGGnQui37qSUXF6FdsxdwvYtnwe6bjHOnLeDRbDfin1MrqsJuNhdIwZfUDl8k9rAyPdlugG2_4Pu6DvDl-D-pTGFB4ZdTEOaDClSy5TW7eiwbluggcdqEHdAu4sABn-YA="
+    }
+   ]
+  },
+  {
+   "claim": "Embeddings represent objects as vectors of real numbers in a continuous space.",
+   "signal": "CONFIRMED",
+   "fact": "Embeddings map discrete objects or tokens into dense vectors of real numbers within a continuous vector space to capture semantic relationships.",
+   "sources": [
+    {
+     "title": "prosperocoder.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAypqP6wkyB1xobHsvvzBcELSFMDYL8nO0_b4xpaAbyFSjy8UPOI_oMDPlw-Vgrvs0KmMiHnjWTTARhccEylqB2J-mptJmoGOW-2ossfvMY6bQhvY7ZtUEyAlmS_7cZ_3d6Skexkwmt7f6k2oSZ5eLZRCejyourN3rPhUhF9N-31RC-LmAEYTN7XgTXhTcbbKQJ2PzTX1R-O3-"
+    }
+   ]
+  },
+  {
+   "claim": "Word embeddings typically use dozens to hundreds of dimensions.",
+   "signal": "CONFIRMED",
+   "fact": "Standard static word embedding techniques like Word2Vec and GloVe typically utilize continuous vector spaces ranging from 50 to 300 dimensions.",
+   "sources": [
+    {
+     "title": "baeldung.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvMYZuJvmdTkVQEsLj0W1rp193ehWSG9kUjO6L8siAR8Gciwk1aPmnYDa_Nb4p0Qqe5LC5oFofzlu5a6WbFlzQuvdvhRssx_y6kdaFJf8xQ-aBn2chYpWcJB_eqiyIC2xtQlOX6k2DOmixWG7YHAxf"
+    },
+    {
+     "title": "stackexchange.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWblxp6-tTLh_haeb2Oerp0zuAAT0Ggq-EfQUC148SlMAF5wD9YpKQDpndgo4SMUvpk0NJNU3G2GCMoRM-KbkjBB2KPQ1UYe5z4jwq48XzVNRlozhefs2_nzRK0Jjo7WdIH0ZL5On-oMpMDxiN1MvIUpg06VUfq9cTSKSXhK0-NBqYEkzG8kXa7xkLYiHhLNgO4MyEIvDNJqPgHfPxQhsjr_cK80R4UxsI6Wk="
+    }
+   ]
+  }
+ ]
+}

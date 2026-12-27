@@ -1,0 +1,23 @@
+{
+ "id": "artificial-intelligence-machine-learning",
+ "title": "Machine Learning",
+ "path": [
+  "Artificial Intelligence",
+  "Machine Learning"
+ ],
+ "tier": "normal",
+ "markdown": "Machine learning is a field of artificial intelligence concerned with the development of computer systems that improve their performance on a task through experience with data rather than through explicit programming for every possible case. It encompasses a range of mathematical and computational techniques for identifying patterns, making predictions, and supporting decision-making across scientific, commercial, and industrial domains.\n\n## Historical development\n\nThe conceptual foundations of machine learning trace to mid-twentieth-century research on pattern recognition and adaptive systems. Early work included the perceptron, a linear classification algorithm introduced in the late 1950s, and decision-tree methods developed in the 1960s. During the 1980s and 1990s, researchers advanced support vector machines, Bayesian networks, and ensemble methods such as random forests. A major shift occurred in the 2010s with the widespread adoption of deep learning, which uses multi-layered artificial neural networks trained on large datasets and accelerated by graphics processing units.\n\n## Core paradigms\n\nMachine learning is commonly divided into three principal learning paradigms. In supervised learning, algorithms are trained on labeled examples, where each input is paired with a target output, enabling tasks such as classification and regression. In unsupervised learning, algorithms identify structure in unlabeled data, supporting clustering, dimensionality reduction, and anomaly detection. Reinforcement learning involves agents that learn policies by interacting with an environment and receiving reward or penalty signals, a framework applied in robotics, game playing, and autonomous systems.\n\n## Algorithms and models\n\nCommon algorithmic families include linear and logistic regression, k-nearest neighbors, support vector machines, decision trees, and neural networks. Deep learning models, such as convolutional neural networks for image processing and transformer architectures for natural language tasks, have become prominent in the 2020s. Training typically involves optimizing an objective function using methods such as gradient descent, with model performance evaluated on data withheld from training to assess generalization.\n\n## Data and feature engineering\n\nMachine learning systems depend on data quality and representation. Feature engineering refers to the process of selecting, transforming, or constructing variables that make underlying patterns more accessible to algorithms. Data preprocessing may include handling missing values, normalization, and splitting datasets into training, validation, and test subsets. The volume, variety, and labeling of data often determine which modeling approaches are feasible.\n\n## Applications\n\nMachine learning is used in domains including medical image analysis, speech recognition, fraud detection, recommendation systems, autonomous vehicles, and scientific simulation. In industry, it supports predictive maintenance, supply-chain optimization, and customer segmentation. In research, it aids in protein structure prediction, materials discovery, and climate modeling.\n\n## Challenges and considerations\n\nKey challenges include overfitting, where a model memorizes training data but fails on new examples, and data bias, which can produce unfair or inaccurate outcomes for certain groups. Interpretability remains difficult for complex models such as deep neural networks. Training large models requires substantial computational resources and energy, raising environmental and cost concerns. Deployment also involves issues of security, privacy, and the need for ongoing monitoring as data distributions change over time.",
+ "related": [
+  "Artificial intelligence",
+  "Deep learning",
+  "Neural network",
+  "Data mining",
+  "Computer vision",
+  "Natural language processing"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 02:48:36",
+ "gate_problems": []
+}

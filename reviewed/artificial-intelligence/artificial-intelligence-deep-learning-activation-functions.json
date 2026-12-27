@@ -1,0 +1,35 @@
+{
+  "id": "artificial-intelligence-deep-learning-activation-functions",
+  "title": "Activation Functions",
+  "path": [
+    "Artificial Intelligence",
+    "Deep Learning",
+    "Activation Functions"
+  ],
+  "tier": "normal",
+  "markdown": "Activation functions are mathematical transformations applied to the output of neurons in artificial neural networks. They introduce non-linearity into the model, allowing networks to learn complex mappings between inputs and outputs. Without such functions, a deep network would collapse into a single linear transformation regardless of its depth. These functions are typically applied element-wise to the weighted sum of inputs plus a bias term within each neuron.\n\n## Step function and early models\n\nThe earliest artificial neuron models, such as the McCulloch-Pitts neuron introduced in the 1940s, used a binary step function that outputs one if the weighted sum exceeds a threshold and zero otherwise. This hard threshold made the output discontinuous and non-differentiable at the threshold point, which prevented the use of gradient-based optimization methods. The perceptron learning rule of the late 1950s could train such networks on linearly separable data, but the lack of a smooth gradient limited their application to more complex problems.\n\n## Sigmoid and hyperbolic tangent\n\nThe logistic sigmoid function maps any real-valued input to a range between zero and one, producing a smooth, S-shaped curve. It became widely used in multilayer perceptrons trained with backpropagation because its derivative is continuous and can be expressed in terms of the function's own output. The hyperbolic tangent function, or tanh, is a rescaled version of the sigmoid that outputs values between negative one and one, centering the data around zero and often improving convergence in hidden layers.\n\nBoth functions suffer from the vanishing gradient problem: for inputs with large absolute values, the gradient approaches zero, which slows or halts weight updates in early layers during backpropagation. Sigmoid outputs are also not zero-centered, which can cause inefficient gradient updates, and the computation of exponentials is relatively expensive compared with simpler functions.\n\n## Rectified linear unit and variants\n\nThe rectified linear unit, commonly known as ReLU, outputs the input directly if it is positive and zero otherwise. The function was used in neuroscience-inspired models around 2000, entered deep learning through work by Vinod Nair and Geoffrey Hinton in 2010, and became standard after its use in AlexNet in 2012. ReLU avoids the vanishing gradient problem for positive inputs and is computationally inexpensive because it requires no exponential operations. Networks using ReLU can often be trained faster and to greater depths than those using sigmoid or tanh.\n\nA drawback of ReLU is the dying ReLU problem, where neurons output zero for all inputs and receive no gradient updates, effectively becoming inactive. Leaky ReLU addresses this by allowing a small, non-zero slope for negative inputs instead of a hard zero. Parametric ReLU makes this negative slope a learnable parameter during training. Other variants include exponential linear unit, which uses a smooth curve for negative values, and the Gaussian error linear unit (GELU, 2016), which weights an input by the value of the Gaussian cumulative distribution and is common in transformer-based architectures. The smooth SiLU or Swish function, x times sigmoid of x, is also widely used, and many recent language models use gated variants such as SwiGLU in their feed-forward layers.\n\n## Softmax and output-layer functions\n\nThe softmax function is typically applied in the output layer for multi-class classification. It converts a vector of real-valued scores into a probability distribution over classes by exponentiating each score and normalizing by the sum of all exponentiated scores. The output values lie between zero and one and sum to one. Softmax is commonly paired with cross-entropy loss during training.\n\nFor binary classification, a single sigmoid unit in the output layer produces a probability for the positive class. For regression tasks, the output layer often uses a linear or identity activation, which imposes no transformation and allows the network to predict unbounded real values.\n\n## Selection and practical considerations\n\nThe choice of activation function depends on the network architecture, the task, and the optimization algorithm. ReLU and its variants are standard defaults for hidden layers in convolutional and feedforward networks. Sigmoid and tanh are still used in recurrent networks and gating mechanisms, such as in long short-term memory units, where bounded outputs help regulate information flow. Softmax is reserved for categorical output layers. Practitioners often compare candidate functions empirically, since the best choice can depend on data normalization, initialization schemes, and the depth of the network.\n\n## See also\n\n- Artificial Neural Network\n- Backpropagation\n- Softmax Function\n- Gradient Descent\n- Cross-Entropy Loss\n- Batch Normalization\n",
+  "related": [
+    "Artificial Neural Network",
+    "Backpropagation",
+    "Softmax Function",
+    "Gradient Descent",
+    "Cross-Entropy Loss",
+    "Batch Normalization"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 02:52:29",
+  "gate_problems": [],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Sachlich korrekt; keine Fehler gefunden.",
+    "Ergaenzt (Fachwissen, ohne Quelle): Nair/Hinton 2010 und AlexNet 2012 fuer ReLU, GELU (Hendrycks/Gimpel 2016), SiLU/Swish, gated MLPs; \"Introduced in 2000s\" praezisiert.",
+    "Absatz \"Selection\" zusammengefasst."
+  ],
+  "quality": "freigabefaehig",
+  "review_words": {
+    "before": 652,
+    "after": 732
+  }
+}

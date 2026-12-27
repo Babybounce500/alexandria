@@ -1,0 +1,39 @@
+{
+  "id": "artificial-intelligence-ai-foundations-history-of-artificial-intellige",
+  "title": "History of Artificial Intelligence",
+  "path": [
+    "Artificial Intelligence",
+    "AI: Foundations",
+    "History of Artificial Intelligence"
+  ],
+  "tier": "normal",
+  "markdown": "The history of artificial intelligence traces the effort to build machines that reason, learn and perceive, from early philosophical and mechanical ideas through the founding of the field at Dartmouth in 1956 to today's large neural networks. It is marked by alternating periods of optimism and disappointment, usually described as booms and AI winters, and by a gradual shift from hand-written symbolic rules to systems that learn from data.\n## Origins and early concepts\n\nThe idea of artificial beings and automated reasoning appears in ancient mythology and early modern philosophy. Mechanical calculators developed in the seventeenth century demonstrated that arithmetic could be performed by machines, while nineteenth-century symbolic logic formalized rules of inference that later influenced computer science. In the 1830s and 1840s, Charles Babbage designed the Analytical Engine, a programmable mechanical computer, and Ada Lovelace wrote notes on its potential to manipulate symbols beyond pure calculation. These developments established the principle that machines could execute formal operations, though they did not yet constitute artificial intelligence as a distinct field.\n\n## The Dartmouth Conference and symbolic AI\n\nThe term \"artificial intelligence\" comes from the proposal for a summer workshop at Dartmouth College in Hanover, New Hampshire, in 1956, written by John McCarthy, Marvin Minsky, Nathaniel Rochester and Claude Shannon. It conjectured that every aspect of learning or intelligence could in principle be described precisely enough for a machine to simulate it. Earlier, Alan Turing had asked in 1950 whether machines can think and proposed what became known as the Turing test. Early symbolic programs included the Logic Theorist of Allen Newell, Herbert Simon and Cliff Shaw (1956), which proved theorems from Whitehead and Russell's Principia Mathematica, and the General Problem Solver, which modelled means-ends analysis. Arthur Samuel's checkers program at IBM improved by playing against itself, an early example of machine learning.\n\n## Expansion and early challenges\n\nIn the late 1950s and 1960s AI research expanded at universities and laboratories in the United States and Britain. Frank Rosenblatt built the perceptron, a trainable pattern classifier, at the Cornell Aeronautical Laboratory. Joseph Weizenbaum's ELIZA (1966) at MIT imitated a psychotherapist through simple pattern matching. DENDRAL, begun at Stanford in the mid-1960s, inferred molecular structures from mass-spectrometry data and became a model for later expert systems.\n\nLimitations soon showed. In 1969 Marvin Minsky and Seymour Papert's book Perceptrons proved that single-layer perceptrons cannot compute functions such as exclusive-or, which weakened confidence in neural networks for a time. Symbolic systems also struggled with common-sense knowledge, uncertainty and the sheer number of facts needed to describe the world.\n\n## AI winters and renewed approaches\n\nFunding fell in the 1970s after critical assessments such as the 1973 Lighthill report in Britain. Expert systems then drove a commercial boom in the 1980s, but a second downturn followed in the late 1980s when they proved costly to maintain and specialised Lisp hardware lost out to general-purpose computers. Japan's Fifth Generation Computer Systems project (1982 to 1992) pursued logic programming and parallel hardware without reaching its goals.\n\nResearch continued by other routes. Neural networks returned after David Rumelhart, Geoffrey Hinton and Ronald Williams popularised backpropagation in 1986, and by the 1990s probabilistic and statistical methods dominated. In 1997 IBM's Deep Blue beat the chess world champion Garry Kasparov.\n\n## Machine learning and data-driven AI\n\nGrowing digital data and computing power let machine learning systems improve from examples instead of hand-crafted rules. Support vector machines, random forests and probabilistic graphical models were applied to speech recognition, computer vision and bioinformatics. Deep learning broke through in 2012, when a convolutional network known as AlexNet, trained on graphics processors, won the ImageNet image-classification contest by a wide margin.\n\nIn 2016 DeepMind's AlphaGo defeated the professional Go player Lee Sedol, a landmark for deep reinforcement learning. The transformer architecture, introduced in 2017, underlies the large language models that since the early 2020s have advanced machine translation, summarisation and conversational systems.\n\n## Contemporary developments and issues\n\nArtificial intelligence now appears in search engines, recommendation systems, medical imaging and generative tools for text, images and audio. Current debates concern transparency of models, bias in training data, effects on employment, the safety of autonomous systems, and how to align increasingly capable systems with human intentions.\n\n## See also\n\n- AI Winters\n- Dartmouth Workshop\n- Alan Turing\n- Deep Blue\n- AlphaGo\n- ImageNet\n",
+  "related": [
+    "AI Winters",
+    "Dartmouth Workshop",
+    "Alan Turing",
+    "Deep Blue",
+    "AlphaGo",
+    "ImageNet"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 02:47:39",
+  "gate_problems": [
+    "KI-Selbstbezug"
+  ],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Lead schrieb allgemeine KI-Definition statt Geschichte; neu formuliert.",
+    "Ergaenzt: Turing 1950, Logic Theorist 1956, Deep Blue 1997, ImageNet/AlexNet 2012, AlphaGo 2016 gegen Lee Sedol, Transformer 2017 (Fachwissen, ohne Quelle).",
+    "\"Expert systems\" in den 1960ern: DENDRAL (Mitte 1960er) ok, aber Einordnung praezisiert.",
+    "Wiederholungen zu AI-Winters gekuerzt; Gate-Treffer KI-Selbstbezug Fehlalarm.",
+    "Zeitliche Unschaerfe \"Backpropagation 1980er\": ergaenzt Rumelhart/Hinton/Williams 1986."
+  ],
+  "quality": "freigabefaehig",
+  "review_words": {
+    "before": 825,
+    "after": 719
+  }
+}

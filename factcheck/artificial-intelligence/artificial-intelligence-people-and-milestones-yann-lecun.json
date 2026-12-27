@@ -1,0 +1,110 @@
+{
+ "id": "artificial-intelligence-people-and-milestones-yann-lecun",
+ "title": "Yann LeCun",
+ "checked": "2026-12-27 03:36:12",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Yann LeCun was born in France in 1960.",
+   "signal": "CONFIRMED",
+   "fact": "Yann LeCun was born in France on July 8, 1960.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIgkXfCHc1xyiy0c3CwC4SX4L_TQcER1AOGrAkaDkGCGPevfvNxMtFeHrKjqSAJwUEt7FR5f7N1Y563ElzSlmenu-mIx7uf4QrWo3Pfw5h7vVUHGevFkuq7frr1EwZ"
+    }
+   ]
+  },
+  {
+   "claim": "Yann LeCun earned an engineering diploma from the ESIEE school in Paris in 1983 and completed a PhD at the Université Pierre et Marie Curie in 1987.",
+   "signal": "CONFIRMED",
+   "fact": "Yann LeCun earned his engineering diploma from ESIEE Paris in 1983 and completed his PhD in computer science at the Université Pierre et Marie Curie in 1987.",
+   "sources": [
+    {
+     "title": "lecun.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_a_KNNXxZhbexvqMlSl2piM-xsojkU0HSnJZ-xlK6RtTc1Q0KvFtlQu7-K0mGxWZaWsApq9TfpcHbAUYbJeV2T5TgPQNyvPVH2dS96CZRfBci5LRuFyY="
+    }
+   ]
+  },
+  {
+   "claim": "Yann LeCun joined AT&T Bell Laboratories in 1988.",
+   "signal": "CONFIRMED",
+   "fact": "Following a postdoctoral position at the University of Toronto, Yann LeCun joined the Adaptive Systems Research Department at AT&T Bell Laboratories in Holmdel, New Jersey, in 1988.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwKsOD6vGQIBWs0MkFmrUN5_yFviFdm-KtmU-i5_DPBABrC4k2FmstnTjnVb1zNtFRuRr1GKUto4Gr_ougXpHg5PY3A5dr6eoIgJ5Hq77wH66T3EO7XxQFE0CMiAk="
+    },
+    {
+     "title": "lecun.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsXW_IdsIaKSZRVDtQn9NxgDu6Q2JdHjCZaVIzAxYdVnPWLqnX_yaN0rWFDM7kJLxjeo_aFOIsaxWRrDcyI5oGcu6GmWHhJKWns9prk9pn6PeEXe3qvw=="
+    }
+   ]
+  },
+  {
+   "claim": "Yann LeCun refined his convolutional neural network architecture as LeNet-5 in 1998.",
+   "signal": "CONFIRMED",
+   "fact": "Yann LeCun, along with co-authors Léon Bottou, Yoshua Bengio, and Patrick Haffner, presented the refined convolutional neural network architecture known as LeNet-5 in their 1998 paper \"Gradient-Based Learning Applied to Document Recognition.\"",
+   "sources": []
+  },
+  {
+   "claim": "Yann LeCun joined the faculty of New York University in 2003.",
+   "signal": "CONFIRMED",
+   "fact": "Yann LeCun joined the faculty of New York University in 2003 after a brief tenure at the NEC Research Institute.",
+   "sources": [
+    {
+     "title": "lecun.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoNo_pCELLjnLJfZXsh5PUB71DbjwMD3DKf8LYJ5kKAVNsBgHU0GihqpfHentCq-SPDl2sqcTYoXitCNDZJnE7aIfBX8Gja9am6YkPNJzxchGc53ZBWg=="
+    }
+   ]
+  },
+  {
+   "claim": "Yann LeCun became the founding director of Facebook AI Research in 2013.",
+   "signal": "CONFIRMED",
+   "fact": "Yann LeCun joined Facebook in December 2013 as the founding director of its AI research division, Facebook AI Research (FAIR).",
+   "sources": [
+    {
+     "title": "meta.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVGwPI31JTChtKRESwrl43UsVqko9Df1pCKJgDXTdnfHWL8LpfNuQoH0k626KZ1-CRt0kTrw7i66-apm5dV82txMg7FCb3MY9BkDLwWC4Q3tPPIhPFu_c_8AK3txa5Of2wDGXsa2Owi6AudQQ="
+    },
+    {
+     "title": "fortune.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTj0Zy2chYt7XtElVbm2RIfA1vA1Culy2L6U_UTM9TtmG-zH4IbECtO0frI7UiJEGMeBXuhTgvp8mvhSyp_oekW1z0F6tP_2H5emQgwUhR7oL6RiTtwy8CxzHRQ-9t9Q5C4BB8zfqNcyHElheYRH_rvGTBa1Sxg21BEgS-SsAz0zTUtNEwAvaleH3Z3TGztAbX"
+    }
+   ]
+  },
+  {
+   "claim": "Yann LeCun became Meta's Chief AI Scientist in 2018.",
+   "signal": "CONFIRMED",
+   "fact": "Yann LeCun was appointed as Facebook's (now Meta's) Chief AI Scientist in January 2018, transitioning from his role as the founding director of Facebook AI Research (FAIR).",
+   "sources": [
+    {
+     "title": "vivarium.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcnRJVhIraCZ1NPNYC0G5prap2ikQdj4eyr2browhUetV1aQgbzTCLAHjs1jeM0fuaBfGHZp12-CNeJDEPRTCci_bBLvjv2QLJY7eBGxCQCAu6PLQuY6SWGIiFMppovJw9Rg=="
+    },
+    {
+     "title": "businessinsider.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6aW_w_-wLoMFmUcFhftrbQuCfqSRNQeAzoJoXO9D2xL4Z4Y2yTmlOsGcprP6SF5LIerZqtI_AAk8qLNnAfdyymjw2YIfnP5oBGozQf9mxWMtMdoM_JQ574y8YBrmeWI8unIhIZ9ClzeaYsgua74Cbrpy3yvN2USLfyu89WpIKvd_QZFHTsl7HUgMAguHK59OcFDs="
+    },
+    {
+     "title": "indiatimes.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpqIgmsunig26bf3F6Nt_Xs4aeicTOFamxzq587G0LmsMKVxrduvq2xseU8SkChYgt8Y00GxjjuPQxkIfntOrLLeLBZ-hwrokK305eQzwZsd7fwltn99nQM42wAoAWdMEjvUEaZPyQqasUijZrloajGdyRnCc-FfMX3lgTeCCD9ty6fx0Qfz4uyDRwwSKtffRXMD90SLNnuzev3N2mGXVJr8_4wUJ7ERzRCyEATPp6pdOHWhJ5Ks6lTHF76fqH8LoQjbCqZDXnLCDvL6hPRLL3iCuMojRYHDgyV7CX3x7YvXhnnpntgnBT85KolhflJBBEHBZI9w=="
+    }
+   ]
+  },
+  {
+   "claim": "Yann LeCun shared the Turing Award in 2018 with Geoffrey Hinton and Yoshua Bengio.",
+   "signal": "CONFIRMED",
+   "fact": "Yann LeCun shared the 2018 ACM A.M. Turing Award with Geoffrey Hinton and Yoshua Bengio for their breakthroughs in deep neural networks.",
+   "sources": [
+    {
+     "title": "acm.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-OqIbuT6V6UlhVGqLS2OsJrz2pwPjsFGnfW2eu_kjda8EHBVgZkA6LpQA4ek30o65ZF_-WakmP4-TAHNO_MdUncpOJeDptEPM6pgSkZJX5HefuicURT6MVAYN6bGg"
+    }
+   ]
+  }
+ ]
+}

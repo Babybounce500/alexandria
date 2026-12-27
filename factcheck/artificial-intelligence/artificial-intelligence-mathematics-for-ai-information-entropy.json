@@ -1,0 +1,127 @@
+{
+ "id": "artificial-intelligence-mathematics-for-ai-information-entropy",
+ "title": "Information Entropy",
+ "checked": "2026-12-27 03:33:33",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Information entropy was introduced by Claude Shannon in his 1948 paper A Mathematical Theory of Communication.",
+   "signal": "CONFIRMED",
+   "fact": "Information entropy was formally introduced by mathematician Claude Shannon in his landmark 1948 paper \"A Mathematical Theory of Communication,\" published in the *Bell System Technical Journal*.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE99ZbwN2WOSD1BhWS81uPdEcNofL74cLJYvKC0vBYjX3R7Lou4vxrRdDQU-BQYcKhK9vhHWezSbAK0prG0wdu1v0-QDf8I6lENg5eY_13KkV92FIk2YAFMYQM09_RECU9G"
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3mQVbbDOEoDTQWLgXyB3HYe4S8RuOgeX2R6y6nTu9tKIfpyNtyaw5OBFc4YETU2VUUJJHh0EZhRbbs4hljSaDtXJpvy3mQrc_vFiP95rcsdwev7ySp4Sh3BFOUXygCos5xHU81l-vEcOdncgKy84EaU92xa5hDw0CQg=="
+    }
+   ]
+  },
+  {
+   "claim": "When logarithms are taken to base two, information entropy is expressed in units of bits.",
+   "signal": "CONFIRMED",
+   "fact": "Introduced by Claude Shannon in his landmark 1948 paper \"A Mathematical Theory of Communication,\" information entropy utilizes base-2 logarithms to express measurement in units of bits.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6bXQfhrTdwRDqSEcsCFDfTSbIdcn8AHQUpv6XwjMGyvNZ0yO2LjPf-kRUwGcifb5qLRYIrPL-uKMCJVj8k-RBOnyzP9TVOLVwv-AugT6kazh_JgLoLVVBEdfT5HzjRhYGWcZ5V3Rk0UVD3E708sM="
+    },
+    {
+     "title": "ieee.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCKcG55W-HmyV_chne6-foSldeHEhaAg9KqpzqmOuzEpLH-1vWXzi8w1kd3mzBJ5jA2cSDQ48522E-YdNOiJNMPAeF7EQiBdKvro0Mo9O9ZEoapCIoRm81OLC7X8YdW4GFtUO5QNVuYQ=="
+    }
+   ]
+  },
+  {
+   "claim": "A fair coin toss has an information entropy of exactly one bit.",
+   "signal": "CONFIRMED",
+   "fact": "Formulated by Claude Shannon in his foundational 1948 paper \"A Mathematical Theory of Communication\", information entropy measures uncertainty using base-2 logarithms, yielding exactly one bit of entropy for a fair coin toss with two equally likely outcomes.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJMcHNetOlM2_TLW8SUkHEM-iI3s80DR-ISB843xjcpuoZzBu1wDLboXU2c3OwBfnxmFtGxV4FkFaKZgjigDr2h6fYqrEMVz5g79YhX9YAk66-fdUArdUjPj5uEOC9w1vVpImD3gxK5kjkz6AFIPe4"
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlAF7wmJDXUSxdiIkafzZR5JLRynyS4J-P3eSzeVMw-hQXgFaG0bgJ3zSv8KhmV5H6fnAQ-VaNGNUWUUCVPfgy1xexZc6meIiZl5xG2R36bu6VP2yUVB2o3TSRH90t-BKyR3Utxstrc4mPfdoxok7QA_mcJGBev8MlPCgOgDKWN2_cHUNmnQDHLfMCyvEjnyq0TJptLOyixrwMJu6LGaax4rxo_0GHWLFqkVMKqiNHdRnsOGR4xmRwZtp7Z69VBzcPRT0OWA=="
+    },
+    {
+     "title": "marcocuturi.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL9pyiIqnsJIH0l4K1pf7t0_ljgWIS_JwGCjLSrmqnwN-EHTFaBOJpJCDyrh1tL0Q05q7Ty4bPWtS6cN_TIwnq6MbNjUJOequ41INYV5JreHKd4nsO9IKo-85JkBqCDh-WDFxvI9xgfkYJROK4Jl6m_2s5"
+    }
+   ]
+  },
+  {
+   "claim": "A fair six-sided die has an information entropy of about 2.58 bits.",
+   "signal": "CONFIRMED",
+   "fact": "The information entropy of a fair six-sided die is calculated as $\\log_2(6)$, which is approximately 2.585 bits.",
+   "sources": [
+    {
+     "title": "rpubs.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEkIWyCc8tJEiFGoR7OoIlBZvHAUcbSDa3_uIPuMfoSSikveYCd-5sgRd8cNpcYXtIi525RkUmFCOhjnQW3Kq_OpRRQQGhkKqgf2GhEsKL9quzPNIc4Rw="
+    },
+    {
+     "title": "stackexchange.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDKXx_sELsXVy5EqtXXU1Rk5Eb56t-IDQHLQAOAQ8kHkvTSFncZKIr9kv90pvUhUICGp77JkYP6hXAkm5XkxZPT4g41ddFXzaYzaTXZ3nJo3zwrl6V2g2XqiLvp5FloFyvjL_unj-6g_j3A3pOiN2j94tZNoyiMaWTs9ky_kxXjWBHM0M="
+    }
+   ]
+  },
+  {
+   "claim": "The conditional entropy satisfies the chain rule H(X, Y) = H(X) + H(Y|X).",
+   "signal": "CONFIRMED",
+   "fact": "The chain rule for information entropy states that the joint entropy of two random variables $X$ and $Y$ satisfies $H(X, Y) = H(X) + H(Y|X)$.",
+   "sources": [
+    {
+     "title": "stanford.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPUkwh0glpSXVC1T7XG57YdUtnm8F9HWnCwnDB7etSAyXyUh4KXQoiaDgQsGC05o1wP-R8gKd6ekxyWOcoHiy0nNlsYEHpN2SB2CQjk4q6peqvL4B3JcPzXtPUiAIi5W6jNZ4p_Wdj7IU9htXxnH-XRmzE9BuBIw=="
+    }
+   ]
+  },
+  {
+   "claim": "Relative entropy is also known as Kullback-Leibler divergence.",
+   "signal": "CONFIRMED",
+   "fact": "Relative entropy, introduced in 1951 by statisticians Solomon Kullback and Richard Leibler, is indeed also known as the Kullback–Leibler (KL) divergence.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH80hLTEf2RbfqrYUjUpV4We5SRjYOjiqSTtBNPCJLxmJHAUAImtzp2Vx2ZkYuRFHKdFSKgJAUG_QTxGicu_mXF8XwAHXc96i_st1acOEhRpDTAJMeg44txbRp0PuZEKROXUSd4AS2d-PWRIjmUOoUAhb01_PYIvg=="
+    }
+   ]
+  },
+  {
+   "claim": "Entropy is used as an impurity measure in algorithms such as ID3 and C4.5 for constructing decision trees.",
+   "signal": "CONFIRMED",
+   "fact": "Algorithms like ID3 (introduced in 1986) and C4.5 (introduced in 1993 by Ross Quinlan) use Shannon entropy to measure node impurity and calculate information gain for constructing decision trees.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzlHmgjRIrBlKFxuDIVNsHBKND14YYp89dWnyX1M14a_MGq0yWFPh329QjrjaEAY7a2X2bXtmjhxva-9ArYXR7rqhpPOgr8cGzLN1OmOuBeDI2N-oxPbV2oWTgzvN5xLxcn7yg0dpUnm0HNlbCVT6QtOQHsdYi1JBolgLPY1V7EgrmLydTOF0h_YwjjALi"
+    },
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkuTPwqTsFdBB1-K6WmpDMPp6arnUullKtThRAEFb0rpDb91KdXQAS4ATE7mQZkkWMsHthwGMHLudQqQIKcE10icYKbXoRv2qIeD2IHeqlnI2Fp8O_44Kg8-23RQmim-ocfL3dKCqB79iZqRWHoiQTIGYKbiTBBvicOEmm_LCshYz3f2xZv-csGIq6mfq9ZoWCiE5SoZTtG-4="
+    }
+   ]
+  },
+  {
+   "claim": "Landauer's principle connects information erasure to thermodynamic heat dissipation.",
+   "signal": "CONFIRMED",
+   "fact": "Proposed by physicist Rolf Landauer in 1961, Landauer's principle establishes that any logically irreversible computation, such as the erasure of a bit, mandates a minimum thermodynamic heat dissipation into the environment proportional to the system's temperature.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFH0AU1WNDYhkL8zFtceZgcAebE8f5CNJnRIT9SgQiiqHpdMhe1ngvzYYbF3gG5YA21u138XE4RiPj3sw1NIp6Ck6KffgqyyAAEjAGtDNrZ8Tsee-FNkFhsstwFsFKvnEpyEIKuworltFA="
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXMu7fnzVC9T2-Qb_UGBJv7CCVRo0MmX2xB41is0AFI8cgPcwyHm00J7NXg1QwdonG79AHacpjDz_Il3WMjCV00UqHRZQtnx7Qwtgs8FCZ-OpcZVt722vi"
+    }
+   ]
+  }
+ ]
+}

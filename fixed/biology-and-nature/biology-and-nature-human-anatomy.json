@@ -1,0 +1,33 @@
+{
+  "id": "biology-and-nature-human-anatomy",
+  "title": "Human Anatomy",
+  "path": [
+    "Biology and Nature",
+    "Human Anatomy"
+  ],
+  "tier": "normal",
+  "markdown": "Human anatomy is the scientific study of the structure of the human body. It examines the organization of tissues, organs, and systems from the microscopic level to the whole organism, providing the foundation for medicine, physiology, and biological anthropology. The field distinguishes between gross anatomy, which concerns structures visible to the naked eye, and microscopic anatomy, which includes histology and cytology.\n\n## Historical development\n\nSystematic anatomical study began in ancient Alexandria, where physicians performed dissections to understand bodily structure. In the second century CE, Galen compiled an influential anatomical synthesis based largely on animal dissection, which dominated medical teaching for over a millennium. During the Renaissance, Andreas Vesalius published De humani corporis fabrica in 1543, correcting many of Galen’s errors through direct human dissection and detailed illustration. The invention of the microscope in the seventeenth century enabled the study of cells and tissues, while the eighteenth and nineteenth centuries saw the standardization of anatomical terminology and the establishment of dissection-based medical education.\n\n## Levels of organization\n\nThe human body is organized into cells, tissues, organs, and systems. Cells are the basic structural and functional units, grouping into four primary tissue types: epithelial, connective, muscle, and nervous tissue. Tissues combine to form organs such as the heart, liver, and brain, each performing specific functions. Organs work together in systems, including the circulatory, respiratory, digestive, nervous, endocrine, skeletal, muscular, urinary, reproductive, lymphatic, and integumentary systems.\n\n## Major body systems\n\nThe skeletal system consists of bones, cartilage, and joints, providing support, protection, and sites for blood cell formation. The muscular system includes skeletal, smooth, and cardiac muscle, enabling movement and maintaining posture. The circulatory system comprises the heart, blood vessels, and blood, transporting oxygen, nutrients, and waste products. The nervous system includes the brain, spinal cord, and peripheral nerves, coordinating sensory input and motor output. The respiratory system involves the lungs and airways, facilitating gas exchange. The digestive system runs from the mouth to the anus and processes food for nutrient absorption. The urinary system filters blood and excretes waste as urine. The endocrine system uses glands such as the pituitary, thyroid, and adrenal glands to secrete hormones. The reproductive system differs between males and females and is responsible for gamete production and, in females, gestation.\n\n## Regional anatomy\n\nRegional anatomy divides the body into areas such as the head and neck, thorax, abdomen, pelvis, upper limb, and lower limb. The head contains the brain, eyes, ears, nose, and mouth, supported by the skull and facial bones. The thorax houses the heart and lungs within the rib cage. The abdomen contains digestive organs including the stomach, liver, pancreas, and intestines. The pelvis supports the bladder and reproductive organs. Each upper limb includes the arm, forearm, wrist, and hand, while each lower limb includes the thigh, leg, ankle, and foot.\n\n## Imaging and modern techniques\n\nModern anatomy relies on imaging technologies that visualize internal structures without dissection. X-ray radiography reveals bone structure, while computed tomography produces cross-sectional images using X-rays. Magnetic resonance imaging uses magnetic fields and radio waves to image soft tissues in detail. Ultrasound employs high-frequency sound waves for real-time imaging, particularly in obstetrics and cardiology. Endoscopy allows direct visual inspection of hollow organs such as the stomach and colon. These techniques are used in clinical diagnosis, surgical planning, and anatomical research.\n\n## Applied anatomy\n\nAnatomical knowledge is essential in surgery, where precise understanding of spatial relationships guides procedures. Physical examination in clinical medicine depends on palpation and surface anatomy to locate underlying structures. Anatomical variation, such as differences in muscle attachment or vessel branching, is documented to inform medical practice. Forensic anthropology and archaeology apply skeletal anatomy to identify human remains and study past populations. Comparative anatomy examines structural similarities and differences between humans and other animals, contributing to evolutionary biology.",
+  "related": [
+    "Histology",
+    "Physiology",
+    "Gross anatomy",
+    "Embryology",
+    "Medical imaging",
+    "Comparative anatomy"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 03:47:01",
+  "gate_problems": [],
+  "fix_notes": [
+    "quellen: keine URL und keine [1]-Zitate (Quellen fehlen)"
+  ],
+  "mech_gate": {
+    "words": 630,
+    "h2_sections": 6,
+    "has_url": false,
+    "has_citation_1": false,
+    "verify_count": 0
+  }
+}

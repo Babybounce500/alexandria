@@ -1,0 +1,117 @@
+{
+ "id": "artificial-intelligence-ethics-safety-law-algorithmic-bias",
+ "title": "Algorithmic Bias",
+ "checked": "2026-12-27 03:23:57",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Batya Friedman and Helen Nissenbaum published an analysis of bias in computer systems in 1996.",
+   "signal": "CONFIRMED",
+   "fact": "Batya Friedman and Helen Nissenbaum published their seminal paper titled \"Bias in Computer Systems\" in the July 1996 issue of *ACM Transactions on Information Systems*.",
+   "sources": [
+    {
+     "title": "cornell.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7uHoI9cyEaQ3xmJruAzxErS9AZzfvcX3UGcU6b5ho9Rj0c2egzC8vVnsKjJnE4uSB6GGWf4D8HluR2P3KqW-IrjdezGZ0tihbfOw4SGqVwdbM5r10divsnwlpLZZVILGdsFElwUdnm5pVaELoU5HcFA8YeEgXMqtHGxtgN7nUIVLX_A=="
+    },
+    {
+     "title": "scispace.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXCePA7Rb6scA5ae4vF8Q_lQzhzEIBqR-FfXHKzkWyt5-u5XxgCTf6nfMsIhBlDrByhoHdOqU3ZfSiIeT6kZqWSk89OSNxaB6JcOPwtbmcJmRWRu2bQRLYke3kVZgmun5XY7vkbeO9hs6zrt81lTb5ogsajYU="
+    },
+    {
+     "title": "dataethiek.info",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiW1ScnVPlJe8Xz5Iy6HcrbwV2rvDTTSCYw8aW59XdF4wzvTQOVsLoVElOLLKJe5txtlXc5c1MFuklhKwpRYhI99XnbWSS4swbMK59VwLu6zD6mMVjqAL2x7lUrrVOPsEHeUdqjbnglhVEt0jjP8oK"
+    }
+   ]
+  },
+  {
+   "claim": "Alexandra Chouldechova and Jon Kleinberg and colleagues published analyses in 2016 showing mathematical incompatibilities between common fairness criteria.",
+   "signal": "CONFIRMED",
+   "fact": "In 2016, researchers including Jon Kleinberg, Sendhil Mullainathan, and Manish Raghavan, as well as Alexandra Chouldechova, published foundational analyses demonstrating the mathematical incompatibilities and inherent trade-offs between standard criteria of algorithmic fairness.",
+   "sources": [
+    {
+     "title": "stanford.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEP5kiUB9xJwlyIUAs8pthuXefkYjk3hKYU0LY_hcVDQauwDTNwbE5n0ni8l2uQ2Bdr9_Fy3KnZH1Bk46WIdXNGapj_ognlJlURH7lA78_lYUpOhZ-YswiUeRgqALFs851EuwxiMB1Vbs1Psf_e8g=="
+    },
+    {
+     "title": "vercel.app",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3y-gMbLhekdRRX5crqBYS08CL70elP8i4IJ42OLpLgOZzvw00VSf3UDEsVv57sLfsGoN0jY_AxviljYrKuzIDevvcRlRVa6uKXaCwN_kVuF4pPUQlP2J3uKuDYO5EmLw0l463_CtsazCfja7fZnRHP6iEcu1WyJlQdCUrfNqEyCeL"
+    }
+   ]
+  },
+  {
+   "claim": "A 2016 ProPublica analysis criticized the COMPAS recidivism risk score used in United States courts for higher false-positive rates among Black defendants.",
+   "signal": "CONFIRMED",
+   "fact": "A May 2016 investigative analysis by ProPublica examined the COMPAS recidivism risk score used in U.S. courts in Broward County, Florida, and found that Black defendants were falsely flagged as high risk at nearly twice the rate of white defendants (a false-positive rate of roughly 45% compared to 23%).",
+   "sources": []
+  },
+  {
+   "claim": "A 2019 study by Ziad Obermeyer and colleagues found that a widely used healthcare risk algorithm underestimated the needs of Black patients by using past healthcare cost as a proxy for need.",
+   "signal": "CONFIRMED",
+   "fact": "In a 2019 study published in *Science*, Ziad Obermeyer and colleagues evaluated a widely used commercial healthcare risk algorithm affecting millions of patients and found that it significantly underestimated the health needs of Black patients by using past healthcare costs as a proxy for medical need.",
+   "sources": [
+    {
+     "title": "nih.gov",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8s1omeekJ_ubhoO_gPdxU6XmN94R9ugLuIM0LFBQB59JjjEfqo5bwAETjooY6Q2pA--zq4ry8KsOHP_0-ZofElY7Vbo34HcDhulTnCa2SuE5B9fm6MTCwXxJvnF4qDg=="
+    },
+    {
+     "title": "princeton.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGefost6_THuuXdWQB3ICy5Zmi9vwMb4l8PBa4rmiviUQQ-9HMylMa31dQ8fR_mYGNuFnhw9gJSazRdwLuZXXP2EptIRDZ9-gjMb0jW7iDAh_9NL_PAGxMLGvAa4UfU8aG-Srsi0-MuCQc1WdS7bd1ov1syPmhq-Bk5Nx3N5U0WQttDtDe2f3adI-N_y5ONwnzJsQ6S57JstRuJrJmontltQjMz688IIqQAsKQR6qyogGhzbPheNZhvWAxnnHL7zAsOTnh6oVdJN7ib0jflEy_mvfYPFpcwFrzPVuF2C2QFQFWmIl8-uVZtoENys3n3IOxMqsvp3Vd-oleQfopQvjj"
+    }
+   ]
+  },
+  {
+   "claim": "Measurement bias occurs when the data collected does not accurately represent the concept it is intended to measure.",
+   "signal": "CONFIRMED",
+   "fact": "Measurement bias arises during data collection when flaws in the measurement process, tools, or recording methods cause the collected data to systematically differ from the true values or concepts they are intended to measure.",
+   "sources": [
+    {
+     "title": "researchprospect.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtYaCkS7iQHrhii_Uhht6eGkuEhMq2wqjKdB8Ol-uRarYewjRZW2h2Dc-PfEfn9eHU-UQwk3ishyHapH3z4lt_czUlbcuoskzaZNu7o2erfYo6-eL5x9NZ--DkGLawUOAp1oc57Ugbs6aYEYqImb42"
+    },
+    {
+     "title": "manning.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2iA1JjbxdGWYAkLd0TrsY8nsTM8D4JyoxvclVW8zJ8LBg1CeI9g48IFy6AXOvTYGhRSrtUxp7BRWfCJkZv_Ngb_AX1lN2fN_BKcsh9e1bfobOONoHHttb3BBuuKeLi2CXNhLw-yeFuRUiEApVSh2TsQtaxYxEdnv9wQ=="
+    }
+   ]
+  },
+  {
+   "claim": "Aggregation bias arises when a single model is applied to diverse populations that have different underlying distributions.",
+   "signal": "CONFIRMED",
+   "fact": "Formally defined in the foundational 2019 machine learning bias taxonomy by Harini Suresh and John Guttag (\"A Framework for Understanding Unintended Consequences of Machine Learning\"), aggregation bias arises when a single model is used for a diverse population under the flawed assumption that a uniform relationship applies across subgroups with different underlying characteristics.",
+   "sources": []
+  },
+  {
+   "claim": "Evaluation bias happens when benchmark datasets or test populations are not representative of the groups affected by the system.",
+   "signal": "CONFIRMED",
+   "fact": "Evaluation bias occurs when benchmark datasets or test populations fail to accurately represent the diverse demographics or real-world conditions of the groups affected by an AI system, resulting in skewed performance metrics.",
+   "sources": [
+    {
+     "title": "emergent.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV0mA01xmtuu045RG1sYF6HQ1x3OkMxIMiJAvBr9j4gq8M7Yhf3_z-bRZV1HbvKXAVeg0L1udPsEdhKMWZH1ODXUWEFeJQLf0lH4ytoQBO1FdZzyg5DXKaLTezNHUkMGs="
+    },
+    {
+     "title": "emergent.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGL3JtWwByBBLt0OKts5o1Uw_D1DRSWTXLQLcOaD-yqmbuphbnWdYmV6sHT-_RtpSoCz9JbFFkZe5ko111k1Rs4vs7Awe1hfJjezuW_lh_SeBkAiJIPGjGORbrDOFQ"
+    }
+   ]
+  },
+  {
+   "claim": "Historical bias reflects the way societal prejudices are encoded in data generated by past human decisions.",
+   "signal": "CONFIRMED",
+   "fact": "Defined formally by researchers such as Suresh and Guttag in their 2021 framework, historical bias occurs when a model learns from data reflecting past societal prejudices, existing even if the data sampling and feature selection are perfect.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUDVuqsKTGz3LbHQM79xnWrVLwZoob0vUFqUuujhW_7nLJKuZJJqHo97LBAshm_FCA7hhTh-ENpWRVvCAKFu5HaK5XP20nYJhB1r_IdHMKyWEhaBGnBABzY2HwmK4aMvOYtdWQ5uqRV9illt1US6ZTx5p7eVM5tpE6Q-ScTAP0Vu8AqUr2K999n7lxAvyOmdEi_80bqfRyJ9AuDXfgKNhXsfebZish"
+    },
+    {
+     "title": "aiquizzes.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGfAmPI009DJD9Kc6ptpUe85Z3_-229OlHsRXxBNSEe_CJL5MbtshnmATpse_NpbLc2rYY6WRY73ja3qhR-sbWXYEfmk8XQNzP2132IDUYt16Af0nB-wWRr6SS5f4="
+    }
+   ]
+  }
+ ]
+}

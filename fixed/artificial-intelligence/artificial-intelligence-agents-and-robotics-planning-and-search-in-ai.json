@@ -1,0 +1,33 @@
+{
+  "id": "artificial-intelligence-agents-and-robotics-planning-and-search-in-ai",
+  "title": "Planning and Search in AI",
+  "path": [
+    "Artificial Intelligence",
+    "Agents and Robotics",
+    "Planning and Search in AI"
+  ],
+  "tier": "normal",
+  "markdown": "Planning and search are core techniques in artificial intelligence for generating sequences of actions that move an agent from an initial state to a desired goal state. Search algorithms explore possible states and action sequences, while planning systems organize those sequences into executable plans, often using symbolic representations of the world. These methods underpin autonomous agents, robotics, game playing, and automated decision-making systems.\n\n## State-space search\n\nState-space search treats a problem as a graph whose nodes represent world states and whose edges represent actions that transform one state into another. An agent begins at an initial state and applies operators to generate successor states until a goal condition is satisfied. Uninformed search methods such as breadth-first search and depth-first search explore the graph without guidance about which states are more promising. Informed search methods, including best-first search and A* search, use heuristic functions to estimate the cost from a given state to the goal, directing exploration toward more likely solutions. The efficiency of these algorithms depends heavily on the branching factor, the depth of the solution, and the admissibility of the heuristic.\n\n## Adversarial search\n\nAdversarial search applies to settings where multiple agents act with opposing objectives, such as two-player games. The minimax algorithm explores a game tree by assuming that one player seeks to maximize a utility value while the opponent seeks to minimize it. Alpha-beta pruning reduces the number of nodes evaluated by eliminating branches that cannot influence the final decision at the root. These techniques have been used in game-playing programs for chess, checkers, and other zero-sum games, often combined with evaluation functions that estimate position strength without searching to the end of the game.\n\n## Classical planning\n\nClassical planning represents the world using formal languages such as STRIPS or PDDL, in which states are described by logical propositions and actions are defined by preconditions and effects. A planner searches for a sequence of actions whose preconditions are satisfied in sequence and whose cumulative effects achieve the goal. Forward state-space search progresses from the initial state toward the goal, while backward regression search works from the goal back to the initial state. Plan-space search operates directly on partial-order plans, refining them by adding actions, ordering constraints, and variable bindings. Classical planning assumes a fully observable, deterministic environment with a single agent and no exogenous events.\n\n## Heuristic search in planning\n\nPlanning domains often contain too many states for exhaustive search, so planners rely on domain-specific or domain-independent heuristics. Heuristics may be derived from relaxed problem models in which some constraints are ignored, such as delete relaxation, which assumes that actions never remove facts once achieved. Planning graphs provide another source of heuristic estimates by layering propositions and actions to detect mutually exclusive pairs and to compute level costs. These estimates guide search algorithms such as greedy best-first search and hill climbing, helping planners avoid dead ends and reduce backtracking.\n\n## Search under uncertainty and time constraints\n\nReal-world agents frequently face partially observable or nondeterministic environments where action outcomes are not fully predictable. Contingent planning generates plans with branches for different possible observations, while online replanning revises the current plan as new information arrives. Real-time search methods, such as LRTA*, interleave planning and execution, allowing an agent to act before completing a full search of the state space. Anytime algorithms return an initial solution quickly and continue to improve it if more computation time becomes available. These approaches are common in robotics, where sensors provide incomplete data and actuators introduce uncertainty.\n\n## Applications\n\nPlanning and search techniques are used in autonomous robotics for navigation and manipulation, in logistics for scheduling and resource allocation, and in game artificial intelligence for opponent modeling and move selection. They also appear in automated theorem proving, configuration systems, and process planning in manufacturing. The choice of method depends on whether the environment is deterministic or stochastic, fully or partially observable, and whether a single agent or multiple interacting agents are involved.",
+  "related": [
+    "Automated planning and scheduling",
+    "Heuristic search",
+    "Intelligent agent",
+    "Reinforcement learning",
+    "Robotics"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 03:08:51",
+  "gate_problems": [],
+  "fix_notes": [
+    "quellen: keine URL und keine [1]-Zitate (Quellen fehlen)"
+  ],
+  "mech_gate": {
+    "words": 658,
+    "h2_sections": 6,
+    "has_url": false,
+    "has_citation_1": false,
+    "verify_count": 0
+  }
+}

@@ -1,0 +1,139 @@
+{
+ "id": "artificial-intelligence-agents-and-robotics",
+ "title": "Agents and Robotics",
+ "checked": "2026-12-27 03:20:44",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The Unimate arm was developed by George Devol and Joseph Engelberger.",
+   "signal": "CONFIRMED",
+   "fact": "The Unimate industrial robotic arm was based on a 1954 patent by George Devol, and was subsequently developed and commercialized through the partnership of Devol and Joseph Engelberger via their company Unimation.",
+   "sources": [
+    {
+     "title": "automate.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjzo4z9qIU2ig_T5P6DgecWNmr9KRkUb4eP2o-P1_QY8OdvFOGJgquE7s2I4_6eK-OYTq0fFFuPwwvJsEaOlQWuntrBtDg4lPEYRerfvYOIzYWTjqrwQ_-PPFKBBZoDSdrYmDZDmvYRCZBuPfFN_E6mb_cG8zduRtEyDS1JLk="
+    },
+    {
+     "title": "historyofinformation.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwLz4YKrRm2CkkIKZF4zkNFfKffrXO5NRBk2KdGe7RKa4zaoWHirR1PI8EfWYgBBgUBYaDwc6tCjg0cLezv0S_c1zOH40aTYD4tFaYqdQJpofQ4TZgKVL06r9hk-um_i43dHeVZcHn1rdItaPO"
+    }
+   ]
+  },
+  {
+   "claim": "The Unimate arm began work on a General Motors assembly line in 1961.",
+   "signal": "CONFIRMED",
+   "fact": "The world's first industrial robot, the Unimate arm, began operation on a General Motors assembly line at the Inland Fisher Guide Plant in Trenton (Ewing Township), New Jersey, in 1961.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7spevqNtX1xvGIXdUeaWAEfqUnF6bYN0ZhdKqtKzul7TkjizFMpmZVz3ddIH7VzXfDFs9oic3slka0cyNOK5j9pQgwUzPceaNFUCsSPU_L7Lg5hbBy7GzuCQ="
+    },
+    {
+     "title": "historyofinformation.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_v5f9O6oo9KY5kYMCqNJk_9hGiNzh5ZKmo6WPWDtbs0FM-Yxj8USpT8AbL48KErwnqxCeBekruRhZZuKYgBO9Gyo21l-B8VTgmT_tbTdWHwgIkDM_MJv9EVwBq7o-r1ZkdcqP3-YI4hkETIQ="
+    },
+    {
+     "title": "google.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtR_bJ5WtruavHBZEM3TjsGVWn3hgIDEv9_DinLHVRTRUptehYSuWGiQkMPp_h3soGl1JeT7pkQ7jFtI72EKx2HgOLGLMqxRC7onS6FiZXfrQ7z2AzLW-UkkAP2PHIW42rjofq5Y4L8Hb01_Uf9B_4NUJT7GlLJYPrFOB2VRVsIQ4iqHUuf_I_9uiD7Hb1X4j2o8t9WHiIObJMty0BP2pQwxwsCKZt6NxqElyo4oyg_heKa2O5ZMsDPLiLl5jl47DmYSyP8eMFJdQn3qvH"
+    }
+   ]
+  },
+  {
+   "claim": "SRI's Shakey was an early mobile robot that operated roughly from 1966 to 1972.",
+   "signal": "CONFIRMED",
+   "fact": "Developed at the Stanford Research Institute (SRI) Artificial Intelligence Center, Shakey was an early mobile robot that operated and was researched roughly from 1966 to 1972.",
+   "sources": [
+    {
+     "title": "historyofinformation.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHux32hFv1TuE8DxUW8yEQg44vgIryiGDlOKDcFiPpuIR9mH2Dt1iwvlD6J0EOnyNfZocV9JeC2yNcaBa4qzCmPkcQpN8xtu7qYryyhPWfoklQnYkjfoA0u9FUOIc5vUgCUXmLsalgxkQ=="
+    }
+   ]
+  },
+  {
+   "claim": "Rodney Brooks introduced the subsumption architecture in 1986.",
+   "signal": "CONFIRMED",
+   "fact": "Rodney Brooks introduced the subsumption architecture in his foundational 1986 paper, \"A Robust Layered Control System for a Mobile Robot\".",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGftMxma47lXjwNN_F7cPxV57p0pq8nf90OYgG8-XS24zhCvIHChVpJDS4myCFlmFlJ1cQm3s66t-eVHFeuDtEpCf8MXIiQqObp1Xo4VU7060oyQZrWQuzIoj0Pzmdnk_ptk5vNyBf9MC6UEA=="
+    },
+    {
+     "title": "ijcai.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgjoEdia6D17s7Dcv5i5YPHCNTAj0NYYRj5QJ8VorlRoSqYG_RSabVMpdc3AR5Q6N1RkRIqR2khX1eO56qSayivtRES-Mbugo-x3qEZogBjRraeM1RUwoGlenExjYxx2Y="
+    }
+   ]
+  },
+  {
+   "claim": "The 2005 DARPA Grand Challenge was won by Stanford's vehicle Stanley.",
+   "signal": "CONFIRMED",
+   "fact": "Stanford University's autonomous vehicle, Stanley, won the 2005 DARPA Grand Challenge by completing the 132-mile desert course in 6 hours, 53 minutes, and 58 seconds.",
+   "sources": [
+    {
+     "title": "stanford.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxNgUzJ7gJggZUFSifVkKPZ4mYq-J5KaCVs4C8FuQ5JRrUfckReSCFHlKJ_ZembJWlzDWzMyNIS_ndzhclHG3p2a6EIgrP93ixssp1s--wm6gmNtHTqVQD2WfySz0b1fGqHEZMbJQmUkeJ"
+    },
+    {
+     "title": "stanford.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAFywtvRbCA8YGz8LywaFtEuQqvCrFmElIwhW5NiN_2KboEWENhKnjEDJSkq-mknek2bcGppw9G45s1UM7RB0HUHeodn-Hc2nEyyndpG3S65AJnVOC4iICTLWxlmP9rwgM_sFde9h_kDjH"
+    }
+   ]
+  },
+  {
+   "claim": "Sampling-based algorithms used for high-dimensional configuration spaces include rapidly exploring random trees and probabilistic roadmaps.",
+   "signal": "CONFIRMED",
+   "fact": "Probabilistic roadmaps (PRM, introduced in 1996) and rapidly-exploring random trees (RRT, introduced in 1998) are prominent sampling-based algorithms widely used for robot motion planning in high-dimensional configuration spaces.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5irE61EDSVenZwl0eZ6VzE_qTCrQKhRN3cRKPKruVGFVIr-AMz01-JF63WkG8pCSmwp6JAXoJ3Ye3wT-JMZp2yiQ2rxvgd3xA1la2GXSRap8rqz32d7vX7A=="
+    },
+    {
+     "title": "lavalle.pl",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7ahskpkLo5bVQYQPsfulKk44XoOS4pUZYMJDrR-0p28ho-iJSFyJGeyaWM3efFQjIMEY7DP2QPw7HPOsgYPiqJVBEeHRHqpAEOMkEkeVQ61yYFxNu"
+    },
+    {
+     "title": "kavrakilab.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEG8iPlyb-PbBHIWD1k5eY2h8XLr7Mgo6QsBxrM6LHTzLWtB0TcuIOZwHURr1R86i1zMBx5HghkS2BfW45DKSFnnKXD3nFDDuCWNpdBrXSmLgBtwR_xbJRQLkohvv450yaDT54OJonJXXbDfO3ltQWwuSM75PeJnqseBlk7mkAOJQG__t6oEYxWVILPIVsit-w="
+    }
+   ]
+  },
+  {
+   "claim": "Common feedback control approaches include proportional-integral-derivative control, model predictive control, and impedance control.",
+   "signal": "CONFIRMED",
+   "fact": "Proportional-integral-derivative (PID) control, model predictive control (MPC), and impedance control are all widely recognized and standard feedback control methodologies utilized in robotics and automation.",
+   "sources": [
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBwWWRZPMtZlf7ZABYZ68sBjo2LofmgxVAcNGzUbvDcd7n_tSfV0jupPPwAxkIbarmtOt6fLqNpo8RkMyGt5-_fU1vS_dfkwsJiSfQLonwJy2p41pygKk4hoFRAftsHCCeFUgmRrBFszBWelf2rjQvo26C_Z_CzQuTTJB4noePtZzy8s9ZY7pHvg-1rIIy4P-IEe7KBcfCyf66KpgP66CvYdS-PVpzWkPV9-m1qjIDDdI="
+    },
+    {
+     "title": "patsnap.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6Dml366vMGjghciU718E1EVJzXKcjGyxh4R5z3p_CZXu_Ffo62Rq-RAGFs77MFQt0gJRnxV4m_RXwtqAuVqLy3qsYc8HFdnkvnN8h_AXpEQkFOg-jZgdaGkRzTHl813QYPoAyPzmftJDzOJGwG39DyhKhMXmedJDJwkdMe0QJU8iVrFuC7JPJtu8CPYdijevmBTVW"
+    },
+    {
+     "title": "osti.gov",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxtJGEQbcs--O7syZ9E7t-BI8UeaoTvU8XJ5Mr6yfaI_Ce4VpWz2tsBD_CM6r-HJiK6FwPNwpL0LiLQS2fy5C09VKAyhZvHnMY600nWaTMr3tB06AWUDCOUHszN7VqYA=="
+    }
+   ]
+  },
+  {
+   "claim": "Many software agents have used large language models as their decision-making core since 2022.",
+   "signal": "CONFIRMED",
+   "fact": "Landmark research and foundational agent architectures utilizing large language models (such as ReAct and Reflexion) emerged in late 2022, establishing LLMs as the core reasoning and decision-making engine for autonomous software agents.",
+   "sources": [
+    {
+     "title": "openreview.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOcvr1YuHd9npWblbW10G1Lp1JFf9IzP_uR7z-EZicNv5nNL1LAQ_9Tj6FH5XZieExV7w4-I6beVjwmACIunWnqyTOdn-rDXbazok_t9cBMwcEpsAb8zSmURNTl8hnlY5dkMF2tfax9YaIhpO6O2s457OLQ-XoNgKbmRA6pQ=="
+    },
+    {
+     "title": "openai.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcPdBbVDjcazxtiHA74XDm9rLq-zyxxD8xlOz3X1xOeWA0QP5TMyliWjTO-czd7baBIBSxBoUc-q3Sn-9LhiDxAN05sBuV9UOGT3svhqxlFceJP3Kt0T8KGn-dDdho-3-7t7yMNJbbN3cq1MfkbKTwN-VnjxxaM7xDd29UXF2gryjZYTyqj_iG0LlqRbjCjw=="
+    }
+   ]
+  }
+ ]
+}

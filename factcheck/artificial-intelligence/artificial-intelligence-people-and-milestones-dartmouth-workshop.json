@@ -1,0 +1,136 @@
+{
+ "id": "artificial-intelligence-people-and-milestones-dartmouth-workshop",
+ "title": "Dartmouth Workshop",
+ "checked": "2026-12-27 03:35:05",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 7,
+  "PARTLY": 1
+ },
+ "claims": [
+  {
+   "claim": "The Dartmouth Workshop was held in 1956 at Dartmouth College in Hanover, New Hampshire.",
+   "signal": "CONFIRMED",
+   "fact": "Formally known as the Dartmouth Summer Research Project on Artificial Intelligence, the workshop took place during the summer of 1956 at Dartmouth College in Hanover, New Hampshire.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpyKnO4pColb23hSdvhls6Kmz2MKhKdrobWMpTsytc9J71WDrNi18jQjixb8b7ujpwp3oDe7mGpTn_nY6cbUiObmgMF2Q9U8Ns8S4JEcwAnc24c8H_a7nWpK-qHMDNwD8djTYf3A=="
+    },
+    {
+     "title": "itlibra.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1VCqR4G06o19lxIcopTNC2lticf2IrIMiyDFwpt3EsDUsG9yJqQqq32rtNVb55_PE-Rxvsi3tRGqfNOkLcDPgk9zYxqxo-heA3SPkPS-IX83GsUjLzHknnbPhTOVh9xEpLWaDY07iHpE3LOeeBeCODNA="
+    }
+   ]
+  },
+  {
+   "claim": "John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon organized the Dartmouth Workshop.",
+   "signal": "CONFIRMED",
+   "fact": "John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon organized the 1956 Dartmouth Summer Research Project on Artificial Intelligence, widely recognized as the founding event of AI as a field.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGwdr1HbnYOd1cVU0enMGu-7M0ez5PqdShFSL1k4krITui5uhkjiWTAqNTYlsoi-pWynE4Zs1luAFIotg8Kqkz7y0MtayRcUKpY7Fwnl-4SXhkU_kXfROW7JTnCiJ0UwkWftBADp8="
+    }
+   ]
+  },
+  {
+   "claim": "The four organizers submitted a funding proposal to the Rockefeller Foundation in August 1955.",
+   "signal": "CONFIRMED",
+   "fact": "The funding proposal for the Dartmouth Summer Research Project on Artificial Intelligence was written by the four organizers (John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon) in August 1955 (dated August 31, 1955) and formally submitted to the Rockefeller Foundation.",
+   "sources": [
+    {
+     "title": "aaai.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEka_sRormEIPLQHgkw81vIzefj--bBGHgLBVwVv_bJG6PFvY7XoDC5xDERzxbVqFCPs0LYQj3TopeijG-9ePhJA_qqNNG_ZAVL42UR9SLUOc4AB-rjdoPz7lINrtJ7WLKKVv3TYwaVRufTXGCL-h-HqSu6LQZP2Fy-kbk="
+    },
+    {
+     "title": "umbc.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHo9VCMy34gSrtoJvUuyS2Enx5Bdv6EP-iFPD9PyLMu65MmdtAlWo-keYQjmmLqLKJNI9D0dUN9l6yzQSELaQqMeAiMSNw2fPno3kmmy4W951Aj0UMcnuFQBKYYJ1EbhSWwtX6eNwEFwA=="
+    }
+   ]
+  },
+  {
+   "claim": "John McCarthy is credited with introducing the term artificial intelligence.",
+   "signal": "CONFIRMED",
+   "fact": "John McCarthy is credited with coining the term \"artificial intelligence,\" which he and his colleagues introduced in their 1955 proposal for the 1956 Dartmouth Summer Research Project on Artificial Intelligence.",
+   "sources": [
+    {
+     "title": "puneettbhatnagr.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgxS_m_B2nfIAri-e18mOcKpp2EJlTQoC72s1JLOuqciOz9Rbi6mkxsXRDDOQoeERjdgBMwpqNxx8UP_BF_T2HcWfeRgXP9ebp8S1nwq0ET6XVbqsXxbEbJbzMpXD2ucwdUribIPEth-6DcTDnulC0N4divdS2X9LCQTfH9C8Vf-q7BwMWg9HhHXU5F_ZbOwcRwIXRDvIUGA=="
+    },
+    {
+     "title": "achievements.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH67z7ox9G9dQVEJ9jSNAKT_4iDnuVCDA64Hk4cejqFB7so4PuyXYtUFZkvThTGUrElrmbYr9XBiRV4-Q4gdxA1g3ably3MGmjdFSSB-Uzx006CECv7kGOR6AcNtyG53sYmyqQJWfMMJPPx82GBAFa7zaDBl9738rzGrlyArjKY"
+    },
+    {
+     "title": "fatherofai.in",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9Mupdv6cr66WBVWWpZOPAqWoupVQFOR9RvrwCkqz3RAw14cbOeWQj6c9tSdTRld1GIOQ_tT5uOKy7qZY2BNwz_SvrdNNDY57Zr52RU0Cso72S8rlu8u2PqeoSwKiOwBud1aHN0GWInK-OZJKy6Iq8QzurKG8rZV2RPfGGHJo="
+    }
+   ]
+  },
+  {
+   "claim": "Allen Newell and Herbert A. Simon presented the Logic Theorist program during the workshop.",
+   "signal": "CONFIRMED",
+   "fact": "During the historic 1956 Dartmouth Summer Research Project on Artificial Intelligence, Allen Newell and Herbert A. Simon (along with Cliff Shaw) presented the Logic Theorist, which is widely considered the first artificial intelligence program.",
+   "sources": [
+    {
+     "title": "shapeofintelligence.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFB2X2RFsTDQap1PoZaLb4PIZBYf1y3MtGxmod9O98xBB5Ygvtuo-9rAi04psLipJfOalQAn4pLHBfgutRlmP9d3qj_zm_3J_G0W7KBo7MMu6hJ_Q6T7fRtsYHE6cjqJ00gKPsTCwlAfp9eTDM3jEuD410t"
+    },
+    {
+     "title": "miraheze.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK1rvJ8qoAtuZFhvIjaS1DImfCJ1RmkQZFRcL-bLY-QPZOd5ng4QkBOQfda2oxqKtlB1p9Wwo1eLl7BwVozYzHdStt42CNG4rOM4_pOeibnFYlT3oEEpD61nbRovx2hZmm"
+    }
+   ]
+  },
+  {
+   "claim": "John McCarthy moved to the Massachusetts Institute of Technology in 1957.",
+   "signal": "PARTLY",
+   "fact": "John McCarthy initially moved to the Massachusetts Institute of Technology in the autumn of 1956 as a research fellow (or 1957 as a visiting assistant professor), later becoming an assistant professor of communication science at MIT in 1958.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHT8gTuQDTXVS2DCVr06ZvOasv5of7wBO8YVO2l9bFkwKO-70zOzzsB1ivS7z3wcZGSp8A2bwKQ8gkhJ3A-dFAMFMWzRpMoDLrmfGaOxta5L4HFtEXPXF4wbWPWhfoIeO3F7ysKEfV7wcdyVVDS8kFg6r5Ql76_"
+    },
+    {
+     "title": "computer.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrErUE-tnwgTPm6EREl3aahHnF6O8k4a6Og3s6vVAzU8JHEvZf6c0SHOBB6AuIEgrcMukRRHAu51n7JLI-s18EAWwNhrdgABPvsAEszib2ZzH1W_p8Bj_ytJmctRyVQ0lptuf4YQQWxjE="
+    },
+    {
+     "title": "mit.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHj9bD3s6uzwgO_l-C2pfZpJ8TJY0JeKNbfejmgEBYrk8Oj2JEY9FVHb8UMjIyXyExqyqvSiafayoe4Rf6NFIXUjILYJ5Ml-rkJHBRNEcQhZN1ocFUNrQzEJLGEfRzTh8U-9DCuy2fsMw=="
+    }
+   ]
+  },
+  {
+   "claim": "John McCarthy moved to Stanford University in 1962.",
+   "signal": "CONFIRMED",
+   "fact": "John McCarthy moved back to Stanford University as a full professor in 1962, after previously holding a short-term appointment there in the 1950s.",
+   "sources": [
+    {
+     "title": "stanford.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGZmsK9y2a6YiQZ5K84M_9f64CXxX0p_MY3KNL0cBkXOA1zseV2ngbxvfUreEJcQTgWEF_lJjv9HMhwiEEqHvWPahWASS1YmBu02yHWecC99Lo5OVvh0w3Jkie7VEnr-E_kN9Q7CZDaOSuFb6igvE9D97GQWdPHCm0MCrg9xHJIazpT4jx"
+    },
+    {
+     "title": "stanford.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG941Hr26PssEMwUnp1536EZ9X_KGOpiBud8ebZq_XQVohd0mms5ijejnblkMXh30I1GV_hDAnXS_Gm79Vd4Zoqlh-JRRUkpwDuizF_igDVDRAAGsOIYkcXGaUkaK03p8VfZJY_"
+    }
+   ]
+  },
+  {
+   "claim": "Minsky and McCarthy together founded the MIT Artificial Intelligence Project in 1959.",
+   "signal": "CONFIRMED",
+   "fact": "John McCarthy and Marvin Minsky cofounded the MIT Artificial Intelligence Project (later known as the MIT AI Lab) in 1959.",
+   "sources": [
+    {
+     "title": "lerandom.art",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9zE_JgGDmT7Bh7ldyDvGS4T-5DIzODD1mG47JYUl5gIufIWGMPGfkKNoMxqm9K4QVlutBa_DgZgQuctBmNQ7Ed1N7L8sYWcvSfZfPxxJpk_rJf_UF0m4uFbZOsTpL52OEgVSLCfoZCUVDHJvpzr_oKfWYqYCHF-gzA6DN8zcALIx6keNDvBD7ZEI7h4Q0roR5rgzscPW1uPnuuLQ8TyKiF_61"
+    },
+    {
+     "title": "aiws.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpum6-rLFzE38H8V-0mIC44zA-Km2XSV1Io3N4CYSbdsmaK1aEvAXtui-OTdejAlpRWDUu3SE9fBGZDl_3JhAtpJySnm7d6mLfaOH6kK2DFzLjKMNoOjSepjCjEne_P-WPtFOmaa1QMR45_lb490o90D6r7uPd91EYTiYuYsttOZAYR9bgTc2BQu3z-8cyL42oPxRAk0ckkbAju56sk107Eab__qD3Az9mN-O6uiufCNrV-3IKAYo1iwAfVjNrZRtoiiMWui4iJQHKOJ3pxWg="
+    }
+   ]
+  }
+ ]
+}

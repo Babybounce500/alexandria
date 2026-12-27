@@ -1,0 +1,123 @@
+{
+ "id": "artificial-intelligence-ethics-safety-law-autonomous-weapons",
+ "title": "Autonomous Weapons",
+ "checked": "2026-12-27 03:24:02",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The United States Navy fielded the Phalanx Close-In Weapon System from 1980.",
+   "signal": "CONFIRMED",
+   "fact": "The United States Navy first installed and fielded the MK 15 Phalanx Close-In Weapon System (Block 0) in 1980 aboard the aircraft carrier USS Coral Sea.",
+   "sources": [
+    {
+     "title": "navy.mil",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHI82UvuENXqsQip12DP-LOXHyK0PmlmzbadC_FLG-bVzAdSw8rSX8FwdBZM2HRuFulpxs37uILIDPcH9qvUV4gy8RQAnxqmU7TSJ3vQIN0BdpOeim_46tSxOII2H7_Cyn_s0SjeYHuDRNtiWeTgxWsHeAxvz_A0_z6hlz9ERojsOIY6ONQisqeXDzwbCa107ABoqW9BWe_6hzY4NuU4_NaL7V2VxyqDVNBUHhV"
+    }
+   ]
+  },
+  {
+   "claim": "A 2021 report by a United Nations panel of experts described the use of a Turkish-made Kargu-2 loitering munition in Libya in 2020.",
+   "signal": "CONFIRMED",
+   "fact": "Released in March 2021, a final report by the UN Panel of Experts on Libya described how retreating forces were hunted down by unmanned combat aerial vehicles and lethal autonomous weapons systems, specifically mentioning the Turkish-made STM Kargu-2 loitering munition used in 2020.",
+   "sources": [
+    {
+     "title": "westpoint.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFl6wFAWXqUYskJdaBnHXxQwr_gj8joLHsKtvOZqvjMD8_r4-qYty-X_5BIkVUBGU5r6djY3iJUC0CPx2OcYHHay_WwJf3XWeiYfqseHRZRIZqov1OXd7-w3kHM9FzGBQAuQEwptso_GtBaO_jI_f8wRl1-FMj0lIRwLg0n-H5S8eU="
+    },
+    {
+     "title": "incidentdatabase.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWjthqEYNhoWV9XUi6VKRbvMD_9ELXZOs88VyWYANZmzoNY7JuBZNIicdbTU6EhdS4nxFWwM5KUoyje_WE8wgYPpqsCsPrSpZkZOnoZA8qnu6q7J2SXE4tv_uQC3DXCA=="
+    },
+    {
+     "title": "ploughshares.ca",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESsyvHWqEkJQfhAxG9ukmqEjtP6OfUdTAsm4n4NzYkJuG02MlIoswJX2cp9ZOH_1wmI-XMFfMlGkS3oiY1KMOO2_poQF_XoXgCLCFmtr9NnA-_h0mzLuD3GtAHYuQ7xuygO0UGyEXdmwv1l5brr1OYQkPHZnRk5aIV-yjQnNt2zizhULk="
+    }
+   ]
+  },
+  {
+   "claim": "The Convention on Certain Conventional Weapons has hosted informal meetings of experts and states parties to discuss autonomous weapons since 2014.",
+   "signal": "CONFIRMED",
+   "fact": "The Convention on Certain Conventional Weapons (CCW) held its first informal meeting of experts on lethal autonomous weapons systems (LAWS) in May 2014 in Geneva, following a mandate agreed upon by states parties in 2013.",
+   "sources": [
+    {
+     "title": "unoda.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGRJgiMTiKOWzMr-7Dp6UgS0VL1aJIVs9L9E3ZQfimdumz_GxKM4KyXgQ3NN1jsHvbTq5CkRgWZyWFGCMOwzDtUz-KmHFaXu9cpR3VUHW6YGk43rbItbmrajS7rzbbofsFdauDvu5VLpeefg2trifuB5nZqBMy7Xaf16_kPeAhpMz7FcLK4xcixLVunHRKarEArZz5zLKf5BY-wYpxDA=="
+    }
+   ]
+  },
+  {
+   "claim": "A Group of Governmental Experts has met to discuss autonomous weapons since 2017.",
+   "signal": "CONFIRMED",
+   "fact": "Established in 2016 under the Convention on Certain Conventional Weapons (CCW), an open-ended Group of Governmental Experts (GGE) on Lethal Autonomous Weapons Systems (LAWS) has held formal sessions to discuss the topic since 2017.",
+   "sources": [
+    {
+     "title": "amazonaws.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwInhPtMpcxTEuhOckZCT5E7F6Q4cFE0LuwZAsuSgOqWOkrabxtlehtDEF1GOGrTxyInT3zfmbxyqA58DuSrThKBE3wQrfTOl19lylc2kB4DYkVTUOfKOs1FOg1h-HbrmXOB44dko_NN08-Ax2BpNL9i2PdMbc-6byvcnj5PlANFpC5f43ybdWZYc40d4YSs7PHgsuLfYRgUvuZazo8dntzr6m_oq1ju3gee2KZrM9C-ax5eOEwcxwF8rEo_i83I0Wm8xyXFVhe2EXcfnZS7mH8SSuqQrhy5pI"
+    },
+    {
+     "title": "sipri.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRRRAIAFatUBteBVy7N5osaEHHvJgVg6tiz3duwZYZa3tahj7zdx5Qi4UepKzBX4dC4dNqTeYtgW36OI20KPh94eTYV57jpscPlVUgZOLuktPuMwr4oKmrT_r-Kppuohlv0YYcO4CSi0Nh9oMXApQGC20="
+    }
+   ]
+  },
+  {
+   "claim": "The United States Department of Defense issued Directive 3000.09 in 2012 and updated it in 2023.",
+   "signal": "CONFIRMED",
+   "fact": "The U.S. Department of Defense originally issued Directive 3000.09, titled \"Autonomy in Weapon Systems,\" on November 21, 2012, and subsequently reissued and updated it on January 25, 2023.",
+   "sources": [
+    {
+     "title": "whs.mil",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFRHQ0U3B-4xUir6Jqbd6Us7dsZ9GU4aq_0RZqnlvOtjJTUtcdPKfg20iWn61i09J6HJW8QLd5E5pyE6ygWyd1wEBOxYyX54ss1bm63lC8f7oFIBABh7GfroPkKKJ9uEBu2HOYMzyE9eTQxIzwuBamnc-Nfx01-LhCGLooAEya"
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSnwqguZK2O5G4qWtXxAQH20Dw9SHrOxWHPBJb3xyG58o404evc5RY_7gldo4_MQvW6v-VqcT9H3N3E0PY59RNQKOCs0CWghk-svj52VdlFp-OR8p-UbEXkFiirHYXHxmgFOLB_kSrJKMkCKdwiNMtBJ0nEYHKKov2Nw=="
+    }
+   ]
+  },
+  {
+   "claim": "The United Nations Secretary-General and the International Committee of the Red Cross jointly urged states in 2023 to conclude a treaty by 2026.",
+   "signal": "CONFIRMED",
+   "fact": "In October 2023, UN Secretary-General António Guterres and ICRC President Mirjana Spoljaric issued a joint call urging states to launch negotiations on a legally binding instrument for autonomous weapon systems and to conclude them by 2026.",
+   "sources": [
+    {
+     "title": "un.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHle3KJEQQm8qwKdAnLKD8pmONcUWvLPsYC6cItz2VHUm0jbhEu_bxYz2xcanbQdiFGi_c60Zwou9-SW0H19I7N_wjvuRYmrD3cC7b3TXzewijt0gVtHsrfaaAYuy_gGJC4UQ=="
+    },
+    {
+     "title": "icrc.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrUsymK9thGU36P9RvrWb7l8l0pDUpEqnhJMQGycC_xkGrVWwj8ynsmLeu8pYrMiQpV9n8bqGoTJYce5kIOgBro0RrBWKeGJs0b87QsSSW-_RPQhaZYPpuwH8IvkKFLLdmzIB-hiqruULy2VpqxBQT5LgWMVjY16ZMTiLa1PHjrvoTzUNOD_8VUoTUYJV5DnezA9qr1R8qiXSeI1YxBJoWmanTTcKw8WM7jymulClmbA=="
+    }
+   ]
+  },
+  {
+   "claim": "The UN General Assembly adopted its first resolution on the subject of autonomous weapons in December 2023.",
+   "signal": "CONFIRMED",
+   "fact": "The UN General Assembly adopted its first resolution on lethal autonomous weapons systems, designated as Resolution 78/241, on December 22, 2023.",
+   "sources": [
+    {
+     "title": "unoda.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwf85RLHJWf07Y_mVihROoE1D64oWUgn1QNUMSeKhlpJU2njwoIV2HKIwoqIQIfSWF9BBJxP7cCRBx-L1lv6RppeXZ4sODeMzbWFemDX7YVhWHslD5m3egWIF1YAT9BUU3hIcdr8azvwknCilgy_X68qgXBb8xFTz2jokAqPINZkj7BOh54wvcMBLXS6hNGLHND3_XiQ23FutfHZzkjINuwJKy"
+    }
+   ]
+  },
+  {
+   "claim": "Autonomous weapons are defined as systems that can select and engage targets without further intervention by a human operator once activated.",
+   "signal": "CONFIRMED",
+   "fact": "According to U.S. Department of Defense Directive 3000.09 (initially established in 2012 and updated in 2023), an autonomous weapon system is formally defined as a weapon system that, once activated, can select and engage targets without further intervention by an operator.",
+   "sources": [
+    {
+     "title": "csis.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGo_ixrckyDEX_YWxtqvYiUgl52Z8i23Lt2Uxwp7z2_5MR3JOd2KFy6YBP2a2w2FykAVPs7NJI4Hl37W8FwJDWGsQWH7yBjsOetMKSJA86Rp_SJOZkmUKHw6x2Jxcgo4tIAizRE0uew3iFUck8IrPlxouaPVNv6x44Gjm1Ltvgxnjsg8XdBgHHIHwrLIqbj-RU"
+    },
+    {
+     "title": "whs.mil",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTa4fuztLUL2wy5Dv-rkVDzGVhvAQkNNahyx8jTS0pM2jwqKSBrmZxAKJWAP0RsxVAKCvUJvzLUtnJHS1hEST91_FDgIMZiIUx0Vwk4TNG-BSll-KuXpbhK36nwaO65u96PZ9dYjGyphTQ7-F7pE3Yqx-t1XUKqlIFB_-AmVT6"
+    }
+   ]
+  }
+ ]
+}

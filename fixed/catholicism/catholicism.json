@@ -1,0 +1,33 @@
+{
+  "id": "catholicism",
+  "title": "Catholicism",
+  "path": [
+    "Catholicism"
+  ],
+  "tier": "sensitive",
+  "markdown": "Catholicism is the largest branch of Christianity, centered on the authority of the Bishop of Rome, known as the pope, and the communion of churches in full union with the Holy See. Its adherents are called Catholics, and its global membership exceeds one billion people. The tradition traces its origins to the ministry of Jesus of Nazareth in first-century Judea and to the apostolic succession claimed through Saint Peter. Catholic doctrine is expressed through Scripture, sacred tradition, and the magisterium, the teaching authority of the church.\n\n## History\n\nThe early Christian community in Rome developed under the leadership of bishops who claimed succession from the apostles, particularly Peter, whom Catholic tradition regards as the first bishop of Rome. Christianity became legal in the Roman Empire after the Edict of Milan in 313 and later became the state religion under Theodosius I in 380. Ecumenical councils, beginning with Nicaea in 325, defined core doctrines such as the nature of Christ and the Trinity.\n\nIn 1054, the East-West Schism divided Christianity into the Catholic Church in the West and the Eastern Orthodox Church in the East, primarily over papal authority and the filioque clause. The Protestant Reformation in the sixteenth century, initiated by figures such as Martin Luther and John Calvin, led to further divisions in Western Europe. The Catholic Church responded with the Counter-Reformation and the Council of Trent, which reaffirmed Catholic teachings on the Eucharist, sacraments, and papal primacy while reforming clerical discipline.\n\n## Doctrine and theology\n\nCatholic theology holds that God is a Trinity of three persons: Father, Son, and Holy Spirit. Jesus Christ is understood as both fully divine and fully human, whose death and resurrection provide salvation. The church teaches that divine revelation comes through both sacred Scripture and sacred tradition, interpreted by the magisterium under the guidance of the Holy Spirit.\n\nCentral to Catholic belief is the doctrine of transubstantiation, which holds that during the Eucharist the bread and wine become the body and blood of Christ while retaining their outward appearances. The church also teaches the Immaculate Conception of Mary, her bodily Assumption into heaven, and the communion of saints. Salvation is understood as involving both divine grace and human cooperation through faith and works.\n\n## Sacraments and liturgy\n\nThe Catholic Church recognizes seven sacraments instituted by Christ: baptism, confirmation, the Eucharist, penance, the anointing of the sick, holy orders, and matrimony. Baptism is normally administered by pouring water and invoking the Trinity, and it is considered necessary for salvation. The Eucharist, celebrated at Mass, is regarded as the source and summit of Catholic life.\n\nThe liturgy is governed by liturgical books such as the Roman Missal. The Mass is divided into the Liturgy of the Word and the Liturgy of the Eucharist. While the Latin Church primarily uses the Roman Rite, the Catholic Church also includes Eastern Catholic Churches that celebrate liturgies such as the Byzantine, Alexandrian, and Antiochian rites in full communion with Rome.\n\n## Church organization\n\nThe pope, as Bishop of Rome and successor of Peter, serves as the supreme pastor of the Catholic Church. He is assisted by the Roman Curia, the central administrative body of the Holy See. Cardinals, appointed by the pope, form the College of Cardinals and elect a new pope when the office becomes vacant.\n\nBelow the pope, the church is divided into dioceses, each led by a bishop. Bishops are successors of the apostles and govern their dioceses in communion with the pope. Priests assist bishops in parishes, while deacons may assist in liturgical and charitable functions. Religious orders, such as the Franciscans, Dominicans, and Jesuits, follow specific rules and charisms under vows of poverty, chastity, and obedience.\n\n## Mary and the saints\n\nCatholics venerate Mary, the mother of Jesus, as the Mother of God and the greatest of the saints. Devotions to Mary include the rosary, the Angelus, and various feast days throughout the liturgical year. The church teaches that Mary remained a virgin throughout her life and was assumed bodily into heaven at the end of her earthly life.\n\nThe saints are men and women recognized for their heroic virtue and faithfulness. The process of canonization involves investigation into a candidate's life and the verification of miracles attributed to their intercession. Catholics pray to saints as intercessors, not as objects of worship, which is reserved for God alone.\n\n## Social teaching and contemporary issues\n\nCatholic social teaching emphasizes the dignity of the human person, the common good, subsidiarity, and solidarity. It addresses issues such as economic justice, care for the poor, the sanctity of life from conception to natural death, and stewardship of creation. Papal encyclicals have shaped these teachings over the past two centuries.\n\nThe Second Vatican Council, held from 1962 to 1965, introduced significant liturgical and ecumenical reforms, including the use of vernacular languages in the Mass and greater engagement with other Christian denominations and world religions. Contemporary Catholicism faces challenges related to secularization, clerical abuse scandals, declining vocations in some regions, and growth in Africa and Asia.",
+  "related": [
+    "Christianity",
+    "Pope",
+    "Eastern Orthodox Church",
+    "Protestantism",
+    "Vatican City",
+    "Christian theology"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 03:32:49",
+  "gate_problems": [],
+  "fix_notes": [
+    "quellen: keine URL und keine [1]-Zitate (Quellen fehlen)",
+    "sensibel: volle Prüfung nötig"
+  ],
+  "mech_gate": {
+    "words": 836,
+    "h2_sections": 6,
+    "has_url": false,
+    "has_citation_1": false,
+    "verify_count": 0
+  }
+}

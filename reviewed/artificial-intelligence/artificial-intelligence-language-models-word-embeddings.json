@@ -1,0 +1,31 @@
+{
+  "id": "artificial-intelligence-language-models-word-embeddings",
+  "title": "Word Embeddings",
+  "path": [
+    "Artificial Intelligence",
+    "Language Models",
+    "Word Embeddings"
+  ],
+  "tier": "normal",
+  "markdown": "Word embeddings are numerical representations of words as vectors in a continuous, high-dimensional space. In this representation, words with similar meanings or usage patterns are positioned close to one another, allowing mathematical operations to capture semantic relationships. The technique converts discrete linguistic units into dense vectors that machine learning models can process, forming a foundational component of modern natural language processing.\n\n## Distributional hypothesis\n\nThe theoretical basis for word embeddings is the distributional hypothesis, which states that words appearing in similar contexts tend to have similar meanings. This idea, articulated in mid-twentieth century linguistics, suggests that a word’s meaning can be inferred from the company it keeps. By analyzing large corpora of text, algorithms can identify which words co-occur frequently and arrange their vector representations accordingly. This principle distinguishes distributional representations from earlier symbolic approaches that relied on hand-crafted rules or discrete taxonomies.\n\n## Early vector space models\n\nBefore neural methods, researchers represented words using sparse vectors derived from term-document matrices, where each dimension corresponded to a document or context feature. Techniques such as latent semantic analysis, developed in the late 1980s, applied matrix factorization to these co-occurrence counts to uncover latent semantic structures. These early models produced dense vectors but were computationally expensive on large vocabularies and often struggled to capture fine-grained syntactic relationships. The shift toward predictive neural models in the 2010s addressed many of these limitations by learning embeddings directly from prediction tasks.\n\n## Word2Vec and predictive learning\n\nWord2Vec, introduced by researchers at Google in 2013, popularized neural word embeddings through two architectures: continuous bag-of-words and skip-gram. The continuous bag-of-words model predicts a target word from its surrounding context words, while skip-gram does the reverse, predicting context words from a target word. Both use shallow neural networks trained by backpropagation to adjust vector weights so that contextually similar words occupy nearby regions of vector space. Training is performed on unannotated text at scale, so no linguistic annotation is required; the prediction task supplies its own training signal, a form of self-supervised learning.\n\n## GloVe and matrix factorization\n\nGlobal Vectors for Word Representation, or GloVe, was developed at Stanford University and published in 2014. Unlike Word2Vec, which relies on local context windows, GloVe constructs a global word-word co-occurrence matrix from the entire corpus and factorizes it so that the dot product of two word vectors approximates the logarithm of their co-occurrence probability. It is not a neural network in the strict sense but a weighted least-squares regression, and it combines the global statistics exploited by matrix factorization methods with the predictive properties of Word2Vec. GloVe vectors are often evaluated on word analogy tasks, where vector arithmetic is used to test relationships such as gender or capital-city associations.\n\n## FastText and subword information\n\nFastText, released by Facebook AI Research in 2016, extends the skip-gram model by representing each word as a bag of character n-grams in addition to the word itself. This allows the model to generate embeddings for out-of-vocabulary words by composing vectors from their constituent character sequences. It is particularly effective for morphologically rich languages, where words share prefixes, suffixes, or roots, and for rare words that appear infrequently in training data. The subword approach captures both semantic and orthographic similarity.\n\n## Applications and limitations\n\nWord embeddings serve as input layers for downstream models in tasks such as machine translation, sentiment analysis, named entity recognition, and information retrieval. They can be used as static features or fine-tuned during task-specific training. A widely noted property is linear regularity, where vector differences between word pairs encode relational patterns, though the consistency and interpretability of these patterns remain subjects of study. Limitations include the difficulty of representing polysemy, since a single static vector must serve all senses of a word, and the tendency to reflect societal biases present in training corpora. Later developments such as ELMo (2018) and transformer-based models like BERT address polysemy by generating word vectors that depend on the surrounding sentence.\n\n## See also\n\n- Embeddings\n- Natural Language Processing\n- Language Models\n- Tokenization\n- Transformer (deep learning)\n- BERT (language model)\n",
+  "related": [
+    "Natural language processing",
+    "Distributional semantics",
+    "Neural language model",
+    "Transformer (machine learning)",
+    "Latent semantic analysis",
+    "Word2Vec"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 02:53:15",
+  "gate_problems": [],
+  "status": "review-sonnet",
+  "review_notes": [
+    "GloVe-Beschreibung korrigiert: kein neuronales Netz, sondern gewichtete Kleinste-Quadrate-Regression auf Log-Kookkurrenzen.",
+    "'unsupervised' zu self-supervised praezisiert.",
+    "Neu eingefuegt (ohne Quelle): ELMo 2018, BERT."
+  ],
+  "quality": "freigabefaehig"
+}

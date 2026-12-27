@@ -1,0 +1,101 @@
+{
+ "id": "artificial-intelligence-agents-and-robotics-autonomous-vehicles",
+ "title": "Autonomous Vehicles",
+ "checked": "2026-12-27 03:19:57",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 6
+ },
+ "claims": [
+  {
+   "claim": "SAE International's standard J3016 was first published in 2014.",
+   "signal": "CONFIRMED",
+   "fact": "SAE International first published its standard J3016 (*Taxonomy and Definitions for Terms Related to On-Road Motor Vehicle Automated Driving Systems*) in January 2014.",
+   "sources": [
+    {
+     "title": "templatelab.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNRn0RSEfTUXsuZYNves3PLD3pA65ddWv1Er1Jq1UDicm6saxyxSQXQRqtCxV355dOYYG48HFOVx_h9OV2qHnnrBvwwXHyvK_GvrcA1oXEuYQT6JPTOrP1gdR7pJTYEdY="
+    },
+    {
+     "title": "sae.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqz8O0UfTqmhDISjDhhLLL2Jw74oJSZTqXVtrBTj7duqZfBG5bgJE968JXRl-E5CVAtLSYUlCnqm3V_Ye_0O-VK5hDgh7BvPpcD33FUzgJ-QBjT1N_GM8tTil7bRDKz9aoYBjmeBCeHDRkmGOyG3Awmf_W-YeXYsz1F57bI0Tg7BV9_ktW2CdvIA02MC6aaab1VBCTE0o2IFu7jSbjWfbx9NdDsxSl1H6hOmnH3xb7Jr_k28zPDgKTFW36KX7c89UC"
+    }
+   ]
+  },
+  {
+   "claim": "Ernst Dickmanns's vision-guided Mercedes van drove on empty roads in Germany in 1987.",
+   "signal": "CONFIRMED",
+   "fact": "In 1987, Ernst Dickmanns's vision-guided Mercedes van (VaMoRs) successfully drove autonomously at speeds up to 96 km/h on an empty, unopened stretch of an Autobahn in Germany.",
+   "sources": [
+    {
+     "title": "eraofai.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfGbyYRxmNtYNeCZL9iTRxc5zi9kppdF_bbVQIL9J06VDJoKgIV1BNZ7BT8plgV6EQy2dJapO7h79NasoASH57WKbPrbsVJtKgmtd5H2DOcCo3JNLVZyRhnHTXWSGHlMoCmEeff5A="
+    },
+    {
+     "title": "driverless.news",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOiZQUA4I_HQK_txshr6fUfDR4a0AkAAMBrcmJo4vpuUrR2S-TDYSi6mzBT3A_vbtE0oE1SSiUyDW5wjs1Gi4mPiid1BCcbanUWUwOO74YIqWk_YH7phVYm03IisPkgHVOvjxOdUKxiqj5MknRxQ5Qlec4jX5OVs4iAihqDX2IuA=="
+    }
+   ]
+  },
+  {
+   "claim": "Carnegie Mellon University built the Navlab vehicles.",
+   "signal": "CONFIRMED",
+   "fact": "Carnegie Mellon University's Robotics Institute developed a series of autonomous and semi-autonomous vehicles known as the Navlab project, beginning with Navlab 1 in 1986.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbWszaz50v11tAjSpaCA0_24HBgXErAJlSYWre721qgaBbdAuh9-BynTRQ7mVXQq-5iUvhcISRE4kZFKq9DY7Btjvahp5ZtT1vNpB5pjNhUcMYJsGl5NGS5GE="
+    },
+    {
+     "title": "cmu.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOaJqU4lCZbMOHC3IKcfVFTimNMT1oflP6kt1p8iyNZ4ezoG8dfovBJ5IMNEbw55wJvBLlKe-jRCBCQOCeP2MqZ8bJwdqV9wZB7dUh86ssqRVp1JeufyQcRVIMNkVD8Wxrl9GYYtSwZSzoXOERkGKdMA3ExUAMgwxm-Y51Y8s="
+    }
+   ]
+  },
+  {
+   "claim": "Google began its self-driving car project in 2009.",
+   "signal": "CONFIRMED",
+   "fact": "Google officially launched its self-driving car project (later spun out into Waymo) in January 2009.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4rOkuRz9AROojZPInM40k2DAmsQF6W9YETsKvBg9b7gBJVDghZU-s0JqAszpuJU7BJiTF-QJa6n91vs_JSEQbZHJTf-UJ3cQDJTPdj0c3DYPay6UjX6HD"
+    },
+    {
+     "title": "britannica.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKVIEf-9bDGGBBAzwJqLJX6esYLiIi0t6eRmZ2ApBdNB6oKONdliD4MtELe0Aq-_FTdbtOD4-t2TH9l_Zv_tIYNQ9OXXbjlfutsnBb62eHnTuyoWVZ91srqL64"
+    }
+   ]
+  },
+  {
+   "claim": "Google's self-driving car project became the company Waymo in 2016.",
+   "signal": "CONFIRMED",
+   "fact": "Google's self-driving car project officially graduated from Google X on December 13, 2016, to become Waymo, an independent subsidiary of Alphabet Inc.",
+   "sources": [
+    {
+     "title": "britannica.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHx8D7ib2bYVWYhzhu_JApOUMVOLF8m5pH3A7gobPpT4OoFW3Cxig3TZtBOvVRacNh1nIZ-0JylpVwkdByScF4_DLu7qZe3OrlRGs8T5EBZ3MOh8YLLZl_gub0BOQ=="
+    },
+    {
+     "title": "x.company",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzLMoUVHGbYsr29AZIwcqnYGspFKPntcuxV6nWUgWAeCPzCfNEvSVkPmXyVZz-KcBvKKYuUtj2UdUIDyIwCLSHmatweVxg57VOk4rvrHI1GfMOh2jtRhY="
+    }
+   ]
+  },
+  {
+   "claim": "Cruise's California permits were suspended in 2023 after a pedestrian was dragged by one of its vehicles.",
+   "signal": "CONFIRMED",
+   "fact": "In October 2023, the California Department of Motor Vehicles suspended Cruise's autonomous vehicle permits after one of its robotaxis hit a pedestrian and dragged her roughly 20 feet in San Francisco.",
+   "sources": [
+    {
+     "title": "cbsnews.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFui1aa9JgssTT6uEUjpkiPvno1cIbVRdu987OXhTvSP3CvBmhu_kk9XEUy6inArPOlkEN98mkSFY4rI0LlBbB9RD_yZtao7L1YmAmyXnJ5CkADDuBp-7Xvtdt9I6xkfsM8uiyhl7Nii0Zl2ZUDKpvggSXMqaMLEe5RCHX9ZQwbZnxEdAHUfKoRVOdI5-sgbYsXh3beLabij1loUcE1X3-Pt6_tvpPFeiPGOU1AA-ugz_ONigTgISKwq_T_"
+    },
+    {
+     "title": "smartcitiesdive.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7Md2-F-q-3OOyQbzFyVQ_Lh33YY-dviE6768lIuzAOkyx01FNmfqER6ss6E4EWKBEtNdXbFPS6gx3UPD92hPBJaqFYQPmpqwc5586_pfzL2OwlHCjPbhMMcJgIPTaushIBCTpZ78zz8tmXTHy768eF-LkkhePDbWLEbQvILJq71hJVJPGe6MMyZuw_caiZ3gEItLOnc5cPKLj5HplnJnyCrbaNpkMDSPmNG1fDEIFss-TnDN2GzlXlapDMMGc5A=="
+    }
+   ]
+  }
+ ]
+}

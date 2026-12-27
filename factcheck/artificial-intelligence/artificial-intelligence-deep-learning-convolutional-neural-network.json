@@ -1,0 +1,131 @@
+{
+ "id": "artificial-intelligence-deep-learning-convolutional-neural-network",
+ "title": "Convolutional Neural Network",
+ "checked": "2026-12-27 03:22:56",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The neocognitron was introduced by Kunihiko Fukushima in 1980.",
+   "signal": "CONFIRMED",
+   "fact": "The neocognitron was introduced by Kunihiko Fukushima in a seminal 1980 paper published in *Biological Cybernetics*.",
+   "sources": [
+    {
+     "title": "rctn.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDGOmC35KbpqH2gjeHQ_jlx8G4vzaPtXls-kL_dzgD9RhaKKyHYHklOsZrdIjL3I6XX6mBRIgN-W57g0LgSwe3BsmiGzu1NmFN3gQ42H-5ViUEMQTIlgay1OCIH42c6YiYvoerJ7yPJS4-3tTGCQg="
+    }
+   ]
+  },
+  {
+   "claim": "Yann LeCun and colleagues applied backpropagation to a convolutional architecture for recognizing handwritten digits in 1989.",
+   "signal": "CONFIRMED",
+   "fact": "In 1989, Yann LeCun and colleagues at AT&T Bell Laboratories published a landmark paper applying the backpropagation algorithm to a constrained convolutional network architecture to recognize handwritten zip code digits.",
+   "sources": [
+    {
+     "title": "lecun.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqZQ65TjGOD5p7H2_UdgaegpP5rXmDv71ZG6BGi4xYrVx0YJkWLQsGmEDVcw8JEHuLAfIDc6x4u54JwCbdQKk4sf7wJLUe3C78EmdSPwI1gk1OOW5fqk3Ttmd4j7Pxs5PKYDUW4oIvfg=="
+    },
+    {
+     "title": "jerrycards.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAsE2XreGHcxmPlJgSMZErWW1tBPMTp6V_UCaQ18q949thkonehljhiQUD15-k0AugI3akb7MEYYtD061p05W1ZlQBa4t4K-t_Axw6SyHyIG3DH2icWAVXREZXot8fGi5dd2BhZ8FpF3wPyL7ROnMOQ8Tr7cCubzy3fxrfHo1Oqre-cCX9UjKQVIVvsqN7NjZYsAhOpJSXpAVJ6A=="
+    },
+    {
+     "title": "vercel.app",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFk8l5Z0v2mclredZxIih-j8UPXRRqV6s_Mu96pBoR5lLJo1X23DNAMvXPm5oPq6yXMNphGYeM-MsOQyG1mQ7EzOuHT8Kx484zfFADxo4hrhim9Bx2QQw=="
+    }
+   ]
+  },
+  {
+   "claim": "LeNet-5 was released in 1998 and was deployed to read digits on bank cheques.",
+   "signal": "CONFIRMED",
+   "fact": "Released in November 1998 by Yann LeCun, Léon Bottou, Yoshua Bengio, and Patrick Haffner, LeNet-5 was a pioneering convolutional neural network deployed commercially to read handwritten digits on bank cheques.",
+   "sources": [
+    {
+     "title": "storyofai.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAmZ5ewqYygYIYZ-ODj2AAafhm4mOUiQkvzoERqNVUTCzm9t0L8AQh3fKQydOYVlTOP4WFT79S-eNb01emCmdbbV41Tgjmdfmwzwy-5a_jrJ6bwFHHkOGIV8-vLzbGmxLsR5Rw"
+    }
+   ]
+  },
+  {
+   "claim": "AlexNet was developed by Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton.",
+   "signal": "CONFIRMED",
+   "fact": "AlexNet was developed in 2012 by Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton at the University of Toronto.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_0fwV1vgvyyBr-aUDhskgFFGyo6J2GOHQNz5mbGVnNBWF95U8JYvzSLV19U9schl9rG86eYpPLGQpaUvQAYDMF83ODsm8opOfMlTGOOym0-F0fZoCRtZOEVM="
+    },
+    {
+     "title": "cobuildx.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4wDNlC6S2DQoZlVb1ot_HR8R_wmg8JjhZfo4CN7o6JYEnOdDzPc9koSv87SjlMK-9kOzgO4yWuB_Q1aDay5cdxJPpgtDZhwqldxfvu3GEkweTVeEiUsie"
+    }
+   ]
+  },
+  {
+   "claim": "AlexNet won the ImageNet Large Scale Visual Recognition Challenge in 2012.",
+   "signal": "CONFIRMED",
+   "fact": "AlexNet, a deep convolutional neural network designed by Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton, won the ImageNet Large Scale Visual Recognition Challenge in 2012 by achieving a top-5 error rate of 15.3%.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE25OT3NzcdRDbLIr1iMIiVFkreNifGF8-C8nShX8gfRR1Yv2mU14-X2IVq5oAfcykkHYWXMSjZdqNKfBRv2J8Uo5j-OPbdf1-5QUUjcf7odzMq2YKZMaGKzChKAdcIDG4="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETRV9X_diPqErxDoybWNseASXc4PHSFhcU6pxwAKXArWmZEkzTrnECl7YjcQ1HiZhg4OPAagEwwYF4iTrXhBSF394kIeLvzJc2lrkdrlfe0YGRwV6gnfjc-vk="
+    }
+   ]
+  },
+  {
+   "claim": "VGGNet and GoogLeNet were introduced in 2014.",
+   "signal": "CONFIRMED",
+   "fact": "Both VGGNet and GoogLeNet were introduced in 2014, when they competed and achieved top results in the ImageNet Large Scale Visual Recognition Challenge (ILSVRC).",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEid8Bg0nyXupsH1PW_l4aqqBs8w6nL-1wVJyOBVQTl261zmfj2UxUIeONCbfXIAujQa-VR3RZ-L73Kc6njMHWsXpkcShP872EJscb-Ue_eGibcQVItPlAVuijJMOu8O1TCfjMqejExr_au7b-a-P9zJRQeiE82hCg9RxWFxunDQL-EGSrY0qRwJQZSJa3AQuie1wSPK880boIptzeVrq77QoWfFTgxfQYhTmxamQly5LmCceqY1dvjX3VTliiAV04QCVwM_nlkPu_TGsQ="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsJF3639vRjEoTWsaNNfbgeAFo3eYAbsld7HKR4rlQe8_9jZhLHMLz0uHdzRxTe-BuNiP-EAgetrLH7dPNIfAtbP5IsuE1DhR3XqjxeEk-babUnozmwrLWUg=="
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlKe9ML3-nfuKpZgF-2aWAwn34TCkqS0bR2OLPbzqswpQN4vF8ZPBjdbYaFU0s9MBHf0qJE59kmmFyqf56B2bkBfAb-vwItCPrDH8oMQYnAgDiF3Y="
+    }
+   ]
+  },
+  {
+   "claim": "ResNet was introduced in 2015 by Kaiming He and colleagues.",
+   "signal": "CONFIRMED",
+   "fact": "ResNet (Residual Network) was introduced in December 2015 by Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun in their seminal paper \"Deep Residual Learning for Image Recognition\".",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-Y5-8ccwjzIa1YTpupCYlZ7zZWjMTjYLyyTZ8TGM0F12bb6unwCj7K8CXK-Z5oF8J1NRpBIEv9zd3uZg4nA3w0QhU_Q6BJQmuZ8Tkzx3ALvYc8xSu97EjZSE444-RFquo"
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHo587igEdOXpr3eHW9CgryET5QwG9Vqd7OCnyDCrJOqRPSD-z-9wvcM9wr_yNVovyHD89aCuVwVLzcDcjKReVHDQi48RSIrYu5czlYHJTvaUAXVsOeQ=="
+    }
+   ]
+  },
+  {
+   "claim": "Capsule networks were introduced by Sara Sabour, Nicholas Frosst, and Geoffrey Hinton in 2017.",
+   "signal": "CONFIRMED",
+   "fact": "Capsule networks were introduced in 2017 by Sara Sabour, Nicholas Frosst, and Geoffrey Hinton in their research paper titled \"Dynamic Routing Between Capsules\".",
+   "sources": [
+    {
+     "title": "alibabacloud.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZlKcCQjLmI00Hx44J2jq8KZ3xmsS6d82gnCRPHn9lr-EQWlBqfLCqb0bctLh1eRxviases9RH_tknCzKM_3P0G3n5LKSOtclPnn-5ea_DRFjJokO_we3i6kcGUfw5KBFqGSn8WEe3xUewfBUsLYMdP7_DSoPYy0ZjRjSf5tLyAl3Wbd2AJjH4V1vzcP8zbBg2O0PHKEw1UrzQswc1lHdwiaoQ4g=="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUmWjaesuFQf0CjE0OIRbvah6vPaR4lga7i3UF_FYuAxiehgnRIAsVYgKZQarPIXj3XrCoHRRM9txdQ_1bMeSDR9ghHjCeSSPC1uXi1rKlynEwydHNhbpsXhg6yjLeouXBoBTistez2NhZ"
+    }
+   ]
+  }
+ ]
+}

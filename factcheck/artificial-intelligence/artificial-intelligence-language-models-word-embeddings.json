@@ -1,0 +1,130 @@
+{
+ "id": "artificial-intelligence-language-models-word-embeddings",
+ "title": "Word Embeddings",
+ "checked": "2026-12-27 03:31:00",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Latent semantic analysis was developed in the late 1980s.",
+   "signal": "CONFIRMED",
+   "fact": "Latent Semantic Analysis (LSA)—originally known as Latent Semantic Indexing—was developed by a research group at Bellcore in the late 1980s, with a foundational technique patented in 1988.",
+   "sources": [
+    {
+     "title": "zilliz.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhX1apYILycOG8MlpjCsGpe2mcrWLoql1Dy19lrcWXFZo3IUcpiN98m63hw3jLWBFVnd7FdXc4I0bTZM-vYi1I9jzzvuWECsKCru2ADdApVHbXN2z45tw20NafHmWQXjRLXzYKwvUTY47fKDe5bMHU"
+    },
+    {
+     "title": "depaul.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4Xmxla4SUYVUdkkL15KjzBmjx-SmymaJwy2SNB4dqkNrKoH5XotIJoSF8msp0ji6fznNAYeMG9fcwzfHI2IsWYSX4IKAz0r-Pncrn8cBvixpUl2Ya-J4iFUaQ4zHYo8uymMxteYhpa48O5jyDV6o-Wdu8OEyQ-MVc"
+    },
+    {
+     "title": "searchresultoptimization.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUrnGWMeTRQsFDc3X30QZwCPe9TZeTA_Zd7Itzsm1L6YIUWgCpeiVUdwaPzqepjTcKHkqhYMkQWkyw6UebVTTl2M03nXmGGXA9Q4VqGGeb-rl9bkzxYtnGcgPuz0aZopxiMjt06ky_BMbEG5fgqqQz5p3fbsrZfgZtc0Qf0BRqUQ=="
+    },
+    {
+     "title": "articsledge.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE62Mer_E8ci2XYAAYRqCCy2TZr5tym7OEAvtP8QrGNpCXIVEF2mNy0zTQDRTfLbksifElnz8zmcdlGMkVrnNHOJsvhhxnkcORPoxm27QZmIqsiyDKxHkGszeZdnkVejTTis0pbvGMovcHTtGCYeD-YZ32s"
+    }
+   ]
+  },
+  {
+   "claim": "Word2Vec was introduced by researchers at Google in 2013.",
+   "signal": "CONFIRMED",
+   "fact": "Word2Vec was introduced in 2013 by a team of researchers led by Tomáš Mikolov at Google.",
+   "sources": [
+    {
+     "title": "pages.dev",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjBjgBF6uLtrG3sdDNTlDFm3qoqYscJIWPXHMee22k_UDG24o9K32RKQyv1S2S3AYHRjEeHslKdf5Jd74BxCcjbj0Y51k9P8cZ9X1vALv_UVywdOauuyKK_jWFKyFmKCVBcPmsLnvdlN20LrkqYnb4k3fsEkxsnQb8Jw=="
+    },
+    {
+     "title": "syncedreview.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzDiE-DMYQy7bq3ZxJ8mAE9G6vt_KU2z8dO1uBjtozsEyYLTDYr9YK8hfc_5H80UogmVOH7EsKRB85AjvzaggDxXRGpDRN_zBJi85EcXUKge7XDVOp3NdjX3nDzf42lSQXavFhVXXPVkgl8sMc9LOuReQqOTc_SlqzsDLPEnAxYl-LUUMS3NaYsZjNBvhtfmpmOzSLN48nCe-6sJAFq048fFQbI1T2"
+    }
+   ]
+  },
+  {
+   "claim": "GloVe was developed at Stanford University and published in 2014.",
+   "signal": "CONFIRMED",
+   "fact": "GloVe (Global Vectors for Word Representation) was developed by researchers at Stanford University (Jeffrey Pennington, Richard Socher, and Christopher D. Manning) and published in 2014 at the EMNLP conference.",
+   "sources": [
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmBepVtad3XxrhDJ-TNQueDkrhgcVqBNPPPX4q8v-qRrrTwrhnxnHrw0OBhjatyy1uHflG4fiBNvxL7bX8Cv_yZVGu5e8kGbdXIILK0A7JSBgDsyf9FwhZ2Ek0FHiitQ1TL2djh9ny6EBoK9O8fGflQ5X8BBr_KDDjw0zlSv8tCjk6GeJ7tUeCn5ZSf7ghwN1K1nqcfw=="
+    },
+    {
+     "title": "aclanthology.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhVOPVBdZ0t5Mn-nISNMZV_13kjS6Z4FyfbSk_H_Evyg_QQe0aEATaQuydGLtjZAnneSsoQC0gdiz2vTI5ctYZk-DEmxAStRVtEmjBOhGgeYjgker6MXJKMnO7"
+    }
+   ]
+  },
+  {
+   "claim": "FastText was released by Facebook AI Research in 2016.",
+   "signal": "CONFIRMED",
+   "fact": "FastText was open-sourced and released by Facebook AI Research (FAIR) in August 2016 as an open-source library for efficient text representation and classification.",
+   "sources": [
+    {
+     "title": "facebook.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1BKRIzXDYK10pPI8JU7BR96sHIGWbr3omRISh7BypzXOWDVsei_PvnlFqBrawUc-0ITSRf_0GlCKH86ez5QJlNauPJrtzypIfY3dgEFH2PeL7P8t61qu-UVXtqOXhLuLn0K99BWH2IDY="
+    }
+   ]
+  },
+  {
+   "claim": "ELMo was introduced in 2018.",
+   "signal": "CONFIRMED",
+   "fact": "ELMo (Embeddings from Language Models) was introduced in February 2018 by researchers at the Allen Institute for AI and the University of Washington in the paper \"Deep Contextualized Word Representations\".",
+   "sources": [
+    {
+     "title": "vivarium.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQ42ydiSZgsM0RPXtpYasbtMEjqrY5C1eRXMC0b91ROxWS40Ryoe_GYrPhe4yLnjaneC_U3G5Epps045FH1vqbkpETZ-cWJ9ivyCW2iKXrj-p9ZryaSSrX7-gT7qI="
+    }
+   ]
+  },
+  {
+   "claim": "The continuous bag-of-words model predicts a target word from its surrounding context words.",
+   "signal": "CONFIRMED",
+   "fact": "Introduced as part of the Word2Vec framework by Tomas Mikolov and his team at Google in 2013, the Continuous Bag-of-Words (CBOW) model is a neural network architecture that predicts a target center word based on its surrounding context words.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBVfslX1y9PNZS6LIG-QuhcfjKAFBSJfqOJUr6qBz6CfCIw7yjkTqr4Y3A-rATbDbX85QKfUdcQP1taVRj1D9adBha_x6BXQs3OmTQ4qmBhGa0xsCWtA4ca7GaAXr8RA48huToUJSP7PCLX0vcr55BbaSCVNJeaWevi5fY"
+    },
+    {
+     "title": "analyticsvidhya.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlVBbETu4intibDia5yDUcUKfFO1wD1SyKAyVNTiOdnV0bA_XxT03fy6kzvuLdWnywXi6e_rRVTFlR3w5QjV1DoiDQkpPP7wCeORfgQM72TdvjsF1IGlVCq9MegFod6HbkIz2EHKb36Rsl1BNyxPIsr7YITJ-kT3xDJqsvPx4H"
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFw0Rc7w8HMOrQa8pd6rdqJmYHm1m5ItC4hBdAyOhJBExis01b-Wy29v2hX6-iqBDyI4i7oASrT_z2QRLleNAHN_0ZRjMVLlNQA9ZddQlDNaWVCELlV40NBRnaLET96zOSu6gIr9S7hOjU5UF5BM9wd_7t7iXDDno2rEf0Olb3g2EhsGmpy9ljS5oyvb501rh4CBTJwlUBzz5QMBvaw4w=="
+    }
+   ]
+  },
+  {
+   "claim": "GloVe constructs a global word-word co-occurrence matrix from the entire corpus and factorizes it.",
+   "signal": "CONFIRMED",
+   "fact": "GloVe (Global Vectors for Word Representation), introduced at Stanford in 2014, builds a global word-word co-occurrence matrix from an entire corpus and factorizes it via a weighted least-squares objective function to generate dense word embeddings.",
+   "sources": [
+    {
+     "title": "substack.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlIGLTEHMuSsJ5cD1O2bssqWcILRFV31U59mgy913ItpyrDvnsh_WdOE7i6F3eq4eTrKoZhZ0oZ5EUr-LXLcTKXZkTAlQueMEQUAHpOhA1nVyt4fldQutEWzEQfPMNQ8PrJn4cIupQYW0S5cgNUpOm0oyh7AUpeGcqaH_pAJvd4oI2gZrf"
+    },
+    {
+     "title": "mbrenndoerfer.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKDjaNsoXLHhoBB9anS_uPIwNrd9sl-UIsSzmVElg3bdr9qYjJ7nxo8BLMonFQLVj6lfkuSmfD0-YOQDbxTzqN4oRNgUeCa4XSPg7Dd2EUaCSuSt1M-7YQCWh5CGwpBBBJ-FKshj-bI6e2BO-VVCc4NBLeuiAuasdMVAIDggA0f7yZu4cuYwexKF8tqjpF1hE="
+    },
+    {
+     "title": "github.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMbtPgiL5ESZggL1AaPN-7FkdqqTj5piI1z33sGjJcE5_tlhBFAxFgJyh52LMw1pSvm3bdKHP3jJslButj-MhZcnFCMdB0_7YpKcppJRDwpADH2HAluhB-c7fOb_fxNA_xHwJLra5VwMiY3Lsv"
+    }
+   ]
+  },
+  {
+   "claim": "FastText extends the skip-gram model by representing each word as a bag of character n-grams in addition to the word itself.",
+   "signal": "CONFIRMED",
+   "fact": "FastText extends Word2Vec's skip-gram model (introduced by Facebook AI Research in 2016) by representing each word as a bag of character n-grams along with the full word itself, enabling the generation of embeddings for out-of-vocabulary words.",
+   "sources": []
+  }
+ ]
+}

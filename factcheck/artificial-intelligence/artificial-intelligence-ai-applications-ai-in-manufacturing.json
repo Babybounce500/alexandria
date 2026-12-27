@@ -1,0 +1,139 @@
+{
+ "id": "artificial-intelligence-ai-applications-ai-in-manufacturing",
+ "title": "AI in Manufacturing",
+ "checked": "2026-12-27 03:21:13",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Early uses of computing in manufacturing date to the 1960s and 1970s, when numerical control and computer-aided design systems began automating machine tools and drafting.",
+   "signal": "CONFIRMED",
+   "fact": "Computer numerical control (CNC) and computer-aided design (CAD) systems began rapidly transforming and automating manufacturing processes during the 1960s and 1970s with the advent of minicomputers and microprocessors.",
+   "sources": [
+    {
+     "title": "masso.com.au",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHOSG6V-U3vZJtBSJC3pVmLleE-XVX-Cd9ryY4JzSadsbhnwFcBFhthJ48LlBikrkHMzbVYOXDnqtb8Bvz5zOVfR0RveZnH7zmDkQatpPaPkugnScMhbyK0GFq3cPhY9ZXpHUFFIacmEvTpt6HCcGACR7L-NcXpKmGzog1KXu97mjdORra"
+    },
+    {
+     "title": "parkwaykew.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHb4oBjRwd6gDAwJVH9ilHAwP3Ttq_yUUhBHlvXbVq4oDI7UwH_gwwV5F4sY9Ezw8Xdkwlaf16uxdaapwIReYEHg3pq7iDCf9wSXMWMwUAsJ3U3gefu1idb7ofZ3MBjrUYFifodE-Jqiy_8"
+    }
+   ]
+  },
+  {
+   "claim": "Expert systems emerged in the 1980s for tasks such as production scheduling and fault diagnosis.",
+   "signal": "CONFIRMED",
+   "fact": "During the 1980s AI boom, rule-based expert systems proliferated commercially and were widely applied to complex industrial and manufacturing tasks, including production scheduling and equipment fault diagnosis.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcfENHrNBFsy-zeKo5iyOqcBqbG6HD1216FgI24KMykNLsHnKvTTUZlnVGuHscd74sZEGG3R0_jRYEo-ygjlIANBYA1dhWBFggsxu6v77u5Lo2m7_hBGnwvuYlJ-lABQuD"
+    },
+    {
+     "title": "aiinnovationsunleashed.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkJ1N5H8yCVD87H3orVtlSY8LlWdiXImfuT8sG8fWv6TQt7MfB8Z1DB1snoQj0mIs6t5vY6AA6MB2uzdvqfgMPx100XizChHBwqGzEKJ30maJI_RhNeSyiVmJubz9WZ5rjFHjEzShIYbhKM88EdxCJAosPO6fZ40fDUERs5GpbEk2BXZRfl-KWJ-E6GfWyAqDi2Np_rIRX0Id6TUqt5xyylWURiOiPrDcM9OTLFNc54HkSO8PzmniVQl2vMeAaMguP"
+    },
+    {
+     "title": "govinfo.gov",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNjQ83nBBK5MRb4_J1OjBL3G_R6xyEpz4EBQ1USNv6hv8LfpHRN4hJPc-pwdDWTeag0SaVn943pBMKJweK3uwCoSKkU7W4nvsFTravI_006geCkrHEtn4NzbsePB5x7LORM69bw4aN21ETTMaH9soXEWXgJbUWNvPXnYTTmXwKf7wDeIqYvz6rhg_RKeNL-wOATL2kVOmwp3xH0_arVziKp-t8l4FQ7_hJb7SBXcMX33Bmkex4cYInSDc="
+    }
+   ]
+  },
+  {
+   "claim": "The term Industry 4.0 was introduced at the Hannover trade fair in Germany in 2011.",
+   "signal": "CONFIRMED",
+   "fact": "The term Industry 4.0 (or *Industrie 4.0*) was publicly introduced in 2011 at the Hannover Messe trade fair in Germany by a working group promoting the digital transformation of manufacturing.",
+   "sources": [
+    {
+     "title": "hannovermesse.de",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESWpP9Q7vsJJmF9qdeyIgKFD7AK1mVJughADzDsEybZGKQz3dHE9qzmmudk6EfT10wQLyP6W4Qp3D5y32qiwc8PeMf8aIsx98CN8pxcGb0nckU6D6zDHHftO71Gy1-NYRyZLFcEnZ8KsnEEQJWznPwxrN9xVSjylnnBQhcLKSni-RQ7LJETBot5NioDIpb48mCaZ_A244="
+    },
+    {
+     "title": "deutschland.de",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh8ZvKj7fCDFfnmIAc9SUrDAsZ--5beKyR7H1WU1zmp0lrQVb_Yuapn9_twa521wUjmfsFc_4BtRzTu2caRjvV4OrI76Y5AQi8YXDW4O-8rcoIwwk66pO_r2auyAkMBfRZZ73M6j80XfbjeK7JPNH5DRTwFSuZjuC2OrA4oTRGpQpzhUNpCHVUWE6EP75kpGmFIRyuh_46onAU"
+    }
+   ]
+  },
+  {
+   "claim": "Predictive maintenance forecasts likely failures before they occur by analyzing sensor data such as vibration, temperature, pressure, and acoustic signals.",
+   "signal": "CONFIRMED",
+   "fact": "Predictive maintenance systems leverage continuous condition-monitoring sensor streams—such as vibration, temperature, pressure, and acoustic signals—to detect anomalies and forecast equipment failures before they happen.",
+   "sources": [
+    {
+     "title": "realvnc.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMFBY9_RsOH_XxD7LbqUh8HlagqYMKfBD5c25hZykHSXkdyHHKa4HLHNr3dAtdFrmdCAV_g4DUMra38-xGzvqJ4OhsRrdqw4PGU0ReeZasB3UGAiz9TTG0UL1tM7xgEYMq4VM7-MiA6NTPqIBiB1WmIy22"
+    },
+    {
+     "title": "praxie.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH92dn4w23IfBNtyQYqpB8T8f7k6jh4O7il0BQRFxqFkutrgdCnlzwrvjfVU823BjL1L-xgedC9ELUVvP_ztrTzGnl4B_lhQAhfy7mpD_Vw0pbF3FikkAzuLCPHARn6gpBBEs1eYXt8WLCyluVW1PWe72MU-h5TbJ3Sgw=="
+    }
+   ]
+  },
+  {
+   "claim": "Preventive maintenance follows fixed schedules, while reactive maintenance addresses breakdowns after they happen.",
+   "signal": "CONFIRMED",
+   "fact": "Preventive maintenance is performed on a planned schedule (such as calendar time or operating hours) before a failure occurs, whereas reactive maintenance (or run-to-failure) involves repairing or replacing equipment only after a breakdown happens.",
+   "sources": [
+    {
+     "title": "ceramicspeed.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFV32thEuY3ZH7G3wNV9UHtPGVGs3WUzqcGpSw_0ltwYYR45vTaVvcSFoYTINDTKGsRSWPiVT6XEk5EHe1Cjr-_fVSc0y4WSXj1drQ2_OoZBLxss1xWcGqRvkkFZCkOFV1pC-k8n1CgcIxBv7vGv7a5LSl5oEpBbS1KzjU2VJ7GnZESHs9wXGpMIcJhNti_U91XIov81-o="
+    },
+    {
+     "title": "oshaworkplacesafety.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYe_pk17ptUoubmM3KFp92c9tFg9OlZWiti855jQlBXy2M-F2VRUxEnY4eHMYGopGIzwsf1MO9MO3oX3IK__-0Q6sX8MgomGGZSd-_ngdtxaO1s0NLsjHYQEFZhuhSFNKFBOzXr-nXuWAkshu_QEUbbQev8SH9HZ_P5lotaXHJZA=="
+    }
+   ]
+  },
+  {
+   "claim": "Computer vision systems powered by deep learning are used to automate visual inspection on production lines to classify defects such as cracks, scratches, misalignments, or discoloration.",
+   "signal": "CONFIRMED",
+   "fact": "Deep learning-powered computer vision systems are widely implemented on modern manufacturing lines to automatically inspect products and classify surface or structural defects like scratches, cracks, misalignments, and discoloration.",
+   "sources": [
+    {
+     "title": "hypevisionlab.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEADWHl5VxxwR9n_-ipgoeEC5FR-0VgzVFp2g7_VGMGzbCKsAHuPfdMC0k32WBnsdUFceBxN3SJQk2tdWUcqh0i9uMrYLhUtgGLmcAKz8l9t-FGA59w3W5BPgMj-8O59wc_GB50gSpXfmEWhZT4id3tkuJD2g=="
+    },
+    {
+     "title": "keyence.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDB7FylPN3nFdrrrPCj__D1A5zyYzBdyoomTBHVpDPb2Ofmba3v-xMkeTldQ8XBw36zfFMNKBpwVYDOcAD63v7mV6BM46l8ETAIe_CRFvF0pJfcNs-_GNPgSGffXrPgz_O3xiu7DvITXcggVuX2efQ9zx4pR45y-VTVh3MhbV058-XcDA1g0COKflADGhK0WrIHbnzXBM3b6g66Uudx5Y749w="
+    },
+    {
+     "title": "patrion.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxu65eOu_IUaSWEznztSwV4kqp2xhc7EC1RkSPmY2K7hZJ_8G-o7nsA6eQ9slBtRfGqfcvSAcWAOOhtmNBGXWeOHjm00b122aPDojYH7do46UdhvVMHY-0IFuO8KbBlZfRQIGVRDvqbG4Ydl-r08SDWkMfew=="
+    }
+   ]
+  },
+  {
+   "claim": "Collaborative robots, or cobots, use sensors and safety-rated software to slow or stop when a person enters their workspace.",
+   "signal": "CONFIRMED",
+   "fact": "Under safety standards such as ISO 10218 and ISO/TS 15066 (initially published in 2016), collaborative robots use features like safety-rated sensors and monitored stop or speed and separation monitoring to slow down or halt when a human enters their workspace.",
+   "sources": [
+    {
+     "title": "sick.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiycjBmuMMFbzQ_yU5y7EN0auAAw_BUKPJLBoBcavTgn64jadaL8ZKKU6JvOg6-Utzu6cVuJAVaRPeIEcEDiiYkIlZiBYuWATEeOxG9tqPQ3AFfNZdVuXesrrLo-oKGZMmBqNndZQ_pp3TYy0LCuAfqRItbQJHo5agyXHVUXMR8c_UfzqcZcyk87lEYnOQkXp_gGnKkPjVot_jz5OLWqnCdSXsnqMTVyW85D8Yzv2iOV_d4Im_HuH7mD4ChbUvWYy8dw=="
+    },
+    {
+     "title": "industrialsafetysensor.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnhfM10hr_DIWeXX4h33TGtQqXUFGnDcwkAG9itVKnGZQqCXVTEdrd9L3Qs7x8_wAMhG4wPX6yGYEwGuiA6zU-CvjrTHB1DO1LGX3PJFO1LUH7Sr8-sr-_tPz9BHIv-CNXm340Dc1Cxy6oq6ACgtcMRwF_xdOeMHKj"
+    }
+   ]
+  },
+  {
+   "claim": "Edge AI runs inference on local devices rather than centralized servers to reduce latency for time-sensitive tasks.",
+   "signal": "CONFIRMED",
+   "fact": "Edge AI executes trained machine learning models directly on local devices or hardware close to the data source rather than on distant cloud servers, eliminating network transit delays to achieve ultra-low latency for time-sensitive tasks.",
+   "sources": [
+    {
+     "title": "amazon.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYfU5h76NSvw5qTYRf35fxzWSileWgRaSeuJyl7pBBuMYPbQKUVUNDL-iUUdzRebkR-vXBOxuHPVLLxRrVG9uDL3f4Mr67H3Bz6BdFgn5CErfZTAr9df5Hx-NmDq8eeEM-Nyhk"
+    },
+    {
+     "title": "axecompute.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGz6ZDOH-kjHoR0iSiVGMliioEvsWvRKpQMJoLVeEZCXdBBNMAXOhjk8hobg4DImXLrmM2DwHHkxXWCCYgViadtjcy_tXHn7vMEwqbbcD4olv6Bu2Bdnj8sFhLCdvBpVVM-tTx62ARQQzbLCEII3A=="
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "id": "artificial-intelligence-vision-audio-multimodal-text-to-speech",
+ "title": "Text-to-Speech",
+ "checked": "2026-12-27 03:41:14",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Wolfgang von Kempelen created a speaking machine in the eighteenth century that attempted to replicate human vocal tract movements using bellows and reeds.",
+   "signal": "CONFIRMED",
+   "fact": "In the 18th century (beginning development in 1769 and published in 1791), Wolfgang von Kempelen created a speaking machine that used bellows as lungs and a reed as a glottis to mimic human vocal tract movements.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSNPwLmXQEwOFdZZBFFC1xIrr4sB7InjN_97JjojMktTLBL_7I8fGLZe2U9luWLZJlOzU0rag80ElfhitnWVa80O4iTYMca7NuIhYMBBgErlORoqbbPkaCbOdmtTBi_H_lkC7mNdVtQX6mxphZWmft2YrE9_vHLhm3wSOUkpk="
+    },
+    {
+     "title": "lingoblog.dk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKUtV_gPzfIOv_PNKG0X0nzdkFwVh0y_QEx_I9IYgrLXddQOmc6axopeNU_YW8krciz6VeUsXGtPtPZmAjPqnWHwoEgPy4xsWYkOqy6vd1t6n40hw3oa-zxKnNh0s8t4SVT5chCi0joR6r7g8wQD7fvmAatsQYQDb-36F7l3uXxW7mYh_uoxT7Jw6GwTrZPj3t64Ru03k4d2EKK0nfmkQ="
+    },
+    {
+     "title": "isca-archive.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNDadgbkZh6aP5WVxu-m9CluKSq4iYPyGTf9XjxBLX4OJK17R53nSbyO6U8aPjPzS1L5DgyYAK1rxuWLVaeGj_z25mmMGQo_W64WoXIMi75LLKINVCPcijnFRsLjWP3hgNgNqEtWYgf9RQ_gjebKBVJz2PLYbwboDMBry5"
+    }
+   ]
+  },
+  {
+   "claim": "The Voder electrical speech synthesizer was demonstrated at the 1939 New York World's Fair.",
+   "signal": "CONFIRMED",
+   "fact": "Developed by Homer Dudley at Bell Labs, the Voder (Voice Operation DEmonstratoR) electrical speech synthesizer was famously demonstrated at the 1939 New York World's Fair.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRAPhyQGV00L4QTFHtHBFwGOVJZLv8quge8CDe64n2y2noYG5IzgRwOFvgYBQTZ4DZcYq5CL5qGpjp8iH60iIzfNmuzoV8I41SPFlRJwEQnDNsUEFtaZo7I5E8QyEia7E="
+    }
+   ]
+  },
+  {
+   "claim": "Computer-based speech synthesis began around 1960.",
+   "signal": "CONFIRMED",
+   "fact": "Computer-based speech synthesis systems originated in the late 1950s and early 1960s, notably highlighted by Bell Labs physicists programming an IBM 704 computer to synthesize speech in 1961.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiHUUPrZRAT1os6Ty3ODCv6WtbxXQks8L5f1G5HxL-fM1gtwGVbSgr4LbNnstSwxYapnpVY61oVwUgQlumDwpKFF8vf_DfTxGeXyfCyn59YiDY8cqS7kBztP6VHHa9cLq3"
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKiG-D8RGfJK-f68amPGj1knYV7_4XCpDOu7PxcbWDWtGonPUUdbolKmsmJXrFOhqTbBuy8l7wvSfMoAreoBL46ePcrGoRJKCvwHBeYdCW2AUmbwDUr3X81uvtXMw1it7dlTcY"
+    }
+   ]
+  },
+  {
+   "claim": "The first full text-to-speech system is usually credited to Noriko Umeda and colleagues at Japan's Electrotechnical Laboratory in 1968.",
+   "signal": "CONFIRMED",
+   "fact": "In 1968, Japanese researcher Noriko Umeda and her colleagues at Japan's Electrotechnical Laboratory developed the first general-purpose English text-to-speech system.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-dQmo2WeE-2qMYwUwHALqJmCV9pYbJ8zY0Mfbuu-dfhcGd5kixH_yytTjyc1e_QzMPTyeeaaFsv2R-Xl-ZqxGxZy2rbSZFm9ReVUhWtVUIYtsNhnCKlCwFqAa3yPNS7DNzqk="
+    },
+    {
+     "title": "ttslibrary.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFOMiaL-qPOruWcP3YFz9CoxGzM2euHHRwYrP4lNreHXOkvmT_VQDdvXp5r1_Q5LZrD51ZNA9g0axSZ9wQ4EIZmSbuxdbnNZHe7hC69UOUSyFcgC1AHX0kHp42BUD1YP30A0ar_DTJpFhwD7a03Q4="
+    }
+   ]
+  },
+  {
+   "claim": "The MITalk system was developed in the 1970s and described in 1979.",
+   "signal": "CONFIRMED",
+   "fact": "The MITalk text-to-speech system was developed at MIT during the 1970s as part of a ten-year project and was formally introduced and described as MITalk-79 in 1979.",
+   "sources": [
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjNhmQn79-c1HjdizWprP6K0HGCnwlJD0Qp6fwO-3vGuxMcLD3PqrMRxh2J-43SQQ7y84FlgfG1hiyRNBQj4L-vIShFlBFOsRjF_dxgJl6TWT3hBXbvw0KGlvh4_akTRrjN6AM5jAIsfaW8G1C_xTbT-HFb_ZWIs6F1_JfEnWGS0idGVCFsi8O2075ja7ao39_cVxxM9w7FQNw3izrd59DTQuHhwjyzWoyJHAQNMhHZnVirhwIzaOn6vCx3QywPsh3VXPqsrScaQ0bLINXlWt4J-97Z9KJKlK33ybB5kMGADOHeDn-TxywI1cW-99qRVyy8h2mpOQXTv55oD7QVL2IEoA2kpnoI2zv_aomPh5AybkxnKNzHqatgKLqCj5uPIQGiFyd"
+    },
+    {
+     "title": "nii.ac.jp",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwrStfp6ZXd7QVR7OWwJ446xQ0UhkeZ5qlUOTt2w3EbyuXUD_pGp3LOJOMDPZmhpxZsN8hYD6_8atqR5Xev8sZ-bTmaEUzfZy8ZmlUEuITIpSbfchu6Mbg3Ktnr5d9LwapZzZG"
+    },
+    {
+     "title": "ttslibrary.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEK4Y0HNDOtpeh3VI5WwFt267zrsXJZtSf7nNntgt1wsrNTWAjHodAztM8XF4AXFHhqD7FzNq_CgABZwarl6PZjJcjgqZuf5_3cqCCuRMSevPiZxqwS2GuLt3POnHgxDgSl6QcCKCpfzmUD1_G0f4f"
+    }
+   ]
+  },
+  {
+   "claim": "Commercial text-to-speech products became available in the 1980s.",
+   "signal": "CONFIRMED",
+   "fact": "Commercial text-to-speech products became widely available in the 1980s, highlighted by the 1984 release of Apple’s MacinTalk software and Digital Equipment Corporation's (DEC) DECtalk system.",
+   "sources": [
+    {
+     "title": "ttslibrary.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-vg-ZrXEQfXKQVGCzeF6Ypn_Ii7CL6yPxA8CPBPUy1r6kxRDuSvPCAxr5r-9cKWABgpOnPu-3fXUMBb3NmTSGgrHQXMmPR26Tzn8fInG5r8TxmMRC2J4xxczZhPyutHHqWO_jgyzZLxXe2VLutXs="
+    }
+   ]
+  },
+  {
+   "claim": "DeepMind introduced WaveNet in 2016.",
+   "signal": "CONFIRMED",
+   "fact": "DeepMind researchers introduced WaveNet, a deep generative model for raw audio waveforms used in text-to-speech, in September 2016.",
+   "sources": [
+    {
+     "title": "deepmind.google",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7G8lIlTJdk6xD8fgQuDabUEfVAV7_O237bDG0tlEw8xDCkCHAOki5oVcK737HQc02fLQ3u0QMGt78niQjXiCGcgXW0-wRPqpayJqKAK2W-whnsQN-1RsDobJCcxPZ0tRs1gHPShzMaZBh_vWkKZbPyZICf2-_PJiIX52U"
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2tdKVJYmhBq9ooaZo42qtYIjw4RsJRt6aGCLybnP93CP5DxQYPA9p1R5vkBndM-uuLMLKqR2DHBpD9VDNoHIlJqE8ZrKwohVoeFRixHRUlKfR8TIXIg=="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAOkXbxGMxliUdeEEXt5xfJZMsIQXytRwmeP96DIwLUkJlJmYzjjDpcXdtX8xpUYo-cagNjriIeB-a4gjd6mqI9ZWuzIRJKYbxXrQLprQ0LC2UcxsKpxrKhaFE"
+    }
+   ]
+  },
+  {
+   "claim": "Tacotron was introduced in 2017.",
+   "signal": "CONFIRMED",
+   "fact": "Tacotron was introduced in 2017 by Google researchers as an end-to-end generative text-to-speech model in the paper \"Tacotron: Towards End-to-End Speech Synthesis\".",
+   "sources": [
+    {
+     "title": "miraheze.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0O4xHL6igpuJky1mF3YRWzf5NdX6Q43vwg3YvHZr546wYB1VMQhbjtUx38UYZmqILvsBV03Rp_yGYIJrGS5QW0Ljx0QcYTIAV6ESj-Kjmpq7e2aN6hp3G0qr2"
+    },
+    {
+     "title": "research.google",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeIn1h2a4TiFCHJtvIZGtq7L7G8W8iMl-IZ_9NTWkIwAfq0SPBI3joPR0jEprK6frEI_LwbR7vCqK-J7uaICa8R3mzbt8BFv5ztDleY0Lv7vAjSQIDjjgYSJWanNldzQWS6lzHmOkC5zKQAHDTBuhn7yarHmbQo-sZ-t_1EEPSPQ=="
+    }
+   ]
+  }
+ ]
+}

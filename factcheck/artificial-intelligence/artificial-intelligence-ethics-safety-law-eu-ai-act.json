@@ -1,0 +1,128 @@
+{
+ "id": "artificial-intelligence-ethics-safety-law-eu-ai-act",
+ "title": "EU AI Act",
+ "checked": "2026-12-27 03:24:19",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 7,
+  "CONTRADICTED": 1
+ },
+ "claims": [
+  {
+   "claim": "The EU AI Act entered into force on 1 August 2024 as Regulation (EU) 2024/1689.",
+   "signal": "CONFIRMED",
+   "fact": "The EU AI Act officially entered into force on 1 August 2024 as Regulation (EU) 2024/1689.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsWwfuwX4MGRlbaYwln_HDXH6bE5HNbEKHStMb4zRpgfLS50fRKmn29A4HZJQ1KIp5SZ2Ptq2IFnjx8f7S4jrouYEO8fpAaFDgMD8U2WP_82pLpSXZXxuziKtKDKusIJaN4JMYuyG9LineZNl_h4g="
+    }
+   ]
+  },
+  {
+   "claim": "The EU AI Act classifies AI systems into four risk categories: unacceptable risk, high risk, limited risk, and minimal risk.",
+   "signal": "CONFIRMED",
+   "fact": "Under the EU AI Act (Regulation (EU) 2024/1689), artificial intelligence systems are classified using a risk-based approach into four distinct tiers: unacceptable risk, high risk, limited risk, and minimal risk.",
+   "sources": [
+    {
+     "title": "complyjet.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7GudXzyUhmTYWtmNgQMdkEROWpvQWtUQWle5MH4BcF-6KiJwm34sjacrwpbMFykmREaTigLk92X2DLp9gd3GgmP3DaKRFGoAmw6m0KTgMDPOvoUhgJ6jVuj_g8INrMBIpeEIhl0g-E20OP7vF0VMeX_U="
+    },
+    {
+     "title": "pitch.law",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3jTSdE6o3pUtim0-16Tb2z16ygGGSorIC1vWXo2WFT4sf3Mkri7w8GdqIObyB1wePYJ92zootumtguZG2tdK9o3_uF1D04Yybz3c3zIiUkQx0NbI1_SjfddNWqKpKzMR1aMG6ay7MyS3hF0PVza6MR9Sykg=="
+    }
+   ]
+  },
+  {
+   "claim": "Systems with transparency risk covered by Article 50 of the Act include chatbots and systems that generate synthetic audio, images, video, or text.",
+   "signal": "CONFIRMED",
+   "fact": "Under Article 50 of Regulation (EU) 2024/1689 (the EU AI Act), providers of AI systems intended to interact directly with natural persons (such as chatbots) must inform users they are dealing with AI, while providers of systems generating synthetic audio, images, video, or text must ensure outputs are marked in a machine-readable format to indicate they are artificially generated or manipulated.",
+   "sources": [
+    {
+     "title": "europa.eu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZJRqAXR3t5QhkaBO-wAKozWsXZlOFirm52Rt7p4K0jCa7nDIRUlgQ7GI1P0WvIbPYQRqkw3blD8dkwhg6ueCwBijoDDNfrQ_Hr8olH1CuyJ7dDJfm50sbrYVqAyUmbXBx0uZM6273QWckWl0Gq5dtSAyl"
+    },
+    {
+     "title": "neuradynamics.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYMkkjmksV9mKYJwsC9H-19JlXW-aqGjainTozJU9BYYUWa8SZd2BHJ228v4Gsx5W77lpDwMw2t6XNjk5NnvFPfSMBKik5Pg8TvW6Lwj9vJ20lQcwh64btNzVKq9yblNG1NYXv0371npysjp0-zSa9Csw="
+    },
+    {
+     "title": "regulation-ai.eu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYGKYBIhKzD6gkxDuSgGn9dV1mbVZB_hsw7_AeD_-TxawaEmVVufZG4IEj_CosUi5O_4ULXcGIyZlo4T2p7TEVKvRGTIk45tLl4NzVXgRLU7_UNfMrgShr7pQXWrGOgvjzEqOvxIkoexN6"
+    }
+   ]
+  },
+  {
+   "claim": "The EU AI Act bans prohibited practices including untargeted scraping of facial images to build recognition databases and emotion recognition in workplaces and educational institutions.",
+   "signal": "CONFIRMED",
+   "fact": "Under Article 5 of Regulation (EU) 2024/1689 (the EU AI Act), the European Union bans practices including the creation or expansion of facial recognition databases via untargeted scraping of the internet or CCTV footage, as well as the use of AI systems to infer emotions in workplaces and educational institutions.",
+   "sources": [
+    {
+     "title": "europa.eu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG31BJ188T4qPXK6pZhwskojLJe477ESifLaD_lElyZBC5sVhfZ5YEHFdEy5eJpJf7_b5vRjM6EO5qd3xZ63OaMaXecprYZA5sTEboT3qz3l6OOicrFBi9nzyGAwMnI-vyTnnWnvRDUElAmPZvUzCrgRM0="
+    },
+    {
+     "title": "confir.eu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqgq6_2dFRhlWLkkSa0WBL_v5Tm2-HwIqMTPpRzYBbAM4skdwWH6WAojg6DzQjfT_pCUiHjnQciWzE3zKRlZ77-2RF3CgKcLlgogFkxomaDVd_vpgPHpNXUkIUIq9xoAsbTPg3OyxYepKWYWMwdDM="
+    }
+   ]
+  },
+  {
+   "claim": "The EU AI Act imposes prohibitions and AI literacy duties starting from 2 February 2025.",
+   "signal": "CONFIRMED",
+   "fact": "Under Regulation (EU) 2024/1689 (the EU AI Act), the initial prohibited practices outlined in Article 5 and the AI literacy duties outlined in Article 4 officially entered into application starting from 2 February 2025.",
+   "sources": [
+    {
+     "title": "europa.eu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG13Q0ryQRjKi0HCzhZlhd8IdE6z_6s1ySki0fg7i3CN1BeCtT5GTSOs-gYk07L0hOuTradbxiHwg-fAqTttgL68J_dB4qpuvIQNCTLvqOIYPnUYni25TjT1IFysG6J4vNVhuVsXh_3ylHbipxb7y4L9uEhjyTQ-QpyVSpjxsuZtx8WFrpgeg9fb1UgTpCdwURaCNl_1lGfNVPGkmiAZxe6g7-DBOVC5FTVSH_griFCBesDcNJkkc7icifHFpzDs6cjsyA6gve_hm9duOluH2RF0ksxV-yLJtON9B6yi1PfCgOZRjQS2zpE_kEhPuErhHkDgXqF9asURLIEc0bB1p6dBxUyzAHeTYZNH5y9K0L15L2g"
+    },
+    {
+     "title": "tum.de",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWv33nn3wVvQAQruio3nFSCtjn53pnsfBOpcy6KQ3N8IjP5jrkmZn7NfuGCAnK67owaCxKAASS8qiehFrruLxekQCsSR_7zRJ8n_d9uc0D4DpT9dArNeuFha3xKTJiNpUeUuebRZbk6Ew2Sqv5yJDcM-sYhOCFkG4nYGkSJZ86CguV_P5vXaM="
+    }
+   ]
+  },
+  {
+   "claim": "The obligations for general-purpose AI models under the EU AI Act apply from 2 August 2025.",
+   "signal": "CONFIRMED",
+   "fact": "Under the EU AI Act (Regulation (EU) 2024/1689), the obligations for providers of general-purpose AI models entered into application on 2 August 2025.",
+   "sources": [
+    {
+     "title": "europa.eu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE22FM6Y257YumKbCbkGNAVXGgXfklRR0kioIIgI1k2Apgr2ef0dTnsLtF04tJLbUS1gmbscHFKH3ITkwJCxFOANm7EuXgT55CCdKOZGS6TY2Vw0WaoUQFQXK0J0xyDpjW0vaidHWR8XqMU2XGrCjrhOmr19Fs00uquZa8D2U0Ukso="
+    },
+    {
+     "title": "regulations.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyNnZk4kSXeC1IZhKhJx7QnAS01ryQ_y3LOzYNpB1TY2pBJSw2JEyRbzv9G5k3xJnjLSc3-qs5vvP9l2NpYp6FnU3WJXorkL9RGCxanlHgrnsCYoi04xaeSREL7-xyAAkGd50bEwnAE1u9CgpTtD4="
+    }
+   ]
+  },
+  {
+   "claim": "The bulk of the remaining provisions of the EU AI Act, including those for most high-risk systems, apply from 2 August 2026.",
+   "signal": "CONTRADICTED",
+   "fact": "Following amendments by the Digital Omnibus on AI (Regulation (EU) 2026/1744), rules for high-risk AI systems in Annex III apply from 2 December 2027, and rules for high-risk systems embedded in regulated products under Annex I apply from 2 August 2028.",
+   "sources": [
+    {
+     "title": "europa.eu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgE6hRNLl0CJnzFTkeXDACitmn8usrzoz6B5NS80kClJ_3oopkREYNt1Ll06-HU1T7j86jykWpbXYtOieHPNFZr2MY45h2pbd_kdWQapestp03saYmgBzdRa8S2js30Ruk3S9lfUu_iCl1XM7Pv_c6vLLZo518xgitNcQAvLTQE1z5a7fdkZ0I654_EQJqDp5of2U="
+    }
+   ]
+  },
+  {
+   "claim": "The highest penalties for breaches of prohibitions under the EU AI Act are up to 35 million euros or 7 percent of worldwide annual turnover, whichever is higher.",
+   "signal": "CONFIRMED",
+   "fact": "Under Article 99(3) of the EU AI Act (Regulation (EU) 2024/1689), non-compliance with the prohibitions of AI practices outlined in Article 5 is subject to administrative fines of up to €35 million or, for undertakings, up to 7% of their total worldwide annual turnover for the preceding financial year, whichever is higher.",
+   "sources": [
+    {
+     "title": "europa.eu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgTHY7CpsMOgYVeKGa9DTcyu9cY9B58Df5OD8RKtUHJlWUT9cFByyiIfASPeHN1As9PJ-Pywr65wsMSh2x87nVwij-DNph42pm2ZkqygxtaUOadAAsSajgubhjdnrRhTB2uGhkb6UqxVp-_q2X0DyQOrm5"
+    },
+    {
+     "title": "setaicomply.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3DpoWPe0Gg-GVJwctE6-puD6jP7_jHQKcU9zMDXTFKs49uY7FwZaGoxr9J0qraIDEgyupsk3RqCRtr53vkFPSQe-jr5HNqyzV5-qx4Dh2X2wnkAkzFJS39UZNF6-0LdLdJS_sdQdCuGMOk3tQgy1pgfIQxcY="
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "id": "artificial-intelligence-ethics-safety-law",
+ "title": "Ethics, Safety, Law",
+ "checked": "2026-12-27 03:24:39",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The European Union's General Data Protection Regulation has been applicable since 2018.",
+   "signal": "CONFIRMED",
+   "fact": "The European Union's General Data Protection Regulation (Regulation (EU) 2016/679) was formally adopted in 2016 and has been fully applicable since May 25, 2018.",
+   "sources": [
+    {
+     "title": "europa.eu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmQWABzPSDzPDzMfsbaTUxl_8kJ5cbPi6NlRefOZRcnS5Lxm9lqJ-tnSRe_FEYnrUKoQDdaxuwRJsLafj1rzCvT4_RUfqUW1LU4ZJg8W23xeOKeem-_rYue9yXfUuF2kannC3QMfzFK-FEEngTIUDMmyggoClLxxFKFnwhFQ=="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6S00GBoDr353iVmX5zCVvZsDtNv4TP0CzGU7Aa6t9xnMU1juF6qfj4pU7MTdFas_-OeB59q8IqhxWNmLo-G-1PlI6zcgKnurvFvLKPB-OMGRu8zFi8lAB8kaVVXcNLNcBY1wuwvgB-MuL8wMPGSSiZ1NnmMHI"
+    }
+   ]
+  },
+  {
+   "claim": "The European Union's AI Act entered into force in 2024.",
+   "signal": "CONFIRMED",
+   "fact": "The European Union's Artificial Intelligence Act (Regulation (EU) 2024/1689) officially entered into force on August 1, 2024, with its provisions becoming applicable in gradual phases.",
+   "sources": [
+    {
+     "title": "data-en-maatschappij.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeAKxiq5WWhNwYChVb4QxRHAVqQtpUBZjgdmDNf9bcu3tGIOMQ5buWNxrcwEgCb8RIAfyICZEgP-Rq0nZcUmN476HVbBS9i2QKecdGclBtCkj1wI6O3lPJEtPWTzTrY7AVDMY6knGGx43DyZS_7RT09lPm-LkynfCchKrqD5T3wKCTnsHqMowV_1EyvKfIOWXpzC9sWwzJO1y1ICzxX6bKbC7133UBg599876ype7Wx77o"
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeq8AU_phR0u4CNOHOlURhK2SLJ7G9sMOihHgPf5EFg0AesQ6q3GcwdoNMEAA-989WSmG5eoAwZi7DiJI7gCz-1v7RHCp5vnWINTqZWelajsNDcnGUykB_ir_InPPX-YnAy4KMPcyLBCxngkQB_RE="
+    }
+   ]
+  },
+  {
+   "claim": "The European Union's AI Act sorts systems into risk tiers, bans certain practices, and sets requirements for high-risk uses.",
+   "signal": "CONFIRMED",
+   "fact": "Regulation (EU) 2024/1689 (the Artificial Intelligence Act) classifies AI systems into four risk levels, explicitly bans specific unacceptable practices under Article 5, and imposes strict compliance requirements on high-risk use cases.",
+   "sources": [
+    {
+     "title": "europa.eu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0uTUCXG73zd0RppUAb9m4xCE9HF60jwjgi5q_O8Q_LlGzer5zrPguEK_hiC0zdH_BPOdL7wdr8qxYsctlfVmT1O10BZSKktQt7DqShKPKO5COJ17330u7BxPELJ4NI1_wKWLB07u-AOpL5UqBtcmtNZ7bsg=="
+    },
+    {
+     "title": "pitch.law",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkhdRB3CxZAbjbrF1iIxH0xy1MK8RfYh1AYkj3Rg60BekkUUqUilZIE5-fKlyyOAefGtFvR154JZ6GVhNYx4KpwJnPRJBgvUmDLoINbum-5qBjs9uIkwo1U2dMUPL1J_nzG7Eop32KO-FWCob8NAWHTnULag=="
+    }
+   ]
+  },
+  {
+   "claim": "Data protection law imposes obligations on the collection, processing, and transfer of personal data used to train AI models.",
+   "signal": "CONFIRMED",
+   "fact": "Frameworks like the General Data Protection Regulation (GDPR) govern the entire artificial intelligence lifecycle, requiring organizations to establish lawful bases and comply with core principles when collecting, processing, and transferring personal data for model training.",
+   "sources": [
+    {
+     "title": "cookiebot.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFVwdh4fOE2VcaxAfBWXHdT6oeF7E8bwanGaR9aiy6tgJY5bghsaa5v01xaRVfGFJb6YwIiz8pj_3rQLdQ2bsuVTCFSHMSW1HjWayuPDcCUDUJKf98FSVc4Zk="
+    },
+    {
+     "title": "lyceum.technology",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2SbflWmS_uTxNN8ksVvIe356xpBjBSd9CkGbGTTqz-_vt4aZmXs8O2yUZJg9mG2icECEBbCR5fEULOfJzYtYd1coiH6YmRLSJGqxP0_HKjRcYg8VSIig8ThXI-XGPMESCUAhcuf3XRj92QmqVrWTASr8rDadxi1u8D9EKqUCt"
+    }
+   ]
+  },
+  {
+   "claim": "Product liability law determines responsibility for defective AI-enabled goods such as autonomous vehicles or medical devices.",
+   "signal": "CONFIRMED",
+   "fact": "Modernized frameworks, such as the EU Product Liability Directive (Directive (EU) 2024/2853) which applies to products placed on the market starting December 9, 2026, explicitly expand the definition of \"products\" to include software and AI systems, thereby determining manufacturer responsibility for defective AI-enabled goods like autonomous vehicles and medical devices.",
+   "sources": [
+    {
+     "title": "cms.law",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrgEvz11H7Y57DN-cHy09d66HLFKqxX97gs4gNgaRpLFEVLz6ukEiwDCTcIjM8PdLK8tGAi6PkB7A5Vd19SGdmA8DeiwZiQ9nYBz0omC66z2jCcKsS3dPwoEAtIBHqj9FkXzxACCfUXPOsKLd2-HSuxPj4q-gMnI74O9YOwE601AlI3VtHQomtVEaD5GIh2UCqske-PcHjMkZlom3_i85oJbs="
+    },
+    {
+     "title": "twobirds.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHppzGnvjLQD8nvHJuWshGHnVuvktudBQxvXFrD3mk8iJVAhElADccTtOTP5XrSpkHh5bX7VgmeElAR7oZU1Ghn29tNRXegHr0mec8GcDg8y8IY21OTzWDNV2WSuQbRSb8bspp9wfqgkH-h70YO0O64awljDgn0hwbr9cZICxGgnCsX8qBN3oPAoVHBGmDX1-3MGy65FHiTn8Fjqg6nfpLGk8pHTBXq33EfQegTnrFDn-lLGO1lUnRacbLNbw7H-KW8qq38"
+    },
+    {
+     "title": "bayoocare.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9eAiCQr9emPgUi7GOcy1AxF2oinZ_Ps-bsfy7OBECMsuTV6fjqaxjIBNvjKVjVNbauVwkgynzqiJyrKUyxRkPjpaQNQ8OVvKhUO3I1DtGk_zFM3R5U2IWcPDWJnu6KbxWrVytVBoxTmdLyWGJhjnErgwgKE5Xa6fPauvH9zDBNrWXEtAr3jgftlccQ9Ie3kUE_LikYLUBBA=="
+    }
+   ]
+  },
+  {
+   "claim": "Transparency involves the ability to understand how a system reaches a decision, which is complicated by the opacity of deep neural networks.",
+   "signal": "CONFIRMED",
+   "fact": "Transparency in algorithmic decision-making involves understanding how a system reaches a decision, a goal that is challenged by the black-box nature and inherent opacity of deep neural networks.",
+   "sources": [
+    {
+     "title": "cam.ac.uk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzdU3M-NORjRnEFaP_VuTJiRwrM0INgETDbiYWvQfYUrjymVD2fblqkwfgRnzdsetZmAlIKyn1W74lctupE3RM7cPxsJNJApbwOUIkuoxSmNW6Bc0SqA8awfZ_lVUIRrwPXvv1koAtvFkhRX_5AbywqF3DNWcMyuaVeWIuPyYORug="
+    }
+   ]
+  },
+  {
+   "claim": "Robustness refers to a system performing reliably under conditions that differ from its training environment, including adversarial inputs designed to cause misclassification.",
+   "signal": "CONFIRMED",
+   "fact": "Robustness in machine learning and artificial intelligence refers to a system's capacity to maintain stable and reliable performance under conditions that differ from its training environment, which includes handling distribution shifts, natural variations, and adversarial inputs designed to cause misclassification.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFolQNeWt4CAslj7EEQuh9hzCbwQTmOzviGVcPp_a_cxuyPDLUJk5DWxOfSBDBZboqCnhRBC32nDj9SLYJGnNdHj9QqxcK5xIC_2w-ti0wl_dLesIOcyx1CaQ=="
+    },
+    {
+     "title": "readthedocs.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_tIadBGmIBXbeGZApIG3654NHtnLGmgwIBXi2pz_-od86s7kZX5bNSQpg1S037x7Xif8QrzkQT21UNz1qSaA_WeHBoAR6AC-FllJ3BA1JImxkq7f80v_GmadsD420tVvpxOW-QWA2zmxAJRBwpTu66V4ZxMHN_k3tZTJDzg=="
+    }
+   ]
+  },
+  {
+   "claim": "Alignment concerns whether an AI system pursues objectives intended by its designers rather than optimizing for proxy measures in ways that produce harmful side effects.",
+   "signal": "CONFIRMED",
+   "fact": "AI alignment broadly studies how to ensure that autonomous systems pursue the genuine goals and intentions of their designers rather than exploiting misspecified proxy objectives or reward functions.",
+   "sources": [
+    {
+     "title": "ferz.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_zEePM1bF6BVmpJqD0FTWpQk-8nTwLDq00FrlmcslZANgVANYq1mLevFSS6dlXEdY4LETmi1j7e87lEinU1zYXj0FR9h0_op2tuyvD7X6oA=="
+    },
+    {
+     "title": "ijert.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcKQdg2_PnKe-Fdc4UWLU2KVdhDZOcNohSkQEbo91Lt6MlxxhTtToipURNgdlwJczolxqmlCILO6OZHYgcXOQzdelvDo3Bp2Q3ypQuZJ6Oa0gGN7d70RRNFMWsAAGy5xIb4qdMiXVVujQq1BFEQKOQ9qAziunD-LcN8KDFsgmqOSQ2MgH4IUwqDFB2RfEvcv-CXuBFteuUCacVigZv9Fulcxo2Okf5mY2MtaZP"
+    }
+   ]
+  }
+ ]
+}

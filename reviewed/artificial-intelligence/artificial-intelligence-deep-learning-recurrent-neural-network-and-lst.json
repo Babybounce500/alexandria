@@ -1,0 +1,37 @@
+{
+  "id": "artificial-intelligence-deep-learning-recurrent-neural-network-and-lst",
+  "title": "Recurrent Neural Network and LSTM",
+  "path": [
+    "Artificial Intelligence",
+    "Deep Learning",
+    "Recurrent Neural Network and LSTM"
+  ],
+  "tier": "normal",
+  "markdown": "A recurrent neural network is a class of artificial neural network in which connections between nodes form directed cycles, allowing information to persist across sequential steps. Unlike feedforward networks, which process each input independently, recurrent networks maintain an internal state that is updated at every time step and influences subsequent outputs. This architecture makes them suitable for tasks involving sequences, such as speech recognition, handwriting analysis, and language modeling. The long short-term memory network is a specialized recurrent architecture designed to address the difficulty of learning dependencies over long intervals by regulating the flow of information through gated mechanisms.\n\n## Recurrent Neural Networks\n\nA recurrent neural network processes a sequence by applying the same set of parameters at each time step. At every step, the network receives an input vector and combines it with a hidden state carried over from the previous step to produce an output and a new hidden state. Simple recurrent networks of this kind were studied in the 1980s and popularised in a form known as the Elman network (Jeffrey Elman, 1990). This recurrence creates a temporal dimension in the computation, enabling the network to retain context from earlier elements in the sequence.\n\nTraining recurrent networks typically uses backpropagation through time, an algorithm that unrolls the network across the sequence length and computes gradients with respect to the shared parameters. A well-known limitation of basic recurrent networks is the vanishing gradient problem, in which gradients shrink exponentially as they are propagated backward through many time steps, making it difficult for the network to learn relationships between distant elements in a sequence. Exploding gradients, where gradients grow without bound, can also occur and are often managed through gradient clipping.\n\n## Long Short-Term Memory\n\nLong short-term memory (LSTM) networks, introduced by Sepp Hochreiter and Juergen Schmidhuber in 1997, were designed to mitigate the vanishing gradient problem in recurrent networks. An LSTM unit replaces the simple hidden-state update of a standard recurrent cell with a more complex structure containing a cell state and three multiplicative gates: an input gate, a forget gate, and an output gate. The forget gate was added in 2000 by Felix Gers and colleagues. These gates regulate how much new information is added to the cell state, how much existing information is discarded, and how much of the cell state is exposed as output.\n\nThe cell state acts as a conveyor belt that carries information across many time steps with minimal transformation, while the gates control access to it. Because the cell state is updated through addition rather than repeated multiplication, gradients can flow across longer sequences without vanishing as readily. This design allows LSTMs to capture dependencies between elements separated by substantial distances in a sequence, such as the relationship between the beginning and end of a long sentence.\n\n## Gated Recurrent Units\n\nThe gated recurrent unit (GRU), proposed by Kyunghyun Cho and colleagues in 2014, is a streamlined variant of the LSTM. A GRU combines the cell state and hidden state into a single state vector and uses two gates: a reset gate and an update gate. The reset gate determines how much of the previous hidden state is used when computing a candidate state, while the update gate determines how much of the old state is kept and how much is replaced by the candidate.\n\nGRUs have fewer parameters than LSTMs because they lack a separate cell state and output gate. In practice, GRUs and LSTMs often achieve comparable performance on many sequence modeling tasks, though their relative effectiveness can depend on the dataset, sequence length, and computational constraints. Both architectures remain widely used alongside attention-based models and transformers.\n\n## Applications\n\nRecurrent networks and LSTMs have been applied to a range of sequential data problems. In natural language processing, they have been used for machine translation, notably in Google's neural machine translation system of 2016, sentiment analysis, text generation, and part-of-speech tagging. In speech processing, recurrent architectures have formed components of acoustic models for automatic speech recognition. In time-series analysis, they have been employed for forecasting, anomaly detection, and physiological signal monitoring.\n\nBeyond unimodal tasks, recurrent networks have been combined with convolutional networks for video captioning and image sequence analysis, where convolutional layers extract spatial features and recurrent layers model temporal dynamics. Handwriting recognition and signature verification have also used recurrent architectures to model the temporal order of pen strokes.\n\n## Training and Optimization\n\nTraining recurrent networks needs care because of their sensitivity to gradient dynamics. Common measures are gradient clipping, orthogonal initialisation and dropout on non-recurrent connections. Because backpropagation through time stores activations for every step, long sequences are costly, and truncated backpropagation through time limits how far gradients flow. Bidirectional networks read a sequence in both directions and combine the two hidden states.\n\n## Architectural Extensions\n\nDeep recurrent networks stack several recurrent layers. Encoder-decoder models pair a recurrent encoder with a recurrent decoder, and adding attention lets the decoder look at all encoder states instead of one fixed summary. Transformers, which rely on attention alone, have replaced recurrent networks on most language benchmarks since 2017, but recurrent models are still used where low latency or small memory matters, such as on-device speech recognition. Newer state-space and linear-recurrent designs revive recurrence for long sequences.\n\n## See also\n\n- Transformer (deep learning)\n- Attention Mechanism\n- Backpropagation\n- Natural Language Processing\n- Speech Recognition\n- Gradient Descent\n",
+  "related": [
+    "Transformer (deep learning)",
+    "Attention Mechanism",
+    "Backpropagation",
+    "Natural Language Processing",
+    "Speech Recognition",
+    "Gradient Descent"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 02:51:34",
+  "gate_problems": [
+    "KI-Selbstbezug"
+  ],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Fehler: GRU-Beschreibung war unlogisch (\"update gate controls how much of the new state is retained from the previous state\"); korrigiert.",
+    "Ergaenzt (Fachwissen, ohne Quelle): Elman 1990, LSTM Hochreiter/Schmidhuber 1997, Forget Gate (Gers et al. 2000), GRU (Cho et al. 2014), Google Neural Machine Translation 2016.",
+    "Abschnitte \"Training and Optimization\" und \"Architectural Extensions\" gekuerzt (Wiederholung des Vanishing-Gradient-Themas)."
+  ],
+  "quality": "freigabefaehig",
+  "review_words": {
+    "before": 925,
+    "after": 895
+  }
+}

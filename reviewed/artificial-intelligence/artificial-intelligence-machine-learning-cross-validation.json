@@ -1,0 +1,32 @@
+{
+ "id": "artificial-intelligence-machine-learning-cross-validation",
+ "title": "Cross-Validation",
+ "path": [
+  "Artificial Intelligence",
+  "Machine Learning",
+  "Cross-Validation"
+ ],
+ "tier": "normal",
+ "markdown": "Cross-validation is a statistical resampling technique used in machine learning to assess how the results of a predictive model will generalize to an independent data set. It is primarily used to estimate the performance of a model on unseen data and to detect overfitting, which occurs when a model learns the noise in the training data rather than the underlying pattern. The method works by partitioning a data sample into complementary subsets, performing the analysis on one subset, and validating the analysis on the other subset. This process is repeated multiple times across different partitions to produce a more robust estimate of model performance.\n\n## K-Fold Cross-Validation\n\nK-fold cross-validation is one of the most widely used forms of the technique. In this approach, the original data set is randomly partitioned into k equal-sized subsamples, known as folds. Of the k folds, a single fold is retained as the validation data for testing the model, while the remaining k minus one folds are used as training data. The cross-validation process is then repeated k times, with each of the k folds used exactly once as the validation data. The k results from the folds can then be averaged to produce a single estimation. Common choices for k include five and ten, though the optimal value depends on the size of the data set and the computational cost of training the model.\n\n## Leave-One-Out Cross-Validation\n\nLeave-one-out cross-validation is a special case of k-fold cross-validation where k equals the number of observations in the data set. In each iteration, a single observation is used as the validation set, and the model is trained on all remaining observations. This process is repeated for every observation in the data set. Leave-one-out cross-validation is computationally expensive for large data sets because it requires training the model as many times as there are data points. However, it can be useful for small data sets where maximizing the amount of training data in each iteration is important.\n\n## Stratified Cross-Validation\n\nStratified cross-validation is a variation of k-fold cross-validation designed to preserve the percentage of samples for each class in each fold. This is particularly important in classification problems with imbalanced classes, where standard random partitioning might result in some folds containing very few or no examples of a minority class. By ensuring that each fold is a good representative of the whole data set, stratified cross-validation provides a more reliable estimate of model performance across different classes.\n\n## Nested Cross-Validation\n\nNested cross-validation is used when hyperparameter tuning is required alongside model evaluation. It involves an outer loop and an inner loop of cross-validation. The inner loop is used to select the optimal hyperparameters for the model, while the outer loop is used to estimate the generalization error of the model with those selected hyperparameters. This separation prevents information leakage from the validation set into the training process, which can lead to an overly optimistic estimate of performance. Nested cross-validation is more computationally intensive than standard cross-validation but provides a less biased estimate of model accuracy.\n\n## Data Leakage\n\nA frequent practical error is performing preprocessing steps such as scaling, imputation or feature selection on the whole data set before splitting. Information from the validation folds then leaks into training and inflates the score. The safe approach is to fit all such steps inside each training fold only, typically by wrapping them in a pipeline. Grouped data, for example several records from the same patient, must also be kept within a single fold.\n\n## Applications and Limitations\n\nCross-validation is commonly used for model selection, hyperparameter tuning, and comparing different machine learning algorithms. It helps practitioners choose models that are likely to perform well on new, unseen data rather than simply fitting the training data. However, cross-validation has limitations. It can be computationally expensive, particularly for complex models or large data sets. It also assumes that the data points are independent and identically distributed, which may not hold for time series data or spatially correlated data. In such cases, specialized techniques are required, such as forward-chaining splits for time series, where each validation fold lies strictly after its training data, or blocked splits for spatial data.\n\n## See also\n\n- Overfitting and Regularization\n- Bias-Variance Tradeoff\n- Supervised Learning\n- Feature Engineering\n- Statistics for Machine Learning\n",
+ "related": [
+  "Overfitting",
+  "Hyperparameter optimization",
+  "Bias-variance tradeoff",
+  "Machine learning",
+  "Resampling",
+  "Train-test split"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 02:49:44",
+ "gate_problems": [],
+ "before_words": 607,
+ "status": "review-sonnet",
+ "review_notes": [
+  "Sachlich korrekt",
+  "Abschnitt Data Leakage und Zeitreihen-Splits neu (Fachwissen, ohne Quelle)",
+  "See also ergaenzt"
+ ],
+ "quality": "freigabefaehig"
+}

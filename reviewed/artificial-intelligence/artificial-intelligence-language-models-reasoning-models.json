@@ -1,0 +1,37 @@
+{
+  "id": "artificial-intelligence-language-models-reasoning-models",
+  "title": "Reasoning Models",
+  "path": [
+    "Artificial Intelligence",
+    "Language Models",
+    "Reasoning Models"
+  ],
+  "tier": "normal",
+  "markdown": "Reasoning models are language models trained to produce an extended chain of intermediate reasoning before giving a final answer, spending extra computation at inference time to solve problems in mathematics, programming and science. They are usually ordinary large language models further trained with reinforcement learning, so that the model learns to explore, check and revise its own solution steps. Prominent examples include OpenAI's o1 (2024) and DeepSeek-R1 (2025), and several vendors now offer an \"extended thinking\" mode in general-purpose models.\n## Historical Development\n\nEarly symbolic AI systems performed reasoning through explicit rules and logical inference engines, but were limited by the difficulty of encoding real-world knowledge. Neural language models learned patterns from text, yet often produced plausible but logically invalid answers. In 2022 Jason Wei and colleagues showed that prompting a large model to write out intermediate steps (chain-of-thought prompting) improved results on arithmetic and commonsense tasks. Later work trained models to do this on their own. OpenAI released o1 in September 2024 as the first widely known model trained with reinforcement learning to reason at length, and DeepSeek-R1 (January 2025) showed a similar approach with open weights and a published training recipe. These results popularised the idea of scaling \"test-time compute\": accuracy can improve when a model is allowed to think longer, in addition to scaling training data and model size.\n\n## Core Architectures and Methods\n\nReasoning systems combine several technical approaches. Chain-of-thought generation is the common core: the model produces a sequence of intermediate reasoning steps before arriving at a final answer, so that the model produces a sequence of intermediate reasoning steps before arriving at a final answer, errors can be noticed and corrected within the output itself. Other architectures integrate external tools such as code interpreters, theorem provers, or calculators, offloading precise computation to specialized software while the model handles high-level planning. Search-based methods, including tree search and beam search, explore multiple candidate reasoning paths and select the most consistent conclusion. Reinforcement learning from verifiable rewards, such as correct mathematical solutions or passing unit tests, has also been used to train models to prefer valid reasoning chains over fluent but incorrect ones. These methods are not mutually exclusive and are often combined within a single system.\n\n## Training and Evaluation\n\nTraining reasoning models typically involves supervised fine-tuning on datasets of worked solutions, followed by reinforcement learning where the reward signal derives from objective correctness rather than human preference. Evaluation benchmarks focus on domains with verifiable answers, such as competition-level mathematics, programming problems, logical deduction puzzles, and scientific reasoning tasks. Metrics measure accuracy on held-out problems, consistency across multiple reasoning attempts, and robustness to minor changes in problem wording. A persistent challenge is distinguishing genuine reasoning from memorization of similar training examples, leading researchers to construct novel problems that cannot be solved by pattern matching alone.\n\n## Applications\n\nReasoning models are deployed in software development to debug code, design algorithms, and verify program correctness. In mathematics and science, they assist with theorem proving, equation solving, and experimental design. Educational platforms use them to generate step-by-step explanations for students. In business and law, they support contract analysis, compliance checking, and strategic decision modeling by tracing implications from rules and facts. Because these applications require traceable and auditable inference, reasoning models are often paired with interfaces that expose the intermediate steps used to reach a conclusion.\n\n## Limitations and Challenges\n\nReasoning models remain prone to errors in long chains, where one wrong step can invalidate the result, and they may \"overthink\" simple questions. Their cost is higher because long reasoning traces use more tokens and time. The written reasoning does not always reflect the factors that actually determined the answer, so its faithfulness as an explanation is debated. Research continues on balancing reasoning depth with efficiency, on verifying reasoning without human oversight, and on whether performance reflects general logical skill or partly memorised problem types.\n\n## Relation to Other AI Systems\n\nReasoning models differ from general-purpose language models in their objective: the former optimize for valid inference and correct solutions, while the latter prioritize coherent and contextually appropriate text generation. They also differ from classical symbolic systems, which rely on hand-coded rules and formal logic, by learning reasoning strategies from data. Some systems combine neural reasoning models with symbolic components to obtain both flexibility and formal guarantees. Within the broader field of artificial intelligence, reasoning models sit at the intersection of natural language processing, automated reasoning, and reinforcement learning.\n\n## See also\n\n- Prompt Engineering\n- In-Context Learning\n- Instruction Tuning and RLHF\n- Reinforcement Learning\n- Planning and Search in AI\n- Large Language Model\n",
+  "related": [
+    "Prompt Engineering",
+    "In-Context Learning",
+    "Instruction Tuning and RLHF",
+    "Reinforcement Learning",
+    "Planning and Search in AI",
+    "Large Language Model"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 02:54:32",
+  "gate_problems": [
+    "KI-Selbstbezug"
+  ],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Lead und Historie teils irrefuehrend: Reasoning-Modelle sind LLMs, die per RL auf verifizierbare Belohnungen lange Gedankenketten erzeugen; sie \"strukturieren interne Verarbeitung\" nicht symbolisch. Neu formuliert.",
+    "Fehler: Chain-of-thought-Prompting stammt von 2022 (Wei et al.), nicht \"late 2010s\".",
+    "Ergaenzt (Fachwissen, ohne Quelle): OpenAI o1 (Sept. 2024), DeepSeek-R1 (Jan. 2025), Test-Time-Compute, Kritik an Treue der Gedankenketten. Stand fortlaufend veraenderlich, bei Veroeffentlichung datieren."
+  ],
+  "quality": "freigabefaehig",
+  "review_words": {
+    "before": 752,
+    "after": 767
+  }
+}

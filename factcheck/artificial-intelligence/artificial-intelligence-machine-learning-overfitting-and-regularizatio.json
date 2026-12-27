@@ -1,0 +1,119 @@
+{
+ "id": "artificial-intelligence-machine-learning-overfitting-and-regularizatio",
+ "title": "Overfitting and Regularization",
+ "checked": "2026-12-27 03:31:45",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Overfitting occurs when a machine learning model learns the noise and idiosyncrasies of its training data rather than the underlying pattern.",
+   "signal": "CONFIRMED",
+   "fact": "Overfitting occurs when a machine learning model memorizes training data too closely—including random fluctuations and noise—thereby failing to generalize effectively to new, unseen data.",
+   "sources": [
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpDkOIhYpSc1ah4ppcQb7H-Z-xld1ZpUHpqvtqN-9uWlAfF54XXQ5-d6Ifoq4urQNIKKVYJy8eIqgFN8XNFCMmlkSSq3_zP_ktMwtekzEp9AG0nGAo2nkJyQAcCSPWQpbc"
+    },
+    {
+     "title": "ovhcloud.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpQ3lVEYgLq0NYomVqkvmgKddwgk5VcK8CqwWlsdl9SmXzuKwYT2tNPABZ5iqdlgpv5_6StBZj4GrPUNtFbz99-JGQB6xzb1_PvAF2TluCsmws2T80Er3ygUhkEIVDMmhv1cNOTBaBvwc2tg=="
+    }
+   ]
+  },
+  {
+   "claim": "Underfitting is the failure mode where a model is too simple to capture the structure in the data, producing high error on both training and test sets.",
+   "signal": "CONFIRMED",
+   "fact": "Underfitting occurs when a machine learning model is too simple to capture the underlying structure or patterns of the data, resulting in high error rates on both the training dataset and unseen test datasets.",
+   "sources": [
+    {
+     "title": "lyzr.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCzUPVGhmzVlEsvb_sWutjQHlbRavFQNljyARtyjAcMkAFthprZzGP4QyDVSttSIHR_sF7b3QkwVcOsLnU0k_cNHlD9pTRa8k-Qq_5f89-a6JUH5RDCJb4sZ2QQISXBu4cHg=="
+    }
+   ]
+  },
+  {
+   "claim": "L2 regularization is also known as ridge regression or Tikhonov regularization in linear contexts.",
+   "signal": "CONFIRMED",
+   "fact": "L2 regularization—which adds a penalty proportional to the squared Euclidean norm of the parameters to the loss function—is frequently called ridge regression in statistics and Tikhonov regularization in the context of linear inverse problems.",
+   "sources": [
+    {
+     "title": "laurentlessard.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv1GAkOg9uqU5YiLQGAgbntejhPo-kmbQVwgXVILyMc0YEOpRiy7XUIRqkgQkTcy8jJEIqzeYEBpMrBpNKhwpjYL9OhFrlYQU56qy3sKX7h9b5ha_EiWMnQRIRWPo65OmJckU6csNsxEBSGWIBAGklY76iMAT4nva3ZpyLC4EBdBiY"
+    },
+    {
+     "title": "albertml.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEW7jgQnfgsXhukK-xBtZBuEgKGTTkDxvqEDZdbQ93fCgfmmVMkYOxHqYWXVwrIDFsKnjjqBzh9JnakZ9V7Csh_MF6P6alVZ8fV_fXqNY_L7jHH0Fmba7P0nBweWo_Kl4y9hGlFMQW1UoZf9C00Jf-ZTV7Qeqc8ehN-KA=="
+    }
+   ]
+  },
+  {
+   "claim": "L1 regularization is called lasso in linear regression.",
+   "signal": "CONFIRMED",
+   "fact": "L1 regularization applied to linear regression is known as Lasso, which stands for Least Absolute Shrinkage and Selection Operator.",
+   "sources": [
+    {
+     "title": "geeksforgeeks.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEliSLsy5idUUjcMk55A75xIHBjqQP2Aa7d90WkPdfikv7ePD7fe81t_D7osl07lVgyXwYxm09YNZttvbsS86W5X-vwRQNcP3hHLNPalg5a8F1eZsqjMzPXdNpLAYP4oxNMM49GDUBI1TKSV_uwW0pBktu_i8MEUU4fdNN6ZPU="
+    },
+    {
+     "title": "emergent.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiwNzceqcux9joKGX-z9sF-N5E3G-W63KaWH5vcZNWcyiqXypAi50W3_CNB2gjv7mDzNjPOdK_phNxAYsXArpzPT2o7X23NfYTKPD_ib-GDUzI40Q1vABeD_HWHhkVIy4-5TY4"
+    }
+   ]
+  },
+  {
+   "claim": "Dropout was introduced for neural networks by Geoffrey Hinton and colleagues.",
+   "signal": "CONFIRMED",
+   "fact": "Dropout was introduced as a regularization technique for neural networks in 2012 by Geoffrey Hinton along with colleagues Nitish Srivastava, Alex Krizhevsky, Ilya Sutskever, and Ruslan Salakhutdinov.",
+   "sources": [
+    {
+     "title": "toronto.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUaPdxHr4b3DY3nMN75U-g_rSl3ryrWLfAunBvjocEpREqojG746UFnNOqofwVj7xm-x7quMyhkpGBcOEAcm54RzSUl25AUzUPXc55EFEBFPZLExox0wURQqNvRf49-cXp083tRCRj6cOjg0RvTw=="
+    },
+    {
+     "title": "hyper.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcv7j30Vueo0YhsSFOvJnPDynaxIcUygJvxW-5z76SK2aESk48haIKFZ-7y1bawClKr62-elOTIw_s5r0bzRoUxfNFeT2Udfb_dPDg6KHghCa2LDo="
+    }
+   ]
+  },
+  {
+   "claim": "Cross-validation, particularly k-fold cross-validation, estimates generalization error by repeatedly partitioning the data into training and validation folds and averaging performance.",
+   "signal": "CONFIRMED",
+   "fact": "In k-fold cross-validation, a dataset is partitioned into $k$ equal-sized folds where the model is trained on $k-1$ folds and validated on the remaining fold, repeating this process $k$ times so that performance metrics can be averaged to estimate generalization error.",
+   "sources": [
+    {
+     "title": "geeksforgeeks.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcCsRqSAQhXPWjHLB2k387rApI4nvhPMamcM-ydmksPGytOj_5yBCTfISKeUDQQJWnoPwjR3SOumw0vJ9JGk9FbkB3E9oPb-75Emt5c1lEsoLJP9VIdpZANXucLZLSZ-j6mAzQaUhZtgz9q-YdPdGY7gVrek32pBLvFOlkU1cp8XEn12pFgWejm7AlUKWBlsnV"
+    }
+   ]
+  },
+  {
+   "claim": "Bias is the error introduced by approximating a real-world problem with a simplified model.",
+   "signal": "CONFIRMED",
+   "fact": "In machine learning and statistics, bias is formally defined as the systematic error introduced by approximating a complex, real-world problem with a simplified model.",
+   "sources": [
+    {
+     "title": "learnixo.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYbOWr2ajT3qHAYsRWckc2YXEkc4gRYzTiMCqGhm8X9OiPyjA5cNrpjCUmZBygBm00j1v079eMjKRelpyGwUJZFw5NndICTB98-olj34b3BzHaAYOC"
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLiHMfCPyWY8GD5vvk_ncm_O_OXhax2M-OcKRnZf6efyDGSppC2kkw4MUBCLq5_P0q0HS30P10zyBfYA6qQJFZM0FXTvvUOtGToZpQbGiVTTcwchXGzlGAwVtFl8Y0oedJ_1GPeBHrr4QB6fokkn0SWImn2Xdfu0rvn5PBPq9oWR2Kl9Zmt0KJ8onCcrI2-P1sBS08iZK7rx60Y8cWsosrlLKPjytGURDdpw=="
+    }
+   ]
+  },
+  {
+   "claim": "Variance is the sensitivity of the model’s predictions to small changes inpsilon the training data.",
+   "signal": "CONFIRMED",
+   "fact": "Variance in machine learning measures a model's sensitivity to small fluctuations or changes in the training data, often leading to overfitting when high.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrwoP7M1HT5dI28FmgQrLsUZzHJMtgt01MNfB4DLMdfKE402bg2pydcD67C-rQjRxbZ8qq4nV4YQsqCl_7AUXMbydenggZSzDhURHiqZJK6PIe7sabLnCFDJRVUr3XPqIdEAB-50l4TPxylYmnhl-JEdZ3VfbjIBWGGCvxHG8UWgSSpMA="
+    }
+   ]
+  }
+ ]
+}

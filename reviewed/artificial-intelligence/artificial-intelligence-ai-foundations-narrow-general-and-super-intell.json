@@ -1,0 +1,34 @@
+{
+  "id": "artificial-intelligence-ai-foundations-narrow-general-and-super-intell",
+  "title": "Narrow, General and Super Intelligence",
+  "path": [
+    "Artificial Intelligence",
+    "AI: Foundations",
+    "Narrow, General and Super Intelligence"
+  ],
+  "tier": "normal",
+  "markdown": "Narrow, general, and super intelligence are categories used to classify artificial intelligence systems according to the breadth and level of their cognitive capabilities. Narrow intelligence describes systems designed to perform specific tasks within limited domains. General intelligence refers to systems capable of learning and reasoning across a wide range of tasks comparable to human versatility. Super intelligence denotes systems that would substantially exceed human cognitive performance across virtually all domains. These distinctions are central to discussions about AI development, safety, and long-term societal impact.\n\n## Narrow Intelligence\n\nNarrow intelligence, also called weak intelligence or artificial narrow intelligence, refers to AI systems that operate within a clearly defined scope. Such systems are trained or programmed to perform particular functions, such as image classification, speech recognition, language translation, or game playing. They rely on statistical patterns extracted from data or on rule-based logic tailored to a specific problem. Examples include recommendation engines, spam filters, and industrial quality-control systems. These systems do not transfer knowledge from one domain to another without human intervention, and they lack the ability to set their own goals or reason outside their training parameters.\n\n## General Intelligence\n\nGeneral intelligence, or artificial general intelligence, describes systems that can understand, learn, and apply knowledge across diverse domains at a level comparable to human cognitive flexibility. A general intelligence system would be able to solve unfamiliar problems, acquire new skills through experience, and adapt to changing environments without being explicitly reprogrammed for each task. Research into general intelligence involves areas such as transfer learning, reinforcement learning, cognitive architectures, and multimodal perception. There is no agreed definition of general intelligence or test for it, and the term is used differently by different labs. No system is widely accepted to have reached human-level generality, and estimates about when or whether such systems might be achieved vary widely among experts.\n\n## Super Intelligence\n\nSuper intelligence, or artificial super intelligence, refers to intellect that would greatly exceed the best human brains in practically every field, including scientific creativity, general wisdom, and social skills. The concept is often discussed in the context of recursive self-improvement, where an intelligent system modifies its own architecture to become more capable, potentially leading to rapid capability gains. The idea of an \"ultraintelligent machine\" that designs better machines goes back to the mathematician I. J. Good in 1965, and the philosopher Nick Bostrom's 2014 book Superintelligence brought it into wider debate. Super intelligence remains hypothetical, and there is no consensus on the technical pathways, timelines, or feasibility of its emergence. Discussions about super intelligence frequently intersect with questions about alignment, control, and long-term risks associated with highly capable AI systems.\n\n## Research and Development\n\nWork on narrow intelligence is well established and underpins most commercial AI applications today. Research into general intelligence is pursued by academic laboratories and industrial research groups exploring architectures that integrate perception, memory, reasoning, and language. Investigations into super intelligence are largely theoretical and are often connected to AI safety research, which studies how to ensure that advanced systems remain aligned with human intentions. Funding, publication venues, and research priorities differ substantially across these areas.\n\n## Ethical and Safety Considerations\n\nEach category raises distinct concerns. Narrow systems can produce bias, privacy violations, or automation-related displacement within their specific applications. General intelligence introduces questions about reliability, transparency, and the distribution of decision-making authority. Super intelligence amplifies concerns about control, value alignment, and existential risk, particularly if a system's objectives diverge from human values. Policy discussions often address these issues through governance frameworks, technical standards, and research on interpretability and robustness.\n\n## See also\n\n- Artificial Intelligence\n- AI Safety\n- AI Alignment\n- Machine Learning\n- Large Language Model\n- Alan Turing\n",
+  "related": [
+    "Artificial Intelligence",
+    "AI Safety",
+    "AI Alignment",
+    "Machine Learning",
+    "Large Language Model",
+    "Alan Turing"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 02:46:25",
+  "gate_problems": [],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Sachlich ok; Quellen der Begriffe fehlten: \"super intelligence\" (Bostrom 2014, I.J. Good 1965) ergaenzt (Fachwissen ohne Quelle).",
+    "Schlusssatz in \"Capability Distinctions\" und \"Research and Development\" gekuerzt (Wiederholung); Hinweis auf Unschaerfe des AGI-Begriffs ergaenzt."
+  ],
+  "quality": "freigabefaehig",
+  "review_words": {
+    "before": 617,
+    "after": 614
+  }
+}

@@ -1,0 +1,135 @@
+{
+ "id": "artificial-intelligence-ethics-safety-law-watermarking-ai-content",
+ "title": "Watermarking AI Content",
+ "checked": "2026-12-27 03:24:33",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "A well-known text watermarking scheme was published in 2023 by Kirchenbauer and colleagues, who split the vocabulary into a pseudo-random green list and a red list at each step and nudged the model toward green tokens.",
+   "signal": "CONFIRMED",
+   "fact": "In 2023, John Kirchenbauer and colleagues published a text watermarking scheme for large language models that pseudo-randomly splits the vocabulary into a green list and a red list at each generation step, softly biasing the model toward selecting green tokens.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHfb0rUKQYwQCyH8t5qGcrX8u1mCY-W5YXgUWO7bvFS8OWxcw2mhu__JUYuOcUary35DSpEWRkEZROEYysZFoyqVpY5Z7u5Zg63pwqlheeBYjt8Fk29Q=="
+    },
+    {
+     "title": "aaai.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5Gffeei6As1AkXLSp08WntTm2aA8VKkr27HY_ViSrJMZVNjZ15sfm-cEZcqQitLyTDGzTaHZRUbEiwAwNDBf0rEF43M8MqbitPm892sCarLu0U9dR7LgTwY1gb18FiUSlDK-88fgd-DH86KpCC7cGIYY="
+    },
+    {
+     "title": "lettershred.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4VOfzaywWpDEXOH0LhEnOzVF1pNDeEvEKt1Wa8Rn_B_b3OG3GV98GcuWKZ9M2DUJlnPPH2eqoCFNWhLmlZJ46g9i-VnyRdbYEHtVB7ThEt2oKu_c_dXD89hs="
+    }
+   ]
+  },
+  {
+   "claim": "Google DeepMind's SynthID uses a sampling-based method for text and was released as open source in 2024.",
+   "signal": "CONFIRMED",
+   "fact": "Google DeepMind's SynthID uses a tournament-based sampling method for text and was open-sourced in October 2024 via GitHub and Hugging Face Transformers.",
+   "sources": [
+    {
+     "title": "github.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFG0l9XEhwJuEP5fKUJJl9EAsJYjF5lWY2WSjlb-1bB67xKM6z2IY1it3Y01Bz7SMAjucGc99aYu7zd86B59OAMeBWbOoHEo2d4rSv1KyfIJsXQt5XyIyj80BvHWfaoAK0X0lKxwA=="
+    },
+    {
+     "title": "huggingface.co",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8qFg8-PiaWRz_zwZCHKELXtbF3aozbNVgZMlf-zbUKMCcxApcG6b8b-gbXE7DFftDU3L2s9KHn0VIAZtvpYniF5WR0OsdBrWHErKzdOR3CmFypmB9gBF2-zLoBbE_"
+    },
+    {
+     "title": "vivarium.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGa8IbBTGWIRCqmS6hMobDSTi_kemGkjInvY2esCxy94rp2P0tveFddVnxSPPyzirImmo50ORs19NRGsmDwEb-ETbi8s5s9qZVDjhQEoOaWRNKmLXj2Fu49TnnD5AEXBkE="
+    }
+   ]
+  },
+  {
+   "claim": "The Coalition for Content Provenance and Authenticity (C2PA) was founded in 2021 by companies including Adobe, Microsoft, and the BBC.",
+   "signal": "CONFIRMED",
+   "fact": "The Coalition for Content Provenance and Authenticity (C2PA) was founded in February 2021 by founding members Adobe, Arm, the BBC, Intel, Microsoft, and Truepic.",
+   "sources": [
+    {
+     "title": "c2pa.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHki142ujopPmslE68yiTiDLk_RQ433ZnFVfY92oOOURgDdOE_nQJRkD0mOH7bQU36WH-IK6rV7PDAPT9BKo1L_uCt6yOlNR18bwfyWUjMRRM721gPwgK6LCtR2zqiTI0zZt_w="
+    },
+    {
+     "title": "truescreen.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbFA-GBuhQKqC9qrVTbc4yAiVIqLBUCw_-1pABxXPpUsEEADOimMnflzndyCO66j2Hl65qS8m9duVeW1OoqgAaOSLwe4K7FAFsO2mTBfKh3OmeECSWE7sNmCpg054dPNHe_axOqxm3PGVM1YSvho3t3oxiWguMNw=="
+    }
+   ]
+  },
+  {
+   "claim": "The European Union's AI Act contains transparency obligations for providers of generative systems to mark synthetic outputs in a machine-readable way.",
+   "signal": "CONFIRMED",
+   "fact": "Under Article 50 of the European Union's Artificial Intelligence Act (Regulation (EU) 2024/1689), providers of generative AI systems that produce synthetic audio, image, video, or text content are required to ensure that outputs are marked in a machine-readable format to make them detectable as artificially generated or manipulated.",
+   "sources": [
+    {
+     "title": "europa.eu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGf2wn8T57N-N0zYZFeIwbKYa2Axwz-e9KG5Qsu2ah1nV9rVbkaMmXS06OOdw0C2n5A8jlNbEtj0xZ9dyRvgNOvmQRbj5HoXkz1vXDS1QEtljB6j0sjT5KFX_gXf7_iJA_GlaiP8wjZ4nSiAfBd3p73ecln"
+    }
+   ]
+  },
+  {
+   "claim": "Text watermarking typically operates at the level of token selection during language model generation.",
+   "signal": "CONFIRMED",
+   "fact": "Text watermarking for language models typically operates by embedding a statistical signal directly into the token sampling and selection process during generation, such as partitioning vocabulary lists or biasing logits (as introduced by Kirchenbauer et al. in 2023).",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGF-UbYvdz69Sx6AqyNkwhd5-wxUqIgrNMlgd9jENRh6XytaOhMdWK5UV9QA2FJLjkDK3ELyfUQdxqBfG60alKiJ4QZKGH7qOisGimnCj-6Mw05DwyaM_VBr2Ra2h5NYtX9K6ryFNreXh3XgPLGrp2jagYlga6mZPnRe9E="
+    },
+    {
+     "title": "braindrip.blog",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiRrVvi5Wte6y0fqzdpRxeR6fLw-9ULEV4LWAju33T4mMFz0lPVR8JNhqrLCBozHhAWm8CyVoUQDTv7liLmtvspydiD_H_bfkfZXr-DolyICCw-fcteJ693p4fqjMRFL_RRbA0NLDFKcS9438ZQ8WGRWkdkpSBev0xhQwRHgehUy9BWjIIivMwpLs1d3etvw=="
+    }
+   ]
+  },
+  {
+   "claim": "For images, watermarking can be implemented in the spatial domain by altering pixel values or in the frequency domain by modifying transform coefficients such as those from a discrete cosine transform.",
+   "signal": "CONFIRMED",
+   "fact": "For digital images, watermarking techniques can be applied either in the spatial domain by directly modifying pixel values or in the transform/frequency domain by altering coefficients such as those obtained from a discrete cosine transform (DCT).",
+   "sources": [
+    {
+     "title": "umsida.ac.id",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFz0Aiua_WkMyHVfvSjvLvAGA9rVX-E2GqhrhkXiiTgXBoeI6AJ5HGOKSzLIsoEubMo9cxU4U677niPrpU2Vw11D6O04elQilPoA1LGgdRzkVnfbB9q4TX6OsrM3eloPAJIUgBzKBFYW7FrZkXBpJfTMnac8cybzM9IqsepMuHPoPSYCcqyaPewiGtFaH06OV-knpm3cvHcPyVMDaB9fN_VrvaiP80fbT_hpUAzd03PDB8sNMMTFR28uFo6Z6Pl-DcGq8Sf_zVMwm5MWi5ICTV8"
+    }
+   ]
+  },
+  {
+   "claim": "Audio watermarking embeds data into sound waves by modifying amplitude, phase, or spectral components in ways that are intended to be inaudible to listeners.",
+   "signal": "CONFIRMED",
+   "fact": "Audio watermarking techniques achieve imperceptibility by embedding hidden data into sound waves via subtle modifications to properties like amplitude, phase, or spectral/frequency components, leveraging psychoacoustic masking so human listeners cannot detect them.",
+   "sources": [
+    {
+     "title": "resemble.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEm_26r6lg7oShShHgeM8hwWE_vWikfrvIt1Hx9hWQN96yK3aGzY9XJeKNBs2TyKA7FpG3_FjBMWV9rQc-JQ3ySsRz6j62p3dMCUleZjF_ZQSYgpQ44MayeYXzMJovfr6YyqgMGLgGXQHUO0h0ms2wOt0pt86ruLmo65S45uvKu5PhYZqx5iw=="
+    },
+    {
+     "title": "resemble.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnz_QTEq4Ohn7UQyhMOaBDZgtVPTqdRmxp8Y4y_rBvuN4L5zxS2eZ_oobm9IF84W0m0WFzKhRPtHipHKBof4Pmzdrr-rD5QJJ-_nMReG0hzMCFlYCo5Igyh7oM_VgID3fordQp_Dpai8gdknDZvevBUEAOGhW39u466zZl0FwtNVfs"
+    }
+   ]
+  },
+  {
+   "claim": "The Coalition for Content Provenance and Authenticity (C2PA) has developed a specification for content credentials linking watermarking to broader systems that track the origin and editing history of digital files.",
+   "signal": "CONFIRMED",
+   "fact": "The Coalition for Content Provenance and Authenticity (C2PA) has developed an open technical standard utilizing \"Content Credentials\" to track the origin, editing history, and AI generation of digital files.",
+   "sources": [
+    {
+     "title": "c2pa.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFb4TuE6v3ZavlF-WWHymIoIfkVDWB3t1qxU6IYGHT8oTBCiXWkOGSDeDOlWXQzqsj022So5ujRYS7rR4ZqjnP3Pd04CXAMqe8eBHJv4GsiH5OI8mySk7iOO9XpcMH_S9O1e1NdozFu4oIn5w_eyRKK9PYqTWifcQfgjlYjAVZdgERp-Al-Cg=="
+    },
+    {
+     "title": "fotoware.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2oINfMWYixkGIk2hoUdDP7HqQKTSDdH1Irx6Le3upYMlPTP-s_qAFcM2TYSd_grd2SRQgIpYim11fNkqyI0F5GCj4MvVUeI7zoAVqs-IiwysTnPMTakF666TxPIf61tE="
+    },
+    {
+     "title": "frontify.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIqkz1R1_lJKN3777mRJOOqfHe2R3nU7Ld8FsaY9C0ydqDfyK-PYc78PiJjUAock9GdXc1tkAOi3xEcVvFVHQMdcvTn7c1gEvItIZQrKMDQ73YuX8Ve7_oPnm65vVLi4lt9ccSAkh7AYJiKjBXAXTf6nl0PhQWRcrfXQlIB23xqZgmNLB1rC6RqTetUx3TPD6RBw9tyRcwnTUmVmsV4lU="
+    }
+   ]
+  }
+ ]
+}

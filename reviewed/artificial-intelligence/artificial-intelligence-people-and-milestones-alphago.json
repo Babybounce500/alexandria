@@ -1,0 +1,32 @@
+{
+ "id": "artificial-intelligence-people-and-milestones-alphago",
+ "title": "AlphaGo",
+ "path": [
+  "Artificial Intelligence",
+  "People and Milestones",
+  "AlphaGo"
+ ],
+ "tier": "normal",
+ "markdown": "AlphaGo is a computer program developed by DeepMind Technologies that plays the board game Go. It was the first program to defeat a professional human Go player on a full-sized board without handicap, and later the first to defeat a world champion under tournament conditions. The program combined deep neural networks with tree search algorithms and reinforcement learning to evaluate positions and select moves. Its development marked a significant milestone in artificial intelligence research, particularly in domains requiring intuition and long-term strategic planning.\n\n## Development and architecture\n\nAlphaGo was created by DeepMind, a British artificial intelligence company acquired by Google in 2014. The research team was led by Demis Hassabis, with David Silver as a lead researcher on the project. The program was built using two deep neural networks: a policy network that selected candidate moves and a value network that estimated the winner from a given board position. These networks were initially trained on a database of human expert games using supervised learning, then refined through reinforcement learning by playing against itself. During gameplay, AlphaGo used Monte Carlo tree search to simulate possible continuations, guided by the evaluations of its neural networks. The system ran on distributed hardware, including graphics processing units and tensor processing units developed by Google.\n\n## Matches against human players\n\nIn October 2015, AlphaGo defeated Fan Hui (the result was announced in January 2016 with a paper in Nature), a European Go champion and professional player, five games to zero in a closed match held at DeepMind's offices in London. This was the first time a computer program had beaten a professional Go player on a full 19x19 board without handicap.\n\nIn March 2016, AlphaGo played a five-game match against Lee Sedol, a South Korean professional ranked 9 dan and widely considered one of the strongest players in the world. The match took place in Seoul and was watched by a global audience. AlphaGo won four games to one. Lee Sedol won the fourth game, becoming the only human to defeat AlphaGo in a formal match under these conditions. In game two AlphaGo's 37th move, a shoulder hit on the right side of the board, was described by commentators as highly unconventional and creative. Lee Sedol's winning 78th move in game four, often called the \"divine move\", exploited a weakness in the program's evaluation.\n\nIn May 2017, AlphaGo played a three-game match against Ke Jie, a Chinese professional ranked 9 dan and at the time ranked number one in the world. The event was held in Wuzhen, China, as part of the Future of Go Summit. AlphaGo won all three games. During the summit, the program also participated in pair Go and team Go formats with human players.\n\n## Successor systems\n\nFollowing its retirement from competitive play, DeepMind released AlphaGo Zero in 2017. Unlike the original AlphaGo, AlphaGo Zero learned exclusively through self-play without using human game data or human guidance. It achieved stronger performance than the version that defeated Lee Sedol after only a few days of training. Later that year, DeepMind introduced AlphaZero, a generalized version of the approach that mastered Go, chess, and shogi using the same self-play algorithm. In 2019 DeepMind announced MuZero, published in 2020, which extended the method to domains where the rules of the environment are not known in advance, learning a model of the environment from scratch.\n\n## Impact on Go and artificial intelligence\n\nAlphaGo's success demonstrated that deep reinforcement learning could solve problems previously thought to require human-like intuition. In the Go community, the program's play influenced opening theory and joseki, with professional players studying its games for novel moves and strategies. Some of its moves, initially considered mistakes by human commentators, were later incorporated into professional play. The matches received extensive media coverage and contributed to public awareness of artificial intelligence capabilities. The techniques developed for AlphaGo informed later DeepMind projects in protein structure prediction, game playing, and other complex decision-making domains.\n\n## See also\n\n- AlphaFold\n- Deep Blue\n- Demis Hassabis\n- Monte Carlo Tree Search\n- Reinforcement Learning\n- Planning and Search in AI\n",
+ "related": [
+  "DeepMind",
+  "Lee Sedol",
+  "Ke Jie",
+  "Monte Carlo tree search",
+  "Reinforcement learning",
+  "Artificial intelligence"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 03:16:15",
+ "gate_problems": [],
+ "before_words": 619,
+ "status": "review-sonnet",
+ "review_notes": [
+  "Sachlich weitgehend korrekt (Fan Hui 2015, Lee Sedol 4:1 Maerz 2016, Ke Jie Mai 2017, AlphaGo Zero/AlphaZero 2017)",
+  "MuZero: Ankuendigung 2019, Veroeffentlichung 2020 korrigiert; Zug 37/78 aus Fachwissen ergaenzt, ohne Quelle",
+  "See also ergaenzt"
+ ],
+ "quality": "freigabefaehig"
+}

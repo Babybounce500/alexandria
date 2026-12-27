@@ -1,0 +1,131 @@
+{
+ "id": "artificial-intelligence-ethics-safety-law-ai-governance",
+ "title": "AI Governance",
+ "checked": "2026-12-27 03:23:51",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The field of AI governance emerged prominently in the 2010s as AI capabilities expanded.",
+   "signal": "CONFIRMED",
+   "fact": "The field of AI governance took root in the early 2010s as machine learning models expanded into critical applications, leading to formal frameworks and principles (such as the OECD AI Principles and EU guidelines) proliferating by 2018 and 2019.",
+   "sources": [
+    {
+     "title": "chrishood.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5G0RX67TbPLotheTH6yJ6-WEypDZ7Q-gZz35Hlv3gnfj62edmdns0DHPVXWMVqqBsUJfi2s2nLgrULRD8J_GwMt6uM1GFxbKjUMLyUjsXnWIrcOSJ6KhUh_Tzbtpt0WBpJtR-0I6Sfg=="
+    },
+    {
+     "title": "everpuredata.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFarMxaVfPbjYDWwtDi1eBNz3_e7QGeYux_QjdCy8tmOUqnyxSrPwMjRZsxzWc5dmlozqziVu7ZhoLu6KfP_TQbatay5az5NvGuIL7rFredl1cxwxJ9yoTqxqlKDjquel2zpmy5E_o6zla8qSNtZA=="
+    }
+   ]
+  },
+  {
+   "claim": "The National Institute of Standards and Technology published its voluntary AI Risk Management Framework in 2023.",
+   "signal": "CONFIRMED",
+   "fact": "The National Institute of Standards and Technology (NIST) officially released its voluntary Artificial Intelligence Risk Management Framework (AI RMF 1.0) on January 26, 2023.",
+   "sources": [
+    {
+     "title": "nist.gov",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgaVotWljUnymuBJaqCmXUIVLrZyAw4dQXvhSgwVP7xw99b_z-YhRbdKH_btFW5a_q7cxBSpbo7i-1bneyRxiuaNuGTGV9SIOLLbZW0nDkHwDKV9Wkw3Di_3ACBjwNzWKWetDLjRLFlm7NjH2nTqy82G8EiPKwABGYwJ4Ll8eblIXbw--L90fEKSgVyuNCrB7RhStwuL_Ntw=="
+    },
+    {
+     "title": "nist.gov",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMImgDV7fKks8kmWdcBgnOxmwQPKRt8tMcczbIxtOwu6z-qw3maER1QnAgrLXuwUb7G8SfcHrSAkDef7QuX4jV5mmmifeT8RLqhiKinug0eXvDks0bpgsVPfJBzbongYZH52V03theBAzMJAOw6DENT8GGiMMrKo8K-W6HIYnAxa6kTMbUNmIFNx0nowof-XGPY6Q="
+    }
+   ]
+  },
+  {
+   "claim": "China introduced regulations covering algorithmic recommendation systems in 2022, deep synthesis in 2023, and generative AI in 2023.",
+   "signal": "CONFIRMED",
+   "fact": "China implemented its *Algorithm Recommendation Provisions* in March 2022, its *Deep Synthesis Provisions* in January 2023, and its interim *Generative AI Services* measures in August 2023.",
+   "sources": [
+    {
+     "title": "lw.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEd67catQkmVQtPClqksUzbjpRfGxIrpdgySzR6y-dVi_6_7JN6hp9fb4wr_HPBRzaAx7L-BYibqP_J9K52lYdLbVVy_P4VMy_bX-uCIJwdKIZ_TFmMLths5Bt3MhWlDlUuSZqUBgq9uDSHQ3G3E1SKzKdf6VJfDap7PaJEMV0-9gN0JQ=="
+    }
+   ]
+  },
+  {
+   "claim": "The Organisation for Economic Co-operation and Development adopted AI principles in 2019.",
+   "signal": "CONFIRMED",
+   "fact": "The Organisation for Economic Co-operation and Development (OECD) Council officially adopted its Recommendation on Artificial Intelligence (known as the OECD AI Principles) on May 22, 2019.",
+   "sources": [
+    {
+     "title": "oecd.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHf2QBgK2EshvFgdnqeWYRbGCDI9yBXzGy0bxPXjXLQ-xFCBy4C7kS-i5RHcutfSp4zrbq-K_oQIiwB5QQiAk3rb1YS0SPFPFrNe-jSDer4Hyb_kFvW_ZxHGiaLRJHIBLJ72-eOsGBJTOd_vnbXnzG4pnpZmbRqDvKEbibPPbBSg8ohozlMHTUQB4-se7PCYn6Dv2QfjUpAwEve2zJI6UA1F6LyEUUR8uU_V_xlneXb"
+    },
+    {
+     "title": "oecd.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnYEJpCl1mZIYeS2Xao-AMzCWNoclcTvIPn1441jqbDua3RVOD1nIucGDirBGZyPsJvTjC9vbIlkbyDhMFh0CJjXDwLyCYJ6OoGMMvDGQK8hWL39wdH5-vlaH_7Vfk3h3G5bAbqRA3exBI2pHTdyDoFyKyos8xqxWwl_TMZuL7DpXHDWcHvS-0a3M="
+    }
+   ]
+  },
+  {
+   "claim": "UNESCO adopted a Recommendation on the Ethics of AI in 2021.",
+   "signal": "CONFIRMED",
+   "fact": "In November 2021, UNESCO’s General Conference adopted the Recommendation on the Ethics of Artificial Intelligence at its 41st session as the first global standard-setting instrument on the subject.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiJQdC6IeR_r96s3-ck87lf3Y9zIPRCduEeYARJMGqpVcGKipC8WfTRHOdno8ruUMJVOn_5BUi9OXxPmiBt-XaQ4PVsrg2ryHZxB7CwfpofsIaNQG7CPJ1k0KTU6ulwew="
+    },
+    {
+     "title": "unesco.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIOE1VLQb1Tz4YgqvESV59sAfeMW4pmr5GJOYSD-SQolawMfq77eFChaNb0r5hI2-KK2q4IlctQmaNXHc6xtfpfhlMuNBMlbuuVuDuMc8ghGXdzkAI8AW_qQZxspeUOLOeWFCaImwv"
+    }
+   ]
+  },
+  {
+   "claim": "The Group of Seven agreed to a voluntary code of conduct for advanced AI systems in 2023 under the Hiroshima process.",
+   "signal": "CONFIRMED",
+   "fact": "In October 2023, G7 leaders agreed to the Hiroshima Process International Code of Conduct, establishing a voluntary framework for organizations developing advanced AI systems.",
+   "sources": [
+    {
+     "title": "europa.eu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE55k7Bo1qpdpteBylOIpENSeIL5AEBMBk2w0XtbZPZaNPzUON3hzKNtugji7o7z9nRrJK2h6R_GH5Qau-_R-SUQSiquQCaLULRMqbz6N24d523YbPnCKv-rxHkusTwV-NBFq-UbhKOtedk8R2iWQ3OpwUkcdS57DYCflKa961T-VOcvFFQt3X-acmeaFsKSZguQeAVkyXmp3NdOnHM-7nQ1glnb_m1"
+    },
+    {
+     "title": "regulations.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6vo01JpA3YTnplJ3a5dQKIqLMyGpSAULCNT9GccUQptaPifV1YsqaHxQoIagwHbveaooUFlicQjb7OksmRdltkCNUgs5M2y5Ce3Y8yVAfqbTP9bFqUmAgYfRiBc4SsgUoMvzPRi08310BbXxOIA=="
+    }
+   ]
+  },
+  {
+   "claim": "The United Kingdom hosted the first AI Safety Summit at Bletchley Park in November 2023.",
+   "signal": "CONFIRMED",
+   "fact": "The United Kingdom hosted the inaugural AI Safety Summit at Bletchley Park on November 1–2, 2023.",
+   "sources": [
+    {
+     "title": "aisafetysummit.co.uk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9bYYns7UmYBruU7EU8Hd_Tmtd36Hh3YSZKzpUo-AmHASqrh94Kh7af5FxSn-6XGAsvmi4fBfxVxevKtG0JF512KqscSNTJoHoCjdHaoprn1Zl1g=="
+    },
+    {
+     "title": "partnershiponai.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFZd5vNy89MVmuA-aNWHsHM_0k4lRHj2wRFOy5GqN90RbE8O9sUeGa28TRTou5iCKbjuzAsiq3cOXf-yWsCYRyyCfBdfZBz6AWn_EOqqQly2fPmNZstDvju34EwN4qDMxvFkkWHC8="
+    }
+   ]
+  },
+  {
+   "claim": "Standards organizations developed ISO/IEC 42001 on AI management systems in 2023.",
+   "signal": "CONFIRMED",
+   "fact": "In December 2023, the International Organization for Standardization (ISO) and the International Electrotechnical Commission (IEC) published ISO/IEC 42001:2023, the first international standard for artificial intelligence management systems (AIMS).",
+   "sources": [
+    {
+     "title": "iec.ch",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdKIBYRjfSF23iP6ZV4h7KLWJlXmMCUwjnY9C7-KoqgTysPXxqwyU6ukDr6I1TlTeLEcLK5PC4OZhQdoUEqeESpjtG6csW2b0bd7lxLnygwxAS-IcNF0u-TNBak6IUOcf-fQ=="
+    },
+    {
+     "title": "verifywise.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHm03Y7RLoBn_FNnczdov4_3ZfKaoqVInlTv28z9tQXGj8dOmjRsiKeyNAa6CldiYOyTsZY3mGmfCG2BG9Eu7IxfvqMDuR2ROwaYjpkJVJ0iRgGhvXLDzwVtn-_qcV-nbI2ATA0meSYXmyAMnlpO5yKbnusajuRNgY_N2uWuDckikITmvbtuT2JhyInMNwncyz8cVIRBwd2QRp93nlh"
+    },
+    {
+     "title": "latticeflow.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoRqgx7BXUKyfkJpVIJm4Hoo8Rtl6tfYknpG9RIjg5rc-GFioHbff_qDW_9eRx0RO70fjznSSqOhwYpuy-n3NbxZXETySX9svwpBT08y3MhGyOePKievVA8LipK9KSLQmVg8J4aW3Vs8m_NXX7l_DJAiNj4xLCfA=="
+    }
+   ]
+  }
+ ]
+}

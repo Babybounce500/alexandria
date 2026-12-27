@@ -1,0 +1,34 @@
+{
+  "id": "artificial-intelligence-deep-learning-batch-normalization",
+  "title": "Batch Normalization",
+  "path": [
+    "Artificial Intelligence",
+    "Deep Learning",
+    "Batch Normalization"
+  ],
+  "tier": "normal",
+  "markdown": "Batch normalization is a technique used in deep learning to stabilize and accelerate the training of artificial neural networks by normalizing the inputs to each layer. Introduced in 2015 by Sergey Ioffe and Christian Szegedy, it addresses the problem of internal covariate shift, where the distribution of layer inputs changes during training as the parameters of preceding layers are updated. By normalizing activations within each mini-batch, the method allows for higher learning rates and reduces sensitivity to weight initialization. It has become a standard component in many convolutional and feedforward network architectures.\n\n## Mechanism\n\nBatch normalization operates on a mini-batch of activations for a given layer. For each feature, it computes the mean and variance across the batch and uses these statistics to normalize the activations to zero mean and unit variance. The normalized values are then scaled and shifted by two learnable parameters, gamma and beta, which restore the network’s ability to represent the original distribution if beneficial. During training, the batch statistics are used directly, while running estimates of mean and variance are maintained for inference. At test time, normalization uses these running statistics rather than batch statistics, ensuring deterministic output for individual inputs.\n\n## Internal Covariate Shift\n\nThe original motivation for batch normalization was to reduce internal covariate shift, described as the change in the distribution of network activations caused by parameter updates in earlier layers. This phenomenon was argued to force later layers to continually adapt to new input distributions, slowing convergence. By fixing the mean and variance of layer inputs, batch normalization was intended to decouple layers and stabilize the learning process. Later work challenged this explanation: a 2018 study by Shibani Santurkar and colleagues found that batch normalization does not clearly reduce covariate shift and argued instead that it makes the loss landscape smoother, so gradients are more predictable.\n\n## Variants and Extensions\n\nSeveral normalization techniques have been developed to address situations where batch normalization is less effective, such as recurrent networks or small batch sizes. Layer normalization (Jimmy Ba, Jamie Kiros and Geoffrey Hinton, 2016) computes statistics across features for each individual instance rather than across the batch, and is the standard choice in transformers. Instance normalization normalizes each channel of each instance separately and is common in style transfer. Group normalization (Yuxin Wu and Kaiming He, 2018) divides channels into groups and computes statistics within each group, which works with small batches. These variants share the core idea of normalizing activations with learnable affine parameters but differ in the axes over which statistics are calculated.\n\n## Effects on Optimization\n\nBatch normalization permits the use of higher learning rates by reducing the likelihood of vanishing or exploding gradients. It also acts as a mild regularizer because the batch statistics introduce noise into the activations during training, which can reduce the need for dropout in some architectures. The method is typically placed after a linear or convolutional transformation and before the nonlinear activation function, although some architectures place it after the activation. Its interaction with optimization algorithms such as stochastic gradient descent and Adam has made it a default component in many deep convolutional networks used for image classification and related tasks.\n\n## See also\n\n- Activation Functions\n- Convolutional Neural Network\n- Gradient Descent\n- Backpropagation\n- Transformer (deep learning)\n- Overfitting and Regularization\n",
+  "related": [
+    "Activation Functions",
+    "Convolutional Neural Network",
+    "Gradient Descent",
+    "Backpropagation",
+    "Transformer (deep learning)",
+    "Overfitting and Regularization"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 02:52:15",
+  "gate_problems": [],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Sachlich korrekt. Abschnitt \"Training and Inference\" wiederholte \"Mechanism\"; entfernt.",
+    "Ergaenzt (Fachwissen, ohne Quelle): Santurkar et al. 2018 (Glaettung der Loss-Landschaft), Layer Norm (Ba, Kiros, Hinton 2016) im Transformer, Group Norm (Wu/He 2018)."
+  ],
+  "quality": "freigabefaehig",
+  "review_words": {
+    "before": 577,
+    "after": 551
+  }
+}

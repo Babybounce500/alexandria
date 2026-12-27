@@ -1,0 +1,31 @@
+{
+ "id": "artificial-intelligence-machine-learning-unsupervised-learning",
+ "title": "Unsupervised Learning",
+ "path": [
+  "Artificial Intelligence",
+  "Machine Learning",
+  "Unsupervised Learning"
+ ],
+ "tier": "normal",
+ "markdown": "Unsupervised learning is a branch of machine learning in which algorithms identify patterns, structures, or relationships within data that lacks explicit labels or predefined categories. Unlike supervised learning, where models are trained on input-output pairs, unsupervised methods operate solely on input data, seeking to discover hidden groupings, reduce dimensionality, or estimate probability distributions. These techniques are widely applied in exploratory data analysis, anomaly detection, clustering, and feature learning across fields such as bioinformatics, computer vision, and natural language processing.\n\n## Clustering\n\nClustering partitions a dataset into groups such that items within the same group are more similar to each other than to items in other groups. Common algorithms include k-means clustering, which assigns points to the nearest of k centroids and iteratively refines those centroids; hierarchical clustering, which builds a tree of nested clusters either by merging small clusters or splitting large ones; and density-based spatial clustering of applications with noise (DBSCAN), which identifies clusters as dense regions separated by sparser areas and can label outliers as noise. The choice of distance metric, such as Euclidean or cosine similarity, and the number of clusters significantly affect results, and determining the optimal number of clusters often requires internal validation measures like the silhouette coefficient.\n\n## Dimensionality Reduction\n\nDimensionality reduction techniques transform high-dimensional data into a lower-dimensional representation while preserving as much relevant structure as possible. Principal component analysis (PCA) finds orthogonal axes of maximum variance and projects data onto the leading components. Independent component analysis (ICA) separates a multivariate signal into additive, statistically independent non-Gaussian components. t-distributed stochastic neighbor embedding (t-SNE) and uniform manifold approximation and projection (UMAP) are nonlinear methods often used for visualization, preserving local neighborhood relationships in two or three dimensions. Autoencoders, neural networks trained to reconstruct their input through a bottleneck layer, also perform nonlinear dimensionality reduction and feature learning.\n\n## Association Rule Learning\n\nAssociation rule learning discovers interesting relations between variables in large datasets, commonly expressed as implications of the form X implies Y. The Apriori algorithm identifies frequent itemsets in transactional data and generates rules whose support and confidence exceed user-defined thresholds. Support measures how frequently an itemset appears in the dataset, while confidence measures the conditional probability of Y given X. These methods are frequently used in market basket analysis, recommendation systems, and web usage mining, though they can produce a large number of rules requiring post-processing for interpretability.\n\n## Density Estimation and Generative Modeling\n\nDensity estimation attempts to model the underlying probability distribution of the observed data. Kernel density estimation places a kernel function at each data point and sums them to produce a smooth probability density estimate. Gaussian mixture models assume data are generated from a mixture of several Gaussian distributions and use the expectation-maximization algorithm to estimate parameters. Generative adversarial networks (GANs) and variational autoencoders (VAEs) are deep generative models that learn to produce new samples resembling the training distribution, with GANs using a generator-discriminator adversarial game and VAEs optimizing a variational lower bound on the data likelihood.\n\n## Anomaly Detection\n\nAnomaly detection identifies observations that deviate significantly from the norm. In unsupervised settings, normal behavior is modeled from unlabeled data, and points with low estimated probability density, high reconstruction error, or large distance from cluster centers are flagged as anomalies. One-class support vector machines learn a boundary around normal data, while isolation forests isolate anomalies by recursively partitioning data space, exploiting the observation that anomalies are fewer and different, making them easier to isolate. Applications include fraud detection, network intrusion detection, and fault diagnosis in industrial systems.\n\n## Evaluation and Challenges\n\nEvaluating unsupervised learning is inherently more difficult than supervised learning because no ground-truth labels are available for direct comparison. Internal validation metrics assess cluster compactness and separation, while stability analysis examines how results change under data subsampling. External validation compares the discovered groups with known labels, when these exist, using measures such as the adjusted Rand index. Key challenges include sensitivity to initialization (k-means, for example, can converge to different local optima), the curse of dimensionality, selecting appropriate hyperparameters such as the number of clusters or kernel bandwidth, and interpreting discovered patterns in a domain-meaningful way.\n\n## See also\n\n- Supervised Learning\n- Self-Supervised Learning\n- k-Means Clustering\n- Dimensionality Reduction (PCA)\n- Autoencoders\n- Generative Adversarial Network\n",
+ "related": [
+  "Supervised learning",
+  "Semi-supervised learning",
+  "Reinforcement learning",
+  "Dimensionality reduction",
+  "Clustering",
+  "Generative adversarial network"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 02:49:18",
+ "gate_problems": [],
+ "before_words": 675,
+ "status": "review-sonnet",
+ "review_notes": [
+  "Sachlich weitgehend korrekt; schiefe Aussage zu externer Validierung ersetzt",
+  "See also ergaenzt"
+ ],
+ "quality": "freigabefaehig"
+}

@@ -1,0 +1,127 @@
+{
+ "id": "artificial-intelligence-vision-audio-multimodal-image-segmentation",
+ "title": "Image Segmentation",
+ "checked": "2026-12-27 03:38:00",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Fully convolutional networks were introduced by Long, Shelhamer, and Darrell in 2015.",
+   "signal": "CONFIRMED",
+   "fact": "Fully convolutional networks for semantic segmentation were introduced by Jonathan Long, Evan Shelhamer, and Trevor Darrell, initially posted to arXiv in late 2014 and officially published in the IEEE Conference on Computer Vision and Pattern Recognition (CVPR) proceedings in 2015.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEurtNFMRva-hpzUjt86ugt8UioE_sS_p-72qLdRV8TeWemHqbVxI92JippWipbdmhOUJeJmIRpUJXwEQts_SiAed9HCwm6LDTUDFspZGwRPu956MIp"
+    },
+    {
+     "title": "computervisiononline.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERqHs7gESFGmm2Omi2Q_Hy2k-Pn0HW1pyFmmdKZ5lms6qbGrv88b0by-yonAW9RH9XcWRNQA7FqWqcMUYy0Qy-Jf0D5VTCf24W1GK9Sh3ruTWBgS99itNCtE2GgYY9E3usVy3Ntqc_TgYf"
+    }
+   ]
+  },
+  {
+   "claim": "U-Net was introduced by Ronneberger and colleagues in 2015.",
+   "signal": "CONFIRMED",
+   "fact": "U-Net was introduced in 2015 by Olaf Ronneberger, Philipp Fischer, and Thomas Brox in their paper \"U-Net: Convolutional Networks for Biomedical Image Segmentation\".",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFES2QIuL987VpqPzCp2wG-LmNGR7vFf6W9vvaCNxzJVeHGCUBc6IjtQVUn5V4Jd0HEvLHJaXVUwFO8taiA8ygMdrt6xv9-s31erTuB7peShFG5yuRImg=="
+    },
+    {
+     "title": "vizuaranewsletter.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnRvAEpOoU5IL0uVEUachcOzxIkVFuuQ_YvZgiYt0lxGvnbPqGtejWQDrMAv4Xt8SfvSrNPrV3Fceypm7NS2a8ViTQEO9P06-P8jWJHxg4ni9lrUxmrrMDID86pn3bDqtL1MadU54pduFYJKLBRr2MysSPmDn996aQkSiZF1k="
+    }
+   ]
+  },
+  {
+   "claim": "Mask R-CNN was released in 2017.",
+   "signal": "CONFIRMED",
+   "fact": "Mask R-CNN was introduced by researchers from Facebook AI Research in 2017 and published at the International Conference on Computer Vision (ICCV) that same year.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuYPq1rXx3WqW3tZpceMxJF77XzZUYJLMul8huWgOdxQ7WYFR2y6GsXjs0KI-zVMtqG7SrgQbj3FOifQvAk6QJVqKVGM9FozHvLXUW5ALdEjP1D2i1lYHhYMMroFszKyDk473yyxXiZxTQWmkzUg7aq1SgJKM="
+    },
+    {
+     "title": "signalprocessingsociety.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEWLYmhmkM-n023YJVnyfymAdsl_IYjAnUBzwlmuDO_KE24vTgEjep6bAdR72cmOOf7i5C1iGtHmyiLcAdr6xVpiu4aTG-NzxPOb0u7071LqGk50bSXaKdMRfN4lkmSU5yR3b0wG5km0iu8T_qPIV133lmp3JAM3ZbwWBb22Bl-LSV9y3VDPDKQXzRCKSz-b-9eYM1JaiBaqL7PsSRPQ=="
+    }
+   ]
+  },
+  {
+   "claim": "In 2023, Meta released the Segment Anything Model, which was trained on over a billion masks.",
+   "signal": "CONFIRMED",
+   "fact": "In April 2023, Meta released the Segment Anything Model (SAM), which was trained on the SA-1B dataset containing over 1.1 billion masks across 11 million images.",
+   "sources": [
+    {
+     "title": "roboflow.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtlnapdAEm698vs2RD1TTxsmFQF2r2bxUMRb0LV-_b8AHNdnyE6rdOeMYkINIgDSXtCQSpWAiMDe31KcwLlxk6ovpHMW-p9Ew-6V8YoZvrUShRfzokbf9-tVV13-DWGeSlU1ICTtuM4x7p"
+    },
+    {
+     "title": "claru.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUx6GrB2dW7IR62vHuCouTf8a94Kjo4agAfC0yAGEI39ujA7wwGPObw16dVhFVT_-r-RTGozLUfBBpeZbmBOHbZr8ABM9Cb-YD5iOzMTVdxNaHfw=="
+    }
+   ]
+  },
+  {
+   "claim": "Panoptic segmentation was proposed by Kirillov and colleagues in 2018.",
+   "signal": "CONFIRMED",
+   "fact": "Panoptic segmentation was first proposed by Alexander Kirillov and colleagues in their foundational paper released on arXiv in January 2018.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-keMwtPZbjsZbg3DtiJ5df_Se2Wu6PZ7e102NysUEu1CXfkSlfhYvYNdBEKxUeX8JG_VHC8QjP2BxRhO9FSevbhPNhQRlx-oCY5z5KZffpsKnePoSVg=="
+    },
+    {
+     "title": "viso.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9sU3Do7rsnaviuxTzaFqX1H--Mb5zyrXDG2qwSG3su0d8Xc1_lvL7oeT1ea6QY4mhljRxOfCJ7qJ0ZQPbzsTr1A8Vi039ccA9Iq402I7oqt_hN3Qhj1dbcZ_qHWJc38LWefsN3MfPG0fA"
+    }
+   ]
+  },
+  {
+   "claim": "Image segmentation assigns a label to every pixel such that pixels with the same label share certain visual characteristics.",
+   "signal": "CONFIRMED",
+   "fact": "Image segmentation is defined in computer vision as the process that assigns a label to every pixel in an image such that pixels sharing the same label exhibit common visual characteristics like intensity, color, or texture.",
+   "sources": [
+    {
+     "title": "geeksforgeeks.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkM2npqs6Q8dROtagzzLgSdKMjlto6ibpYDjWJ4o_lf8vxSUHgn0ITD4CTF63Qt12g7GtugPZvUAbvNJPnUlLOkLZxbrFa0KmwKxWArSlADrvKiZq6MupW1CZCDqb9A1yNJn6DyKYkkg3sj3j4jcKArxiOgPi5coMq8IUdyDp8GvDAI39TtCVUx91iwN64sHlMHg=="
+    }
+   ]
+  },
+  {
+   "claim": "Thresholding separates foreground from background by classifying pixels according to whether their intensity value lies above or below a chosen threshold.",
+   "signal": "CONFIRMED",
+   "fact": "Thresholding is a digital image processing technique that separates foreground objects from the background by comparing each pixel's intensity value against a specified threshold cutoff.",
+   "sources": [
+    {
+     "title": "geeksforgeeks.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFr9s0pFJ_A9B0Y-fdyzxiEJf6tyjOIbqDr5eYVjdUUQR7EC-xNn2WzujPQYuGwIBFAiv8fkIR4Ye04evbK3vGW3ggjbtp8FhVh6wsu1W3yi9pGHPw_VWk7m7UZ72sUlUjaF9pOI3E6YXYvFXOrcu2P7b5ZvrhOZAhZHQv77RDC5vyo3pbKxZVyqpwKqHwmfjEhx16U"
+    },
+    {
+     "title": "roboflow.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsLmLblPOwVA7xrUu9DC7TFLUxPgoWa2wfvk43SPhJw0tDoQZSRl9fPGxNMgV5jmKzfLmvoZiYirp6TK_91a9eeyb9JWjfl7LI4SHCpv1dfROuIGBBqR_GhkESUbc2UClO"
+    }
+   ]
+  },
+  {
+   "claim": "Active contour models, also known as snakes, evolve curves under the influence of internal smoothness forces and external image forces.",
+   "signal": "CONFIRMED",
+   "fact": "Introduced by Kass, Witkin, and Terzopoulos in 1987, active contour models (snakes) are energy-minimizing curves that deform under the influence of internal spline forces (which impose smoothness) and external image forces (which pull the contour toward salient features like edges).",
+   "sources": [
+    {
+     "title": "ucla.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTuwJ945L5SouUpyN69lbfAPntV5Nl4ocOq7j8L0XQz7pn6ViZKt3CdswmjHPA-lZxl5S-X0dA9xdtDx9r0_JT8peLfZVMsSagogzZdofCa0kmz3LuHQpykPh4WFiFFgBnLUw2kp2Srds5"
+    },
+    {
+     "title": "scispace.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHQijwMZZIRlVCUcT2EnKd5Qt0C5sveEl7_88rsFfgiqYsGxy6Vu7vYSRi7gJQqxsmwyjfv-el_cBfYkqdi2ZR9Aw9iq-yVlMjFV2fQZapQOZn0HcYM-BIvz2PptYWCFXAIUulYSQRQN18eGUpqLxgtW_y"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "artificial-intelligence-deep-learning-artificial-neural-network",
+  "title": "Artificial Neural Network",
+  "path": [
+    "Artificial Intelligence",
+    "Deep Learning",
+    "Artificial Neural Network"
+  ],
+  "tier": "normal",
+  "markdown": "An artificial neural network is a computational model inspired by the structure and function of biological nervous systems. It consists of interconnected units called artificial neurons, organized into layers that transform input data into output predictions or classifications through weighted connections and activation functions. Artificial neural networks form a foundational architecture within machine learning and are central to modern deep learning systems used for tasks such as image recognition, speech processing, and natural language understanding.\n\n## Historical development\n\nThe concept of artificial neural networks originated in the mid-twentieth century with early attempts to model biological neurons mathematically. In 1943, Warren McCulloch and Walter Pitts introduced a computational model of a neuron using binary threshold logic. In 1958, Frank Rosenblatt developed the perceptron, a single-layer network capable of learning linear classifications through an iterative weight-update rule. Research slowed during the 1970s after limitations of single-layer perceptrons were demonstrated, particularly their inability to solve non-linearly separable problems such as the XOR function. Interest revived in the 1980s with John Hopfield's recurrent network (1982), Boltzmann machines and, above all, the popularisation of backpropagation by David Rumelhart, Geoffrey Hinton and Ronald Williams in 1986, which made it practical to compute gradients in multilayer networks. Theoretical results such as the universal approximation theorem, proved for sigmoid networks by George Cybenko in 1989, showed that a single hidden layer can approximate any continuous function on a bounded domain arbitrarily well. The current resurgence began around 2012, when AlexNet won the ImageNet contest, and was driven by increases in computational power, the availability of large datasets, and algorithmic improvements that enabled the training of very deep networks.\n\n## Architecture and components\n\nA typical artificial neural network is organized into an input layer, one or more hidden layers, and an output layer. Each layer contains artificial neurons, also called nodes or units. Neurons in one layer connect to neurons in the next layer through weighted edges. Each neuron receives input signals, multiplies them by corresponding weights, adds a bias term, and applies an activation function to produce an output. Common activation functions include the sigmoid, hyperbolic tangent, rectified linear unit, and softmax. The weights and biases are adjustable parameters that determine how the network transforms inputs into outputs. Networks may be feedforward, where connections move in one direction from input to output, or recurrent, where connections include cycles that allow information to persist across time steps.\n\n## Learning and training\n\nTraining an artificial neural network involves adjusting its weights and biases to minimize a loss function that measures the difference between predicted outputs and target values. The most widely used training algorithm is gradient descent, often implemented with backpropagation to compute the gradient of the loss with respect to each parameter. Variants such as stochastic gradient descent, RMSprop and Adam (2014) update parameters iteratively using batches of training data. Regularization techniques, including weight decay, dropout, and early stopping, are used to reduce overfitting. Training typically requires large amounts of labeled data and substantial computational resources, particularly for deep networks with millions or billions of parameters.\n\n## Major network types\n\nSeveral specialized architectures have been developed for different data types and tasks. Convolutional neural networks use convolutional layers and pooling operations to process grid-like data such as images, exploiting spatial locality and translation invariance. Recurrent neural networks process sequential data by maintaining an internal state that captures information from previous time steps; long short-term memory networks and gated recurrent units address the vanishing gradient problem in long sequences. Transformers rely on self-attention mechanisms to model relationships between elements in a sequence without recurrence, and have become dominant in natural language processing. Autoencoders learn compressed representations of data through an encoder-decoder structure, while generative adversarial networks consist of two competing networks, a generator and a discriminator, trained to produce realistic synthetic data.\n\n## Applications\n\nNeural networks are used in computer vision (image classification, object detection, medical image analysis), speech recognition and synthesis, and natural language processing, including machine translation and large language models. They also appear in recommendation systems, vehicle perception and scientific modelling, for example protein structure prediction. Performance depends on architecture, data quality, training time and hardware such as graphics processing units.\n\n## Challenges and limitations\n\nDespite their effectiveness, artificial neural networks face several challenges. They often require extensive labeled data and computational resources for training. Their internal representations are difficult to interpret, leading to concerns about transparency and accountability in high-stakes decisions. Networks can be vulnerable to adversarial examples, where small, carefully crafted perturbations to inputs cause incorrect outputs. They may also reproduce biases present in training data and struggle to generalize to distributions significantly different from those seen during training. Ongoing research addresses these issues through methods for explainable AI, robust training, data-efficient learning, and bias mitigation.\n\n## See also\n\n- Backpropagation\n- Gradient Descent\n- Activation Functions\n- Convolutional Neural Network\n- Recurrent Neural Network and LSTM\n- Deep Learning\n",
+  "related": [
+    "Backpropagation",
+    "Gradient Descent",
+    "Activation Functions",
+    "Convolutional Neural Network",
+    "Recurrent Neural Network and LSTM",
+    "Deep Learning"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 02:51:01",
+  "gate_problems": [
+    "KI-Selbstbezug"
+  ],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Sachlich korrekt. Lead und Historie praezisiert (Rumelhart/Hinton/Williams 1986, Hopfield 1982, universal approximation 1989, AlexNet 2012; Fachwissen, ohne Quelle).",
+    "Gate-Treffer KI-Selbstbezug Fehlalarm. Abschnitt \"Applications\" kuerzer, da listenhaft."
+  ],
+  "quality": "freigabefaehig",
+  "review_words": {
+    "before": 774,
+    "after": 815
+  }
+}

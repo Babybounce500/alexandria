@@ -1,0 +1,151 @@
+{
+ "id": "artificial-intelligence-ai-applications-ai-in-healthcare",
+ "title": "AI in Healthcare",
+ "checked": "2026-12-27 03:21:02",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Early applications of artificial intelligence in medicine date to the early 1970s with rule-based expert systems such as MYCIN.",
+   "signal": "CONFIRMED",
+   "fact": "Developed at Stanford University beginning in 1972, MYCIN was a pioneering rule-based expert system designed to assist physicians in diagnosing blood infections and recommending antibiotic treatments.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPnMpbzKnsqBmJudSQRnIBrErCAhqbAyZcMHI2_A9gNgXkC2VlaVMsnI4c6470W7OCXHUJVlmY-5BY1khL9BOXyx2TqQKcrwio8-OkYQBGFaub0AqTJtNrog=="
+    },
+    {
+     "title": "britannica.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMuO8-gi4U8p3fCuUucaqbQuTIYr8J2wyNU8X9sDiTF9ZU4t7gfCiBqFUAerp7f0FM_Lz3_2KI89FJ4Y7_rzLYyHdJilrLqLU-peJky7Sjor5pgCYqzoR-0ywOeBSLAcIS"
+    },
+    {
+     "title": "telefonicatech.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAts_ebqmACTOGn6aNGi9EV9evbNd10QgvwqlQRGKxvmpEDnWrA0vBX2r6oIiWYQW5g4M_hbXk48hosQlNCHtE2Wj638JkfksyM2vw55eklBsO-JBE1YKVXWr_hV0J897eZaYFtaHNN0tMrSTOwcsH8lM01nCau7US6I9EbqFG9Jm1wVP7WOEJXdlToO3B9CIGSLU="
+    }
+   ]
+  },
+  {
+   "claim": "MYCIN was developed at Stanford to assist with infectious disease diagnosis and antibiotic selection.",
+   "signal": "CONFIRMED",
+   "fact": "Developed at Stanford University in the early 1970s as part of Edward Shortliffe's doctoral research, MYCIN was an early rule-based expert system designed to assist physicians with diagnosing bacterial infections and recommending appropriate antibiotic selections and dosages.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu-jQrSjsnRPG2Jmb06qBKzbPtQ3z-J4VeZXh5_QpFfOP6cB_l3rUl2Nqak_d0v_ASDS0Bmtv-oJ6bAwLuIeni1jWImGw9yX14jS_XQqIFxzA7pDvZBNfLow=="
+    },
+    {
+     "title": "achievements.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGstbjyExT77BTtaWgOAd2PYIESur1hpTaos0gL4_6n8kiBKWsYRC0JPIBa53HXTr_xKFUAxcLJ4rOg2q5Lzs1QZY74PZ4rgSJlj7Pc_-GAqd5H6oGqEixHyj81cw1ICeewfTFvEIkY-2oSRJulxbLP2NArHsSrXnZIqCrJRmOg"
+    },
+    {
+     "title": "centerconsulting.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0ZyBZ1GhyMBfGXu-dAsPxlkvWqzrbwYC8upR0A7H6Z-ZaqBJWobaj_2EYAUgBa31GVrRMwy9Uw8_-rR67E38Vz9gOlpopwGtiYfoVxhfYhXBc8OZkrKw_i6tTrEgXDbB7-xkAYta1xwb2OeDfJ5i12FgXYpRJDw=="
+    }
+   ]
+  },
+  {
+   "claim": "A 2016 study by Varun Gulshan and colleagues reported that a deep convolutional network could detect diabetic retinopathy in retinal photographs with accuracy comparable to ophthalmologists.",
+   "signal": "CONFIRMED",
+   "fact": "A landmark 2016 study published in *JAMA* by Varun Gulshan and colleagues demonstrated that a deep convolutional neural network trained on 128,175 retinal images could detect referable diabetic retinopathy with high sensitivity and specificity, matching or exceeding the performance level of general ophthalmologists.",
+   "sources": [
+    {
+     "title": "nih.gov",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4Calntf4IeM21iKsJfvIUfN4p8eJl-uHs0Qcn4_3khKb4WNZPbiSVWrf0Uo_ns_1LJAK39-NvOAKCKvOEl_aCsJ3WJR_KFkMmwE8atavsAT13H4JBWoVmrO_Yu80ndg=="
+    },
+    {
+     "title": "textbookofdigitalhealth.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp1dATisYCLQRyX5j-qRKo2ZfBV5ELjvd51RGU1rAnevD-YBis6g3tTeb9RXNMBYeUaTuQuIfpqFCUShujuSLpUZL_kjUMWHUveOWFDY6KoNgqFikMXmR146-TZtiAbWNPx1N8chcKfLYNBnuwF_1drP2l6rCA1Ht_wDyzF6VmQsOHEd8="
+    },
+    {
+     "title": "scispace.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOUKIU4h6Kyn8tgNToWttQ8UyaFBcOUivGVJjletq7CK6yGPNa50_nJr0Nh3GlJdYm8VlCpDRf0U2oV9H36rLBz8oq2m0HwSDbgm8K5hivH7SX7lHyhMEdIzK-aDuI8sMX4UM1yvx4aEVZEbyK2PRNFZHrccl90sVg42kKGzMikNsmf6U2IgfFWGazl3iKuT9PJOCNYE7gHw=="
+    }
+   ]
+  },
+  {
+   "claim": "In 2018, the US Food and Drug Administration authorised IDx-DR as the first autonomous AI diagnostic system for detecting diabetic retinopathy.",
+   "signal": "CONFIRMED",
+   "fact": "In April 2018, the US Food and Drug Administration (FDA) granted marketing authorization to IDx-DR as the first autonomous artificial intelligence diagnostic system to detect diabetic retinopathy.",
+   "sources": [
+    {
+     "title": "nih.gov",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVvv2xcv0rjSYKkQaHSky1_XfcNpvWlDB-B0Jz0nKxsIIFnXtv1AzHnJb8H_Sfe6_qdjFmXNoYq0isjWIYtJuY5zz8C9jdNddy6cQejGXEBtNGRA38XEoiyvAwRs3UKOWjh-pZ5GCL"
+    },
+    {
+     "title": "myamericannurse.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_q7blrD-3sjj2xoW_MxC1dF3g54XzXSL_YhVG2d8suol2eMg7kwsFEF4W07Mfg5yFIu1D7PaCplMRhHWZW_v6qmCAwyZt2ILgkvlI5cDyvEt6N20d_QGVIDIQ-GyuXKdzymmdFaihDGj43vj2Loh4PV-yRQ=="
+    },
+    {
+     "title": "aao.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzdx-WsIySNdRuS9MvN8qVOkDtJHRgugvCU3mORqC40u7zuKS9bbL94JHnkVlN3tYF-RnZcef4apQCUyBWhdhkCKOpQNO0jDfEhGNuB-nRO8k52SyWzmj9fImRexiNUkdTmYzwNEkxDXZmYOfinUIk31eZ1-J0u92rVP7cmgSCz7zrZxMD9fccivktgY03hGbFnLzLbhGD7TRz"
+    }
+   ]
+  },
+  {
+   "claim": "AI tools in radiology are utilized to analyze X-rays, CT scans, MRIs, and mammograms to detect abnormalities such as tumors, fractures, and signs of pneumonia.",
+   "signal": "CONFIRMED",
+   "fact": "AI algorithms and deep learning models are widely deployed in radiology to analyze medical images—including X-rays, CT scans, MRIs, and mammograms—to assist clinicians in identifying abnormalities such as tumors, fractures, and signs of pneumonia.",
+   "sources": [
+    {
+     "title": "nih.gov",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi7cu9Fvh08kq9ryIQWWH99HKjLw0bFU_sTUxTWEO75CM3ITr9vwnPapMyPIKCj7L0kmGUjy9Km57BYMjJ97T3yfPdSfp89st6YM4EkyR50x9Ha55IKrEYyqCTmIWvkEAXgc3fWmAV9g=="
+    },
+    {
+     "title": "castlehilldx.com.au",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELe_4scDGzEcCHzffwHg827RxkojPMaS1tAhV-no6CYKFoYIGt0zRX9Y7XtNmv8QK2D1WI70GjG8w990ozos083syU83JEsSnzznqBIIgNd9FJyLFXfT3TtE1mTT5xDS3ziJ0mJmYcOArfK4kiPQA-HeFT0B11_w=="
+    }
+   ]
+  },
+  {
+   "claim": "Generative models in drug discovery propose novel chemical structures with desired properties while other models predict potential toxicity or off-target effects.",
+   "signal": "CONFIRMED",
+   "fact": "Generative models and machine learning pipelines are widely utilized in drug discovery to design novel chemical structures with tailored profiles while simultaneously predicting ADMET properties, including potential on-target and off-target toxicity.",
+   "sources": [
+    {
+     "title": "nih.gov",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG43Tyyrh8CkiVi3QyhIbbldY4FjQxXZ9Oo5O8ph3Rp6pMyRsWaRPpp3quuZN7sezGZiIp0ouMgNjl_Apt2PTFPUXTDzSSd59QGapi9A4DVrETvcdYhCfUu9488iDKyc0yF8r_UMCLzIw=="
+    },
+    {
+     "title": "rjpn.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9Dq-eCMMcvGoI-EKV1C3O4O9L87gFDSmCeXkY3P3mmIdJiaEc9tse24PO3Sd67NHAPFzz9J1f9nMDpZUdigumxlmfJYZsAQrgBJsw19CG2qk215myjlsY0CriuoU-MmgveoHH6h3MDOAb"
+    }
+   ]
+  },
+  {
+   "claim": "Wearable sensors and remote monitoring devices generate continuous streams of physiological data including heart rate, blood oxygen saturation, and activity levels.",
+   "signal": "CONFIRMED",
+   "fact": "Wearable sensors and remote monitoring devices utilize technologies like photoplethysmography and motion detectors to continuously capture and stream physiological parameters such as heart rate, blood oxygen saturation ($\\text{SpO}_2$), and physical activity levels.",
+   "sources": [
+    {
+     "title": "nih.gov",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEv81Y8jlbYxCrgx6tvAWVdSMYLQ66-v-8iYuRGKX44p1Du4kFc906VBfCTOQpBh5mU-Mt2HaGZuzpJxDB-CwH9FWFjpQh6vc7h81Rn5m_fLikm9MloEaoVMdC1WQBxXeadf28JjI_J"
+    },
+    {
+     "title": "kaggle.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKpOY3Y9wto2vG8oCcPdUPeqItjI8ftof6XGDnIgH92onQmD8wMXK2mQWEsoivNyNo-RKCs1_xHDhAyEDHtpGPt874o3yrpJ5-nYRSdLqUrz8HXnhnBHxVQuDTCDn39-IWGK9gYTJ8vVDtD3ncGpTbcVQ0MRUAc_Ahy_HHaJINM-Qi0erC02jYj-4tbQ=="
+    },
+    {
+     "title": "aumraj.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG86BBaf-Uq34ygFnVeVOKK_gVqc403ZzN_wzqjq0le2hJa5TiYY6KjEAEWgxSIa47ujlkjIv8R-hxDXlgRFb4vbElHViOhnqWexgneO0kT9gGIxl8tQLA3fZMWPkhOGWaFR9QFIw_0jLLQ2sCOgXbtY67p3SrP"
+    }
+   ]
+  },
+  {
+   "claim": "Natural language processing tools extract diagnoses and procedures from unstructured physician notes to support medical coding and reimbursement.",
+   "signal": "CONFIRMED",
+   "fact": "Natural language processing (NLP) tools analyze free-text clinical notes to extract diagnoses and procedures, enabling automated medical coding (such as ICD and CPT codes) to streamline insurance reimbursement and revenue cycle management.",
+   "sources": [
+    {
+     "title": "emerj.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEB9GNA9Nhp77eKsph69TIpnzNdhufOZQuQmoHfDN2T3Zg_Gvlj0kHEGtgGjK9I8GrAzHpOo2b4u01Qq8JVZxMZe5QUNszFycZTTyNH5MXRItdmgzCN9MNnh2Fb192CPBfLVYmXExDL_k-n_ABXwsFde8M2fFQ6JNuLxqPkmj7yKNhud-nYBfQ="
+    },
+    {
+     "title": "rightmedicalbilling.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSBG1beWmL10yYre6BT7Qlc2mnjFjH4No1o9_GWR3sWyanlqRMkALBKdbVmw2fCVtVtYXQYvnjX-80Fp0VGSLK-v7-sd1mcq2g0NX8Dg2vS3Ai_U2fjJwq3Ew3tFt8u86-hfqgBh52waY2z3hIMfmCwbZSrSBf7J2Bop2y5gGZBzBTxrkZ2w_OjGgTs9iWwEqkVcdH4CTxxJNRnfQc-eVV27hIG3_LJmpDdeHn7Ky8OTJvHoE="
+    }
+   ]
+  }
+ ]
+}

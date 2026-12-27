@@ -1,0 +1,127 @@
+{
+ "id": "artificial-intelligence-machine-learning-supervised-learning",
+ "title": "Supervised Learning",
+ "checked": "2026-12-27 03:32:09",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Frank Rosenblatt proposed the perceptron in 1958.",
+   "signal": "CONFIRMED",
+   "fact": "Frank Rosenblatt proposed the perceptron in his foundational 1958 paper titled \"The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain\".",
+   "sources": [
+    {
+     "title": "statworx.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZJEWjZm-OvbdRdpgAYBxWfXNJHrhPOmFQEG1d7oyKjpTqOj533T8LlLk3Zqt9E7iuWCidUXfAowuL2l2VIW74k_N_zR8KlMJTZCSnpjJdQF0xG90pA2tCWRRewa3z6krfSbk-BDawoNd0sVGpXB195lbkxFfxeAKqNSXTuknlcE9irYYdYvMqlXmbXYYqLqYmAWuoCtNePmH6_IamQtJQ1A=="
+    },
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfWs8YRndP7bBN-6tdUVCU75WI8c4qozrQBb_5Ndlq9_WRRRxTtZ-CemW09CPkXxHqzzLvOEHRX8zWaRiVJaDfNlnD_L-f7u8HDipmL8a-ELiAxBwOcgDDzIBHPAtn7Xc="
+    }
+   ]
+  },
+  {
+   "claim": "Supervised learning is one of the principal categories of machine learning alongside unsupervised learning and reinforcement learning.",
+   "signal": "CONFIRMED",
+   "fact": "Supervised learning, unsupervised learning, and reinforcement learning are widely recognized as the three primary paradigms or categories of machine learning.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxN2aeHuxErSEbtH7IuiF_QziwnQgH01KCPb100b0hOKs4q_cA6G_fPB-B3NBNn1c6-ftduAPzbSWTUIgvOgETo4ybTsRujlh2ElBUH76KEoqW88roGopFyKMDxCwOOXY="
+    }
+   ]
+  },
+  {
+   "claim": "A loss function measures the discrepancy between the model’s predictions and the true labels during supervised learning.",
+   "signal": "CONFIRMED",
+   "fact": "A loss function is a mathematical function used in machine learning to quantify the error or discrepancy between a model's predicted output and the true ground-truth labels.",
+   "sources": [
+    {
+     "title": "realpython.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk7mgE-xEFDnrBvxdDIU9SzGGiDkw2OZBnOM7c9KLTL0ID9kjCzRl9Nns9H9Hl1EvTa_KmYbOC3DC-KzlunzptjaTgrZsX61S2fo74sWyhwMtLMiQOnijMV96Si-F35IoIJGIReARHcI5Ph1dT6RtveNg="
+    },
+    {
+     "title": "machinelearningmastery.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1Q5V81bOjSV3swJyCD9c1XAPe4fOEdJNrB3nZbL7FaQTt9e_kOJvPHdWNTvreMTu5zc0HD8B5KxHOQkoVv-GprUfYdJ2kvBowdxKLrObPDR8HKJgP0x4RqtyVgj1p01tKJI5TPiuuYTdsReBI_OFoS3tcZC4EHTLf4Cx_Joo7OfjQBz1RA88Yfz91yGtiq48qgJLqkt2hirlihidm_A=="
+    }
+   ]
+  },
+  {
+   "claim": "Decision trees partition the feature space through a sequence of binary tests.",
+   "signal": "CONFIRMED",
+   "fact": "Decision trees partition the input feature space into rectangular regions through a hierarchical sequence of binary tests performed at internal nodes.",
+   "sources": [
+    {
+     "title": "intel.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKtkh-CUH73cSvV9gapvtQ8Fn8BAOY7cNpsmcvrngTDLhSYbH5mXF1gCGzLVNfW_h3m9Ty8iY8u29UKsuMXgxDYP4qjgxxrpl7ZBOB3JZSwxD9D4ZkpHgJHWBFgrVASfEKWnZfBCX06KE-tPPRGQ0ft6m-huPJrZg7T_z4m3JNXKt8BUCjq-qVKYEmwqVuc6xnGC-MPiYcxw=="
+    },
+    {
+     "title": "loria.fr",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2eqdSZtEh_wZdzqjdtjnYInv0YpSLzC6Zp1RU0rRgr8SqQug3MHvN2PoTVrARrp_iQ5vg2SHU7ylbsdVhlqZ9QBlhL7O1NuRhmIZr-aokBMRBWuA34PjT5g0Mah40LhNefKOeTRo="
+    }
+   ]
+  },
+  {
+   "claim": "Support vector machines construct optimal separating boundaries in high-dimensional spaces.",
+   "signal": "CONFIRMED",
+   "fact": "Support Vector Machines (SVMs) utilize a maximum-margin classifier to find the optimal separating hyperplane that maximizes the distance between different classes, often leveraging kernel functions to project data into high-dimensional spaces.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCsUm2RpznRoPt03AdbUVUfFbbogGfYEnW0ASke7thePCDEoGoqErZ8jlcqMVlF2YvPvMoqBtPcSYJAYLIi4NN1DJemwUDcsZ9p4SPAHFFfWKcEmRq-v5SbSBu4IaDEphzvJRakTCDo5yP"
+    },
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEagv-En3Vq44YF13GEW6-4IOz_vwxrBfUiKeHXN32OI7_wR9UgiBCdtCc6J65K9Nsu2ZFN4hx77qlVzwCgtiPd6aaIvOrzP1S1XuzyQO0SeMR8q1vxlR5RS7dJad0euI6B_UxlpOY8evo4s0gv_loPJ6FrH6WztZNnQo5ndxj3Uw=="
+    }
+   ]
+  },
+  {
+   "claim": "Classification assigns inputs to discrete categories such as determining whether an email is spam.",
+   "signal": "CONFIRMED",
+   "fact": "In supervised machine learning, classification tasks assign input data to discrete categorical labels, such as determining whether an email is spam or not.",
+   "sources": [
+    {
+     "title": "vedantu.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWeRpU49hyic9b9f58fuij6lyVOtXECO3wqbCaE0SifEYpFVvvm19APW2u2uKeylrQWN5-EVV-DpZ9ZvxHYgl4JJEJYnofFLRkVoeyX6dDQtzvb76EsIztN2zm0fiTmOO6woVCQ29bMEWy9geVfRcj2dG1VZwfPMD_EoKvLkSg2VmyrG2y3pEjLF0bzNavGNtnKB2TEIc="
+    }
+   ]
+  },
+  {
+   "claim": "Regression predicts continuous quantities such as estimating temperature, price, or physical measurements.",
+   "signal": "CONFIRMED",
+   "fact": "In supervised machine learning, regression models are specifically designed to predict continuous numerical values, such as temperature, price, size, or other physical measurements.",
+   "sources": [
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5swVE4ag69J1Hyzo_Oeexy9mCdT9ducVtILT5dA2N_Yj6w87X5XLGdgTCD-BIoknF3fJ-hMU006BWvjML7ybEtwK2Bg8JMfgNtFx8y2Ayv9sm-HtvVavuuTeLtAZtDp4OtxIBN0s="
+    },
+    {
+     "title": "codefriends.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzr6H-0nQhLKNIs9WzRKigBHyqtObDDh_drmpdRcwjnsDqZB3kByh8cazbTpYT631LafutvuCtWjS67e09WErQK11R2NBgSfFw4vkB_oCnjd1wlIYKmAHBIKbDkUr_jf4A8CHxy8zSo1XtPHpZuoHhsbDvUTKPOZXoOMjB89rURpWwlp0zLWRZ8IY3p7VmWw=="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFkXHh6yOrOAHODwlkXCFD0ffV5Xwq6LAoBwCzgqxXSwMTFhbsMVZB1RPQ8M3ZJUS6Z0-qSikELxTmgGEIK4eA7uYaZv-vra9b7XyA8aRLl-97PXebFiX60T4h-ivmz5xFIBCCBEQ-bJ9w2k4IqVqfbymbDcOSxBMcLcom93VEM6wXP2n-zTxtBOmM9LwDpz4nDtU5WlKtL6rjzfX_FN5eMXs="
+    }
+   ]
+  },
+  {
+   "claim": "Semi-supervised learning combines a small labeled set with a large unlabeled one when labels are scarce.",
+   "signal": "CONFIRMED",
+   "fact": "Semi-supervised learning is a machine learning technique that trains predictive models by combining a small amount of labeled data with a large amount of unlabeled data, addressing scenarios where data annotation is scarce or expensive.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoRdi_1GRcx7zI6eGaLMGGJq3KEye8gX5YaPrHxRwOnD9LpoBfq9vdocSXHPHNI9qtlBj1E4g5tivPvvTR7V-C_qgehk-E_yrv7PeB_TEW0l0nUWbLjoFHhUjUM6WLx1Ba7EMWWbV4CoGQbDJst1HdGVnQB9JCr-tvlNWriwTRTw8iApKfJ5iQQIqWfcZvBj5mpIRbRzxLO0UqC96Cfz5kOpTPZ76ZGLA9bw=="
+    },
+    {
+     "title": "roboflow.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLaEcEUjhXorfVAZo3ZtWOVwif83-GTGMA89D0S6E93q4EMyKfRBJe6sWOm_Gj94dmvOCjWsGGcvtrcr1VECfobSlARQTdNJTeCh2wfVdkfh999y5AGHpWEdmowXZTR_kZa2_KsYUToJmSc3hJAR0J"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "id": "artificial-intelligence-language-models-in-context-learning",
+ "title": "In-Context Learning",
+ "checked": "2026-12-27 03:27:28",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "In-context learning was demonstrated at scale in the 2020 GPT-3 paper titled \"Language Models are Few-Shot Learners\" by Tom Brown and colleagues at OpenAI.",
+   "signal": "CONFIRMED",
+   "fact": "In the 2020 paper \"Language Models are Few-Shot Learners,\" Tom Brown and colleagues at OpenAI introduced GPT-3 and demonstrated its capability for task-agnostic in-context learning at scale using up to 175 billion parameters.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8bk-O1C57zBjYWX3zy1JHsd6S_FoJy8HgTAo0UKFmslQ2tgiu76a2WrcRxQMH6ka-kA99iaUusvGg2LUA2HXlVMGwHyV3l264GNz14D18Bp0uGZqfiw=="
+    },
+    {
+     "title": "nips.cc",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGETisPOlT0Qh_w6nd-Nm5g_JEwNMyVL_PjlkEWwedtviwOqTZVC7Aca1_fEYbYC1Uchs8tyotOWWZ5CckBYG4LCXr7FNTqGKEon7O9B6ZLTtI3ZVKlpGk9_w7U70xSjkm1RKjE4MM-phQ7QfuupwMtkD6ntwd8F9SdWpPcKuIYXmv_64Kkkr7hOlpt"
+    },
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhZno1rxDf7LNkkjDmAcTHO6Yd_SPZyFLx9UYIdil-qWL_HFTjrMherJ6kNhR2I4A8_gjrXGGUCkGt_YZ3wlK6xnz4j66hqij9bakoM08_mJJZ3FElUSqMcnJj1NQk0LPygRIRsQU1mrciAFgIJN6KD7cS7jE8HyHQDIcM7BITRIfR36zr5Xow2E_VaYe4"
+    }
+   ]
+  },
+  {
+   "claim": "In-context learning operates entirely within the forward pass of a transformer-based language model without backpropagation or weight updates.",
+   "signal": "CONFIRMED",
+   "fact": "In-context learning relies on activation shifts during a forward pass to generalize to new tasks, keeping the model's underlying parameters frozen without computing parameter gradients or weight updates.",
+   "sources": [
+    {
+     "title": "pexcera.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0WDVkm8hguMEQD8iFeEM2WPur00AsP270FGchPlIigZB2iAJv2WvVEC1UD0CCLI8w57lIQ6WxHLv3f8faYsmYiJHhTZTev0uC55Njjvy-azslWm0VSCTVe2QgKX2pJIfw9-PGtSkVUUmtRYbunLxWbRJxjEBggPcb9re1sk-umHToqbnhtQ=="
+    }
+   ]
+  },
+  {
+   "claim": "Zero-shot prompting supplies only a task description or instruction without any demonstrations.",
+   "signal": "CONFIRMED",
+   "fact": "Zero-shot prompting is an in-context learning technique where a large language model is given a task description or instruction without any example input-output demonstrations, a capability prominently formalized in the **2020** paper *\"Language Models are Few-Shot Learners\"* (Brown et al.).",
+   "sources": [
+    {
+     "title": "emergent.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYyWN58b2W6yvlqbd6zWuNrjttq0zlfNSiHwpQwj4rZA-eW7nO24xdZoiRp5pHckr_AHrXD221e7nXSPhF2UFUYJz_2P2TYYCYqQEa892Gq-EZD1XUW3g2SEyX07SZNuezNwBE"
+    },
+    {
+     "title": "prompt-architects.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQES8IHo1xtZZj_hVNujdW9czjPy6WcPfrYCASelKEklEhiLwbL1BJmV5DrCTQTIF64am7IByLDvvGEf59VxmQi9XIoveA6OjnzWgUdtmw9jY4HhKl0O_jYx696Xab2pn4sw5MCBjGpMWAeLuY_vQVaqoMOOOkAC2rAO"
+    },
+    {
+     "title": "aiuxplayground.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_KvN5CK2ixC09k2in4KXgsGeV1qGttm0OwcvRJPwQeSBUgr_e1ZE_FTjU2JbZbCv516k7HWsD8p6n7yruK1Rf2yEICEiFzMshQnsYAKHo8cc3lKm8vo0eNv8GvoMHKHHQME1KCudyUOJ3Hw=="
+    }
+   ]
+  },
+  {
+   "claim": "Jason Wei and colleagues classified in-context learning as an emergent ability in a 2022 study.",
+   "signal": "CONFIRMED",
+   "fact": "In their 2022 study published in *Transactions on Machine Learning Research*, Jason Wei and colleagues classified in-context learning (few-shot prompting) as an emergent ability of large language models.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElYc-__Mw2KQw_6VBPnRrl5B_EbVK43y3GZ5btOEQG_CBUWMT0-op-UQugSC5nP1MxmXg1yQtvcRuGgObCqbt-ExzcIKhcXo20Q_aHPKlEm_EELS42fstJrw=="
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHFQ2LtDxIKLRHdV32OV6WBOaOpG_fKZJ-Hw67YUwE7pYPXJMDKZXJNoQcnKk0zz7MKKWKBjVLB9URjofRczO94TSNqBFS0UolrFwtR62XtgT84HX-Vg=="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAA9Kq7TQ2G4e0MfINpEILDeE87R-V-McOvRBZK4-fz6k4UljkT-PLWWdumv-VScLn4plvc91fZzmYyFfrozV51Tx4bvfmOza8_Yb8Dz_WXrioREUa7A8mz_D259TPBIblEhX37R5lkDoLMh9hcB1PAUANM3yu3MPAucTi3mape_JW6r6ppa9fxfy7dOND3__5R8QfV7Z-K35qZzjTrjrArA=="
+    }
+   ]
+  },
+  {
+   "claim": "Rylan Schaeffer and colleagues argued in a 2023 study that apparent abrupt jumps in model abilities depend partly on the metrics used.",
+   "signal": "CONFIRMED",
+   "fact": "In their 2023 study \"Are Emergent Abilities of Large Language Models a Mirage?\", Rylan Schaeffer, Brando Miranda, and Sanmi Koyejo argued that apparent sharp or abrupt jumps in model performance are not sudden breakthroughs, but rather an illusion partially created by using nonlinear or discontinuous evaluation metrics instead of continuous, linear ones.",
+   "sources": [
+    {
+     "title": "icml.cc",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKvMkWJ_LOlX0q87kgaiJn0SLHJ_i-0A7bN6MQ_PWUg6ebBNKr816aOtF7jEQCeIRDHBJh57ax6zmNP-Z_UBWtbRmLbEQ6LgCIk7DnP3I4GKswUdmBomU="
+    }
+   ]
+  },
+  {
+   "claim": "Johannes von Oswald and colleagues developed a hypothesis in 2023 suggesting attention layers can implement a gradient descent step over examples in the context.",
+   "signal": "CONFIRMED",
+   "fact": "In 2023, Johannes von Oswald and colleagues published research demonstrating that self-attention layers in Transformers can implicitly implement a gradient descent step over examples during in-context learning.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUlRKGdh7gnlVWTLSK8Souesi-PnwGjpRMXdy2qzQNGaXPCaRLlThHi8q9ygqPDm5o0F60Sq5HKGZ2Di0Z0REXU98eb1COH7x9FSoXEkEN1tYlDR_-"
+    },
+    {
+     "title": "mlr.press",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5mC7gGAwUKEdDUleO2FBk7-inbgb7fYQcpOOjFY9CAEk8kZ_WEIaw_A6AXzTFZ19y3qly-GiTmxHZRcou_6un7fmak4tJwWKRRxHSQ2BiPwnXGGsLW_QgVlp2n0fG7zgvr7sIydVnlmvf"
+    }
+   ]
+  },
+  {
+   "claim": "Sang Michael Xie and colleagues put forward a perspective in 2022 framing in-context learning as implicit Bayesian inference.",
+   "signal": "CONFIRMED",
+   "fact": "In their ICLR 2022 paper titled \"An Explanation of In-context Learning as Implicit Bayesian Inference,\" Sang Michael Xie and colleagues (Aditi Raghunathan, Percy Liang, and Tengyu Ma) framed in-context learning as an implicit Bayesian inference process where language models infer latent concepts from prompts.",
+   "sources": [
+    {
+     "title": "openreview.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwzvKR5eRZLtJmy2HyjaXyNXwiIfCLLqprwuvydYeJQU_Np8F2gCzXBO7rTuCT2oY3j85DqWwGy7bT2dHEDy5dunas0XAl7mGtTSj6tBiHjCONk0bn3G4KFH-0cHfmug=="
+    },
+    {
+     "title": "gpoesia.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1snGsipBrz9A1Vr2UJ37QFQqDrBteOF2GggVNBGMTlbDoM_zKw7iIfKMmIVDXxIE2u_1Xdo_NIxTxzrrCwayPIwzggCmdxjgZin_4VrHtie-yM7COykBkRsLNGsBIQml8whDqwM575C_li51Kclfe6gaCSDJUwXSbLbJhjXg7nQx8FY5kRKKWxr7RfnkrlInZ-uQnXQ=="
+    }
+   ]
+  },
+  {
+   "claim": "Transformer models are constrained by a maximum token limit that restricts the number of examples that can be included in the context length.",
+   "signal": "CONFIRMED",
+   "fact": "Transformer models are bound by a maximum context length (such as 2,048 tokens in original architectures like GPT-3 or higher limits like 128K in models like Llama 3.1), which restricts the total amount of text—including prompt examples used for in-context learning—that can be processed in a single forward pass.",
+   "sources": [
+    {
+     "title": "stackexchange.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJdEdK_jkGAtossaWp80ThOs7uldrvZfIPs1U7et9mHxi0QYCfXyNwDYOYEZRjMd2LhfL2SR4S6sAh3DbcdcL13Oa8m-cbn8oehRCh4mrJnjb0dseayQO7fm5uhlR8MVqUQlEt6j1ozCxbfmA801m3qdOtO0Pj3oHae7HADxkV4XBRFzHg9B41W9CAYbvZGVbmqUrxc68E6c2JjaS8oQAAPbWBxyn2MhdB8QMWnfnV2-g="
+    },
+    {
+     "title": "koushikkothagal.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6Jo6jtJAeaIRB7MITxjk70M8eDWsI5H9OzzH0-oFV85ADV3hLJ3q_cs22cuKXEOcovUrFvoQ7LwvmU7DIUBRoRCosTo_rrE6tf8i-uSdY-1M4_sl1rvlsUcCV8JlXKglaI4Qu09ljY1EJWQ8zUiK8jCIj006Z-NMg7cmPL3Zmg8tlNh-M0f36yZ3B3VZ37fbF1w=="
+    },
+    {
+     "title": "anujdutt.dev",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqjvc8JPjG8Yo0Aa-e0D-0ybiWbvsuWOIWkQ1qk4mLo0Le563VcygNcZK3kNnogkoYcgD69Iv6gKpULDLnNpOgweN6mPxwXoBpiXXs1KtxA5r_Syp0RTc3VuGXrLbqyi62KxFLYsKvMdivfBxn1AUX3hpqDg=="
+    }
+   ]
+  }
+ ]
+}

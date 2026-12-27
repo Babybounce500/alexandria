@@ -1,0 +1,30 @@
+{
+  "id": "crafts-and-trades-blacksmithing-heat-treatment-of-steel",
+  "title": "Heat Treatment of Steel",
+  "path": [
+    "Crafts and Trades",
+    "Blacksmithing",
+    "Heat Treatment of Steel"
+  ],
+  "tier": "normal",
+  "markdown": "Heat treatment of steel is the controlled heating and cooling of steel to alter its physical and mechanical properties without changing its chemical composition. By manipulating temperature, time, and cooling rate, craftspeople and metallurgists can adjust hardness, strength, toughness, ductility, and resistance to wear. The process relies on the transformation of iron-carbon phases within the steel’s microstructure, particularly the formation and decomposition of austenite. Heat treatment is central to blacksmithing, toolmaking, and industrial manufacturing.\n\n## Annealing\n\nAnnealing softens steel, relieves internal stresses, and improves machinability and ductility. The steel is heated to a temperature above its critical transformation point, held long enough for the structure to become uniform, and then cooled very slowly, typically inside a furnace or buried in insulating material such as lime or ashes. Slow cooling permits the formation of soft microstructures such as pearlite and ferrite. Full annealing is commonly applied to high-carbon tool steel before machining or cold working, while process annealing is used on lower-carbon steels between forming operations.\n\n## Normalizing\n\nNormalizing refines grain structure and improves uniformity in steel that has been forged, cast, or unevenly worked. The steel is heated above its critical temperature and then cooled in still air rather than in a furnace. Air cooling is faster than furnace cooling, producing a finer pearlitic structure and greater strength than annealed steel, though less ductility. Blacksmiths often normalize blades and forgings after shaping to reduce the risk of cracking during subsequent hardening and to make the steel more predictable in response to further heat treatment.\n\n## Hardening\n\nHardening increases the hardness and strength of steel by forming martensite, a hard and brittle phase. The steel is heated to its austenitizing temperature, which is typically between about 800 and 900 degrees Celsius and varies with carbon content and alloying elements, and then quenched rapidly in a medium such as water, oil, brine, or forced air. The quenching rate must be fast enough to suppress the formation of softer phases and trap carbon in a distorted body-centered tetragonal lattice. Plain carbon steels generally require water or brine quenching, while many alloy steels can be hardened with oil or air quenching due to greater hardenability. The depth to which a steel hardens during quenching is known as its hardenability. Hardness is commonly reported on the Rockwell C scale.\n\n## Tempering\n\nTempering reduces the brittleness of hardened steel while retaining much of its hardness. After quenching, the steel is reheated to a temperature below its critical point, held for a set time, and then cooled, usually in still air. As tempering temperature increases, hardness and strength decrease while toughness and ductility increase. Low tempering temperatures are used for cutting tools that must retain a sharp edge, whereas higher temperatures are chosen for springs, axes, and structural parts that must withstand impact. Colors appearing on a polished steel surface during tempering, ranging from pale straw at roughly 200 degrees Celsius to blue at about 300, have traditionally served as temperature indicators in blacksmith shops.\n\n## Case hardening\n\nCase hardening produces a hard, wear-resistant surface over a tougher, softer core. The process introduces carbon or nitrogen into the surface layer of low-carbon steel. Traditional pack carburizing involves sealing steel parts in a carbon-rich material such as charred bone or leather and heating them for extended periods so carbon diffuses into the surface. The case is then hardened by quenching. Modern industrial methods include gas carburizing, nitriding, and induction hardening, but the principle remains the same: a hard exterior resists abrasion while the core absorbs shock without fracturing.\n\n## Equipment and practice\n\nTraditional blacksmithing heat treatment uses a forge fueled by coal, charcoal, or gas, with temperature judged by the color of the incandescent steel or measured with pyrometers. Quenching tanks hold water, oil, or brine, and tempering may be done in the forge, in sand, or in a dedicated tempering oven. Industrial heat treatment employs electrically controlled furnaces, atmosphere control to prevent oxidation or decarburization, and automated quenching lines. Safety considerations include handling molten or red-hot metal, managing fumes from quenching oils, and avoiding thermal shock that can crack workpieces.\n\n## See also\n\n- Blacksmithing\n- Iron and Steel Making\n- Forge and Tools\n- Swordsmithing\n- Forge Welding\n- Machining and Metalworking\n",
+  "related": [
+    "Steel",
+    "Metallurgy",
+    "Blacksmithing",
+    "Quenching",
+    "Tempering",
+    "Annealing"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 03:24:18",
+  "gate_problems": [],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Neu eingefuegt (ohne Quelle): Austenitisierungsbereich ca. 800-900 C, Anlassfarben ca. 200-300 C, Rockwell-C.",
+    "Ueberschriften vereinheitlicht."
+  ],
+  "quality": "freigabefaehig"
+}

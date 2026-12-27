@@ -1,0 +1,109 @@
+{
+ "id": "artificial-intelligence-agents-and-robotics-ai-agent",
+ "title": "AI Agent",
+ "checked": "2026-12-27 03:19:58",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 6
+ },
+ "claims": [
+  {
+   "claim": "Stuart Russell and Peter Norvig's textbook classification distinguishes simple reflex agents, model-based reflex agents, goal-based agents, utility-based agents, and learning agents.",
+   "signal": "CONFIRMED",
+   "fact": "In their textbook *Artificial Intelligence: A Modern Approach*, Stuart Russell and Peter Norvig classify agent programs into four basic architectural types (simple reflex, model-based reflex, goal-based, and utility-based), while noting that any of these basic types can be turned into learning agents.",
+   "sources": [
+    {
+     "title": "berkeley.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-xjPBw0lVcWrx4j5-IReETVeBQnud0Dd9YDD9rJWDQZ33URCom58U-8iqlIl0YHTVAahqpuV5BHLTjYNtvrp_l7hsZk7Qb_W3vmsq0iX0p1IvpTZ0pTEN6xJLvQqnDHeMwmtyOW-FpIdrp3Q="
+    },
+    {
+     "title": "cobaltcrane.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEB9WHk8aORRx2950gR3bjrduk8YDK1ipwZXnc6uPIF-rqPO9Wt0V8Yn-RQDzZuYFI9iTeXLzcw8DXD3XgkdJrC6o2rIIbDkVJUc4aNgdt9DbipyJUKD5VFhe3KZvYfJruPVzIIQYc0qjYVFjfbUj7274="
+    },
+    {
+     "title": "gravity.fast",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqhEng8W_KzrWk4q19NhHU1_kdEwWmo-P-M_0xQEvhqrqH1dOzs4U4cs-1IgoId62RkBikRM8pv-ecGPzQj3HbNHfxFzeJAd5CCU5FyzRpOura9X586tU70r0StgoW93WJnVMrnc1tleMJZS7J"
+    }
+   ]
+  },
+  {
+   "claim": "Early AI agents relied on symbolic artificial intelligence and search algorithms such as A* or minimax.",
+   "signal": "CONFIRMED",
+   "fact": "Early AI heavily utilized symbolic artificial intelligence and state-space search algorithms such as minimax (introduced for game playing in the 1950s) and A* (developed in 1968) to navigate problem spaces and make decisions.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBg8yUlZgVwJM1sVe_1DsUBx89XSEWJwR9aNFOHh5jx3SWfmJXhyHMUcn3BK84EMuC6u1q2nL2k4I3JmEPmqBVK8IoJDvOx8Z9uAG1sKo0T0mvLvSNowOrhBkvBEy2CCX-3gIp1hpIZGcVSOtEOBfxlh0tvg=="
+    }
+   ]
+  },
+  {
+   "claim": "The ReAct approach was introduced by Shunyu Yao and colleagues in 2022 to interleave written reasoning with actions.",
+   "signal": "CONFIRMED",
+   "fact": "The ReAct framework was introduced by Shunyu Yao and colleagues in 2022 to enable language models to generate verbal reasoning traces and task-specific actions in an interleaved manner.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtsYRr6cO97O9A2IHD8bRt__WapviaqJ_k5nuAsghZLKA2OFBFU7iYMwVq-mdzS8eLdV3D9Ss-47xtsBcVbvYi369EhHq4idVc2s0_vxibQ0XNk2BnnQ=="
+    },
+    {
+     "title": "promptingguide.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHW2OFkaIGfsc5AbMXMv1HAerqff868mQY7BQH49warvllIiV1G8vZ-_MUkEPXyoKtFutpp5LgxJWY63a1oxhlBO_1TTEgOxiYr_z489azayHeg5yMFSVurIFIJ7zWo91eHAXca"
+    }
+   ]
+  },
+  {
+   "claim": "The open-source AutoGPT project drew wide attention to autonomous task loops in March 2023.",
+   "signal": "CONFIRMED",
+   "fact": "Released by Toran Bruce Richards on March 30, 2023, the open-source AutoGPT project went viral on GitHub and drew wide attention to autonomous task loops powered by GPT-4.",
+   "sources": [
+    {
+     "title": "aitoolradar.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdXQvAcymuBUCrqEFRZ0iCA33Lpa_4p_ScS73wbMh7UmD-UCWNpkb-tRYtLmTHq-yw7SK4XjMRqIvuk1S19GK01DiM07z9LhANNofBF-iruIdW1rIJfhrXVL4-dgvzhwSUPk-HiPJ56GgN2NRpiDKvSt2Kg3k="
+    },
+    {
+     "title": "itlibra.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbR673_k016XML3kE5-qo3FQL7gmo_3w86FYI3EmxZtCLDYOAf9iJANhdAHvEZzN31l8Q83QZLilTs__wsfzFr3T-hzkQ3BFCu3Wsl_9eQtLZoGpW2mEMLXnfwR7JIbrOTRbX3-9YiPQ=="
+    },
+    {
+     "title": "ultralytics.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwBCOdPpJ2knuAn_tv7QHjIixRP8hIqUCMQb2rQ9Cdsww7K-ynU0dFv-lfebf_dKItk8z-idmVV9NjPncInfo9FfJ3kbWIrxBnYlGQdgi_M1n1OjT6GZ6EALsHfsAT_wPkhGM="
+    }
+   ]
+  },
+  {
+   "claim": "The Model Context Protocol was published by Anthropic in November 2024 to let agents connect to tools and data sources in a uniform way.",
+   "signal": "CONFIRMED",
+   "fact": "Anthropic open-sourced the Model Context Protocol (MCP) on November 25, 2024, as an open standard to enable AI applications to connect to external data sources and tools in a uniform way.",
+   "sources": [
+    {
+     "title": "anthropic.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZVDDXDWxnCz1pIisrbHY-7msPmt9fpea2COSQpMIPGyD3XekIyeqZwTL8Q5EpPosVKdnL5lusHwlbAyptCkomOVdDjt6BqFhxWtE3bwg8XxxFCVYOwf2Cc1F4RMNObR430f64kcEb0sdbIQ=="
+    },
+    {
+     "title": "modelcontextprotocol.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFroXoh3o4pge59m-LDT6BX3zMBeVsn_leEtotZIXMYFPwzXUzMYDMYPHpiCCJZF-YWDg60ihDx0IBioAOsRrrwyGLbAwEIAaWNUmf480ByTFP_ftPGfVPPx1JcNFq4GGK-jNBrK0XUTqgMEOiOjjY="
+    },
+    {
+     "title": "chatoverview.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAl1diOBRV--tW5VmUxCfI_epzdOY3HCzw__fxmgPVauQCVKcC1ph5DKWsEjDfQjzxr-OcvcSB4hGpnxDXDKo-h54OCA2R90xhuwnjQxxEi1bh-1l9o11NiIM0G8WUBUoQtKFEOq7SsvyJyN0qwAGVjcsgAL0LWaqAM-lQIQrA_w=="
+    }
+   ]
+  },
+  {
+   "claim": "An AI agent typically consists of three functional components: perception, reasoning or decision-making, and action.",
+   "signal": "CONFIRMED",
+   "fact": "AI agents operate through a fundamental loop consisting of perception to gather and interpret environmental data, reasoning or decision-making to process information and plan, and action to execute solutions.",
+   "sources": [
+    {
+     "title": "mdpi.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKrCNmtsj1lSDAgLC9cOX5gadR7Vv5Cq8CbyCWzXGIJkxmnos8Y2GfnSSoWgVv25zHRiQIZg4VGtg66h6SHt9ZqGYCtPhO88bZKyowrAb3UW7ywkIVvve0gTUJ-_-vRf5W5hIG7weAqxsvhpXA1jJZv-VX7A=="
+    },
+    {
+     "title": "dev.to",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5RyAjbTxOX2H6CuuADPc1UXQ9lKk_eI1KhUBYP39lS-d50ZsHo3JOmBL6AuEUPLcP-T3aifu_EWFFK1TTfua31Ll-1fHwNuXtKvr34jW3OcOQX9UXMPctkqsWu3UUTGRi_29cGR_41ncVF7mkSC8CsrIHuqSfNNpv6WAVbS2ytvIkTa32KAysWXZM8TbIcJf4SrnJHc0="
+    }
+   ]
+  }
+ ]
+}

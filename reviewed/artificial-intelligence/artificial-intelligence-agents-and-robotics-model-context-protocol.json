@@ -1,0 +1,32 @@
+{
+ "id": "artificial-intelligence-agents-and-robotics-model-context-protocol",
+ "title": "Model Context Protocol",
+ "path": [
+  "Artificial Intelligence",
+  "Agents and Robotics",
+  "Model Context Protocol"
+ ],
+ "tier": "normal",
+ "markdown": "Model Context Protocol is an open standard for connecting artificial intelligence models to external data sources and tools. Introduced by Anthropic in late 2024, it defines a common interface through which AI assistants can retrieve information from repositories, databases, and applications without requiring custom integrations for each system. The protocol is designed to work with large language models and AI agents that need access to context beyond their training data.\n\n## Architecture\n\nThe protocol follows a client-server model in which AI applications act as clients and data providers act as servers. A client, typically an AI assistant or agent host, initiates connections to one or more servers that expose specific resources. Each server advertises its capabilities through a standardized discovery mechanism, allowing the client to determine what data or tools are available before making requests.\n\nMessages are exchanged as JSON-RPC 2.0 over a transport, either standard input and output for locally run servers or HTTP-based connections for remote ones. Clients can list the resources, tools and prompts a server offers and request them on demand. This separation allows model developers to build clients once and connect them to many servers, while data providers can expose their content through a single server implementation usable by multiple clients.\n\n## Core Capabilities\n\nModel Context Protocol supports three primary categories of interaction. First, resource access enables clients to retrieve files, text passages, or structured records from connected systems. Second, tool invocation allows AI models to call functions exposed by servers, such as querying a database, sending a message, or executing code in a sandboxed environment. Third, prompt templates let servers supply predefined instructions or few-shot examples that guide how the model should use particular data.\n\nLater revisions of the specification added authorization based on OAuth for remote servers, along with features such as server-initiated requests for model sampling. Tool inputs are described with JSON Schema, which lets a client present them to a model in a uniform way.\n\n## Adoption and Ecosystem\n\nFollowing its release, the protocol was adopted by many AI application developers and infrastructure providers, including, in 2025, other major model developers such as OpenAI and Google [VERIFY]. Anthropic published reference implementations and client libraries for common programming languages, while third parties built servers for platforms including file systems, version control systems, relational databases, and enterprise applications. Some AI desktop applications integrated the protocol to allow local models to access user documents stored on personal computers.\n\nThe specification is maintained as an open project, with changes proposed through public discussion and versioned releases. Implementers can run servers locally or remotely, and clients can connect over standard network transports. Because the protocol is model-agnostic, it is not tied to any particular language model family or provider.\n\n## Comparison with Prior Approaches\n\nBefore standardized protocols of this kind, connecting AI models to external data typically required writing custom glue code for each combination of model, application, and data source. Retrieval-augmented generation systems often relied on vector databases and bespoke indexing pipelines, while function calling required developers to define tool schemas in model-specific formats. Model Context Protocol aims to replace these point-to-point integrations with a single interface, reducing the effort needed to add new data sources to AI applications.\n\nThe protocol is a transport and description layer rather than a retrieval method: it does not itself train models, index content, or generate embeddings; it only governs how context is requested and delivered at inference time.\n\n## Limitations and Considerations\n\nThe protocol does not enforce how clients use the context they receive, nor does it guarantee the accuracy of information provided by servers. Security depends on server implementations and the permissions granted by users when connecting data sources. Because clients may cache or forward retrieved content, data governance remains the responsibility of the organizations deploying the protocol.\n\nSecurity is a recurring concern. Because tool descriptions and returned content are placed in the model's context, a malicious or compromised server can attempt prompt injection, and users are advised to review which servers and tools they grant access to. Large tool lists and large responses also consume context window space and add cost and latency.\n\n## See also\n\n- Tool Use in LLMs\n- AI Agent\n- Retrieval-Augmented Generation\n- Multi-Agent Systems\n- Context Window\n- Large Language Model\n",
+ "related": [
+  "Retrieval-augmented generation",
+  "Large language model",
+  "AI agent",
+  "Function calling",
+  "Anthropic",
+  "Context window"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 03:08:22",
+ "gate_problems": [],
+ "before_words": 709,
+ "status": "review-sonnet",
+ "review_notes": [
+  "Erfundene/unbelegte Details entfernt (Metadaten zu Frische/Berechtigungen, MIME-Deklaration, Pagination, Abrechnung)",
+  "Eingefuegt aus Fachwissen ohne Quelle: JSON-RPC 2.0, stdio/HTTP, OAuth-Autorisierung, Sampling, Prompt-Injection-Risiko",
+  "[VERIFY] Uebernahme durch OpenAI/Google 2025 und Spezifikationsstand pruefen"
+ ],
+ "quality": "vorher-quellenpruefung"
+}

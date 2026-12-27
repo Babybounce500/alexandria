@@ -1,0 +1,43 @@
+{
+  "id": "artificial-intelligence-language-models-small-language-models",
+  "title": "Small Language Models",
+  "path": [
+    "Artificial Intelligence",
+    "Language Models",
+    "Small Language Models"
+  ],
+  "tier": "normal",
+  "markdown": "Small language models (SLMs) are language models with far fewer parameters than frontier systems, typically from tens of millions to a few billion, designed to run on laptops, phones or a single modest GPU. There is no formal size threshold; the term is relative to large language models, which have tens or hundreds of billions of parameters.\n\n## Origins and examples\n\nCompact models predate the current usage. DistilBERT, released in 2019, compressed BERT to roughly 66 million parameters through knowledge distillation while retaining most of its benchmark performance. After the rise of large language models, attention shifted to compact models for generation. Examples include TinyLlama (1.1 billion parameters, trained on about three trillion tokens), Microsoft's Phi series, Google's Gemma family, and the 1-billion and 3-billion-parameter variants of Meta's Llama 3.2, which were aimed explicitly at on-device use.\n\n## How they are built\n\nMost small models use the same decoder-only transformer design as larger ones, with fewer layers and narrower hidden dimensions. Three strategies dominate:\n\n- **Data quality over quantity.** The Phi line argued that carefully filtered and synthetic \"textbook-style\" data lets a small model match much larger ones on reasoning benchmarks.\n- **Overtraining.** Training a small model on far more tokens than compute-optimal scaling laws suggest yields a model that is cheaper at inference time, which matters when it will be run many times.\n- **Distillation and compression.** A small student model learns from the outputs of a larger teacher, and pruning or quantization (for example 4-bit weights) shrinks the final file further.\n\nParameter-efficient fine-tuning methods such as low-rank adaptation (LoRA, introduced by Hu et al. in 2021) allow a pretrained model, including a small one, to be specialised cheaply for a narrow task.\n\n## Deployment\n\nA model with 1 to 4 billion parameters quantized to 4 bits occupies roughly 1 to 3 gigabytes, which fits in the memory of a recent smartphone. Runtimes such as llama.cpp, ONNX Runtime and mobile frameworks make local inference possible on CPUs and neural processing units. Running locally avoids network latency and keeps user data on the device, which is attractive for privacy-sensitive uses such as note summarisation, text suggestions or offline assistants.\n\n## Strengths and limits\n\nSmall models are cheaper to train, serve and fine-tune, use less energy per query, and respond quickly. When fine-tuned on a narrow task such as classification, extraction or routing, they can match or exceed general large models at a fraction of the cost.\n\nThey are weaker at broad world knowledge, long multi-step reasoning, long contexts and many languages, and they tend to produce factual errors more readily. Because they cannot store as many facts in their weights, they often work best paired with retrieval from an external source. Some systems route easy requests to a small model and escalate hard ones to a larger one.\n\n## See also\n\n- Large language model\n- Knowledge distillation\n- Quantization of Models\n- Edge AI\n- Pre-training and Fine-tuning\n",
+  "related": [
+    "Large language model",
+    "Transformer (machine learning)",
+    "Natural language processing",
+    "Knowledge distillation",
+    "Edge AI",
+    "On-device machine learning"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 02:54:19",
+  "gate_problems": [
+    "KI-Selbstbezug"
+  ],
+  "before_words": 629,
+  "status": "review-sonnet",
+  "review_notes": [
+    "Generische Aufzaehlung durch konkrete Modellbeispiele ersetzt (DistilBERT, Phi, Gemma, Llama 3.2, TinyLlama) - aus Fachwissen, ohne Quelle",
+    "Beispiele/Parameterzahlen neu eingefuegt: DistilBERT ca. 66M, TinyLlama 1,1B, Llama 3.2 1B/3B",
+    "KI-Selbstbezug-Gate: Fehlalarm",
+    "Abschnitte Evaluation/Challenges verdichtet, See also ergaenzt"
+  ],
+  "quality": "freigabefaehig",
+  "fix_notes": [
+    {
+      "was": "LoRA-Praezisierung",
+      "warum": "Faktencheck (alex_factcheck) +Selbstpruefung",
+      "quelle": "Faktencheck (Google-Grounding)"
+    }
+  ],
+  "factfix": true
+}

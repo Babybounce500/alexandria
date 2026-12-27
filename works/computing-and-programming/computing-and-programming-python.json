@@ -1,0 +1,23 @@
+{
+ "id": "computing-and-programming-python",
+ "title": "Python",
+ "path": [
+  "Computing and Programming",
+  "Python"
+ ],
+ "tier": "normal",
+ "markdown": "Python is a high-level, general-purpose programming language created by Guido van Rossum and first released in 1991. It emphasizes code readability through the use of significant indentation and supports multiple programming paradigms, including object-oriented, imperative, functional, and procedural programming. Python is maintained by the Python Software Foundation, a non-profit organization based in the United States. The language is widely used in web development, data analysis, artificial intelligence, scientific computing, and automation.\n\n## Language design and syntax\n\nPython was designed to be easy to read and write. Its syntax uses indentation to define code blocks instead of curly braces or keywords, a feature known as the off-side rule. Statements typically end at a newline rather than requiring semicolons. The language includes dynamic typing, meaning variable types are determined at runtime rather than declared explicitly. Python provides built-in data structures such as lists, dictionaries, tuples, and sets, and supports first-class functions and higher-order functions.\n\n## Standard library and ecosystem\n\nPython ships with a comprehensive standard library that includes modules for file I/O, regular expressions, networking, threading, multiprocessing, unit testing, and internet protocols such as HTTP and FTP. The language also supports extension modules written in C or C++, allowing performance-critical code to be integrated with Python. Third-party packages are distributed through the Python Package Index, a public repository where developers can upload and download libraries for tasks such as numerical computing, web frameworks, and machine learning.\n\n## Implementations\n\nThe reference implementation of Python is CPython, written in C and distributed by the Python Software Foundation. Other implementations include PyPy, which uses just-in-time compilation to improve execution speed; Jython, which runs on the Java Virtual Machine; and IronPython, which targets the .NET Framework. MicroPython and CircuitPython are variants designed for microcontrollers and embedded systems with limited memory and processing power.\n\n## Version history\n\nPython 2.0 was released in 2000 and introduced features such as list comprehensions and garbage collection capable of collecting reference cycles. Python 3.0, released in 2008, was a major revision that was not fully backward compatible with Python 2, changing aspects such as print from a statement to a function and making all strings Unicode by default. Python 2 reached its end of life in 2020, after which the Python Software Foundation recommended migration to Python 3. Subsequent releases in the Python 3 series have added features such as type hints, asynchronous programming with async and await, and pattern matching.\n\n## Applications and usage\n\nPython is commonly used for scripting and automating repetitive tasks, such as file manipulation and system administration. In web development, it powers server-side applications through frameworks such as Django and Flask. In scientific computing, libraries such as NumPy and SciPy provide support for numerical arrays and mathematical functions, while Matplotlib is used for data visualization. Python is also prevalent in artificial intelligence and machine learning, where frameworks such as TensorFlow and PyTorch offer Python interfaces for training and deploying models. Additionally, Python is used in education as an introductory programming language in schools and universities.\n\n## Community and governance\n\nThe Python community is coordinated through Python Enhancement Proposals, which are design documents that describe new features, processes, or changes to the language. The Python Software Foundation manages the intellectual property of Python, organizes the annual PyCon conference, and provides grants to support development and outreach. The language is developed openly, with source code hosted in a public version control repository and contributions reviewed by core developers and a steering council.",
+ "related": [
+  "Programming language",
+  "Scripting language",
+  "Object-oriented programming",
+  "Python Software Foundation",
+  "PyCon",
+  "CPython"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 03:56:03",
+ "gate_problems": []
+}

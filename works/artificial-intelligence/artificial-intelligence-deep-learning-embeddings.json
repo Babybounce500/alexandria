@@ -1,0 +1,24 @@
+{
+ "id": "artificial-intelligence-deep-learning-embeddings",
+ "title": "Embeddings",
+ "path": [
+  "Artificial Intelligence",
+  "Deep Learning",
+  "Embeddings"
+ ],
+ "tier": "normal",
+ "markdown": "Embeddings are numerical representations of objects such as words, sentences, images, or graph nodes, encoded as vectors of real numbers in a continuous space. In deep learning, embeddings map discrete or high-dimensional inputs into lower-dimensional dense vectors so that semantically similar items are positioned close to one another according to a chosen distance metric. These representations are typically learned from data rather than hand-designed, allowing models to capture patterns such as word analogy, visual similarity, or relational structure. Embeddings serve as inputs to downstream neural networks and are a standard component of modern natural language processing, computer vision, and recommendation systems.\n\n## Word embeddings\n\nWord embeddings represent individual words as fixed-length vectors, usually with dozens to hundreds of dimensions. Early approaches such as word2vec and GloVe learned these vectors by predicting surrounding words in large text corpora or by factorizing word co-occurrence matrices. The resulting spaces often exhibit linear regularities, where vector differences between word pairs capture semantic relationships such as gender or capital-city associations. Contextual embedding models, including ELMo and BERT, later extended this idea by producing word vectors that depend on the surrounding sentence rather than assigning a single static vector to each word type.\n\n## Image and vision embeddings\n\nIn computer vision, embeddings are produced by convolutional neural networks or vision transformers that process raw pixels into dense feature vectors. A common technique is to remove the final classification layer of a network trained on image labels and use the activations of the preceding layer as an image embedding. These vectors can be compared using cosine similarity or Euclidean distance to support tasks such as image retrieval, face verification, and few-shot classification. Contrastive learning methods train vision encoders so that embeddings of different views of the same image are close together while embeddings of different images are pushed apart.\n\n## Training objectives and architectures\n\nEmbeddings are learned through objective functions that define what it means for two items to be similar or dissimilar. Language models often use next-token prediction or masked-token prediction, which indirectly shapes the embedding space through the model’s input representation layers. Contrastive objectives explicitly minimize distance between positive pairs and maximize distance between negative pairs. Siamus networks process two inputs through the same encoder and compare their outputs, while triplet loss uses an anchor, a positive example, and a negative example to enforce relative distances. The choice of architecture and objective determines whether the resulting embeddings are static, contextual, unimodal, or shared across modalities such as text and images.\n\n## Applications\n\nEmbeddings are used as features in downstream tasks including document classification, semantic search, recommendation, and clustering. In retrieval systems, a query and candidate documents are embedded into the same space, and nearest-neighbor search identifies the most relevant results. Multimodal embeddings place images and their captions in a shared vector space, enabling cross-modal search. Graph embeddings represent nodes or entire subgraphs as vectors, preserving structural relationships for link prediction or node classification. Because embeddings compress information into fixed-size vectors, they also reduce computational cost compared with sparse one-hot representations.\n\n## Evaluation and limitations\n\nEmbedding quality is commonly assessed through intrinsic tasks such as word similarity benchmarks and extrinsic tasks such as accuracy on downstream classification or retrieval. A major limitation is that embeddings can encode and amplify biases present in training data, including social stereotypes associated with gender, ethnicity, or profession. Another issue is the hubness problem in high-dimensional spaces, where a small number of vectors appear as nearest neighbors to an disproportionately large share of queries. Interpretability remains difficult because individual dimensions of a dense vector rarely correspond to human-understandable concepts.",
+ "related": [
+  "Word2vec",
+  "GloVe",
+  "Transformer (machine learning)",
+  "Contrastive learning",
+  "Vector database",
+  "Dimensionality reduction"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 02:52:33",
+ "gate_problems": []
+}

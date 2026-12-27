@@ -1,0 +1,132 @@
+{
+ "id": "artificial-intelligence-mathematics-for-ai-optimization-mathematics",
+ "title": "Optimization (mathematics)",
+ "checked": "2026-12-27 03:33:31",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 7,
+  "PARTLY": 1
+ },
+ "claims": [
+  {
+   "claim": "George Dantzig developed the simplex method in 1947.",
+   "signal": "CONFIRMED",
+   "fact": "George Dantzig developed the simplex method in 1947 as an efficient algorithm for solving linear programming problems.",
+   "sources": [
+    {
+     "title": "springerprofessional.de",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7ROlJYx9LFLXfq8gJBkrBr-llh1Up4EBbICfCI2SbJrwcOlxpG5UXpq8u3GcnD7DUvdrS8sYZ3RLTddb31raHGaYySTefSUkG-Xpc7GBNftvwy59GGG57hUWMSIIFfaapE3PdqiC35PiPgG2gNqVkphk8d3Ym1pBILmU="
+    },
+    {
+     "title": "scribd.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGIhxAp6lpfph1RJZ__ndeOQlwOgSFpTEuL81Mlo4_sRFh6jbSRj6G33PKZgSFeQ8zjv2o-vB3tCg4H0fnkCXQly0mfpn4eECMFAwJC3AVZwaOHPirgRPgQBRCGDuLIw3tgtDMzenF"
+    }
+   ]
+  },
+  {
+   "claim": "Leonid Khachiyan introduced the ellipsoid method in 1979.",
+   "signal": "PARTLY",
+   "fact": "While Leonid Khachiyan used the ellipsoid method in 1979 to prove that linear programming can be solved in polynomial time, the method itself was originally introduced for convex minimization by mathematicians Arkadi Nemirovski and Naum Shor in the mid-1970s.",
+   "sources": [
+    {
+     "title": "othor.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSzdmwDa7GJjv2mUiUgkL4lxKIfWrTpmtDysHpXh4TrWMBpKkW2-B7z-lAsICy1HeRJUN8tNN1LDGhzGsdiu9YEQOyXkvA6QG4MVfkl_yE8Hv_D2TgL5N4TLgpMtc1UtWrVz2ASdZtqQ=="
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkptav9bkTpO_wkcGJdAQoOFVK0T34L13CTYd1VhYoGQKORkMFl5e7OZq2DR4jO7GXuqRUYPvDKNKvA0Ql0TOrXDiw9i69nxxMiF1bdV0XsI8MWfgL"
+    },
+    {
+     "title": "upatras.gr",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmnm-A1G-ls8DPyVHotSvCc6eVADsP6E4rbyYBZGVpwPQN-DRwfi6HvdD5foltrmsnNYkdNdqypZW0fbKWDgBJ-FJMX5bUJyiD0HZDhcdgVvhWWavIQeiV-vDbyOuNEfrJq_rajzY-3rWHcB4IQTsxMLdxykI-u2GngZHyERVO1UVNrDAQ0B4SnyY5ErtiZdR4B9c1"
+    }
+   ]
+  },
+  {
+   "claim": "Narendra Karmarkar introduced the interior-point method in 1984.",
+   "signal": "CONFIRMED",
+   "fact": "In 1984, Narendra Karmarkar introduced a groundbreaking polynomial-time algorithm for linear programming that launched the modern era of interior-point methods.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHWpIyxhwICLQ76FZLFTWgEnO_TO2Xb2iLjC7ElTUy1n9WefhjOI87uAbEe7QozTtRXNiWq5DOPdvsCCdKWY4pSGg-fdcYiEpVNuziIr0DIq_9lakygstQGMfjZdaDpy-BtZqrq37FeKconQ=="
+    },
+    {
+     "title": "informs.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgTk01jcJ6zX6nE6QpexlQLNee0dXElGeGcSffVBIjO4QXBzzaCJykrOjgPGP5VxoHQ-uAR-nwDv6Em1ypx0r_BXyyzD2ul6rLxhxGF8wRbfJ8V8nYveZ6LKfxoL7JF2mc8d20ZfBkbo2bMZqUqs4="
+    }
+   ]
+  },
+  {
+   "claim": "William Karush derived the Karush-Kuhn-Tucker conditions in 1939.",
+   "signal": "CONFIRMED",
+   "fact": "William Karush originally derived the conditions (later known as the Karush–Kuhn–Tucker conditions) in his 1939 master's thesis at the University of Chicago.",
+   "sources": [
+    {
+     "title": "ems.press",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2Xrx-75D-Ku0Rz913PA9yGFGIgin7j0Xp_ee3Te5jg_11OslVFWFty8NLxurQCyNrOGhI0SEaVpi29cTwCmD2VzbRGKJcAY1gpugAnfmaNq0gh0RxWvfB1ZG7E_HKBiQXlrNry9unmQ=="
+    },
+    {
+     "title": "ruc.dk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwezTN_uN1TXiC3Ohc9Qg3ZTLvKcPoqJOqiKgdY4m2RYoEx1OSTb_t01lmDOqV-wEw9W53_OMyDk7tBg6h1Go-KOW8zPkocBNccAONGLWMxdZeRjVdTQ6oj15rLA20JwgZYYkSBA=="
+    }
+   ]
+  },
+  {
+   "claim": "Harold Kuhn and Albert Tucker published the Karush-Kuhn-Tucker conditions in 1951.",
+   "signal": "CONFIRMED",
+   "fact": "Harold W. Kuhn and Albert W. Tucker first published these optimization conditions (subsequently known as the Karush–Kuhn–Tucker conditions) in a 1951 paper entitled \"Nonlinear Programming\".",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOBZlbdIUjhpvn6CHr7s-wfJagBNxhmetCIcd54ECJYEQ4iFugPoa5JSW-rBkxB0juxnt8IZA-KAUBJoRDf67rJnpLjDw9EHj9M6tmZeAOAs26LbkZCnknim-mWPJTxBHxUYm4-IKAAMENHU35JRFBjMQd32k5Fhbj4T0FuIr8gFo="
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQART5F4sMbFEstFFGIftX9mw1Fh2uBKe7pC_n1PdShPLhQm1KW7q6AOUZoeHsq1UWLMISdS4o-MnGyKXt1mWN5ArCe238IXpV0We3kslW93lgHqMSrw=="
+    }
+   ]
+  },
+  {
+   "claim": "Adaptive moment estimation, known as Adam, was introduced in 2014.",
+   "signal": "CONFIRMED",
+   "fact": "Adaptive moment estimation (Adam) was introduced by Diederik Kingma and Jimmy Ba in a paper posted to arXiv in December 2014.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTQsDKTUSqqJ8rRWthmC1lKDQ7P_SKoeXx0Ad9PxqE0TdznSZO9M1xYixNciWxZst-FM_SilH1Vy3TexR34fFZ222btIBGMTZ4o3sY5ROAs2VxdCg="
+    },
+    {
+     "title": "jerrycards.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF50dXhNL1KvK_0ar-17vpZhcSnL0NbaAn3G2OcVK5WlrtJ8Tw7AJIqFiduUNMB7IIABB14cN6tBGOTpult-c8egTifaQe_C1bLvo5MWgq94SsxkKiDkvmA5xZGM4rjGPs4yR-4DtBwWGK0qlNtft6_A97nqsv1q0CCu8rZ-IIXPDSM30ScAXDtQrfRjOmyTUOZM4VIt30nC4488nENmrSyAXDkMmmjz5gF_w=="
+    }
+   ]
+  },
+  {
+   "claim": "Linear programming deals with linear objective functions and linear constraints.",
+   "signal": "CONFIRMED",
+   "fact": "Linear programming is a mathematical optimization technique for maximizing or minimizing a linear objective function subject to linear equality and inequality constraints.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAQ5v5eqqL7pv8O6uIxaUBjxw9DzqdPPKlqMdKWCmemKR9cAgVQ_i9GuoXHDEfkaX8iA46YToMJnwyuXcsc2UcfQ4EoM4vL5kVqEy3Rm1Lv33wbsj1CH0G1IpABI_A3t76tzo2E2M="
+    }
+   ]
+  },
+  {
+   "claim": "Convex optimization problems have the property that any local minimum is also a global minimum.",
+   "signal": "CONFIRMED",
+   "fact": "In convex optimization, a fundamental theorem guarantees that any local minimum of a convex function over a convex set is also a global minimum.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7lopXMgXeX8irGPm3oC6wFJTnYqGQqv629Tr7OeaYbh8xMzJ6eRP6CQSt-fPWFlJ9_FxPIf5LjFlOgU_tZGFWVnVFpSvHh2vymyCxuj01aTwZMmLkIc1Sx_hadDux_JXQ"
+    },
+    {
+     "title": "technion.ac.il",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWmwnxUyf9o1aU40nI76pmWK8i-tGf45elSwtqIvat3ADNSoPFRLcxcEgH-9f6wYe6qd8XERn29JDofHhpM3bDZQxFnA3i40go91aB6BVEX-gh0GEw--AZcUf3OP6df8Wfj1C5IpZ9to6qNmMXqZdxN8GChDafneaT50bwv6FdiYotP1hOF7wIgSVBluk="
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "artificial-intelligence-people-and-milestones-yann-lecun",
+ "title": "Yann LeCun",
+ "path": [
+  "Artificial Intelligence",
+  "People and Milestones",
+  "Yann LeCun"
+ ],
+ "tier": "normal",
+ "markdown": "Yann LeCun is a French-American computer scientist known for his contributions to machine learning, computer vision, and artificial intelligence. He is a professor at New York University and serves as Chief AI Scientist at Meta. His research on convolutional neural networks helped establish deep learning as a dominant approach in artificial intelligence.\n\n## Early life and education\n\nYann LeCun was born in France in 1960. He studied at the Université Pierre et Marie Curie in Paris, where he earned a degree in electrical engineering. He later completed a PhD in computer science at the same institution under the supervision of Bernard Widrow, focusing on neural networks and learning systems.\n\n## Convolutional neural networks\n\nIn the late 1980s and early 1990s, while working at AT&T Bell Laboratories, LeCun developed convolutional neural networks, a class of artificial neural networks designed to process data with a grid-like topology, such as images. His architecture, sometimes called LeNet, used alternating convolutional and subsampling layers to extract hierarchical features from visual inputs. This work demonstrated that neural networks could be trained end-to-end using backpropagation to recognize handwritten digits.\n\nLeCun and his colleagues applied these networks to optical character recognition, including a system deployed by the United States Postal Service for reading handwritten zip codes on mail. This represented one of the earliest large-scale commercial applications of a convolutional neural network.\n\n## Academic career\n\nLeCun joined the faculty of New York University, where he became a professor at the Courant Institute of Mathematical Sciences and the Center for Data Science. His research has focused on deep learning, computer vision, mobile robotics, and computational neuroscience. He has supervised numerous doctoral students and postdoctoral researchers who have gone on to prominent positions in academia and industry.\n\n## Meta and AI research\n\nIn 2013, LeCun became the founding director of Facebook AI Research, later known as Meta AI. In this role, he helped build an industrial research laboratory dedicated to advancing artificial intelligence through open publication and collaboration with the academic community. He currently holds the title of Chief AI Scientist at Meta.\n\n## Views on artificial intelligence\n\nLeCun has been a public advocate for self-supervised learning, an approach in which models learn representations from unlabeled data rather than relying solely on human-annotated examples. He has argued that future artificial intelligence systems should learn world models through observation and interaction, similar to how humans and animals acquire knowledge. He has also expressed skepticism about near-term existential risks from artificial intelligence, emphasizing instead the importance of developing systems that are controllable and beneficial.",
+ "related": [
+  "Geoffrey Hinton",
+  "Yoshua Bengio",
+  "Deep learning",
+  "Convolutional neural network",
+  "Backpropagation",
+  "Meta AI"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 03:15:36",
+ "gate_problems": []
+}

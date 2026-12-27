@@ -1,0 +1,119 @@
+{
+ "id": "artificial-intelligence-people-and-milestones-demis-hassabis",
+ "title": "Demis Hassabis",
+ "checked": "2026-12-27 03:35:22",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Demis Hassabis was born in London in 1976.",
+   "signal": "CONFIRMED",
+   "fact": "Demis Hassabis was born in London on July 27, 1976.",
+   "sources": [
+    {
+     "title": "arageek.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEO-wBnn_dZWNypZQQE1sHuiew2jsJavszk5gVrjY3Cf4wU-gYi856FrpOO-Xp3egN_O0Uzq0qX2jEPAopRppLlzeBks5l2x8i3A0AQZA13rKxPxA8v-sy3gYQDYWbIS-L3O0w="
+    }
+   ]
+  },
+  {
+   "claim": "Demis Hassabis earned his PhD in cognitive neuroscience at University College London in 2009.",
+   "signal": "CONFIRMED",
+   "fact": "Demis Hassabis earned his PhD in cognitive neuroscience from the Institute of Neurology at University College London (UCL) in 2009 under the supervision of Professor Eleanor Maguire.",
+   "sources": [
+    {
+     "title": "ae-info.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHts5aD8Pq2Z5qtb-ZYU2T2ktDb--NuMtZPpsRgwtVsWzRdlkx3VLK1j7qZ6qD_GxfVAj71IldM5b4qFDuclmDzXLDmXF7afrs_lR0M6Zi_y3XvqJORywssjAcsNVh_uC_Ke127i0c="
+    },
+    {
+     "title": "ucl.ac.uk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0kKZHwD81MNHMBhZDCnpXpb7jjm6vpZHKiTcThIdDU1tzZzWtRHjrCDnKnugYf4JlDbcvS3TkLFnheJUinAvwxSxS6pXAynqFYVgGhqJ1fmOIHvBESHOJz58IFGGwsGxGtWCoo-Pnko-Zeix5tQM6onfiLEoy7u7nth7UDxTjTu7FKpbmErhbgjSjGhGBubjfKQprcKM8LyItMOHG"
+    }
+   ]
+  },
+  {
+   "claim": "At the age of 17, Demis Hassabis joined the game developer Bullfrog Productions.",
+   "signal": "CONFIRMED",
+   "fact": "Demis Hassabis joined the game developer Bullfrog Productions during a gap year around the age of 16 or 17, where he later co-designed and served as the lead programmer for the 1994 hit game *Theme Park* at age 17.",
+   "sources": [
+    {
+     "title": "achievement.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSz6oi_papTD8PktKrtaplHd0LWVWdiKr4ScmaIrGI53mYHeUKZtVETDVjMGC-EkSrxygegfo2UglY3Qu_CcdGTZRXPOMGAafPfFTPruga9PyCXM96RwpBhSTiszs_ZWHbdf8NVSDRIfGERw=="
+    },
+    {
+     "title": "aimagazine.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBumbDBkHkAzFUi0KJrFjrhGAbj2uxF2qPuojujqLLiBW8Ur_8mMhQ4aBznVsFH-C2thU21oC-klpA9kNUgweGs08GE21qNopwQ2A96uklYMugGuJm_LT96AxrupPWvdoOENLdswnbgmLeNvbyoeVePPR8pHM="
+    },
+    {
+     "title": "qebarnet.co.uk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEw125Uys4-uDH4WdkeoDfrF33zygOfJUnRmjZd0bVfliQbzcOycZuDNeOxBjOnLl--f8fYVGmmtf-WRIcmHlhQRBmN9TlNRtx6HpiPy6BLDuxTe_Vx-6WCFUnW-tGsajdrGRaqxjzE0wFrVKKQZR-faKIZerw7O65hphfZYRUCpALj07Jgc09xZQaqHZ6R9jlKLwt6pA=="
+    }
+   ]
+  },
+  {
+   "claim": "Demis Hassabis co-founded DeepMind Technologies in London in 2010 with Shane Legg and Mustafa Suleyman.",
+   "signal": "CONFIRMED",
+   "fact": "Demis Hassabis co-founded DeepMind Technologies in London in 2010 alongside Shane Legg and Mustafa Suleyman.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFs8yPiDgvrM-XFCq75i3CuwMvXVMVKz0Dz8NtTgTk5epm8GCiZZz9mC1UkFYPPFiM-BnF5nD4XTDwnSW33U35dk_Utuvlqo-el7sfiAHsiFYlS5YgnI-xw0kyUhf7QtjtW-DM="
+    }
+   ]
+  },
+  {
+   "claim": "Google acquired DeepMind in 2014.",
+   "signal": "CONFIRMED",
+   "fact": "Google officially acquired the artificial intelligence laboratory DeepMind, co-founded by Demis Hassabis, in January 2014.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFD-ni9RKJecIMlw9T-fhAmKID660-j08PTQkPihh5JPH5KXeb0Wqxyu7cKVqx-l1wjtpeOdl3VlzUx_nBrINiv8sa4yIW9VJRwHLMelCE6u6ZhOiT5h5MNiNA4b99MZuGF7gc="
+    },
+    {
+     "title": "techcrunch.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_RyfCinaHGK6ZLm5wTJ1fni1MWZG41ZXPjHTXsJRz141SSBKa8WXsLNtYZNRN6094EuO5TIbZIOdTVh_3anSy5e9OLUGvK99GhRr_0F-cisWK66LhMnQlOw6l21hEzm24f7bOIqzpHw=="
+    }
+   ]
+  },
+  {
+   "claim": "In March 2016, the AlphaGo program defeated Lee Sedol in a five-game match.",
+   "signal": "CONFIRMED",
+   "fact": "In March 2016, DeepMind's AlphaGo program defeated legendary Go player Lee Sedol 4–1 in a five-game match held in Seoul, South Korea.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoPtZ0fhEgxmay5goxuPZyww4JIhbwL7TP8NgpCdLZudjVHIXmanTFmt9dN2LvUDgXrX_DqgSQbUqJHTzmIKUqrnkqj4gEbAdPzONXCh59kYNfC8Uv4mv-bB1ngNWbZk5qpf_i_LFbafblOg=="
+    },
+    {
+     "title": "eurisko.com.br",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYjAKVCtw92fQEMQaBSNHbimpRJEenkLnVYn1nxaWoCV2mpMB8ByQwqudkr4mcUWMSWkUSrc3T5NroA6JOJeI-6YG-4OYZIl_GV5jczaXIQkoaay7J5_jBGYUYzMEoEQgLd9NIuYXfb9zkC6oZKJ5Bzex_fT-qHTtATQ=="
+    }
+   ]
+  },
+  {
+   "claim": "Demis Hassabis founded Isomorphic Labs in 2021.",
+   "signal": "CONFIRMED",
+   "fact": "Demis Hassabis founded Isomorphic Labs as an Alphabet spin-off, which was incorporated on February 24, 2021.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0x-IpxWVtsvZ3cHqlXhckFg_TYHq9stflKSsb4_hx4HIPLdTIHWLszo1jNl6s3NGyin9NXe2lnbJVeMVBvVO8-n3cyiRhWFvKpHD73zvTcVUPqrpGP9bXbidzHqdASEfAAQ=="
+    }
+   ]
+  },
+  {
+   "claim": "Demis Hassabis shared the 2024 Nobel Prize in Chemistry with John Jumper and David Baker.",
+   "signal": "CONFIRMED",
+   "fact": "Demis Hassabis shared half of the 2024 Nobel Prize in Chemistry with John Jumper for protein structure prediction, while the other half was awarded to David Baker for computational protein design.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgQ1Le70MlWJzerDoey0qO3SkC331XuIjY3SJObTScITmus9p9ytomQf9Alejw1BlcYOhjlSoZyEwX_DdcF4vOpEN64ht_aJT0QY-lHKbi7uZMsBjnBwZTC4YFXZxo6u8="
+    }
+   ]
+  }
+ ]
+}

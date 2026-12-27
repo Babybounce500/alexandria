@@ -1,0 +1,34 @@
+{
+  "id": "artificial-intelligence-deep-learning-generative-adversarial-network",
+  "title": "Generative Adversarial Network",
+  "path": [
+    "Artificial Intelligence",
+    "Deep Learning",
+    "Generative Adversarial Network"
+  ],
+  "tier": "normal",
+  "markdown": "Generative adversarial networks are a class of machine learning frameworks in which two neural networks compete against each other to generate new data that resembles a given training set. Introduced in 2014 by Ian Goodfellow and colleagues, the architecture consists of a generator that produces synthetic samples and a discriminator that attempts to distinguish real data from generated data. Through this adversarial process, both networks improve iteratively, allowing the generator to produce increasingly realistic outputs such as images, audio, and text. GANs have become a foundational technique in deep learning for unsupervised and semi-supervised generative modeling.\n\n## Architecture and training process\n\nA generative adversarial network comprises two neural networks: the generator and the discriminator. The generator takes a random noise vector as input and transforms it into a synthetic data sample, while the discriminator receives either a real sample from the training dataset or a fake sample from the generator and outputs a probability indicating whether the input is real or generated. The two networks are trained simultaneously in a zero-sum game: the generator seeks to minimize the discriminator’s ability to detect its outputs, while the discriminator seeks to maximize its classification accuracy. Training proceeds through alternating gradient descent steps, where the discriminator is updated to better separate real from fake samples, and the generator is updated to produce samples that the discriminator is more likely to classify as real.\n\n## Loss functions and convergence\n\nThe original GAN formulation uses a minimax objective derived from game theory, in which the discriminator tries to maximize the probability of assigning the correct label to both real and generated samples, while the generator tries to minimize the probability that the discriminator correctly identifies its outputs as fake. This objective can be interpreted as minimizing a divergence between the model distribution and the data distribution. In practice, the original loss can suffer from vanishing gradients when the discriminator becomes too successful, leading to unstable training. Alternative loss functions, such as the Wasserstein loss (2017), were later introduced to provide more stable gradients and better convergence properties by measuring the distance between probability distributions rather than relying on binary classification probabilities.\n\n## Common variants\n\nSeveral GAN variants have been developed to address training instability and improve output quality. Deep convolutional GANs (DCGAN, 2015) replace fully connected layers with convolutional architectures, making them particularly effective for image generation. Conditional GANs extend the framework by feeding auxiliary information, such as class labels, to both the generator and discriminator, enabling control over the attributes of generated samples. Cycle-consistent GANs (CycleGAN, 2017) learn image-to-image translation without paired training examples by enforcing that translating an image from one domain to another and back reconstructs the original input. Style-based generators such as NVIDIA's StyleGAN (2018) separate high-level style attributes from low-level structural details, allowing fine-grained control over visual features in generated images.\n\n## Applications\n\nGANs are used for image synthesis, super-resolution, image-to-image translation, and data augmentation. In computer vision, they generate photorealistic faces, convert sketches to photographs, and transform satellite imagery into maps. In audio processing, GANs synthesize speech and music. In medicine, they have been used to generate synthetic images to supplement small training sets, although claims about privacy protection require care because generators can leak training data. Additional applications include video frame prediction, text-to-image generation, and the creation of synthetic tabular data for machine learning experiments where real data is scarce or sensitive.\n\n## Challenges and limitations\n\nTraining GANs remains difficult due to issues such as mode collapse, where the generator produces a limited variety of samples or repeats the same output despite different noise inputs. Evaluating generated samples is also challenging, as traditional accuracy metrics do not directly apply to generative models; metrics such as inception score and Fréchet inception distance are commonly used to assess quality and diversity. GANs can also inadvertently memorize and reproduce training examples, raising concerns about data privacy and intellectual property. Since about 2021, diffusion models have replaced GANs as the leading approach for image generation, though GANs remain used where fast single-pass sampling matters. The ability to generate highly realistic synthetic media has prompted discussion about misuse, including deepfakes and misinformation.\n\n## See also\n\n- Diffusion Models\n- Autoencoders\n- Deepfake\n- Text-to-Image Models\n- Convolutional Neural Network\n- Unsupervised Learning\n",
+  "related": [
+    "Diffusion Models",
+    "Autoencoders",
+    "Deepfake",
+    "Text-to-Image Models",
+    "Convolutional Neural Network",
+    "Unsupervised Learning"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 02:51:59",
+  "gate_problems": [],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Sachlich korrekt. Ergaenzt (Fachwissen, ohne Quelle): DCGAN 2015, CycleGAN 2017, WGAN 2017, StyleGAN (NVIDIA, 2018), Ablösung durch Diffusionsmodelle ab ca. 2021.",
+    "Pauschalaussage zu Audio/Medizin vorsichtiger formuliert."
+  ],
+  "quality": "freigabefaehig",
+  "review_words": {
+    "before": 643,
+    "after": 709
+  }
+}

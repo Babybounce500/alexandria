@@ -1,0 +1,131 @@
+{
+ "id": "artificial-intelligence-machine-learning-support-vector-machines",
+ "title": "Support Vector Machines",
+ "checked": "2026-12-27 03:32:14",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The linear form of the support vector machine algorithm was developed by Vladimir Vapnik and Alexey Chervonenkis in the 1960s.",
+   "signal": "CONFIRMED",
+   "fact": "The linear form of the support vector machine—originally known as the generalized portrait method—was developed by Vladimir Vapnik and Alexey Chervonenkis in 1963 and first published in 1964.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHURlNQf7Be8Yu0Vu4DkyGMW8O81ZRGk4KL0lBwpzJgMUuZEIjT-ba9a0QkUwFBBqQV5miwmsKBM7Eh9eAM2abccKR1YUHDtm1-STK9j-aRwxZTdQMG80Ppb28hxTztLHTZ1C4Z3ssn-NQj1Guw_isZW9ru2kwsWyirgQjMpc1zTqpbzcvLdu4i9QBoFpgqy9yBc_6MaLD3ELz0iav7yrBlf7WGriwpWpjMwBViIrrIwpSosvRUT74C8iOSmigCTA=="
+    },
+    {
+     "title": "rhul.ac.uk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnXSAv8oKH_nsmHFsV2qWEqUeTeQsStFw1PbJsoAy5ulM9tNJeiZocXHjsZBRXzU9uS4kW4TLwAPrkQ2xyPdlTCFC6vN-DbrHtrAZBlSjlgLFUweSL"
+    }
+   ]
+  },
+  {
+   "claim": "Vladimir Vapnik and Alexey Chervonenkis developed the linear form of the algorithm at the Institute of Control Sciences in Moscow.",
+   "signal": "CONFIRMED",
+   "fact": "Vladimir Vapnik and Alexey Chervonenkis developed the linear form of the support vector machine—originally known as the \"generalized portrait\" method—starting in 1962 at the Institute of Control Sciences in Moscow, with their initial findings published in 1964.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE53uCWC0Bkh8e4YvdeSLaYUK2Fq2cJekY77bJNno_Zm5TC4lG0eWv2DyqMG7Wo2XlDmgb5eQBHcosnGw-eo5leOD-xkCoP1GHMBEhQ5ndQkjybuesFFbFzuSXY83xcoCpYZv1sX6m-WH4pfDOs89dwttoibJO_FOswj-BDMk-a55_MjO8GHSmNCjirxnJWgaCXdMR6iLd5KNQE7WWSOQNzO2LAAz9h35rvRcAu4Sms2V4yyvf26Nrry9640MxZmw=="
+    },
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEm8V-SsSCj7lu-ktE5LPXzyYHatalK67zsi1H0J3NryPzZqFIupKBgW4BZix3gteGJcILgJBaZsceRunxXcFrjy3PKp3FtXtYvWeB4IsQPixy0hx7NkVHNw_NdNf3SFDwjoMZ1wrIFB039-5RlPl657UuTykffXcKxobFvlDeBJJrDTavzoE9Ir9Swe0MJAfGG"
+    }
+   ]
+  },
+  {
+   "claim": "Bernhard Boser, Isabelle Guyon, and Vladimir Vapnik combined the algorithm with kernels in 1992 at AT&T Bell Laboratories.",
+   "signal": "CONFIRMED",
+   "fact": "Bernhard Boser, Isabelle Guyon, and Vladimir Vapnik combined the maximum-margin classification algorithm with kernels in 1992 while working in connection with AT&T Bell Laboratories.",
+   "sources": [
+    {
+     "title": "theorempath.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpDZJ9dxDZ4LB1ZUn0aOEkS5RfoGw_QUiHghXClE9ns3HgTVHkyZDzqZBrUxsjZnlwVJg0hIfFhC2DUV-CrYSzjZ4flMz9YUYXywiIxS05yfSGARaWJpGT41RZUZvdocTdyUzM3H375o074tiGsZ4="
+    },
+    {
+     "title": "neurips.cc",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERpTdM-rK_uJnAeHz6l1HcZSwYl_XkCHAStXXTJ1Q2X5CnVzSbUb7aaX18txfzqKx8sJcF7jmHyt9Y9T0Bso9J9UvHRWnNPMIbjngCRRCNzEADxxgHkbFgjqwBdkQNUeCpMKTppmCwthLT41yw1hYV_AcRek4cSlcziaZFdCQmkcXVdaDJ2jM6KhxzmvcoTA=="
+    },
+    {
+     "title": "scispace.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbthsDI9wSKcMNCoaRnkGD6LDC6f0kdbYbxDay68ePdN5Yd0pAyZY_-1pavDf5SzLMRSQ0DMQ2KEMoIeppiCgOCL9zYxR3vLKuW4Gr-uoA-v7lWpeDsE2fj-JO7dr5_63zZWQmn24qcqvxl-Rr5Oy4tMurVk1DNpbP1WIpZsgSHOeiaNPR9zeVRNmfV-9g_jY="
+    }
+   ]
+  },
+  {
+   "claim": "Corinna Cortes and Vladimir Vapnik introduced the soft margin for support vector machines in 1995.",
+   "signal": "CONFIRMED",
+   "fact": "Corinna Cortes and Vladimir Vapnik introduced the soft margin classifier for support-vector networks in their foundational 1995 paper published in the journal *Machine Learning*.",
+   "sources": [
+    {
+     "title": "research.google",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2gYmqe1BaHI9W0XBroT7mXJZI4X61gdc_JBPIDs8egwu29sQcadWwv-vvqa-d4skz3h776TTL2KtZR62Fs5U6KkKH-_xzNs1peYEanJ7P37as_bOuLsxs9CQ2KOBD4Kwi6V3_Jr7aGyCDVw=="
+    },
+    {
+     "title": "scispace.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKrlriQnXxkPFMPAURmwBtZlSddQKRP096NsJAXzeTOLDzmqFzZz2S6rO2hu5hElbsxv2gtpxkR6KjcYjicPB4BO3pNXpU71WAeM5lgIJDyfmu6InIM-l1krTxxkSYjaTzmVJxSUqkbC0e3bZWHrt3uukxGg=="
+    }
+   ]
+  },
+  {
+   "claim": "Support vector machines construct a hyperplane or set of hyperplanes in a high-dimensional space that separates data points of different classes with the largest possible margin.",
+   "signal": "CONFIRMED",
+   "fact": "Support Vector Machines (SVMs) construct a hyperplane or set of hyperplanes in a high-dimensional space to separate different classes with the maximum possible margin, minimizing generalization error.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqcwkK-aESUDXT8vo0W5WJKT6iA8OsoZ67QPd_KhwvK6GW2m37kHjGm3mBUs0GWV2YjePQAIuxyCaTreAfHcBgAXfku-8zMpRkHd23e789LqsQn13gWcoHdqwFPURmfubXD3BGL89eucSz"
+    }
+   ]
+  },
+  {
+   "claim": "Support vector regression seeks a function that deviates from actual target values by no more than a specified epsilon while being as flat as possible.",
+   "signal": "CONFIRMED",
+   "fact": "Support Vector Regression (SVR) fits a function that deviates from actual target values by no more than a specified epsilon ($\\epsilon$), while simultaneously seeking to make the function as flat as possible by minimizing the norm of the coefficient vector.",
+   "sources": [
+    {
+     "title": "simplymachinelearning.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHivVim5Qh5tg6Zof3yzMBDB4w8V_4r70s969VgRyGm5eCy5l-Dl3SKyY9P5ASaH-DXwAtIm_OT6UrZAZocCr-snD-am2ph47by9KMa-RLVWGGrmQZdIVB3N3s2Zv3dcz7mbhFAiQBi9jDzzvKi"
+    },
+    {
+     "title": "plainenglish.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgVQX8ohrqET3_JaLYgIOAWrmOiBmBJ3MCOzVYsRwn8KlehBD04ogBXsvV5voJppes6DOP5gJQ2T9oInWL3wNas7wB-zC1jy0g8aMy7UX9tbRyFWucdIcBjcR5KOGSsqqiOHdkgkudYudAgTAEP0SOPu5XdJt9sMTwIZPWnYHETpkldIadd7yXgiAJXszta4BKewAgdHFMgfuajyqirhCw9LLR"
+    }
+   ]
+  },
+  {
+   "claim": "Sequential minimal optimization is a widely used algorithm that breaks the large quadratic programming problem into smaller sub-problems that can be solved analytically.",
+   "signal": "CONFIRMED",
+   "fact": "Invented by John Platt in 1998, Sequential Minimal Optimization (SMO) is a widely used algorithm that breaks the large quadratic programming problem of training support vector machines into the smallest possible sub-problems of two Lagrange multipliers, which are then solved analytically.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFON40-1SHp5K7gLCbDM0ngHuTn4_fT3fesk6tXwuBvnYto6J1z1u2V0bJozDK0AuyLyzC71vELN0obMdq2L5K8J6pVUR7GjyqsYD7jU1vB2FfnTjmwxvUAXu8wivp31G-o33pjtqdg2fGmsuyDNC6difFE"
+    },
+    {
+     "title": "github.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAAwxBOLCSrqgj6YNLqFzmOS0ptALl8OiH06M5NIckt7tZ974wmDX4t4Ivkm80zrE5drxtAC5jpZ3bDyqIj-i3GeoFNRFHoFtkpZtQZrB2D6ebSCOcbAmPPgwNX5G_oWwD7-0jKvGVFDB9T45cZrh0-3E4ibpUU3rq3czBFM1pv9F1b1pfIue58jBzTcsWJWrKfMUdJw8sDw=="
+    }
+   ]
+  },
+  {
+   "claim": "Platt scaling is used as an additional calibration method to provide probabilistic outputs for support vector machines.",
+   "signal": "CONFIRMED",
+   "fact": "Introduced by John Platt in 1999, Platt scaling uses an additional logistic regression function fit to the outputs of a support vector machine to map them into calibrated posterior probabilities.",
+   "sources": [
+    {
+     "title": "colorado.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtYWXKj11Iu3-0nmuzOtsXYHUybsuEGV545YoK5B-8nzSJcMR5SGw_GxuQu3sb2ShM_bqe7nRAya-Zk0WNE10RYczDd56STgCy-2XUpqNtO7L4oG0YNqXAXdDqxfpcYhcaHBohps7zX1vjU1bEnk18BjMmJqlp8TXdmhOS_O7yR4JPcw=="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_HEy7IIxRrs2rsixtm2q0dWzXM6RFtM8I9PtuCOYOk4gciKrEW7O_9efRpo4-rjwkBvzostLkWGm_H5LAH-3yzrdtt22B3wmw_3s0yjXgFOZMLxAHeM1sBZEL4BmtHAk="
+    }
+   ]
+  }
+ ]
+}

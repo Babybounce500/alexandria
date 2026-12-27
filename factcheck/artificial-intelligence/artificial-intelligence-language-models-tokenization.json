@@ -1,0 +1,123 @@
+{
+ "id": "artificial-intelligence-language-models-tokenization",
+ "title": "Tokenization",
+ "checked": "2026-12-27 03:30:06",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Byte Pair Encoding was adapted to neural machine translation in 2016.",
+   "signal": "CONFIRMED",
+   "fact": "Byte Pair Encoding (BPE) was adapted for neural machine translation in a landmark 2016 paper titled \"Neural Machine Translation of Rare Words with Subword Units\" by Rico Sennrich, Barry Haddow, and Alexandra Birch.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEz4O0pZUo7KjNJMrBfrLOsm9JhqWxMj8v-6l23JlZSUgEcRLA33RGrtCa9F-4bASwMApPeISpdMqxl04HqUo4YbNVz21GB_pgkJtViBUnRRBd3YrnRqjVJid_APVyxSYNE9RsCmGWjpjXYTNvKBgtMGV9iXSx95mAwhH29XpQF-PzHtYMqCTjd_4fnMlBTeV14v4bpQwM62LkwsTwkTC4wgU4XsH1mJ7NscggMTlQpLHi7cxnF"
+    },
+    {
+     "title": "gen-ai.fyi",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHe3GJPatJ_Fp-UHqCZeW7B9nEupiqyRyy0VHQSuKqlaQexCnBulUuyFbqAXiJg5XFC8pQSaBfECVy5KMu7OO_nZnStpUwF7196BylpSiOE-r66Xsu12s3E-Gp8w_kO"
+    }
+   ]
+  },
+  {
+   "claim": "WordPiece originated in speech-recognition work at Google.",
+   "signal": "CONFIRMED",
+   "fact": "Developed by Google in 2012 by Mike Schuster and Kaisuke Nakajima, WordPiece originally stemmed from work on Japanese and Korean voice search systems.",
+   "sources": [
+    {
+     "title": "miraheze.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFArZa3dixeW9FOj-xohzRpbiWL_TRpTwH26sskjEE_lJrxo5tQtNd8J1BNEejNZ3mljsYXQwufaY4xpaht3UVrkNMdVsr2KsCN16Ou41KcIUi4oJztORJgckaa"
+    }
+   ]
+  },
+  {
+   "claim": "WordPiece was later used by the BERT model.",
+   "signal": "CONFIRMED",
+   "fact": "The WordPiece tokenization algorithm was notably adopted by Google AI researchers in 2018 for pretraining the BERT (Bidirectional Encoder Representations from Transformers) model.",
+   "sources": [
+    {
+     "title": "huggingface.co",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtIZhnU6vyJXCimAlQzNFXBxwa5qRggTWlkyUNsUfSw90IHLF33-So0MvRSxPQa5WL-NamU7tuMv3SSnlhBRBehoMLwOXO9h2-0ly8wEFFXslD2iNwhwvDvuYz3dYYfY4xXM_yZmQUEPC-Kw=="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-xEuIFEXSfRaSd0txufVvQ1XO77LClXFQibrXH_s-5GGX6PC5Cn5nHATk7Rgee2xoqreOMV8-P_RcNysOaJXSR7L04dMk1Ye7Dhrzj6c6wMOaKh8ZKxclcl5aw8sFWKsLJR8ZxCDlgv244Dkdb_MAl0cSgFVna530_X7BEq1Otzi-eXXHbXUujnDNZrVyTeqBt_hyFKHuyb3WGSKfdhU8tvQgDAlNY6kVLMQdqLskbYS210S6t1pZmsSIIBqbbFZQhSeqRalx53vG2MFUzg=="
+    }
+   ]
+  },
+  {
+   "claim": "The Unigram language model is implemented in the SentencePiece library.",
+   "signal": "CONFIRMED",
+   "fact": "Developed by Google, the open-source SentencePiece library natively implements subword tokenizers using both Byte-Pair Encoding (BPE) and the Unigram language model.",
+   "sources": [
+    {
+     "title": "github.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGd219VGfOFgqt758cKCbf3EAKPeSrLNukvNA_WGG1fJ7dxukobQSk3-Xb7UdTIyt6FzEdjlhp2zbZNaHijR6PHxvvHk9-Znyv1hGrH9nqDnbut1k7A4wgSjFxziJw="
+    },
+    {
+     "title": "apxml.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLND977srovuE4Anef8nV7cka3wTc4nm2qKF5gIzf2j_8dldaR8MG_O-CFqr7XOTHFPtRzKlfmLcnjqhn9vqcFl-AqftldOAO_yqQqsqQJL7XWfN3CLOIAidoKk1Df8CvE57rrA3RN-Dfp0ZY1L3Vd5TBpUMytQ2m5QXmyEAHvSup8vfF-bWB1eiA-Pq8Q-OuLBaGSIQYoFVMj9wdsZK6Ti9fznigDIzc39WRNgfMF47HLLUAEhTZzOdDR"
+    }
+   ]
+  },
+  {
+   "claim": "Byte-level tokenization operates on the raw UTF-8 byte representation of text.",
+   "signal": "CONFIRMED",
+   "fact": "Byte-level tokenization methods map text to tokens corresponding directly to the underlying raw UTF-8 byte representation, utilizing a base alphabet or vocabulary initialized with the 256 possible byte values.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlLa_pNSE6u7il1qHGzv1jm1qcr6KKzMqMfVt46W4jZxyPpq-4d3WSHGk48_R8hdUE6VZ6KE8wLJT3GOcirKJAhMY6QAByeJJkqUo_TodWyMy8y-uZUBr4hnRJo45Q9s8="
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgqjN5nOlNTyLmaCRnF4SFR41KIwyMpPewDHYCeDwCU6p169ONSYUvQ5uO5RidYw6NNlgX1yql2R4yDPAWSAo4VErQBgM4XLZLVSJ0T66O9YKEEF7ySA=="
+    }
+   ]
+  },
+  {
+   "claim": "Byte-level tokenization uses byte values ranging from 0 to 255 as part of the base vocabulary.",
+   "signal": "CONFIRMED",
+   "fact": "Byte-level tokenization utilizes a fixed base vocabulary of 256 individual byte values ranging from 0 to 255 (corresponding to raw UTF-8 byte representations) before iterative subword merges are applied.",
+   "sources": [
+    {
+     "title": "substack.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH81z2mRVteKq9sVlEkR4NZT-5wOln8TEdsMvQWvlcy4NmJGc-DttV3eFKrKTy9Vrj2FZH3mjb74SD7hzFq-K6wKD6jClEY5hkJosEGeYq6SQzDifSE2LMXNiyJeZAsANg7131BC2DnHqC5k7xrWKoEHx0OBFc="
+    },
+    {
+     "title": "sebastianraschka.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwAWEX5eYkuZKO4Ra6yLSlr2zpBKVDqmy5fZzbgb8Mk4GSTVzo-sIXoWzFbw-xID3pnVEGrrbLdgcWeIw7ivF7ZZTIBsRPuAItmsbNSBl5e0K_EGtVpmpZgf88n-cEubpDXdgBHjr_wD0SzCQavspSaA=="
+    }
+   ]
+  },
+  {
+   "claim": "Word-based tokenization divides text at whitespace and punctuation boundaries.",
+   "signal": "CONFIRMED",
+   "fact": "Word-based tokenization (and pre-tokenization steps in algorithms like WordPiece) divides raw text into individual words by splitting on whitespace and punctuation boundaries.",
+   "sources": [
+    {
+     "title": "research.google",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEq_Rsrj2KFONpvmmfnEs9U81BEC_FZFAnJLBSc8PMo9W2N4eJ1Piln0COABCauRtb9Y7iHhxKqzJuTSg4xfMyyqsRjqDa5hjB6iuZKtUVJgwhaFzBQ18v-zTvCciD9JD5FLZFzNdAwCk9ihzSN8U840teWlEhnpN4="
+    }
+   ]
+  },
+  {
+   "claim": "Character-level tokenization treats every individual character including letters, digits, spaces, and punctuation as a separate token.",
+   "signal": "CONFIRMED",
+   "fact": "Character-level tokenization breaks down text into individual characters, treating every single character—including letters, digits, spaces, and punctuation—as a separate token.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5vO1Top1ydFaBsX_P9NA8_OeB4vQWIgJUqwzxgWEGv-VFGnrl_GeNR1wxWkF1xk4FYgoueA33Gn-oZT9_BVJjJQdBEc1mEWEjX5kpt6gGQPrUiJJgd31-u7RS8EjAXipG4QXb_IiqkZpDZ7ylLxVUd0U1"
+    },
+    {
+     "title": "ai21.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5jmvKhBIre71EWuiO9HZzJHf2C9hIaaGZIbYiypzNH2bn2LAaLQnYX6o4iGS9nR48NlTRhYXn2yibR7Po8x0JTaiZxrm8QGQxM1JS4Q2OVyIuTo1oUWJTaY04gO24joq7"
+    }
+   ]
+  }
+ ]
+}

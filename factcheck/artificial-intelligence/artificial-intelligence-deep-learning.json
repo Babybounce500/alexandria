@@ -1,0 +1,123 @@
+{
+ "id": "artificial-intelligence-deep-learning",
+ "title": "Deep Learning",
+ "checked": "2026-12-27 03:23:35",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Frank Rosenblatt introduced the perceptron, a single-layer neural network model, in 1958.",
+   "signal": "CONFIRMED",
+   "fact": "In 1958, Frank Rosenblatt introduced the perceptron, a foundational single-layer neural network model for pattern recognition, in his paper \"The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain\".",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6-lNew0Hwr_mNYiJB3HO_0XqB1rtryE7BxAiee0Kuk3n6FUhGYRXzO_OHTaaFhryWFw5S8rAaQEr0v0tsqJ2g3aoWj4v4ZhXm6r02qHW2i5KWBsKenV1Z4HouVsy89DpN"
+    },
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_qdeecGbBo74-DdM6uDkS11Xnbb1QU_FPbpRsN815d3e8J6RUzKZh06bDkwFcY2CYqSro1iBNFEBKMNJLjVLZbLUo3HpqP2gzpdVygTYtIu67vkXUF596iIZEXftMXoQJ"
+    }
+   ]
+  },
+  {
+   "claim": "Geoffrey Hinton, David Rumelhart, and Ronald Williams published influential work on backpropagation in 1986.",
+   "signal": "CONFIRMED",
+   "fact": "David Rumelhart, Geoffrey Hinton, and Ronald Williams published their landmark paper titled \"Learning representations by back-propagating errors\" in 1986, which popularized the backpropagation algorithm for training multi-layer neural networks.",
+   "sources": [
+    {
+     "title": "umontreal.ca",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQKhtlemZYtFpO9FdOxnLEsEAQG0nEo3w5AVBJaH_NuaNQszYxy-Zp33AC_TSHcPSuIcUtoYUckIpEGNjasiwSNGnhXwxMFaSAYgW2WGFSpRicIIFts5m-RlRRwSrWyxupiEXTsScZkDNIBpgMgXbTXInOFK4gceeGSwQZtOw="
+    },
+    {
+     "title": "mbrenndoerfer.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhfuLONYbXIYaNEtLUfRmRlhH4M5RNFBevpFwfaKOLMqeIS1UX5QQK7ZjL_QI_EoEIyGkMqX5rRt96wvMsuHRXC8SSEKkPjVHBgOmAEvGjyBO2_mZnIrlECDAvZdfW3-153QV1aRmToZbzfg_F21VdFvtbBv04YAodu5RdOyAidMo67lgW6y14osl1sPMhEvGYShbBYRLK7yaUyQ=="
+    }
+   ]
+  },
+  {
+   "claim": "Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton developed AlexNet, which won the ImageNet Large Scale Visual Recognition Challenge in 2012.",
+   "signal": "CONFIRMED",
+   "fact": "Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton developed AlexNet, which won the ImageNet Large Scale Visual Recognition Challenge in 2012 by achieving a top-5 error rate of 15.3%.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFk-659BuvUWv6tcLpIX-lpUmNhOsCjWb3Qe0xPPZy2jgj7MmEFM2ZmwlAKrfuuhcRuncPxOagWKXRPeG1sLVTz5w4RQpFRrBcG22J2lJv9-WYDOHgFfPiZg2k="
+    }
+   ]
+  },
+  {
+   "claim": "DeepMind's AlphaGo defeated the Go player Lee Sedol in 2016.",
+   "signal": "CONFIRMED",
+   "fact": "In March 2016, DeepMind's artificial intelligence program AlphaGo defeated top professional Go player Lee Sedol 4–1 in a historic five-game match held in Seoul, South Korea.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE78dsbVVywIJe9BUsklMl0QUiK1emyeo8vztNT5NB1CfiP1KX_APV9gwDsKtP4JhL1RHp5SthcXX2_fPUk_QrqtxGwXjT-pGWEjhvnpyZNdhmv-l460WUR0wte4gziqmiMcrGx0IMsyV44OQ=="
+    },
+    {
+     "title": "eurisko.com.br",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPPPC7vU-CsqTdSjEFNS5tntn4n2phqOleYwcVJZ-P6md33t4lvNpgwLRDLorpcbJQiTgGZcNYbYTh0BpV2Vi10PP8QZ9cPMXC3YxL2P-FVmWuZwlHccE_0uIdCnTIp5KXv39YszX9BiHJCvmYlIQ_K_lEh3SMyHKmJQ=="
+    }
+   ]
+  },
+  {
+   "claim": "Yoshua Bengio, Geoffrey Hinton, and Yann LeCun received the 2018 Turing Award for their contributions to deep learning.",
+   "signal": "CONFIRMED",
+   "fact": "Yoshua Bengio, Geoffrey Hinton, and Yann LeCun received the 2018 ACM A.M. Turing Award for conceptual and engineering breakthroughs that made deep neural networks a critical component of computing.",
+   "sources": [
+    {
+     "title": "acm.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKnWjjh3SY38xMOmR5gYVoPqTeKP9Rz-zjRBOEfCFuiH2qXMkz6ixo7A7XHzRftpFLnpaqWesSwgREDfEw5vlyiYCwNrPI8d3kFqTt0S4HmIIcVSaBaGV4LaFyFE4="
+    }
+   ]
+  },
+  {
+   "claim": "Sepp Hochreiter and Jürgen Schmidhuber introduced long short-term memory networks in 1997.",
+   "signal": "CONFIRMED",
+   "fact": "Sepp Hochreiter and Jürgen Schmidhuber introduced Long Short-Term Memory (LSTM) networks in their seminal 1997 paper published in *Neural Computation*.",
+   "sources": [
+    {
+     "title": "mit.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7EVX7TcgL48L1XkqkG_TNybtJFhhDG-udghj8xlRH_aMS7XfuO6tT0e0tE42-6OikOsZk3jDmTruaj6gNetAGQU2nLG678Ig0tsp-ECxNete-W_5xSNOkp9wdjZLxbNVjm08Qi9oOh4tpYPIJxfNyZJUS1GO8H_UYS8rU0TQ="
+    },
+    {
+     "title": "semanticscholar.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEgOQJ7PjrOBTTqzdNoyvP0emsQblWHEjHKfJTnO5nmO_Fu2XSHNUEuC_iiGIML0TxXFQJabCdZdqX6b1NxZTyXg9hxlndNuzqemOvIf7f3YUT_zWum-z8E-MblGWRiC4PmtzIGOUlsRKxgdA5n-Vn6lM96V2uwbB7BRjvtOXsN6MRvlArYS6JiYtCQUGnSDZyGZ4ZWYf0u47wkhKnjLjq4pEklYUD5-PbjhrrDb1Xn_cC"
+    }
+   ]
+  },
+  {
+   "claim": "Vaswani and colleagues introduced transformer networks in 2017.",
+   "signal": "CONFIRMED",
+   "fact": "In 2017, Ashish Vaswani and colleagues at Google published the seminal paper \"Attention Is All You Need,\" introducing the Transformer neural network architecture.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoCNyvDtv976-g0iZMeU0uS8A4LLfWAvUwTD2wiac3SsUj42ZTHFd4_L-sZ1B-_I8tqZ9uoLaTa4u3RvLmHcE18wn19omPG-52bLKxOf4-9oS-oPBHjg=="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUEdu08MvWAEuMtFqQzPE_nYZmEm6nJl1JocJhVCeMHQBUVeZlSUcgB0dK4TbMjtZ4g2_dtGBTsd7Xf5ZCrJCHdSMG3ZzHkzxvKouCi7nloAM-t6SrqNrBqbn9aHKB7wMvxk5QLp3Li8U9-RMQ"
+    }
+   ]
+  },
+  {
+   "claim": "Ian Goodfellow and colleagues introduced generative adversarial networks in 2014.",
+   "signal": "CONFIRMED",
+   "fact": "Ian Goodfellow and his colleagues at the Université de Montréal introduced Generative Adversarial Networks (GANs) in a landmark 2014 paper.",
+   "sources": [
+    {
+     "title": "toronto.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8l59Zy4xdrzopSBmKC3ce7yHZ3NAsf-zgP-y54sbERUKY0DBJhV0w4_MAAEh93YojbX4leFTMuS4KdKpg80898vlO0Zlu0r9ZVlM9KEke3yJrsZWMCYZ7lYmA2BWXW4Bw7gqLbuFrxzDHcJk3Ea0Zo5VctE6Qs-E1C5bb7Glbe9SQSiGuX8LIpaZQ4KvZOWC8ugPwcQlRBsu2O3JQzPNj5A8lJqrKQqQR55Q="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERXedQNAeiaBQbdVUhLNQOl5hsNARqTY1kUezE9w-9pZWqwjc_NUu5dKo7_yPDqlAfE5mLMos1b59iqhExbXf2EAWxmbKeWlCmCd5H_6Y4QTMS8bdTYDsUSkQIdu55eYT8UlugPXaxfe6icH-t_cCsnJs="
+    }
+   ]
+  }
+ ]
+}

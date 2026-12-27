@@ -1,0 +1,139 @@
+{
+ "id": "artificial-intelligence-ai-foundations-what-is-artificial-intelligence",
+ "title": "What is Artificial Intelligence",
+ "checked": "2026-12-27 03:22:17",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The term 'artificial intelligence' was introduced by John McCarthy and colleagues between 1955 and 1956.",
+   "signal": "CONFIRMED",
+   "fact": "The term \"artificial intelligence\" was coined by John McCarthy, alongside colleagues Marvin Minsky, Nathaniel Rochester, and Claude Shannon, in their August 31, 1955 workshop proposal, ahead of the 1956 Dartmouth Conference.",
+   "sources": [
+    {
+     "title": "achievements.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhXljlvJQmUjc5avpNlqRRThYT4wmXKmp4N8ryw9F575Bh_59mXv6nhIIVQ9QtC3xIRNCOi2RaSWpJ98EYzE9wEOcWGyl2zArv7apHZldsnVoHQgtnMTxXnNQAeo2oMoDC2Fut9n3KoIjt2LMlFGSoryb2K0Y5Nh5ygPAGQxVvkw=="
+    },
+    {
+     "title": "historyofinformation.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqvR-UU0ER1Rl1FBmbRnAl7pQIGQGVg9s9sV_HZ9auO2DqZtMAe0qRmK2lzWUmzAlALba2VVIyH3XlofkwR9GfBPAmOvR7Fp5IJwNXtVlXVabYjBAN3zG39JtMHltr8-fuXLKSL8RVnqLihX8="
+    }
+   ]
+  },
+  {
+   "claim": "Alan Turing published a paper in 1950 that proposed judging machine intelligence by conversational behaviour.",
+   "signal": "CONFIRMED",
+   "fact": "In his landmark 1950 paper \"Computing Machinery and Intelligence,\" Alan Turing proposed the imitation game—now known as the Turing test—which evaluates a machine's intelligence based on its ability to exhibit human-like conversational behavior through text-based communication.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfkmzcMmTBEcF36F1pcrYzXKoPiC7f-jg-KupdLgn7FmHvrPIYIUpwyfYdJt1jPGc2Cn_3so3gh1ErbsW4W-DTm_C-uFQe5tk2TjPFDFqkjVDNTfbh5m0U1Hj-sgqUBIrEJjnSUIqkKNgOcO-M7OgFvxYBPaIhAF6_tuQFES-7Vr_ynYDKYDw3tIq0GL3W7gIjRLZ7mZw55bB-vunZiF1ZM_x298r26Djlg40o0pib6j6N5G2dzwA9"
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKQkcrjNwHA6JIW3s6njs7-y5ESMOHCT2HLf9TkYueAa1Gl-MO22pdsz5JbnKm4_kfNdAmMsNUnrWOxXDx0A0-DWXxeGSWpslYpVU78AdfBNki95xbpxvaEUsrMl3BAQ=="
+    }
+   ]
+  },
+  {
+   "claim": "The name 'artificial intelligence' was adopted at a workshop at Dartmouth College in 1956.",
+   "signal": "CONFIRMED",
+   "fact": "The term \"artificial intelligence\" was coined and adopted for the field during the Dartmouth Summer Research Project on Artificial Intelligence, a workshop held at Dartmouth College in 1956.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEigNEcP6fYSY3YfdXsjkbJQwTmYfGANFXvhvKnVAEA-FR1dAckxh_sZNsXBLaplpf8nh4cGjMEn-bM3vmLQazkLU3bSoHZBv8Il9j8tclwRGWLWC4zl38PWClFiahEcBdbquhx2A=="
+    },
+    {
+     "title": "britannica.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhyzNhFoHywpCPH3pkICxCb55RhfzY_Sy18Y_PlCnLkUNsLWDe0o2-CRVDHR-DVuvM7agx_csHNRQFT_pusKan9SxJ3niCKopeN3g5YN6iMpf-jTlUDefXkyjaiZOpglgJBe1vdHxR1Nc0VgM0Ry5NwPKNc6Wj2ah_zvijkFXgvcRRx1_zjjYbpG2byLyegFvXb4tZbfjpRYHJ11CFLSumZy_Ox8oh02AkbdU2qJvCVthRIJ59ssf7hQ=="
+    }
+   ]
+  },
+  {
+   "claim": "The 1956 workshop at Dartmouth College was organised by John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon.",
+   "signal": "CONFIRMED",
+   "fact": "The 1956 Dartmouth Summer Research Project on Artificial Intelligence was organized by John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm7ivfdDcxpAhwWLH5NQYdeOzaWFGND3L6GsYZh5bcJnLt_m30fR3vRyrjAwlby5a4CB3b93_bdbrOmp9cS6n5cy7csHw7IUp7O9YbgoqPLsyNdtRvLhO18DgARUL7n6X1OXWnhcg="
+    }
+   ]
+  },
+  {
+   "claim": "The intellectual roots of artificial intelligence lie in mathematical logic and the theory of computation of the 1930s, including the work of Kurt Goedel, Alonzo Church, and Alan Turing.",
+   "signal": "CONFIRMED",
+   "fact": "The intellectual roots of artificial intelligence are indeed grounded in mathematical logic and the theory of computation developed during the 1930s, featuring foundational contributions from mathematicians and logicians such as Kurt Gödel, Alonzo Church, and Alan Turing.",
+   "sources": [
+    {
+     "title": "idsia.ch",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDUthHjo98gra7NePj20V-DN5LAbiC06Y7cgt_W4SSQZMdJUwqRbzJ7kl2ZwmLhj8PEY-KexCce38D03C1ICiRNl8xXX4LDMY-IfNa6fqrSpIRbzs1epAcBHcDy-Sg4OdOm6bZ_8hk55w226u23nR9ttW2YLadihahXYdQCkTe0Md1tu-K1yM_ZNSD-YfnUg=="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJbQG2XFyI5lPziifI5fllesgJMuV876tSWF-oOiZQdXwetyG1mIeJZeWoxzgNsfXLAGxlsdatVzupAVNvQm_Qr-sORQoTa7lZx4XMyn22Xs4T8rBgDNAb5xcRy9P2i67D6mX7fpjuH39xfF6i7jkDQvZwy_6_9b1otgz32VpXN9ZEM-xMBDAsMPoH2N3gMAUvC-v6wSyd6lJwIQ=="
+    },
+    {
+     "title": "kuleuven.be",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyNOoBIGmLbJxmm1bQVVe4sRAM4Ir8xsX9wFkVoOKFjijPn9QGSJE--tIC0CB6G51ELuYUyQ9yY52wz32Plz6BMUzBhYEPLEdbilMbRfug-zTQ3iMwRGNGTtqVSIzG63aDxl_vhQYMrUv1RlcUaRE7EIojGy5k_BS07dY5op-z"
+    }
+   ]
+  },
+  {
+   "claim": "Symbolic artificial intelligence became the dominant paradigm during the 1960s and 1970s.",
+   "signal": "CONFIRMED",
+   "fact": "Symbolic artificial intelligence, rooted in high-level symbolic representations and logic, served as the dominant paradigm of AI research from the mid-1950s through the 1980s, encompassing the 1960s and 1970s.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFSi5YByNPP2KZhR74GtJMwZ2JP2ov5G_GlBDk0KjWIEwI34d7zvK82B_s-EcnbAnNMjqJhM-y7OEJKeWC9-Uvge5IXoDHlH19-yXnYnC3Ic-4IPpUycMmxQbK0USnL7ybvRKwCigvbOzaF9bjzKU7ArczuQ=="
+    },
+    {
+     "title": "encyclopediaofai.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEi0l5m3CIgXU9y3ZndPCJWAMLxTsTrmdEVaHGkx3W6JxyHDkQZo-0hS2bdNKiXGbLOB9h6IkijIo5QZNi1ryUaPHHi0cXKmJvg2RAEhrWlh_4u8Rt8uQ_HsbEnuLqQyO0qMhBwiLkVTN_G6QiqD5k="
+    }
+   ]
+  },
+  {
+   "claim": "Expert systems reached commercial prominence in the 1980s.",
+   "signal": "CONFIRMED",
+   "fact": "During the 1980s, expert systems became a multi-billion-dollar industry and the dominant form of commercial artificial intelligence, utilized by two-thirds of Fortune 500 companies.",
+   "sources": [
+    {
+     "title": "storyofai.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYd61UXNS8lUQprf1HZ3P5F1Hh2c5ns-dp4C3XphE5sMqLBWRwT71bddqJJbvf7d7mw5LQDmZQYfCjCyi9bIHgRXivQeL--2PUtU5d2ccKb78hcq25r1YKF572Yz21sjUGiRtthVFhfc_WfGI="
+    },
+    {
+     "title": "uxtigers.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqEw9vErv_7mfW1wwQgffeWcCgtgFruZajZ1qKw6FuD9StqmfpPs_XXR-Y1I06f4tDFA374oUVxyO2DuDeTjIL0Dt5cBLu3vbQqmCiIu0kMbzeCJHBUKLrTV1RAEEI"
+    },
+    {
+     "title": "forbes.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRynclCv6d0ZdP8d22xcLfP4dXG71U4jflvgFEZZ6OP1cSamG5RNffZby0k95FzgtIGVFo-ks1yUdkvmZoAGoVn0GbTKJ1Rkhz2Pcl4ABEia-FVTa9_0BR7tyW-RLpVMWN7tDGOAoBJ-cmgU765WwnnCBP-qj4rdKAFC1u0Az9EnQbcmQmi004s0uGE_q9x7TH9C5cB45mXlpfwf2ur5IPiA=="
+    }
+   ]
+  },
+  {
+   "claim": "The perceptron, a linear classifier, was introduced in the 1950s.",
+   "signal": "CONFIRMED",
+   "fact": "The perceptron, a type of linear binary classifier, was introduced by Frank Rosenblatt in 1958.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKkrRb57WfJAOhmzKKmQznpElqLymHHP80bM7dHKFr399spEDnRNwl-3vMm227dYKhIMh5yNx7msywHwt6mpr7ANry87H7ybEMMHXf4bkw7C9l3QlwBBTD5KOiYryo"
+    },
+    {
+     "title": "statworx.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZSGjuv232l_TZ57sFrVDjHvIrUVMy_n52sei5Q14iDQICFoNPpB-uI5mYH7uS4pBIBuAwbUOsquFPil5GcvTFwg_wYnXbsZ3pQHTr6rv4_Bo41oicKw6zBXYV9zUhQGZB8cyn2ziIllXEHotuMjy4wOVWXouvDJS_zJ_PNBKEu3BMRWJ-MNxV5Kd_uFOLcmEOMvZIQAWWZrsuu1_feg0d3Wk="
+    },
+    {
+     "title": "museumofai.org.uk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHg1MV9AV3ev71Jo0nTSzWZNbDkmId5SlEtarYZ7XnnBqAKSuW-cwVHCb7eI-uNzq3Ta8xO2-f7IZvyz1elEOoKJ_ecwFzwzrAiVFq-KbylSfgfjhz-K2lTTo9eJvwEBXShOA-oDgmiYw=="
+    }
+   ]
+  }
+ ]
+}

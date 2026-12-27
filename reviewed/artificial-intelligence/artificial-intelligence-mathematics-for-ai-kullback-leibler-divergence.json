@@ -1,0 +1,32 @@
+{
+ "id": "artificial-intelligence-mathematics-for-ai-kullback-leibler-divergence",
+ "title": "Kullback-Leibler Divergence",
+ "path": [
+  "Artificial Intelligence",
+  "Mathematics for AI",
+  "Kullback-Leibler Divergence"
+ ],
+ "tier": "normal",
+ "markdown": "Kullback-Leibler divergence is a measure of how one probability distribution differs from a second, reference probability distribution. Introduced by Solomon Kullback and Richard Leibler in their 1951 paper \"On Information and Sufficiency\", it quantifies the information lost when one distribution is used to approximate another. The measure is widely used in statistics, information theory, and machine learning, particularly in variational inference, generative modeling, and reinforcement learning.\n\n## Definition and mathematical form\n\nFor two discrete probability distributions P and Q defined on the same probability space, the Kullback-Leibler divergence of Q from P is defined as the sum over all possible outcomes of P(x) multiplied by the logarithm of the ratio P(x) over Q(x). For continuous distributions, the sum is replaced by an integral with respect to the measure of P. The logarithm is typically taken to base two, in which case the divergence is measured in bits, or to base e, in which case it is measured in nats.\n\nThe divergence is always non-negative and equals zero if and only if P and Q are identical almost everywhere. It is not symmetric, meaning the divergence from P to Q generally differs from the divergence from Q to P, and it does not satisfy the triangle inequality. Consequently, it is not a true metric or distance, but is often described as a statistical distance or a divergence.\n\n## Relation to entropy and cross-entropy\n\nThe Kullback-Leibler divergence is closely related to Shannon entropy and cross-entropy. The cross-entropy between P and Q equals the entropy of P plus the Kullback-Leibler divergence of Q from P. Since the entropy of P depends only on P itself, minimizing the cross-entropy with respect to Q is equivalent to minimizing the Kullback-Leibler divergence. This relationship underlies maximum likelihood estimation, where minimizing the divergence from the empirical data distribution to a model distribution is equivalent to maximizing the likelihood of the observed data under the model.\n\n## Applications in machine learning\n\nIn variational inference, the Kullback-Leibler divergence measures the difference between a complex posterior distribution and a simpler approximating distribution. Variational autoencoders include a Kullback-Leibler divergence term in their loss function that regularizes the learned latent space by encouraging the approximate posterior to remain close to a prior distribution, commonly a standard normal distribution.\n\nIn reinforcement learning, trust region policy optimization constrains the Kullback-Leibler divergence between the new and old policy at each update, and proximal policy optimization approximates this constraint, using either a clipped objective or a divergence penalty. A similar penalty is used in reinforcement learning from human feedback to keep a fine-tuned language model close to its starting model. The original generative adversarial network objective corresponds to minimizing the Jensen-Shannon divergence between generated and real data distributions.\n\n## Properties and computation\n\nThe divergence is only finite when Q assigns non-zero probability to every outcome that P assigns non-zero probability; if Q(x) is zero while P(x) is positive, the divergence is infinite. This property makes it sensitive to differences in the support of the two distributions. In practice, the divergence is often estimated from samples using density estimation or variational bounds, especially in high-dimensional settings where direct computation is intractable.\n\n## Generalizations and related measures\n\nSeveral symmetrized and generalized versions have been developed. The Jeffreys divergence is the sum of the divergence from P to Q and from Q to P, making it symmetric. The Jensen-Shannon divergence is a symmetrized, smoothed variant based on the average of P and Q, and unlike the Kullback-Leibler divergence, it is bounded and always finite. The alpha-divergence and Rényi divergence form broader families that include the Kullback-Leibler divergence as a special or limiting case.\n\n## See also\n\n- Information Entropy\n- Cross-Entropy Loss\n- Bayes' Theorem\n- Reinforcement Learning\n- Autoencoders\n- Instruction Tuning and RLHF\n",
+ "related": [
+  "Information theory",
+  "Cross-entropy",
+  "Variational inference",
+  "Probability distribution",
+  "Maximum likelihood estimation",
+  "Jensen-Shannon divergence"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 03:10:12",
+ "gate_problems": [],
+ "before_words": 584,
+ "status": "review-sonnet",
+ "review_notes": [
+  "Sachlich korrekt bis auf PPO: PPO nutzt meist Clipping, nicht eine harte KL-Beschraenkung - korrigiert",
+  "GAN-JS-Aussage und RLHF-KL-Strafe aus Fachwissen, ohne Quelle",
+  "See also ergaenzt"
+ ],
+ "quality": "freigabefaehig"
+}

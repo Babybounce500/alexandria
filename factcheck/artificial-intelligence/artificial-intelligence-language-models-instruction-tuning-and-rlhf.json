@@ -1,0 +1,119 @@
+{
+ "id": "artificial-intelligence-language-models-instruction-tuning-and-rlhf",
+ "title": "Instruction Tuning and RLHF",
+ "checked": "2026-12-27 03:27:48",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Paul Christiano and colleagues applied reinforcement learning from human preferences to deep networks in 2017.",
+   "signal": "CONFIRMED",
+   "fact": "In 2017, Paul Christiano and colleagues published \"Deep Reinforcement Learning from Human Preferences,\" demonstrating how to train deep neural networks on complex tasks using human feedback.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBCJrJzfA8gJT8xc6y0uyrUVLTY6zamXZL_4xyey-tYJpQJSVg_Lpk80Y5oIjGXzC0olO-mocadkYeA-xOMC2t7aBfld7vw17PKs-4eE9IOrmJnux3"
+    },
+    {
+     "title": "neurips.cc",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEW_ixv8dVvJc32YKFTA6Q7wAHFVwGgJwKuSPUhQOFSFStT5UrZC4phEwb_kLQQ7B8Beq0uy7TWexi4CZQrK2hAqtoYSqud1_Pu0w0W7qa0ZPifjlhV5gX1zgv_PDBJf5f1INgrb_ng_OanHkTNGoWj2RfyCwbUvmYIUPQqwwmwaa5wc1ueYhfvNiLQODrUWw=="
+    }
+   ]
+  },
+  {
+   "claim": "OpenAI researchers extended reinforcement learning from human preferences to text summarisation in 2020.",
+   "signal": "CONFIRMED",
+   "fact": "In September 2020, OpenAI researchers published \"Learning to summarize from human feedback,\" detailing how they applied reinforcement learning from human preferences to train language models for better text summarization.",
+   "sources": [
+    {
+     "title": "openai.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEklQViF2ltlFRZhk0Hm1mthWYjZNeQxoK3zJW2vJHm48wpRA2vAmk3TZXvCVqFnd7f7bZ2HGwkIs1UPPU3nUqGDyZMKHWIVS_gEj5_Y1pEZcqR7KWpTKcGrjf_rj6dluQFYawqUa_64cnCfB0SK36Us3OX-XyAzoTo"
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGVU-u2EzwI-Jb9GjtC04QBeqQP0QEdsizGwC_5CTrBku1_MkAQymfDEWBLOEZJpW_rWl580X0-E2ANiAmxURUWFPP26ywXz_3Q64rdCc4yWkDfD_9Ew=="
+    }
+   ]
+  },
+  {
+   "claim": "Google's FLAN was introduced in 2021 and showed that fine-tuning on many tasks phrased as instructions improves performance on unseen tasks.",
+   "signal": "CONFIRMED",
+   "fact": "Introduced in 2021, Google's FLAN (Finetuned Language Models Are Zero-Shot Learners) demonstrated that fine-tuning a language model on a collection of tasks described via natural language instructions significantly improves zero-shot performance on unseen tasks.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7N3caL2gjFGb6EDi2sx3XjdKaO6YxaJfuEA32MC92co4cCGJrnXXaf_vpPNGFZ5UqatVXFfWbqvJFV8BEgYUGB0YdwysrGxxFXw4DP-L38XTL-xDz"
+    }
+   ]
+  },
+  {
+   "claim": "OpenAI's InstructGPT paper was published by Long Ouyang and colleagues in 2022.",
+   "signal": "CONFIRMED",
+   "fact": "The foundational InstructGPT paper titled \"Training language models to follow instructions with human feedback\" was published by Long Ouyang and colleagues at OpenAI in March 2022.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG04J5WSgBmjERHoCodMdsTeZEEokVR8vX79zu11XPSOQYcEbCav5hANwZMd-peRaY57g2Fn8jPKieIyDVXdxfB-lmaZfZmDEopQr-RZDR9uzvIiBUfdQ=="
+    },
+    {
+     "title": "github.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDD3EKUn59RCKTSkLBo27sHbuG3g7qdVtc5OU0w_vF0PWqNRg_sWNlM9mbpwcE5zWMs8FMz1a4zZv0aiKjI9lzhx7xKy4rfwkeyEh4m0b1bldvWIllT_3Vvc98MbUaMSWT8QD_ijSKphcUxZvfTEldSw=="
+    }
+   ]
+  },
+  {
+   "claim": "Labellers in the InstructGPT paper preferred outputs of a 1.3-billion-parameter instruction-tuned model to those of the 175-billion-parameter GPT-3.",
+   "signal": "CONFIRMED",
+   "fact": "In the 2022 InstructGPT paper (\"Training language models to follow instructions with human feedback\"), OpenAI researchers reported that human labelers preferred outputs from the 1.3-billion-parameter InstructGPT model over those from the 175-billion-parameter GPT-3, despite it having over 100x fewer parameters.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7T6L6UwtcBMLm7atH0gybw6vv3-IwTPLujhDVTJiq279MZ5DBVCrUPO7ldHqAUaELLwgxNET_eSqXy0_s52ronY-p-miHc8k_LftnCgwr8sqFLmwyyQ=="
+    },
+    {
+     "title": "openai.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFZPeiJylOcMYJidzbkeTW8AzyYcJmByYdIFrIS8gB5r27QoXRQ0uuHktE3Qytm5pXFctOLiCiI-5H-cSgrU1e_j9auJsB6m0rnEGLpZuOSbPkFRPP5ssJmSqh3NGIiTW7ulD6RQ=="
+    }
+   ]
+  },
+  {
+   "claim": "ChatGPT was released in November 2022.",
+   "signal": "CONFIRMED",
+   "fact": "OpenAI officially released ChatGPT to the public on November 30, 2022, as a free research preview.",
+   "sources": [
+    {
+     "title": "christos.studio",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG94Xfvj7MQx_tA9izzx2a-JNPAOIdNhxAThm32h1Qfm_BywaFGoqiTl-3JTVkjv0PBFuR_h7TIbmV7HFoBHjJ9FRssKsJwg6bTA646T11kA5B5SCZnnSN08fy6Rwa78umYFz1Mppc="
+    }
+   ]
+  },
+  {
+   "claim": "Anthropic's Constitutional AI was introduced in 2022.",
+   "signal": "CONFIRMED",
+   "fact": "Anthropic introduced Constitutional AI in December 2022 with the publication of their foundational paper, \"Constitutional AI: Harmlessness from AI Feedback\".",
+   "sources": [
+    {
+     "title": "taskade.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEv6Yw76dV_UMrRTfV6aUoCU9o0Fh2nfZztQhPmEN2EbyGvl2lIHWcLq9sqTHdv9LlJm0w_vdBoynFlCXmc8rOXLHT2MkM3oQ0b25kb5iXAvZFKKIMLai0CbyeSop1tsSCXwjK9KYNo"
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8eAtpMW3LVq4KIaY9hSvc98SfJHGU-drMW7BIjlFfMRr4F3yDMafxpuI9fraEQjsYlFn8_Ibna3omdMkmZPLqrzzxsUzR5zXhKLMIwtV80yuUAGOBJQ=="
+    }
+   ]
+  },
+  {
+   "claim": "Direct preference optimization (DPO) was introduced by Rafael Rafailov and colleagues in 2023.",
+   "signal": "CONFIRMED",
+   "fact": "Direct Preference Optimization (DPO) was introduced in 2023 by Rafael Rafailov and colleagues (including Archit Sharma, Eric Mitchell, Stefano Ermon, Christopher D. Manning, and Chelsea Finn) in their paper \"Direct Preference Optimization: Your Language Model is Secretly a Reward Model\".",
+   "sources": [
+    {
+     "title": "miraheze.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHovVTCOaAIyvNkS1USDEwkPB49fXgD5Ko__ijTmfR_KfhBNLcKlCDkrGZef2rvLN_srNJu1hwgGGnOSfwqPOyJIT3RxLX8KDIXgbiPNhoARdRVsZvA6sumX_mEGP61MmHu9CWcZiYtP5nr1CxPavu2Mw=="
+    }
+   ]
+  }
+ ]
+}

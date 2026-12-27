@@ -1,0 +1,123 @@
+{
+ "id": "artificial-intelligence-machine-learning-cross-validation",
+ "title": "Cross-Validation",
+ "checked": "2026-12-27 03:31:10",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Cross-validation is a statistical resampling technique used in machine learning to assess how the results of a predictive model will generalize to an independent data set.",
+   "signal": "CONFIRMED",
+   "fact": "Cross-validation is a statistical resampling technique used in machine learning to evaluate how well a predictive model will perform on unseen or independent data by partitioning the dataset into training and testing subsets across multiple iterations.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOo1ztFAoDHnRg4N_KHUJsMcAVpOlcOizMzyc0-mZd4mBzuJGjgKURGtFNxqTc-geX8p6Pp5KLxwY_OJwaKgrL22OFeb-cfOOWYvyK2790Mtvlp4Yt3Bu-3Z4jcb6c90ot955ar2Su-0P5LJbhfVDnDg=="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHBcQ7xKvr8iRdrvNSvejP412oM3SXWzRVoNb0cQzigatIFPWm5slUAQ9wXZHD77FLSWqgHJOnHs8inedpfcg7xbaAtiV5G_qFpZEGspYUCBTJ_wiUqF6k9EwB15u1yub3kOjyDQtPXkNniXdZmWIcACtbo-Pd9BoT0Oq_1mvHn6gXC5mGqyOIwt7gELdp1lLk"
+    },
+    {
+     "title": "britannica.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMMTBctKkalBoCMip0l_a1fu8DF0Tr28lHIyT-hyUdOsCL6Ljb7sLPmbCsxbs6mYu2MGB3TY37e6lltSjnzQzJFwpKDD--B7bsuWWn8NMH8NIvy2cvG2nktmuF2Q11y3QdJOdT5_VtMJrWu4HaeLfzFkO6glo4DVQfp8Zmxg=="
+    }
+   ]
+  },
+  {
+   "claim": "In k-fold cross-validation, the original data set is randomly partitioned into k equal-sized subsamples called folds.",
+   "signal": "CONFIRMED",
+   "fact": "In k-fold cross-validation, the original data set or sample is randomly partitioned into $k$ equal-sized subsamples (or folds), where a single subsample is used for validation and the remaining $k-1$ subsamples are used for training.",
+   "sources": [
+    {
+     "title": "tandfonline.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj5kTunsW-DJN2hkAWRA9ZnLCpA7lezKxdh6APNJxGIHma1rDUNALaoePRwShKMBtqdn9iSuTM4b1tlljqDgOn5btHuZuuhoq_ivw7Y4MYLxj_2RxGW8uE5RfeQzjonvScw1TzezQu2u-xhsbIn25Ps_aECxJhw00="
+    },
+    {
+     "title": "github.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzga4hCDijJFQsyxtN1srUybjsaL7p5B1Ydn-ZUSALKtQChK7vUX9x7JNaVOq-7PPEmQYcZ3MfGiQexEfneffQaJNjyRCkzRMB0vDif9dE9ufUwrfw9CFN3_4zVTA7B0_qLQ=="
+    }
+   ]
+  },
+  {
+   "claim": "Common choices for the parameter k in k-fold cross-validation include five and ten.",
+   "signal": "CONFIRMED",
+   "fact": "In machine learning, common and standard choices for the parameter $k$ in $k$-fold cross-validation are typically 5 and 10, which provide a balanced trade-off between computational efficiency and performance estimation.",
+   "sources": [
+    {
+     "title": "sebastianraschka.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEy4UqizZwXsXS-xKbn-lmcZnbyULFeihyS3jzyZE4EIHjukPlMLmuWg6360QZNh0kz4saNwh6GgkR_LPH3m9m2m8v5mDsNpMpqN-ON4CjqwtLcpL9jpKZil0tXJAImAUkcnavqunDDEBQlk9VYWtKdqVfU"
+    },
+    {
+     "title": "datacamp.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrdVRisyCHC7Bp4GW6sIoIaHztOzzlZv6389QpzsSyRLWbeAbhtxi-jo0aTdJUI0JRCcmKr1d5KRU0CTYKXk-tbYubo6r6MAEQkpojp_X8jmqll3XHr-PEAm8dXNhlrLzVwa80vsu7qbeKbiaw7AI="
+    }
+   ]
+  },
+  {
+   "claim": "Leave-one-out cross-validation is a special case of k-fold cross-validation where k equals the number of observations in the data set.",
+   "signal": "CONFIRMED",
+   "fact": "Leave-one-out cross-validation is equivalent to $k$-fold cross-validation when $k$ equals $n$, the total number of observations in the dataset.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2aOWNTm16AQWGgX4rHjMwUgVG2Buet9rePxZd0vUWuMvyIts7UZTnc5sRGxmLAmaLfkzxTiSmXfMSAFNKfw_G9YaaDO94HjVuIAHax7T8sXIVrcTSVndUB6_03nguP8_rvyzE17J6s1nCotP--ODJ_A=="
+    },
+    {
+     "title": "machinelearningmastery.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2vHxLDcERduNEssQSqFUHZ5NffjcjQTcNNTuOggagYcmLJ-LYYjf246zx3qt-Hys5okGLyZqy6Q8GlvoFaw96AqKnnccahWNL2XDbFESNmtwUn3IH2Ha4O8s6PWRbQFPw_Z_UTEUZgzKuSuFMiQiV2A=="
+    }
+   ]
+  },
+  {
+   "claim": "Stratified cross-validation preserves the percentage of samples for each class in each fold.",
+   "signal": "CONFIRMED",
+   "fact": "Stratified cross-validation (such as `StratifiedKFold` in scikit-learn) is designed to generate folds that preserve the percentage of samples for each target class as closely as possible to the original dataset.",
+   "sources": [
+    {
+     "title": "scikit-learn.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbxJY_x2fwPVCAf11BBJWX-OhBobWhqeIJMrCQ8SXX0taSByaJ5OAnbipgQW3KhWszt1qrDyl4ef_3HwOPu2lX_ldjkLNYixrvi1JTL_LsvW88IzcquEoX-hF7cZ0A-p42cGokR8YEBd0G2MsibgPu3s0QACzWmoQGLqwzZZWCAEQfgGGVMb0-L7PmnN4rXyXEfglu"
+    }
+   ]
+  },
+  {
+   "claim": "Nested cross-validation involves an outer loop and an inner loop of cross-validation.",
+   "signal": "CONFIRMED",
+   "fact": "Nested cross-validation employs a two-layer validation structure featuring an inner loop for hyperparameter tuning and model selection, and an outer loop for unbiased performance evaluation.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENffEzJtAzJ_IikktZ8azMqj-fUSKyc42kpKZmryuA5SCozkxxPwPSzkwj1d6Qap_Ef9msUfPx8-DQ2HZYIuIPDdQNT-OP5Jnh_lL9BTQ7ZYxyq4906Aru5L4LF-nv_ENl0RkNOZ-UFrHzVBTu3vt_tzRlcImzbapFQtANG9hZjk_COIINdjzovVurPSYa1LNwYc5HTNHN3tlP94HB3fW39lsklw=="
+    }
+   ]
+  },
+  {
+   "claim": "Forward-chaining splits are specialized techniques used for time series data where each validation fold lies strictly after its training data.",
+   "signal": "CONFIRMED",
+   "fact": "Forward-chaining splits (also known as time series cross-validation or rolling-origin cross-validation) are specialized techniques designed for time series data where each validation fold occurs chronologically strictly after its corresponding training data.",
+   "sources": [
+    {
+     "title": "grasp.study",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyAPmr3Xk8e9mkI-II8l_UiETCnSs7TUuVSsKvlmRgXONxdC8e6h-StmbTrEWSdZm4xxrUqluF_0Cq6xrWfVuPtvAcuw7aywpfLivdTjwfpYWtysfNwP1HEPqOUif3PllQgQUnJNI0TL_s7q1pjf4NKeLBT5Js5ppXjfmb_7bElDQmTXI97jE7mygn06K7_WXfKqpvKrT0hNiGubkAXJIp5aJFFPzdhAhoM0OAO6HbyCIjCIPBq1jIwaL2-zrEnN2Tk3aLzIlj91Y2wJr5vDJJ_g=="
+    },
+    {
+     "title": "scaler.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYmnV-ExAb8wu_BZbxJdwcjPE5YXx7pAAHZcjvtZAwdF6DKLxqFtOIPBuxmjU3mJ4ynC-ZQijBet4lJYkE1lLOhA-5-e2PgNorLTKK6jvWJrKtV3fH4ErToyED5Y-dsL_BI1WuLZ3smeAnxt_DX96Hpo4zfrcUwdh9LCy8jZrvaWA39zDS2Ts="
+    }
+   ]
+  },
+  {
+   "claim": "Blocked splits are specialized techniques used for spatially correlated data.",
+   "signal": "CONFIRMED",
+   "fact": "Block cross-validation divides a study area into contiguous geographic blocks to hold out entire regions at a time, preventing information leakage caused by spatial autocorrelation.",
+   "sources": [
+    {
+     "title": "bohrium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmVYv3JbUQU4J6TCS-8mArJ0z1urY8fyhHfkXskKP3IlZT6CiM0wFV-hPj7NBRFiON2lnsk_shmH_w_InLGCxd7kzMijf15DN2LhUDf5h7urF4J1KUbDW8K-ZPiroL4lOVGNyOZGjN4xfzDkiksD0xZnCwg1ekOcjWMzgVwW5tzShm0w=="
+    }
+   ]
+  }
+ ]
+}

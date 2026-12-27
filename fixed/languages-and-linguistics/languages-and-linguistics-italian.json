@@ -1,0 +1,33 @@
+{
+  "id": "languages-and-linguistics-italian",
+  "title": "Italian",
+  "path": [
+    "Languages and Linguistics",
+    "Italian"
+  ],
+  "tier": "normal",
+  "markdown": "Italian is a Romance language spoken primarily in Italy, Switzerland, San Marino, and Vatican City. It evolved from Vulgar Latin and is closely related to other Italo-Dalmatian languages. Italian serves as the official language of Italy and San Marino and is one of the official languages of Switzerland and Vatican City. It is also spoken by significant communities in the Americas and other parts of Europe.\n\n## Origins and development\n\nItalian descends from Vulgar Latin, the spoken form of Latin used throughout the Roman Empire. After the fall of the Western Roman Empire, regional Latin varieties developed into distinct Romance languages across the Italian peninsula. The Tuscan dialect, particularly the Florentine variety, became the basis for standard Italian due to the literary prestige of writers such as Dante Alighieri, Petrarch, and Giovanni Boccaccio during the late Middle Ages and the Renaissance. Their works established Tuscan as a model for written Italian long before Italy became a unified state.\n\n## Standardization\n\nStandard Italian was not imposed by political unification but spread gradually through education, literature, and later mass media. The Accademia della Crusca, founded in Florence in the late sixteenth century, played a central role in codifying the language, publishing its first dictionary in 1612. Following the unification of Italy in 1861, standard Italian was promoted in schools and administration, though many Italians continued to speak regional dialects in daily life. The spread of radio and television in the twentieth century further accelerated the adoption of standard Italian across the peninsula.\n\n## Writing system and phonology\n\nItalian uses the Latin alphabet with twenty-one letters in its standard orthography; the letters j, k, w, x, and y appear mainly in loanwords and foreign names. The language is notable for its relatively transparent spelling, where pronunciation closely corresponds to written forms. Italian has seven vowel sounds in stressed syllables and a system of geminate consonants, where double consonants are pronounced as lengthened sounds. Stress is generally phonemic and can fall on different syllables depending on the word, often marked by grave or acute accents in writing when necessary to distinguish homographs or indicate unusual stress patterns.\n\n## Dialects and regional varieties\n\nItaly has a long tradition of regional dialects that are distinct Romance languages in their own right rather than mere deviations from standard Italian. Major groups include Gallo-Italic languages in the north, Venetian, Tuscan, Romanesco, and various Southern Italian dialects such as Neapolitan and Sicilian. These varieties differ from standard Italian in phonology, vocabulary, and syntax. While standard Italian dominates education and media, regional dialects remain widely used in informal contexts, particularly in southern Italy and Sicily, and some have official recognition as minority languages.\n\n## Grammar and vocabulary\n\nItalian is a fusional language with two grammatical genders, masculine and feminine, and nouns are marked for number through inflection. Verbs are conjugated for tense, mood, aspect, person, and number, with a complex system that includes indicative, subjunctive, conditional, and imperative moods. Definite and indefinite articles agree in gender and number with the nouns they modify. The vocabulary derives primarily from Latin, with significant borrowings from Greek, Arabic, French, Spanish, and English, particularly in domains such as science, music, cuisine, and technology.\n\n## Global presence\n\nItalian is spoken as a first language by the majority of the population in Italy and by substantial communities in Switzerland, particularly in the cantons of Ticino and Graubünden. It is also used in San Marino and Vatican City. Outside Europe, Italian-speaking communities exist in Argentina, Brazil, the United States, Canada, and Australia, largely as a result of migration in the nineteenth and twentieth centuries. Italian remains an important language in music, opera, art history, and gastronomy, with many technical terms in these fields borrowed directly from Italian.",
+  "related": [
+    "Latin",
+    "Romance languages",
+    "Tuscan dialect",
+    "Accademia della Crusca",
+    "Sicilian language",
+    "Venetian language"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 04:05:14",
+  "gate_problems": [],
+  "fix_notes": [
+    "quellen: keine URL und keine [1]-Zitate (Quellen fehlen)"
+  ],
+  "mech_gate": {
+    "words": 620,
+    "h2_sections": 6,
+    "has_url": false,
+    "has_citation_1": false,
+    "verify_count": 0
+  }
+}

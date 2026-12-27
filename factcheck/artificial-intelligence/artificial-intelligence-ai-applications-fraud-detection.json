@@ -1,0 +1,135 @@
+{
+ "id": "artificial-intelligence-ai-applications-fraud-detection",
+ "title": "Fraud Detection",
+ "checked": "2026-12-27 03:21:35",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Fraud detection is applied across banking, insurance, telecommunications, e-commerce, and government benefit programs.",
+   "signal": "CONFIRMED",
+   "fact": "Industry analyses and major technology reports (such as those from IBM) confirm that fraud detection is widely applied across transaction-intensive sectors, including banking, insurance, telecommunications, e-commerce, and government programs.",
+   "sources": [
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXb-xAv-Tmh8CWpjp4I5ZZvjCwNhiyck_QQMTFL4_Bbnkrrm4ww85jFmeq7nvfBWssi0Lct_8QEnwJt0i0KqyY8SCw5dz7tM_rQKHC3TDHatpII7u0IDa0AY3F1LQX30Z6uMHSZu0="
+    }
+   ]
+  },
+  {
+   "claim": "Early fraud detection systems relied on deterministic rules created by domain experts.",
+   "signal": "CONFIRMED",
+   "fact": "Traditionally, early fraud detection systems relied on deterministic, rule-based methods where human domain experts manually hardcoded static \"if-then\" conditions to flag suspicious transactions.",
+   "sources": [
+    {
+     "title": "alloy.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCX-LcbGybvxAu1QGwcuZTffJ9p5xtEnhkHJP9gbq5fikASolspUzMWIHhlmkyrwwON_q5OwnFWGgXiY1K_MHat2voV75VeIah7TfeHFqg_E5JLHD_5CMfo0PHLmbnKcJ8DFZ3_5EW820f7JPo50C5LvY="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbsNiJIsQ3ncKxwVsQPn3Xt1jxyWsHyYRYvGbj7kiPl60FS7suLNGNiOHvK7kHLMgLtgPCiUhkZUIpx8x0BpL3gticP5-bZP0r2MeoYnrZrGq6QCPzrfwI4MrPXeXECk0ePCR3IvuR7il3njzDrtvNLIPH5iTqCtfBGJXe49qUtkYv21OoqADWxZ5n18imgktkgmCokHWVBgYlbmjpM856jxR9f11KUpXk"
+    }
+   ]
+  },
+  {
+   "claim": "Statistical approaches in fraud detection commonly use logistic regression and decision trees.",
+   "signal": "CONFIRMED",
+   "fact": "Statistical and machine learning approaches in fraud detection widely rely on techniques like logistic regression and decision trees to classify transactions as either fraudulent or legitimate.",
+   "sources": [
+    {
+     "title": "cureusjournals.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGodbwXru9NTBHniNPBZbR18F96FW0gDEpkjg9BL5PaR05Vk08JLE0ckAdZkrbmSTau6zB1J0dsjxKgRQFO-i16nvXeP2lLG_exinhWBIonxsSso8WaFhqf__kFB2iS4nNl1nW46PpXbhf2RZdS7EIrqKHxNfkXV6rAJHHem11W8fheA_lEpuhQdAQn8h-SDD_vWlec-vBFLFQPDhR8zxfZYKyQDmhFNsOCBPCs962PvciTCft5M4SASph_LI0="
+    },
+    {
+     "title": "aip.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyzG6DwAhKt1hlrZS8BD9sw7G9O0IZFn1pALsgZYlN8vcl2AAbvpgHZWNJuKwYXzS0LYCM9ZvXmsNeN7tQBiDsiALJyKooNv9aOEt-ciJFbkWLMuDGOIIcaeL-ko-sn1oncW8DT-kTKzZ3lEE1YCZ38QGdMDKmlrcSI3gYSvj1Th2zbHFGKszT2yD9vJh7QjQfRNI="
+    }
+   ]
+  },
+  {
+   "claim": "Supervised machine learning trains on labeled examples of fraudulent and legitimate transactions, while unsupervised learning identifies outliers without prior labels.",
+   "signal": "CONFIRMED",
+   "fact": "Supervised machine learning algorithms are trained on historical data explicitly labeled as fraudulent or legitimate, whereas unsupervised learning algorithms process unlabeled data to detect mathematical anomalies and outlier behaviors.",
+   "sources": [
+    {
+     "title": "fico.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFu-mZTK9rNfQwa0exWr1u2YZN8mtZtPMaPkRHtuneYUXtoGMQr-2vgCQQUi90EX_Hzv8GcQEgoWvrX3PH1knZE5CVVqzEi_StqN5VJJNW_Frl_xAoMLZhZ2QeSKeGtwnQDq30tX38sROIu-POe0WDUjar7g_yX"
+    },
+    {
+     "title": "hellgate.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_gBkxN2z3Q5tLCg6LKSxZF1nC248df0eEjCoGi7bvyf7b0OwLxCUxZC6m6F5iYLZCtBt6zcF_Si1MH1wo8WtJ69r8RjanvJmtYIBpnR1qPcJG57JKpEmFNyUPopOonLYf6A6wpO1JrwnM2X5fkeYRs7HW74pSH4jA5eiT"
+    },
+    {
+     "title": "wandb.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiw8tfjDtgR8LbVBdKX7M0mGvkL9fmBPqEkUBk3EnK5mZl45NpYgd3h_1d8_kDwP9ulgVjn7w1rJT7VoUO08GP-lyyXfEfrtNAfNTWRGk3k_3Dbw8baluMRyBBbDHPjq5GxahI"
+    }
+   ]
+  },
+  {
+   "claim": "Graph-based methods represent entities and their links as a graph to expose coordinated activity in anti-money-laundering analysis and fake account detection.",
+   "signal": "CONFIRMED",
+   "fact": "Graph-based methods model entities (such as accounts, devices, and users) as nodes and their relationships or transactions as edges to expose complex, coordinated criminal schemes like money laundering and fake account rings.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYz5UwntrTHxEQX3_i-bBQfyD-gYHUflu-e2z2cfiwPonpBoO3WM__BRBlXimLc3-wsLbxKb9rJgmol9tpvY--LhJtz5AuZ6MCK5kWyfiTtWjMjwY9KhRJEO5DEVFJtgbV"
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdYlqeUsWXWXRtUpAcyIuJZRk1tz7yJk17dA2E8q76JlIr8BClS1iDZ4_bNVF67AVFl9-Q__lj2swxvHY8Hn31OhGgG4YqRcouruJZcQYSdd741tQVQjXpcQ=="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHe_AF_tVNNTOg_8RrF3QHrRGKZ_VUtzV6UeOjS1p5WvaT85H9eUplji_zkjW8WS1Oc8bbiAoJYATfr1Eq-MJAPpo8jYWnGLgrod0b2V81vYQmFtsaX50IcaygDCdNcndwSJIBVd0Z9gY8dFzaFzxzM00QQF23G0UvNU1pGGfivPHPCfgICoG9neFvtvHL632XRr2rHhVDfYuyVR1LCeXD7wIT8_cWPByta"
+    }
+   ]
+  },
+  {
+   "claim": "Telecommunications providers use fraud detection to detect subscription fraud and SIM-swapping attacks.",
+   "signal": "CONFIRMED",
+   "fact": "Telecommunications operators utilize specialized fraud detection management systems to monitor, identify, and prevent subscription fraud (such as identity theft during onboarding) and unauthorized SIM-swapping or port-out attacks.",
+   "sources": [
+    {
+     "title": "insightcentric.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAGFUHCkEBGRWXoDxNiZLQE-th-RyaGMkeaXmj02mbn29mtVRj3-oBSiTp-cUePPdoqPPUkY4zZGlbua9UiGloK4gK8b2JlxTNvNxeAYta8-cbT-m5mPT-WgVWPXEgOuv9Lxiu5UDvwxdh494H2ZFe-AhvLYiK"
+    },
+    {
+     "title": "inform-software.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGefkWYbBFLmA9R2veNBQQjSg0jkJmSIggyIH7tqeaxfaQkWM2Oz9vc3XLLoTIF6oySDc4RfLL5idypdO-9U4bvQCZ8pHoEoKLGZISf2RaoDfIlfldwiFJ8lBnJAnrwS6BYDIMPBcx5HWmxPSmPreKNZ9nT1l1mEwZMpUiF1xiuz5e9Khp-8GOzWwIx5m1QfHj-"
+    }
+   ]
+  },
+  {
+   "claim": "Fraudulent events in transaction datasets are often well under one percent of total transactions, causing class imbalance.",
+   "signal": "CONFIRMED",
+   "fact": "In widely studied transaction datasets like the 2013 European credit card dataset, fraudulent events account for only about 0.172% of all transactions (492 out of 284,807), creating an extreme class imbalance.",
+   "sources": [
+    {
+     "title": "evolutioniq.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3aVcH027B6j-QgAO-aOob3JlnS8gNBA8VU_WQqh-sQOOvzd9TEwbyOwcwyLKRYQckHcQ9hmvtTZQhlfB-lZ--gUDeTP9x9qqxupW92m5xlJis9PhZtOaPmlQ4vTRCk6o5FOclJs4dyZLpDMUk"
+    },
+    {
+     "title": "kaggle.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXFL7BnlfmRNEqurRJ8K7tCOOqVOSFDabUJIQuaFaut8sxP244Np38FFjrOe_E3oReY0abraaFigY1oYVz8rNPfBIMRvVrqQDC_eKys0_WyauCJrBgm_BfEl4DBFXInFihuG1F7Vvp0i295PQ="
+    }
+   ]
+  },
+  {
+   "claim": "Practitioners use precision, recall, precision-recall curves, resampling, and cost-sensitive learning to address class imbalance instead of plain accuracy.",
+   "signal": "CONFIRMED",
+   "fact": "Because traditional accuracy is misleading on heavily skewed fraud datasets (where a naive model predicting all transactions as legitimate achieves >99% accuracy), practitioners instead rely on metrics like precision, recall, and precision-recall curves, alongside mitigation techniques such as resampling and cost-sensitive learning.",
+   "sources": [
+    {
+     "title": "scipublication.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4KHb8Ha_xDf8Gk1pWsHb5EcNGvw6vGaoAbkpbR1nCY_p6mpe3vXnH1p4rimEQ-dGCovfsiSrgQrgc0spjH9YD_lKviXNFy6uRT3pjBcKhP0Cq9JCJsROdLeR3xuDLfx4EsI3jbW-coWcZ6QM6NDumIMyhFE5LakJcCLuO"
+    },
+    {
+     "title": "hellgate.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhiB5VvI-ZrcTWvzJyHb9PC-6idnBGUT1O1Lks3J8eCiiqod8o5_Pk5xhich_dl-jJZ24J4lXmkqS_jBAiEQUfBxcHj54wtbuVxa5sgp77QyU91tTie8t68qWkm3aqOnpE3qzmzLq_x_iL9fLWeIpfaWec_jg="
+    }
+   ]
+  }
+ ]
+}

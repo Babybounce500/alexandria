@@ -1,0 +1,127 @@
+{
+ "id": "artificial-intelligence-machine-learning-bias-variance-tradeoff",
+ "title": "Bias-Variance Tradeoff",
+ "checked": "2026-12-27 03:31:07",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Linear regression is an example of a high-bias and low-variance method.",
+   "signal": "CONFIRMED",
+   "fact": "Linear regression is a relatively simple, parametric model that makes strong structural assumptions, typically resulting in high bias and low variance.",
+   "sources": [
+    {
+     "title": "machinelearningmastery.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvAXBlfPpeDnpknRiZ67wJL_G9lAH11fbcynSsbtktbPtfdE-4resDtKIdXlLmquEs3lK_Y0tGbZ1OaLm2FvgdelUEz6NmR7Mj31SJrbZ68a5XzOqA4r9oVhVB4_6KN1hg_XUx3_FNqUmfbegSST8nhnFczydKFfuilpMrzOrDoH8VXwDbeMiL"
+    }
+   ]
+  },
+  {
+   "claim": "Underfitting occurs when a model fails to capture the underlying structure of the data and produces systematic errors on both training and test sets.",
+   "signal": "CONFIRMED",
+   "fact": "Underfitting happens when a model is too simple to capture the underlying patterns in a dataset, resulting in high error rates across both training and test sets.",
+   "sources": [
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOd3aHTMhk5lRAWPWWzsBw_WviyaWEBbOLnaQ1xn8rFlZqdeTLq5aP89myMrhSX-9vCpm_ph8uhaXNH8FStwuAQ965IxBv8ajUOPPMkNuaefIJDezN9ypHgGAqFHhDDGAiZwA="
+    },
+    {
+     "title": "dev.to",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUXKdmr5x5YPaYbU6Di02LmL6CscboW4y1I7VXP6OdHyRnEW_NMKf9sh0dA2tlYxJljgN_PEY-t66INVGbzJdCe3vHdOWPbkGOaihR7Jdcxxl84vWYWJPCiBsLZaTkHd-3ODiLqSvXDlYe9tQIk-LgtYtNhrDNPizNNhpeKCqyonaIP6CEadB2lYAx"
+    }
+   ]
+  },
+  {
+   "claim": "Decision trees grown without depth constraints and deep neural networks with many parameters are typical high-variance learners.",
+   "signal": "CONFIRMED",
+   "fact": "Unconstrained models like decision trees grown without depth constraints and deep neural networks with vast parameters possess high flexibility, making them prone to overfitting and typical high-variance learners.",
+   "sources": [
+    {
+     "title": "datacamp.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXZ79mFHFce8vBQU0xKaz8ZMA6UmauL2B0Gy7PB2wCBHEfNy1EDjz0QTupYqHJZLxi-Ba6sNE646lQu3EphrYYkaV5oiLANcD6vH7Y_Cs6YLDOYpqkmhBD61Y_eb5Uqe04M4wN7axhP6V-YZdVUQ=="
+    }
+   ]
+  },
+  {
+   "claim": "For squared-error loss, the expected prediction error of a model can be decomposed into bias squared, variance, and irreducible error.",
+   "signal": "CONFIRMED",
+   "fact": "Under squared-error loss, the expected prediction error of a model decomposes mathematically into the sum of squared bias, variance, and the irreducible error (or noise variance).",
+   "sources": [
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXh77xNtCPaqt9tksmLOM7By4Ro6XUbp64T7ehe-4NDtPPdEQrTPI3_ZRdPU2rVgrx1LRczGhXMEP5rHPc1w9aUhdwR_Apus2A2N3b61M2T_kvEqORPa8mx4-mygIiFDbDhpC0DBJ4q5W7H-ju"
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9wvuB3BY_wEP2nzYwAzfCucf_pPd9LUk3KiYU1dDBbBydagpvtJ2WGeIxpJh9jnSkyJOJfebXwrgHPvGn1gt4k2IeRkup8harTcFDipHrnyGVF1C2zN_YJYuILXhbAitcTBoKOev-ZmNDisZau629bz8hhIOLFg75-RkeZ0-KU99LLShGImFSlYb5f-khKz6pc9g="
+    }
+   ]
+  },
+  {
+   "claim": "Regularization methods such as ridge regression and lasso add penalties to model coefficients to increase bias slightly and reduce variance substantially.",
+   "signal": "CONFIRMED",
+   "fact": "Regularization methods like ridge regression and lasso introduce a penalty on coefficient sizes to intentionally increase bias slightly while substantially reducing variance, thereby improving overall out-of-sample predictive performance (mean squared error).",
+   "sources": [
+    {
+     "title": "stackexchange.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHJ-bKrN8y-d9w9vl8uvh2KL9k-3LBwGmz66lrdJLPjV2oQt0zpkDaidXNd_0mY8gI4CuEV8sbZ5uTzitByruRH4nx2Udj96ga9nU07fCjFIpd77uZfdwXPFF3Any2_-wkdy_VMZVQa4ZUN27kX89ucfPAu_XICu-0O608IYnmvC7--pF1TQEzzHSYEYKOk_xe3JE="
+    },
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvir9bGvUd8__Sc4UeOeQpezmrMoyBPd8TErp57QTKcGHfrJW8zInthwFp7WSlrJlmrmd5N4GI1JRcloAM4FfbvpuQioKKZhm0fahp61gUsvTAOQ85dQZU-abzhBsjp97EpJnA9bGC40M3PShP"
+    }
+   ]
+  },
+  {
+   "claim": "Bagging reduces variance by averaging predictions from multiple models trained on different data subsets.",
+   "signal": "CONFIRMED",
+   "fact": "Bagging (bootstrap aggregating), introduced by Leo Breiman in 1996, reduces variance by training multiple models on bootstrap data subsets and averaging their predictions.",
+   "sources": [
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHibwrTtK9GQFtK96V0rUqm_lGEBBxeru5kq3piaf_Mnvcb9fI3iz_UQqVeB07nUAEW2M5TviBRQviaz8CTETB1Sa7HXciyfJeCTyn9fDUetv6xq1YCfNKCO9TibkA="
+    },
+    {
+     "title": "dailydoseofds.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwALC8cILReVU1T_BsGVvXq3h5hyUSKsGBIT4JfRF3M4eGNcAhWb0E0AlHrBteo-UnPKc3IQSgVpff7AwbLprbSHih7SlBM1PU_Pnn_wdhB2KmdgS4nz4ahuiS3LlYq9h0WHZszRZx_LHnaOxBC_a8YddGtowFJf37KpOpf_AXHUw-_Y2FNky7akr8F_EtiXTR2Q=="
+    },
+    {
+     "title": "cornell.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFus2FIZKzwF1l3G9rA6vMhWXCbN169CBnnu4a8pakfh7ODAmIjoChf0oslHmmKx_VtTv97qaFYPb5IJLrKKJKqqjGM7c5dx93MWmwx-LhJ4pWKA06HYqo7aux7IPjcAM8xwBGg-K-AqxJVMUs4-pWP5p2xP8Hy09ZnqRwE-f0uCOo="
+    }
+   ]
+  },
+  {
+   "claim": "Double descent is a pattern in deep learning where test error falls a second time as capacity grows past the interpolation threshold, which was described in the late 2010s.",
+   "signal": "CONFIRMED",
+   "fact": "The term \"double descent\" was coined by Mikhail Belkin and his co-authors in 2019 to describe the phenomenon where test error decreases, peaks at the interpolation threshold, and then falls a second time as model capacity continues to grow.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMv3VQQ-CRayovh7iuFA303wpuN3KqDo1spD1_Fzn0o8-hGM6cq-AW1zky54FxhXeoSRBhgPMju1OVrvJwzqcpQbgY9Ml0UcJrtSMBurDNgQgPUoBU5d_63MfsyhkdNTob"
+    },
+    {
+     "title": "alignmentforum.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRfaTYTBLe3qXxxap-nB1oZ4GZiJsXlbPossv78ReWOWRTlcrtJP0faFb0EVX-ufBHDRLuqTRUpdOALf_6k6LpAYXP4m5dWBZEpkMrvraiRQIFerh_LHkuApip2rU_R1Aih4kJYazoSCt3DO8D8e2bRSWF9UCBYpi6upNf5dIzMCQpK0HM6Rfk7WPOSRo="
+    }
+   ]
+  },
+  {
+   "claim": "Irreducible error stems from noise inherent in the data-generating process, such as measurement error or unobserved variables.",
+   "signal": "CONFIRMED",
+   "fact": "In statistical learning and the bias-variance decomposition, the irreducible error term ($\\epsilon$) represents the noise inherent in the data-generating process, which stems from unmeasured variables and measurement error.",
+   "sources": [
+    {
+     "title": "statistical.dog",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOsd91YczPP5D08fXKFrNGLwUzD8Ep0HyBQrG17mNTWBPZzZfq2OmeOsjzxcbaN93dQNT0vXbxyaM8n28RgFlOpyNO3CYW1qCIThvbtyDAvarJzLx_eX9YiXtuLZru1qywJj8FN91nbFrg_RkGGf94HQPJvMSk1V0f"
+    },
+    {
+     "title": "ox.ac.uk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUVehHuSDeywCOsEN2D_i0B3aHSfHN3zQwVBG2w_-FU_lkweKtwREpFzm4fiF_1Wv63BuJl3v3ccn_pMJdvxWyvb0epzVopOgfYlUNCuA8c01QyWuzmA7lPpzj4HoGh1K2jfdULFeyuGH0HvON1ttIUK9whmGjGn0aNLf-O2vX"
+    }
+   ]
+  }
+ ]
+}

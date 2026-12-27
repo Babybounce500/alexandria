@@ -1,0 +1,24 @@
+{
+ "id": "artificial-intelligence-language-models-hallucination-ai",
+ "title": "Hallucination (AI)",
+ "path": [
+  "Artificial Intelligence",
+  "Language Models",
+  "Hallucination (AI)"
+ ],
+ "tier": "normal",
+ "markdown": "Hallucination in artificial intelligence refers to the generation of false, misleading, or unsupported information by an AI system while presenting it as fact. The phenomenon is most commonly observed in large language models and other generative AI systems that produce text, images, audio, or code based on statistical patterns learned during training. Hallucinations can range from minor factual errors to entirely fabricated citations, biographies, or technical details. The term is borrowed from psychology, where it describes perception without an external stimulus, though in AI it denotes confident output that is not grounded in verifiable reality or in the provided input.\n\n## Causes and mechanisms\n\nLarge language models generate text by predicting the next token in a sequence based on probabilities derived from training data. Because these models do not possess an internal database of facts or a mechanism for verifying truth, they may produce plausible-sounding statements that are incorrect. Training data can contain inaccuracies, contradictions, or outdated information, which the model may reproduce. Fine-tuning on human feedback can also encourage models to provide an answer even when uncertain, increasing the likelihood of fabrication. In retrieval-augmented systems, hallucinations may arise when the model ignores retrieved documents or synthesizes information from multiple sources in a way that distorts the original content.\n\n## Types of hallucinations\n\nHallucinations are often divided into intrinsic and extrinsic categories. Intrinsic hallucinations contradict the source material provided to the model, such as summarizing a document and stating a fact that the document does not contain. Extrinsic hallucinations introduce information that cannot be verified against any provided source, such as inventing a court case or a scientific study. Other forms include factual errors about dates, names, or events; fabricated references and citations; and incorrect code or mathematical reasoning. In image generation, hallucinations may appear as physically impossible objects, extra limbs, or nonsensical text within a picture.\n\n## Evaluation and detection\n\nResearchers evaluate hallucination rates using benchmarks that compare model outputs against reference answers or knowledge bases. Fact-checking can be performed by human annotators or by automated systems that retrieve supporting evidence for claims. Detection methods include consistency checks across multiple generated responses, entropy-based uncertainty estimation, and external verification against search results or structured databases. No method currently eliminates hallucinations entirely, and reported error rates vary widely depending on the model, task domain, and evaluation methodology [VERIFY].\n\n## Mitigation strategies\n\nDevelopers use several approaches to reduce hallucinations. Retrieval-augmented generation grounds responses in external documents by providing relevant passages as context. Chain-of-thought prompting asks models to produce reasoning steps before a final answer, which can improve accuracy on some tasks. Reinforcement learning from human feedback rewards truthful and well-sourced responses while penalizing fabrication. System instructions may direct models to decline answering when they lack sufficient information. Despite these measures, hallucinations remain a persistent challenge, particularly in domains requiring high factual precision such as medicine, law, and engineering.\n\n## Impact and applications\n\nHallucinations affect the reliability of AI systems used for customer service, legal research, medical information, and software development. Incorrect outputs can lead to misinformation, flawed decisions, or reputational harm when users trust generated content without verification. Some organizations require human review of AI-generated material before publication. The issue has also prompted discussion about appropriate use cases, with generative models often considered more suitable for creative drafting or brainstorming than for tasks where factual accuracy is critical.",
+ "related": [
+  "Large language model",
+  "Generative artificial intelligence",
+  "Natural language processing",
+  "Retrieval-augmented generation",
+  "Artificial intelligence alignment",
+  "Misinformation"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 02:54:01",
+ "gate_problems": []
+}

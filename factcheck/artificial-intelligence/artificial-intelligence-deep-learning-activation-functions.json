@@ -1,0 +1,135 @@
+{
+ "id": "artificial-intelligence-deep-learning-activation-functions",
+ "title": "Activation Functions",
+ "checked": "2026-12-27 03:22:26",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The McCulloch-Pitts neuron was introduced in the 1940s and used a binary step function.",
+   "signal": "CONFIRMED",
+   "fact": "Proposed by Warren McCulloch and Walter Pitts in 1943, the McCulloch-Pitts neuron model used a threshold-based binary step function to evaluate whether the aggregated inputs met or exceeded a specific value.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFqCPHAUFv0SCUhONjTvwVCCkwRiDcONJ2Q68X8bYBkk9FgE2ESb6Zv6wVS1kjVO-LreKO-hLkfQyUMZcmrV5aAlw8uizuNiFt0G57WDsJjL3o_Sy1gkklevu8bQ2_CjcS9WqeEUfuVnoRAMbvnIAxyru81HUr5ZAy_D13bP6kclauQoCUxFL5mRoDXoc9QFYmqDxQFANv6pngeRYaY_3mTH9zBw=="
+    },
+    {
+     "title": "codingnowai.in",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJu1xBy0pdI1VJfeJS4f2ukjYyt6THa1C9mbR6mSqFdy1djOfdrsoETFPYXCPqeX33Ny0zMare8Ng6AlDqjHtZ0LjXNNlzne0-9-iDwX0lSshwmI6TmX00vSVOAhfqrMuIjs3WLz_AZHaVUF4="
+    }
+   ]
+  },
+  {
+   "claim": "The logistic sigmoid function maps any real-valued input to a range between zero and one.",
+   "signal": "CONFIRMED",
+   "fact": "The standard logistic sigmoid function takes any real-valued input $x$ and maps it smoothly to an output range strictly between 0 and 1 using the formula $\\sigma(x) = \\frac{1}{1 + e^{-x}}$.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEx385n5tkwIWWUO9XVi7RUsdoCTiPJLd8F3H0isdnQXP77QvPqXYvGLthLiD8LX6VvGVLv1yyX787PaBmthLOdX7BRiJ0h7pxfd6W6HpdkZfAgD9YGJYKUPg7nSLWgvU7d-OQ_r881U4NMNWuWuDlEtnTH3IxO9WTGpC_SiMDf9Tr9FJ7K_HHFccoN6wJxmiM-nPIMV6_M2H5Ac3yXvXx02fGzr9p1nvn-cuhapUp-jbaFbpBDqKMjgU-HgdI="
+    },
+    {
+     "title": "google.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPAvquCMQVsnQmiRWgDNJRiH_SJ947GvnLzBN4Cl3dzopE78xT1iTJXjch9BP49DfPF-OCkWLVEZnOzH6Kg_h3Wlq_g16t0ozMaieeWyMq5-LbQgGQl10bm4zXPJ4SKGW5nMxhEKmJOLwXeCKiOIbQfb1pOuD0X12NhUxE7fJeftffCifSOGGcwfVUZ6zLKqyPgJgITNE="
+    }
+   ]
+  },
+  {
+   "claim": "The hyperbolic tangent function, or tanh, outputs values between negative one and one.",
+   "signal": "CONFIRMED",
+   "fact": "The hyperbolic tangent function, or $\\tanh(x)$, maps any real-valued input to an S-shaped curve with an open output range strictly between $-1$ and $1$.",
+   "sources": [
+    {
+     "title": "mathwords.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLniWjk62wHOPCUfq-DSffLJSl6h6U4QjvBuZnp8lv1TAFH8iymll1BDuMUqlHyhryZN7Yb5ozjRlx7L8q-2Z_vvc8WFrdGLnItq3JbHv16LjMsKA7TPqinp0UOA8l68G38qBNR6yx5A=="
+    },
+    {
+     "title": "ultralytics.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCNrHRMX19Le7VtWYZEetP1Nx2hJoU4VXXD6hHKQUREqwusYTEo4kK2qd8yzBXX_R2MeTtGcA_saju-qwwj5D35rv-4B2lLJiuMdiWyNiSmMEp3TmAcp6dpbEKjgBnAVpzx8vS3n6FF6e-jez5zynXVeU="
+    }
+   ]
+  },
+  {
+   "claim": "Vinod Nair and Geoffrey Hinton introduced the rectified linear unit into deep learning in 2010.",
+   "signal": "CONFIRMED",
+   "fact": "Vinod Nair and Geoffrey Hinton introduced rectified linear units (ReLUs) to improve restricted Boltzmann machines in a 2010 paper presented at the International Conference on Machine Learning (ICML).",
+   "sources": [
+    {
+     "title": "bugger.in",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIV7a7g7xP-5ul9mnmQE-ei-19IEsQkJidVkm7QJ_45uhk3gmrVnYzrzGcq8YGBkbrBpKqECk1SVhGAEiPetJAUIrYd5qDslMu4oQQw67QKlCgWJBTDhSlgoPqVw=="
+    },
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeMc8uGIm6yXfgXo-B8YxRA-qmIY74-uSeMBZDSnirjr1loDEvhUT0BR6BixMnUCVwOYxEHGeDg2OV9TmhAcUFwrtvACF3nwwH7hHrrcFxc0pculEmS-V07UlthTz57hE3S5oTzCuzC7pncjO7EvIFmpSv6L4n_ET5nNyiR-_bGH0VTtr1QY1FsZlvIj9ATsGog9sWH3hHNFmWoq60rM3nuFblyZGdWqd_8jhxqbP00Q=="
+    },
+    {
+     "title": "scirp.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpObjgXV9mQqbxxFgEv_pTgb0WNRntwRTvin2XI_J54zoTkKniJcrmzZQsOCPPNQYbZWgROZfULkSEsRRYOj43G9KIeBEtlFHLoB_NtCP5DWWDr63kIj2BMuZDtfQKqRoPNHS9t83YYNvSOue4yTOvtKHabNUK_sSrmg=="
+    }
+   ]
+  },
+  {
+   "claim": "The rectified linear unit became standard after its use in AlexNet in 2012.",
+   "signal": "CONFIRMED",
+   "fact": "The rectified linear unit (ReLU) became standard for training deep convolutional neural networks after Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton famously used it to accelerate training in their landmark 2012 AlexNet architecture paper, \"ImageNet Classification with Deep Convolutional Neural Networks\".",
+   "sources": [
+    {
+     "title": "pinecone.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXqZ6hqZk_24xEaNg6w_VJdqJs0fIvtHrckoud6AQzfvF_xElwYkDifehmMdZYvTho6iBcQ9o1YA1Uo7o92M_iWVR3wpr35Iq1GBgibKtfgd6Z_890pAdPTgf9k1PdpnweIz7pyIIS_gPAxTMxJ7o="
+    },
+    {
+     "title": "neurohive.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMnB-Pl3TZto-c9w65YLKcjmtLXaov466a7j2cRafDzDpUUCZgt_5PWrjBbk-mDZkWCbQno-pGP31QOze6HLQHgElR0pjCSrWBUHMVH2q8H9VlJpEztdaYd3lAwxLWDEnbO8yC7imU1ZD--9VrpqYr74VQTlOC3pFdfdr0hUUkYroueWiYv6DNZMDYXhILtMweqYr-LrJEd72oodH6PT3rySCKCM0="
+    }
+   ]
+  },
+  {
+   "claim": "The Gaussian error linear unit, or GELU, was introduced in 2016.",
+   "signal": "CONFIRMED",
+   "fact": "The Gaussian Error Linear Unit (GELU) was introduced in 2016 by researchers Dan Hendrycks and Kevin Gimpel in their paper \"Gaussian Error Linear Units (GELUs)\".",
+   "sources": [
+    {
+     "title": "ultralytics.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4yb9R6qmhQDC-ZfXmzD-K0t2dpXUv8aVjUs5DwClQT1UV4kTdutT8Ohv5EYM9mi6QCy6srUA9FkhV2thsTIkBPRyvy8F0SQ1rXLiiOgklUqgmQ6LE_pZWBSjU6E7tEMinLJADdzutj7ldYCSsIALz_imcbhHH-sHb"
+    },
+    {
+     "title": "baeldung.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_5MR1YoHvuXeQ2cmIbgMoquNE6eAWQAeZVtZj7Fm43A69tu9LTS0nrHTkUcQ3PCB7Sr9ameiFd9NplrTER7ElyK2aC7cUv0r8k3PEXmQkA8YrQmnCHGxmH4IGlA-BZmR7OSTM-IlLrdo="
+    }
+   ]
+  },
+  {
+   "claim": "The softmax function converts a vector of real-valued scores into a probability distribution where the output values sum to one.",
+   "signal": "CONFIRMED",
+   "fact": "The softmax function maps an input vector of arbitrary real-valued scores (logits) to a normalized output vector where each value lies between 0 and 1, and the entire set sums up to exactly one.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLXSczq-SExsXAk96HPvTQeOAcr1PtMcqagm9qgvo5X_s6tj7WhsEMnR7EkDWjka-F9u_qWLIudadoZy7QaoGINyB9cYj7qXiRUhBLr4K40RG0oTCUi5KKv9Z6feVJz0ssCpI="
+    },
+    {
+     "title": "deepai.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwprCjqDPqMZd0aqiZTkPAVk47ZcMrFEea3AkK2XHVp4T9T0FqCy1UBhdoQkZeE4rhd9Q8Wxs6thzDogrUBd0kaIrAo7MaUJIAJXZgTaLV8FlYTyQjqHf-YYBFRJfSkoZFcl_rCnhwtUpYZs0P6aXE7fzyYlmHFnH4"
+    }
+   ]
+  },
+  {
+   "claim": "For binary classification, a single sigmoid unit in the output layer produces a probability for the positive class.",
+   "signal": "CONFIRMED",
+   "fact": "For binary classification tasks, a single output unit with a sigmoid activation function squashes the real-valued linear output into the range $(0, 1)$, which standardly represents the estimated probability of the positive class.",
+   "sources": [
+    {
+     "title": "geeksforgeeks.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4OzyndqfwF8HWFbtVh2lVwFjX48hAUYkh19dQYyQrmHYgcFELIL5rw9MAxYAwKomIWGGUDlvCuq7G7p_P_Ypy2aZngIrxZz_3DJSSeADOxP4QRB5cIRtLyHF1XDWQtbwXScG7GttnK155sNEI0TMeK7rqrZ7LgQioOW52hRI5KSb6jfo974araQ=="
+    },
+    {
+     "title": "ultralytics.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLkBN4UlJI4504pELCsQ-wXaHg6n29VrhJm4dMpBUZMs3oGtRe2H_fmKM05fB6PeP0DAirOv34b5Icb8P-3mMqnJKyyMX2G8en6vjjFehXutdgVcgkGLAHRljsZA7eTj_Vkg=="
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "id": "artificial-intelligence-mathematics-for-ai-cross-entropy-loss",
+ "title": "Cross-Entropy Loss",
+ "checked": "2026-12-27 03:32:53",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Cross-entropy loss is a loss function used in machine learning to measure the difference between two probability distributions over a set of classes.",
+   "signal": "CONFIRMED",
+   "fact": "Cross-entropy loss is a widely used loss function in machine learning that quantifies the difference between a model's predicted probability distribution and the true probability distribution over a set of classes.",
+   "sources": [
+    {
+     "title": "niser.ac.in",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXA-DQnue78PtnzaLKD5fNsw96yTpuWwhcGXAjCUlXSU6zVIXvtDcggMvZ5IXujVd5lM17o2W4g5meVpXJ6boUecsBJHxI_TJezqBJN1YBf_jAhjDnwZK8ilNOwNBFrn7e6QpcTu_DdY0J7bMVso9cvhwe1Jd6rn7g6oGRrw=="
+    }
+   ]
+  },
+  {
+   "claim": "Binary cross-entropy is also called log loss and applies to classification problems with two classes.",
+   "signal": "CONFIRMED",
+   "fact": "Binary cross-entropy, also known as log loss, is a loss function used in machine learning to measure the performance of a classification model whose output is a probability value between 0 and 1 for two discrete classes.",
+   "sources": [
+    {
+     "title": "geeksforgeeks.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqQOqhXXlk3rqr6wPWPBOCsxjzVhs5cb-WWquWqM_dVreTSbKs03a0_XWWsud6OtHICdX8O65j8O_m4Onst0U28UBZWRqKgTcRF4dRpEvraRIKbcyWGpgQWaw6x3wKOcpvNMCYhymAXBO4rTO3RLnYZ8cOt6C3tJf-GZnq4pioxTXG40XDOa9U0nOzNWm7R72NHDbhJOMUyOZU"
+    },
+    {
+     "title": "coralogix.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDMFyTfq0jyoJqF3Hx2inTYGNsohME1UqeCeYwuw_ytZX3Lbwuucd1_aOc_M-zWGwGaZbrPOYq3oXRaR6ZIciWp5LNJJAqjPOyhOp9d8i7f1Wc4acXhfqIcRziRG23e_xwpUtuEh5rxyPH3sKA9Ko4fz5GYzqeL17WCLuvr0fDcPUJz2PiLmCa89G_whN-S625aMOikQZrZijJQ4YH434LHJpz"
+    }
+   ]
+  },
+  {
+   "claim": "If a classifier assigns probability 0.8 to the correct class, the loss for that example is about 0.22 nats.",
+   "signal": "CONFIRMED",
+   "fact": "The cross-entropy loss for a classifier assigning a probability of $0.8$ to the correct class is calculated as $-\\ln(0.8) \\approx 0.223$ nats.",
+   "sources": [
+    {
+     "title": "unlearnt.app",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBBWZSnBjZzx2RPaXFFZvGsM7c8pR-Vny4QIG3EZK2QZhr3DT5v6bvqy7m4d9y0j3O03tDeHlrlIgeIrHOG4LDoGxx9H-555tqzP4v33CEbI-IF2DFEv0klpKNfEO_Xl8Ns_Y="
+    }
+   ]
+  },
+  {
+   "claim": "Minimizing cross-entropy loss is mathematically equivalent to maximizing the likelihood of the observed data under the model's predicted distribution.",
+   "signal": "CONFIRMED",
+   "fact": "Minimizing cross-entropy loss is mathematically equivalent to maximizing the log-likelihood of the observed data, as both optimization objectives share the exact same optimal parameters with respect to the model.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLCjafMxz8NZX8LO-2hKx_MZALdYUavoUAhpeWCt0ctqW0jLVlWo1tnSHHxtP2MQD-V25cIm1GuqDD6UQ12wvt3PRrQ29zimT03H8OX5SZRCGhG23Bv-fC-sg3-RQPHnW4C8jbHyUU00hdfTR_Jm6mSVD6t_U5pFdFFjE-QZ_vCIlDylEi5MA7LiSl45CP_uAuAEz0vRDVj3wcBYp8A3xz__LdFuxEKCACxgoF_otzSCZT7peabnxqwQv4cA=="
+    },
+    {
+     "title": "reddit.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHm08TKwFY_sPhxquNvzuqpMwKS_uAp1xpD2s_F6nj3kyPjxaYNdo3k_foQdlzXchDDz7A7Q9pns0o_0qPQBLvLD6Epa3RJFxpZpasFy0j9tSUV0jM5Q7b8NR0XD9X-CQVDTm-9A83Xf_JezrchAx0NXjmcT8WsiIYMLl4sm3hrAecMqOX1BJMibixPWh7JmLH9MH3eDjVvT4bqF9zqim0="
+    }
+   ]
+  },
+  {
+   "claim": "Cross-entropy equals the entropy of the true distribution plus the Kullback-Leibler divergence from the true distribution to the predicted distribution.",
+   "signal": "CONFIRMED",
+   "fact": "The cross-entropy $H(p, q)$ between a true distribution $p$ and a predicted distribution $q$ is mathematically defined as the sum of the entropy of the true distribution $H(p)$ and the Kullback-Leibler (KL) divergence $D_{KL}(p \\parallel q)$, expressed as $H(p, q) = H(p) + D_{KL}(p \\parallel q)$.",
+   "sources": [
+    {
+     "title": "nobani.it",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_Fnm-4zlbdHtUnJK9niHdMv8fxwNTFdnG8SxbQV7K4QICwrU4PCxDRNRIiM1PH3LTSvGqMq0ErwNMdoxytVV2uMxLPFCFxub1MFsOcO4lEkUMnOZYrO-y0YQvVYTsLsHQ8NXt"
+    },
+    {
+     "title": "machinelearningmastery.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhvI_-EK3slGbhNlx9vmLPg5pslLQXPf39LigZNdiYth_r4dYxo5qTaIbjZWoplguYVKUL6doobX0hNOZ-rDApxUxJPtn4SHs2ZVpdzQ0iyu1O7Yl_Gfd5xYe07hK3QRGKI3jGbtPmqWXE1iIpM3EmLag1ysR-HAEiPj2L"
+    }
+   ]
+  },
+  {
+   "claim": "The base of the logarithm in cross-entropy determines the units, with base two yielding bits and the natural logarithm yielding nats.",
+   "signal": "CONFIRMED",
+   "fact": "The choice of the logarithm base in information-theoretic measures like cross-entropy determines the unit of measurement, where base-2 logarithms yield bits and natural logarithms (base $e$) yield nats.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOYJVFE6oALJr9EiaUD8LV68LUSEPqyIxwLf5nTm7k2HFT1O_mJonj_eLB6C6VTEATiaUpLZRteXhoijkdhlJXfQmiIAwn0_kjd0-qSJ6caDZev-s30nUBD2xOVXWsJQooatG2YlZigGCqIc-_1ZOI"
+    },
+    {
+     "title": "stepankevich.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsFcTkmYkid-CMV6Jc69lhsiZR09CR49Z91sNgTd_quCehEey7wXF6_LkT0cOva71hCl-0GuQIO1hOruklz-kqREToSLH4q0oZjiecl6IuEsVCPOnDDFNlU4Hw0LyDRKAe1_H6Dw9427oTB6oeH0cm192ikA=="
+    }
+   ]
+  },
+  {
+   "claim": "Focal loss is a variant of cross-entropy introduced by Lin and colleagues in 2017 for dense object detection.",
+   "signal": "CONFIRMED",
+   "fact": "Focal loss was introduced by Tsung-Yi Lin and colleagues in 2017 as a dynamically scaled variant of the standard cross-entropy loss to address extreme foreground-background class imbalance in dense object detection.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKyfjh6E9TlBcVhzxGMtEIO5leeyItJF4i1bjPe_pYCc4S4bEyOYZTGmb1AA5SjdMpoCpRh8viPlHEX-_Er3c8-E802OYEPMYgfmgMXGtft9hbT-OEbQ=="
+    },
+    {
+     "title": "github.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKy7c919EMR20ZZfQxf0rnNiqWNrDreobXWVuPmG4PzapzXO6RNeSVdNejxddDBI4LooulZAnQd2HvP4n8_0V5dGTI_2I8eSQpw63vag5MvTlPMpSGzOm7dfsL54lUZmLecTIVAulTS3JQ4GmCo7XW5MsSmLIBfTLAdEZTBg_DhIvUmNHYBDprU_RsqsN4ihrqWLmm1yto8wKSlDy8qOYI3qQM_t5Gc14FGN6poBnuL74Ba-dVm6hQ41bQMZOnMoYqOy8IuiKUkItj5b83zO-tzgArpZFK8B_kwg_ajE-nUZLA40BwVBO5M6ONbQD_RasFxodmxpxFNw=="
+    }
+   ]
+  },
+  {
+   "claim": "Label smoothing replaces hard one-hot targets with softened distributions to prevent the model from becoming overconfident.",
+   "signal": "CONFIRMED",
+   "fact": "Label smoothing is a regularization technique—introduced by Christian Szegedy and colleagues in 2016 for the Inception-v3 architecture—that replaces hard one-hot target vectors with a mixture of the original label and a uniform distribution to prevent neural networks from becoming overconfident.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJvGx26U1_DFKjFhIEFQ0UhCk92mJs9bYEQy-AYkr1IBFiuPIsMx2vQBPnMXsw3DiRlZeYJD-3YUffqIggLsiC2a1Xs6RwzPytEgMUPs3Gf1c76MwKg_dmLa80YgaoeT9i"
+    },
+    {
+     "title": "ultralytics.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhDjlQnpmmDEucPmiDwZgcWoWzCDlxzPK8La0dtCbFQ6zpvFBT3vIvivOjMlFppDlOE70Dts427UZGC5J_kOx-xpCOzentCVqI9VZnR6CXkvmA0lK7ns1ukxSjgUaShwsk9CrRJhLYdF1K"
+    }
+   ]
+  }
+ ]
+}

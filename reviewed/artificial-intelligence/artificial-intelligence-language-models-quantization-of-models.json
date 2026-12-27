@@ -1,0 +1,37 @@
+{
+  "id": "artificial-intelligence-language-models-quantization-of-models",
+  "title": "Quantization of Models",
+  "path": [
+    "Artificial Intelligence",
+    "Language Models",
+    "Quantization of Models"
+  ],
+  "tier": "normal",
+  "markdown": "Quantization of models is a technique in machine learning that reduces the numerical precision of the parameters and activations of a trained model. By representing weights and intermediate calculations with fewer bits than the standard 32-bit floating-point format, quantization decreases memory usage, storage requirements, and computational cost during inference. The method is widely applied to large language models and other deep neural networks to enable deployment on hardware with limited resources while attempting to preserve predictive accuracy.\n\n## Post-training quantization\n\nPost-training quantization converts an already trained model to lower precision without further training. Weights are commonly mapped from 32-bit floating-point values to 8-bit integers or 4-bit integers by determining the range of values in each tensor and applying a linear scaling and rounding scheme. Activations may also be quantized dynamically during inference or statically using calibration data collected from representative inputs. This approach requires no access to the original training dataset or training pipeline, making it straightforward to apply to existing models, though it can cause noticeable accuracy loss for very small models or extremely low bit widths.\n\n## Quantization-aware training\n\nQuantization-aware training simulates the effects of low-precision arithmetic during the training process so that the model learns parameters that are robust to quantization error. During forward passes, weights and activations are rounded to the target precision, while gradients are computed using straight-through estimators or similar techniques to allow backpropagation through the non-differentiable rounding operation. After training, the model can be converted to integer arithmetic for inference. This method generally preserves accuracy better than post-training quantization, particularly at 4-bit or lower precision, but it requires retraining or fine-tuning and access to training data.\n\n## Common data types and formats\n\nDeep learning training historically used 32-bit single-precision floating-point numbers, and today usually uses mixed precision with 16-bit formats such as bfloat16. Quantized models often use 8-bit integers for weights and activations, with research and deployment extending to 4-bit integers and even 2-bit or ternary representations for extreme compression. Floating-point formats such as 16-bit brain floating-point and 8-bit floating-point variants are also used as intermediate precisions that retain a floating-point exponent while reducing storage. Block-wise quantization assigns separate scaling factors to small groups of weights rather than a single scale per tensor, which can better accommodate outliers in weight distributions. Methods developed for language models include LLM.int8() (Tim Dettmers and colleagues, 2022), which handles outlier features separately, the weight-only methods GPTQ (2022) and AWQ (2023), and the 4-bit NormalFloat type used in QLoRA (2023) for fine-tuning on a single GPU. Mixed-precision quantization assigns different bit widths to different layers based on their sensitivity to precision loss.\n\n## Hardware and software support\n\nQuantized inference relies on hardware instructions for integer matrix multiplication and accumulation, available on many CPUs, GPUs, and specialized AI accelerators. Software frameworks provide quantization APIs, calibration tools, and kernels optimized for integer arithmetic. Execution engines may perform quantization on the fly or use pre-quantized model files stored in formats that embed scale and zero-point parameters alongside integer weights. The performance benefit depends on the degree to which the target hardware can execute low-precision operations natively rather than emulating them with higher-precision arithmetic.\n\n## Accuracy and trade-offs\n\nReducing precision introduces rounding error that can degrade model outputs, especially in tasks requiring fine-grained distinctions or in models with large outlier weights. Language models often retain most of their perplexity and downstream task performance at 8-bit quantization, while 4-bit quantization may require quantization-aware training or block-wise schemes to avoid substantial degradation. The trade-off involves model size, memory bandwidth, inference latency, energy consumption, and task accuracy. Quantization is frequently combined with other compression techniques such as pruning and knowledge distillation, though these are distinct processes that remove parameters or transfer knowledge rather than reduce numerical precision.\n\n## Applications\n\nAs an example, a model with 7 billion parameters needs about 14 gigabytes for its weights at 16 bits and about 3.5 gigabytes at 4 bits. Quantization is used to deploy large language models on edge devices, mobile phones, and consumer-grade hardware where memory and power are constrained. It also reduces serving costs in data centers by allowing more model instances or larger batch sizes to run on the same hardware. Because quantized models occupy less storage, they facilitate faster model download and distribution. The technique is especially relevant for generative models with billions of parameters, where unquantized inference would otherwise require high-end accelerators with large video memory.\n\n## See also\n\n- Inference Optimization\n- Small Language Models\n- Edge AI\n- Graphics Processing Unit\n- Large Language Model\n- Pre-training and Fine-tuning\n",
+  "related": [
+    "Inference Optimization",
+    "Small Language Models",
+    "Edge AI",
+    "Graphics Processing Unit",
+    "Large Language Model",
+    "Pre-training and Fine-tuning"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 02:54:13",
+  "gate_problems": [
+    "KI-Selbstbezug"
+  ],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Ungenau: \"Standardtraining nutzt 32-Bit-Floats\" - heute ueblich sind gemischte Praezision mit 16-Bit (BF16/FP16); korrigiert.",
+    "Ergaenzt (Fachwissen, ohne Quelle): LLM.int8() (Dettmers et al. 2022), GPTQ 2022, AWQ 2023, QLoRA/NF4 2023, llama.cpp/GGUF; Speicherbeispiel (7 Mrd. Parameter ca. 14 GB in 16 Bit, ca. 3,5 GB in 4 Bit; Rechnung).",
+    "Gate-Treffer Fehlalarm."
+  ],
+  "quality": "freigabefaehig",
+  "review_words": {
+    "before": 655,
+    "after": 757
+  }
+}

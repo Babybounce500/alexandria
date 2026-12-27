@@ -1,0 +1,38 @@
+{
+  "id": "artificial-intelligence-ai-foundations-turing-test",
+  "title": "Turing Test",
+  "path": [
+    "Artificial Intelligence",
+    "AI: Foundations",
+    "Turing Test"
+  ],
+  "tier": "normal",
+  "markdown": "The Turing Test is a method proposed by the British mathematician and logician Alan Turing for evaluating whether a machine can exhibit intelligent behavior indistinguishable from that of a human. Introduced in a 1950 paper, the test shifts the question of machine intelligence from abstract philosophy to an observable performance criterion based on natural language conversation. It remains a foundational concept in artificial intelligence and the philosophy of mind.\n\n## The Imitation Game\n\nTuring introduced the test in his paper \"Computing Machinery and Intelligence,\" published in the journal Mind in 1950. Rather than asking directly whether machines can think, he proposed an \"imitation game\" involving three participants: a human interrogator, a human respondent, and a machine. The interrogator communicates with both the human and the machine through a text-only channel, without seeing or hearing either party. If the interrogator cannot reliably distinguish the machine from the human, the machine is said to pass the test. Turing first described the game with a man, a woman and an interrogator, and then asked what would happen if a machine took the place of one player.\n\nIn Turing's paper the machine tries to make the interrogator misidentify it, while the human respondent tries to help. He predicted that in about fifty years, that is around the year 2000, computers would play well enough that an average interrogator would have no more than a 70 percent chance of identifying correctly after five minutes of questioning.\n\n## Criteria and Procedure\n\nThe test relies on several specific conditions. Communication must occur through a text-based interface to prevent cues from voice, appearance, or physical presence. The interrogator may ask questions on any topic, including mathematics, poetry, personal experiences, or moral judgments. Deception is part of the design: a machine may imitate human errors or hesitation if that helps it appear human.\n\nTuring did not prescribe a fixed duration, a specific number of interrogators, or a statistical threshold for passing. He framed the test as a thought experiment rather than a rigid experimental protocol. Later researchers have developed variations, such as the Total Turing Test, which adds perceptual and robotic capabilities, and the Reverse Turing Test, in which a machine attempts to determine whether its interlocutor is human.\n\n## Historical Influence\n\nThe paper appeared during the early years of digital computing, shortly after the development of stored-program computers at institutions such as the University of Manchester and the National Physical Laboratory in England. Turing's proposal helped establish machine intelligence as a legitimate subject of scientific inquiry. It influenced participants at the Dartmouth Summer Research Project on Artificial Intelligence in 1956, where the field of artificial intelligence was formally named.\n\nIn the decades that followed, the test became a cultural reference point for debates about machine consciousness. Early chatbot programs, including ELIZA, developed by Joseph Weizenbaum at the Massachusetts Institute of Technology in the mid-1960s, demonstrated that simple pattern-matching techniques could create the appearance of understanding in limited conversations. These systems highlighted the difference between simulating conversation and possessing genuine comprehension.\n\n## Criticisms and Objections\n\nPhilosophers and computer scientists have raised numerous objections to the Turing Test as a measure of intelligence. John Searle's Chinese Room argument, presented in 1980, contends that a system can manipulate symbols according to formal rules without understanding their meaning, suggesting that passing the test does not imply consciousness or semantic understanding.\n\nOther critics note that the test measures behavioral imitation rather than internal cognitive processes. A machine might pass by exploiting human expectations, using evasive answers, or simulating ignorance, without possessing general intelligence. Conversely, a genuinely intelligent system might fail if it communicates in ways that differ from human norms. The test also depends heavily on the skill and assumptions of the human interrogator.\n\n## Modern Relevance\n\nContemporary artificial intelligence systems based on large language models have renewed interest in the Turing Test. These systems can generate fluent, contextually appropriate text across a wide range of topics, leading some observers to claim that certain programs have passed the test under specific conditions. Such claims are disputed because they often involve brief interactions, unscreened interrogators, or narrow constraints that do not reflect Turing's original proposal.\n\nResearchers now often distinguish between passing a conversational test and achieving artificial general intelligence. Benchmarks in modern AI typically evaluate performance on specific tasks such as translation, reasoning, or coding, rather than overall human indistinguishability. The annual Loebner Prize contests, held from 1991, produced mainly chatbots that relied on evasion, and a 2014 claim that the chatbot Eugene Goostman passed, by posing as a thirteen-year-old Ukrainian boy in five-minute chats, was widely disputed. The Turing Test remains a reference point in discussions about machine intelligence, the limits of behaviorism, and the social implications of systems that can mimic human language.\n\n## See also\n\n- Alan Turing\n- History of Artificial Intelligence\n- Narrow, General and Super Intelligence\n- Large Language Model\n- Natural Language Processing\n- Dartmouth Workshop\n",
+  "related": [
+    "Alan Turing",
+    "History of Artificial Intelligence",
+    "Narrow, General and Super Intelligence",
+    "Large Language Model",
+    "Natural Language Processing",
+    "Dartmouth Workshop"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 02:46:13",
+  "gate_problems": [
+    "KI-Selbstbezug"
+  ],
+  "status": "review-sonnet",
+  "review_notes": [
+    "[VERIFY] entfernt: Turings Vorhersage (70 % Fehlerchance nach 5 Minuten, Jahr 2000) ist korrekt wiedergegeben; Satz praezisiert (Fachwissen, ohne Quelle).",
+    "Abweichung vom Original: Spielaufbau war zuerst Mann/Frau/Fragesteller, Maschine ersetzt einen Teilnehmer; ergaenzt.",
+    "Ergaenzt: Loebner-Preis (ab 1991), Behauptung 2014 (Eugene Goostman) als umstritten; Searle 1980 ok. Gate-Treffer KI-Selbstbezug Fehlalarm.",
+    "Satz \"machine is permitted to imitate ... hesitation\" umformuliert (zu stark behauptet)."
+  ],
+  "quality": "freigabefaehig",
+  "review_words": {
+    "before": 736,
+    "after": 819
+  }
+}

@@ -1,0 +1,139 @@
+{
+ "id": "artificial-intelligence-ai-applications-ai-recommendation-systems",
+ "title": "AI Recommendation Systems",
+ "checked": "2026-12-27 03:21:27",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Amazon popularized item-based filtering in e-commerce by describing an item-to-item method in 2003.",
+   "signal": "CONFIRMED",
+   "fact": "Amazon popularized item-based collaborative filtering by publishing a 2003 paper titled \"Amazon.com Recommendations: Item-to-Item Collaborative Filtering\" authored by Greg Linden, Brent Smith, and Jeremy York.",
+   "sources": [
+    {
+     "title": "amazon.science",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHd39rTQ_D4_7eLIq82mfuqUIlqByX8KHVrI3ec1oAfsE2LfkF7x-W8kO-Wjr03-ZT-3z7uPUWC7OAaRHmv8F11xOwLfnwEJqmNrsOngzK4w1eOMAMkh1zHrYRbn6UAkpgBMIgJ5fE_q-Ohu4arBJQnoO7uWkV6izC7vfs9Cf7A"
+    },
+    {
+     "title": "scirp.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMaPAQ54x3jh0NZyKB7_PGXZ6mmCMY30NpaCjjLErVmd8sUe-q2qFYj2gq3UbhygSf9D9KLXPA48fLPtgGKMUQ7mcB_QsawMmll-WUBEUMN7Y6OjJyVYAKZdeuWIN4XRoEblE3YNhH6KJVVP4a_69YpzcpiJ9EuCm-"
+    }
+   ]
+  },
+  {
+   "claim": "The Netflix Prize was a competition run from 2006 to 2009 that offered one million dollars for a 10 percent improvement in rating-prediction accuracy over Netflix's own system.",
+   "signal": "CONFIRMED",
+   "fact": "Launched in October 2006 and concluded in September 2009, the Netflix Prize offered a grand prize of one million dollars to the first team that could improve its Cinematch rating-prediction accuracy by 10 percent.",
+   "sources": [
+    {
+     "title": "crn.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkC7krSvDROQ3nEweCOmeyUsE1NW3Ndixaiul4_pu7v3aEDmfrTaRUfQ_jMuGwgp7iWvd5uMCAOsuAr66W5e3KXFu0oUQh_bE5FV2JXQCzN9aU14fNPWSb0yvO8mwCnWqPLRkH6_frLLCdfuOZ4BQdycO0fxgx57C-utZIU6KsQSYAion89C6tP9PsfQacRFfIJx2qLWYRJNbgfJg0ch8="
+    },
+    {
+     "title": "ohio-state.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdXveCcPNiY2hMAKwuAUm0C5Di4Qk5zQ6UCWkqrRaLDjCG_DNMovS1hBBofHPwc_WGlCict2j0AwoTzXQxVwQZdMH45jCfkS_nQBxh4c0To4ymg7658z8KEoTHbgv6t6wyHlnOWZhHttNuYIlVvRpI3rrkIs8uzRlV0Hin2BHBs6v8fSnZgBLgOmgYfV44hDqi9JKirXnD_w=="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-f3NRzTpG0lvy6SaUn9U8hqWyc_oZGk-dVSilBUQKf3P6Uy8BjyMATfPqnLZakYuUH5jV5dQ9FWOTiui5Il6dM73dePbQy7ZVwjb6UNGDUjC0t0RiYbdMFfnfJUwZ-Hg5xvb3wH-9KPv2l3vhjaIs0ZZ1wWY4Tzcx0VRK67pwIQ4egSXjsNHKbPFwVatpTs08Rx2kC_f1l7gY9EYgrWhLvA=="
+    },
+    {
+     "title": "othor.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHo-TbUec1Z515DfxA3UybGPmw9A9EMtYwvx-yCrAeyjrfYC7-pnYpdxPVWAZ83Pwq65ZDp31ARDuFR50SCWbqPJb5WP7w8f8Qi-82D8H4mGGTyJwo-RjUrLP6Xpl7DoC2QCQ=="
+    }
+   ]
+  },
+  {
+   "claim": "YouTube engineers described two-stage candidate-generation and ranking networks in 2016.",
+   "signal": "CONFIRMED",
+   "fact": "In their 2016 paper \"Deep Neural Networks for YouTube Recommendations,\" Google engineers Paul Covington, Jay Adams, and Emre Sargin detailed a production recommendation system split into a deep candidate generation model and a separate deep ranking model.",
+   "sources": [
+    {
+     "title": "research.google",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYhLG6LtzuQH5SZzyLkt93mKo-6wdWA2SwfyLAab-x4k2ECW6umxxp1BS4I0ng8iBoo0RYfUUZHR2sSB0-9vhRjrh7ieZAMo7qyrjSqM1HnjyvFOwEj0XwccsEvRHGlxatUCOmICcGzt0JC9gA38rycKuOYb1aWygXlBfufKQDUZfHNYA="
+    },
+    {
+     "title": "elimelt.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgm9IchCSuCy5jUsfsJzkexsQYPt5Gx5GEHc8RQ6fmsQuVwAIooeCgKD82hsxMrdHEwP1qruqOnoOl2YrITQT0gQ0BTJxPqaaI_RXFb8NbmFYUIaodRlKiyO5dVjZSFbwAmZTa51F6Ja5v4H45PcLo1LcEEE9BzqRVsCSeKdWqq6pCVE0D2SmJzuHbbdB7Nt2opzHZiieM"
+    }
+   ]
+  },
+  {
+   "claim": "Collaborative filtering generates recommendations by analyzing patterns of interaction among many users rather than by examining the attributes of individual items.",
+   "signal": "CONFIRMED",
+   "fact": "Collaborative filtering is a recommendation technique that relies on past behavioral data, ratings, and interaction patterns among multiple users rather than examining the intrinsic properties or features of items.",
+   "sources": [
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeafbxs3rT-F99G7m8lRFRLn9ADln4Y3a8EVUGjwHN_AtMakpCOIYvHGkRdHoA5W0FN0vuW1MeHHuxJPIlXAIC4IWJv7f_gPitqa6rI7XzUhY35pxB_oZ4pNWGhDZGwQpMhzTaE2tx_yoM2g0NUw=="
+    },
+    {
+     "title": "lyzr.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDUZ00i0ex1apdQW1jJW21lfoe4CbYwszllEhRCHJuNHncvKJhW6wUXKJzbAGDqkCAgrNGWH6pdnXam6UEja3X7HFIsatAnhDSlbvkUR9-U6a_0Hik43LLcmDJj0Fw6V90aCnu_zSKRFC3jCNx"
+    }
+   ]
+  },
+  {
+   "claim": "User-based collaborative filtering identifies users with similar past behavior and recommends items that those similar users have liked.",
+   "signal": "CONFIRMED",
+   "fact": "User-based collaborative filtering operates on the principle that users with similar past behavior or preferences share similar interests, and it recommends items that those similar users have liked or interacted with.",
+   "sources": [
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7pByKTdNLuaTdkoXXRyf42Jak2rDSTNyTG9kUY-0J9eOkmTu0MIEsLl0os8emf1oTRmqLl7c8EVk6hpZc0k_rjo1aS0xEcj_eZMMO3srHauByufhGfvkXcd0_ngBOKRw7dEaP268pP8sahxq_kg=="
+    },
+    {
+     "title": "tullie.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgZRH1kc2oRLOBbjlPow1s2EHnV5_oZg1Rc826pNQIIstW3693tSF282ZyN7OGjt-kRQGaYFzgNGIrhWx4hCJphrqFSEQju4xgd0S_x-1irwj54wj_8xpq6uSpLxq9aytI5uIN"
+    }
+   ]
+  },
+  {
+   "claim": "Item-based collaborative filtering measures similarity between items based on how users have rated or consumed them.",
+   "signal": "CONFIRMED",
+   "fact": "Item-based collaborative filtering calculates the similarity between different items by analyzing how users have rated or consumed them, measuring patterns across common users.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhkK6RyPieCbpa4QbH35hCoNJ3iW5g7xgXDwUdOC2qqBMGPIJt1kmuNf5ro18gx5LC02mUJJc7RJadrS4jt3KCBln3DS7Klt1mNPRIjhDElemapxKa-KEpICEKdNTAxuvARjhaZTWtjYz2Z11JkM4VpJS2_M0="
+    },
+    {
+     "title": "carleton.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFINuidpYniWmEw6akhMFiZrsuKF4yJibnC7JjZBHi94lsrGXvqFsZqEkhMm0m9sNi7RdDr7rnPbvu-c7m1PEnz4LIN9LReqR4cWLZe-uUQHF2mW2rJBrQNx3l4vD71HKaxnWxEAl7gxZhB5o2XV0I8ChLPhLD2-evYQdukGsKDn8uIjdE="
+    }
+   ]
+  },
+  {
+   "claim": "Content-based filtering recommends items by comparing the features of items to a profile of a user's previously expressed interests.",
+   "signal": "CONFIRMED",
+   "fact": "Content-based filtering is a core technique in recommendation systems that constructs a user profile based on past interactions or explicit feedback, and recommends new items by evaluating and comparing the intrinsic features or metadata of items against that user profile.",
+   "sources": [
+    {
+     "title": "google.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPSTBdvH3kUQ2ucDfN8pPP2_T_16VMR2abp9ufO5uffGsEHUGJlCsAnzERd0_YRInEuZlyhxC0Ygkx1X8uKZefDstAtErFnLuo8Ge_43TavtaxI1Szvoi8FNYu5q_aqX19HvZsUw0eBR6ZJ4_ab3BKn9SQqDUC8UQIUGKb_7zc2yu5h7HJn9s4"
+    },
+    {
+     "title": "zilliz.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHE5QPRHmzcOCAyBu1bj16t5lBrDkGcO5b9akxdfnPgYrX5i_NgE8eVLnb8RUDSDKiHwySSJvi91wyyovW0LOMJRmV7SbFYO_6gIeKTDVgFXngl78wsQ7izu_V20u7ZivRxT-1y3v7hGmFPkKFHLU90WH_haIVrMoQ9JhJVZFeYwuSptevC"
+    }
+   ]
+  },
+  {
+   "claim": "Weighted hybrid models blend scores from separate collaborative and content-based components.",
+   "signal": "CONFIRMED",
+   "fact": "Weighted hybrid recommendation models calculate prediction scores from separate collaborative filtering and content-based components independently and combine them into a single final score using a linear weighted formula.",
+   "sources": [
+    {
+     "title": "apxml.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGHdDMTajIyS1WMVf-lcqUSw4g-8H0g0ujIgf4TLGq4JFpPCWOtp7zRxSVugbl761aV5CStdiUtaDAbCEI6s-ZJ0DYZ2B_Zt-Wiz5IbAzGDnNkodYDinOtldBRNHj8cIoXdB0c7_xSnmPVfhh3CNMZy75sXj7Iqzm5WS9cyctsoxOjr30kNYCRcZmSS-yWKn8Yzubq6nzImVg8pw50h8csVtxqhsYIFeDuuL2ZHPpyYT-ncrGaJBBwUzSdfL-i"
+    },
+    {
+     "title": "apxml.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyrAspsoOi1TXiAV_xvbkPFO_O7MCq7JxliS-52WrS7u22sW6iKXSCSdf2pUcSEDdPKwHBZ9bEYniqKt4oPHqSdkdHnRxTlO9RMs1ybEZeIxROub6pvPYJx1Gn8ciqvUaClZXz8qtEqraJ4Y51uCeil1jPWnGezBCiTvq0Cjls9o9tFtDsx_JYkyIbSRMv9YSZh1m7zbQWxw4wY9WOWGUCIGxCvT5mE-f1dtYM_sMO0AEnSwWm2fXXiye3yIFKmDN_9UESPQrgu2zEoHo="
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "id": "artificial-intelligence-language-models-quantization-of-models",
+ "title": "Quantization of Models",
+ "checked": "2026-12-27 03:28:49",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Quantization of models reduces the numerical precision of the parameters and activations of a trained model.",
+   "signal": "CONFIRMED",
+   "fact": "Model quantization compresses neural networks by reducing the numerical precision of parameters (such as weights) and activations from higher-precision formats like 32-bit floats to lower-precision formats like 8-bit or 4-bit integers.",
+   "sources": [
+    {
+     "title": "knowledged.to",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrnaaCFk4tbUrExs7JKCC2AnvmBgMxDT0bkEIfndpPNG2l_mdQeYK8pf_CERxDIMSmAX4DRAtq4aodOGHsLBWbH0YxZC7ytTzaKgFCc3q9hW2JuBJDZjboCayGQJLx8nB_Prc4jyHfpA=="
+    },
+    {
+     "title": "geeksforgeeks.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf39FcOjjuYSTtxonx8GRY6snK-19oFhG2N3rLz32ODSedex_JkNjR2HGzyiCm1mMQtGgJ-ZkFcrFYs4DsZINiB2-w8M-cIwuYp3O5KGoDgYJXFtpuvLmkHcIb08MvLWH_wC8K-DrcnMigy1X9U6l1OH2LNWhzp128wTERPSuo-w=="
+    }
+   ]
+  },
+  {
+   "claim": "Deep learning training historically used 32-bit single-precision floating-point numbers.",
+   "signal": "CONFIRMED",
+   "fact": "Deep learning frameworks and hardware platforms have historically relied on 32-bit single-precision floating-point (FP32) numbers as the default standard for training neural networks.",
+   "sources": [
+    {
+     "title": "nvidia.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9X86qi8YuB7QNa7-mAlD9zU4zcvlivxwLnLYdcX3sLJf2OUYjkdNwL9N1CJ8Jt_TwVxjPAm-ddEBsmDHxWzJQQXVApAzP-B6gcELB6zpsSdUpCmwJc1ALJW1238T4-9rgqv1u64HoY1bJnd0ixm1WhkNsXRPhVh49Jv6_3d2FSQsrkDzTjg=="
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCnnNQfnWNEOVIl03FvNNWR8qiE8fO-KW2RMD_fxOlb4k8YNPJzdAe91WcOgzRn_bE3oY4---_tnnj6lYE4VSVtwlmH-AhvjZX7iuh43IYYA6mpAMd31K4XA=="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkWwoRONFlX_XrLwPy8Sfc3j5oTpixFrJcsxsdYTClkaNEifSOmmUg7YB4_xNwJ7mAEqmPsay4Qln5YMhd38PV7YnWryXqZkcSEtvMiq2XdA8FXGbvSNPHcyDuTT132DFFvzkFPyAJ1-7X7zaWNGTzN8D5jOiNO7NcdBmYHezCnLZ1WpsjWR4gYSbGuUpwvAcvNLs="
+    },
+    {
+     "title": "number.rest",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPL9_Bl3nfz96N5fWdA50WasYTxwtJ4sOdRqLnrn5c0iFJeIPW5IyQdDaYrj0Ckwdsa-KHJl48JeBfAF_4jwkBec5bxpaw1Pi8BXwB5M79hsTha00uQg=="
+    }
+   ]
+  },
+  {
+   "claim": "Tim Dettmers and colleagues introduced LLM.int8() in 2022 to handle outlier features separately.",
+   "signal": "CONFIRMED",
+   "fact": "In 2022, Tim Dettmers and colleagues introduced LLM.int8(), a procedure that uses a mixed-precision decomposition scheme to handle emergent outlier features separately in 16-bit while quantizing the remaining values to 8-bit.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGF9zSwg7y1uHwIJtgZcOa4Ixw1eZ25onPAabVLFbuYawvERWeolIsflRPFIwpc9xOOj-KhdXKPcEEimJKA6r0fwbAjW3eVtdAT7LayjtnBHAcRfQg_kw=="
+    },
+    {
+     "title": "alphaxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnAvSIM80-cRi1VEfW-ZNB1gZ8I8Mjpdd8bgvxhgO31LGO7BiN7Lx1Do2K8p83s_StMQtQunBBzuqp0MxNwl8jLmjWFg5kS1cwHUHoKA7aDVfezZnJnWNVJDteG-s="
+    }
+   ]
+  },
+  {
+   "claim": "The weight-only methods GPTQ and AWQ were released in 2022 and 2023 respectively.",
+   "signal": "CONFIRMED",
+   "fact": "The GPTQ algorithm was introduced in late 2022 (arXiv:2210.17323), and the AWQ method was published in mid-2023.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNFOsQzqx0d86M4u4-VTg9Q8LSY3bBq04QcY5KSejdu_PLCaOiN5pL5z_9wlBkn5N-HXV7eJY5RGgyVHWwG31DxufDJPlbXvWxpd3fvL12h5zeUMrnOw=="
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjUP7dVkbagOW6kEqNzWIfKtJxztuqMY-i7oMGq1vGzVdU_EMsQwQ0-DpXv5ihKb6ldjY7SnFUyLdmI1N9rJq0iVAXGcmOSaMrITdgjxFcrPS_TBSS3g=="
+    }
+   ]
+  },
+  {
+   "claim": "The 4-bit NormalFloat type used in QLoRA for fine-tuning on a single GPU was introduced in 2023.",
+   "signal": "CONFIRMED",
+   "fact": "The 4-bit NormalFloat (NF4) data type was introduced in May 2023 by Tim Dettmers et al. as part of the QLoRA paper to enable efficient fine-tuning of large language models on a single GPU.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBtRwuDKqOJUHTshLmxSEjJjMeQXspsGyH8DxLxnphs-N7M0pBjp1_WTRYVZjWc9WYyfjTfEV5PYYlzVu1tezlfDzVocAin5Bv7x6ATvGLT0z7xFjO"
+    },
+    {
+     "title": "ultralytics.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSklPvrqoESlTndee5J5tMlo-B3AHR97OLUMXkfmn22xVl1V62f7IE2SDUGn3aA1k7kPW8yC93ALNzT656m4dknUkFgU2zRSn0OBvoePxsAE52aHMFCxmud0wjc_xxMw=="
+    }
+   ]
+  },
+  {
+   "claim": "Post-training quantization converts an already trained model to lower precision without further training.",
+   "signal": "CONFIRMED",
+   "fact": "Post-training quantization (PTQ) is a model compression technique that converts a pre-trained floating-point neural network into a lower-precision representation (such as INT8) without requiring full retraining.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6y1DkxErFy7Fqy9cWrXDQbFZLsRY21KUKZzcb_Su5m5PbZBSfK5L_PO363ho26qHwHP5es528w03OcEzRqODxIp6BkgAtlT5UZIIvtuyJCsbG095YEb_vMPPf8xHMJV-S-E_Uxg_2-AI3vl3hGR224WAofQo3_AJI5K9izDqQHseowLOzCdN5-h6Gt9IZANj39lSV"
+    },
+    {
+     "title": "emergentmind.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMZeEkd5sh6BFE4R66KmMv3wiwGdNa10nF0pKIqq8G-lStWOBPqdPeMMf45DPZl9KeZDNTzPVd8r7pACy004YDO6cBhYuy7LwlUypSSiHds50pQqoHOJGWouX9FGgV4dqYv55xPhaAzZsLPnK5snXw9srFhDeFvg_Dpj7l9HMlWsejED9Rg0Lpottpo9SVtyR8MEDVGWL_OybPm2E="
+    }
+   ]
+  },
+  {
+   "claim": "Quantization-aware training simulates the effects of low-precision arithmetic during the training process.",
+   "signal": "CONFIRMED",
+   "fact": "Quantization-aware training (QAT) incorporates simulated low-precision behavior (such as fake quantization operations) into the training or fine-tuning process so that neural networks can adapt their parameters to mitigate accuracy loss.",
+   "sources": [
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCIT7GQcyUdQBYf_WA03uBZDxcc6xM90wcHrI_8nT4oxsEiFm8w85tBT98Iggh1iEpOcxt0tY2f8NqkDQhCn6zE4qO3Qt0kpLMuC9bo5C51pXoyhgEP9-wLcwVc6R6LpfUXKWTkXLzm_FRtKQrFL1rRJs="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7b606mPcLu3UxJHmlq85zvgVosckSDJwMF1M65yTHH6AGarxcNWOCse_4sBRn_yNw663doDy39aXTHiIVPk82aR9l_DpUMbwSFsbtum8UAt5SFp2JZ4Zo6p7QinW7i34LL90CZ-5xOdj9tbKrQwxnBvj3PkW1ewjXfuwOaq05ZfhJ3waj-j0x7NLAcO1rrYo4wF05iYR_FUMsMKPhhDOFO-NrrS2rbnw46tySg64t3Q=="
+    }
+   ]
+  },
+  {
+   "claim": "A model with 7 billion parameters requires approximately 14 gigabytes for its weights at 16 bits and about 3.5 gigabytes at 4 bits.",
+   "signal": "CONFIRMED",
+   "fact": "A 7-billion-parameter model at 16-bit precision requires approximately 14 gigabytes for its weights (calculated as $7\\text{B} \\times 2\\text{ bytes}$), which reduces to about 3.5 gigabytes when quantized to 4 bits ($7\\text{B} \\times 0.5\\text{ bytes}$).",
+   "sources": [
+    {
+     "title": "reddit.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMt-JDkpb2MUNPVEi9y_GwQm78bpivYm2jG73It1LgDJWmK_c0DRh5j2GyQzgcjfoo0ZOVeNx68ocU9caf8Q_Ayhd0DV0HAWrnU0jS45lrf8KULnCX2Rp2yM08vGDwWG7b2vkjMKj93pzPcGujQjA2FxTtKHj-5nq0xRj1OG_mhNQ2KwNK7kpMl3p1YTMgPYBirpGWuC6kx6eIuNQ="
+    }
+   ]
+  }
+ ]
+}

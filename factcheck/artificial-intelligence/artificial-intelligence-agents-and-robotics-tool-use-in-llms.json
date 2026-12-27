@@ -1,0 +1,120 @@
+{
+ "id": "artificial-intelligence-agents-and-robotics-tool-use-in-llms",
+ "title": "Tool Use in LLMs",
+ "checked": "2026-12-27 03:20:32",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 7,
+  "PARTLY": 1
+ },
+ "claims": [
+  {
+   "claim": "OpenAI released WebGPT in 2021 to demonstrate web browsing capabilities for answering questions.",
+   "signal": "CONFIRMED",
+   "fact": "OpenAI released WebGPT in December 2021 as a fine-tuned version of GPT-3 designed to answer open-ended questions by using a text-based web browser to search and navigate the internet.",
+   "sources": [
+    {
+     "title": "openai.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERtuZZC5lMeeFto2g7d98vIlQCS-9mF1Cdg1ZE-Vq_pWIoL5uwxvWVberqI5xEcl096jwMEZJWJ9Vg7cj-ZXXfNcV3xikAEJPJ_DeujpHKMCazSsboug=="
+    }
+   ]
+  },
+  {
+   "claim": "The ReAct method, which prompts models to alternate between reasoning and actions, was introduced in 2022.",
+   "signal": "CONFIRMED",
+   "fact": "The ReAct (Reasoning and Acting) method, which allows large language models to alternate between reasoning traces and task-specific actions, was introduced by researchers from Princeton University and Google in a paper submitted in October 2022.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgzt9Ht37r2HktDQiCpMIC67MTXgbQd-0AvjT2-29mOpN-rQrMl9i9rLWzTPS1788J6fbUG_6k_uEdL8YJdDnYLCgBjQsSIdIl9j5uSsslgjCNkGywFA=="
+    },
+    {
+     "title": "alicelabs.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVFyuoAIZXo_7jJ6oKdD2AoClHorT4xHp_Hm7oexJdnTqbtGUQowr6Xa9UuDadsd6MU7lvEvtiFPm_VfK6THW2iyQEP57u9MKGSlfb1BXDyD-8s8771zlgyiBKGIW1OQ5v428Ijd2FRWUV"
+    }
+   ]
+  },
+  {
+   "claim": "Timo Schick and colleagues at Meta published Toolformer in 2023.",
+   "signal": "CONFIRMED",
+   "fact": "Timo Schick and colleagues at Meta AI published the paper \"Toolformer: Language Models Can Teach Themselves to Use Tools\" in February 2023.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwQ6CDQpTqUkCtYOXLyYzlDbFgZh8sgcodOZ8ich9Ne491i_Kc_v_0qdYYiYBQSRcey6IMYDSTY9348cP-beDV9eRwXBG9t4ztr-HkXEQ4ho_3jTcnfA=="
+    },
+    {
+     "title": "alphaxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6pb-36Pd_7WWn0B_EnrPkqro3_X78glnS9ncrC7tb5rgALgK_sSTBulfY5HKGggfYn9oL2Uni27QrjxfVP5PH4bDjZQnQE_NFH6Th0zOmYK4C1yybfyOsHiqEzHw="
+    }
+   ]
+  },
+  {
+   "claim": "OpenAI added a function calling interface to its API in June 2023.",
+   "signal": "CONFIRMED",
+   "fact": "OpenAI officially introduced the function calling interface to its API on June 13, 2023, allowing developers to connect models like GPT-4 and GPT-3.5 Turbo to external tools.",
+   "sources": [
+    {
+     "title": "infoq.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGL9WdY4fasjGVqp_YKNRFD8_mOo917VTdnBtHBRd9Jz9fkZ-4bfOBNOxet8eBpEvOepU0Dje6FQ6OGPM7zqdya3CkpHWn2vb13nvy-7e_UYaXPNY0MnFhHotIwVg3zIQVlGcq_MoHMxH-UQREyiEj5thb1frQ="
+    },
+    {
+     "title": "simonwillison.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9U36utUKRLQ2yGSYxHXTIn3xljhaNglfFgSIU4yOH0uoQEANrqMcFjiUJfeJ_ugqV1jfpcIcg-ojiijAsj9hjnvKBiBYvOpHz1SmwEe3XwzFslJHFxVonmaKu5kT63whsE2SQfrZQBpTV81fk"
+    }
+   ]
+  },
+  {
+   "claim": "Anthropic published the Model Context Protocol in November 2024.",
+   "signal": "CONFIRMED",
+   "fact": "Anthropic open-sourced the Model Context Protocol (MCP) on November 25, 2024, as an open standard to connect AI assistants to external data sources and tools.",
+   "sources": [
+    {
+     "title": "anthropic.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGc-jHF0CuXUaXYX_Iyaf-MuQ7tmIkyRbpjUroz1bMppfOIAgAaYqln00vx7KXwRHuPEiSfM9Tg_xNdd0FJHl49tixQSmkbho9_bbPoQOUQamwNPGMckS-PVW94L2OFZiKRTHqMZP55aKeb"
+    }
+   ]
+  },
+  {
+   "claim": "Tool use in large language models refers to the capability of a language model to interact with external software systems.",
+   "signal": "CONFIRMED",
+   "fact": "Tool use in large language models enables models to interact with external software systems, APIs, databases, and code interpreters to fetch data and perform tasks beyond their fixed training data.",
+   "sources": [
+    {
+     "title": "mds-lab.de",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuk8BQ-Sx6aL9u5soL8Gy3_3YXacRoaiW8qUcab92vEmw3OQZqIKG53z9KBKvWTU6wO-c7hiORpm6PZ8MoO2v131ggiSD6X1g4kkBQg8uTEf5vwzPwd9dcEJ-f6SHSFYYP5ObOvv1G"
+    },
+    {
+     "title": "liblab.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbhHrJJ-DQZYd6G-25Sh6rUO_GlpzeYZ1OuL_JyzLfaNXq3wydTX3AA3MTfmA0XaVRJTMUdwXFLeudCp4RSuORKGAqVCbFqEbLfNnX2hY9BPoZJFCsbTRa-fVorWleQL_QziV-A-tb4RUrreqP1FVS9e1T90Fk_-7B2XmJ5L2QbIaLvXmD"
+    }
+   ]
+  },
+  {
+   "claim": "The interface between a language model and a tool is usually defined by a schema specifying the tool's name, parameters, and expected return type.",
+   "signal": "PARTLY",
+   "fact": "Standard LLM tool/function schemas typically define a tool's name, description, and input parameters (using JSON Schema), but generally do not mandate an explicit declaration of the tool's expected return type within the schema itself.",
+   "sources": [
+    {
+     "title": "taku.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFf_2KMytUHrbNm1G6WCNmb_9XdFdDWy_j0AroCdnFgi2PqIwBj4QrNDLXg5VPC6rhLPHDbFG5Mq1VzouKg8P8FPU-FaXjOZ_teLTv35y7_jTD4A=="
+    },
+    {
+     "title": "openai.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7LZ2630ryzw-9oU5lFGVnVUwZCAMIB_7XHYfMlkD-ug5TaY3JJPRcM812iluV5Pq9ZhGnoW2A-FoGTERoQptNA9GWWLxZzhISH53uMtEVvgi1DhcUNxZW-li_5UE42XxvWhcKDKNJCxPjCLbURHDJgr654w=="
+    }
+   ]
+  },
+  {
+   "claim": "External tools used with language models generally fall into the categories of information retrieval tools, computation tools, and action tools.",
+   "signal": "CONFIRMED",
+   "fact": "External tools integrated with large language models are standardly classified into categories that include information retrieval tools, computation tools, and action tools.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8V93oqozNrLfZQmFbDUqPUJxSKBnC6iCLSmzudPQF2Ro83llEG5nUxvU0Qr-Rq5YijIr5zug35GyIujiqqI63ztLS8YwNWsYNHlTMeVaYCunO2gNNYvgcJ61iiPn0O0vYDB1JW7rJAv8sE1H2Pjx98CdGCrWYXA=="
+    }
+   ]
+  }
+ ]
+}

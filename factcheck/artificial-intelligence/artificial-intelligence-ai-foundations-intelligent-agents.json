@@ -1,0 +1,119 @@
+{
+ "id": "artificial-intelligence-ai-foundations-intelligent-agents",
+ "title": "Intelligent Agents",
+ "checked": "2026-12-27 03:21:55",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The notion of the intelligent agent became the organizing concept of much artificial intelligence research in the 1990s.",
+   "signal": "CONFIRMED",
+   "fact": "The notion of the intelligent agent became a central organizing concept for artificial intelligence research during the 1990s, heavily reinforced by influential works such as Stuart Russell and Peter Norvig’s 1995 textbook *Artificial Intelligence: A Modern Approach*, which structured the field around the design of rational agents.",
+   "sources": [
+    {
+     "title": "swoft.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYgwRufTVKTXpOK5lK8Mi-3UtpwuuM_jMvdxOUZEJSXnxbt5pkez29h3qCGMPX0-3p7ZLriEYlknoKsXvylkIYykwzZMGAFN6o4MN4lFM8E4iuxXwbzp_KPyx6qzibHlJuY_dVfdphsK-AVKXLFQvlnP3_Xt6TPYcVaXEKvGwr2j-CdTFkP5fgC8ZZM66kKVcejhAh6GGJuA6qfA=="
+    }
+   ]
+  },
+  {
+   "claim": "Stuart Russell and Peter Norvig popularized the agent framing in their textbook titled Artificial Intelligence: A Modern Approach, which had its first edition published in 1995.",
+   "signal": "CONFIRMED",
+   "fact": "Stuart Russell and Peter Norvig popularized the intelligent agent framing as the central unifying theme in their textbook *Artificial Intelligence: A Modern Approach*, which had its first edition published in 1995.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZLZH4WxdYRJ8pYfLAGHhCuuorHFGZEBfYwnbRit9x3TqwA_yGTkn6X03L8PkHeoeGzXPj-WCuCfWX0zfqEHa71hYEVyuzpPOfHMZ50ZVQ24IUcPybVLXhzS39DxbTjTHexJT3UCTlhCJIkPMuQ0h55k5ACrfu63ZqdLRh7N8="
+    },
+    {
+     "title": "rudyct.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzjbu79x2-5TiijVN1JJ-XVx5wwIVNAzn3gjwG1_ls28YDLrxlHTOcwnqRKvaYUEci5XM3xFKaezRW7fVQmBp-xb2gUUfb-W9wN38ggvkbTh4wV7MrooumENZioNOL5tcBjh6l8nw5Q5zaJLGuDEn5Amv0PgMPf6MzB2RdLoN9qz1z36UW-4gUrz2AxjWpIq_RqIdwMOSPhauE9p1jtdhBvPPBTzvBiwMB4hNKktEV9-QXsmVAGLauYDXL1TiSgl35dHwpPgPi"
+    }
+   ]
+  },
+  {
+   "claim": "The PEAS framework described in the textbook stands for performance measure, environment, actuators, and sensors.",
+   "signal": "CONFIRMED",
+   "fact": "As described in the textbook *Artificial Intelligence: A Modern Approach* by Stuart Russell and Peter Norvig, the PEAS framework stands for performance measure, environment, actuators, and sensors.",
+   "sources": [
+    {
+     "title": "upgrad.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQGS9B2AiMXc46IzH-pQIDOanO3CZpfyrlOicq61ETgSKGobdrRcpL4apHp-J5E01-lztbNLSWwKlDSkpz6iNM9lkLg0GXSqpjyUhvEzGb31WQ8ygvE0k08VNtLGY2TebkI8P0hw=="
+    },
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5j27Mvmu2LnlAsFaXN-34YtXCA1yPtJ7ZxS0lerdz_cllxhIC8TmVNgE0Vs571Aof_4v6adXKQzY9ShzHuVrPEU4KEyH0E-XmMrOkVWnwFvmVTjO__tirBgVI2sHENIWk4IIlB7aU2pEg5piQ88M_KQtPvdmdFCKzGBG_cSEz_hnArsbiQM-jtgj_UyJa1n_Xhrhz5kTlnySqhVPLvSc="
+    }
+   ]
+  },
+  {
+   "claim": "Simple reflex agents select actions based solely on the current percept using condition-action rules.",
+   "signal": "CONFIRMED",
+   "fact": "Simple reflex agents select actions based solely on the current percept, completely ignoring the rest of the percept history, by utilizing predefined condition-action rules.",
+   "sources": [
+    {
+     "title": "scribd.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyB-x-Ln8i4VU301pdDW-uA7rjJVC9Rp_0HE2VHHofFb6YkrBrM0Taq6ZyPDt_ORtv3JIZBSYiPYJHgq3JT3VcH5miugkIOPWwToJuzFWvDs5WL32T7LbzQPDNfDQaaqXxwaw-_2lPgrsig6twNCoCxVOK16YfERQ="
+    },
+    {
+     "title": "scribd.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk7UZoDjuo8_CNkcr0Q25Hr-Dwcr7e7zIVt48Eo-m7EQuB6d97A2Z6N7lGdzHbY5J9zHId81RtwF4OQuEkPMLMa8larfcmwfO5Kd_gArcqM9MdtTHAfCVqVtn9MqjHldJwks_bQSdc_f3vds22Ej3OWSN6GmKL7C0AzWojUpE="
+    }
+   ]
+  },
+  {
+   "claim": "Model-based reflex agents maintain an internal state that tracks aspects of the environment not currently visible.",
+   "signal": "CONFIRMED",
+   "fact": "As defined in standard artificial intelligence literature (such as Stuart Russell and Peter Norvig's *Artificial Intelligence: A Modern Approach*), model-based reflex agents maintain an internal state that depends on percept history to reflect unobserved aspects of the current environment.",
+   "sources": [
+    {
+     "title": "slideshare.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHloL4jNIWTzi4a2g2JAzDIac6pV59jxIPHEN-HKvPPLzG26TmEsU2j0a3SL1q-qEvywcrPuQffzjvrfaBq0E0m89Fpx2UKDSJFtk-lcHNbHqc8-S7MUfX1i1_VZ54lNY04wKkNF3lxanGIunXqmyhIfvTxZ6w3UGfSYzlyO1GmHO9mCOgsVlhDxL4F4iL9KYJfh-o="
+    },
+    {
+     "title": "github.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5DrJOgsZ4bQ4ZI-fYCF2Hq4HpQ0YztaWrn1N-XecjLb7svgSnZIYSIwHi5WNrpnubJOMK6t4vKUC0yLX-jWkInspMGycHJd5H44uEfNfPUrp4FMfGw_6i8UFzC3Q4PkAwWBxrmMpASZnsC1DmvBFyNLgUupEw2hvsxKeRIb_naEPWO7zpuPIVxfVKNKG3sU4t8M1W_Gg="
+    }
+   ]
+  },
+  {
+   "claim": "Utility-based agents assign numerical preferences to different states to choose among multiple goals or trade off competing objectives.",
+   "signal": "CONFIRMED",
+   "fact": "Utility-based agents use a utility function that maps states onto real numbers to describe degrees of preference or happiness, enabling the agent to handle conflicting goals and trade off competing objectives.",
+   "sources": [
+    {
+     "title": "berkeley.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9PbufGs5fh1B9whDwnECMgLUJz5jHcslinaxgw4wFwe6vMge7PwTTmK6ecePpW63k6_E5djGWX1wYAyXn7siSHFK9u-XBGN6-_ov2STe2OGItK3UBATuyBttldi-UrOR9CbVOphul0tolBfYjQUDHReoKsg=="
+    }
+   ]
+  },
+  {
+   "claim": "Learning agents typically comprise a performance element, a learning element, a critic, and a problem generator.",
+   "signal": "CONFIRMED",
+   "fact": "As outlined in Stuart Russell and Peter Norvig's textbook *Artificial Intelligence: A Modern Approach*, a learning agent is formally divided into four conceptual components: the performance element, the learning element, the critic, and the problem generator.",
+   "sources": [
+    {
+     "title": "stackexchange.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTH08MDfIbKeKvJFMRVhAwXJ5S2adwZrpPjDnC6vu75tMZZtgANfVnkOk7OGxHhDl_T2eoIA4HWj89p_UA2rY6FOnGdAeG9q0HEFGCzEQSRMMD7nKdBARLqfGtfCmMKgZbpzj3GfgUscQmL9lo-QxI13Al_5CmZQeDOA=="
+    }
+   ]
+  },
+  {
+   "claim": "Embodied agents such as autonomous robots and self-driving vehicles interact with physical environments using cameras, lidar, and motor controllers.",
+   "signal": "CONFIRMED",
+   "fact": "Embodied agents such as autonomous robots and self-driving vehicles utilize sensor suites including cameras and lidar to perceive their physical surroundings, and execute physical responses through components like motor controllers and actuators.",
+   "sources": [
+    {
+     "title": "deepchecks.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEygMGHDRL1zeY4x1JryavnNWfl-HV31RzodMLE0hRL7RoYaKRxYoNwGiomGQVK6TKK84EtSsbZxJi2aqNwGKEKlPNGzxveC3T7G9hQYL3kUQXal0PcByUwzMwugB3iL7BBQSHuIQ0="
+    },
+    {
+     "title": "latentview.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfTUHha6CglpCrEy8gKrQ9cV77SN6_6BCcMA0w324GuMfzkJLYh0whDhuf8jrQIoMeocqreGiSpxzCZsTnMHTy5dLvMvOaBLBFtt3MFZQIsWBdOERIPF_quj1r7s-DRZwfteCbvMQ3PwNZ"
+    }
+   ]
+  }
+ ]
+}

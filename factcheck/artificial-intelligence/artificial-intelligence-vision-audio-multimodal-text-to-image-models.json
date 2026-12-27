@@ -1,0 +1,127 @@
+{
+ "id": "artificial-intelligence-vision-audio-multimodal-text-to-image-models",
+ "title": "Text-to-Image Models",
+ "checked": "2026-12-27 03:41:04",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Early research into text-to-image models dates to the mid-2010s, when Scott Reed and colleagues generated small images from captions using GANs in 2016.",
+   "signal": "CONFIRMED",
+   "fact": "In 2016, Scott Reed and colleagues published \"Generative Adversarial Text to Image Synthesis,\" successfully generating small images from text descriptions using conditional GANs.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExeS_LB_FiD1WE6t7Vluo5WBVjzrH9S3gaAz0PuySQ-DVS4y5uRSN7FyJvlD98REWGG7sVJ_rkqjP1x20PaUPvj6yJdB_rtwJeZhWJwCFB9W1xoHLJJA=="
+    },
+    {
+     "title": "github.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkNXj8jX-3BaHZVVihRWo5aeW5NJLKpOlbvNMVie0TUNkxQA0gdRFpJGZu01oOv4SZv_WjFGqv0o3iNuSrHYcCM1xBo0ZpA3j8J68hv1u5yCGQF64a6FUjsrE="
+    }
+   ]
+  },
+  {
+   "claim": "Stable Diffusion was released in August 2022 by Stability AI together with researchers from LMU Munich and the company Runway.",
+   "signal": "CONFIRMED",
+   "fact": "Stable Diffusion was publicly released on August 22, 2022, as a collaboration between Stability AI, researchers from LMU Munich (specifically the CompVis group), and Runway.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEchvMcZS_mbYklbPoykSPulfkfmL5oREtnMJz7qqvwAXKhiyWNzdcTfUxAc_5QHDcr1BmBb50ISTO0L7wS5QBSeAonAYmcRTJFGtbQ95AKJ8UJ1YTo0ACkSh8C0oY-pCELYtt"
+    },
+    {
+     "title": "miraheze.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLqN44B34tvYThqyi32xWRi_1mDHRm7uiKG7yM6a-rAjaB-LindZR1Ij83Ow5uG6ikae0csAxbMxXCH6gp8f66CrVJSVUtkRUjc4hLMbprjhJin31zEi8aKvQ3qcJL122dFCg="
+    }
+   ]
+  },
+  {
+   "claim": "DALL-E was introduced by OpenAI in 2021.",
+   "signal": "CONFIRMED",
+   "fact": "OpenAI officially introduced DALL-E on January 5, 2021, via a company blog post as a deep learning model that generates digital images from text descriptions.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi4orGKcaCaYqxxzh3yScf2_mchIfvCKtcrWiTenymgluNEar4xn_nhjs5QwA8Dq10xnblQaRRisu6V_R9SPHNsqGz2yP-FL9WBipoLHcIzv--XG2fK2RXojY="
+    },
+    {
+     "title": "openai.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY7BwIAX7Xduq1KXSYqUzMTWteZ-or0yiUH8v2M0d9CaoheA9Sl1FCbOMf5gwhBbjhIqOoVexWZ7HVHDu1-jiPQ8S5gsvm8BVr0h65cJWTkG9ls5aMvQ=="
+    }
+   ]
+  },
+  {
+   "claim": "DALL-E 3 was released in October 2023 and integrated into ChatGPT.",
+   "signal": "CONFIRMED",
+   "fact": "OpenAI released DALL-E 3 in October 2023 and integrated it natively into ChatGPT for Plus and Enterprise customers.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1S6PaEOsEXpLBabdnoJyISf7VOgIsL8qA-S2FSh-wh_VhhUMKUoYapls3tc9Lqy4NdsVV1Saz1r-SVpRHgld5_vPMu7vg_bVJyFkSdlSHu-nvSkvlod1Z9TI="
+    }
+   ]
+  },
+  {
+   "claim": "Midjourney was launched in open beta in 2022 and operates through a Discord-based interface.",
+   "signal": "CONFIRMED",
+   "fact": "Midjourney officially launched into open beta on July 12, 2022, and initially operated exclusively through a Discord-based bot interface.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQTb-G3viA7VPw03dDn6PH9DYz5VqfccgUJLnG4X-j4K5GHR74uNY045LuI565Xzsh7fG0mcZNYAIS20TsrdIUjTdPB8S7keVeIJbrsBR1XIG-Or_0z1RBaM5IxIab"
+    },
+    {
+     "title": "geekflare.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAF89Rra82iiQev4DYG5rqjxjW38qceIr3n2ZsOFXmtPHBw0MSooneXxCo7KGTcI01VyCc5z-jB5U6FdfxwOAWPq9LtX6Kc1PAsXlBxYttmzmLOOhGXQXy539ZUTCKx17swUPaLdqscRL5_ncclw4vP0s="
+    }
+   ]
+  },
+  {
+   "claim": "Imagen was announced by Google Research in 2022.",
+   "signal": "CONFIRMED",
+   "fact": "Imagen was introduced and announced by Google Research's Brain Team in May 2022 via a research paper titled \"Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding\".",
+   "sources": [
+    {
+     "title": "vivarium.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXjiyUzivK06aB_-854o0k0gTf5IOlM66-nvyF2jkXKscpITbUHyvcqACF81X6jiz4g_IzvvicMI2kBQH9Dl4cVM-RUVXt-HyiCSPiU07JhqKS2pxEKz_E-bKXAoB6sw=="
+    },
+    {
+     "title": "miraheze.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0NwVQpEPQxgLc1slRqmqoaxb96yR8EIreeI0lOgkF6GfFUxcqtB9SBujyo46xO4Vb76YrHRw42di-xu9Z5BmrJOjYWjhNhpGIMWJBiV4n1BY7sYjOf9pncw=="
+    }
+   ]
+  },
+  {
+   "claim": "Craiyon was formerly known as DALL-E Mini.",
+   "signal": "CONFIRMED",
+   "fact": "Originally created in 2021 by Boris Dayma as an open-source model called DALL-E Mini, the text-to-image generator was renamed to Craiyon in June 2022 following a request from OpenAI.",
+   "sources": [
+    {
+     "title": "craiyon.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvAitMbZUPzU9Byhwr0yTQp_43g95c4SmwXkQ7T-ZdNC6y216aEyt4II5ZToIWl4WFaaTHHt7xs2kJfGN-hCL0Vziope04BMa7wDHpnimswA=="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnZ9iWgK71XMhOAlN3cT10cr4-fRwOiG4x09BIpCC8XWmfwACTXIdnvzJmNC-94NuEWkZwV2v37E_KIr6IbodLBn4inFFDwAHQALH0VYZDf5Q-h7hZxpsELnY="
+    },
+    {
+     "title": "miraheze.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdksotqwsGpJqBRjT9J9SBn8lMzI-XRuZJmXjDP-qoFwE3vjn49lnP9jpgsuAVtoSH3ZREbZ9qS9Liv3yxi4Tboyj-m3--1pXWh7o7xISc6UOVxW-_mS2Htyo="
+    }
+   ]
+  },
+  {
+   "claim": "Getty Images brought a lawsuit against Stability AI in 2023.",
+   "signal": "CONFIRMED",
+   "fact": "Getty Images officially initiated legal proceedings against Stability AI in January 2023 over the unauthorized use of its content to train the Stable Diffusion image-generation model.",
+   "sources": [
+    {
+     "title": "lw.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbAMDNu1j1NiRez7RUuuYW2q9XZpuNOGKKw3VTACh85qt6RALDwOCY5EUfUSC2ZxOsimhGAD-0zZzi4bERyP67rVkJFFzxnxP_BegNNgsFHrmDIS5nJ9sZEF0xOY3lnlbNDa_mD6cEafSMYltC7owOmjFage1lVcBarvYsp-022KA2I8vtgslDXSsEVhuQ24N7bg8OmgnTNEy2Uhpq2-_t5VMiZQc="
+    }
+   ]
+  }
+ ]
+}

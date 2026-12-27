@@ -1,0 +1,128 @@
+{
+ "id": "artificial-intelligence-vision-audio-multimodal-computer-vision",
+ "title": "Computer Vision",
+ "checked": "2026-12-27 03:37:09",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 7,
+  "PARTLY": 1
+ },
+ "claims": [
+  {
+   "claim": "Research into machine vision began in the 1960s.",
+   "signal": "CONFIRMED",
+   "fact": "Research into computer and machine vision officially took shape as an academic discipline in the 1960s, propelled by foundational milestones such as Lawrence Roberts' 1963 MIT thesis on perceiving 3D solids and the 1966 MIT Summer Vision Project.",
+   "sources": [
+    {
+     "title": "rework.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt9VKl5_Q-4EKiOdDsliCvh-L_jnmt2KL_EhNa_e_c4Ectjezl-M0wgzZYq3jJMl3IBHHEDVn1epojMxQh6kaHedPBSM4iWY3F07o97pf-9ddLh7u_1Jnq0kCX1ImGIfqnU_kBvM_47K5irEzno47jMR9AGmo0WKH4WPeqR7gdkX4JqqM8"
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaxjxy7YvJXQHCWPx0L8JTLIdBR6jh1THukhslQUmx0EIrQutcecBr6kDMO2hQE2QEIunpl5PfAZuPIHERnjnYm9k4qqGJRmikX2KtfljvB8DqY7QgJuj05EKaPWkT04DZ8Bg="
+    }
+   ]
+  },
+  {
+   "claim": "Larry Roberts wrote a 1963 thesis on extracting three-dimensional information about polyhedral block scenes.",
+   "signal": "CONFIRMED",
+   "fact": "In 1963, Lawrence G. Roberts submitted his Ph.D. thesis at the Massachusetts Institute of Technology titled *Machine Perception of Three-Dimensional Solids*, which laid foundational groundwork for extracting 3D information from scenes containing polyhedral block objects.",
+   "sources": [
+    {
+     "title": "case.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEoy6tqRZ_iC_gMUtbQdUIsyYdMltQ2KOKiNF95VT8fi5G8d5ZUADm-sRoxz3m3VCVt7hLQDtjgaG9vJZ5LsgBQsf9v3Lcn2JHA5IgtDDpl1rm2ZvWCutrbvws7UK2w2hOcDOvZ9zu9APOFJyXvLf9Xfm5kxrVIGvmV4w_NwBMa0YwqAxCJKftyAiqmsJ4lmSPP4-y39vJ7bY="
+    },
+    {
+     "title": "usthb.dz",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhPrjB0r1rB5uGP_RlP73ZcQxazSvPOYdJg5yuUS-zuv_27jLJAOVTbPTECW93qbEHxfuY_8KauERG-Nlm_hhcP-8scEIoaI2xCJ-TM421OPpLg-gbwZhrrbzz09UhuLldNixetaWX"
+    }
+   ]
+  },
+  {
+   "claim": "David Marr published a book titled Vision in 1982.",
+   "signal": "CONFIRMED",
+   "fact": "David Marr published his foundational book titled *Vision: A Computational Investigation into the Human Representation and Processing of Visual Information* in 1982.",
+   "sources": [
+    {
+     "title": "scirp.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGewg4uUcc5uM0mq-cXzSFhErbnrut-8QwAIv9HyD760WjBla5DYFfxjRDClwb3jwk53ehPPFeNoMw_nMUKgaA37em0sgyMJJQww3J0sD8DbaMchNm-wFK0s7nhuqCa_BHA8Yv2puH2x6PA-eVCc5A1sSu94Tol91Q="
+    }
+   ]
+  },
+  {
+   "claim": "Yann LeCun applied convolutional neural networks to handwritten digit recognition from the late 1980s.",
+   "signal": "CONFIRMED",
+   "fact": "In 1989, Yann LeCun and his colleagues at AT&T Bell Laboratories successfully applied convolutional neural networks (trained via backpropagation) to the recognition of handwritten digits and ZIP codes.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyoHNWIBLL6VSaaC0FCljD807P8gmwpHmHMXW5gylrDhwHyUeNqm6X_RcI-DIhrZz9NHVnjXBmjFf7knOnNoQK2zNEato6SIw3V7RxGZfMHvUrqe7XznGzrkX0ljI4oCPh"
+    },
+    {
+     "title": "lecun.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFj_oV-1ujeMc5hEfjfCRz_h71xS4EbFabietr3nZ4LcsVgjUdkJmAvxgjBbEXQ9ADO5Ofp8ygNYkPqbcwmFJAHDamegaX-TEnMobAQ_bE84RqSlv92uhXDAr4bi9Rh7ULlYhlTsqiNshY="
+    }
+   ]
+  },
+  {
+   "claim": "AlexNet won the ImageNet classification challenge in 2012 by a large margin.",
+   "signal": "CONFIRMED",
+   "fact": "AlexNet won the 2012 ImageNet Large Scale Visual Recognition Challenge (ILSVRC-2012) with a top-5 error rate of 15.3%, significantly outperforming the second-best entry's error rate of 26.2%.",
+   "sources": [
+    {
+     "title": "neurips.cc",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEr1ObTOv7HlKkJzDzA41xs-F_xEFaavmrmhYT6oV_v9ln46s7U3Vv4GIM-lHoJZsV7LmYaTN9WsVAaIwyBoFL4MQbmx4QRJ4oj-za0ZHufOpvzzC6P6-sxKZdyTzkgvVoAhla2OY0GD2kY7f_YHaGU7ZpWB7cXXieEdkfiAlN7jxkCYA_UkKalAb-dd5rR_LjcpgOzj1mMm4zFU0L_UaVg7PI="
+    },
+    {
+     "title": "turingpost.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFElGKdjpdOQSFxTFwx6Ql2rFiiFHWEJCZtQlw9dQYv99S6RBWf8vx5nY7XOAbjArfQELl2S3ik8QLVoabG229ytB5rMPfheDAZZFBud8Gcd_7bILeCpMFH6NUnkA=="
+    }
+   ]
+  },
+  {
+   "claim": "Image classification assigns a single label to an entire image.",
+   "signal": "PARTLY",
+   "fact": "While single-label image classification assigns a single label to an entire image, multi-label image classification can assign multiple labels to a single image.",
+   "sources": [
+    {
+     "title": "geeksforgeeks.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtvNKQz6Orc08hQ0I6fz06S9osrB4tZ8UIaLDaE89Yqh5nYoKxKwFskxsfrS4VKaLmUfMgV0O7GdKlzb7sde0XtYlPsdO9G7tDjnReuUsIX9dApZ_Jf5t7f6TsC2Sf63DdWd-0ov_t9_R2nQRQMNErCZlHXiuQt277XMXWCrhNl4Q="
+    },
+    {
+     "title": "supervisely.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmqrOZo58SO-xRNIvPPqAKGpy5prSx1K7PBGZR7RYiaRqWjG1SruYYXeLuwjk2-Wv6j-klVsSONFfvbWokyhfmaiOGfcTrq1SldfBMDLB1V3e52LneFS4YwnqG34FW80RELhiDa0N63ArD4DM="
+    }
+   ]
+  },
+  {
+   "claim": "Semantic segmentation classifies every pixel in an image.",
+   "signal": "CONFIRMED",
+   "fact": "Semantic segmentation is a computer vision task that associates a category or class label with every individual pixel in an image.",
+   "sources": [
+    {
+     "title": "geeksforgeeks.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmXrAtpkrnImF6rz0RTsELwnBZRwqNnBe5JzXMRPgZMATJUVqchoi53fVOK_BE08GZx24Ldmf6K-19Fze6wFkv-hWJI4Pp_mX8vbWQq1s7kKqAFj2VmkX-eQyZb-XVkiwE9RnL5QH3c1zEnhzU91V__bRpjE3B4Ko_uYvfzVvjbozo"
+    },
+    {
+     "title": "mathworks.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6rqzJy0stlh4cSkVVcrQeMN7Lm0AFQFQiJ7cLpW_YUkO2hrD-ktkrN6ooVM9g_W5XtFnZn95TFZETZwIpIrLFy9mIac1oz9X5LgTOSkd0UFa6pkLre0-IJ_dtF2eQiVN9NLp_R7xOnDsIaB4_w9J2x5ftxcYg0O-dIy_8GmpDlbjlrorahLo9pnLHj-No3AJ944gWhw=="
+    }
+   ]
+  },
+  {
+   "claim": "Instance segmentation distinguishes individual objects of the same class.",
+   "signal": "CONFIRMED",
+   "fact": "Instance segmentation is a computer vision task that detects and outlines each individual object in an image at the pixel level, explicitly separating multiple distinct instances belonging to the same class.",
+   "sources": [
+    {
+     "title": "roboflow.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9toMySIelQY3xga0T5DI94L0-06wVe0q-gAv3xYQdfyXTDgTyjUjuGpDonLi3dGpKED9XQ9pV8q1Iln-vDQ3spMuLiqrLuMwJUX_W7OlsKTTd10z4bpBUkD27fXopFPQYJnIiiw=="
+    },
+    {
+     "title": "geeksforgeeks.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEboHkn8UDacaYzLvFdx2JmNhYKddQLKb-vUFWWb710gFJgCQzb7IABu9HJJiT_mNetQ8Ow20Sz-AuFg641PSKm6FQQKeDsZdiB0se6gyDE1csigwoqjlOEJaqi2SUGnrUzuIJldO_Q3G7XZ4zD6oQVPlHu1obqtWS3XZRHtcvAqPbbUaedtzDIHnr7YAk9wkUisFg="
+    }
+   ]
+  }
+ ]
+}

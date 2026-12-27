@@ -1,0 +1,34 @@
+{
+  "id": "medicine-and-health-first-aid",
+  "title": "First Aid",
+  "path": [
+    "Medicine and Health",
+    "First Aid"
+  ],
+  "tier": "sensitive",
+  "markdown": "First aid is the immediate assistance given to a person suffering from a sudden illness or injury, with the aim of preserving life, preventing the condition from worsening, and promoting recovery until professional medical treatment can be obtained. It encompasses a range of simple techniques that can be performed by laypersons with minimal or no medical equipment. The practice is distinguished from definitive medical care by its temporary nature and its focus on urgent stabilization.\n\n## History\n\nOrganized first aid traces its origins to military medicine, where wounded soldiers required immediate treatment on the battlefield before evacuation to field hospitals. In the late 19th century, the development of ambulance services and civilian relief organizations formalized the teaching of basic life-saving techniques to non-medical personnel. The establishment of national first aid societies in Europe and North America helped standardize instruction in wound dressing, fracture immobilization, and resuscitation. Over the twentieth century, first aid training expanded into workplaces, schools, and community groups, becoming a routine component of public health preparedness.\n\n## Core Principles\n\nThe primary objectives of first aid are commonly summarized as preserving life, preventing further harm, and promoting recovery. Preserving life involves maintaining airway patency, supporting breathing, and sustaining circulation. Preventing further harm includes removing the casualty from danger, stabilizing injuries, and avoiding actions that could aggravate a condition. Promoting recovery covers comfort measures, wound cleaning where appropriate, and monitoring the person until emergency services arrive. First aid providers are generally advised to assess the scene for safety before approaching a casualty and to summon professional help as soon as possible.\n\n## Common Techniques\n\nFirst aid procedures address a variety of emergencies. For an unconscious person who is breathing normally, the recovery position helps keep the airway open. Cardiopulmonary resuscitation combines chest compressions and rescue breaths for a person in cardiac arrest. Severe external bleeding is managed by applying direct pressure to the wound and, when necessary, using a pressure bandage or tourniquet. Burns are cooled with running water and covered with a sterile, non-adhesive dressing. Suspected fractures or sprains are immobilized with splints or slings to reduce pain and prevent additional tissue damage. Choking is treated with back blows and abdominal thrusts when the airway is obstructed.\n\n## Equipment and Supplies\n\nA first aid kit typically contains adhesive bandages, sterile gauze pads, adhesive tape, antiseptic wipes, disposable gloves, scissors, tweezers, and a resuscitation face shield. Some kits also include burn dressings, triangular bandages for slings, and automated external defibrillators in public access locations. Supplies are selected for their ability to control bleeding, protect wounds from infection, and support basic airway management. Kits are commonly found in homes, vehicles, workplaces, schools, and public buildings, with contents tailored to the specific risks of each environment.\n\n## Training and Certification\n\nFirst aid training is offered by national societies, humanitarian organizations, and private providers. Courses generally combine theoretical instruction with practical demonstrations using manikins and training equipment. Certification often requires passing a practical assessment and may need renewal at regular intervals to reflect changes in resuscitation guidelines and best practices. Specialized courses exist for pediatric first aid, wilderness first aid, mental health first aid, and workplace emergency response. Legal protections for lay rescuers vary by jurisdiction, with many regions having good Samaritan laws that limit liability for those who provide reasonable assistance in good faith.\n\n## Limitations\n\nFirst aid is not a substitute for professional medical evaluation and treatment. Certain conditions, such as chest pain, stroke symptoms, severe allergic reactions, or major trauma, require urgent transport to a hospital. Providers are trained to recognize the limits of their skills and to avoid interventions beyond their level of training. Improper application of techniques, such as moving a person with a suspected spinal injury or applying a tourniquet incorrectly, can cause additional harm. Consequently, first aid emphasizes calling emergency services promptly and providing only the care necessary to stabilize the casualty until advanced help arrives.",
+  "related": [
+    "Cardiopulmonary resuscitation",
+    "Wound care",
+    "Emergency medical services",
+    "Triage",
+    "Bandage",
+    "Automated external defibrillator"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 03:52:21",
+  "gate_problems": [],
+  "fix_notes": [
+    "quellen: keine URL und keine [1]-Zitate (Quellen fehlen)",
+    "sensibel: volle Prüfung nötig"
+  ],
+  "mech_gate": {
+    "words": 650,
+    "h2_sections": 6,
+    "has_url": false,
+    "has_citation_1": false,
+    "verify_count": 0
+  }
+}

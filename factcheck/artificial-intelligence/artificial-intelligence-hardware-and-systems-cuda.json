@@ -1,0 +1,136 @@
+{
+ "id": "artificial-intelligence-hardware-and-systems-cuda",
+ "title": "CUDA",
+ "checked": "2026-12-27 03:24:49",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 7,
+  "PARTLY": 1
+ },
+ "claims": [
+  {
+   "claim": "CUDA was developed by Nvidia as a parallel computing platform and application programming interface model.",
+   "signal": "CONFIRMED",
+   "fact": "Developed by Nvidia and officially released in 2007, CUDA (Compute Unified Device Architecture) is a parallel computing platform and programming model that allows developers to use graphics processing units for general-purpose processing.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIibB0FxaKhQhKlaax80QqjgH4mGOUjtsbq9IXqcYZA2EK4mdgt-Zbe4C4Shh_GNKhGKoKI4q3i16GOSDBo8xwTl6EKitRM_DJZuFSNjbrFt1DKut5f6N3"
+    },
+    {
+     "title": "gitconnected.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoALy7nVCJY0CYJlV60hLzQvctQCtzihN4ikDsjRB__-aOybEc4eOyFRFt9SsXCiVRzECioU7olv4MKRRRXTF_5v6cxm61QicDJ3CBWmmf8YCMnNJRYvXso_tDh_3jtaViPAn8kXnFi6VmgPr0D9BS56ZAWGzq7nS77jtQw9KKQgoaHTPGWH38RMzsduLN4W5ZPftYIANCj-yV9Virh9OC"
+    },
+    {
+     "title": "gmicloud.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwjh08zvyjXOAdjiJcxz2cPiSbUV2WWJsmGdcoXRbWC1ILEkP6xRcpxLFMryOkAE5VbcXUirFAvQAUnrqHf-XjyFegqHRiIfT9R95L-lwZh6meW-IF7mMsmNFKDuq88NOGp4NR5_8MJJCrUEBzsAzM7gtnFliVd4WhOec_3JHRhhNu"
+    }
+   ]
+  },
+  {
+   "claim": "Nvidia announced CUDA in 2006 and released it in 2007.",
+   "signal": "CONFIRMED",
+   "fact": "Nvidia officially unveiled and announced CUDA in November 2006, and subsequently released its software development kit and version 1.0 to the public in 2007.",
+   "sources": [
+    {
+     "title": "nvidia.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsVc5i-yx075m_5PCnQVbtU0X2lCoBa3ytx_HY3wxABmOue1xBjV21UiVq-RoVMkFJGtI2IU68gMptXZoGdMiA83vBbG2koWKc_aqNlMfRkp72YS02V_CbmdTvwR5YUnMayw=="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXGQN_aPFICJz22fx7xguY2p9POIp4bcf266Aol2A944tplDDtdI5A8vTuX2LDuIU2NVVoBSiYbnve0r9l-feZNyngIlj4gdjr_v0k5lFpnI2yJHO1qY3r"
+    },
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNAd-1IQ5UIVgn_-RLkdg7ePqmmAG7j2w7_lYX70zXiicTZVqA5zGSfsa6zu5HnpFsCIQfd7bMVqWHzktnmO6NDYgOuMPQ1Pxv0qYOshdujZcCNO-fZJdKry5D77LlB-8="
+    }
+   ]
+  },
+  {
+   "claim": "The CUDA project grew out of research at Stanford University led by Ian Buck.",
+   "signal": "PARTLY",
+   "fact": "While Ian Buck led research at Stanford University on general-purpose GPU computing and developed its precursor, Brook, CUDA itself was subsequently created and developed at Nvidia after Nvidia hired him in 2004.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkYlz81R2kY7nGMjCv2Rw3KS88AUZLRGWNm6Q45BUSofPgMR9s-ZFuWt8zfNkAHPT_2HaFC-tZMgb4iinzFQEFIvSUjwaFHeqC9eK20L_FjtM8b4sFIJJu"
+    }
+   ]
+  },
+  {
+   "claim": "Hardware support for double-precision arithmetic appeared in 2008 with the GT200 generation of GPUs.",
+   "signal": "CONFIRMED",
+   "fact": "Hardware support for double-precision floating-point arithmetic was introduced in NVIDIA's CUDA architecture with the GT200 (GeForce 200 series) generation of GPUs released in 2008.",
+   "sources": [
+    {
+     "title": "jacobfilipp.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUeZ0qeACwUlOpzlEB0eQYvo7uXTP2WSZojiYd0-A-92SJ9sORg2suyMFa29HhHltXU02Lupo6PImtFpFxK9GUtMZ97m0_VSW_A8eNphqqXmeBGPJZ8hIf4IwSNFT8UStPOgYDJap6uAJ78i4yvH_dsn7j"
+    },
+    {
+     "title": "hotchips.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFn3L2CrsjsrjMHeyiaCRYrcHaziQOF4vWTYMMUWultViej1zRBItvaMrHhK-pMm8c__3rx1LfoEmDwhOjQg89kJ_QTDxDRGv264QFEh94q5TA-DIR5tCbe6YkqvvKgLMGm7UfPyYmzY3jnKgJKr1J1iviTAOLfBiAfHrtvOJQdAFC-6I0w_qjz"
+    }
+   ]
+  },
+  {
+   "claim": "Nvidia added tensor cores beginning with the Volta architecture in 2017.",
+   "signal": "CONFIRMED",
+   "fact": "NVIDIA first introduced Tensor Cores with the Volta architecture, launched in May 2017 with the Tesla V100 GPU.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjlLQnWrnPzIh8jCF_gQVptgI2PUwtQsr8RaUy2eO842km7DUpn7YEEcIhJ-dQFs15F77_ldi-moLKQkNYnnUjj4L1BgrSIyloysO1iF9O3r4cRWyp4FXShJmUWMNYNbSiH6qBeN1gUcR-IZU="
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCSwH36K8AxdTJpMLtH16QJ5iRAo9Bgk5zW4TNX42nnt2vOWubxgFK7urfQE-6TH6ke_lPo_pxM0CyvKcFCR24M7hn3kGG9QuzEQYfpuu0xNCrJGMLUOqb"
+    }
+   ]
+  },
+  {
+   "claim": "OpenCL is an open standard for cross-platform parallel programming supported by multiple hardware vendors.",
+   "signal": "CONFIRMED",
+   "fact": "OpenCL (Open Computing Language) is an open, royalty-free standard maintained by the Khronos Group since its initial release in August 2009, designed for cross-platform parallel programming across heterogeneous hardware from multiple vendors.",
+   "sources": [
+    {
+     "title": "khronos.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM1TadNDOY2BX0wYBP8tOQXjqQqkR26HvLt1eeyEVntFioGRXoQKobp4zom6yCbul24_eLL-xuk9Qn78quxA_ycKH2eqZU2TKBaoim1vCxqMojg6Ck"
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3ewByTLCblqM1GiavXST0rIwrW4LkeNEBKXWCtd_GXcOq0zF117KiGsI_UNnP7zBboOUdk2BoiDGhOePVmpoovp3XygN3k6ov3MxcwszsCdIWWgAHxQo4yU4="
+    }
+   ]
+  },
+  {
+   "claim": "SYCL is a standard maintained by the Khronos Group and used in Intel's oneAPI.",
+   "signal": "CONFIRMED",
+   "fact": "SYCL is an open standard maintained by the Khronos Group and implemented in Intel's oneAPI (specifically through compilers like the Intel oneAPI DPC++/C++ Compiler supporting the SYCL specification).",
+   "sources": [
+    {
+     "title": "khronos.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeeUEEIYkrkRJ5y3KiIod39NmmBSO7_w2Bb9ByGqjHLadj3zijgBBoTpFhW0EzSXCv9xCopX5sXeGf1i6bf-2OkBgyvdm8lrfC9zIR1GEOPiJLIA=="
+    },
+    {
+     "title": "intel.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHZxJsBvg5Mjs28D9yWAY9BymfSdtGq0aD6kvIxUzjXYiTLSMnVlWgboukn2xJAdHS7igvaZ02r7_jirsAKhURAVvF4RvxaTq3uSK3RvNbTEFJJwL9GGr-1gr03ApkTUkCHFwitljyf8MzsXTbD57McvI7RUvnr3L39EwKuLQ7JKfKmMzZ1U37VpWVQSwIry5OgJdQefaEutNUDyck2O3m5DaoR66Qevb-OkTsnQnu_QOI"
+    }
+   ]
+  },
+  {
+   "claim": "AMD's HIP is part of its ROCm platform and allows CUDA-like source code to be compiled for both Nvidia and AMD GPUs.",
+   "signal": "CONFIRMED",
+   "fact": "AMD's HIP (Heterogeneous-compute Interface for Portability) is a C++ runtime API and kernel language included in the ROCm platform that allows developers to write portable code and compile it to run on both NVIDIA and AMD GPUs.",
+   "sources": [
+    {
+     "title": "amd.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtoYmFRe-Ebu9bYP9_6gncqgOmtBC7OgU23VunQr0D8tAUsxC2YNtTlL8o3g7ISKy6v7DQENn4zKHY3SCIeF635R63rwY_WZyy-yweQ4kfiDqJzBPQoeHhyhlX8te1O5lCFTD0rV5hOFRVksDSAXFk4cTkrsbqRgn4yDrdKzd0adH-z9E="
+    },
+    {
+     "title": "gpuopen.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECjSdaNVvIenVx2AksuqSteV-kcY-blDEdi6dbgjv6yyzjP27-7N2hVmklXvf1th68pBimW_ZvuSMg8x_lrtd47AchvuF4dH-8vXg6zZNSlGOCOFiWkyD0GO6HAksqerol453ca5YqNG92SxQcGYdFTx92gg1gaLmtYQ=="
+    }
+   ]
+  }
+ ]
+}

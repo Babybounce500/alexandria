@@ -1,0 +1,143 @@
+{
+ "id": "artificial-intelligence-machine-learning-reinforcement-learning",
+ "title": "Reinforcement Learning",
+ "checked": "2026-12-27 03:31:56",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Richard Bellman introduced the principle of optimality and the Bellman equation in the 1950s.",
+   "signal": "CONFIRMED",
+   "fact": "Richard Bellman introduced the principle of optimality and dynamic programming in papers and reports during the 1952–1957 period (with foundational work starting in the early 1950s at the RAND Corporation), culminating in his 1957 book *Dynamic Programming*.",
+   "sources": [
+    {
+     "title": "othor.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWmyiSHbPXsOUCwZkvlsK8qRacNv7fx7k8rj9af18uVPiMs13zCBe2HY2Da9jMac_0NiQST5fE71HIBMwz-Tr94MJzsRHVjVClZhyZ4D1a78Vnk-M5EgckUDHPoGiaBORK3xofwTmfcGia9g=="
+    },
+    {
+     "title": "jerrycards.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0fOyAOf5oYpgSJuQtFnNtBkYvbPgjD2zclESmVypASSgKnqlBb6CM2mUNJkV_0s6D4X6G9_jD6K_gvIBficq49waRXU3-qClpdyqlzWYLENO6-D3UKjM2Tw2lbnV1p3T3SL6aBm2orX1ouu9LrGZRP4GV7hyILeMBnrNm7ZFTyNwbwiEYnLcaRi9ap3Gg0EOcs7wqdGLPZc04cYoE"
+    },
+    {
+     "title": "dailydoseofds.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNVjqqjeeCW8A8yXTz0AMu_JN5QNkefhBUQzOL5G_h91H19ZN_fFA5P03Q0tkOP7OJHl6qhlr2PjkigTUbbqmRAAxg_Wnz9_fbPMr9ZasdYd_bEMwHbERldHhstsIqULBi8Qqg"
+    }
+   ]
+  },
+  {
+   "claim": "Temporal difference learning was formalized by Richard Sutton in 1988.",
+   "signal": "CONFIRMED",
+   "fact": "Richard S. Sutton formalized temporal-difference learning in his foundational 1988 paper, \"Learning to Predict by the Methods of Temporal Differences\".",
+   "sources": [
+    {
+     "title": "incompleteideas.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2NDKl8_fHS2ScWCDocD2nO96J9EEPxgsznNtS3Tu3thL1YIJvdshtHTkT5Ezcltg3RZowaoVMMwZkM4LNZePfb-bABqLOFklZTvCSbDFCyStyYsX1Dki13eudzSALUz-x5tahofp6Rj4qX5IlLy3kFg=="
+    },
+    {
+     "title": "jerrycards.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNyvPZ4N88GNSaFCV3d_MhiAfI-lw-8o0o_0foVS2ReMZ2xBpIz13NBmHeFew2JzWWjbBgZTzQ6fqUglOjEOWQOzck6xpFQgNdePRtHoTPr59BCuGTEZeGvRLeKT5lkQPQddFGcvHoXpd_WdQ7BuMcXI3rXZBZme3NxFi-hFpH9J_EsxFeI1Rwf_NMMNVL4SKEDw=="
+    }
+   ]
+  },
+  {
+   "claim": "Q-learning was introduced by Chris Watkins in 1989.",
+   "signal": "CONFIRMED",
+   "fact": "Q-learning was introduced by Christopher J.C.H. Watkins in his 1989 Ph.D. thesis titled *Learning from Delayed Rewards* at Cambridge University.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHb-QwmRZvckaF5YBiz4u36tPo27QRXpJujRsksnJyAbmo1HHZmqXhTTpBP3Mb86TbuSlb1iL0IZy62QLf4bpuf3P7ML5vx0iQNNdWo_8p1Cx_fUnwlPnFbygGAUkSj"
+    },
+    {
+     "title": "rhul.ac.uk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3uAYZASfOxzljAluh_eACrougqbvsO162kZP-iVh4joXZAdKtMGuFpDXv754Vq0QlpCyTKW_cpmA_nf479GgGpVijFoCyJCfPmWEjh5rhIQNVxGSj1HQlUGxE"
+    }
+   ]
+  },
+  {
+   "claim": "DeepMind developed a deep Q-network that tackled Atari video games in 2013 and 2015.",
+   "signal": "CONFIRMED",
+   "fact": "DeepMind introduced the Deep Q-Network (DQN) in a landmark 2013 arXiv preprint (\"Playing Atari with Deep Reinforcement Learning\") and published an expanded version in the journal Nature in 2015 (\"Human-level control through deep reinforcement learning\"), demonstrating that a single agent could master Atari 2600 video games directly from raw pixels.",
+   "sources": [
+    {
+     "title": "centerconsulting.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4_Ng0JDcdQAJWADGmguITx1dz3Ly-ItYmSIoDwh87AIVPFMBV6ZArilFVKHt_cNslU9_OfiJ11dwbMm4yAAIB08t4VUb6HCd6y41Y3wKrZJysMuSiO9C3XcKl3lFw3BKFNsN3xNeLZnOkqy6DB-K9O1SWQZp5DEUcSLI="
+    },
+    {
+     "title": "bitbootcamp.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKuLP5i5Cg1OQywVKI1o078ypOAOCHWu07xP5JwAQSX_-4L2EdtlV9jfuKgAmUgbhX9vcwhUiEYJe3Kaa5CEcDlmjmY3DJTrEw_yq6eOC8Wq_a3YGqmSoMtWg6KUYUVM21_ABlcVRt0ZNjGOaKf1yIhEobQWQ40IgXSgtmMxWQlvyMdp4v"
+    }
+   ]
+  },
+  {
+   "claim": "AlphaGo defeated Lee Sedol in the game of Go in 2016.",
+   "signal": "CONFIRMED",
+   "fact": "In March 2016, Google DeepMind's artificial intelligence program AlphaGo defeated legendary Go player Lee Sedol 4–1 in a historic five-game match held in Seoul, South Korea.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGMeVyw_mUwsXPZFdmpVBwKooPnSTJb-84c30_gPjLIslCS5wRwlgg2Dd1tbtDi0omEELA8XGpYTx-nPjOC5FrukUehnxwEfC5OzWnGNRRzIyRarJfqOj0k5N4ly5SLKCY19JKWu5afkdh4g=="
+    },
+    {
+     "title": "deepmind.google",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXhpQsipKOYl_eFIX-98bC9WL0w4EOEGMXK0ZIr9wj6ZTJphXmgWQKCoZ55ld0Eqj0cR1SGzlDFSLggBeSAJKfqY3GBYc1YAI630kyhkdVTL-QhBqDpl1a7AJI2Ndx"
+    },
+    {
+     "title": "eurisko.com.br",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5NI5BTechKHgADc3I0hHZuOexRYNFJPM8VTsTHHJPXp9sUZrQOaNnpCbbWY4_GBaH0FjN5F5CckeH6oHQ1yqZcbc55NoiiV7URN38MoN9BmzmyFY7BhzPPWRqsp4i69_lZMdbdxq11fNB3nP53CdbbwiciLQB-ln-tg=="
+    }
+   ]
+  },
+  {
+   "claim": "Reinforcement learning derives its training signal from the consequences of the agent's own actions rather than labeled examples provided by an external teacher.",
+   "signal": "CONFIRMED",
+   "fact": "Unlike supervised learning which relies on an external teacher providing labeled datasets, reinforcement learning trains an agent through trial-and-error interactions by deriving its feedback signal (rewards or penalties) directly from the consequences of its own actions within an environment.",
+   "sources": [
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_g4dkGp-E12VwXPx5sBlb98ChfwrCqjl-zSu39DnfI9OGzchvdpWvRwPtCzbK7HiY5eju2uBeMefz7jokauIwROJTw7dcT-DP1a5mPAj7Y7BUtQxTN6uAHbiKw7ukU7CBW204FYe_WJR5C6KE"
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzrcEe5V8imY4QLndhafHQh0bBzsy_6r3spnyTFRDeuxtFADV6EC4XuuHpA1uvjGEIXfrX50Jtrwv3Ci17cYS0GFIPKDRjmfttbIVyw7Q8vkM3eBkahWWUgjn61VrRZv4IptvcI6Iey3CVRvxGv0j_1OiV6oIH"
+    },
+    {
+     "title": "masaischool.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhbMzaQ0bhKmLNhTZEGnJx0wv8brlADWQx0aLdvEUguzt9VGVtGvYf8mu17V_g__CLinr06cTHhG3aph_n8kBBI29MV2fEYrpP15IXkPqWtNng6CxOYhyzl_4HkcHm035cnagbt7Co_u1ZXZySmznsT0Gpm5kfB5tR1NhqsiSu16pz-dFJxXaJ5L4="
+    }
+   ]
+  },
+  {
+   "claim": "Model-free methods learn value functions or policies directly from sampled experience without explicitly modeling the environment.",
+   "signal": "CONFIRMED",
+   "fact": "In reinforcement learning, model-free methods estimate value functions or policies directly through sampled interactions with the environment without building an explicit transition and reward model.",
+   "sources": [
+    {
+     "title": "github.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1MKjJJbB0E-XHfHiMSBPuIsKdPo2YhQE0sw-0VCGvMlu10lPSHdBDdOc9Be6nInpJ8yVu_x3YN9Lih_WSofaKTm_XJPOPbBRjaoM25TzbKSag7mwGTcrDE7xdjmA-FjbaLdoMwJU7_TlwJsPicjxsVcXZCc5feNs-IjBotZh8VHU3Xp9oBl3rW7mJ5TQvFQoIiB-VeHBbkmX9SenJVSZrmKK2WLg8ipjlSeNnJKPWYSyiH248xOXdiU7vS6W8CBDFp9D7BetJkwZ9f91rHS4Q8K2djdbx"
+    }
+   ]
+  },
+  {
+   "claim": "Actor-critic methods combine a policy component with a value function component to reduce variance in policy updates.",
+   "signal": "CONFIRMED",
+   "fact": "Actor-critic methods integrate an actor (which parameterizes and updates the policy) with a critic (which learns a value function to evaluate actions), using temporal-difference learning or value estimates to replace full Monte-Carlo returns and substantially lower the variance of policy gradient updates.",
+   "sources": [
+    {
+     "title": "geeksforgeeks.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8tPZGM-KLqwa8UagS40KTheTTdJs8I3Bh5gsMGzbfVVvOj9eSwuBxjThzJD3BMQjLdVM2KQNPlJhfI1_lGnmwOdtfhRPvi8CMbsmHcJpD4NNyedSVZ5lePt6orBCDqvYFbH30I14LJngws28LvPhNO5KXBFqYr7AsfCask2xz3jouGMl9KZvskgYl0KTaHyPBuAisR58="
+    },
+    {
+     "title": "reddit.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZOy3JndmHp7J09dxEHaviUaft_l67FRvvHOyC7U5-THfFlnE7oglb3yd26zO4zxHmb_rGoUnKb-oiyM_1yJX9IKLvBvkobHboREOq_ODMD-rPl7dwRKgUzuJn4KAvzeu7uUqd5ng0B0PUwO3pb07gvFcGA8lOVPN2Mzg5XJPARYX-FEjuVvseb45DHMgqxEA1HdA20WMkHEjPy6-KFfKPxZY_2Us="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlOYX1DvxFA-3cw9KNBnKgG7oQdmlJOtllP52H0gQZYcsH-E04oDWZviKD8dbl67OSrA8jB5UdLFW1EHDidHm717qaLPFX_djnoI2draqlKZWl6iMOh7d3vz6QNXwd7xx7OY9erxIJZqZxE2ZsXzWbw_NdH6usYipieWX7SRF6i1_3tpgU2N8dKlkoV_lvCF7j"
+    }
+   ]
+  }
+ ]
+}

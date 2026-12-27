@@ -1,0 +1,29 @@
+{
+  "id": "music-music-theory",
+  "title": "Music Theory",
+  "path": [
+    "Music",
+    "Music Theory"
+  ],
+  "tier": "normal",
+  "markdown": "Music theory is the study of the practices and possibilities of music. It encompasses the systems used to describe musical sounds, the methods by which music is composed and analyzed, and the conventions that govern musical performance. Rooted in both practical musicianship and academic inquiry, music theory provides a framework for understanding how elements such as pitch, rhythm, harmony, and form interact to create musical works. While often associated with Western classical traditions, music theory also includes the study of non-Western musical systems and contemporary popular music.\n\n## Fundamental elements\n\nThe basic building blocks of music theory include pitch, rhythm, dynamics, timbre, and texture. Pitch refers to the perceived highness or lowness of a sound, typically organized into scales and modes. Rhythm concerns the duration and placement of sounds in time, organized through meter and tempo. Dynamics describe variations in loudness, while timbre refers to the quality or color of a sound that distinguishes different instruments or voices. Texture describes how multiple musical lines or layers relate to one another, ranging from monophony to polyphony and homophony.\n\n## Notation and systems\n\nMusical notation is the visual representation of music through symbols. Staff notation, using a five-line staff and clefs, is the dominant system in Western music and encodes pitch and rhythm precisely. Other systems include tablature for fretted instruments, lead sheets that give only melody and chord symbols in popular music, and various graphic or solfège-based notations used in different traditions. Key signatures, time signatures, accidentals, and expressive markings provide performers with information about tonality, meter, and interpretation.\n\n## Harmony and counterpoint\n\nHarmony involves the simultaneous combination of pitches and the progression of chords over time. Western tonal harmony is built around concepts such as triads, seventh chords, functional harmony, and voice leading. Counterpoint is the art of combining independent melodic lines according to established rules, with species counterpoint serving as a traditional pedagogical method. Modal harmony, atonality, and extended tertian harmonies represent developments that expanded harmonic practice beyond common-practice tonality.\n\n## Form and analysis\n\nMusical form refers to the large-scale organization of a composition. Common formal structures include binary, ternary, rondo, sonata form, and theme and variations. Analysis is the process of examining a piece of music to understand its structural, harmonic, and thematic components. Roman numeral analysis, Schenkerian analysis (developed by Heinrich Schenker in the early twentieth century), and pitch-class set theory (systematized by Allen Forte in the 1970s) are among the analytical approaches used to study tonal and post-tonal music. Form and analysis help reveal how composers balance repetition, contrast, and development.\n\n## History and pedagogy\n\nThe history of music theory begins with ancient Greek treatises, in which the Pythagoreans linked musical intervals to simple numerical ratios. In the early eleventh century Guido of Arezzo promoted staff notation and a system of syllables for sight-singing. Johann Joseph Fux's Gradus ad Parnassum (1725) set out the species counterpoint still taught today, and Jean-Philippe Rameau's Traite de l'harmonie (1722) grounded tonal harmony in the notion of chords built from stacked thirds and their roots. The twentieth century saw the rise of atonal theory, serialism, and new approaches to rhythm and timbre. Music theory is taught in conservatories and universities through courses in ear training, sight-singing, keyboard harmony, composition, and analysis. Pedagogical methods vary widely, reflecting different aesthetic priorities and cultural contexts.\n\n## Global and contemporary perspectives\n\nBeyond the Western canon, music theory includes the study of raga and tala in Indian classical music, maqam in Middle Eastern traditions, pentatonic and heterophonic structures in East Asian music, and rhythmic cycles in African drumming. Contemporary theory also addresses jazz harmony, film music, electronic music production, and music cognition. These diverse approaches demonstrate that music theory is not a single fixed system but a broad field of inquiry into how humans organize and understand sound.\n\n## See also\n\n- Music\n- History of Music\n- Jazz\n- Gregorian Chant\n- Instruments\n- Classical Composers\n",
+  "related": [
+    "Music",
+    "Harmony",
+    "Counterpoint",
+    "Musical notation",
+    "Ear training",
+    "Music cognition"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v1",
+  "created": "2026-12-27 02:13:55",
+  "gate_problems": [],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Neu eingefuegt (ohne Quelle): Pythagoreer/Zahlenverhaeltnisse, Guido von Arezzo (frueh 11. Jh.), Fux 1725, Rameau 1722, Schenker, Forte (1970er).",
+    "Generische Geschichtsaufzaehlung durch konkrete Daten ersetzt; Ueberschriften vereinheitlicht."
+  ],
+  "quality": "freigabefaehig"
+}

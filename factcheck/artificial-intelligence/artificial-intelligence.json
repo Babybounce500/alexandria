@@ -1,0 +1,131 @@
+{
+ "id": "artificial-intelligence",
+ "title": "Artificial Intelligence",
+ "checked": "2026-12-27 03:42:06",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The term artificial intelligence was coined by John McCarthy in a 1955 proposal for a summer workshop held at Dartmouth College in 1956.",
+   "signal": "CONFIRMED",
+   "fact": "The term \"artificial intelligence\" was coined in a proposal dated August 31, 1955, authored by John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon for the Dartmouth Summer Research Project, a workshop held at Dartmouth College in the summer of 1956.",
+   "sources": [
+    {
+     "title": "stanford.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfOqTwxcM85rVaQFBm1B9bTINDDDPGLMwc9zKCojcICCmCyjS4M2YdJEqngRaTqpVA0AcGk6t5zo3ME-hhow3cepC1dLWgkN6KN0XK62KAi5wyy-3GqCtpCvIPK7SfWiP6r1_JCzvp23aeWqBFPA=="
+    },
+    {
+     "title": "aaai.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQNLk8jyYEMD8YlOR9EIE6xFz4HJ9zuWhpvuCm3KRzBI5wVmV5VqeEYZnWzdwsJHfyi1QfwxaBY6mZiURt8xacALIv6pnrrfHTnXC0KPozvdHuf0nJdqC24HLMn3ECCR6p2yTQxdvzx9pCsopfOFX0YBHlRgvGO8GKaVvc"
+    },
+    {
+     "title": "forbes.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiBKuZwYsIIl_2iHn7RQ-zXoKWn5O8xKBgptYRmXbAH20bDlnwQRRHeKs6BQRyD9ZP1jpaVe6ORdxJ2GC69DTyaBestcD6EL5rkzJ_gFRAdfAXApvZnI0aeK7VlWBiwx56ftS4Bxwyzm5cACv7de1AH_Fxa73XVZu4fQ0Y34CT31CWFLWZ_zMpZgg="
+    }
+   ]
+  },
+  {
+   "claim": "Alan Turing proposed the imitation game as a criterion for machine intelligence in a 1950 paper.",
+   "signal": "CONFIRMED",
+   "fact": "In his seminal 1950 paper \"Computing Machinery and Intelligence\" published in the journal *Mind*, Alan Turing proposed the imitation game as a replacement for the ambiguous question \"Can machines think?\"",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH65NR6XMY2EKoVMFcP3U2UnWPAw-P8WxJzuwCe2rn_5BS0FLfzCT2oeUoq2pdDDLgaka3oqjZ9GiWqnHXQqDLIAbBwZrm1L7L_0pQOCgFVYbyEUjnR6XKDEoIa2KrXCYsU_ZFzIoM="
+    },
+    {
+     "title": "uic.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcFAfKytEy8H5ShUAa_P_tg7rWpZiXCI5U0JDe_JXvzGYHCKH7JeR5q41R3-fE4fRNoSPMzXq50oXsziSI5mGLzb85uUxOqjDkBOP_BiUzsVnOW4cYBBLBXkRFTlrS6xRti1g1QkI4qvtI7PaCT7E="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRMuRNB7LcaKDwoBywIjFa7KRUjszyQC30clHmuzTUdGlU2dyYgTTCCch8-YJ8L5Vu2K3kD1jVJPcD1Fm1afrqW8FthQaJQpE8avgbDwJWdsbjJ2D2lDqRB_LDp-sYg2HtSlZJ5mkqEx13A4DX0IdEyBFYvCpLuw=="
+    }
+   ]
+  },
+  {
+   "claim": "The Logic Theorist was developed by Allen Newell and Herbert Simon to prove mathematical theorems.",
+   "signal": "CONFIRMED",
+   "fact": "Developed in 1956 by Allen Newell, Herbert A. Simon, and Cliff Shaw, the Logic Theorist was designed to perform automated reasoning and successfully proved 38 of the first 52 theorems in Whitehead and Russell's *Principia Mathematica*.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQbiv0FqkSRbOTEM-NSlGg-ZAdhQo3E8j8Nu5rZqsyJOS-QkP0BqPyRpG72Ni1XM1cOVUVNxZfoCoYNDaoCXkg4YEvlhgZskSyKhtwDjevmnT8e58JgVqSnzcfM24P1CRjjQ=="
+    }
+   ]
+  },
+  {
+   "claim": "Frank Rosenblatt introduced the perceptron, a type of artificial neural network, in 1958.",
+   "signal": "CONFIRMED",
+   "fact": "In 1958, American psychologist Frank Rosenblatt introduced the perceptron—an early artificial neural network—in his foundational research paper titled \"The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain\".",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-SgTNUrFj4znBKPYx_CH72MZdhdrEpn1FMlKMxNMilDRODYVyVvT0HKAUVd40KTubDqIN0_uwDG40e0ZjgqejSTlS-J2qCiougjiBsddOq6j9Kw3Y4H08ha8FG0yI-eep"
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFYs1dxqqK0UsYEWVHxE1zDgz7zSC0MVwP5tNCi3ftrgZcwq9Pic-DeyGct5ILpJoQqVzP7lwjcmmDbCxg6qaqRrqpQYEQBpuTX3ClJVdXS2CUGueBMWANB1-CiqhOv-8WKqGH1jUAQkdnfEeWSmJkt029ghSixqSevuRL8zM2KCOIDv5WY4Vj9YZK-_DN7A=="
+    }
+   ]
+  },
+  {
+   "claim": "Marvin Minsky and Seymour Papert published the book Perceptrons in 1969, demonstrating limitations of single-layer networks.",
+   "signal": "CONFIRMED",
+   "fact": "In 1969, Marvin Minsky and Seymour Papert published the book *Perceptrons*, which rigorously analyzed single-layer networks and mathematically demonstrated their limitations, such as the inability to learn functions like XOR.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmrKWbp9Go_EZmfyZ-xLuyN01g_e0s1aBDsjNn_IxSOIMozTCCY0-VtuZUJDSL7ebkjMuRoCpSO58Zo5dyqwrd4u1IYGOdu-EwisGerSSuKEUcdIjwDfqQ29XIl17KdU6SGOj3gpA="
+    },
+    {
+     "title": "storyofai.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJon-NCcTDKVQ5v7EzJFAH0HmfL0br95KgFrsi58D4WPFjRgBsGvKWwN5plMXbAwH9Xmb5gsqQdgIY4zMMq7PngK9Lp88_6tco1aESpWI0f48lZStsHdsXho7rLMiemnXYpgGwsYYy6w=="
+    }
+   ]
+  },
+  {
+   "claim": "AlexNet won the ImageNet competition in 2012 by achieving breakthrough results in image classification.",
+   "signal": "CONFIRMED",
+   "fact": "In 2012, AlexNet won the ImageNet Large Scale Visual Recognition Challenge (ILSVRC) by achieving a breakthrough top-5 error rate of 15.3%, significantly outperforming the runner-up.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaeZhLn87jKo-xQlin046ovDqGrg5_jNTQ3IPmStpcAqv6BP9YOMTbpOw2AGfgqNRAZYwVBxpEB2jXQq8HNCcQ_MiEdT3j1sd7DsJoAF71Wj5JuIXYrzKexs8J"
+    }
+   ]
+  },
+  {
+   "claim": "The transformer architecture was introduced in 2017 to process sequences in parallel using self-attention mechanisms.",
+   "signal": "CONFIRMED",
+   "fact": "The transformer architecture was introduced in the 2017 research paper \"Attention Is All You Need\" by Vaswani et al., utilizing self-attention mechanisms to process input sequences in parallel.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4fZsB33fxDna6oDipI5l6Aj9vRWjjHu0haH1VTiVDOF6QKYBDqc1bSs87A9mfwrQfP_DeJ9spGbKvKgxCA5rnJsjvjuDT9AlUs08XLBI4lQGp0PPIpz1nAC-ejy1Q4OTQUFPv4PKFQi8VO8GVW9KyoqpbjxacKVUs_YEuZAM4Jg8STGwtZhkDu0dGHXufym3FOEJmjdRE1B_gqqn4nFgPg9Lz3tlykaY="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEO5Rd7JVvmPFLfHrX4W58AAcxMsXgtULmnkKdjrSotjLxk6dYprLXLoLWeZRlgVUEUn0ACJjCgGReDP1N29SjU-I15HfrF_VYScxjMtZz15L1Oc3H2Z-0QKcItTtZoqpS8M_TtqKFtZC5cMYEPvDY="
+    }
+   ]
+  },
+  {
+   "claim": "DENDRAL was an expert system developed for chemical analysis using hand-crafted knowledge bases and inference engines.",
+   "signal": "CONFIRMED",
+   "fact": "Developed beginning in the 1960s at Stanford University by Edward Feigenbaum, Joshua Lederberg, Carl Djerassi, and Bruce Buchanan, DENDRAL was the pioneering expert system for chemical analysis that used hand-crafted heuristic knowledge bases and a generate-and-test inference engine.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEr8fcyGIwDBnIqe1M7BegqI7aiyAAxioPxfpK1v_0iDzYwYtr7Vst7-BsebsdCZZLQOKEa3Eyt-I5UsKREI6d44VRTb70_L4vJoGsM8WDfVaG7z7yHNb3cbQ-"
+    },
+    {
+     "title": "stanford.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3sdOCxDJzVTVokX4mI2FXzk5Qzd4hseSJMhzhDd2qW-Ushbkttpc4aoGfYbhrbEKam3MoPOHQDTLesreFhFCPzg9K1XSvcVerZT0f4T9SBZEUU5vFMy7DKSAw-g0Lz7MMHPhyxo5v-oC8"
+    }
+   ]
+  }
+ ]
+}

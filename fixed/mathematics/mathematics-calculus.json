@@ -1,0 +1,33 @@
+{
+  "id": "mathematics-calculus",
+  "title": "Calculus",
+  "path": [
+    "Mathematics",
+    "Calculus"
+  ],
+  "tier": "normal",
+  "markdown": "Calculus is a branch of mathematics concerned with the study of continuous change. It provides methods for analyzing how quantities vary and accumulate, using two principal operations: differentiation and integration. Developed in the late seventeenth century, calculus became a foundational tool in physics, engineering, economics, and many other sciences.\n\n## Historical development\n\nThe origins of calculus can be traced to ancient methods for calculating areas and volumes, such as the method of exhaustion used by Greek mathematicians including Archimedes in the third century BCE. In the fourteenth century, scholars at Merton College in Oxford studied rates of change in motion, laying early groundwork for the concept of instantaneous velocity.\n\nModern calculus emerged independently in the work of Isaac Newton and Gottfried Wilhelm Leibniz during the 1660s and 1670s. Newton developed his method of fluxions to solve problems in physics and celestial mechanics, while Leibniz formulated a differential and integral calculus with a notation system that remains widely used today. A priority dispute between their followers divided British and continental European mathematicians for much of the eighteenth century.\n\n## Differential calculus\n\nDifferential calculus studies the rate at which a function changes at a given point. The derivative of a function measures the slope of its graph at that point, representing an instantaneous rate of change. For example, the derivative of position with respect to time gives velocity, and the derivative of velocity gives acceleration.\n\nKey techniques include the power rule, product rule, quotient rule, and chain rule for computing derivatives of algebraic and transcendental functions. Differential calculus is used to find maxima and minima of functions, analyze the curvature of graphs, and solve differential equations that model physical systems.\n\n## Integral calculus\n\nIntegral calculus concerns the accumulation of quantities and the calculation of areas under curves. The definite integral of a function over an interval gives the net area between the graph of the function and the horizontal axis. The indefinite integral, or antiderivative, reverses the process of differentiation.\n\nThe fundamental theorem of calculus establishes the connection between differentiation and integration, showing that integration can be performed by finding an antiderivative. Techniques of integration include substitution, integration by parts, and partial fractions. Integral calculus is applied to compute areas, volumes, arc lengths, work, and probabilities.\n\n## Applications\n\nCalculus is essential in classical mechanics, where Newton's laws of motion and universal gravitation are expressed using derivatives and integrals. In electromagnetism, Maxwell's equations use vector calculus to describe electric and magnetic fields. Engineering disciplines use calculus to analyze stress, heat transfer, fluid flow, and signal processing.\n\nIn economics, calculus models marginal cost, marginal revenue, and optimization problems. In biology, it describes population growth and the spread of diseases. Statistics relies on integral calculus for continuous probability distributions and expected values.\n\n## Foundations and formalization\n\nThe early calculus of Newton and Leibniz relied on infinitesimals—quantities treated as infinitely small—which critics such as George Berkeley found logically suspect. In the nineteenth century, Augustin-Louis Cauchy and Karl Weierstrass developed a rigorous foundation based on limits, replacing infinitesimals with precise definitions of continuity, derivatives, and integrals.\n\nLater, Richard Dedekind and Georg Cantor provided a rigorous construction of the real number system. In the twentieth century, Abraham Robinson developed non-standard analysis, offering a formal logical framework in which infinitesimals could be used rigorously.\n\n## Related topics\n\nCalculus extends into several advanced fields. Multivariable calculus generalizes differentiation and integration to functions of several variables, introducing partial derivatives, multiple integrals, and vector calculus. Differential equations study equations involving derivatives and are central to modeling dynamic systems. Real analysis provides the theoretical underpinnings of calculus through the rigorous study of real numbers, sequences, and functions.",
+  "related": [
+    "Algebra",
+    "Geometry",
+    "Mathematical analysis",
+    "Differential equations",
+    "Physics",
+    "Isaac Newton"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 03:38:32",
+  "gate_problems": [],
+  "fix_notes": [
+    "quellen: keine URL und keine [1]-Zitate (Quellen fehlen)"
+  ],
+  "mech_gate": {
+    "words": 604,
+    "h2_sections": 6,
+    "has_url": false,
+    "has_citation_1": false,
+    "verify_count": 0
+  }
+}

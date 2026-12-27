@@ -1,0 +1,33 @@
+{
+  "id": "languages-and-linguistics-ancient-greek",
+  "title": "Ancient Greek",
+  "path": [
+    "Languages and Linguistics",
+    "Ancient Greek"
+  ],
+  "tier": "normal",
+  "markdown": "Ancient Greek is an Indo-European language that was spoken in the Greek world from approximately the ninth century BCE until the sixth century CE. It developed from earlier forms of Greek attested in the Linear B script and became the medium of a major literary, philosophical, and scientific tradition. Ancient Greek was written in several regional alphabets before the adoption of a standardized twenty-four-letter alphabet derived from the Phoenician script. The language is traditionally divided into major dialect groups, including Ionic, Attic, Doric, and Aeolic, each associated with particular regions and literary genres.\n\n## Dialects\n\nAncient Greek was not a single uniform language but a collection of regional dialects. Ionic was spoken in Ionia on the western coast of Anatolia and in the Aegean islands, and it formed the basis of early epic poetry. Attic, the dialect of Athens, became the dominant literary dialect in the classical period and was used for tragedy, comedy, history, and philosophy. Doric was spoken in the Peloponnese, Crete, and parts of Sicily and southern Italy, and it featured prominently in choral lyric poetry. Aeolic was used in Lesbos and neighboring regions and is associated with the poets Sappho and Alcaeus. A later form known as Koine Greek emerged after the conquests of Alexander the Great and spread throughout the eastern Mediterranean as a common lingua franca.\n\n## Writing system\n\nThe earliest surviving Greek writing appears in the Linear B script, used for Mycenaean Greek in the Late Bronze Age. After the collapse of the Mycenaean palaces, writing disappeared for several centuries before reappearing in the eighth century BCE in an alphabetic system adapted from Phoenician. The Greeks added signs for vowels, creating one of the first true alphabets. Local variants of the alphabet differed in letter shapes and in the inclusion or exclusion of certain letters, such as digamma and san. By the fourth century BCE, the Ionic alphabet had become standard in Athens and eventually throughout the Greek world. Ancient Greek texts were originally written without word spacing, accents, or punctuation; these features were added by scholars in the Hellenistic and Byzantine periods.\n\n## Phonology and grammar\n\nAncient Greek phonology included a distinction between short and long vowels, several diphthongs, and a set of stop consonants distinguished by voicing and aspiration. The language featured a pitch-accent system, in which the position of the accent could change the meaning of a word. Morphologically, Ancient Greek was highly inflected. Nouns, adjectives, and pronouns were declined for case, number, and gender, with five cases—nominative, genitive, dative, accusative, and vocative—and three numbers—singular, dual, and plural. Verbs were conjugated for tense, aspect, mood, voice, person, and number, and included an optative mood and a dual number that were lost in later stages of Greek.\n\n## Literature and major authors\n\nAncient Greek literature begins with the epic poems attributed to Homer, composed in a literary dialect that blends Ionic and Aeolic features. The archaic and classical periods produced lyric poetry, iambic poetry, tragedy, comedy, history, oratory, and philosophy. Major authors include the historians Herodotus and Thucydides, the tragedians Aeschylus, Sophocles, and Euripides, the comedian Aristophanes, and the philosophers Plato and Aristotle. Attic prose became the model for later Greek writing, while the Koine of the Hellenistic period carried Greek literature into the Roman era, including the Septuagint and the New Testament.\n\n## Influence on other languages\n\nAncient Greek vocabulary entered Latin through contact in southern Italy and Sicily and later through scholarly borrowing. Many scientific, medical, and philosophical terms in European languages are derived from Ancient Greek roots, often transmitted through Latin or directly in the modern period. The Greek alphabet served as the model for the Gothic, Cyrillic, and Armenian scripts. Modern Greek is the direct descendant of Ancient Greek, developing through Koine, Medieval Greek, and early Modern Greek stages, though it differs substantially in pronunciation, grammar, and vocabulary.",
+  "related": [
+    "Greek language",
+    "Koine Greek",
+    "Homer",
+    "Greek alphabet",
+    "Classical Athens",
+    "Byzantine Greek"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 04:04:39",
+  "gate_problems": [],
+  "fix_notes": [
+    "quellen: keine URL und keine [1]-Zitate (Quellen fehlen)"
+  ],
+  "mech_gate": {
+    "words": 641,
+    "h2_sections": 5,
+    "has_url": false,
+    "has_citation_1": false,
+    "verify_count": 0
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "economics-finance-business-management",
+  "title": "Management",
+  "path": [
+    "Economics, Finance, Business",
+    "Management"
+  ],
+  "tier": "sensitive",
+  "markdown": "Management is the process of planning, organizing, leading, and controlling an organization’s resources to achieve specific objectives. It encompasses the coordination of human, financial, material, and informational assets within businesses, non-profit organizations, and public institutions. The field draws on economics, psychology, sociology, and engineering to develop methods for decision-making, operational efficiency, and organizational design. Management is practiced at multiple levels, from frontline supervision to executive strategy, and is both an academic discipline and a professional occupation.\n\n## History\n\nEarly forms of management can be traced to ancient civilizations that organized large-scale construction, irrigation, and military campaigns. Systematic written guidance appeared in the works of Sun Tzu and Chanakya, who addressed administration, leadership, and resource allocation. During the Industrial Revolution, factory production created new challenges in coordinating labor and machinery. In the late nineteenth and early twentieth centuries, Frederick Winslow Taylor developed scientific management, emphasizing time studies, task standardization, and incentive-based pay to improve industrial productivity. Around the same period, Henri Fayol identified administrative functions such as planning, organizing, commanding, coordinating, and controlling, while Max Weber analyzed bureaucracy as a rational organizational form based on rules and hierarchy.\n\n## Functions and Levels\n\nManagement is commonly described through a set of core functions. Planning involves setting goals and determining courses of action. Organizing entails structuring roles, responsibilities, and reporting relationships. Leading covers motivation, communication, and leadership styles used to influence personnel. Controlling consists of monitoring performance, comparing results with standards, and taking corrective action. Some frameworks add staffing and coordinating as distinct functions.\n\nOrganizations typically divide management into three levels. Top management, including executives and board members, sets long-term strategy and organizational policy. Middle management implements strategy through departmental goals and supervises lower-level managers. First-line or supervisory management directly oversees operational employees and day-to-day work processes.\n\n## Major Schools of Thought\n\nClassical management theory focused on efficiency, structure, and formal authority, with contributions from Taylor, Fayol, and Weber. The human relations movement emerged in the mid-twentieth century after studies at the Western Electric Hawthorne plant highlighted the influence of social factors, group norms, and employee satisfaction on productivity. Scholars such as Elton Mayo and Mary Parker Follett emphasized participation, communication, and informal organization.\n\nContingency theory, developed later in the twentieth century, argued that no single management approach is universally effective; optimal practices depend on organizational size, technology, environment, and task characteristics. Systems theory views organizations as interconnected subsystems interacting with external environments. More recent approaches include total quality management, lean management, and evidence-based management, which integrate process improvement, waste reduction, and empirical research into managerial decision-making.\n\n## Key Areas\n\nStrategic management concerns long-term direction, competitive positioning, and resource allocation across the organization. It includes environmental scanning, strategy formulation, implementation, and evaluation. Operations management focuses on production processes, supply chains, quality control, inventory, and service delivery. Human resource management covers recruitment, training, performance appraisal, compensation, and labor relations. Financial management involves budgeting, capital investment decisions, and working capital oversight. Marketing management addresses product development, pricing, distribution, and promotion. Project management applies specialized techniques to temporary endeavors with defined scope, schedule, and budget.\n\n## Tools and Techniques\n\nManagers use a variety of analytical and administrative tools. SWOT analysis assesses strengths, weaknesses, opportunities, and threats. Porter’s Five Forces examines industry competition. The balanced scorecard translates strategy into performance measures across financial, customer, internal process, and learning perspectives. Gantt charts and critical path methods support project scheduling. Key performance indicators quantify progress toward objectives. Decision-support systems and enterprise resource planning software integrate data across functions to assist planning and control.\n\n## Education and Practice\n\nManagement is taught in business schools and universities through undergraduate, graduate, and executive programs. The Master of Business Administration is a widely recognized graduate degree in the field. Professional certifications exist in specialties such as project management, human resources, and operations. Managerial work requires technical, interpersonal, and conceptual skills, and practitioners often combine formal education with on-the-job experience. Ethical considerations, including fiduciary responsibility, stakeholder obligations, and corporate governance, are central to contemporary management practice.",
+  "related": [
+    "Business administration",
+    "Leadership",
+    "Organizational behavior",
+    "Strategic management",
+    "Operations management",
+    "Human resource management"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 04:00:22",
+  "gate_problems": [],
+  "fix_notes": [
+    "quellen: keine URL und keine [1]-Zitate (Quellen fehlen)",
+    "sensibel: volle Prüfung nötig"
+  ],
+  "mech_gate": {
+    "words": 662,
+    "h2_sections": 6,
+    "has_url": false,
+    "has_citation_1": false,
+    "verify_count": 0
+  }
+}

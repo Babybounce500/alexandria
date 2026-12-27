@@ -1,0 +1,24 @@
+{
+ "id": "artificial-intelligence-mathematics-for-ai-softmax-function",
+ "title": "Softmax Function",
+ "path": [
+  "Artificial Intelligence",
+  "Mathematics for AI",
+  "Softmax Function"
+ ],
+ "tier": "normal",
+ "markdown": "The softmax function is a mathematical function that converts a vector of real numbers into a probability distribution over predicted output classes. Each output value lies between zero and one, and all outputs sum to one. It is widely used in artificial intelligence, particularly as the final activation layer of neural networks for multi-class classification tasks.\n\n## Mathematical definition\n\nGiven an input vector z with components z₁ through zₙ, the softmax function maps each component zᵢ to an output σ(z)ᵢ according to:\n\nσ(z)ᵢ = exp(zᵢ) / Σⱼ exp(zⱼ)\n\nThe exponential function ensures that every output is strictly positive, while division by the sum of all exponentials normalizes the outputs so that they sum to one. The resulting vector can be interpreted as a categorical probability distribution over n classes.\n\n## Properties\n\nThe softmax function is differentiable everywhere, which allows gradients to flow through it during backpropagation in neural network training. It is invariant to adding the same constant to every input component, since multiplying every exponential by the same factor cancels in the numerator and denominator. As one input component becomes much larger than the others, its corresponding output approaches one while the others approach zero, making the function behave like a smooth approximation of the argmax operator.\n\n## Numerically stable computation\n\nDirect evaluation of the softmax formula can suffer from numerical overflow when input values are large, because exp(zᵢ) may exceed the maximum representable floating-point number. A standard stable implementation first subtracts the maximum component of z from every component before exponentiating:\n\nσ(z)ᵢ = exp(zᵢ − max(z)) / Σⱼ exp(zⱼ − max(z))\n\nThis shift does not change the mathematical result but keeps the largest exponentiated value at one, preventing overflow while retaining precision for smaller values.\n\n## Role in neural networks\n\nIn multi-class classification, a neural network typically produces a vector of raw scores called logits, one per class. The softmax function transforms these logits into class probabilities. During training, the network is commonly optimized using cross-entropy loss, which measures the difference between the predicted softmax distribution and the true one-hot encoded label. The gradient of cross-entropy loss with respect to the logits simplifies to the difference between predicted and true probabilities, making this combination computationally efficient.\n\n## Relationship to other functions\n\nFor binary classification, the sigmoid function is often used instead of softmax. The sigmoid maps a single real value to the interval (0, 1), whereas softmax generalizes this idea to multiple dimensions. When the input vector has only two components, softmax is mathematically equivalent to applying the sigmoid to their difference. The softmax function is also the gradient of the log-sum-exp function, a convex function used in optimization and statistical mechanics.",
+ "related": [
+  "Cross-entropy loss",
+  "Sigmoid function",
+  "Logits",
+  "Multinomial logistic regression",
+  "Neural network",
+  "Log-sum-exp"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 03:10:18",
+ "gate_problems": []
+}

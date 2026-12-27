@@ -1,0 +1,34 @@
+{
+  "id": "economics-finance-business-investing-basics",
+  "title": "Investing Basics",
+  "path": [
+    "Economics, Finance, Business",
+    "Investing Basics"
+  ],
+  "tier": "sensitive",
+  "markdown": "Investing basics are the foundational concepts and practices involved in allocating capital with the expectation of generating income or appreciation over time. Unlike saving, which typically preserves money in low-risk accounts, investing involves accepting some degree of risk in pursuit of higher returns. These principles apply to individual investors, institutions, and governments across markets such as equities, fixed income, real estate, and commodities.\n\n## Asset Classes\n\nThe primary asset classes used in investing include stocks, bonds, cash equivalents, real estate, and commodities. Stocks represent ownership shares in a corporation and may provide returns through price appreciation and dividends. Bonds are debt instruments issued by governments or corporations, paying periodic interest and returning principal at maturity. Cash equivalents include instruments such as treasury bills and money market funds, valued for liquidity and stability. Real estate investments involve physical property or real estate investment trusts, while commodities include physical goods such as gold, oil, and agricultural products. Each asset class carries distinct risk, return, and liquidity characteristics.\n\n## Risk and Return\n\nRisk refers to the possibility that an investment’s actual return will differ from its expected return, including the potential loss of principal. Generally, assets with higher expected returns exhibit greater volatility and risk. Common measures of risk include standard deviation and beta, which quantify price fluctuations relative to a benchmark. Investors assess risk tolerance based on factors such as time horizon, income stability, and financial goals. The relationship between risk and return is central to portfolio construction, as higher-risk assets may suit long-term objectives while lower-risk assets may preserve capital for near-term needs.\n\n## Diversification\n\nDiversification is the practice of spreading investments across different assets, sectors, industries, or geographic regions to reduce exposure to any single risk. A portfolio containing multiple asset classes may experience lower overall volatility than one concentrated in a single security, because different assets often respond differently to the same economic events. Diversification does not eliminate market-wide risk, known as systematic risk, but it can reduce unsystematic risk tied to individual companies or sectors. Mutual funds and exchange-traded funds offer diversified exposure by holding baskets of underlying securities.\n\n## Investment Vehicles\n\nInvestors access markets through various vehicles, including individual stocks and bonds, mutual funds, exchange-traded funds, retirement accounts, and annuities. Mutual funds pool money from many investors to purchase a diversified portfolio managed by professionals. Exchange-traded funds trade on exchanges like stocks and often track indexes. Retirement accounts such as 401(k) plans and individual retirement accounts provide tax advantages for long-term investing. Each vehicle differs in cost structure, liquidity, tax treatment, and minimum investment requirements.\n\n## Investment Accounts and Taxes\n\nInvestment accounts are generally classified as taxable or tax-advantaged. Taxable brokerage accounts allow investors to buy and sell securities with no contribution limits, but capital gains, dividends, and interest are typically taxed in the year realized. Tax-advantaged accounts, such as traditional and Roth retirement accounts, defer or exempt taxes under specific rules and contribution limits. Capital gains are usually categorized as short-term or long-term depending on holding period, with different tax rates applying to each. Dividends may be qualified or non-qualified, affecting their tax treatment.\n\n## Portfolio Management\n\nPortfolio management involves selecting and overseeing investments to meet specific objectives. Active management seeks to outperform a benchmark through security selection and market timing, while passive management aims to replicate the performance of an index. Asset allocation determines the proportion of a portfolio invested in each asset class and is often revisited as goals or market conditions change. Rebalancing restores the original allocation by buying or selling assets that have drifted from target weights. Investors may manage portfolios independently or delegate to financial advisors or portfolio managers.\n\n## Common Strategies\n\nCommon investing strategies include value investing, growth investing, income investing, and index investing. Value investing focuses on securities believed to trade below their intrinsic worth. Growth investing targets companies expected to expand revenues or earnings at above-average rates. Income investing prioritizes regular cash flow through dividends or interest payments. Index investing replicates the composition of a market index to achieve broad market exposure at low cost. Dollar-cost averaging involves investing fixed amounts at regular intervals regardless of market conditions, which can reduce the impact of short-term volatility.",
+  "related": [
+    "Stock market",
+    "Bond",
+    "Mutual fund",
+    "Asset allocation",
+    "Compound interest",
+    "Portfolio theory"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 03:59:56",
+  "gate_problems": [],
+  "fix_notes": [
+    "quellen: keine URL und keine [1]-Zitate (Quellen fehlen)",
+    "sensibel: volle Prüfung nötig"
+  ],
+  "mech_gate": {
+    "words": 698,
+    "h2_sections": 7,
+    "has_url": false,
+    "has_citation_1": false,
+    "verify_count": 0
+  }
+}

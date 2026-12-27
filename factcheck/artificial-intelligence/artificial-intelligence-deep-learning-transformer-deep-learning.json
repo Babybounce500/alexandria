@@ -1,0 +1,127 @@
+{
+ "id": "artificial-intelligence-deep-learning-transformer-deep-learning",
+ "title": "Transformer (deep learning)",
+ "checked": "2026-12-27 03:23:31",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The Transformer deep learning architecture was introduced in 2017.",
+   "signal": "CONFIRMED",
+   "fact": "The Transformer deep learning architecture was introduced in June 2017 by researchers at Google in the seminal research paper titled \"Attention Is All You Need\".",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaVwYpnv_TXdOXu_uye2Pfp7D_Ba_8op6PvsaVyWDvZYAg-vuFk17IWzSTpLnJkVfYVYvnUeeTpFj6pNhr_AdSJNLsNAuwvw9ObkpjfyKypn9IlZiPDKQj6W-qy2WRS4mgVjvow8InxUnS0lUN"
+    },
+    {
+     "title": "safeguard.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFad5NgF6PiyqzJY0xOiDoyv6cXnicCEXk5jATWX7TrH3XeD5Nu0ZoeGHsBRYCz-gxudGw1tXHeFUWV_sZbMVT2BO-oIL7SFLg1SFbtNaZ146ohFUdk59u25eQdhVVsupcpEbBaxnM7XAj7wTI-Z59sLJuj6ivyTsIeKO9Kdh3n1pwSSFcUD1DCWQ16AAdzwu_xdqo_gQE="
+    }
+   ]
+  },
+  {
+   "claim": "The Transformer was developed by Ashish Vaswani and seven co-authors at Google Brain, Google Research, and the University of Toronto.",
+   "signal": "CONFIRMED",
+   "fact": "The Transformer architecture was introduced in the 2017 paper \"Attention Is All You Need\" by Ashish Vaswani and seven co-authors while they were affiliated with Google Brain, Google Research, and the University of Toronto.",
+   "sources": [
+    {
+     "title": "neurips.cc",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7590cMzKMlic1MuAUB-Urk_RwZKn--CcKar8DVg52FbxjBbkrAoQ4qUvk22S2FHy1SE0FDQ2CuOtR1zEhFjYNuSpgfa5B0kWtfoZmTh_nVLQH9UZzanBh3_tRehAa4PqF1dkIdPhZKpNeguQBygyps-2z6QgjuRs="
+    }
+   ]
+  },
+  {
+   "claim": "The original Transformer model was described in the paper titled 'Attention Is All You Need'.",
+   "signal": "CONFIRMED",
+   "fact": "The original Transformer architecture was introduced by Ashish Vaswani and co-authors in the 2017 research paper titled \"Attention Is All You Need\".",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECGqaOTYXM7frkD0mI192cn9Lnveelo3WmnFxZjZCCW6dG8o7HGeS4dtJMzx9naoMLnNhMaTmVlyw9ihpInH_icLguBv1mE2S_i7wloTvnWY2U-M44oQ=="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5Orq1kTRjxyq7URlodCWQ7KYa3XfsSjXVpTh1T3GJBDbj2dOLhsEYaLj9oWM94f99xfq-Drg2-ouZl7SXPYVWRSm5paA-usocvLJeD1ezWumZxi4nGmZV9fOD9N0tQR4Z0mZZfXQekFmV79Lq"
+    }
+   ]
+  },
+  {
+   "claim": "Encoder-only models such as BERT were introduced in 2018.",
+   "signal": "CONFIRMED",
+   "fact": "The encoder-only Transformer model BERT (Bidirectional Encoder Representations from Transformers) was introduced by Google researchers in October 2018.",
+   "sources": [
+    {
+     "title": "vivarium.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7cHBy1NzuVqLMcUDQkc3dlwOUTPZYRjpURceOrjRWwqQJpvHpNuxofcbJcq_ZMq-T6n9z3Q8XrUSejfyqzoQFFOVbPG0Z4syh_1ABpJf0pM_gAoP8j2Co8oKtmYE="
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYbc3RIwzh1PurrMyyqZpwyA8YdR8vhkDzBym_BCEeXRkHr3ALZkF1AI2egDp5NajWngGBheHJ0-ESNzcJUYFHWFKFQCPTZUf9_94r239v23Hcw5O3-g=="
+    }
+   ]
+  },
+  {
+   "claim": "Decoder-only models such as the GPT series began in 2018.",
+   "signal": "CONFIRMED",
+   "fact": "The GPT series began in June 2018 when OpenAI released the paper introducing GPT-1, a 12-layer decoder-only Transformer model.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrAjSH3113SnXoYjLCxBzefBzOjPzk1V_iO1sxbFoSFuugHw0mXfe9ionFExGXkSkthSANuehsDoEuKWUyGA1IMJ02dZtH1yv7h6-9hA0jBKquASWB2KtLeQ=="
+    },
+    {
+     "title": "vivarium.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo4etyqpM1Qp-7UJ7RlzxkuRBWnJIrOq9bacnZNQWOzArXAjCH8bGQTnF5OZhRsNjr60MZJfr9_miNHhYLmriEtme02UAwgERhPg4VjKAecO2jtSbGxu-I30-4V_TH"
+    }
+   ]
+  },
+  {
+   "claim": "Encoder-decoder models such as T5 were introduced in 2019.",
+   "signal": "CONFIRMED",
+   "fact": "Encoder-decoder Transformer models such as T5 (Text-to-Text Transfer Transformer) were introduced by Google researchers in October 2019.",
+   "sources": [
+    {
+     "title": "vivarium.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMvcmWIglYKmZIfUTEyyKB2L2ONgvOuQuVvD-zsQw39mvyp4paG1JtYRx_E5SuID_jlM6foLedB-dHY8OqbNFtkimh9owcsjq5SthFB_ZKJj6gkRRIdg8rC2aj"
+    }
+   ]
+  },
+  {
+   "claim": "Vision Transformers were introduced by Alexey Dosovitskiy and colleagues in 2020.",
+   "signal": "CONFIRMED",
+   "fact": "Vision Transformers (ViT) were introduced in 2020 by Alexey Dosovitskiy and colleagues in their landmark paper titled \"An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale\".",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHa_VEs7yddEOmd4A1UCYzKGHR5UKfMU3Sf0yuKtvG1kkduT6E-PeKN2s7Ex1FRel36KJbjafJcA_PYIEv7B2JsSEUTpNlePaMIfpKAWRmtx7AZ_j2qFQ=="
+    },
+    {
+     "title": "bitbootcamp.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMWJmyWNBy1HLC51i0B-HKc7UHx-2JAjxieRYqNTcLGZwb6q19XfbYlKdB3Iamf6vCuaHqLASw5bzLODPrMcq2xarpGkIH3qWBRp4lXmokkuD3Q_--JjrEUg4VxrAHv9bhWu9Hg_l1ZuR-SRiF-4qSDI1D-voFUZrjKzbpk1o06QjxDjeb"
+    }
+   ]
+  },
+  {
+   "claim": "The original base Transformer model had about 65 million parameters, while the large one had 213 million parameters.",
+   "signal": "CONFIRMED",
+   "fact": "As detailed in the foundational 2017 paper \"Attention Is All You Need\" by Vaswani et al., the original base Transformer model had approximately 65 million parameters, while the large (\"big\") model had about 213 million parameters.",
+   "sources": [
+    {
+     "title": "lensaml.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFM7bOxJ8lSQt8LtUy1uO89uK3KRnEhN6ADY8SRoYpBUBd3PBGekr-RWlErlGRRtCZCCfib5oZdxX2tWAzl6NGeXTxQqqOVzXxU6uPQTTHwIRh3UaWfXw5FAR5axW0Wbt4="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCHLfH0_8S915ma0FYxVm8J0vqmp1FEJ3TpZx5aTolPQNbLYXQOvJem2tgCB3LuCREbfu37uiWwSIO8zedTaYtQACn5P9h0L81R6HDkU1oKga3deDpIBEUFSf9m0z6ridz1aV3G4wnIhGRT0SWpLQHtNPPgLVKOb9Wbp7hB9HJZh1Apg462Wr8vaGP"
+    },
+    {
+     "title": "safeguard.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6aAbsk0Nxm_JdsYh54hGrUxV5UWoUWm2tT4-FBB96QZ7FUc0Y9Q4tGOzbE2fvEpVkhaW8af-M8oqAtr33Q4dmJGBoRU_t9vsw6A7euo3BjlRunHGtcS2pqgjB4yClAdwSdg8xKMW2fZwVm95eJbmBaGbw2IHjy9koLjEfasI65d2v9bQ7jnNmAWg5tihY9fx827cUGA=="
+    }
+   ]
+  }
+ ]
+}

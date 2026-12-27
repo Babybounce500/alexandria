@@ -1,0 +1,24 @@
+{
+ "id": "artificial-intelligence-deep-learning-autoencoders",
+ "title": "Autoencoders",
+ "path": [
+  "Artificial Intelligence",
+  "Deep Learning",
+  "Autoencoders"
+ ],
+ "tier": "normal",
+ "markdown": "Autoencoders are a class of artificial neural networks trained to reproduce their own input at their output. They consist of an encoder that maps data to a lower-dimensional latent representation and a decoder that reconstructs the original data from that representation. Training minimizes the difference between input and reconstruction, typically using backpropagation and gradient descent. Autoencoders are used for dimensionality reduction, feature learning, denoising, anomaly detection, and generative modeling.\n\n## Architecture\n\nA standard autoencoder has three parts: an encoder network, a latent space or bottleneck layer, and a decoder network. The encoder compresses the input vector into a code of smaller dimensionality, while the decoder attempts to reconstruct the input from that code. The architecture is often symmetrical, with the decoder mirroring the encoder’s layer sizes in reverse. Connections are typically fully connected in basic implementations, though convolutional and recurrent variants exist for image and sequence data respectively. The bottleneck forces the network to learn the most salient features of the data rather than simply copying the input through an identity mapping.\n\n## Training Objective\n\nAutoencoders are trained unsupervised using a reconstruction loss. For continuous data, mean squared error between input and output is common; for binary data, cross-entropy loss is often used. The loss is backpropagated through the decoder and encoder to update weights. Because the target output is the input itself, no external labels are required. Regularization techniques such as weight decay or dropout may be applied to prevent the network from memorizing the training set and to encourage robust representations in the latent space.\n\n## Variants\n\nSeveral autoencoder variants impose different constraints on the latent representation. Sparse autoencoders add a penalty that activates only a small fraction of latent units, promoting efficient feature coding. Denoising autoencoders are trained to reconstruct a clean input from a corrupted version, which improves robustness and feature extraction. Variational autoencoders replace the deterministic latent code with a probability distribution, usually parameterized by a mean and variance, enabling the generation of new samples by sampling from the learned distribution. Contractive autoencoders add a penalty on the Jacobian of the encoder to make the representation invariant to small input perturbations.\n\n## Applications\n\nAutoencoders are widely used for dimensionality reduction and data compression, where the bottleneck representation serves as a compact encoding. In anomaly detection, a model trained on normal data produces high reconstruction errors for anomalous inputs. Denoising autoencoders clean corrupted images or signals. Variational autoencoders generate new images, audio, or molecular structures by sampling from latent space. They also serve as pretraining components for deeper networks, where learned weights initialize supervised classifiers.\n\n## Limitations\n\nA basic autoencoder may learn the identity function if the bottleneck is not sufficiently constrained, offering no useful compression. Reconstruction quality depends heavily on architecture, capacity, and training data. The latent space of a standard autoencoder is not necessarily continuous or interpolatable, which limits generative use without variational or other regularization. Training can be unstable for very deep networks, and results are sensitive to hyperparameters such as learning rate, bottleneck size, and regularization strength.",
+ "related": [
+  "Neural network",
+  "Dimensionality reduction",
+  "Variational autoencoder",
+  "Generative adversarial network",
+  "Principal component analysis",
+  "Representation learning"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 02:52:01",
+ "gate_problems": []
+}

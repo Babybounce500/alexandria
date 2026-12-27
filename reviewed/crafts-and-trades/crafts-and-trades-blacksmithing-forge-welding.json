@@ -1,0 +1,29 @@
+{
+  "id": "crafts-and-trades-blacksmithing-forge-welding",
+  "title": "Forge Welding",
+  "path": [
+    "Crafts and Trades",
+    "Blacksmithing",
+    "Forge Welding"
+  ],
+  "tier": "normal",
+  "markdown": "Forge welding is a solid-state joining process in which two pieces of metal are heated to a high temperature and then hammered or pressed together until they fuse into a single piece. Unlike fusion welding, the base metals do not melt; instead, they bond through plastic deformation and atomic diffusion at the interface. The technique has been used by blacksmiths for centuries to create tools, weapons, and structural components from wrought iron and steel.\n\n## History\n\nForge welding dates to antiquity and was the primary method of joining iron before the development of modern welding processes. Iron Age smiths used it to laminate blades, join tool bits to shafts, and fabricate chains and rings. In medieval Europe, blacksmiths employed forge welding to produce pattern-welded swords by twisting and forge-welding rods of differing iron and steel content. The technique remained central to blacksmithing through the industrial era, used in the manufacture of wagon tires, boiler plates, and agricultural implements, before being largely supplanted by arc and gas welding in the twentieth century.\n\n## Process\n\nThe process begins by cleaning the surfaces to be joined and applying a flux, traditionally borax or silica sand, which helps remove oxides and prevents further oxidation during heating. The metal is heated in a forge fueled by coal, charcoal, coke, or gas until it reaches welding heat, typically a bright yellow or white heat at which the material becomes plastic but remains solid. The smith removes the pieces, brushes away scale, brings the faces into contact, and applies repeated hammer blows or press pressure to expel slag and force the surfaces together. The common joint types are the scarf or lap weld, in which the ends are upset, tapered, and overlapped, and the butt or jump weld, in which pieces are joined end to end. Successful welding depends on achieving the correct temperature, clean interfaces, and sufficient mechanical force to create a metallurgical bond.\n\n## Materials\n\nWrought iron is especially well suited to forge welding because of its fibrous slag structure, which helps expel oxides and tolerate variations in heat. Low-carbon and certain high-carbon steels can also be forge welded, though carbon content and alloying elements affect the required temperature and the risk of burning or decarburization. Cast iron is generally unsuitable because of its brittleness and high carbon content. Dissimilar metals may be forge welded if their welding temperatures and thermal expansion characteristics are compatible, though such joints require careful control.\n\n## Applications\n\nHistorically, forge welding was used to make axes, knives, swords, scythes, chains, hooks, and wheel rims. It was also employed to join lengths of iron pipe and to attach steel cutting edges to iron bodies in tools such as plows and adzes. In contemporary practice, the technique survives mainly in custom blacksmithing, bladesmithing, historical reproduction, and artistic metalwork, where it is valued for producing solid joints without filler metal and for creating laminated or patterned steel.\n\n## Comparison with other welding methods\n\nForge welding differs from fusion welding processes such as shielded metal arc welding or oxy-acetylene welding because the workpieces never reach a liquid state. It requires no electrical power, shielding gas, or consumable electrodes, relying instead on a heat source, flux, and mechanical force. The joint forms entirely in the solid state, which can avoid issues associated with solidification cracking, but the process demands considerable skill to judge welding heat and to apply consistent hammering pressure. Compared with brazing or soldering, forge welding creates a bond between the base metals themselves rather than using a lower-melting filler alloy.\n\n## See also\n\n- Blacksmithing\n- Forge and Tools\n- Iron and Steel Making\n- Heat Treatment of Steel\n- Welding\n- Swordsmithing\n",
+  "related": [
+    "Blacksmithing",
+    "Wrought iron",
+    "Pattern welding",
+    "Bladesmithing",
+    "Solid-state welding",
+    "Flux (metallurgy)"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 03:24:15",
+  "gate_problems": [],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Neu eingefuegt (ohne Quelle): Stoss-/Ueberlappungsschweissung (scarf/butt). Ueberschrift vereinheitlicht; Text sachlich stimmig, ordentlich."
+  ],
+  "quality": "freigabefaehig"
+}

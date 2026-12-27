@@ -1,0 +1,33 @@
+{
+  "id": "biology-and-nature-evolution",
+  "title": "Evolution",
+  "path": [
+    "Biology and Nature",
+    "Evolution"
+  ],
+  "tier": "normal",
+  "markdown": "Evolution is the change in the heritable characteristics of biological populations over successive generations. These changes arise through processes such as mutation, genetic recombination, natural selection, and genetic drift, which alter the frequency of traits within populations. Over long periods, evolution can produce new species and account for the shared ancestry of all known life on Earth. The scientific theory of evolution by natural selection was first formulated in detail by Charles Darwin and Alfred Russel Wallace in the nineteenth century.\n\n## Historical development\n\nEarly ideas about the transformation of species appeared in ancient Greek philosophy and were later discussed by naturalists such as Georges-Louis Leclerc, Comte de Buffon, and Erasmus Darwin. Jean-Baptiste Lamarck proposed an early mechanism of evolution based on the inheritance of acquired characteristics, a hypothesis that was later rejected. In 1859, Charles Darwin published On the Origin of Species, presenting evidence for descent with modification and proposing natural selection as the primary mechanism. Alfred Russel Wallace independently developed a similar theory, and the two scientists presented their work jointly in 1858.\n\n## Mechanisms\n\nNatural selection occurs when individuals with heritable traits that improve survival or reproduction leave more offspring than others, causing those traits to become more common over generations. Mutation introduces new genetic variation through changes in DNA sequences. Genetic recombination during sexual reproduction shuffles existing variants into new combinations. Genetic drift causes random changes in trait frequencies, especially in small populations. Gene flow moves alleles between populations through migration and interbreeding. These mechanisms act on genetic variation within populations and can lead to adaptation, speciation, or extinction.\n\n## Evidence\n\nThe fossil record documents extinct organisms and transitional forms that link major groups of organisms. Comparative anatomy reveals homologous structures, such as the forelimbs of vertebrates, which share a common underlying plan despite different functions. Embryology shows developmental similarities among distantly related species. Biogeography explains the distribution of species through continental drift and dispersal. Molecular biology provides evidence through DNA sequence similarities, shared genetic code, and conserved proteins across diverse organisms. Observations of antibiotic resistance in bacteria and industrial melanism in moths demonstrate evolution occurring within human timescales.\n\n## Modern synthesis\n\nThe modern synthesis, developed from the 1920s through the 1950s, integrated Darwinian natural selection with Mendelian genetics. Key contributors included Ronald Fisher, J. B. S. Haldane, Sewall Wright, Theodosius Dobzhansky, Ernst Mayr, George Gaylord Simpson, and G. Ledyard Stebbins. This framework established population genetics as the mathematical foundation of evolutionary biology and explained how small genetic variations accumulate to produce macroevolutionary patterns. Later developments, sometimes called the extended evolutionary synthesis, have incorporated insights from developmental biology, epigenetics, and niche construction, though these remain subjects of active research and debate.\n\n## Macroevolution and speciation\n\nSpeciation is the process by which one ancestral species splits into two or more descendant species. Allopatric speciation occurs when populations are geographically isolated, while sympatric speciation occurs without geographic separation. Reproductive isolation can arise through behavioral, temporal, mechanical, or genetic barriers that prevent interbreeding. Macroevolution refers to evolutionary changes at or above the species level, including the origin of higher taxonomic groups, adaptive radiations, and mass extinctions followed by evolutionary recovery. The tree of life represents the branching pattern of common descent among all organisms.\n\n## Human evolution\n\nHumans belong to the primate family Hominidae and share a common ancestor with chimpanzees and bonobos. Fossil hominins such as Australopithecus and various species of Homo document the evolution of bipedalism, increased brain size, tool use, and dispersal out of Africa. Homo sapiens originated in Africa and subsequently spread to other continents, encountering and sometimes interbreeding with other hominin populations such as Neanderthals and Denisovans. Cultural evolution, including language and technology, has interacted with biological evolution in the human lineage.",
+  "related": [
+    "Natural selection",
+    "Common descent",
+    "Speciation",
+    "Population genetics",
+    "Fossil record",
+    "Human evolution"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 03:46:44",
+  "gate_problems": [],
+  "fix_notes": [
+    "quellen: keine URL und keine [1]-Zitate (Quellen fehlen)"
+  ],
+  "mech_gate": {
+    "words": 618,
+    "h2_sections": 6,
+    "has_url": false,
+    "has_citation_1": false,
+    "verify_count": 0
+  }
+}

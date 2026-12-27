@@ -1,0 +1,131 @@
+{
+ "id": "artificial-intelligence-machine-learning",
+ "title": "Machine Learning",
+ "checked": "2026-12-27 03:32:35",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Arthur Samuel popularised the term machine learning in 1959 by describing a checkers-playing program that improved through self-play.",
+   "signal": "CONFIRMED",
+   "fact": "In 1959, IBM pioneer Arthur Samuel published the seminal paper \"Some Studies in Machine Learning Using the Game of Checkers,\" popularizing the term machine learning by describing a program that improved its play through self-play.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL-olRCPQgddqHAb7rt7tK8hitAr77f1L1MfiLQWKtW_YFobuToZHSO04G_Sqdu1PSpW8plWV7jj9XrJNiVChWquptN3JWmQHfg72xcOB4vBKxxwgqzIr7ftGBACmmhaI="
+    },
+    {
+     "title": "centerconsulting.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOMcu5gUo1tYGIIwYmEdKiwm4VIm8LsRtiEr8mPFuhOyzvxl7rNPCdDzDgKiWGlBRurKk5pujVM56syOp70aczKnfZibttRSrgBUx7V-OcdwQ89t4QHZQCp0trEfTTlzcQZST_Pmjfs3GhHZsqY6Ex-NZRsynI5c7WYMLKoJaP6RW4AIODSHAzfGLuBqU="
+    }
+   ]
+  },
+  {
+   "claim": "Tom Mitchell published a frequently cited formal definition of machine learning in 1997.",
+   "signal": "CONFIRMED",
+   "fact": "Tom Mitchell published his textbook *Machine Learning* in 1997 through McGraw-Hill, featuring the widely cited definition: \"A computer program is said to learn from experience $E$ with respect to some class of tasks $T$ and performance measure $P$, if its performance at tasks in $T$, as measured by $P$, improves with experience $E$\".",
+   "sources": [
+    {
+     "title": "luc.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIGt967quscJUAXcLzNhAJG4zXg6UJjqAbyqciF29-HgZq8oZNIm1_Z6Adn-bu3vkhH11fUZ5l3gKiLrCCLcJfJ95OtmIaEmuDfX6hVxmFlEDMBoNayW6USIRq6WohkcdRAqwND_AnuCQv_03J-3nbJiCPmVrQMU6lr4ZqECovraIo0FXfdRNAGYt7huWUmLfzLji2pEJCZaUdUNdw1xYZbQ=="
+    },
+    {
+     "title": "wiley.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQrj4qo0TfTseJ2ZMkfbgeUdPJmBVFxOL0gNq0z2ftBxTY2tlOMP6G_cK_XRJZBpBk-S-xL-ngyUKSOkphUDKkNL7dtuowtovtn2x47oPBXA_jn6klVjUGt2zwwIymTOE-ksyv3yujYqZtwHPnlWkv2YxE4XL8i9zgGB2uqw=="
+    }
+   ]
+  },
+  {
+   "claim": "Frank Rosenblatt introduced the perceptron, a linear classification algorithm, in the late 1950s.",
+   "signal": "CONFIRMED",
+   "fact": "Frank Rosenblatt introduced the perceptron algorithm in 1957 and published his foundational paper on it in 1958.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBFRWcevoudJ0S67chUl6LttwbGhUhaj-WjpCr4taOBmrABpF0kEeckqrVbTASwnO4lkdcPy50jg8kqWCx8Kg6oR7uAvIOMiNMTv3WRP02ryzi6J0SxbLiq00d2kBIPZFH"
+    },
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcAYvlg5xc6G2v8ofRugLSSLRc1eAYj4VnYl1lpMvGkBicMacYyCnfuqIwDwtOZ_wFwczUVyhU-sDU9vy2GJr9zXvWmzgViE8Uav_wZkSmfRDGcqiAFJbBH7qrzERGtU29"
+    },
+    {
+     "title": "towardsdatascience.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErIPnS_G4VwOaraLiNDYjCjoxJMGt_1fMIU5g10aQzY5o7xjSh5kEEmj-eCRC1rwd3UTOi6UqvUfmKPbgc9B4zWY02-S2ZvD7FXutKmOJbBgWluKJCo8anxEfjQp6boC4BTlnR5dbNknVehOKAk0tOJzmtT6MTFBZW3JNGB9XTDqUvrWPBH4i70DdzkMbiiFzVy_-Ftg=="
+    }
+   ]
+  },
+  {
+   "claim": "Leo Breiman introduced random forests in 2001.",
+   "signal": "CONFIRMED",
+   "fact": "Leo Breiman formally introduced the random forests algorithm in his landmark 2001 paper published in the journal *Machine Learning*.",
+   "sources": [
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEX9EfAk1iB65gG2hiGjkwHktOCHVjt6GZBZijYzojWr3gr3hB3rI4dSgZ_gUgwJNeVymzQ80d_FJ_mnUgyWQ0Q4RNb-Mq0q19LunLw-sh38o7RcvXhew-p4NwpWLiXWTHJbxlGrgDirk6TilwC8YkOOKAWB5CN"
+    },
+    {
+     "title": "scirp.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJrErQz86cB0HBuihowSqPmfxYeMAmEonmr_46R6wdtWkMwHXOT7Eke-43XfUCGwcf874Q56V4Q-kpwveyQIbdgWFmOjWuAlPWALxr8phY7sVC3gbVb8tJB7wcFJwzmCKRB3_p-qJEmBlNFW5cT704kSJy9VTAV4ou"
+    }
+   ]
+  },
+  {
+   "claim": "The deep convolutional network AlexNet won the ImageNet image-recognition contest around 2012 by a wide margin.",
+   "signal": "CONFIRMED",
+   "fact": "In 2012, the deep convolutional neural network AlexNet won the ImageNet Large Scale Visual Recognition Challenge by a wide margin, achieving a top-5 error rate of 15.3% compared to the runner-up's 26.2%.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBlcb_xtNeDA9avvvvKC7Qo_SFzYGSBVaSQ958CJXlgYO2tFkJyfoQQMS_7tDQIeQQuXFCriY4sZSDfewfpAI5punt06kvWlLwyk958uhwaTNlNn5UCZ_LRH2a"
+    }
+   ]
+  },
+  {
+   "claim": "Machine learning is commonly divided into three principal learning paradigms: supervised learning, unsupervised learning, and reinforcement learning.",
+   "signal": "CONFIRMED",
+   "fact": "Machine learning is broadly categorized into three principal learning paradigms—supervised learning, unsupervised learning, and reinforcement learning—based on their training objectives and data types.",
+   "sources": [
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuNYX306WSG91-hSaKHQI8rTEs_9XuZjgSPWeYVz0N__AsUbkGSOXfTymCKMe8d52QJ4uI_xViQ0p-x0UWeAuZngNrIhNj393WLNUC7vTFc3oOc1jGrj1kfgncwYWq1iV4kyju0f4P"
+    }
+   ]
+  },
+  {
+   "claim": "Transformer architectures for natural language tasks have become prominent in the 2020s.",
+   "signal": "CONFIRMED",
+   "fact": "Following its introduction in the 2017 paper \"Attention Is All You Need,\" the Transformer architecture rapidly became the dominant foundation for natural language processing tasks throughout the 2020s.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHf2QRawtjQ9hn4h1L1yyWBFO0JIC8QBvsT_1QEG_8TqkRCYlbER1sVhM7UVsEckLq9kKZCaNeR1HpWbd0LmE2MI2fQ5RjD1-5RevsyKynJPh3zy58Xdx_D"
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpX8SeUkxSc8bWL59xxfmLdAlS59ijA_wRLCt6SeY247yI5x_C_3dJVY2UzNh-NAWjOE2YGFbTC7qutUwzg7T4xANHTIQ75p2RBWLmu8MlIkVQ0x7iS83oxkxgPWMpB2-rjmFHxREMSCFoInyZmA=="
+    }
+   ]
+  },
+  {
+   "claim": "Overfitting occurs when a model memorizes training data but fails on new examples.",
+   "signal": "CONFIRMED",
+   "fact": "In machine learning, overfitting occurs when a model captures random noise and minor fluctuations instead of general patterns, causing it to perform well on its training data while failing to generalize to new, unseen examples.",
+   "sources": [
+    {
+     "title": "amazon.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6hcm_bklL4tS99Z4qDUrqHDzVair5lTSgCrjFnkzKYJNDv69Te8L4vHjYJu_bqdUAmHCkzpsrwEwb2yMAQ8lPbTS5QRSg5Hz_CPiKVWeUokXmnpDz5D04fjtVpdn69qmg"
+    },
+    {
+     "title": "stanford.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzDq9SNZhiqYxYwfgISek9h-3W7IGnzTqmCcRY39quL8oCa-i3Kkn1Txurba-Mg4XE3ze_6VBqj2VmJbK7j3e4WZxuod5kNZ4aN0imZlwPfNBtA9HKktXZEqHbbP5DQdi9h7COX030YNZXpaf2098KzQ=="
+    },
+    {
+     "title": "google.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH27ZIRpkYqJ2fOmGxChYT-jnb0NBOU2LhOeMGqgESbstueUIt54bpmg1YcpYlAQ2fcZStR48BPaBauTD8Bg72-UrYV7kXl9CHxHMXCxFmsBxVKSh-MKx3YQvlokuW50NNo9WU3O2yahXl3Kt1uUPQpTPgD7UmQQ13OJNdk7lN-wXN7li6TiTQp-A=="
+    }
+   ]
+  }
+ ]
+}

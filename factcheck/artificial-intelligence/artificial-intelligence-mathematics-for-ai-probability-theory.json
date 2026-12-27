@@ -1,0 +1,139 @@
+{
+ "id": "artificial-intelligence-mathematics-for-ai-probability-theory",
+ "title": "Probability Theory",
+ "checked": "2026-12-27 03:33:47",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The mathematical treatment of probability began in the seventeenth century through correspondence between Blaise Pascal and Pierre de Fermat.",
+   "signal": "CONFIRMED",
+   "fact": "In 1654, French mathematicians Blaise Pascal and Pierre de Fermat exchanged a famous series of letters regarding the \"problem of points,\" which laid the foundational principles for modern probability theory.",
+   "sources": [
+    {
+     "title": "aps.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGH8pgUN0AEvycRyMuReEaoXtb4_BllUkNX4eXr7JULF6K4RRbK2zn68saHNFU22QYad-pDecvrQWzhqgrMICvpntQaDrCN8eCw2vBGGQqgPiIapqkVHuv7ecRBl95Q_ObCDp7wXqAe0YINt0Ze6GQD5a444g="
+    },
+    {
+     "title": "britannica.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEStgcWtL4y6mHr1IOwct4VHX8-l8XSccTwkvC7_oRaxGE92UC8hv0VwESwwNlgYTUZY5pB4SvIX2KgEse90xaixU30CumwihRLa__hIA1T5Ik8KM1RrralIOHFM4SccNpyvZIs3j2bjscOgkasH_6AMO15wsIfi74IKHbxIuIWH_oK70YY1yzhkNwsUwua8IBLPvpdNT9G1y5IFcl5-Cz4X7s="
+    },
+    {
+     "title": "amazonaws.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEazbWxeld9K6njRjDZrHLeoitRO6OsxbUJEDXqLa_JkqyKvFb-HY9P1bei7jvwoSphsYeqgzPIz3kXJOKw0p2pItB4lmMpKxyaSTRT76roPmbeeGzh7Kdfy2wt1Szc24RzFUymlm2j1jybwzwYcrxStFEvTI8arkUKAG1iuGt2BOBuguxVNpaorT5RGNnNsVWDq7agSp0RPs0nlG1XywKdJW6N0MxRPWvhkzAnvM0ge5EsAqAR4w9QYsg0SoYaIyg4z3EnFcEp1mi925DDEl4="
+    }
+   ]
+  },
+  {
+   "claim": "Christiaan Huygens published one of the first systematic treatises on the subject of probability in 1657.",
+   "signal": "CONFIRMED",
+   "fact": "In 1657, Christiaan Huygens published *De Ratiociniis in Ludo Aleae* (\"On Reasoning in Games of Chance\"), widely recognized as the first printed treatise on probability theory.",
+   "sources": [
+    {
+     "title": "york.ac.uk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_hUT1Wj3g2YHWKVCxG_4dMqFfJrGz3xF3WlJhOQb28tlRhIc2cYIqP5gd3KYW5A3Y3vjAF8n7doRSADZiGtULdJmPjKQDfXQ6W9xxLm9wFUlO-srcRWlSLkTg82cczjBBXBFbyc-TYuV46LOR"
+    },
+    {
+     "title": "ifa.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE65sBTJfw-wxZ9eAQZnwAX-Se12WLi5KkgDLqROU1J92YvCTnZYLe0RCCgM27xIRf3gKLtQWyOTgIx7vsbhRS9dBpcBIHs2V5McaaqJG--39-HQRaSLySTeZgXxV6GZsFKw_Ln6P-_QFvHswCK8qKIysVvfVtA4QVY"
+    },
+    {
+     "title": "st-andrews.ac.uk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHL_KiDPrrgxozwmsDUbDEouc3Zr-ehSPNncvebwo-IxyH7cWAmNzUuqNIC71-pdm4gOb1vNJYOYw8p57dTCLv2ZanZ17LdAoxdbzDqOlkm2VzrAvssUIPb2rslvDRhfFzW0huB7JwQ8_ePWasT7A=="
+    }
+   ]
+  },
+  {
+   "claim": "Jacob Bernoulli introduced the law of large numbers in his work Ars Conjectandi, published posthumously in 1713.",
+   "signal": "CONFIRMED",
+   "fact": "Jacob Bernoulli introduced what is now known as the weak law of large numbers in his treatise *Ars Conjectandi*, which was published posthumously in 1713.",
+   "sources": [
+    {
+     "title": "statistics.gov.hk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHb86blFeTKvzWmaTaS6XY4wLiMbT-LzmNbLghgHmolBokpo8_wPiwt7khatsJhIXCNcQnyxiK_GyRjLq8hH3T9MdnwXAmq6vNWRoUOSVnPiwrQf_eYHG6OOEt8L4yH7Ged57PihMKE"
+    },
+    {
+     "title": "ethz.ch",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZncS5pHHqtu4g319BewANMWIXP-VaL4rqqLzdr9H4k5wMXYXzLloFedYadz7shs7qt7Gyd7SeRFQD4jawxqoypcXyH23J2F7wZGVtRFZsVNDUL1ef09PBPD4ea8mVUeoehk5ah6uQdIdNFtgGIA3BNI7KCh6U_g813HfPDDlxhO7UXs_aNwDRRM64rHVborDGr7-NqDo="
+    }
+   ]
+  },
+  {
+   "claim": "Thomas Bayes formulated a special case of Bayes' theorem in an essay published posthumously in 1763 after Richard Price edited it.",
+   "signal": "CONFIRMED",
+   "fact": "Thomas Bayes formulated a special case of Bayes' theorem in his essay \"An Essay towards Solving a Problem in the Doctrine of Chances,\" which was edited by Richard Price and published posthumously in the Royal Society's *Philosophical Transactions* in 1763.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEc1tQxQKCgWiRny944atAXdK4kxNW80c4Td1VMEF9SMp9fCieh_pOIsSAOwsFM3qqkZwjvqoNEjcfH5kjGU1wbXjbKyTBZ3RK4ade2YsJs5O50MmvFC0o99h0l4VdRdwWqkaeAssjOCYioOMYD0CI48Hap9rN3baf5sah9wDywIyqUfmHYQTklbG6KQy1IOE0="
+    },
+    {
+     "title": "archive.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGn2Zo5q5vskD4V2PbbUWmcIvsTML0qlBsrMvUwltzrA77Gf-dSKdYdIYgdKd8_LwxJ6wF6QTK9DwTnGlmdt4FcKBbdM8AlZKuvr11iPz4rgcFJpsXYS6Znyj1Y_1oQ1iRI3g=="
+    }
+   ]
+  },
+  {
+   "claim": "The modern axiomatic basis of probability theory was established by Andrey Kolmogorov in 1933.",
+   "signal": "CONFIRMED",
+   "fact": "In 1933, Russian mathematician Andrey Kolmogorov established the modern axiomatic foundation of probability theory in his monograph *Grundbegriffe der Wahrscheinlichkeitsrechnung*.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLBmRb3sPjYBJZzA7NfmJmtyiBJdDDes0SElJA1fNTePAOSDieX32htmYOSJP19OrEgo0vBe6_RUr293pjQCLkCGsaEC8YveXdCCXvo9YyRgyDJskNhqmKZqE4XWTuN220KrhHssk="
+    },
+    {
+     "title": "cosmosmap.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYngBHLbFlr6jmNx0B7GMTWTJhFGdS8crzBybSrdu8VDeAnKu4GxtAH1F1TKxHUxPp7Kozl3BZcOcdpBpLV9KZiqT2T6eG_KdB0EgBwkVbZt3SnDQaKB-BgAO0vxgmGJobtK78bR37xg=="
+    }
+   ]
+  },
+  {
+   "claim": "Kolmogorov's framework defines a probability space satisfying three axioms, including countable additivity for mutually exclusive events.",
+   "signal": "CONFIRMED",
+   "fact": "Published in his 1933 monograph *Foundations of the Theory of Probability* (*Grundbegriffe der Wahrscheinlichkeitsrechnung*), Andrey Kolmogorov formulated a framework where a probability space satisfies three axioms, including countable additivity (or $\\sigma$-additivity) for disjoint/mutually exclusive events.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHONlTvoUIbw1BPEixcAfv5QWoufOq8Q9k4-g36sKoEKvIJdrrey2HD5f53UdzyvdsdFDNgNXQNOpcGpAfdt3J3_4ZAhUJLriacxhWdzuKxRCgooCn5jSfjZDQPtu6zyJcmn352YCw="
+    },
+    {
+     "title": "github.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHakU0aalYlO52EGcFg3cmzYFM5b7xKmcClaUHHGfUzOcRxjwujDdhtsLvPWGYobIEvj8vkUi1ZrBj1MT-BT6G9GW4ULU-eRHxjsgQw3DlHzzhAVm7EFY6hvWeiE8LC13syp9bJ"
+    }
+   ]
+  },
+  {
+   "claim": "A discrete random variable takes a countable set of values, such as the number of heads in a series of coin tosses.",
+   "signal": "CONFIRMED",
+   "fact": "A discrete random variable is defined as a variable whose range or support is a finite or countably infinite (countable) set of values, such as the number of heads obtained in a series of coin tosses.",
+   "sources": [
+    {
+     "title": "statlect.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE55keBNtyeGrpEqMjxOGqpyp5Yu5q5tQNhivymgHSagVH1wsGzv5WEhADZ5Rwox89fwjEjlbPW5rWhlueUm-KacxrQyot6ELsirCPiaqTR6yTXF9k1Y_YjjuFQpnE1mbPf3Xi9yp2bDPIJVAgLOKo="
+    },
+    {
+     "title": "stanford.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdkgNmI4UrcfQzdkU4U3i-n4gQ-_o4gswl-WtGhVft9YHAajyi3fiwiuJIa-7ioV70O9ozTrsfzhDSdETjMi36T7mIRpOW-O1YpqsJ6rb9Dmv2g6LCu5iFyoffMp8UuItnNbK_IlB5V88sOJJkMZot36x_UmvVSns35ibnCifu9s544ta6YpBoBojf"
+    }
+   ]
+  },
+  {
+   "claim": "The central limit theorem states that the sum or average of a large number of independent, identically distributed random variables tends toward a normal distribution.",
+   "signal": "CONFIRMED",
+   "fact": "The central limit theorem establishes that the normalized sum or average of a sequence of independent and identically distributed (i.i.d.) random variables with finite variance converges in distribution to a normal distribution as the sample size increases.",
+   "sources": [
+    {
+     "title": "tudelft.nl",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHR4ifAZgMLsG4Hd0y5rDI8-QHblv_CxoVTzkMb-JEfMo5PW1tzxM4KERU74AkLWreST0Wu8GIPQSBudNl2eIZhujJtj3RpYkZH2Ds1NA5QkRjLQqHX9YXJNj4UdN6lP_snL6-QfZbvPgrcb1SfZRPy0fZSG5W55OBMyQ="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj65tqKmZStWcSH-wuDWcdBEj6y3gUyHMkGT9R6XEeFm0JqoyYP3Yj-QJIzFSU--HOKD59HS0p8KMxc9pnYyS4iF8QKoMxrwbBPQiioPvM5wQDE4bWfSuMZuEV69UZpVkuCbj_ggIib3JG_MFSj5stsmSvo09dF_nIl3ymsRUfb4WTAvdJmfU47eFaMPpRKukHIVbSBgowTYVmMo9yPbdtuOS9jisrxNDsHA=="
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "artificial-intelligence-vision-audio-multimodal-image-classification",
+ "title": "Image Classification",
+ "path": [
+  "Artificial Intelligence",
+  "Vision, Audio, Multimodal",
+  "Image Classification"
+ ],
+ "tier": "normal",
+ "markdown": "Image classification is a computer vision task in which a model assigns an input image to one or more predefined categories. It is a form of supervised learning that relies on labeled training data to learn visual patterns associated with each class. The output is typically a class label, often accompanied by a confidence score indicating the model’s certainty. Image classification serves as a foundational component in many artificial intelligence systems, including object detection, image retrieval, and automated visual inspection.\n\n## Historical development\n\nEarly approaches to image classification relied on handcrafted feature descriptors such as scale-invariant feature transform and histogram of oriented gradients, combined with classifiers like support vector machines. These methods required domain experts to define which visual characteristics were relevant for distinguishing classes. A major shift occurred in 2012, when the convolutional network AlexNet won the ImageNet challenge with a far lower error rate than feature-based systems. Deeper convolutional networks followed, such as VGG, Inception and ResNet (2015), whose residual connections made very deep networks trainable. Convolutional networks which learn hierarchical representations directly from pixel data. The availability of large annotated datasets and graphics processing units accelerated this transition, enabling models to achieve accuracy levels that surpassed earlier feature-engineering pipelines on standard benchmarks.\n\n## Model architectures\n\nConvolutional neural networks remain the dominant architecture for image classification. They apply convolutional filters across an image to detect local patterns such as edges and textures, followed by pooling layers that reduce spatial dimensions while preserving important information. Fully connected layers at the end of the network map the extracted features to class probabilities. More recent architectures, including the Vision Transformer introduced in 2020, divide images into fixed-size patches and process them using self-attention mechanisms, treating image classification as a sequence modeling task. Residual connections, batch normalization, and depthwise separable convolutions are common techniques used to improve training stability and computational efficiency.\n\n## Training process\n\nTraining an image classification model requires a dataset in which each image is associated with one or more class labels. The dataset is typically divided into training, validation, and test subsets. During training, the model processes batches of images, generates predictions, and computes a loss value—commonly cross-entropy loss—that measures the difference between predicted probabilities and true labels. Optimization algorithms such as stochastic gradient descent or Adam adjust the model’s parameters to minimize this loss. Data augmentation techniques, including random cropping, horizontal flipping, rotation, and color jittering, are frequently applied to increase dataset diversity and reduce overfitting. Transfer learning, in which a model pretrained on a large general dataset is fine-tuned on a smaller task-specific dataset, is widely used when labeled data is limited.\n\n## Evaluation metrics\n\nClassification performance is assessed using metrics that compare predicted labels against ground truth. Accuracy measures the proportion of correctly classified images. Precision indicates the fraction of positive predictions that are correct, while recall measures the fraction of actual positive instances that were identified. The F1 score provides a harmonic mean of precision and recall. For multi-class problems, a confusion matrix displays the counts of correct and incorrect predictions for each class, and mean average precision summarizes performance across multiple classes. Evaluation is conducted on a held-out test set to estimate how the model will perform on unseen data.\n\n## Applications\n\nImage classification is used in medical imaging to assist in categorizing radiographs or pathology slides, in agriculture to identify plant diseases or crop types, and in manufacturing for automated defect detection on production lines. Consumer applications include photo organization by scene or subject, content moderation on social platforms, and visual search in e-commerce. In autonomous systems, classification models help recognize traffic signs, pedestrians, and vehicles, often working alongside object detection and segmentation modules.\n\n## Challenges and limitations\n\nModels can be sensitive to variations in lighting, viewpoint, occlusion, and image resolution that were not well represented in training data. Class imbalance, where some categories have far fewer examples than others, can bias predictions toward frequent classes. Adversarial examples—carefully crafted perturbations imperceptible to humans—can cause confident misclassifications. Interpretability remains limited, as deep networks often provide little insight into which image regions drove a particular decision. Deployment on edge devices also requires balancing model accuracy against memory, latency, and power constraints.\n\n## See also\n\n- Computer Vision\n- Convolutional Neural Network\n- ImageNet\n- Object Detection\n- Image Segmentation\n- Pre-training and Fine-tuning\n",
+ "related": [
+  "Convolutional neural network",
+  "Object detection",
+  "Computer vision",
+  "Transfer learning",
+  "ImageNet",
+  "Deep learning"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 02:54:47",
+ "gate_problems": [],
+ "before_words": 667,
+ "status": "review-sonnet",
+ "review_notes": [
+  "Vage Zeitangabe durch AlexNet 2012/ResNet 2015/ViT 2020 ersetzt (Fachwissen, ohne Quelle)",
+  "Satz nach Einfuegung grammatisch angepasst",
+  "See also ergaenzt"
+ ],
+ "quality": "freigabefaehig"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "artificial-intelligence-people-and-milestones-deep-blue",
+  "title": "Deep Blue",
+  "path": [
+    "Artificial Intelligence",
+    "People and Milestones",
+    "Deep Blue"
+  ],
+  "tier": "normal",
+  "markdown": "Deep Blue was a chess-playing computer developed by IBM that became the first machine to win a chess game and a match against a reigning world chess champion under standard tournament time controls. The system combined custom hardware with software designed to evaluate chess positions and search move sequences at high speed. Its victories over Garry Kasparov in 1997 marked a milestone in artificial intelligence and computer chess research.\n\n## Development and hardware\n\nThe project originated at Carnegie Mellon University, where Feng-hsiung Hsu began work on a chess machine called ChipTest in 1985, followed by a successor named Deep Thought. Hsu and several colleagues, including Murray Campbell, joined IBM in 1989, where the work continued as Deep Blue. The final version was a massively parallel system built around RS/6000 processors augmented by specialized chess chips. These chips were designed to generate and evaluate chess moves in hardware, allowing the 1997 version to examine roughly 200 million positions per second. The evaluation function weighed material balance, pawn structure, king safety, and other positional factors, with parameters refined through analysis of grandmaster games.\n\n## Matches against Garry Kasparov\n\nDeep Blue first played Garry Kasparov in a six-game match in Philadelphia in February 1996. Kasparov won the match four games to two, though Deep Blue won the first game, becoming the first computer to defeat a reigning world champion in a classical time-control game. A rematch, played by a substantially upgraded machine, was held in New York City in May 1997. Deep Blue won the match 3.5 to 2.5, with one win for Kasparov, three draws, and two wins for the machine, including the decisive sixth game. The 1997 victory made Deep Blue the first computer to win a match against a world champion under standard tournament conditions.\n\n## Software and search methods\n\nDeep Blue used alpha-beta pruning to search game trees, extending promising lines while pruning branches unlikely to affect the final evaluation. The system relied on an opening book of precomputed moves and an endgame database for positions with few pieces remaining. During the 1997 match, grandmaster Joel Benjamin consulted with the IBM team to help refine the evaluation function and opening preparation. The software could also detect certain tactical patterns and adjust search depth dynamically based on position complexity.\n\n## Impact and legacy\n\nThe 1997 match received widespread media coverage and was interpreted as a symbolic moment in the relationship between human intelligence and machines. It demonstrated that specialized hardware and search algorithms could surpass human performance in a domain long considered a benchmark for strategic thinking. Kasparov, who suspected human intervention during the second game, requested a rematch that IBM declined; Deep Blue was dismantled and parts of it were later displayed in museums. The event accelerated public interest in artificial intelligence and machine learning.\n\n## Comparison with later systems\n\nUnlike AlphaZero (2017), which learn strategies through self-play using neural networks, Deep Blue depended on hand-crafted evaluation functions and brute-force search. Modern chess engines running on ordinary hardware now exceed Deep Blue’s playing strength, but the 1997 match remains a landmark in the history of computer games and artificial intelligence.\n\n## See also\n\n- Alan Turing\n- AlphaGo\n- Planning and Search in AI\n- Symbolic AI and Expert Systems\n- Dartmouth Workshop\n- History of Artificial Intelligence\n",
+  "related": [
+    "Garry Kasparov",
+    "Computer chess",
+    "AlphaGo",
+    "Artificial intelligence",
+    "Feng-hsiung Hsu",
+    "IBM"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 03:16:09",
+  "gate_problems": [],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Korrigiert: Deep Thought war schon der CMU-Name, nicht erst bei IBM; 'millions of positions' -> ca. 200 Mio./s (1997).",
+    "Unbelegte Aussage zu Einfluss auf IBMs Parallelrechnen entfernt; Betrugsvorwurf Kasparovs und IBM-Ablehnung der Revanche ergaenzt (ohne Quelle)."
+  ],
+  "quality": "freigabefaehig"
+}

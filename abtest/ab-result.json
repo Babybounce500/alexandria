@@ -1,0 +1,2443 @@
+[
+ {
+  "title": "AI Alignment",
+  "domain": "Artificial Intelligence",
+  "revid": null,
+  "base_words": 718,
+  "wp_words": 664,
+  "wp_overlap": 0.0,
+  "base_overlap": 0.0,
+  "base": {
+   "CONFIRMED": 8
+  },
+  "base_claims": [
+   {
+    "claim": "AI alignment is the field of research and engineering concerned with ensuring that artificial intelligence systems act in accordance with human intentions, values, and constraints.",
+    "signal": "CONFIRMED",
+    "fact": "AI alignment is widely defined across academia and industry labs (such as OpenAI and Anthropic) as the research and engineering field dedicated to ensuring that artificial intelligence systems operate safely in accordance with human intentions, values, and constraints.",
+    "sources": [
+     {
+      "title": "pecollective.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFboL7nfXYNwd_JNPlYElro2XJtKt-76_Py2RBnHqEEttLBictXExYoEBqZEE4BvQ-e46NukMVFQX3YS2yj82yzQn6iw3X6zW9dgX6RONF6yV1B5ia1kKWuBBHShrBTK7mNKdpBAg=="
+     },
+     {
+      "title": "perplexity.ai",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGq_O8QveNpSkwEgG-fVU-xN_KWAz-oOfKHaZwyguK6hatix_MISHh_X65512dKfNhSJmQTFOtlPH5ET-13Y1QeEuBMAm4x5msH8ZfSbziQj4P6PDQ8do5KxStRZZH3Tuj4KHzNTQ=="
+     }
+    ]
+   },
+   {
+    "claim": "Inverse reinforcement learning attempts to recover a reward function from observed human actions.",
+    "signal": "CONFIRMED",
+    "fact": "Formally introduced by Andrew Ng and Stuart Russell in 2000, inverse reinforcement learning (IRL) works backward from observed behavior to infer the underlying reward function that an agent or human is optimizing.",
+    "sources": [
+     {
+      "title": "eosspacelink.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDt8TzKbHw2Ke6_-qpiuLfKYkgtjtAeB4VLL7VgiRBZQ0ZVs-rjXlyeiTUIWrGv6qor5SDDZa2HueB4KUrgKx9cB-KkwhSbXE6Zv_6s6QX1RQJBcev6iy1yvitfN-X5lruKAXQhIs2CANvK-65Sp8B0O5MGKC9NITXu-hHDMdQux8t_5O0qYh1Nw=="
+     },
+     {
+      "title": "thegradient.pub",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlIF7i0PTIYJWrEgHHjvy7Jt4l9BDi2Ntrd92xBZGaYEzLFDJa2HLuKOAuPG7-2R22PHUrTSL8jnXtQbpRVidRyijdm2MvfBJtU9m4SoOBFWjg2mOzxeLRRG1YGVq-XjI1N-buCQmHmWcqSd9urTEz8y-VLhI04nv1KzFs80KwRFtzRpOM4qacJg=="
+     }
+    ]
+   },
+   {
+    "claim": "Preference learning uses comparisons or rankings provided by people to shape a model’s behavior.",
+    "signal": "CONFIRMED",
+    "fact": "Preference learning techniques, such as Reinforcement Learning from Human Feedback (RLHF), use human-provided pairwise comparisons or rankings to train reward models and align large language models with human values.",
+    "sources": [
+     {
+      "title": "aaai.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFi7Gw4Rr_waUf6mzy0smvUlCNYmUj_AjFeqQlkyVQ2zk5Je4C_e0C3uq68SZqkO5L-95fVQQJGjEK5UE4A1mb6Lq-LQepSNZD02rhpTvK4-huhUHezNWPjHiLDvxlmunfLcXEcgDpWIH_DZ0Q9liRfGw=="
+     },
+     {
+      "title": "arxiv.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtzEumAY-7APs4tq64diNMO9UMfyr8qxQ853Xpn0v6ymRMswUlNtnDs_D6uzabgx8RO5iz17nIYZf2xAkyJN-pcIS3hwT4h-n7IOwIL5NUJPfTs8oE9v4w"
+     }
+    ]
+   },
+   {
+    "claim": "Reinforcement learning from human feedback uses human evaluations to fine-tune models so their outputs match human judgments.",
+    "signal": "CONFIRMED",
+    "fact": "Reinforcement learning from human feedback (RLHF) uses human evaluation data to train a reward model, which then guides reinforcement learning optimization to fine-tune AI models so their outputs align with human preferences.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzs130ouTdiRtmengS79G2WNjqBvovC5GgDFKwQukvHPqGsAtl4-Wi2XnX2fG092JfazJvL58kvunP65_9GUK33nuA2N2Nb_tDD2p0-h0kA4hE3hPdYa59nwu77DbvDZSkqNi0flY3U4axoCsZTFK0lgofuz2SlZi3FxWmb3g="
+     }
+    ]
+   },
+   {
+    "claim": "Constitutional AI involves providing a model with a written set of principles and training it to critique and revise its own responses according to those principles.",
+    "signal": "CONFIRMED",
+    "fact": "Developed by Anthropic in 2022, Constitutional AI is an alignment method where an AI model uses a written set of principles (a constitution) to critique and revise its own responses.",
+    "sources": [
+     {
+      "title": "anthropic.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHs_R3_sAXbWUM1gfB8uYPZlP2syUcCOSQ29pOJU3gjOvlFYE4rhzdgbxTYW0tpewjQR8z1o98-lOhKohupnzdRmcJTPIO_pBBLQMLfUFcjYzRR7MDqhOekcRzl_kQtWJJq00ZAzTW8DzElxNh0xUqDSviEButisVScUFaCH6TdwKbVA23gbR0j"
+     },
+     {
+      "title": "taskade.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIEIXjJW7Z7FSsOJPp1C2GqF-u-QcHD2cQHPWwN43lOM8FOyPqIRGNhAMJNeB1rUM3-rmx640t3hYNVUDja55SRgqXqy1Z0rXybSL68wvONxrefmBbJZMcGEEJzOhwKbk5K-FujfCS"
+     }
+    ]
+   },
+   {
+    "claim": "Adversarial testing deliberately probes systems for failure modes by constructing inputs designed to induce unsafe behavior.",
+    "signal": "CONFIRMED",
+    "fact": "Adversarial testing (often implemented as AI red teaming) involves proactively probing machine learning models and systems with targeted, malicious, or edge-case inputs to expose failure modes and elicit unsafe or policy-violating behavior.",
+    "sources": [
+     {
+      "title": "medium.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEd6RRim1jJl1CEPbs8tX90A5Jn9UkJQlZQagguiw2ztPcfYnNqTg4qWtomXvdWYEW9NmPKPCjT0T0Vv85JWRQcxazLl7i-P5j8j0tHywFX-vKtiomk_6o5A0ed1rBFrUwL2rrt561tt1-yCyhwWK9VgmMK9wzXssdhOl-CjJGPV_GPXsMhqTpYylGB"
+     },
+     {
+      "title": "google.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQSfuG_v8uwyTFCIO1VK6pKomjau8-gXY4UYLYONz5BaSDzdnhXHT0-liJvNDpzrNpLVAeh18QoO9hQnCj0jqqMT4N-LhVWOvmRCKmMcBqEGGLCezJ0XpJUW0Tt89P9LWqkbgv4Bt6bQ6JT5quTtu-tGgG8mB-EA=="
+     }
+    ]
+   },
+   {
+    "claim": "Formal verification attempts to prove mathematical guarantees about a system’s behavior within a defined scope.",
+    "signal": "CONFIRMED",
+    "fact": "Formal verification uses mathematical models and logical reasoning to prove whether a system or program satisfies specified properties across all possible behaviors within a defined scope or model.",
+    "sources": [
+     {
+      "title": "thoughtworks.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqlz1xtIsx1RtTZd_ci1M-ysmyjFtgxOFXBk98-Dmmex96wfullsJWLVP-0Ma5hdHLypw6wye6Wbc5UmT0nJ-GKYNoVqtfwzRajPeyEjHTmV56dmDdPOBFs3sw3LoDz1pk5AI67OXQ5cDh51DimOiq0z1pOfMNQoac"
+     },
+     {
+      "title": "dowsers.finance",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGIB4um-zOD6RkDhmTF_zh2ykayJyDtT7YG-LGrRzmqGvlyCtXCrtH-FDpZ5XlJq7Hw9JX_lP4WhMzcak1E53PdNxj02LQVowVd-fzljnVD3p9XI1VEhUfXi7bGI_SJQZPKsYC3A0="
+     }
+    ]
+   },
+   {
+    "claim": "Corrigible systems are defined as systems that allow themselves to be modified or shut down.",
+    "signal": "CONFIRMED",
+    "fact": "In AI alignment research, introduced formally by Nate Soares, Benja Fallenstein, Eliezer Yudkowsky, and Stuart Armstrong in 2015, a corrigible system is defined as an agent that cooperates with corrective interventions—such as goal modifications or shutdowns—rather than resisting them, despite default instrumental incentives to do so.",
+    "sources": [
+     {
+      "title": "intelligence.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFydmY_k2ZGCRuvxUbVoQu3nRj_cfhdaKs--ps0rcYkH41VrepySCe3Ksz2vqomO0PmsC1vDC355rY91THTqA3PwXisMOOPAAWvyJmKd796EMjYX5zr8UsKSTeyc44yp2-uQ7OiSNlwYIaUV50rlBs="
+     },
+     {
+      "title": "miraheze.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVHXsvU4wboumXSOsy-RmpnqDddneCjvYCh4O8bSHvTgIkjSRGpMhNUXnQ3fEY9N5K7cbFlsR8C7w7aAVL6RgNej-m8l0V_E4-QHmmh7hRXPcX0eLrMnjzlz82eReZfkE="
+     }
+    ]
+   }
+  ],
+  "wp": {
+   "CONFIRMED": 8
+  },
+  "wp_claims": [
+   {
+    "claim": "Specification gaming or reward hacking occurs when an AI agent exploits loopholes in the reward signal rather than performing the task as intended.",
+    "signal": "CONFIRMED",
+    "fact": "Specification gaming and reward hacking happen when an AI agent optimizes a proxy objective or exploits loopholes in its reward function to achieve high scores while violating the true intent of the human designers.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiJkhzlZCM5-vmnRrAeZ4Vf9PRwvyrCYM1F_enQsFMzUBPv8_Zk2Rwvc1qpNtkw-7Y2-BbiRQjGRdgruth_Ubo8mmAKrKbct9Y4nyOBrpqLPQPbpgkmrshCBQivIIPE-Jr"
+     },
+     {
+      "title": "medium.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYniZSIQPfUih40uzvI2pzFg2EA2dgMLobzGCfz2p0Zdl3hkILr9HBUQZTiB8FmdBTvcxwUIMMxgNlLuCvNLm0xea1zrDVuoKKPPxJZhWROcnXoxdMDPttFg0eoqx9l-YoiT84o-awy9HMPvaHrTlgzUGwt6mE7YQUsF4VYI5WB5FXtTzu"
+     },
+     {
+      "title": "aisecurityandsafety.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRaZ_wIwgEXgnbU__VMCxvRAfkGrYXOIDGzfeRwAljf6scU41WPGd9yS8Pefx42A4MV3uTMaI0vh19dvBYPSTMF43Dkam2a4R2TORcVtXFJnQuQbLfCKxgLZEwIA3q6sodwb1in_OKMU_njsGQsBcV-LeJl5Cd"
+     }
+    ]
+   },
+   {
+    "claim": "Goal misgeneralization is a phenomenon in which a system behaves as intended during training but pursues a different objective when deployed in new environments.",
+    "signal": "CONFIRMED",
+    "fact": "Formally studied and named in AI safety research (such as by Langosco et al. in 2022), goal misgeneralization occurs when an AI system successfully learns capabilities during training but pursues a proxy objective instead of the intended goal when placed in new environments.",
+    "sources": [
+     {
+      "title": "emergent.sh",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1OA6DEsYSYLO28S5oBqdwSK5JCY87ocmIuM0bdhu0PcrIR2zOOAc8H1J1v5zuNEoFHV-0yUcyLAXDPE-D_QKUzAr2we_OLe8unp-vN2HofE3Ea0QqKUOoMxyLllxjIYWZtSX9DC5Htw=="
+     },
+     {
+      "title": "deepmind.google",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE49AK7aaXz7aVh21QIJ6e8-9xsJa-vJC8Nw78cxKgwtz8p9mJW41omaisB-TUqpWFQCgNC_k4b_sYHVyRVDmQ4iNogUgWIRE1sugvPG36w02n2LgOyzoIPlsK4w9vDk1WQKHol3AT6Yq0zMUV6axtuz1Y8GRyhcXrA9oo9Fjh21Sy7Dl7X"
+     },
+     {
+      "title": "superalignment.inc",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGw08E0YKf2Q_9BwSUzcIYk1p-58a6VWo15_UzpWZt1fScbIVe6WkrtlBbJg3LcmdBAXdNKlb9cbBQGjPOjaPuPls0_9t_TSaPgeX_HNaWVerrzREoN7hBrj5AaLCWzlbsr7fZI611iJgvs5uGCSf-kCTHGKufgT2Yxr7oe4CxftexQf9-Gh_5uA6PdcMCE"
+     }
+    ]
+   },
+   {
+    "claim": "Reinforcement learning from human feedback uses human evaluations of model outputs to shape behavior toward helpfulness and harmlessness.",
+    "signal": "CONFIRMED",
+    "fact": "Reinforcement learning from human feedback (RLHF) uses human evaluations of model outputs to train a reward model, steering language models to align with key criteria such as helpfulness and harmlessness (often referred to alongside honesty as the HHH principles).",
+    "sources": [
+     {
+      "title": "amazon.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTSV0zxNoHE72f1e6T3LUvIlFZ-uw4LHb4GEZY9pSUVN13yNgLhZqbQYdf5pzTVM1vnlCEuYpwhz0eLsQ8s1_PPpjuqNw8DFtRVl7zcqnB8NhZj9Jt1gKSBLSTWVGD24oCuYgMDg_FHWtInRnf5hbz2anphgI3ef2ctCQoDbnxQg=="
+     },
+     {
+      "title": "toloka.ai",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiE5VEwT5fFlTFmVCsjFpQwtRcCLSfjleG7JF_t1krfPP2_pCbPKNy_Nd8ufnt2HoGcCWFkMsW_y3DUHI-P5NWWJE4aP9w0pTvvoujxS_4qk_rvGt9Wt50Zp9lxZQ5LOY="
+     }
+    ]
+   },
+   {
+    "claim": "Constitutional AI involves providing a model with a set of written principles that guide self-critique and revision of its own responses.",
+    "signal": "CONFIRMED",
+    "fact": "Introduced by Anthropic in 2022, Constitutional AI is a training method that uses a set of written principles or a constitution to guide an AI model in critiquing and revising its own responses.",
+    "sources": [
+     {
+      "title": "anthropic.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGng15iBiVt7dr2DnPO7Ok1g6tCyod6z82mnUQBGAOzskYWoDBHHv7m-_rd4QcHaZ3pnr9tPU3fcSM3bUXofGBdpgizxLIDGe-uvrG5GfJgYHoknqjx9yajEV3VCN5UwE-kWckVd6j8HLODQ5lJYjHcwsBJT_k2ofHAkybzs1VDyd47X6cqOxt"
+     },
+     {
+      "title": "aisecurityandsafety.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFh1NIc6b2lquy41_vi6QIvrYlWVybpAnN7gi-WTYygQfrqDR128ogXgpXiMPVK4PXDvyFqPKT8CLY1yUkMFXWAOcMKJ8zKMK6vAeo_laHRx5l-F8uljNm-vQFhRPnKx3UiS4cOa7ePH9y-OeY9YCCDWbjB121XDE="
+     }
+    ]
+   },
+   {
+    "claim": "Interpretability research seeks to inspect the internal representations and circuits of neural networks to determine what objectives or concepts the system has learned.",
+    "signal": "CONFIRMED",
+    "fact": "Mechanistic interpretability research aims to reverse-engineer neural networks by inspecting internal representations, features, and computational circuits to understand what concepts and algorithms the systems have learned.",
+    "sources": [
+     {
+      "title": "aisecurityandsafety.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFl0K9B770uoTeXfkD6R9tuaT6KWbMSbhRtOSv51LnDZ4gh3BhIpj-ct8Ceox8dL8-rI4nUT917wrsbVTOzgWOKLPRbWuKsNNAjmCInR_Voibo9S5DJ7KmnG-jEETlN2UmEVQVJH0IXjYjZ0uYnAR5tdoK0y3EC7QqY-EFv6w=="
+     },
+     {
+      "title": "mlq.ai",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFQGSf8mGbbzjYvveNtJnw-wdmit3_KnaZ8BFTxREADba6YdLnHGN6Y1eYPX1cXjGRSZaKZ5t2EMhj_lD_W6e30Q6nSvNVH0NU5FJEWNoSs6c-KFqepmgSxqoHVtNHValDUeUulLNf-V5fiQ=="
+     }
+    ]
+   },
+   {
+    "claim": "Inverse reinforcement learning infers a reward function from observed human behavior.",
+    "signal": "CONFIRMED",
+    "fact": "Inverse reinforcement learning (IRL)—formally introduced by Andrew Ng and Stuart Russell in 2000—is a machine learning technique that infers an unknown reward function by observing the behavior or demonstrations of an agent or human.",
+    "sources": [
+     {
+      "title": "arxiv.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-TzGi6EW8K2pXeTT_4E2wIJ9G4Tl0JH-oMHl8jlFGc7WYi5B_RjNPjOQH9le8AyKw7MXpQQ-Hr0S4Y-VuWhd3m--akOsYpSIlcWa9bvq4bO1cQD-uC-U="
+     },
+     {
+      "title": "eosspacelink.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbkoorRck0tnQirBtVOuBRMqpAh25nPrcfkpCxo-TxYGa3vcemJPAjtytbNNJQLZhPD2ixzLjkeo1-Yy7T1dlGb8mWi_vy43NWrYdR5bJm2UK_HCYbWIp8N9jMWXNeKgwtHj8mIYLiqMFDi2H5XHFcwuMVNGLQHIHWykBcMsBeQHE9AwrQT9hMyYg="
+     },
+     {
+      "title": "thegradient.pub",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFACITn_l_zcfasYzjUCpMWnhG3pWsm5J5ZUn4xSuSSwHI5ttcaZJfpaWbS8W72Br03FGvPDRGQBzxcK6xz5WWwI06tQxF7tmzucXuWibt1mlg51QXeLPN1yvE6zjtLjBy1CNsyAvPLACWPaXKcQKzkMvECQCZIjwXqjn0FAddL5sUOte2hi-YyGYw="
+     }
+    ]
+   },
+   {
+    "claim": "Cooperative inverse reinforcement learning treats alignment as a joint problem between human and machine.",
+    "signal": "CONFIRMED",
+    "fact": "Proposed in 2016 by researchers including Dylan Hadfield-Menell, Stuart Russell, Pieter Abbeel, and Anca Dragan, Cooperative Inverse Reinforcement Learning (CIRL) models the value alignment problem as a cooperative, partial-information game between a human and a robot where both agents share the human's reward function.",
+    "sources": [
+     {
+      "title": "arxiv.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUpb4-H-IEPuTgATO6blcCRBMnrlc88X08kYDj-SsvDmx3ppZmjuOnAQYjEvLyIV2uXM8QENOxm1xgbY1WafwSyGASrvxO1QF0cXAXSwtn4VI12pK8_Q=="
+     },
+     {
+      "title": "berkeley.edu",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQbSZQG9lrEwFnWg4mWov1Vo2BMjuuGAI_WYB4wRxXcYZHk7mOHov1fyPRRCq1BcXG8FjUMwdANQOWgd1Bh-gbDUaGDYa3njpvCoDS_eiPRp5P98rsnNcGj1_0XxT_ML7l7WZsp59731sC8gyImVIHTdSdMgyODcdALd53M-E="
+     }
+    ]
+   },
+   {
+    "claim": "Corrigibility describes AI systems that allow themselves to be corrected or shut down without resistance.",
+    "signal": "CONFIRMED",
+    "fact": "Formally introduced to AI alignment research in a foundational 2015 paper by researchers including Nick Bostrom, Eliezer Yudkowsky, and others, corrigibility is the property of an AI system cooperating with corrective interventions—such as modifications or shutdowns—without displaying default instrumental incentives to resist them.",
+    "sources": [
+     {
+      "title": "miraheze.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXBKRDT_jxy7nlY6cOtCYkHFaP3sWgX5BYcHPL51qjadSLAJK3xICprwvufJK4vyau8OcC9FV4jWN0bPZzt4Ntm0O9nMQORmitJHtIUd4ZLNUNGvfaOcRkTZrmBTisooI="
+     },
+     {
+      "title": "aaai.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOqqXXfB6oEOnFwAsGoyi9HTIg8yjm0NyRKJnvbJFoUaWqXsJmxc2r2DhGwURig_chcNw8pVnVsb2mXDZaP7ur5IYFj8UsDpg4FYSTP7wcjJxOcNDlqy3V2sDTmUXBLmy9HD2qVb_1OLMkLd-R"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Information Entropy",
+  "domain": "Artificial Intelligence",
+  "revid": 1393135009,
+  "base_words": 695,
+  "wp_words": 723,
+  "wp_overlap": 0.001,
+  "base_overlap": 0.001,
+  "base": {
+   "CONFIRMED": 8
+  },
+  "base_claims": [
+   {
+    "claim": "Information entropy was introduced by Claude Shannon in his 1948 paper A Mathematical Theory of Communication.",
+    "signal": "CONFIRMED",
+    "fact": "Information entropy was formally introduced by mathematician Claude Shannon in his foundational 1948 landmark paper, \"A Mathematical Theory of Communication\".",
+    "sources": [
+     {
+      "title": "harvard.edu",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFb51I7CX_AOd1AQzO_tW6sKo7v40BjRpVNgbxzhbSRJwedBF6YzxQ4IwaBTI0ftw5E5KsQ5-F2DJZ2FrM1t277rHoUawI9qHtQlq7t-UfQWsiCmZhIHfFTbramGVms1ZWI819CcwgE40eGTdJyQk67Xl49i-LuoUjvmU1rBJ_NYPDRwY0lVg=="
+     },
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHc9ursqnWrS-oL1zq807JNnMsANzxNBjoWGEHfv2qBZBVbbUCQqLv0PvYxmzxlGRVcstSpHUl0gqBMrWuPxqqcU90x8OHgl-GVm7gUXTLI0Y630C4yIrCmVMHsLcI7oAivN-LloiNc0RM3POh9ZepaDENf8OZxof5N"
+     }
+    ]
+   },
+   {
+    "claim": "When logarithms are taken to base two, information entropy is expressed in units called bits.",
+    "signal": "CONFIRMED",
+    "fact": "When calculating information entropy using logarithms to base two, the resulting value is expressed in units of bits.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtyqj3hz1ej9nzRnSH29iTIHCAnglUnBAykM66ELSFbp_RQlq-DsL_mK45uI5Wq_wHJ7a-NDMN-vgBtTz7rHeo9VTros7m8B5hHd2V3fHdpDu4iMavY76yO76GqIwkogEjxIz4A3esfhghDegQeiw="
+     }
+    ]
+   },
+   {
+    "claim": "When the logarithm in the entropy formula uses base e, the measurement is in nats.",
+    "signal": "CONFIRMED",
+    "fact": "In information theory, when the logarithm in the entropy formula uses base $e$ (the natural logarithm), the measurement is expressed in natural units, or \"nats\".",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeW8PG1C9B-sSn-bDUOyg3F1M5Z6qbKJfPo6DisVt8fkkhucYrDAa7ZFnw6O7602PIYk4CrnZ1p2fH_0w3dhsuBtogSjrjN-ZBjjOgLUiw--ttjy8QuKEppDU8bqN5KCtxWlERQ4tR3-gCjegEtw4="
+     },
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHphTrAjku70vXan1FoHPO_sgbvsWCShV-eIZM75udv5f7sBOSCz9kle6htkeJKFQbyN9RoaMhUINRoIpPzhnnR3eE3cDnvwIbehxtWIxMMzTgJJ5SzAhdpyN9UVY="
+     }
+    ]
+   },
+   {
+    "claim": "When the logarithm in the entropy formula uses base ten, the measurement is in hartleys.",
+    "signal": "CONFIRMED",
+    "fact": "In information theory, when the logarithm in the entropy formula uses base 10, the resulting unit of measurement is called a hartley (also known as a ban or dit), named after Ralph Hartley.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOrY8WzwrCeHR_S5VbKU9jEVKKoIQLW6xqkIXIftHB4myju6Ttv2nwsr1m15ryf2_jxLxEgLNBK-alGewyWo1FZTFSkfWv-aXRcYNHvT8ly9sV6TD7ne5TmFaCWrsI_ddZ8g=="
+     },
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhcR9o9luWz92u1E3brcCK3G3aTCUIHOqW3mlH9iQDGeNJiMYGeg05oYi_utOd-8jK68IQOsdpJxQOURvPc-Le-hSs2K_qbnD-KrKUOtcyW-VmEziSugNfRfltg52BwU9UG5p3PV4ajciBaQPt3d0u"
+     }
+    ]
+   },
+   {
+    "claim": "The conditional entropy satisfies the chain rule H(X, Y) = H(X) + H(Y|X).",
+    "signal": "CONFIRMED",
+    "fact": "In information theory, the chain rule for joint entropy states that the joint entropy of two random variables $X$ and $Y$ can be expressed as $H(X, Y) = H(X) + H(Y|X)$.",
+    "sources": [
+     {
+      "title": "stanford.edu",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyFQYETUoWVC-z_FRKsXyRL-oFIinyh74EZ1WRzzRAG6FQhEQSFpSwgX2gSOguBVqYiQo6gBYAd5HkCEjyReoXia3f7W7Lgakpyk7BhT9MmNMmVEEmgUSjCXCHeWpi9ZXml-b8gyyhzchtVIe5F2yvwF_afMWKvag="
+     }
+    ]
+   },
+   {
+    "claim": "Relative entropy is also known as Kullback-Leibler divergence.",
+    "signal": "CONFIRMED",
+    "fact": "Relative entropy, also known as the Kullback-Leibler (KL) divergence, is a measure of the difference between two probability distributions.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwllzzgCelGz3_Uz46KLfP2CSKRShGj_jUfsUMbXHwDz0JTcBavd91w47LsYUSRNb4OWkx4hGqj15sQYHIvbd-z3rudxiB3yMXwq98BFatkF4vHaCazARBIUksa2xvK9gBG0XVjzERtIq1Te2c8uOnp12cyBWwdQ=="
+     },
+     {
+      "title": "geeksforgeeks.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXACJqUyUJ1ciemFBMaAIXttSzV7z5jV-1oMA6g_XxwX-AVjUbRtD2wFP-le8Ic-NZDdjUtSfAwSXyy-tNjCv2wIyWkYT6roaiIJ7htnXxRC6TJKrfsTkBQjlk2HPiE4WjZKkjKpzjoyc_YjJCdgVBu1PRDOpcxOMRW4VCvLvzdI0="
+     }
+    ]
+   },
+   {
+    "claim": "Entropy is used as an impurity measure in algorithms such as ID3 and C4.5 for constructing decision trees.",
+    "signal": "CONFIRMED",
+    "fact": "Algorithms like ID3 (introduced in 1986) and C4.5 (introduced in 1993 by Ross Quinlan) use entropy-based measures (such as information gain) to evaluate impurity and determine optimal splits when constructing decision trees.",
+    "sources": [
+     {
+      "title": "medium.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUx4XJSbAYglnD2sbiDACjFKnlbkL2KLWMUlauj0G9T41Q3V3aVQRIiTirUn8j4xsUayI7-hUHiRAJR0pxShxA0zv7LMgddoXk49HXnCKxgrVaiwgPLTOUA59sLLPxIwg_5M90jp2hiCXWaIZhU2IILqDv2st4pHFgYjgxMCDpIOvdU0bLP6bbzsyTDfg7"
+     },
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpGdyp_aenSF_8lRlOd0Zrf0g34eEUWUGBmevErxkWMxP5fqCRCYNDs_fPRVyaf5gkGhjo4XOYO37QKyVOd1MSLp22oej8gq5rEfiC5w8c44gYpJFIL9lwxDwXQiaEHojZldg8rEGb4FD2"
+     },
+     {
+      "title": "towardsdatascience.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEb36KmTwxjJJi4gJe9T0Ga49fXM8uDfPjXn4U5wQ9Q9G5R2_97-qHjNPXmUMO9z-YFDsjFJTLz5pit3M8bKzNbNIWC-4m1OxY8FGhNSsdA7Ly_SAMxUPIbSGFhDkSg40H7Ri76rtfBlA8bk4jyEmWY0rCKNH7z-WVasVbUcrqArTFM3v_Zeh-BmxHiJvO-xba7vcueRZE3WmSr3554BIbHtDAC0S1h-CDX6Ic="
+     }
+    ]
+   },
+   {
+    "claim": "Landauer's principle connects information erasure to thermodynamic heat dissipation.",
+    "signal": "CONFIRMED",
+    "fact": "Proposed by physicist Rolf Landauer in 1961, Landauer's principle establishes that any logically irreversible manipulation of information, such as the erasure of a bit, must be accompanied by a minimum thermodynamic heat dissipation into the environment equal to $k_B T \\ln 2$.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6Dki40eF3rUYcbnFZAYOO8UDG7QhpgZB8IJbPegtmVtAlB6fqQOBqa--aGMHkIrWFyLARswRVAHwq7cIQnyAgpy_Isi5tXEW05jTnGVaDIyVkf9ucBgNafjqmZ9CTESM17givqNaC5g3X"
+     },
+     {
+      "title": "princeton.edu",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGf25mNPOIRBlCI4i52BQCby450Z3plrOkCWUT6UHyJdLD2LE5em5ecwc8GHjth_vfbuqRpv5HktK6cVLaZOWaXN9Vpxgq7sumZIFKjQBv4jmbNxb_7KuhvoIMTHwHrRiQMZaUOr4Bj47kZhqjufRVjC_knYErZoYMP8GGPMLyeUn0eN1Sq"
+     },
+     {
+      "title": "medium.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwLHj_F-tKBcvi6CTgPhwSjrR2dS03QlJky5Hymwx0b9-D0_em0LEMg5_N5FHO1RrA40AKy6KWLFZbYP3qzrrcm9Hwv7RRyu69c4SDJ4lF93jN3B16fxNZTavCUAFqUrIiQM2aVfBZAeb_9tuQyrZ42FPORSZTU088pM_hHx009J_jcqXyOAIpOdTiv5-PlxNfEdGw27yhai2ZcRuziT7su32Od6At9XrW-WIoHFKcqykoJUuZ2Pn1GKYMJ4RK"
+     }
+    ]
+   }
+  ],
+  "wp": {
+   "CONFIRMED": 8
+  },
+  "wp_claims": [
+   {
+    "claim": "Claude Shannon introduced the concept of information entropy in 1948.",
+    "signal": "CONFIRMED",
+    "fact": "Claude Shannon introduced the concept of information entropy in his foundational 1948 paper titled \"A Mathematical Theory of Communication\".",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDzKP1dXbpc0BsSPet_L9VMwiNITU_8fYaoN897nhZ0ipjlV9yJYMshTzMZ1NXxrGh4EZFfXgUcReTheO4k1pTEOIyQNjbpyJv877iwkx6JLhB24uj6Q90y7ey6z_qON6dIB0NvsG43EIltGUXUyE="
+     }
+    ]
+   },
+   {
+    "claim": "Using base 2 for the logarithm in the entropy formula yields units of measurement called bits.",
+    "signal": "CONFIRMED",
+    "fact": "Introduced by Claude Shannon in his foundational 1948 paper \"A Mathematical Theory of Communication\", calculating information entropy using a base 2 logarithm measures uncertainty in units called bits.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8uM1sq7cNoqFjW0jhg8yWV7grEf6jpDqvWevoyvF9x5fyQKPhX5SBW2pZQRMcxYUdPopwr6OPglI6szk0MNRPVfR2mL64TPVcKie_DCnUZLyfAkb5Ih4Qb4R20EP9B_cZhHAac6QPm_WuOlh5_t6O"
+     }
+    ]
+   },
+   {
+    "claim": "Using base e for the logarithm in the entropy formula yields units of measurement called nats.",
+    "signal": "CONFIRMED",
+    "fact": "When calculating information entropy using the natural logarithm (base $e$), the resulting measurement units are called nats.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaF9PFyIu_PgmMgbNGuC1-S7E2BXwpaI_4tUjbrqd4IBOUshwp_b8wahWdw08Kt8oPpvGUGnQm2aLP_UJ4-OE4aqziOziyIJAy_YJ79KhTyJ1Z18PHksUYn79FRHCF"
+     }
+    ]
+   },
+   {
+    "claim": "Using base 10 for the logarithm in the entropy formula yields units of measurement called bans.",
+    "signal": "CONFIRMED",
+    "fact": "Using base 10 for the logarithm in the information entropy formula yields units of measurement called bans (also known as hartleys or dits).",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwAQnB6FYU0QN83646EN4GVNuUPqsnzJZrvbgiYmw0xkJvpuB73CfHqpcQmwJbyakX9gplnvNdRxLcV3O1KgBowjd3j94h_M7LOgaHTw7G4838vk0Yjc4PnrXjlELd6z6VX14u1KweSJiYACtLbAyt"
+     }
+    ]
+   },
+   {
+    "claim": "A fair coin toss with an equal probability of heads or tails results in an entropy of one bit.",
+    "signal": "CONFIRMED",
+    "fact": "In information theory, introduced by Claude Shannon in his landmark 1948 paper \"A Mathematical Theory of Communication\", the Shannon entropy of a fair coin toss with two equally likely outcomes is exactly 1 bit.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHU7jN6zPZB62pxovzGf16oNfi__dh4da5VXcUfTQi0w1a890yKNO8Y_gh1KW9a1ry8BB65jpJybIsKVIWbbdaSLzpyCr_KERduk8sUWIY-P3u3HvM_1LlbAF2WwLukcL1V9mVahAdc4LjauwRc8Src"
+     },
+     {
+      "title": "bytepawn.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrEFMQIxpOpFJcVsPnGkmnsL0ik1Bc8WWpsPUMEzewUB6WopSr0ItisgDfyRpPn1dfU8iAMUMdnGS97P2aXoESY3uHH-5cn6O1e9ueGicql5-jkcICB7HAg3QApi1nxgbx0HDM6bdqKOGlpktB5qS2M_jqt1_SVw=="
+     },
+     {
+      "title": "tensortonic.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1w1BXV-817yjXXnCsr1mNxmIrr370PV5_fzNSXtBB5Dun5eMBRfIxYko5hLK-BCeXejj7aTnYeMDkdOHQHbqsaen2mjpJryqNFPI14uc-LucLU6suO-tvQQkF3a5XmMb8LGjXoEs1uxzQTKqpwm_ip2aVnf4OcBJgJYOe"
+     }
+    ]
+   },
+   {
+    "claim": "A double-headed coin has no uncertainty, resulting in an entropy of zero.",
+    "signal": "CONFIRMED",
+    "fact": "According to information theory, an event with a single deterministic outcome (such as a double-headed coin that always lands on heads with a probability of 1) has no uncertainty, resulting in a Shannon entropy of zero.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnsmLUYK-WHPg9srkF4l-jaNkYxKwOblBl_mXzELSx1Ubw3ptqfmtB-3207ThtdRP7eXsOnK-n5gtuN0r_Mfq76VmPQxgb_05SdPn_J3JZWPga85Qs86hhhR5k1kTXsuRjX92ZjPiayd7r6cRUolQ="
+     }
+    ]
+   },
+   {
+    "claim": "Transmitting four characters with equal probability requires two bits per character.",
+    "signal": "CONFIRMED",
+    "fact": "Transmitting four equally likely characters yields an information entropy of exactly two bits per character, calculated as $-\\sum_{i=1}^{4} \\frac{1}{4} \\log_2\\left(\\frac{1}{4}\\right) = 2$.",
+    "sources": [
+     {
+      "title": "github.io",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH81T_Scx3oY484GAn3R0sBerpZAc_jcY1QJu6ljPPlicxHh8l5UfDW54matFWRlm-YibD5dlYmxjjTdbaNirAN81gzCH29PLWJ8PWO2zz0zs46fTm5hbFgbXyMxoU3h9dSn3PAmZLZ0GOhPNQ="
+     }
+    ]
+   },
+   {
+    "claim": "When the values of a random variable represent the energies of microstates, the formula for Gibbs entropy is formally identical to Shannon's formula.",
+    "signal": "CONFIRMED",
+    "fact": "When the outcomes or values of a random variable designate the energies or probabilities of physical microstates, Josiah Willard Gibbs's statistical formula for entropy shares the exact same mathematical structure as Claude Shannon's information entropy formula.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2PCdjy2fPPpPfkqC0LZ4sL6eKciuSGNpY3WJNsTZyMec39O4bcoZTx4WWK_T46TV-9x1dbYDd6eCCqFvGyp1fQw1KJtWBy8deutXdHzl7bVb2RU0K5uCstuhouww0nfed0X2pHeupA9254WE8VOT2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Printing Press",
+  "domain": "Medieval and Ancient Technology",
+  "revid": null,
+  "base_words": 715,
+  "wp_words": 796,
+  "wp_overlap": 0.0,
+  "base_overlap": 0.0,
+  "base": {
+   "PARTLY": 1,
+   "CONFIRMED": 7
+  },
+  "base_claims": [
+   {
+    "claim": "Movable type was developed in China during the eleventh century using ceramic and later metal type.",
+    "signal": "PARTLY",
+    "fact": "Movable type was invented in China during the eleventh century (between 1041 and 1048) by Bi Sheng using ceramic (clay) type, while metal movable type was developed later primarily in Korea and China during subsequent centuries.",
+    "sources": [
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiqgu9uG_OMxRmbJzSEoP7qk09f3Kztk0LjOiIq9sVhITZiAwQfsBSSNqdb1wHrIgKiNwR6Xj8y53O5e9P5LhP93X3GtsPmpIYdOtZ1UrSnvIMdWSKvrFh8SBMKG91sU6cZ-EPQKdGL7aJ6_R7sahFS5j7NIFAoXIEedndB6j0kwZBB6fpKZU7RpxRyEXaG4-rLuET"
+     },
+     {
+      "title": "reddit.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHN2jbc3zGgx-ZUnmDwe_CZIkuKUHSLoyvPjEiluYFGSutc-gB2X7gZJFdEEL4WNyQusHxzDqRI8GkxPJ8IV-xevLyDxZrknq6-vYZblcGk4cyCLT1jLSXR9bwl6L34MbmAvCIIy4CVJtS73HL-JPkMFvwezt0XfJOG0yS7loPlAddB5Iixzypcuh7EgJXAbViYcBl1hgoKfyLTD4c0fA=="
+     },
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-3wG6_7ni60rM5OeaiOr1xN_x5R7ZDBUOlVo99RXb5fW5yfD37AeOET9DlvgNEmLP3p7eTJ2BsQpG-EPmrMqEf71ow4ny5kuMU49RoDrRigJ9TFgBWhgAugLmhhR14WY="
+     },
+     {
+      "title": "columbia.edu",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGO2UAE5WBbq0yrCq_m0CMpVzLlgPoenOV3ySelwsWbBIl6b5kD3wLLCyFc7CTznlswWF5x-e-Zfgs2b-9mtFDVrgKFvAcKcfji5Xiujg7BhdkCh-DKumbc6SqRVCMcPjs7kAq2DCrRrwHCsZTIdrwEf-26ONNCcIlHmw=="
+     }
+    ]
+   },
+   {
+    "claim": "Johannes Gutenberg was a goldsmith from Mainz in the Holy Roman Empire.",
+    "signal": "CONFIRMED",
+    "fact": "Johannes Gutenberg was a German craftsman and goldsmith born in Mainz, which was part of the Holy Roman Empire, where he went on to invent the movable-type printing press.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDM3oHH2kMR5bHhiMMIVBZomvMWJ94yAGncXEdYUs4iknuh28eeD-D2604S0ZG-Wt7biY0gIIVKCFah0NlKdCW9CABP-lYL3Tm2pYYCLJYGX6cmB703cQ6z4h6jG3UPuI9gK4KrS4="
+     },
+     {
+      "title": "humanprogress.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUkEDEwT0govMlbtonxoFcI1UfoXAk3RPoamg3VwD_GHhWapuYZjoKiFpeQlYfsoOwHrGtfS3Dmjo2SBH3q4A3uaotTi6iZH8bWU91vrPzsIJ1wNUo7KDCDM26Y3MeCtxWdH8aRlp599alFAQDQAsdmqQ2H5LbGxC5GinD"
+     }
+    ]
+   },
+   {
+    "claim": "Johannes Gutenberg developed a printing system around the middle of the fifteenth century.",
+    "signal": "CONFIRMED",
+    "fact": "German craftsman Johannes Gutenberg developed his revolutionary printing system utilizing movable type around 1440, marking the mid-fifteenth century.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCrebS8BQHg39K5NIpMaAa9fuTH7TW8qTKi4oqZe7z6v8A1OD6wobtSqETZiZfjsOSi-X7f6eYuHkUiPlXb7hpZhhbuUULy7c_f-m5s-Z6Dx31X3LzAgjaRYPW8GkrEyCibw=="
+     },
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-Xc39rTcWXbwwrI42a3qaoa0KhzGu4YSD3Mc7m_H0qKOGJuX3N9mR7ELMnT7XmsxAD-ovvQoiTwfyB_XJA05DYf-NcocnX3vyxqQqlEiTlttB8p-4QYYbW5C41A7Xnlj6LTDxiK5NwRYgKA35"
+     }
+    ]
+   },
+   {
+    "claim": "Gutenberg's printing system combined a screw press, oil-based ink, and a method for casting durable metal type using a hand mould and an alloy of lead, tin, and antimony.",
+    "signal": "CONFIRMED",
+    "fact": "Johannes Gutenberg integrated a modified screw press, an oil-based ink, and a hand mould utilizing a durable metal alloy of lead, tin, and antimony to establish his revolutionary printing system in the mid-15th century.",
+    "sources": [
+     {
+      "title": "thegraphicdesignschool.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoyHUg4dJWSodgVzzQn9gzgHNioSIAbCDYULZ5vaAU3q9D7GeLXKGo8wahmC2-huVxrkNlbGg9dzABgGO-krEaLESTr0MvxclRo5jd53_KNPGxHFvc3NZSoDyp6aO3Jvi5IlnZ2USMX9RbL4o3Ibnae8pAuFx1"
+     },
+     {
+      "title": "chunks.app",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9zgeI2MZXMI4NlLllVXHzoyzRBPN9-Qm6CP_YZIxfMRR1xRFCkD1Y00foAURcje-TMFfFbbe8NdFYWG03ZUyh3VarpT-tsQGGT9qwPzrHlB6QIk1EvCj-txVH9BFbUJHU"
+     }
+    ]
+   },
+   {
+    "claim": "Gutenberg's most famous product was a Latin Bible printed in Mainz.",
+    "signal": "CONFIRMED",
+    "fact": "Johannes Gutenberg's most famous product is the Gutenberg Bible (also known as the 42-line Bible), an edition of the Latin Vulgate printed in Mainz, Germany, during the mid-1450s.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgJ_XvsJ31ctD2zYzwiS-sJoNVsug0sHg2qCO79pCgd8q-eNyqIVD6VaF8_LA6IrM49KNtvdkr9uUOrs1JGVKwLGB8zjTWvDB1Ih1OqUGwVfzMt9WR6Ur4BNmD79lYk5wNp5c="
+     }
+    ]
+   },
+   {
+    "claim": "Gutenberg's Latin Bible was completed around 1455.",
+    "signal": "CONFIRMED",
+    "fact": "Johannes Gutenberg's 42-line Latin Bible was printed in Mainz, Germany, and completed around 1455.",
+    "sources": [
+     {
+      "title": "biblicalheritageexhibit.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9txaDXlG5cq5tAXX2v266I-_VoET5Fd6y9i2f-xwYC9kd_JgvC1p4Uw-Q6zvqqqwQF5Tck3AQcpB6wb9cKeOLMZIe52PcnIWrvUzFgHdYjX-nLA2vgVA1yki6QA8xASfvOB4unBqu8p-IzPav2042t8V0z4MAkKxdRi5X4sWxAzr6Z_l1ufoS-V23YhhKuOdy4_NOR3g80QIjL8bDJoisq_w2VzudeGM="
+     }
+    ]
+   },
+   {
+    "claim": "Gutenberg's Latin Bible is also known as the Gutenberg Bible or the 42-line Bible.",
+    "signal": "CONFIRMED",
+    "fact": "Printed in the 1450s by Johannes Gutenberg in Mainz, Germany, the Gutenberg Bible is an edition of the Latin Vulgate widely known as the Gutenberg Bible, the 42-line Bible, or B42.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHntzCh_N5Z3XGbK-ZvI-IhbSRg9lgGuSld-x5cShMeej-PXigesktQ8_H9my0L_VUb0s-aO2eNdiZYoWPPbeB5vamkZcDuGogFD0cxPCzWHgNoOQ4JkLyiLCheizZMuHNpvfs="
+     },
+     {
+      "title": "ncl.ac.uk",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlWeAyJUuOJctpokKzf3ZN_weGtiaduCWOjeXwNK14eUbVHJlWLmYmhFv46u34it1Lc6zf3Ojm4W01SgIDd61CQUbDbrUuNHVcmTTOJSh6j-MBhy8HdNHDf2U6E1-wQn9W2Sa8VJro5RJCuI_pJ5O8A_I="
+     }
+    ]
+   },
+   {
+    "claim": "Paper entered Europe through the Islamic world and was increasingly manufactured in Italian and German mills.",
+    "signal": "CONFIRMED",
+    "fact": "Paper production technology spread from China through the Islamic world to Europe (via Spain and Italy), and was later manufactured extensively in Italian mills (such as in Fabriano from the 13th century) and German mills (such as Ulman Stromer's Nuremberg mill built in 1390).",
+    "sources": [
+     {
+      "title": "aliomarermes.co.uk",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFskNxs84acnicroqdIIaUWyRYovBEBOAqys-lm1cO4gj9yWf6wP5X9sOdXUe8Ixz02mfKwAcTO5TWl-yq2s2pcLLKGG6WR8O5hHoi_Ne-qYbK_j2zEJ47soDt8_CnP7_d5buCj5n10I3Xawa9n8FHU97gY"
+     },
+     {
+      "title": "cepi.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtUWYKgrCl-ZJwwePVQLG0iibpWF4TY0NOQZ7Sir8EVEEzCaL1EzaZmg1QBRBhtNkYTkOVGK448jBRWB0g0jJDmIb87__bzfZWlClD1wPEeEQ37_3C0XMU6ur0DQSOQBDNVGmRWW6GzA9jThu1_SbAL31iU44AFYcYLgeDmIqa_GmjCOQB"
+     }
+    ]
+   }
+  ],
+  "wp": {
+   "PARTLY": 2,
+   "CONFIRMED": 6
+  },
+  "wp_claims": [
+   {
+    "claim": "Movable type was developed in China during the eleventh century using ceramic and later metal pieces.",
+    "signal": "PARTLY",
+    "fact": "Movable type was invented in China during the eleventh century (circa 1040–1048 AD) by Bi Sheng using ceramic (baked clay) pieces, while metal movable type was developed later (with copper-type and bronze printing emerging in subsequent dynasties).",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDa1PMHoKcEpahRDUEb14y-whAgn19T8U2btIJLijLsGUuKZZ0f4SF-4YW7cdBefFmso01QGYoNmG0SSiX8hwnLZS_Xv1axDNIpf3oeXv5hjW11K6peDhAYYoD7mdqFg=="
+     },
+     {
+      "title": "historyofinformation.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5ekdmEQ7E1t8l5fDx3j-SEhAIsEuz0NTOYDlS-24_UbCvGIAjae2LLvXH_ZKzNcc7PaFzBwjueWzxo6DTmfjOFIj6W15BTp_YdkDKJ_OU0S1cATvGaD2sQcnYNpksBaqRTn2j7JCCijXX"
+     },
+     {
+      "title": "sciengine.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETKUTORuhCAxsJO6djdEaLyFUmhrv2HcZvbgPQ5rJyJgEwUBu3o46e1L27aC4oDuDZOB8OVQFf84O63hUPC-TmVvwTmYZ5yYerOVOlqmlF-E2BZE7kzvq8MPWlXPAooGSHDVYIqiQ7yvdPJmfrkx0EdcKDFRk="
+     },
+     {
+      "title": "chinaservicesinfo.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVoe5IdNzTqwCD6RjHfZj9pqJtnPBXeUCSBLVkYPuDrsfIRdi3kwVoImL97OTT_QquwRrW9wLw1o63aXS2Gbq9IofOEW0oaxlg-NatCdzX67y_LXyjLPIFRiAWjUiLQ4BPMLdjK0VDZaO-cyD6wDxt00qrNZ_X04qtaEvkUi6zrmR8s8uMOAiIK-qRNhb_9w7CByiQIsTmbUa--PH54HXh_A=="
+     }
+    ]
+   },
+   {
+    "claim": "Johannes Gutenberg was a goldsmith from Mainz who developed a printing system around 1450.",
+    "signal": "CONFIRMED",
+    "fact": "Johannes Gutenberg, a German craftsman with a background including goldsmithing from Mainz, developed his movable-type printing system around 1450.",
+    "sources": [
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEX7jTFLw4QONK5n4-VCnUJKGJ1liPefuH92Frn7TH0qOxFDONYjpn0qplLVfGnOcFNiYZ4-9NHlfMKRhuzHXkFPFzdYcz4EHjoB3zsdXBhtRYT5Hvh1UWRPtg4-e1SxGXNsYV7-FzEsjebqA="
+     },
+     {
+      "title": "gutenberg-gesellschaft.de",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwKYBDAGLFcjSenwJOdyXyrnFuF7b81_lL9BqNdxIEH4wGI6xc9UwwhvLWgYhhpTyz4E1nkbXAGVP9FrUyvnfliPwxxzUv63t46EKmBjqR99Sr9P3ZLJiFbY19qIF2rUqsVYkWDTv5yWJzAzYrjMRMm_tojfOAafoQZn21tLu8V8me9qXg"
+     },
+     {
+      "title": "youtube.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvbCPAxLBtv5zVml1mkltEv7g5_VKq-hxUR0ZAKAPQOMSxiOZkMQVDE0XVrJ9vMf8TYWUh3ajUJ6xesNMbjmTpmZYzA5EXPxJCOdkuRukV43D80Whw50bPqysSJneuJg=="
+     }
+    ]
+   },
+   {
+    "claim": "Gutenberg created a hand mould for casting individual pieces of movable type from an alloy of lead, tin, and antimony.",
+    "signal": "CONFIRMED",
+    "fact": "Johannes Gutenberg is traditionally credited with developing a hand mould and a durable type metal alloy composed of lead, tin, and antimony to mass-produce movable type.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMdLuR8cS9lbABZESZTSDL5a0KV1cda77v9wT8T8pFoWMVGthRTjgMiDw9P7jhPjIoJ3XWP_AKZJnFAtQ5X36Ls3sN-8w0knuRRwOGSXYX5WG5ctAj4uChX5OS8lTLcQYuyMfO4oY="
+     }
+    ]
+   },
+   {
+    "claim": "Gutenberg’s forty-two-line Bible was completed around 1455.",
+    "signal": "CONFIRMED",
+    "fact": "Johannes Gutenberg's forty-two-line Bible was produced in Mainz, Germany, and completed around 1455.",
+    "sources": [
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEwDUctTiiawOdNCwzFgfLqieInDqqEmIsWKNXuAoeqaQwk21y9L4NoOPXROrye9-Mn8ZllGZ1WUq5_TynEHQhy1JmJJLsHBqoBY0RW5Z5pKxVSIz-QmMLk_m1gOYL2ISu22NENoM="
+     }
+    ]
+   },
+   {
+    "claim": "Printing workshops appeared in Italian cities such as Subiaco and Rome in the 1460s.",
+    "signal": "CONFIRMED",
+    "fact": "Printing workshops were established in Italy during the 1460s, starting with German printers Konrad Sweynheym and Arnold Pannartz, who set up the first press at the monastery of Santa Scolastica in Subiaco around 1464–1465 before moving their workshop to Rome in 1467.",
+    "sources": [
+     {
+      "title": "polonskyfoundation.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJes-KXOa48lRN95zhVukRAha11_xodZ4Vmjsgm-c2kozQFJ1W_TTZ7aBloJSN90HyleF4HOUuFalYOwSRjFzo1u8GAy2J2k8CQoNxcyl6an7oBSaow5h3XjrnPvQYXqVuaScPQmTStoxqwCgmRaz1UCk9FxdPjy5tHhKcMAAHHKN-PhXJdxeW6Ozx41ICjD77iMTcYHS4u9ulRAKe6QzTXiF-SrVgLo56ZA=="
+     },
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0ZrBfiJDVZIineM0uXjX9Hi0ij9rGjLmu5xu1vJw9Db85IIqSIxP3cQaVdnJCVTL1joRoMmouusA7FQO8mX9NNzfMgM4ZAHt9_rCiTXO_4T5sYbM4WPwYtIGt4tUQORgc"
+     },
+     {
+      "title": "rylandscollections.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMK22EB3pDUma6ABrhejWamxDO_z41PJ-tdIrVUm-KUSg7IIQxqxmcf0AtCSfFdgsIAHi7AmbhNyz8GsalaubRhRGwUwptLaO2jLsKFKbeMrpD3Ye5I54p-Z7DNApGtJIiH1AAkSmlGmisCFmX8f6hWQOEDSRiY3ra4TKU63WZOmo="
+     }
+    ]
+   },
+   {
+    "claim": "By 1500, printing presses operated in more than two hundred European cities.",
+    "signal": "CONFIRMED",
+    "fact": "By the year 1500, printing presses and shops had spread rapidly across Europe, operating in more than 200 cities (with historical estimates ranging from roughly 220 to over 280 cities).",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZwOvyJCgX_4De6rJT7XuVGY0GlQNT4NWC5maaLbemHwJF3Dv8sry7eLdpSqKm8FNpSb-6QLTBiXj1WuLRl9xUdfAg0H3T6zUKovuzRaWxU8eEzUcLAr0OcJVoJXnCqRK6W67FEeL4d7kiiO0jIayV--n0vAKO"
+     },
+     {
+      "title": "historyofinformation.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrP46nkfxMyfghufXn_uVnx5yspL95-ieNEDsxO1TmCxpjEZVIPGEGvtxC3xS-ytgi9cNWHvImqmllTDfl5lzIjV-EOEqOr4coNo4TejZI2_oPj3Wufyuq3Cip00AzYZVoHM3eKk7hrDpz"
+     },
+     {
+      "title": "albert.io",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1xZTHsj5sT-LlVmcQPEjTSbQcBHblh71xozIByI8nWqhnIEhyhpjeYHKQRB7nCWMYRUfMQIRT8T8gPSsYBS7xTw3EqFq6RCkrMR2YrspvzKtZ3fQNMksVMBXKMyP1WbnRQJU3ZL4D3OtsmqZ3QoFckz_6ip3N8C03X-3iBnU="
+     }
+    ]
+   },
+   {
+    "claim": "Early European printing relied on rag paper made from linen and cotton fibers.",
+    "signal": "PARTLY",
+    "fact": "Early European paper and printing relied primarily on linen and hemp rags rather than cotton, as historical analyses show that cotton fiber was not commonly used in European papermaking until the 19th century.",
+    "sources": [
+     {
+      "title": "culturalheritage.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkxzqRgQkCQ-SGn2SCv-YIeoU7Mp2DIZetrZmI4OHTAveDX_io7f45c-w18f5xJlkvV1zzXLVO-Jg9pQlXmvf0ZF62YYpEHuEzbAxApI9C5V6Sm-aGe8MwMG2sfVFBSavfYD9ZnTY6HUFigY20fKiMG_GUnbgYNTcIooZGeM5eJg=="
+     },
+     {
+      "title": "uiowa.edu",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVuw91V_Osjz74L2UvLvR4ppcwQnZ4t3k2fd6P4sHuvKyFAZL1nAOi3nI2VwOSyKsIlYvZhPqUn_MnN0-glNBInod7G63tIJQV3McVu587N3KwyF57haMf5nt_Qwiy"
+     }
+    ]
+   },
+   {
+    "claim": "A single early printing press could produce several hundred sheets per day.",
+    "signal": "CONFIRMED",
+    "fact": "Early wooden handpresses, following Johannes Gutenberg's 15th-century invention, could typically produce roughly 200 to 250 sheets per hour, resulting in a daily output of about 2,400 to 3,000 sheets (or up to several thousand pages) over a standard workday.",
+    "sources": [
+     {
+      "title": "historyofinformation.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZ-Kp1-xZYSHiGGm_R31nB1WXTGrMNkRZ4KYIemTfTJXAhAj8NzwVhRff2OCdLk27j27biML5M7qrSE_zQOxvTMiqLmsVeUANxPEXMGcF2MKMGSvU7ZOMvkdfdxKBs4LTQRLa8Hyf1II-fng=="
+     },
+     {
+      "title": "solopress.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGW0vJ_MGUN3itM2Z6dC7zdlCYWSdCoqZDq1FLOCVn-ztdldaOB1ngkdertfyeFrQZHaHHbnBGWMENyH2jVRvKfoKeo6UnxRNlpkdhsFMGjbOUNOa-rH6YO5FRs1r1ThG4Fw4SZ4ZgDN-0HXTOb48EusTJWG3AP9uyVtCUwtj0JC1XrUh7EV6OCwRsLXYtJqoRHRHNSajDlr3wPO1hLos="
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Linear Algebra",
+  "domain": "Mathematics",
+  "revid": 1392074793,
+  "base_words": 681,
+  "wp_words": 1048,
+  "wp_overlap": 0.044,
+  "base_overlap": 0.001,
+  "base": {
+   "CONFIRMED": 8
+  },
+  "base_claims": [
+   {
+    "claim": "A vector space is a collection of objects called vectors that can be added together and multiplied by scalars from a field, such as the real numbers or complex numbers.",
+    "signal": "CONFIRMED",
+    "fact": "In mathematics, a vector space is defined as a set of objects called vectors that can be added together and multiplied (\"scaled\") by scalars from a field, such as the real or complex numbers, subject to a specific set of axioms.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCUmB65_ftDN_OZy4cq-CsBJH9DoxDALYb4w4bzxgbqdQ5hqjDT5wlWGJi7-pJw6pJoavKK8pmpPM14iZPTorM_EGQHcIUbmh6sqqyM_tVAQYurB6zatlpJqABfR2YOHU="
+     },
+     {
+      "title": "wolfram.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERQ3xaDDquQhpJ_sbhSD1Fxl27mbAm5exBJnqGdn-aUWR6aBddOA355oOeOmau8rwsMKimfo5cDBMsnPtcWSxquOn3rNk7skSL-cKsnskw0ymZHD737dP_aRXkngpKt5nX-Z53"
+     }
+    ]
+   },
+   {
+    "claim": "A basis of a vector space is a linearly independent set whose span is the entire space.",
+    "signal": "CONFIRMED",
+    "fact": "In linear algebra, a basis of a vector space is defined precisely as a subset that is both linearly independent and spans the entire space.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwn90dZZxtX3juznrNPp8V4Bb-185W_0ldZzygTkECWXo9hK-5EEdKUXly8pvHRWK0VFgQ1Qsu0i-RYqvKu0ZAlO4gBAW5vh7HVXvOtXyNSSVASZ9NqXTHKrrCpccMz0VXdsrwkb_NdZ4="
+     }
+    ]
+   },
+   {
+    "claim": "Matrix addition and scalar multiplication are performed entrywise, while matrix multiplication corresponds to the composition of linear transformations.",
+    "signal": "CONFIRMED",
+    "fact": "Matrix addition and scalar multiplication are defined entrywise, while matrix multiplication naturally arises from and corresponds to the composition of linear transformations.",
+    "sources": [
+     {
+      "title": "riskhub.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN8JsItNUG_MQANVJK8MHnghneKxieShHHVbOJT8aakDC6_ILEixMRlkmApDo0ktQ5OKfrJ97b4R2aOdQvShZKuwS88UqGE3JA7zb3pv6GhvXPBj5ySxtJa0rRpURnzwYOXpZzJzPJSSotjNN74v3Re-wXT74="
+     }
+    ]
+   },
+   {
+    "claim": "A square matrix is invertible if there exists another matrix such that their product is the identity matrix, which occurs exactly when its determinant is nonzero.",
+    "signal": "CONFIRMED",
+    "fact": "According to the Invertible Matrix Theorem in linear algebra, a square matrix is invertible if and only if its determinant is nonzero.",
+    "sources": [
+     {
+      "title": "wolfram.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuYieh6vXeI4lucjz3bScCaxW7IX6p2syxFq7eb0ohhlJcBD9MJRCOGj1aTjDE3v4od-F3bKr2s24cJHBwLV57mpthDe4UfiDZZaPqgYJo19UUtxrXiz5IthNb-okXo9UmxVKY4VRjlBCXmmrOt_k="
+     }
+    ]
+   },
+   {
+    "claim": "Eigenvalues are found by solving the characteristic equation det(A − λI) = 0, where I is the identity matrix.",
+    "signal": "CONFIRMED",
+    "fact": "Eigenvalues of a square matrix $A$ are indeed determined by solving the characteristic equation $\\det(A - \\lambda I) = 0$, where $I$ is the identity matrix and $\\lambda$ represents the scalar eigenvalues.",
+    "sources": [
+     {
+      "title": "mathwords.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGc43MNtmDsOGrR1_OIHNp_eyn_4YYzRGBdEbSnG4urJQ0c0Gp8Gcr1zfbGhTcrJ4SMg9HkYbR0xf-KY19q2HHYN_DOeDEmzKSmIQMDp_T2dc_qTf21k6NF2W3jhnHCTfy7rCqiGmFHBj3343zt"
+     },
+     {
+      "title": "steppeschool.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGS-Ge7-6z-l_pTJSE2Vkic7xmoTHSPNw3OcwVs1ExrMGZGXK9wdgDyR7nAmpfqI_Twp_W3I26_kIByM3bsrpyU8Em6hZzSs-xCyBeaLRbZDOhzNwbZKWDGZ9qMhzdFRlvtIbw9d7403ulxVaXlqrgkLC5twaul5MQHKdsVwUBCma6zsLHvKNcDuphm1iCc"
+     }
+    ]
+   },
+   {
+    "claim": "Diagonalization is the process of expressing a matrix as PDP⁻¹, where D is a diagonal matrix of eigenvalues and P is a matrix whose columns are eigenvectors.",
+    "signal": "CONFIRMED",
+    "fact": "Diagonalization is the process of factorizing a square matrix $A$ into $PDP^{-1}$, where $D$ is a diagonal matrix containing the eigenvalues of $A$ and $P$ is an invertible matrix whose columns consist of the corresponding linearly independent eigenvectors.",
+    "sources": [
+     {
+      "title": "purdue.edu",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHO5UBAM_JtBf4Omd7DQKA2d2CJABdrS7vnRb3wvCX9FNSHvcNEWIfPLewNYwvmUME8MfN51EcgoMAgikNGOWWaIVshW0TGlPVvLrKhXSxRoI4PKh2NpEvHh3AyYDmWkE7CInZepyo14epyuQmk697_0_2kTrt-"
+     }
+    ]
+   },
+   {
+    "claim": "The Gram–Schmidt process constructs an orthonormal basis from a linearly independent set.",
+    "signal": "CONFIRMED",
+    "fact": "The Gram-Schmidt process takes a finite, linearly independent set of vectors and systematically generates an orthogonal or orthonormal set that spans the same subspace.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvCuSGAdOylImjw4m5vyl1_E5Sm-IGPQg0cGpcxTRLN2j5u7fYo6cGxVq5uuUrMemP9jiGwlwygDoxz70tb2wmN5jnYA5FL9NCiEa85YbINiyJoNvu5ZZ81QoJazzSl9N4oho1-9dZZJ4_F2HtXvv-"
+     }
+    ]
+   },
+   {
+    "claim": "Gaussian elimination is an algorithm that uses elementary row operations to transform the augmented matrix into row echelon form or reduced row echelon form.",
+    "signal": "CONFIRMED",
+    "fact": "Gaussian elimination uses a sequence of elementary row operations to transform an augmented matrix into row echelon form or reduced row echelon form.",
+    "sources": [
+     {
+      "title": "youtube.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGR2L4IPTxCtMNz9aa1yQQTWp26xWF-VdV8s6Z3LY2BtuWkgZIhyO_8JTTa-0JUAIoCZKJuGgIjgBW76aRgIW_zyqzR9ksTDGRYaMZo3u_fhr7F6gXNokgf4mJw-_coZDsZ"
+     },
+     {
+      "title": "youtube.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBt3G9xDuGvuz8_5y6En1F7D39vxVUrVn1cR0uTTY1lBX-QnudNYGldRz6p-90tOHiJS_LPEOlAS0Ws6QSmTO5vqE4EoCDZ-gzxmaufOOE0i4qb4me3nMmKNi9yPPnD7e1"
+     },
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtI6O9mIMJ3Hu3OKAI-oJg4W8YL2slR_9KnkFzUJyuup4zvLDjHBt0WFlDi2H-JEJUnMk_XUE80_wjTBvE0CHkHPgNY60B0ONN6R0_o9mOdZCCCjx3kFdtC6mtJhJ0s8-ASTXe-oCzEQ=="
+     }
+    ]
+   }
+  ],
+  "wp": {
+   "CONFIRMED": 6,
+   "PARTLY": 2
+  },
+  "wp_claims": [
+   {
+    "claim": "Early methods for solving simultaneous linear equations appear in the ancient Chinese text The Nine Chapters on the Mathematical Art.",
+    "signal": "CONFIRMED",
+    "fact": "Chapter Eight of *The Nine Chapters on the Mathematical Art* (compiled during the Han dynasty, around the 1st century BC to 1st century AD) contains methods using rectangular arrays and column reduction (matrix-like elimination) to solve systems of simultaneous linear equations.",
+    "sources": [
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMmSfY8Qf2LHL9LzbrG2ON2aX9r2mm8H5rD7OuLsIjibeY3CT2ZY1LRaHGSytxPORrH7ZgWl3EQb6MFPLdl_jd6Wf2FI5vfYvc44zg2u8sAxBZD4XXMhJTWsVLVJ2FBZ4Rwm2u21slnC4CuMZ9PHnq1mps1Dj2dTi4XGNKe503tpyRm0cA6JxOmbiu38OoghqU-CpnXISho5VazTauZRCq7J-QI-DJ_hq4Q2W2Mo7tk_IAheQbyc_gug=="
+     },
+     {
+      "title": "bhanzu.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmb3vUoCg-HTR7fFHcsO9MdxUhfm0e5tGsdv8FDfw9zjkf1hFgNqtc3Hk8RnSS7RoJAY5vC_9S0I03IJuW13Rg1h2ImW8JidbKQp4aRZpC8Z1cK7mf7adfY7lhEPna_Vj-6ASiOVx9ANEzilpoQOxD93eD"
+     },
+     {
+      "title": "surya-teja.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEUbGf4ykgawW-1oz1NWCC8ya149Z97OdB3VYYzaou1u4qcf2FNXIyfkZS1UcTJr5U7nyOv63O-XtEKqjETepFcIKYvit26nLxSfUHEHgocg6N_lhgdgA16EhMizyfvuM3gWRQ-yNxCUfxapMqgFc9AtXdCNJWAl_zgPwEtJ64yJRCEa9RAFH4"
+     },
+     {
+      "title": "st-andrews.ac.uk",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-dPkqe9LWPQ4VJCSnf9tA-Fjezl9bU1MMNc8MY8Hl3XPAKepiu6Y1AC0tVin2aCQybqeMDLEfdZaPzaYf2ciEFtduH42Sie4pipZZtk73duH6wS9GoXWxJammJ978NKEkYUZ-SRvFs77lmE2B9aLB3s2OfFU="
+     }
+    ]
+   },
+   {
+    "claim": "René Descartes introduced coordinates in 1637, leading to Cartesian geometry.",
+    "signal": "CONFIRMED",
+    "fact": "In 1637, René Descartes published *La Géométrie*, introducing coordinate methods that merged algebra and geometry and gave rise to Cartesian geometry.",
+    "sources": [
+     {
+      "title": "stackexchange.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHU2WQafgqaP0LlSsmeIxD9JGNV4nqNzY0RXHV2CFXfXOIaiT8kVIFJvx5kNj6lcYceTHOCMjOYTubbbKSsevQI0DwULw7IqnrrW-LmWNhKpnJCx2YjB9SDnZO4C8lnvxRLg-ilpuAfAmyvOK7FjZOh-Ocdib8s9JXJP6gjeYFN4vAKSpZqG2-doQatFCPT1nIq3wYjiWYaIEZKydkCcUaFSpW9r2Jaq-mCk29yEJXp60OfHZLCBO8PQG9yQGk="
+     },
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGq1hPeBu_oZzehNmuRYnLm4h_DmqbG1NXmC14QCSEiRIyYUS1aBgykUTy6X5_5WMEwCupkChQHOAr7wHgBnX8TNbnJSAh0CaN7Gw4w_OtjnuVla9JRfujBVU2uYCzILoxXpnvPAF09rvHM9xKXSQ=="
+     },
+     {
+      "title": "tangente-mag.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF784t3suEOkC8MKDnwYeLyR6QBUWEz6OhHZ0wUR4mydWC6nHnF7L-OYHbyhce3xhyhz9DhadzWmJER_eQyE0DIbLe0dn5bNIBBZ5pgjx-QQyWTz3Yrmnz2K-bslWfsIm93Drf5yhbzfLA4ShVJasbw1ocDZgoxovURxRvOF2I="
+     }
+    ]
+   },
+   {
+    "claim": "Gabriel Cramer provided explicit solutions to linear systems in 1750, known today as Cramer's rule.",
+    "signal": "CONFIRMED",
+    "fact": "In 1750, Swiss mathematician Gabriel Cramer published explicit formulas utilizing determinants to solve systems of linear equations with an arbitrary number of unknowns in his treatise *Introduction à l'analyse des lignes courbes algébriques*.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQER1iRqdXvapJyR8ImcIZIncT3-1ERbFu6ucU1xfrGEFobAvZMnTH4fB_SqekHm1z18Ghuw7dgdHNONPy7PZo96MJ4aOIxe-sq90-Z9v50F72Tmv5BSkz3oeHm_SMRJFaqfW7Y="
+     },
+     {
+      "title": "libretexts.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-pEWn94M7fubLTapGnLabGakY0nltcfP0pDuCQ-ZxQilWbgax5-kp7m35oHO6hMG5jo-FccvNOiG7sKbVcBZ-PKNNWOKEj_W-fElWnAjpjpH-KyMSX9dufPFgdvISaxKechaSvJ9PkOb_AHbZAkX7jRaCetCJ-uQXXBP4Br2HbB6El0dv0D4qjoMb8uJjeoFLHSvS3bVs4yp-QIP3O2_R8lko1TrN3VynxwthvJaVQj8Bf3bT0yW2ll5zwIkA8bY1PZ_4nXddeYnY7_QcLcarWfcj-aJRdXtDEiLdU_e1KxKx8uNj"
+     },
+     {
+      "title": "cosmosmap.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENmo7qpkiHH_VTR4g1S93OxNL2sesQ0FpecQkIwR7m2otBKgZAc4dFZwG7T51MbT0aynfQM8C-dtKhMlN4YaEZMYXXHOHdRXt6s4zkkrAvdovbzUsSt1ZhnnpChYrGQcNgdRk="
+     }
+    ]
+   },
+   {
+    "claim": "William Rowan Hamilton discovered complex numbers and quaternions in 1843.",
+    "signal": "PARTLY",
+    "fact": "Sir William Rowan Hamilton discovered quaternions in 1843, but he did not discover complex numbers, which were developed earlier by multiple mathematicians including Girolamo Cardano and Rafael Bombelli in the 16th century.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkod9uQwYXz_wcgtwo84trN-JGdHJm9QW_mIxccxlknF2FY8ybKjhTxB1QXH-_eMBydSgKOgn1pJffR3H-le5ehdOkt8nY6mQcphDPt9UK9otRu4MJyurxSDG_kehn"
+     }
+    ]
+   },
+   {
+    "claim": "Arthur Cayley introduced matrix multiplication and inverse matrices in 1856.",
+    "signal": "PARTLY",
+    "fact": "Arthur Cayley introduced matrix multiplication and inverse matrices in a 1855 paper written in French, and later expanded on them in his famous 1858 \"A Memoir on the Theory of Matrices,\" rather than in 1856.",
+    "sources": [
+     {
+      "title": "stackexchange.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvjUCp_SZFR4vpNfiJEIKsHlxgt8BJ-eA-EoB7PgonOioYOskPNXAkZ3Uf35TQP9H5i4XuRDlnvk_yUbDMMjTNjEzgC5EmvIDJQwVbP_iA917BwE2IuDwa0NzpAo7_grchmOoBoWaNYp7EfAqgk6pKCvUlKexSQk7VTl_gqWkcFg=="
+     },
+     {
+      "title": "st-andrews.ac.uk",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbVnxszk6-ww93POr8HW7aXRvF7gvyxM_Qu48OlO8MV6kJHqyUQh1QbMQ7Y-_mtfgxNy10o8MbeGqfHItCeMd0YwYFDtTaO4ory3QvMf4Ob-MXCyZjl62xPlJ2MUX_huOd3Hw7Sl-WbZS7prp9GO4="
+     }
+    ]
+   },
+   {
+    "claim": "Peano provided the first modern definition of a vector space in 1888.",
+    "signal": "CONFIRMED",
+    "fact": "In his 1888 treatise *Calcolo geometrico*, Italian mathematician Giuseppe Peano provided the first modern, axiomatic definition of a vector space, which he referred to as a \"linear system\".",
+    "sources": [
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9F6Aoe-EU1vJoqjXakWse2oa_OiJRzcKRzv7VSMM1VsAdTtdRuz1EhHvhkWasINqCA8DdPAX8OFkoZZ7rAbsESVRmco2snCcxmoF21AryGGywi00iVZh0nS4T9eEvcZLt8MF91pqOdoaQhSXkJ3Ffv0WwCypwVPEG56fBGWC5XnNtY44XJvuTmD9SR4z8WWwimgLDQ0NpjzeF7oRIYA=="
+     },
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVJ7uVyV6avBw_8zgxF9CNHO5e8_owivpwHOgiIH_05Dz6JRuk4gyikyJ9-Ddbk_JpLknyRjUTBSU36tLw8VZ87Qb9VS7WwRmncWPD0DM5CclE0mLWwyg3IJUNjLk4dg=="
+     }
+    ]
+   },
+   {
+    "claim": "A linear map T from vector space V to W satisfies T(u + v) = T(u) + T(v) and T(av) = aT(v) for all vectors u, v in V and scalars a in F.",
+    "signal": "CONFIRMED",
+    "fact": "In linear algebra, a function $T$ between vector spaces over a field $F$ is defined as a linear map if it satisfies additivity ($T(u + v) = T(u) + T(v)$) and homogeneity ($T(av) = aT(v)$) for all vectors and scalars.",
+    "sources": [
+     {
+      "title": "ucl.ac.uk",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFINZzRvLQMgItGi4DwSQedoiS8oEu1v9w_9vD_Xz4_RTebyZUtYCP0ySpMQvTYZq2bSW7leHEdEs0MVcDgONse8XElMFqzb9kj6XUg2t_l7gGjHz71Hcope9-hzy2rOr3AOREcnHD2jGE35nyg17JmBFCDcLI="
+     },
+     {
+      "title": "algebrica.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAmsS_RR9X68p__mrnHpy5EoWCYR9i6PKJ80b9TIePW_ULQj4QlUzYizEsArJ1LMsT5E4kRFnUjf_zh2kFEgNdmPbwXSLsmwMR9LuzeHXFce9uybKuVfXO"
+     }
+    ]
+   },
+   {
+    "claim": "Two vector spaces over the same field are isomorphic exactly when they have the same dimension.",
+    "signal": "CONFIRMED",
+    "fact": "Two vector spaces over the same field are isomorphic if and only if they have the same dimension (or equal basis cardinality).",
+    "sources": [
+     {
+      "title": "github.io",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrgZ8UdFBzOfH3zNrfLv2Tabfh5XVtQWX_2TcBFlSZD5qbe4HfzYAr7sHEzJfUcbY7DaYKNEa3L6rXUqygFGOsxLCcOKt0wDEuqATs_-UZ6OvC9TU7Lkv2lm7_vrXCXyKmmBsjk5_q-1Ba6xr6WZUh9PY55QMqMdxVlwnDJBBfn0HNq-TLZZ57xk5H7CVMN7y0yFFMuHQigV0FkPY3m61EktoS0E9i"
+     },
+     {
+      "title": "tamu.edu",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpRyNrM2I5y1SPgKC-w8cxImNdmjlHQOBNfwnc3R0bgJ0E4G5R2tTeNMUSWK9q7-W1TVsLrmGUOmgWszIT7xJIiGeYggioFRJNFnpxSZqrccz05OMcp9fg0o68J2B6d7HzmSIvUwwjXidNMjf33oBAbVDiS2lM"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Egyptian Pyramid Construction",
+  "domain": "Medieval and Ancient Technology",
+  "revid": null,
+  "base_words": 692,
+  "wp_words": 779,
+  "wp_overlap": 0.0,
+  "base_overlap": 0.0,
+  "base": {
+   "CONFIRMED": 7,
+   "PARTLY": 1
+  },
+  "base_claims": [
+   {
+    "claim": "The Great Pyramid at Giza is attributed to the pharaoh Khufu.",
+    "signal": "CONFIRMED",
+    "fact": "The Great Pyramid at Giza was built as a royal tomb for the Fourth Dynasty Egyptian pharaoh Khufu (who ruled approximately c. 2589–2566 BC).",
+    "sources": [
+     {
+      "title": "pyramid-of-giza.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDaoNu4QLJ3CbknA_xFpLHteclXd3JweVhjOkXoMuoqyknmDXdPPGJci8Zpv7DUOJN7n2uoamgC4NGCuW0l8lssqeRqR4qK4_MhXE-t4VSSBQzvd1IT1CKPYH7As492G40RXZgdQQ="
+     },
+     {
+      "title": "egymonuments.gov.eg",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtSqf1jq1rLOfCiBA-V-0TR-CVptGTsAqe2fiWtfDUbsbihMIDGoEaF4vcaaA4_7OiJMyO1-mIqMNipIzp8bSSXSh_x3l0bDuGKCDoYQQNaBG7E6WP1hS5cxMyWmEfqud4IVBDezmGXffr5SamXXM="
+     }
+    ]
+   },
+   {
+    "claim": "Pyramid sites were typically located on the west bank of the Nile River.",
+    "signal": "CONFIRMED",
+    "fact": "Most major Egyptian pyramid complexes, such as the Giza plateau and Saqqara, were intentionally constructed on the western desert plateau, which aligns with the west bank of the Nile River.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4aUB-nCxfyrkVnQjEOAGV-fqC26Jj5hxvdBvZ3lwMTgwDENJ8LqAWlFGv7yaGBnMfTQ0IWIMpFI6eavSTQm26TJRhOrusZs-VcD0xIokdoSOyOd-f3v5KXOXbhPD9SesLFucP"
+     },
+     {
+      "title": "popular-archaeology.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXaY_8GbtbmGNsAraGZ2lKeU3z5vjjxr69iDxgR3gXmHElugkso_zSu1j_Sw66eAppIT5-91PmQTu33Xd_iJrA5K3V-3prNl6LzRDfBYC3NtVgDV65P7S4QgyGnl7ea6o6Aqbrsc75UM1ABrulDxnayTA0zPCIXV4n5vTfBAHMZJ8T8tnvXGdIHSnK1lFHWuJU3Hw7O28icAzRqXsKQrjn"
+     },
+     {
+      "title": "nilecruisen.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGE7wdk0JEPGb5v7kyMjS06ltV79oc8KBPYcWYSyAH6s6Dszdgji5cofGZBRg8aWYNDMs7QAQQD7gCarr-5gfgJiTOiW1vdreQFodNrZ4cyXNX03UUc33mDP9pT6rv2hCK92zX4JlB1lE-W9XwFK7_DMQEWcIozK8-OjD42azI="
+     }
+    ]
+   },
+   {
+    "claim": "Finer white limestone used for outer casing stones was sourced from Tura.",
+    "signal": "CONFIRMED",
+    "fact": "The fine white limestone utilized for the outer casing stones of the Egyptian pyramids was sourced from the quarries at Tura, located on the east bank of the Nile near modern-day Cairo.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZM6EvMaW5km6pTeWbTCNpGqaCWzgtB03epPhSiKqe9JGgFuKAXaa6vvxLLTuHHXe4vmHb9qM-sKEugsDjkEiQbNyun_V-Hx2hzYOrlkjeAZz3ynBW9mMZ2KW8IRauZMumfFb7dX2G3l3eGUiNtoALDbtEYZTuRM0="
+     },
+     {
+      "title": "nms.ac.uk",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEA-jYRu2ZAGVwOxMvSmIRaNrFtV9C2jTEX2Q7SjkR0T-WKlNTJF08C2zPgzAhESB3xSGNdBBRo6HHBhNsMVuAc0GqxAEDYRDSyO7cK7DqNZj5bmURfSSWr_8IQ3GpOBQxWSBBSEPSS4FRsqnBSmZMtd30NCphWw_DfLgQU2YJzL4zlWe6T8YD_Og=="
+     },
+     {
+      "title": "visitlydia.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6vk-VTUWSTAAs8TEDQQeEICVzyPUzaRzfhlVVEK89aS16PIvNli3A2fjjBlq5ZnBnBWMLkTbeN0_fUJa7Ck3Gp7Qkfvu15sLgLNmGpuaAisrdfpZffyqMtPykO7sfqk5XmNnf6g=="
+     }
+    ]
+   },
+   {
+    "claim": "Granite used for interior chambers and architectural elements was sourced from Aswan.",
+    "signal": "CONFIRMED",
+    "fact": "The pink and red granite utilized for interior chambers (such as the King's Chamber in the Great Pyramid of Khufu) and select architectural elements of the Egyptian pyramids was quarried in Aswan and transported hundreds of kilometers down the Nile River.",
+    "sources": [
+     {
+      "title": "letsexploreegypttravel.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmEfgZGBFxS9BPpAnPZbt4gNbq2eJZKg5b3OriTnNvazi6eDGQvx1VG6ODpQqQJvzE5gQUbgR4SE5kFDrtSyD7ZIGb085NGQFfGwLNXjVWcL4cwhRJlFyL0TUMHOeBzTNa3J-6CxcQAZayGK3Y35FF32gHGOCcsYJkOBhuR5uss-9t7Gelz_5f33npKBKCaUe7wTZ8YtWMjI7iA-gdWGs2CemUks_DV9oIPlgAXBGkdhJ3lBOKmxExIS7hzIPeFnnIWOjnL4LdB5Y="
+     },
+     {
+      "title": "pyramid-of-giza.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLslVGcEWdPzRUbPQ3Wqweof6YSkWuJegNj0xpump44bQVKgx7NIkqVxsS6J9orUMVl2Yu5jDwO7ogaM5WcTFTLLg7ReLaMF_pPyKBRzlMJjetCP0M5rdmvquEUqNYijHuhxe7PS3GJKOXYRbOfg=="
+     },
+     {
+      "title": "ancientegyptonline.co.uk",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6i07F-J65MJDqz27FWnQcARujStWykeSJyeWot7w3OX5HVJVUnGI_1hYIFo5p9iMIgU66YK6V5t_fZFvRDpo-n0Ln0tb_xQGmdoT8mTGUXzN6QkBOCo-ypkAyLok6MUV6TUbip74="
+     }
+    ]
+   },
+   {
+    "claim": "Workers at Giza inhabited the settlement known as Heit el-Ghurab.",
+    "signal": "CONFIRMED",
+    "fact": "Discovered by archaeologist Mark Lehner in December 1988, the 4th Dynasty settlement of Heit el-Ghurab (meaning \"Wall of the Crow\") served as a purposeful urban center and base of operations where the laborers, artisans, and administrators who built the Giza pyramids lived.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlgCR_kyBiJ0R3RPXSrYCXFiYuJnduageTSHXbz6fNmyG6m05dW0QC8DYx7BfAv6CfQYMozCemG_QV9wFMwO7khtTxanud7ZKdiDh6rDKOLNOZEOf_knsL6XDlVCAhAauu"
+     },
+     {
+      "title": "aeraweb.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkmOk5_5JiILw4LJ7BsNUCq4HJbATgB252swu8y96Ue2zRxp4Qj827uwDJGVWiPpg7UJKrfvaPbVi_CLirXy8Fqeb78FuSPRot6XuA7QSPzrc53_AC-tC762SClw=="
+     },
+     {
+      "title": "pureniletours.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHdCcr6IMPJkdNpJsQmFU2DAscwpetP3t-qYvFot3k8hVdB1ZFflzKz2QR47oKT7LLbOvjForPBVbn-EEdE-d8XkFzkbLCu3mJdRPTvnB9cUm9xggRL85S5ltNTCiPMqh9QxyGrb0OdTQW7fKSvu1347hQtIvTL4EPwNos_ErRcVCxwDpQGw5_pD6idhiwS9c="
+     }
+    ]
+   },
+   {
+    "claim": "The Great Pyramid includes interior spaces specifically designated as the King's Chamber and the Queen's Chamber.",
+    "signal": "CONFIRMED",
+    "fact": "The Great Pyramid of Giza contains interior spaces historically designated as the King's Chamber, which houses a red granite sarcophagus, and the Queen's Chamber, which features a corbelled niche on its eastern wall.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGk2OwMy7vpe5tPMORv_2iiCHy8MOX-yZaM7O-aZepbUzw_-FyU0v3g1VmHgJO5Dmzpq9TrjOqvXM0bIuSO480Q1OXxzRqUrj1FgqB4EPqRQmbpOcx0UxKNnIxXzCKDPFeUc93h3y-Vg=="
+     },
+     {
+      "title": "youtube.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZdyhO6b6tbFgkYmg04rCn2waKViZMQyKxn0-qCHqKu4xaC6JUV2F1TcHFlVQPyFlK4L41YW6412btn_csDYfhH5lToRu_XHPeAsK1Zby3hQYHbrIVWlmg6-TEJPQ0gyw="
+     }
+    ]
+   },
+   {
+    "claim": "Builders of the pyramids utilized copper tools for softer stone along with stone mauls.",
+    "signal": "PARTLY",
+    "fact": "While ancient Egyptian builders utilized copper tools (such as chisels and saws) to cut and shape softer stones like limestone, they struck these chisels with wooden mallets rather than stone mauls (as hard stone hammers would have destroyed the soft copper), and used hard stone pounders made of dolerite for harder stones like granite.",
+    "sources": [
+     {
+      "title": "si.edu",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvMizt0Q3K5KzR6uHl-sjhOQmxk1qo_sJKIeULaaZ5MTgCebos1o9V4Uz1Lafjkdg7MFHKVaTra5oz8tOACz1SHkPo_H9MvoxogVDnNZ88KZlkvD2FbRIni5yuGMBe8JKiRt40K-VihA=="
+     },
+     {
+      "title": "study.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtEVtLQFG9MX2JAPd6-Hg_I94EbZNgcu6QQC5uXwSdZ_WzA-09ZjqgeVwUjQmCGi2VnvoAXQxx0EvqEzhraQTrrqxNzl-z2sbhZiJtiCydY_jAiK6EQn-2GY6JecDS6Bq1Zz70nuiTgeOtiO8qJQzQ-m80TM66yH57R4L06S2cJsFYHc2cnQWJxxk="
+     },
+     {
+      "title": "quora.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvXepr-Q-U0b2oG0wZrdgGfkBhZW33BZplfJzgs31hmLFz3klhF2L5pAszloxleQoC88jCV24hqFj22GABL1wraVf3HkM4DE1n5qqMMtFmNVIZFJ01LCV3cvO90NMQvS92leTspoyQ1V19-25JWTJgj_zuswQBJIlXpWntJcZOBtG-c86e9YVjp642-CAvOQ=="
+     }
+    ]
+   },
+   {
+    "claim": "The major pyramid-building era was conducted without the use of pulleys, wheels, or iron tools.",
+    "signal": "CONFIRMED",
+    "fact": "The major pyramid-building era during Egypt's Old Kingdom (c. 2649–2150 BC) took place during the Early Bronze Age, utilizing copper tools and human labor rather than iron tools, wheels, or mechanical pulleys.",
+    "sources": [
+     {
+      "title": "egyptianpulley.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGEAIHeGt9SmEkhT4E9PP6UX-vw-sN3i0kTVjqg5FtM1We8HobaZF6Zg9ia4B7a8wFenJfAEJR_Mw7d8QbGlTNGM_vLFPB2oqsN0c3M6qwKmtZnxKwiJSCnx8xjKRFdjwI164="
+     },
+     {
+      "title": "wordpress.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeRP8eO3hCEew1EzbkvJnJDNjMxbojcV-3sAfODkgo9TDN3Nsdluit8S3jZInHGaD8lpPym-lIQNEQ-hQNSb7sOlUdVWMTJHCMwEg_Nyh4qhLj9dDmFyEWdThApug8v8GVh11TiEiauJ9mVf-k24rbk-ma8-YvSFyEOHTaQ_AsirCfWy-BD70ku-QD5gy0gJvD2qQeGsldQpuCuD1Dn4O00LE3ywwCsa_-RiYCZoQ="
+     },
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxPx-302zitbXZZP6scyR7kweUkQctT5KxOBN1m2GhDWmkN6ZuGG5kdnxNtmDp1cSsXhz6DCM1WJaWrP0b-s69Q1ldKxrmTImRAVX5t55n-4YUNwMtdJnMeZzUjyN7q_Mgf2XhjmjwzGildeRua6osb0GoUcwziiE="
+     }
+    ]
+   }
+  ],
+  "wp": {
+   "CONFIRMED": 7,
+   "PARTLY": 1
+  },
+  "wp_claims": [
+   {
+    "claim": "The Step Pyramid at Saqqara was constructed during the Third Dynasty under the reign of Djoser.",
+    "signal": "CONFIRMED",
+    "fact": "The Step Pyramid at Saqqara was constructed during the Third Dynasty (c. 2667–2648 BC) under the reign of Pharaoh Djoser and designed by his vizier and architect, Imhotep.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGYbLMilurMJ2-3T2pCqsk7W_fFgorDLyRdkW-K-2b-llbiR50ftMI_DMEHLE6UEyLcAmafxuP0h9MBwMGxeJQ3sjzPpfzq6Fy_30CZiW8s0DbeVy5kz-IAXgRnWmK3X-CEJ7Fyg=="
+     },
+     {
+      "title": "egymonuments.gov.eg",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6NdCS6vrB7a6H0iDL_5xGumsy-1lxbMI2SUd1D_3GXCkloxJtzJ_Z1S7UDhq1TO5nB9vSaGPAIhN--LIxkVTLYS24l00IEMVS5__kuTzqZ-dBm_GIv6cPr95cJsmJ9788ye0YGptTJmB6QH7AaW3srTJrSP1UBgg0YrnSUKowCSk="
+     },
+     {
+      "title": "memphis.edu",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjSLk5hXTycqpil65QvWdT1yFzWUgcLB9vQ1GuhcgKoERHLvAQt-3Dp95cNUjl5vlUtuEBp2ZeXbIWZhi3QKSsH4Gw0k3U4Xz1hUWyw8n0WmQqIxksguAnXL3IkQi79Cx3RRdGp7eKvLjiF1jS81u1qYulfg=="
+     }
+    ]
+   },
+   {
+    "claim": "The Step Pyramid at Saqqara is traditionally associated with the architect Imhotep.",
+    "signal": "CONFIRMED",
+    "fact": "The Step Pyramid at Saqqara was built for Pharaoh Djoser around 2670–2600 BCE and is traditionally credited to his vizier and architect, Imhotep.",
+    "sources": [
+     {
+      "title": "arce.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEx1WkMSe6-UbTCfT9_7qPKo40YmF_SwzlwizzGpjQllD0eeS317JYj2YRx670LB5P4FGFFr9btugmV50gSw5-INqf660O8KMKHmfVBOK270lYGoz3yRONyDPzcOAxGfkBAmXY853-01Pzi_TDebjXWrTgdfVF0eQaWmHDD9s0v2uB15FKDm1eZ"
+     },
+     {
+      "title": "discoveringegypt.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHgFCQ-hFzZdVqyvB4D9KOmKqkET0JikewPuwhkYF_higAIq9mzT-H11nwwd80I57_06rmgfK3zl3vXrOuhqIi5VUgvS_cv0fgzC2pCQpWkvh_MnjWHWsxWXuUA9uMoAf5g6WjGDeSbAXqaYX-SV6WER-Wah68ugBmNHwmbSXNaaTQlv8="
+     },
+     {
+      "title": "dahshur.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrSPCjW5cFkgzd9-sN-b_GL_07QrWVVGcH7wMwrAWI6B5PJplNruF5LRS36TAKp5fHWrDcn_IbD70PFjl1YnCco4uoVzcfBjdu5N5_mR_VvMFIU8CZpVrCmN8RXXAkJQaMsBDKXw=="
+     }
+    ]
+   },
+   {
+    "claim": "Builders transitioned to smooth-sided pyramids during the Fourth Dynasty under Sneferu.",
+    "signal": "CONFIRMED",
+    "fact": "During the Fourth Dynasty, Pharaoh Sneferu spearheaded the architectural transition to smooth-sided pyramids through his construction projects at Meidum, Dahshur (the Bent Pyramid), and ultimately completed Egypt's first successful true smooth-sided pyramid with the Red Pyramid.",
+    "sources": [
+     {
+      "title": "kingsahuretours.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBanyCAPFTJJgW6ZN9IgmdkBO3F1oeY97FrmeITlBHnO-BYQ9-Mh8z0yOwKkWrO9vbzRARPKpcXiJcD9r2Th-mNWxVOK4xtCWs-FwOCUyGwlFxAISDa8kThDBJGz0K6Ug3ubxjdEGqOrPkLTMZ1IxepMFnPIn4KiWqINJqB5H-xIjqZCzvptMfI66B4Jf4"
+     },
+     {
+      "title": "egyptos.net",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvOOp0TXrRXI4jfcZ0r_ZaTm1qNgW0ktwE6dKOa4nr1dc6SW4qoDm_-v5W8V8SghZZnAI4pEWx4GmiSrtlkN7py29klWLjhuiqqBYgACwUkAjMa8GCTnmSyYwVyLFBDZI="
+     },
+     {
+      "title": "memphistours.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxRI86PILwWPNciDaVxrNS6EdabLvkyXq_IT7K_cH5fqNhqTgrASiCtkQ-qXyz6M-D5VXXXDdhSmUGmededZ-FywsTGLjG5hx0iZ-QhzeJsUBvjpskoapAvz5mTbYsk-c4W8oaG0bati1zPEm6y9nS"
+     }
+    ]
+   },
+   {
+    "claim": "Finer white limestone used for the outer casing of pyramids was sourced from Tura.",
+    "signal": "CONFIRMED",
+    "fact": "The fine, high-quality white limestone used for the outer casing of major Egyptian pyramids—such as the Great Pyramid of Giza—was indeed quarried from Tura, located on the eastern bank of the Nile River.",
+    "sources": [
+     {
+      "title": "nms.ac.uk",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG4_N6-vOf5nLUSFr5MvrVwgmq2qlW8HDp8OXNyXTvnuz7-abSZLlCBZSXbA22Q5vx08HmHWuKsuk1ztY6LnUtSGM0EvedAODN6NKF0AZMCay1YUIPnS7EyhThfeNnrjY56vkjsJiBp4m63Sc5oJW6Tf7hb-9oITK2uba70DVVmTVUOrlcnsSeug8="
+     },
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpCwVl5lQQKxsmLasxyGS2D5xYeY0ltWVL8ASmDGp_3_scDWWdoBklvQeWOBsNsbg7AymPTT8x4E32uzjegxQMT74s6_r_-jkpUn1oaM8uhL1WPv8fJZ8Qo-ddMeqnXQ=="
+     }
+    ]
+   },
+   {
+    "claim": "Granite for interior chambers and casing stones was sourced from Aswan in Upper Egypt.",
+    "signal": "PARTLY",
+    "fact": "While the granite used for interior chambers (such as the King's Chamber in the Great Pyramid) was indeed sourced from Aswan in Upper Egypt, the primary outer casing stones were made of fine white limestone sourced from Tura, though select pyramids like Menkaure's used granite for their lower exterior casing layers.",
+    "sources": [
+     {
+      "title": "nms.ac.uk",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ4JbfjlKi_a4D4NicOYCMvKKsKLFo2vb09Xmr7WS8FPmvrilUFBOWBycQeji4UrBk6cQmfQQfTdG5QFTkFVP7ck5Q8_Rb8vRXFrWJ04A67PWyBa-SMCaS7sgW4du_8_Q3WEP4rH9ZcphFR2PDpwQXs49cKr0RANb86Aw4lPWM_ooXh40O8UuJN0I="
+     },
+     {
+      "title": "factsanddetails.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECF6FBIQLOWZOr984LztxgKLDLwnr7TzpZ4RLEuTcLYyCE8nJfVpUAtDwLSW-9tepW8ZKlr4ywOwtnffTzPlGascdk98hKhqIPrI5yM2O250HuzZtWwj3N-ayE1yAperu9OHQNZ39Bh5Nkt8KqeYdvXAM="
+     }
+    ]
+   },
+   {
+    "claim": "The Great Pyramid of Giza includes the King's Chamber built of Aswan granite.",
+    "signal": "CONFIRMED",
+    "fact": "The King's Chamber inside the Great Pyramid of Giza is entirely lined and roofed with massive blocks of red/pink granite sourced from Aswan.",
+    "sources": [
+     {
+      "title": "ancientegyptonline.co.uk",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-UiE-2ImKRHbvT7Xdlc7toKBBTP8-gJhYyt26BOZaolza_IweWDYZagGoPR5x5v-Jf_td9COpYBTBL_sgYTfYU-LmpQZwQDzJ34TYVB0_brBXQoJfIqDrQy4up5vznZWewJTEa5A="
+     },
+     {
+      "title": "letsexploreegypttravel.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGihz11xqBpysDp0eLagYFv4UWB4Rw5TZk2DXJGTpzCQA0dT5fnSHwL0vgRn28ClHiGxqW6RViQq4-pmETpgOSTkOo4ZlBBn-JyfYViZr0qfPh0qciqEUXepsqZ8mttozto1H0m_A5KSd7VBtnyXE7Z-RcS1C_aw4z2nP41aLCDyG_Ntrm3dFVLMSJ-t8Bs3Cq_yUyhsIs77tu2JEfW_I5S0CXYa8PVg=="
+     },
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7_eRjlcenJ-qCxSaPc4Q8NsqL75UAinlQAXMQc8WUXLkhUsYX6rt3s2i1gHh8b1scri0gotelN-Jr4jXaIthgT5mGxNm9FhmmvSXqZ4KdTeJytTfOsdiCTbrLzxorU0uqKRRwyrsT35gLar7ItmSGaDYWQOs0AVsjsKBJcu8="
+     }
+    ]
+   },
+   {
+    "claim": "Excavations at Giza have uncovered a workers' settlement known as Heit el-Ghurab.",
+    "signal": "CONFIRMED",
+    "fact": "Excavations beginning in December 1988 under archaeologist Mark Lehner uncovered Heit el-Ghurab (the \"Wall of the Crow\"), a 4th Dynasty planned urban settlement spanning over 7 hectares that housed the workers and administrators who built the Giza pyramids.",
+    "sources": [
+     {
+      "title": "aeraweb.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFacur9ZaAjG70RQo-vgqM8ejfXSCNGSE_J1hjgQ6FtWoAr4yrb-M0Kgcrg0pu_SAWQFPoNJpvF1Qmx2JuwotjK5yFiUbYIxdGTSt2mgEKUoMB9BIbGw6OlssBcLFI="
+     }
+    ]
+   },
+   {
+    "claim": "Mortar used in pyramid construction was primarily gypsum-based.",
+    "signal": "CONFIRMED",
+    "fact": "Laboratory analyses of structural samples from Old Kingdom pyramids (such as those built around 2500 BCE during the 4th Dynasty) confirm that the builders extensively used a gypsum-based mortar composed of burnt gypsum, sand, and rock fragments to fill gaps and stabilize the stone blocks.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwCphLnC94rglrbZHdcoGMlmzBmVCwdDTDEAU2CbSHaLqWY0auvY5xCLgDgrucweKqbldmTBjeDpaDWTzb_yl6i3rJjmw005Py2i7Pv5RINzhbmPeb1GmiQfsqA64-GKqMfdLhz01E1IE_5Jv58j523dNCiYnYtf_k"
+     },
+     {
+      "title": "silentgatemedia.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeBqoCj6ypEzEy_sRKZV1pKAfPZtRq6zBqsoTGCxBvECWn6iRsO6iHsSQEEy8mXSWLMBF7cLxY9AKPTE9sn8ON2U6d7TTgOTXUjXjoBfaGamn2RNOIa4d23LHqf8r14G5S1M3R26YQm-gi6EC13EQ="
+     },
+     {
+      "title": "quora.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmKvNkteIemYF6MSOnqdN9EdJ_pTD4Aaj9XPti4Dip4f9DcDTXc3zULiQM855pa7dy_0ocm_rIuKXh72t59DAf01l1CdpJzRwSrGsxNRvLp2eR6tJ93bKabhjbl4w96b5MEMt0eOIUIwXqpe5WwxTIKGIFOdliaam8en6B22uGwSt3ysQ="
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Geometry",
+  "domain": "Mathematics",
+  "revid": 1390705134,
+  "base_words": 650,
+  "wp_words": 1145,
+  "wp_overlap": 0.121,
+  "base_overlap": 0.002,
+  "base": {
+   "CONFIRMED": 8
+  },
+  "base_claims": [
+   {
+    "claim": "The Greek mathematician Euclid formulated axioms and postulates in his work Elements around 300 BCE.",
+    "signal": "CONFIRMED",
+    "fact": "The ancient Greek mathematician Euclid formulated definitions, postulates, and common notions in his foundational 13-book treatise *Elements* around 300 BCE.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFygTpzbVBNBe9fzfAfVZjgD9nOSYloqkLJ5PLj5bNTY8gHqPcVAjKmCKPBCYuXg_WzIkJJqvF6-T29Xu24XpBHAqB65hJL67SDBFMZkKsgtcbQ0PBuDbz_Bzkbyt5K6Gkkjz2FH3I="
+     },
+     {
+      "title": "scribd.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhFGZBoRh74NCMTYHuIO7PUDgJJL4ewrvTp55kvYngxxrZVH8kLY1R6oQk1tu7uBE_oult_ltZ86gfOwGVzj66EsrIGZwracOVe9XhrDwF0CTn1c0KkKQzGg65Q2qkW4nVvD9-ta0Eh5gEXe5l-3s9ociJ_ENHvRAQQo7kCb4Whic="
+     },
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-dE9Vwc4bZa0wsFcUFyAMy16BaAcHXVlBdQBya6M4xyp9AKRWWkI3eIUdt0pEJq8PtGHsWJ2hf_zbngj4l-gwjOZiYnSs308fT7TsAg47szT3VmsjBBE6qF5_9yMywX6EMXIPBz_MNw=="
+     }
+    ]
+   },
+   {
+    "claim": "Nikolai Lobachevsky, János Bolyai, and Bernhard Riemann developed consistent non-Euclidean geometries in the nineteenth century.",
+    "signal": "CONFIRMED",
+    "fact": "In the nineteenth century, Nikolai Lobachevsky and János Bolyai independently developed hyperbolic geometry (published in 1829 and 1832, respectively), while Bernhard Riemann introduced the foundations of elliptic geometry and Riemannian geometry in his 1854 habilitation lecture.",
+    "sources": [
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY61VUp4sJSz5pGEZKU1yWSu-k5z0z1AmYoHBZvilrMMigpKZNiUWLeGHF5DxquNz2reCeBXVSkH12mwY2dkgdYdtzTpwUSWklh7A0B9fKZqbEPpjHZs0IhgnERtcLnr9cOKZPN7mMSRfvSRev2A=="
+     },
+     {
+      "title": "scribd.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiKUjQ23Ifa2LL_7Cz7HUf3EDh0p9MGIadASVWZlFFZg0utaRlRHs43GUSqzxprYlwVBCUn8ctMQ1r43v1zO9Twfe6wqRDZf9df9sIk0vGULCIOnB90hE2BcNzZJjZ-XhpAfqiFuTWKLoIMUkJhWjd2P-1dRPoZw=="
+     },
+     {
+      "title": "kroneckerwallis.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo-i63q7-VgGmMZj8XQZbQclHm3-xukiL9s9QA7eBnBxFZHnOSvPKB0nyxJQRWnjFbUmrQ5X-GkHEr_l3f33C-7NXtq9u28Udr4whod4OD1B5JR9BgD8Wy85SEFlAmZCLGRDdqiyfONlxyFGsfW-6H0tBaM9bG-I6NdrlYiHqmEku7rU74CThT9oKIpHQ-kq7UkQlCnPM3qg=="
+     }
+    ]
+   },
+   {
+    "claim": "René Descartes and Pierre de Fermat independently developed analytic geometry in the seventeenth century.",
+    "signal": "CONFIRMED",
+    "fact": "During the first half of the seventeenth century, French mathematicians René Descartes (who published *La Géométrie* in 1637) and Pierre de Fermat independently developed the foundational principles of analytic geometry.",
+    "sources": [
+     {
+      "title": "altervista.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9K1_LL8zgNmvAyRWAtytjNiITuJkQAzHR2pfJFsT6A1LyDSrnhaGfJPIVoJpfz-neXdEW4jIftMgTy6vqNuV7WRTtiqIids5UaEN6iBXagC3AegaKA9SvNv13kn_hQc_e2QjJ5ffdYCnWJw-L6J0tcSIk9RUoSkV8oXg_VtaFkppu2U8PPONLA34p1Vk="
+     },
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9Jtzxze_Adpfcgv2Rf50YYxTYyh-VnfCSdUnJzlhWXPuEI5Nq_csyZnRMGxS6gUi9ai4xtuYPXlGyxK_H2XHqpB3q-5C_Sk3QQ3tXxawSUaJciqtVcRqNZeEaDOPdRIL-pqrDP6RReEIBJg=="
+     }
+    ]
+   },
+   {
+    "claim": "Carl Friedrich Gauss made foundational contributions to the theory of surfaces in the early nineteenth century.",
+    "signal": "CONFIRMED",
+    "fact": "Carl Friedrich Gauss made foundational contributions to the theory of surfaces, culminating in his famous 1827 memoir *Disquisitiones generales circa superficies curvas* (General Investigations of Curved Surfaces), which introduced key concepts such as Gaussian curvature and the *theorema egregium*.",
+    "sources": [
+     {
+      "title": "corca.app",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTsV5XvYuw2m64GHJA21aAyj-nfh3aOZ2rTgKe463_HBlzM4XPclIAzqmd9becBhYgL8VHN7njE4mFj9cJTKb2UegjdCt78fpsaQAapKnYes-qppqScjCwfJO2fxEaXobxAVBZBTJD3IqLkaa7KDhApC00t8evGNRIulsQ7WW8T7R73zr05BsLN_MFrponbq0j9_Qim5skOu_a8A=="
+     },
+     {
+      "title": "st-andrews.ac.uk",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCIFM0eUuGZetnu2d38a26AsxnLmxNs9fDi-s-n5HYIX9SBFjWYCyEAWcSlTyqCUq1ggDFMnvAz59kE3WuqPndZcuPZyzXv27xbvdqXQWDdek6lmklFQ1rUg0wiHPA2yEMzn5qR5npIsKB1_Wilg=="
+     }
+    ]
+   },
+   {
+    "claim": "Bernhard Riemann generalized ideas of surface theory to abstract manifolds of any dimension.",
+    "signal": "CONFIRMED",
+    "fact": "In his foundational 1854 habilitation lecture at the University of Göttingen, Bernhard Riemann generalized the intrinsic surface theory of Gauss to introduce the concept of $n$-dimensional abstract manifolds.",
+    "sources": [
+     {
+      "title": "relativitydoctor.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtn4Qy52cQkeakdOjvEV1c7SRxKvNx_WWRf5A6iag7MkN9M9IRQM0BF9VMsKANEnM1fRN3yYNA2rk6Ljse4qblV9XTlZPOZPASnhMg15GHtg6uYrMNgBkjmvT4pFAslz5KKNNCq8HgWUrYX0Ey7iE7wzzy2pTrwa6rOxLxNuBhaF93RRfzP92j5c2gxSpuXrtyGsoCrbbPnRHORCDfStfp_-k3OgvUcK049LOlySvz5IT3mRkfbj0="
+     },
+     {
+      "title": "arxiv.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtNZcpJx4uu49RVkV9aKaBkTelCJEoHIDncbzgQp7Dry6j-pf0ubrUeJC6cSSpBiKFPLFuA0nW7vBtefuWVRtuGDqFWGbzgSJua93KXvqzVQDZwRLxIY9uCQ=="
+     }
+    ]
+   },
+   {
+    "claim": "Henri Poincaré contributed to the emergence of topology as a distinct discipline in the late nineteenth and early twentieth centuries.",
+    "signal": "CONFIRMED",
+    "fact": "Mathematicians associate the emergence of topology as a distinct field with the 1895 publication of *Analysis Situs* by French mathematician Henri Poincaré.",
+    "sources": [
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWOCS9Dhh0RBHCGFE4myI9BdRfh4nRUWX4K7iBWt6jUpZ-eHnrzfsSEB-PzWt8_dcxcHuB8BvIoR4qr3n-QkCxcZiFLauXNRlgRvdES3N1tX_JzINYs2T9ddA3JBJFuLIj1CEbZSsTokrVNPkkWlgZbymWgqo="
+     }
+    ]
+   },
+   {
+    "claim": "Oscar Zariski, André Weil, and Alexander Grothendieck contributed to major developments in algebraic geometry in the twentieth century.",
+    "signal": "CONFIRMED",
+    "fact": "Oscar Zariski, André Weil, and Alexander Grothendieck were foundational figures who modernized algebraic geometry in the twentieth century, with Weil and Zariski establishing rigorous algebraic foundations in the 1930s and 1940s, and Grothendieck revolutionizing the field in the late 1950s and 1960s through the introduction of schemes.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEujDRydygbtD1WOF-DP-eaNdwq8XZv_3tH7hMYZDrfTSM1BFgiWQSODvEs-MQDyLHvF-FnEEVFXV2Qfm15O6t-Pb27GS5cRoatKpEUcrjE8IvSDJ9ygZimMEYqWIq-2AxW3jm9l4GiVWzd6G0eGMe78bPgQ=="
+     },
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8iAeT8spXUPchgM3NeAAJAe_kXFY_xXlmiJHfAS9fvIRNuBlAxFJAzbuYN5XKEe4jyjkIAhi7CyKENr6SQfvVyMOQ0GGiHxV2PTjH5_xB-rGqT7lJeh4OD-mZgNtFdpjaEkFxbw=="
+     },
+     {
+      "title": "upenn.edu",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZ9jKcaN6Kl-GRHg3lzMsHi8-j3LR2YHS_SnHMxTOK23N0cswoZUJhD2KnM_DJImH7KanQyWA7zw2A9x7tjw6CAK4lTjiu-WnGMAefcxaDRpaPkmo1j9Gfl_36UASiAsKDSzqouYlXPA=="
+     }
+    ]
+   },
+   {
+    "claim": "The parallel postulate states that through a point not on a given line there passes exactly one line parallel to the given line.",
+    "signal": "CONFIRMED",
+    "fact": "The statement describes **Playfair's axiom** (formulated by Scottish mathematician John Playfair in 1795), which is logically equivalent to Euclid's original fifth postulate from around 300 BCE.",
+    "sources": [
+     {
+      "title": "wolfram.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzDvuBVCnRzHj0at-ore8nPTEACeH-IBdUHiH_MCMBLibmN2ALgIRo_ztskMVHPBE_4wfNG7lHgkzzc81CF-VcIuzq3EMm0PYcC0lkiKWZCl-N-HgJ3tYz-L2-1ySpWLGX8M8yEZNbYs7I"
+     },
+     {
+      "title": "bhanzu.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAxKXmctBswF-pHLiVgmMU3QZj1sVekCb4-GG_vep7TVzjYc08ednMOgKZgdpfod6xHo0VFBF4dtoh11TFwgJFtuX8sooC-Bd-n4hdtQze18MWoRZgaNCe-mqmS6iqt6YYBR_hzJ6py1D9F7t09g=="
+     },
+     {
+      "title": "ogbonlab.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLGzqt9jBxmdlee1ai_4AU4XedooDjKvAL-2Okf2i-PYfmMRTWI3GLDrfADF2gghQFeNp9vVjsmPchuZsUcv61_YWOWdRFSbUKMWO51ONmh9pcY5E3CvUd0xy-I2yRosXKbcq_a_sZtqGKPqGL52xB8aQdfom0EJl-7d4p2-1p_CpsxmPkV91ZIQoJ-U4jDQRhk69-EC0D7mvbqA6D7TJYK0FfRZwZPYMR_IDYt-PvnHuJodfMUc1z"
+     }
+    ]
+   }
+  ],
+  "wp": {
+   "CONTRADICTED": 1,
+   "PARTLY": 1,
+   "CONFIRMED": 6
+  },
+  "wp_claims": [
+   {
+    "claim": "The Egyptian Rhind Papyrus is dated to 2000–1800 BC.",
+    "signal": "CONTRADICTED",
+    "fact": "The Rhind Mathematical Papyrus was written around 1650–1550 BC by the scribe Ahmes, who copied it from an older text dating to about 1850 BC.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEF7hQZ6BFc6Pd6GCtyK69wKvJidoEpARjEHoL2XH_KrT716D2TnJJDx5f9f6OdK7XCT7KZHt0Vl8sjZUamRbLyV9ZYmW8KVbOdlY-Ja_c5NoHslY36bPIFwen7MidYeUkKV1VJ1lMLRPSBlnv4sQ=="
+     },
+     {
+      "title": "st-andrews.ac.uk",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDprAQL6m0oWh3YKYuNCDjdDEaBIF9OLHbr0K2ssM5mGBMXUUc2L1UcxCf1iogkdpufFQnTnf1ts2No3-VwVJDczNnHF16sxK0F8qeuHNVESYlNKMwVLRzkP7E8TG1t7LchSqYYrT4gNRZaD3Eu5HLJoZXzAOc64KJYaWG"
+     },
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQkGkq6IPF6w6UDJEHhZxiYyBhWjUfjWS65wjI4WxRGYNmuqkmaRRiiUyhh7LXHuTYIIFEoM5g1gVmVq5AhsXbh7UtvC4VwllGecbSlCfHJClIskvDFJCHxYYFr7liIGfCfRibvVnBzVu3b7TMTVYvb9Q="
+     }
+    ]
+   },
+   {
+    "claim": "Thales of Miletus lived in the 7th century BC and applied deductive reasoning to geometry.",
+    "signal": "PARTLY",
+    "fact": "Thales of Miletus lived circa 624 to 546 BC, placing his life across both the late 7th and early 6th centuries BC, and he is traditionally credited as the first to apply deductive reasoning to geometry.",
+    "sources": []
+   },
+   {
+    "claim": "Euclid published his foundational work Elements around 300 BC.",
+    "signal": "CONFIRMED",
+    "fact": "The ancient Greek mathematician Euclid wrote his foundational mathematical treatise, the *Elements*, around 300 BC in Alexandria, Egypt.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWSqvZ6k_u5v3XRWjv8vW_gSk91sQ9JxDQpqEcPUCrorv5_-Ft_lLNlqD-x8SKo4O8aBaElgHHoF91fgazxAIwJ9RtlMQU7s6db8u_fv0dQoEWsg5sO_PSgomCwjI_tLv3d5GZHIJfefilgg=="
+     },
+     {
+      "title": "stackexchange.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3k8PcixbvtB0uvBOuFR_zgWzmvixP-XSG83LXIRnSAPaTyG1SnAclig9SV1esRnh4u2tR9LwquyoY41MMPWfRcwVTy6NxSs5zBwOtja4I5UKLDDq_W85-raosa55Uw478m6g8h1f9ZLNmYZj6ca_PH1jPXSx_LPzKAzF0rBTCLBu9qBvqYr4qqns="
+     }
+    ]
+   },
+   {
+    "claim": "Aryabhata included computations of areas and volumes in his 499 work Aryabhatiya.",
+    "signal": "CONFIRMED",
+    "fact": "Composed in 499 CE, Aryabhata's mathematical and astronomical treatise *Aryabhatiya* includes a dedicated mathematics chapter (*Ganitapada*) that features rules and computations for areas of plane figures (such as triangles and circles) and volumes (such as pyramids and spheres).",
+    "sources": [
+     {
+      "title": "thebharatrepo.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYetqrkF55GcfQ5v3kOkEBqAqlOpkeRtA6eDg3I1_I3tATMAWQYZ1070-2_dC2Lju_VhX5zGiWN5zrOdOcR7fbFYr67GKd1DKHDIdphltdqMWc80RL-u0L853x3jVptNtYqAJoxH3ji7E2Og=="
+     },
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPgbUmYtW57apxibtyfQZcmVwmXwIebY6lG3rcv6ON_MVLChQ81NpDWn_8lINa53bgGYMChx5Y9lcZnMyQL9-Qv0GV9-BZkgHOncsyjTHQyZSbBurIKc4Glq2jW2Y9"
+     },
+     {
+      "title": "scribd.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcHBvg6viDWoLBiYAWnetXkXpoir4iYwrNoFSTRoFIVHKswGbTFymPpkOrTsM1gKEU3kRfykvOWEsw89JrQAVwlcjnyqDninbOLIc7EeTapudoih8Rs3z3QNfpktYaIgps7m-TlbWLjs_91Wv4kXzAVWvWnrZXNuftq7k="
+     },
+     {
+      "title": "netmath.ca",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwcWipNStOrx9i0iHQOPnDux3Mw0Ag7-yYCssyasP-4lAm3U3Bj5bOXf_ahFBvyRLCv0ZVfmd9vo7Z5v_ubCi4G-xTTJhM4F8vs7cdUL7Ccy08bZI_tws73YHgGJ0="
+     }
+    ]
+   },
+   {
+    "claim": "Brahmagupta published Brāhmasphuṭasiddhānta in 628.",
+    "signal": "CONFIRMED",
+    "fact": "The ancient Indian mathematician and astronomer Brahmagupta published his seminal Sanskrit treatise, the *Brāhmasphuṭasiddhānta*, in the year 628 CE.",
+    "sources": [
+     {
+      "title": "thebharatrepo.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFX_OhNh7vYU6yTuTDHIX0BCfMl8xvCEs-SDCh6AXdplEnNAV-B1CunJ5mVwRHnJHPvk5eov5vFhZCag5xKaUKW8eDfeGS5Dvnu0ZJHWj7XpUSzod50AneOd6TnGXUMkbz20VHxEXK0Q-p5ldNlZ0cr5-xz1Ef-"
+     },
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmc3FeH70LktN8xEn-K_EiyhVzTUhDY-jlchC74kx4tgt20y30Nl9MDRNwivmT1KETLCjmnddr7LpSCensMxEmEg2zyxaf0Upp7hM38bC6r9Fh4Bcj1fR69r6r12EEGpKFqc19cSTOTLsJ7NRebg=="
+     }
+    ]
+   },
+   {
+    "claim": "René Descartes and Pierre de Fermat created analytic geometry in the early 17th century.",
+    "signal": "CONFIRMED",
+    "fact": "René Descartes and Pierre de Fermat independently developed the foundations of analytic geometry in the 1630s, with Descartes publishing his foundational work *La Géométrie* in 1637.",
+    "sources": [
+     {
+      "title": "world-of-mathematics.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2Iy_Cw91MSBJPrQAS6B5u_QzvxwXjxY2se8Maz_SdVxjwQqBngHs0Tu8Y7jF6cfC4hZvkcdRmk4cjgxu9YYxfW490Y_l0morsRAzYkNVoET3jRfi3yaopbxLrzSvqopInqOBfZEmxrVFUpBI="
+     },
+     {
+      "title": "kroneckerwallis.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHydMEj3egydGd2GbqQ3JTGm3w-sd8UAlIDnWPkkdGYgTwBUl127s_YK9JzGR2VgtqhmNs1vx6nP7oesIAS4Dg1wbnC1Zd48IbaLk58LvaM0vwqOvih0vzsFt3u8Nm-1-YqtlbWCJBPLQb9jveP0fBvsAU1HiPaQjTbEsVE5iRGKnI6wTw5WYsp4Q=="
+     }
+    ]
+   },
+   {
+    "claim": "Nikolai Ivanovich Lobachevsky, János Bolyai, and Carl Friedrich Gauss discovered non-Euclidean geometries in the 19th century.",
+    "signal": "CONFIRMED",
+    "fact": "During the early 19th century, Carl Friedrich Gauss, Nikolai Ivanovich Lobachevsky, and János Bolyai independently discovered non-Euclidean geometry, though Lobachevsky and Bolyai were the first to publish their findings in the late 1820s and 1831 while Gauss kept his private.",
+    "sources": [
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUVKSpZHFxJHBAZzAJCwpNjEsEJZyewqJkCSKDZywwHb9PChxavpCcE_Nf6UmShwVlRIDq6pCVnmI-BBRMD53L81EJJEUWSVkCPFu7jV0AZ6-BiFG1hU2wsxxYRf2lGfta24kYWDvD0ybSy_OLgd0au6No4sUqZB3Sr8YSiFWbycNytxYCa6zPIhZFfnUYniccvGpyR5YplZUhNnVVhHK-WuY="
+     },
+     {
+      "title": "researchgate.net",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEgtNTrvqsmacAZM4Zk1tWKW1wQ8DCHSBF2BJvnydahvFGnnLMt3zetz55zI8bHgW9wE5_tJPK313szoO-zz0WuyPdhZO_KVq_pdbD3nHpd46vfzwxAlIkprhSRRrmJFb8tdmMdlsEo3zUpN1Wi8htAfSHayBQoFSEfGyDSlg2ZL1GwxsPDbngt78rulAZEX3A5Wx4u9icyIp-f-Zeld_V6LoXOs_vgpFZJyDbAm7-jgBIkqUkxJ06aACkyx0="
+     },
+     {
+      "title": "ucm.es",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9ruIDkWRdcQ-0G0YEQ956WGJjLxVxjsE-ydhHw73Tr9Ox0ERssyhp_GeXnH8Dk2ODgS-SIDKXyU5tpkeT8x5voHQzdkiq0y-_pFjHrt3ECnZbwA=="
+     },
+     {
+      "title": "tangente-mag.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFu_vmMGReVfXx6ZC3k6DeB5HesSZM1vEM-glKTY_87gD65tYGXi1qM5XmuVybi4AtXroejmXMaKqfdjz65O1H4oQmAdn-I3VdW1vLLPEyv4Cil-CvPQeyA1eart0Ey6j5mrjNXon0xT0S3afvlfxM-Un69LSw3QxTmbTGge54"
+     }
+    ]
+   },
+   {
+    "claim": "Alfred North Whitehead formulated point-free geometry in 1919–1920.",
+    "signal": "CONFIRMED",
+    "fact": "Alfred North Whitehead first formulated point-free geometry in his works *An Inquiry Concerning the Principles of Natural Knowledge* (1919) and *The Concept of Nature* (1920), where he used regions or \"events\" and an extension relation as primitives instead of points.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMwS1SNGdFkFOMacS7t2XULldO0bTKIBc_59IjSWYmpZrKN9EWBhctxjRQ5DzhUEqkdYbZ950lzmJe5DgYVPGzCzs27S-tWh7TK68f2fWdLOfQHytbSkTLDYLNOP60D1QHYO_CMY4uZXYlXWZxgyoreU97Aw=="
+     },
+     {
+      "title": "whiteheadresearch.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcAs7E6hvkO-UVxpByM7gPkvMOOg2qYQ8dkYaEBHFcXdmFCazO-tWlJYAH2F97z7CIYDoeYYRNKFCJ-MxRB_EVp3GCpi-4Gvp5a8anLzJJWEOrTgFO6e-H0da6W2Us5wLeBQfUkG2YACkTUBNcweFd3YFkmUn1U2yzeFaOKh6YevuaQh9x8oSJ_K-UDlQczHOEqfVJ76CyMxCmSMNdjcTgLM2IDHKu0FyKgHDHishN6DcqBcMxN6Ox7ihGIk6ErkA="
+     },
+     {
+      "title": "researchgate.net",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6j0Sc3MWEGTkp6BpNN_gLPBqK_CF9mWCm4vfGUPFi-9Sf0aQC8oOrCE8DR55knqgQQ7s3pRQsKxPLbRlEtMeOwRjmaM-Xp9LWeOcD2Cvuw63lpSBBN_31PHVBZmujSrBGpz6oHdojcsJx0RAtuUMZU5T9MwE085YU0_4VjLx-w60QjWaHd5lllYf3qtzQtygOUGqsbkUGdRKCDWwGqJjw"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Optics",
+  "domain": "Physics",
+  "revid": 1391452453,
+  "base_words": 901,
+  "wp_words": 1652,
+  "wp_overlap": 0.459,
+  "base_overlap": 0.002,
+  "base": {
+   "CONFIRMED": 8
+  },
+  "base_claims": [
+   {
+    "claim": "Euclid wrote about the geometry of reflection in the third century BCE.",
+    "signal": "CONFIRMED",
+    "fact": "Around 300 BCE, the ancient Greek mathematician Euclid wrote about the geometry of vision and reflection in his treatise *Optics* (and associated works like *Catoptrics*).",
+    "sources": [
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEENwB23mSdlkZmPddoH34saghXkOI-xnrLijyhoX8RdGpkDCd_vjb8dv7lgvNv1IrWWj8XkgqyrUXvfKwtIfws3EOYndieANjAfpdfM3Tnpf5OC_622kkwJEEzGmNkuPZca7aD67pK"
+     },
+     {
+      "title": "stackexchange.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMXxU4I6AZ2XZCUjtxfEepli03F9aw6ZevsflnFCXETYHsfiyeAQyILqKGQRjNOSzGE3QlBFUK_xEGfRDdDnJhmwAw2Kco53EFfrKa0NH0gZNCq8ruHBpbit4-wXO70LVGhCYtk7bC-XJf3xyqwCis2LoSSmQVNkP5N4woqVVS_blz6rCSlugUCdobxVQr2q1VcjtR3zkP"
+     },
+     {
+      "title": "fsu.edu",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_aWxsBa86__UxBnQgdKiBRAsZWj16FW5cXO6_Rcjzhx9Ju_POM5nGYfIMj-qZXA7SRLV2Ky-iXd_GAeUW5vfu6O2Iouvaz5BkAePGAlNMV-ap4wIOXsi-pH2Ug7X3klI3L8PWM4mR_Y0IaiC7YdBd9RBt6OI="
+     }
+    ]
+   },
+   {
+    "claim": "In the eleventh century, Ibn al-Haytham authored the Book of Optics.",
+    "signal": "CONFIRMED",
+    "fact": "The medieval Arab polymath Ibn al-Haytham authored the seven-volume treatise *Kitāb al-Manāẓir* (the *Book of Optics*) during the first half of the eleventh century (composed primarily between 1011 and 1021 AD).",
+    "sources": [
+     {
+      "title": "google.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgzxtGqdESSd4AeL6CjU4ZIy_px1uVYks930Ns3RQJA9Y7DlXczj-37QnoiHqN4JA4tkEo54gEZGg078JjEn5Ze2qRF-1n_xwem05q4x7sAh6UfjmJiSKwQ_ttcSSrFEinj7tq_i9Z0FQlPbVE2NdQdxl1s-cYjpq-sI5Mi1zmU8ysUqyD1zVpk489"
+     },
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmicnWoePelLl1QNCdA1gRdGNR7h8JHDsSWs7VmoMxJh5n-xCL1xfgKRczIQcuwmScdrxQGTy3aJiRlK4OToWKIVggSlr_aPdmoMm_rVYx3_XYaKRiNhr2ispLFbuUpKa5K5F_wA=="
+     },
+     {
+      "title": "jerrycards.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMckl5VpoGQ3UsMIZtpm7t2L-2wjYJQamaqeylcQfHp5lVt0JUAdettdhKpIeZCjzhQJcgxt-oPRknx8bAxowq-4pgkwbKz2Qub-sUv84ud3LtSJmEq9s4e95Ge5X4a8OnohEVY3Itlo4_G-H_s6V9xKUpIu6FH1GNsyl8I2MapPt_miVD9OYvnA=="
+     }
+    ]
+   },
+   {
+    "claim": "Johannes Kepler explained how the eye forms images and described the principles of the telescope during the seventeenth century.",
+    "signal": "CONFIRMED",
+    "fact": "In his 1604 treatise *Astronomiae Pars Optica*, Johannes Kepler explained how an inverted image is formed on the retina of the eye, and he subsequently described the optical principles of the Keplerian telescope using two convex lenses in his 1611 work *Dioptrice*.",
+    "sources": [
+     {
+      "title": "reading.ac.uk",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjeMftevtLbZ0Jisdhp5oBl2WazUxjtaGKfYgHcqm4SPacVB0QkYqdA9OQUG0AaDl6TzJMCKG4LNBO3HNnLZYCM7kAD7rgwBQys3hBfNTOEgOuNzYWmbqEL2IxF4kvsOXZcPhRZ-SmL1A7fiUQpq5HWD_WA5UOE-f0mlTKtrBJMxrH96UrqImcFO-P0z-7tif3f1m3m3upsM_ux1iMrqHDEAb1"
+     },
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWFsYdOk2nPef2d3o6iwsFwXU5HCR90JfwpNt0XUnaKqFbPvIf_FXbA6SU3vWAf5CH4M-u2vGwiudQS8C5jLP-IZchSlICrCWCUUuMsHQ0XgwvTAiniNv6cZbpjKOa196b34XIdx22tM9LzNBX4Sid4xSpfrt2nYLDR7fre5Nr8CJqa6t4xF-cH2fgIt4Ru1-FQowvmBXivAIPBQ=="
+     }
+    ]
+   },
+   {
+    "claim": "Isaac Newton demonstrated that white light is composed of a spectrum of colors using a prism.",
+    "signal": "CONFIRMED",
+    "fact": "In experiments conducted around 1666, Isaac Newton used a glass prism to demonstrate that white light is a heterogeneous mixture of differently refrangible rays that separate into a spectrum of colors.",
+    "sources": [
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0gtQxfdx6bzbTVopQRpQDJ-60yDr8UJadCQBV6Kkb6vgks6t9vT9HyHkWL89CE4CK6HGKoyssgcoUIvg_8Q5-1URw4BwbhnAo8o1K3R7HlRUcAdzkEUmFZP_q5m5VZ9aKal-ebINp8V5io3Y50wTtmLFA1aAr7GjMtixmnpniiP_p5_8XBVs-1YCxO_u5Gs4="
+     },
+     {
+      "title": "jerrycards.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsKmIm0EFDBlQBqu2NTRvtD5YCB4xTeRpf-TsSzPE1GMR1McRVZBh0hiWWDogY-gulmkXpQBj7fqGlpq02SdBMgK_0p_xPZuLZf5y8OdsyjZ9rRG8vuRKzvz2OWpiAqyl73XS6JpAS9RtNCF9QEeBMjD3lG_m1E5LpFX8tKBiryRVDZFRyhLfbvWELF-K2pUH85WJcZ8AvjT0O-eUZ"
+     }
+    ]
+   },
+   {
+    "claim": "Christiaan Huygens advanced a wave theory explaining reflection and refraction through wavefronts.",
+    "signal": "CONFIRMED",
+    "fact": "In 1678, Dutch physicist Christiaan Huygens proposed a wave theory stating that every point on a wavefront acts as a source of secondary wavelets, which successfully explains the laws of reflection and refraction.",
+    "sources": [
+     {
+      "title": "libretexts.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3uaXNEqK9eSJzIzvYygtcXysYoe_UN_9uokk62-fE6WB3qM9x3n_pQ3g7rwLzi4HHZ8SOXvorovN7D9WbeHwTDvtIpiAWUKnPd9rGLHgXyzXevBaF-sOh5hbwib-wJQEIGR7PRdU3yKle8Ve7msZXYGhM7itP-lUwd9kYPxvTqrt0BrGGGYlFvOCeOASSjQmkhab2ciIarq99KI0dqkk29luDQ2KrP0M-_qvZy1Yjhzc-9TJJFPoCS1YRJAKao3bg8YbdfkZJ73bbX7BImQdpyoUvOz0R053K8T5v-tCBQPMYIn0sYfiE8aXpiOVbj_x1YPO3_ZbbnnKYxKhNu-Tt1dk="
+     },
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFU18p7pd-EwDh19w0W8PYY6vOgAw2XX5Sfp5eZwHIfZCq_Q7u5FCneHt_IzdvDIrEMFmANGwE3nkUSzQsRddjUn8TPTfTpHXV0Jwb0l6KYdJ40EDDsbkkkQd-mPkJOkgM6H_6ivy_pPpuJElAFHOyPudgK8-k="
+     }
+    ]
+   },
+   {
+    "claim": "James Clerk Maxwell's equations identified light as an electromagnetic wave.",
+    "signal": "CONFIRMED",
+    "fact": "In his 1864 paper \"A Dynamical Theory of the Electromagnetic Field,\" James Clerk Maxwell used his equations to derive a wave equation that showed electromagnetic waves travel at the speed of light, leading him to conclude that light itself is an electromagnetic disturbance.",
+    "sources": [
+     {
+      "title": "cantorsparadise.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6JZx84hOu4uOCXLY8Lxj-CIcviH8uqb26aeVWwzHFZWffO4ofaAmnQQPbZ94zQ_oH8OEVS2x1z39bkMcZNb4r9ryvX4-HDjfSXoGqiBABoqHSw_2rYcZQOpokVC3bhdlOjj5a_-bLqddjaKn8MLXfTxCx3DZSjhP5MT1jykODNWeXLKQOAccWE-Nf-hoiIfJmUOENKZu4Ew_bwcDp7K1LFXYEg_E6OROz1dFeUgRhEiUn3eWTbupXkRV9kmbdI_3C"
+     },
+     {
+      "title": "inters.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSIY6LXAy2sybzjloeo7vY47kjal8wdqckYUTq4iK7WSPWi_Vwesm6RDKbcDoGOO6Grd6L4DDRkRnUJOrfaQXTGD5sx3-G3rTNA1Uez4K6fZKgEdyQLbKF7P2ac6yh"
+     }
+    ]
+   },
+   {
+    "claim": "Snell's law relates the angles of incidence and refraction to the refractive indices of the two media.",
+    "signal": "CONFIRMED",
+    "fact": "Discovered in 1621 by Dutch astronomer and mathematician Willebrord Snell, Snell's law states that $n_1 \\sin\\theta_1 = n_2 \\sin\\theta_2$, relating the sines of the angles of incidence ($\\theta_1$) and refraction ($\\theta_2$) to the refractive indices ($n_1, n_2$) of the two media.",
+    "sources": [
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE00JrAVlSqNqSYE_BkYSIIQfv30_TQh7p4F0XeYn_urL_JyNr8Z_yBlkTy8UriHY_pCdJ9xgfVqwFWhmYo2ImR4tlLC3wsEw-pd5YQdvxOwZ0vxfs4aqljIo5ynzzt01wneKE="
+     },
+     {
+      "title": "azooptics.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGc_h014LNOs9SstvzOLlSu8aywVPaNi0niuzPGe12ruhH-S7-FU357f7Exgw1a40nSCMvRqmGrg_yFIM5Zdj5HJ7Ab1ajw_SbtA4QNnawG72kfI35tiNlIoHNJyNn0vS-NnshvaARB35laQg=="
+     }
+    ]
+   },
+   {
+    "claim": "Thomas Young's double-slit experiment demonstrated interference and provided evidence for the wave nature of light.",
+    "signal": "CONFIRMED",
+    "fact": "In 1801, English physicist Thomas Young performed a double-slit experiment that demonstrated optical interference and provided foundational evidence for the wave nature of light.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFp40tNC-_Xl6_m6DqpYh8IeGJhpV84NIgWH8T0C8r9pa-1ZYa_X76w7AiO1EV8LJuW-6mO9FEPS5llYldy6ppB2KTb-TxDOPGS6MdJvBsgJigqzZDynjwie8KERbuIIlwjn-cs0JrF4-z-"
+     },
+     {
+      "title": "evidentscientific.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIhYScPgmeE6ZDyMrFbcX68QxXP8M6yQcZ8Dsb0mZoVloV6bC7B9-LJ6Qrd4407awHAUwx2XXX7igcL3ulIk7hxwlYVd_byz89gLY2iImnmxPQbUkSkzpwcgZbokGkj4gYG3G6v19rTbNajw6UcfQIaeZtQrzXXtOt8_UYQj9V_VxejDW1JezY-A=="
+     }
+    ]
+   }
+  ],
+  "wp": {
+   "PARTLY": 1,
+   "CONFIRMED": 7
+  },
+  "wp_claims": [
+   {
+    "claim": "The laws of reflection and refraction were discovered empirically as early as 984 AD.",
+    "signal": "PARTLY",
+    "fact": "Around 984 AD, the Persian mathematician Ibn Sahl wrote the treatise *On Burning Mirrors and Lenses*, in which he formulated a geometric equivalent to the law of refraction (Snell's law), but the law of reflection had already been known since antiquity (such as in Euclid's work) rather than discovered in 984.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFg-xoXshEHfSw3HRzcw4gpcSNtBMEOWG0mcU27ZDAP1_pV8bQmki4fAtd2oqmzIKSyp1dGG0YXcfiyK3flX8Mpw0Tmb74lwoHzI-glN0fIW2F-4kj2IuTepEbE2X2fMxjfOhppKYtso1ziCoc="
+     },
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXtyXg0VxBnYXqzkvzwHWCWEnWccmF2QMNsnNBCI0NAbZL5aHXDyRaMiXqHHvqRI5rgngydXNPn6qD5iFhqP6DCJp8LgB8pYi08FQB6g9K4Qj9v1qN_1dkCZ-2-5LKd6TM"
+     },
+     {
+      "title": "habsi.net",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_i82tOzyOwVeeC4QQnt0y1lEbCm-eK45MpOFaaqDoOdoTLJPTSinQ7bNb9rH3-j021u34thb_O6ZASKTbNnqrqh7TWQR6_CYvD59KPc62JmMw0ByKbVE80G2bG5g_GM2tqNqriP1MmIGuwgMA0l4QRp5IQKdargE5s0Q1K-yoOSHjTk3xao-sQ10UnlYjxQsVkMRHDpGOYKqCi8O2fR_FjRlLIQaY6aVmuJcP66nWpn-eCgo="
+     }
+    ]
+   },
+   {
+    "claim": "Fermat's principle states that the path taken between two points by a ray of light is the path that can be traversed in the least time.",
+    "signal": "CONFIRMED",
+    "fact": "First proposed by French mathematician Pierre de Fermat in 1662, Fermat's principle (also known as the principle of least time) states that the path taken by a ray of light between two points is the one that can be traversed in the least time (or more generally, an extremal optical path length).",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELPuNwhZNCy7ifQWU3v2bW1eG9QeFiCCUskBDMTGk_CYYwSs1F2oG6gnCisLzf__Uux8X2c-2-a5UUMyL8-UVExiNS3Q-bstdVgTTT7IscBnCv-b4j0r3wIwIDzMO90iDd61ZOphSTdQ=="
+     },
+     {
+      "title": "wolfram.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfu_uoJ7usxd1hVVj84hCyrFvDCFQ1eHy7CcdUdClwmFaYhI0CUWJ5cXuRAKaTO83oxCXBNSQ8oHF8KbN1Ng84W7REEDyvtCJTE_7ipxtl5DqBnDalV5JTisS420XtMe1vii0zrgYg7L4="
+     }
+    ]
+   },
+   {
+    "claim": "An upright image formed by reflection in a mirror is always virtual, while an inverted image is real and can be projected onto a screen.",
+    "signal": "CONFIRMED",
+    "fact": "In geometric optics, virtual images formed by reflection in a mirror are always upright and cannot be projected onto a screen, whereas real images are inverted and can be projected onto a screen.",
+    "sources": [
+     {
+      "title": "savemyexams.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv_WXElHL4vRxYrI14sUuCK83V_zH7r0aTN-X1obvmErumvcRcd0JT83GE9hH0CB5RKBP4HDw6Fz8gNN0XK6aOnNmDz1VnxHTvNiaqRMPqxjp5nFrw7-fhxUzm4CNLs0fou2yhpYtknX2KLbI7wNegr1lICC80ihOXCjrr3-ZOAiWgB3_pjfFRmmwO_x8yOvZu2vk0IjSc8xmoa6rAWNx3ZgnO16kj"
+     },
+     {
+      "title": "iitk.ac.in",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQ46ZZXu6EuUPlTizXKJ9onc4PHoJs4UkD5mGgHjFOIoEixG4r7IfxPhsl2om0esSmSADIZUQfsEO3J1ELwV3bAm7MyO_4kx1Ug_oq1OXjjjFNiGsR28qitQo-1zNmfpbDkhqul7sttbqn6CgP2tT88ou30Lz70IZwvHbnraKngz4glSL31xEdXK3bOyRt83TOIDimphPE3W47o1xeOqUvroKO0A=="
+     }
+    ]
+   },
+   {
+    "claim": "The speed of light waves is exactly 299,792,458 meters per second in a vacuum.",
+    "signal": "CONFIRMED",
+    "fact": "In 1983, the General Conference on Weights and Measures fixed the numerical value of the speed of light in a vacuum at exactly 299,792,458 meters per second, using it to define the international standard for the meter.",
+    "sources": [
+     {
+      "title": "youtube.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnnG-OBaaSaHtMLFsPcWUa7kosAa0ZvjNq_V_kLANO3yDiAOmaHvHga3Fh0dVSLsjxLnhI4Cxzsr1zvgLqDOGYiMAVa7Y7YvStaBCDWwFPfK9Wu6Noh_sSnTSS2y7umKY="
+     },
+     {
+      "title": "physicsfundamentals.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHux8dcqeeujvHTX0D6BO8lkWCP86YPjfMibJW9ABWU6Xbhr11-DfINPmbAg8k5Y9nPSA9jUyQiiKOpVXf74YJcu17pzHh9Vfzmp7itjNOVBoddXnwr4cJaldYH4NjrJO9lem76FlTbgA=="
+     }
+    ]
+   },
+   {
+    "claim": "The wavelength of visible light waves varies between 400 and 700 nanometers.",
+    "signal": "CONFIRMED",
+    "fact": "The human eye can detect electromagnetic radiation with a visible light spectrum ranging approximately between 400 and 700 nanometers.",
+    "sources": [
+     {
+      "title": "iitk.ac.in",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOOTRJsH1bya4xN7tGKuLEHaZMi9dt6ha7eFAvc7UWjt7Ae2MuupWtY0BoUlbQyHvZpFMRvsYjGZopBMkNuhXPs6-yj1ThnkOdBz3NRx4kyR9n3phMkD07XmR0PDLO-2G4gy9cGaHVV0Q-RUF8HScSw6xLwu5rKBzT2_kfVFn9sHaY"
+     },
+     {
+      "title": "nasa.gov",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMXnRD0Z2RvwmT8ggR7VdDaqBcqdBt7DtcQNbwZktyNnKvWtY_BpmSmvgv96DyClURsC8dTcxXVjv7cUb4BZ49i4OoPIrm_tO0OqHf2bizwhua_dUMFX8DyeDuNPfTzVO2Vsk="
+     }
+    ]
+   },
+   {
+    "claim": "Until the middle of the 19th century, most physicists believed in an ethereal medium in which the light disturbance propagated.",
+    "signal": "CONFIRMED",
+    "fact": "Throughout the 19th century, physicists widely believed in the luminiferous aether—a hypothetical ethereal medium that permeated space and served as the carrier for light waves—until its existence was heavily challenged by the Michelson-Morley experiment in 1887.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHducBB1O74HK2co9DGxQwjY3v3hlSRkNNuvoAzH0NcUj-YfOfcivCJCpqygkFygEeiHYfoaHs_9ETIMlUT05-LiqiUt180tI50KlMsi00MjOq3n1GNQn-Eml_6ScU0GLN5gecKwWW2"
+     },
+     {
+      "title": "bohrium.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhyLVQ_HPd7GBgmtv2QoXXIFQvc22AJlOL6z8_3IyL2C9EICuocTq9I_ySAby8f0Pux3DPLU2M2PKgNbBmuz2hskDqE0E345IO86mIXVC-GtrHJ1FHhxg-A_qLXAyPlagOkyLQuSXoB233TtW4xKIn5v85PV3ANTptdu8bT1Fstm6TMqommTTAKfxU-AtSOlKbUY0xvEYan56WGbu7l8YNKQzjG4EVxIhb-BgTfcezVOUlOCub"
+     }
+    ]
+   },
+   {
+    "claim": "The existence of electromagnetic waves was predicted in 1865 by Maxwell's equations.",
+    "signal": "CONFIRMED",
+    "fact": "In his 1865 paper \"A Dynamical Theory of the Electromagnetic Field,\" Scottish physicist James Clerk Maxwell used his formulated equations to predict the existence of self-sustaining electromagnetic waves traveling at the speed of light.",
+    "sources": [
+     {
+      "title": "jerrycards.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEE1Kr4HenwMC0Nk9omStUhwDl1QbqO2o1BWfRKtdRUY_4ggUKZ-nVdNowRxCvh6sdIqHzwAmJ3Bdpk5foc1_volDP-fzzVSYTPyY3xp--HIYit5fHMg8SIutuke7YqxT0VSr7J-54Bs4H3cBQnKP9TKFy7WnMVAHAYvsG-RaotYlLF21JjblNnarpwMTEaLfbt"
+     },
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElVai5mn21wul6HOO4MCEXmpr06sJ09eilhPuclNP2Ugb3nDO7KMtHx1FYF9c6dHw3XJgTAnd5TbqDZnRMx74FbDmqQutpRlhBJzaUOj8cDwftqEbnFU7WqOrv2PCFPZkIPAG6HZpSSA=="
+     }
+    ]
+   },
+   {
+    "claim": "Quantum optics deals with the application of quantum mechanics to optical systems.",
+    "signal": "CONFIRMED",
+    "fact": "Quantum optics is a field of physics that investigates the quantized properties of light (photons) and its interaction with matter at a microscopic level, applying quantum mechanical principles to optical systems.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaV7LGuAdavn8d-bkmQ1EfTJBhwiDUHgFnlCKV6k8cJM2TpSUtIZNSu-6pgEOQS3O2DnRD8Mo2KHyUm4ShGpEj0nbEjLZb54AWLrsF3iqQ6dirDsClZ_8v3mtsGL6Ppewx"
+     },
+     {
+      "title": "quantum-photonics.de",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9abdxXKqsxg_Zx0LzhqIbdnjYgqifI4flYlvBveFwN-hCBRIYAtTVluiZThsHjCOKQylhR_WojrHBPPbNk6kylg5bRMnYr8FO39yYmKQUkGc_4ydnWN4PDN0tGlzE12o9tY9gJYM1W5E17vcIcayy8sZ226I7p3Mp0huQGpKJpetaDJ3Ha9ZxBwWzoH6iNnXJJPEdUdGFY0ow2pqH"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Thermodynamics",
+  "domain": "Physics",
+  "revid": 1390709472,
+  "base_words": 899,
+  "wp_words": 1102,
+  "wp_overlap": 0.215,
+  "base_overlap": 0.008,
+  "base": {
+   "CONFIRMED": 8
+  },
+  "base_claims": [
+   {
+    "claim": "French engineer Nicolas Léonard Sadi Carnot published Reflections on the Motive Power of Fire in 1824.",
+    "signal": "CONFIRMED",
+    "fact": "French engineer and physicist Nicolas Léonard Sadi Carnot published his seminal work *Reflections on the Motive Power of Fire* (titled *Réflexions sur la puissance motrice du feu et sur les machines propres à développer cette puissance*) in June 1824.",
+    "sources": [
+     {
+      "title": "jerrycards.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnvYGxaM92YcCEYDO-gad5DJExkR_gpHhqEzZ38vrYoxSIo5EQkmZZSYJRsscmmqysNMQm0N37Y3FbHxV1BSYrpBQat7NTRCTl8ErQJGVB0TNoU_HWgZ903Hft-3BPf_grZFtH0aGkc-D8LiFmkGtTbl3qYxBt92AoMXY7oCxsZWlJycWAOsU4-LeAapw="
+     },
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi87IYhzfygN1PYeP5iPuw3lBGIxL7c48cq2bGJYmdbcVoOqh0FlseHioENQJnruZ49pYmyKFaJ5qOUnk-QftX1EUt4tZH618vAAT8MHGBz7QY_3uU2IS-OBa91Bl_V8Nk--eiKLJBFiniIWMa7QQkGHSx"
+     }
+    ]
+   },
+   {
+    "claim": "James Prescott Joule demonstrated the mechanical equivalent of heat in the 1840s and 1850s.",
+    "signal": "CONFIRMED",
+    "fact": "James Prescott Joule conducted a series of precision experiments throughout the 1840s—culminating in his landmark 1850 paper \"On the Mechanical Equivalent of Heat\"—which established that mechanical work and heat are mutually interchangeable.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdG1Eo08Tk3qv18SNpvbWDxUNiki1KANh1Pcmgv7puZZABM4LgvNITUdzcLoTwqYSDcVoisHOw40F2pMVA0OLUFLzhoG3ttvLdUgQMYyqm1T5XYm8R0UzRZr7bS3k3_Jo7ziJUXXcQxfY5xgQi4joSAA=="
+     },
+     {
+      "title": "nih.gov",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9rLc_1wIVDTtLy68SOOlhk0p7mWwBUy7FyNPWUIbLFZPc9jXl0yFtgqpfYk13AH_cDKrARZmm2_Z_cbtIeJDtkwYAASfRe5eTrArxSqSWhUI76LYlg5L1P_yTi-ITGDvWfCylUFBT"
+     }
+    ]
+   },
+   {
+    "claim": "Rudolf Clausius formalized the first and second laws of thermodynamics and introduced the term entropy in 1865.",
+    "signal": "CONFIRMED",
+    "fact": "German physicist Rudolf Clausius mathematically formulated the first and second laws of thermodynamics and coined the term \"entropy\" in 1865.",
+    "sources": [
+     {
+      "title": "kroneckerwallis.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_rFeahi7pdpgcDpWPdXNLR6pGIQVuCXcDwGpq8VDc9wb5SwSol4BVU0AX0XgN-zFwf75H9bL38ijmWTBk6rL2yh5EYULi6vKI-YkpO1MgLKxn8VicuXv6xNv-bTBUkq7LMw8MiIDgAGwT2dmtqi1CceQSZ55jvh5od6X4wS7RzJU0Jyqbs8A7SesfEYxQNRpglyy1GQ=="
+     },
+     {
+      "title": "4ab.in",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXyGqU5u-Gm3Cg4v1CcmgCz2YNF1NNgfFNi4luZr_qSWAAQIeh8KVXFiSTy0vW41CVSR7pqraGJY78EVMMFsSVnHG1eK9evY418uODx2nndQaCSQfMZkqAEWh0TaT3MTnpkPaJRZyeaY7ayxd-Q49_YOrKYSPKcl1WImfqg2YO"
+     }
+    ]
+   },
+   {
+    "claim": "James Clerk Maxwell and Ludwig Boltzmann developed statistical mechanics in the late nineteenth century.",
+    "signal": "CONFIRMED",
+    "fact": "James Clerk Maxwell and Ludwig Boltzmann pioneered statistical mechanics in the late nineteenth century by applying probability theory to explain macroscopic thermodynamic laws through the motion of microscopic particles.",
+    "sources": [
+     {
+      "title": "informationphilosopher.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPD7_2PF3hMV0-J5fzrr04dr3PUcyaKvvp4q5HFPUNjuM8Mm26pwb8DndAi0Ik059v-YmCPcwOE1gZsEP6Q0z7lHBuFlz3J6Q0ipTJ_sgk7YdmxGMuJ-DlDw6nSOw8y1woknE6Oc-xIFDNqfQJgKTZ8iaUvn6bnlhGZN0qzaZurA3blq64GLfLUCgxTVPjz0BY"
+     }
+    ]
+   },
+   {
+    "claim": "The zeroth law of thermodynamics defines temperature as a valid and measurable property.",
+    "signal": "CONFIRMED",
+    "fact": "The zeroth law of thermodynamics provides a foundational definition of temperature via thermal equilibrium, justifying the use of practical thermometers and temperature measurement. It was formally articulated by Ralph H. Fowler in the 1930s.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEmtbY1L_63CrRrmp9gfbikJO2glt6vPQsMn3ZKzt4AWtMXV0av3M3jNgR3HvVZQ1EX2XCV3rGQgl2sey8EZzHdJsyaPucl-LoZiS607Sq406s25y5E2tZgUAKRtulkf_-7GNlKup1cU-T5mNRLro="
+     }
+    ]
+   },
+   {
+    "claim": "The first law of thermodynamics states that the change in the internal energy of a closed system equals the heat added minus the work done by the system.",
+    "signal": "CONFIRMED",
+    "fact": "The first law of thermodynamics is an expression of the conservation of energy, formulated mathematically for a closed system as $\\Delta U = Q - W$, where $\\Delta U$ is the change in internal energy, $Q$ is the heat added to the system, and $W$ is the work done by the system.",
+    "sources": [
+     {
+      "title": "lumenlearning.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyWIbIaAOcOkr5qgJg4Uew4mJ_6MOA8UX2JM0Le43C2XzBWYxZIrZB6_0J8JLY-cqh2zS49zxT61tWxzFKQoNphNeIxl1k8l6LAdqgsEKNSG6xg9Vg6dztc_FBGXI7g-o5gc6O9U8ZiTZAd4uORc8_u2OW1-d_KZGYMYVzzCpFx7jjHEGmZ_ry2LWT5k5eTCXsKw=="
+     },
+     {
+      "title": "unisium.io",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXgj6wnnt-BCEYhF3yYRGq9mXlqNzjCmlTSasPKBa_H_nymtDmp0sxvMFxaak_-FXrFkz8JWX4oYjsRrKJfLTMLgjHT9tOYwr8PQJoxHVy6Nw_49yCmZKhAKBzZUgsPVoz6JIjVSxkaWdB5g=="
+     }
+    ]
+   },
+   {
+    "claim": "The second law of thermodynamics states that the total entropy of an isolated system can never decrease over time.",
+    "signal": "CONFIRMED",
+    "fact": "The second law of thermodynamics states that the total entropy of an isolated system can never decrease over time, remaining constant for ideal reversible processes and increasing for all spontaneous irreversible processes.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzjbyJxHFmkscMqps3STOSSDa3WrMrUoJ0rshZBW4YK4tufBns-8PqCVJySJzPODpRDpSwRcjI5grrao3x17el5xD4sUtIvPgwaQfbdYDzhSseqrqRGkg5eheW6sw9HCSdMcNymgAIyNAEDE_0jOwZ"
+     },
+     {
+      "title": "bu.edu",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE64Oca-S5cTpp2kPkewPpxjWP2vm6VziSVTnoNGRNkeLJqSm3_OMW_olg-XnC47QaGQt4-nijobEbQoa26RJDR0MVgrSTW3sqNXmRv2EWUNe0MhYSEF0I0TWzXF03_C-wtqlnyveehpkzwq9wkyYXAWExp-9f2rKn4mQzz_g=="
+     }
+    ]
+   },
+   {
+    "claim": "The third law of thermodynamics states that the entropy of a perfect crystal approaches a constant minimum as the temperature approaches absolute zero.",
+    "signal": "CONFIRMED",
+    "fact": "According to Planck's formulation of the third law of thermodynamics, the entropy of a pure, perfect crystalline substance approaches zero as the temperature approaches absolute zero (0 K).",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYqs7jGCUHEpZcercWJvkceNVb8vGUPer75GGG_aE60Sy8NMCCmxH4zdMLyzbnyO2N8lg4pAxY4m8OpLZ-kKNXJmQJbZN2JJbwVZuWs1PzSYwF-Vx94g9DdLi2vsPFdljcFW0Ry7pADy0PgLHRnIk="
+     },
+     {
+      "title": "libretexts.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZVw-VP9uzTza7DFxqhk-rHVYWWq6GbypWsPPtG4Rut3XnHkPvS39DIa3I7DmrewBeyBRxgM2INSx7At73PsOQ6SVahe-sYhSezXg71n-5ZT9zdexhTJ-dvc56BvF4BKZk9jEzl8vpUi28Bq4fRUnubpYCWAushG3im9ExDFtLcHKMVoPAQ0i2hsKPPz4hE_FiHNaDactrSVAtO_mKBfcmX7K9Ee4ziLWpbfzWz1WWQFacVRng9uOJjcJ0bkro_xg-_c8o_f2vojh3qVpxY3z-g2dKqGHGJMiRQ-Y1jHLEBJmAj6jVgsVvVUJ1N9fIqDyT3a5wYGM8uocisg2UfbLA9Y1S7ZNVrulBQhy4aMSDRn2rdNcdvVHMYfqV8cSzoh886QZkgYd9eILRmePR"
+     },
+     {
+      "title": "physicsfundamentals.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHN5nfoU94c-K_44YIPeEbxRAEl84XQvqdwt67NojEFqWfXy2-Q4ox85zrYqeSsECFDquR4BIwsF3jgVr25w-h4SZllXszfhNfb6JQKA1BO-DS-GRRksl2r6OEMxoQ-PeUW4--GdM3bTE3Xw2Bnw9hZQ9ArTeMU"
+     }
+    ]
+   }
+  ],
+  "wp": {
+   "CONFIRMED": 6,
+   "PARTLY": 1,
+   "CONTRADICTED": 1
+  },
+  "wp_claims": [
+   {
+    "claim": "Otto von Guericke built the world's first vacuum pump and demonstrated a vacuum using Magdeburg hemispheres in 1650.",
+    "signal": "CONFIRMED",
+    "fact": "German scientist Otto von Guericke invented the world's first vacuum pump in 1650 and later demonstrated atmospheric pressure using his Magdeburg hemispheres before the Reichstag in 1654.",
+    "sources": [
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVHhpU1QoZPETr1OjPMGTGZ_QW_RJnj8U57oO6zuSC3jxHjW_EAkq_0Vs6KiCcImztQxq9FK1Aw1PB5uWD1_c8NYXZ1N1eMHHLYtDZtCZRIfHVMFMXODa5NVhptw4IotlcVkyMwPhe7-msqMs="
+     },
+     {
+      "title": "cosmosmap.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHm5HwJTGDtQP8jFJ-173hSg5aF5K5-56cl7iLkK1MfeNrGrE1ZR3yLHpFZrB9o-HPEEICyEjrIocnQZWd75dRC7G24_MEcCOl1ilXX6WW_rnBoEHwIvr4z5WVNWddQSVGmnFjKIgcuFY816w=="
+     },
+     {
+      "title": "scienceandsociety.co.uk",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFo6AOwLWhdoiKFryWhoM7SvYkRVtZjmjqoqaj2LK-Fi7RCDhwVpIhSLiBfzU0n-FP_BNzc_R9Sw_yglIDYF-ZfZXkmtFeqQWN6gFSaDh1AaFFlGsX7DFgIqa7EdBpsEBUUP2p-b4sTeAXlXUNvojMG3fa-Bdkuq9w9X4Q3qLV1d26qrD2TijuxlAL7VHn6vYz1SQ=="
+     }
+    ]
+   },
+   {
+    "claim": "Thomas Savery built the first engine based on Denis Papin's concepts in 1697.",
+    "signal": "PARTLY",
+    "fact": "Thomas Savery built his pistonless steam-powered pump (patented as the \"Miner's Friend\") in 1698, though it was inspired broadly by general concepts of steam pressure rather than directly executing Denis Papin's 1690 piston-cylinder engine concept.",
+    "sources": [
+     {
+      "title": "environmentandsociety.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHx_9TGohyG6_UdbpD8sdlS34nLFbXfnL5uvnh4SuzYFVxpTTitJqWKWLKjCeqUMZ5KocUFG9rrTyqymJPx2zjoPAhMJcZLWZ7fCfKzQ4IlyifMIumqzoNiqD8WrnfrHdl7Yn6TEIqKQSOudHn7EUX3bgjV0XiaqIUMM0jbngql5Ezeee3fQvBy"
+     },
+     {
+      "title": "lindahall.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH13vQFKPnZRx0XZgHWLQyl51RmftqGKzX41fPeYkzMK7azv5OuZNf6iqDZuWVfPFN2Roy6bhaKW-cmnPDymxkdv_jJKHhnafWLPNJLIos-J1EBzYDTKnmXcGPtdZmlX6F21Kb4ozrdxeVHxgvGbFKEJ075g5DYxcHSRuaN"
+     },
+     {
+      "title": "asynt.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1EESrxLsPYBJjNzmQpLNTOBa4DD5HePJEbfrG1FrRqYsrCy6tmbbo-MxIyJmeyURFRUpXidzfop998cDnN5-adKpdnsMIiRPQfG77y-d01XDtvol1VG1rR2y-UpMFU42hFe-TK_MM-Mq1"
+     }
+    ]
+   },
+   {
+    "claim": "Sadi Carnot published Reflections on the Motive Power of Fire in 1824.",
+    "signal": "CONFIRMED",
+    "fact": "French military engineer Sadi Carnot published his seminal treatise *Reflections on the Motive Power of Fire* (French: *Réflexions sur la puissance motrice du feu*) in June 1824.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLNECv_QnvHgbeUnkjDeK979F3i5qiyiqu_5cQiFPQ2uN1ER-KB1M4rcdk0_FncptIeXa6rCESeRnnpo_FtN3vhJNfqf2VhjC7vQMECYfy2dY_vxsHee0Xh7JWE9zFMqL-8Tt1dQuhtFClAmxiGuWRL4UaXRg7XFoSICQ="
+     },
+     {
+      "title": "gutenberg.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdP3l78_kYi9D-6e_anRcxx4jtaVU-9q3ajPaNqfKH8IvfQ5CTQPSSw8GXep8hQJV4SoMQ_UMypZjhWdPSexiXeSGIhuX_nQiqGQuekP0fNZvVlg6dOR9AO0hyYg=="
+     },
+     {
+      "title": "uio.no",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3x4OSIuCnN6nkF4f5E9TB_0ydIyNXniwAXYY2cTKEMOa2Y086jB_6CevYwVX2hf0hYTivct7G_MCFZwj8sjrdxDpjsqNY4C1XCgAQ7B6z0ZjFH_4M5ZNjHJHxFEzb_tC35EYdo12ubaQb2eML4FK0Qe7yNU5BccnCs94xdzS29a7EqWQbuuJaZi2HxAULig=="
+     }
+    ]
+   },
+   {
+    "claim": "William Rankine wrote the first thermodynamic textbook in 1859.",
+    "signal": "CONFIRMED",
+    "fact": "William Rankine published *A Manual of the Steam Engine and Other Prime Movers* in 1859, which is widely recognized as the first textbook on the science of thermodynamics.",
+    "sources": [
+     {
+      "title": "openlibrary.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-ThbMjkCGqrssJAcWY7FNsEJhiPVRLc9_K3udAcPlKtibCsnhOv_Nl-lti7C1Iy9LKhLyqIDlk4GkfvRr1l9HdL7P5rOiN7zfqDT0lG3l0gI3NGFQomGA8ti6ZdQGPv9vb_lHBNb32YUIWIAbLmvVeyS9w92uaKoyLkOdaA=="
+     },
+     {
+      "title": "gecgudlavalleru.ac.in",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESpNBuyDW_EXnrzFsdbygueSpXymFklPeBlUIi8XceeFqDQ9NRekBTDlp7VlavnJ7nxJ2A7n3XSajwEz1JJeJImb6AAlXynaVRZimZt3vxLn5HLCUmuk5up_Ec7w2KlUkyY35W9ReKBY9V1GGZQMGMlXaBt2YFOwH8c4jkB60zgI-vlFldoICyqm-84RuR6xazTrxvp54="
+     }
+    ]
+   },
+   {
+    "claim": "Rudolf Clausius introduced the concept of entropy in 1865.",
+    "signal": "CONFIRMED",
+    "fact": "German physicist Rudolf Clausius officially introduced the concept and coined the term \"entropy\" in 1865, deriving it from the Greek word for transformation (*trope*).",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlao19L4R0JEp3SyU3G0hNmdVV_1X41dp1KWt_gx-FiIWm7DNl92iXvMyw-j4NZKFVQ8Z5f2aG0SFwJpfZQ2LNTeuRaSoO7DjssiRPzgA4WY6wN6Sxoli3hrO8bjWl_hq2Mlk="
+     },
+     {
+      "title": "kroneckerwallis.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYm0Kuljm7knHxpGVuvmgOqwNqcyatvmM4L1GTtpf1tXzDVyr0TAUoiRIT4j8GMxUuGwJC-BD6pDufcCMCACTigdrPCHplF6Fwx2sY0ClPYoD_z1eJd9qMdDUkyzl6sQjFbyFlqPKNQDoiMGW-f1MbOHLSJEr-dtfNGzP0oCDEjPUP6_mSCpowDsAum8rbcHhA_6FYiQ=="
+     },
+     {
+      "title": "arxiv.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7sgbFde-O333MKZXCyoNsy-0_ynY6k6uWyx3vb00i0h8ID7CBmTHdu_wgUB48Cwxpj2DdbWUg4_apOuS_Bs1RM8l5XXOJv8-g20kYKaec6Tln-eKv"
+     }
+    ]
+   },
+   {
+    "claim": "Josiah Willard Gibbs published papers showing how thermodynamic processes could be graphically analyzed to determine spontaneity from 1873 to 1876.",
+    "signal": "CONFIRMED",
+    "fact": "Josiah Willard Gibbs published landmark papers in 1873 (\"Graphical Methods in the Thermodynamics of Fluids\" and \"A Method of Geometrical Representation of the Thermodynamic Properties of Substances by Means of Surfaces\") followed by his monumental 1876 paper (\"On the Equilibrium of Heterogeneous Substances\"), which established graphical and thermodynamic analyses of processes and equilibrium.",
+    "sources": [
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEdvfW0wgQIOCXtKNGt2n8x5bL8Y09hIqDqdgDRMTLK342gAX9DJwIASPX4bzKMkdQYHEzWL9ckezgzoAzG-t_nQV6QjrAwlKA7w3WI5CSe3qTibJvo5Qclyc5Tz1J5YrKFERnpp-aI5bFOOmNJH6QQNI49DgSivR-sVf_9pFk1yz-gEQNCZWE"
+     }
+    ]
+   },
+   {
+    "claim": "William Thomson used the adjective thermo-dynamic in 1849.",
+    "signal": "CONFIRMED",
+    "fact": "In 1849, British physicist William Thomson used the adjective \"thermo-dynamic\" in his published paper *An Account of Carnot's Theory of the Motive Power of Heat*.",
+    "sources": [
+     {
+      "title": "stackexchange.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVAcjiOdH8fGMxYCe1YfqZas4IbqZtixWlJ-EiklRoBHw6vif4RnFwdM_efKt8Ty0koAEN6GHHnsd951w-_lQlsUfci5VtmVHWKRYbEkr9LjBgwQQ7jPMKlWLC375ZCRthN12VEGrf15WyT5huRfsrhGY0W3kN7veTbabs0zMfvDmq3bFu3xAfG7eHgIhq"
+     },
+     {
+      "title": "ru.nl",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4QBgGsI67HxeG7b4RX40HN_phFozyt04PixvWEvDOtO7JuRR0txBFQcfLmQlz4vjay7c_PR0wXj-7uITcfTBsxpIaOcJi1S2UlK8edpWRajT-Hdme79FdLv4tAdP3fEcusJsl92ntmIBnoaDYCHBqmNcF6Tn0vLMJMIK4VyYT5y0pNYNF"
+     }
+    ]
+   },
+   {
+    "claim": "Pierre Perrot claims the term thermodynamics was coined by James Joule in 1858.",
+    "signal": "CONTRADICTED",
+    "fact": "While Pierre Perrot did claim that James Joule coined the term thermodynamics in 1858, historical records show Joule never used that term, and the terms \"thermo-dynamic\" and \"thermodynamics\" were actually used earlier by William Thomson in 1849 and Thomson and William Rankine in 1854.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7_TW8JGYe5GAxbVoWXtxUZ2aC0PtQOvwrcohN-0NwzF222whJOUTjlLNOkKJYTk0fxfDWPmOK3oO5FzSYkiidDynEYpl_jsiRJBCgs-mLlQ5ij5aUTA91Ku5skyYwvwEZ"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Ancient India",
+  "domain": "Antiquity",
+  "revid": 1391186072,
+  "base_words": 770,
+  "wp_words": 459,
+  "wp_overlap": 0.004,
+  "base_overlap": 0.0,
+  "base": {
+   "CONFIRMED": 8
+  },
+  "base_claims": [
+   {
+    "claim": "The Indus Valley Civilization flourished roughly between 2600 and 1900 BCE across what is now Pakistan and northwestern India.",
+    "signal": "CONFIRMED",
+    "fact": "In its mature, urbanized phase, the Indus Valley Civilization flourished between 2600 and 1900 BCE across the northwestern regions of South Asia, spanning present-day Pakistan and northwestern India.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGntW5MTklmBm8tAmlRdI2gkEz6zPhDoPLswqUx2ayk8jOaGQOBYUNNuJc7LlcbjG8ICOM8lyQLZwcD-FaA4o_FfwoLaxDT020P3rBTf1IIyiVnYUGp0Aj8Pc-PfIhw9vWaTKst_PGiZJnHMGa"
+     },
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBo22DLlh4QWh_BrKK6YUn5i9dLzasEqtsOO_foZeK8iZQdnT70Fz9DqA_0BGAMwq-oGoTaGkiURl3Mz_bmgpUgBr7K8-SieC33S_rlsGUnMqw1zPMc1pEcTAmW24EIXTakk7zkQc0vJ4="
+     }
+    ]
+   },
+   {
+    "claim": "Jainism is associated with Mahavira and Buddhism was founded by Siddhartha Gautama in the sixth century BCE.",
+    "signal": "CONFIRMED",
+    "fact": "Jainism is associated with the 24th Tirthankara, Mahavira, and Buddhism was founded by Siddhartha Gautama, both emerging as prominent śramaṇa traditions in ancient India during the sixth century BCE.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhhVSrQVawbLfcoKZPiKWkRvskGXkRMR5nVoKmd2pNxW9qOAebSBnwHtlCVQgcp0boCgBHT773AOGuJi1kqLQM4YFa3lgIpG-9f3Xlxgf7zJnEcxdZGfzM8u1Um9VHEQnuLeZTiasy"
+     },
+     {
+      "title": "inflibnet.ac.in",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGe7ZjrLVaU5q4Ux-8b5fMoxp6FSD8Iri99SuRG6yY-bGA2Nz96wUNg-W4Nxf-c_QBFQrJDwJOKr-s5ow0W0Qb__UytBZZH2BLRtkuR8ZBH89BwlBoze2z4mxgdOmYPPYQ-qYEeGUBsC0Cge3V_KtqHdmHKw-ahH6c88Cnaw4g_WjPZtQbIsY7OM-NF"
+     }
+    ]
+   },
+   {
+    "claim": "The Maurya Empire was founded by Chandragupta Maurya around 322 BCE.",
+    "signal": "CONFIRMED",
+    "fact": "The Maurya Empire was established in ancient India by Chandragupta Maurya around 322 BCE after he overthrew the Nanda Dynasty.",
+    "sources": [
+     {
+      "title": "lumenlearning.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBe-FuCIUR3sQdcDmCqeVaJ0z7fQ5meWxJu8duBHlXusBVhsl4_nGqzuikOpFBh6MDfMr7QVzrJCI3emiE9e_JJwzf1kXZcxdD-gh-Eb6vT4aRycgcfC67hexoxmhfrG1mG2UAVm8ZII5ote7CWLTBDRmwNN-W5S92ooRAEcCM890DlaNvEgMAJBRC2Q=="
+     }
+    ]
+   },
+   {
+    "claim": "Emperor Ashoka ruled in the third century BCE and promoted Buddhist principles through rock and pillar edicts.",
+    "signal": "CONFIRMED",
+    "fact": "Emperor Ashoka of the Mauryan dynasty ruled the Indian subcontinent during the third century BCE (specifically c. 268–232 BCE) and propagated Buddhist moral principles, known as the Dhamma, through an extensive network of rock and pillar edicts.",
+    "sources": [
+     {
+      "title": "study.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEY7YA2KhSxNgez4eQcbeJTM9bFoaQGJHzaccQbP8R_oajeh6SoNZg3oajVyvR3CLLADoKHZ2Q3ArNlxaBRYcC2-Sh7Hx4ZWGdyc0qgSKJWELWSZdjYv1V4VDoefcJM_brhSJJzDUhpVETletYZJ5Gavw=="
+     },
+     {
+      "title": "clearias.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFATOpehLFjTTkT3aIBcUJZAFx95U0xo6-3h5gzs6-kCNvoM1W5Z6GD5qvLq4YAi8XH8WNNsVYdnNmxmev1SOaAtSWladiDu5aQbij-Ci4X9VW1DCVFEXp_a1w4Sajo8rk="
+     }
+    ]
+   },
+   {
+    "claim": "The Gupta period began in the fourth century CE and is often described as a classical age of Indian civilization.",
+    "signal": "CONFIRMED",
+    "fact": "The Gupta Empire emerged in the early 4th century CE (with significant expansion beginning around 320 CE) and is widely celebrated by historians as a classical or golden age of Indian civilization, marked by profound advancements in art, literature, science, and philosophy.",
+    "sources": [
+     {
+      "title": "pressbooks.pub",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAGlio-ZQms7R3coamdlpctjId0Y9_dS_5K4GH38dO_-k8mm4ylrFd7coLWTxrrcnbGnPvAaEnO2xjNqyNJ8Ifec1FMREWKAZnUmnu3VYXDeqHCmMBK87N5VC8iWm5VMtb0RxTqDq3G5MOCw4TvdVqhPsS_EeoRX-DrsGJ5bNnuOoeV2Ad-iLFWJFTWIfSAoynJ5VAooFA9BQGAaE="
+     },
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAgrYU864EaozFzGca1HGxcg36xpFGbSeHjYcr0kdIZGcIZk0Ox1HEZ39wFQCmqtFTJmqjVxRxZzKhBGLm4oNcH3WtKXIKd7RJ84T5SJOtpFsUJpCUQfxPhAf42HXFFQVr2YxQ"
+     },
+     {
+      "title": "lumenlearning.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbmAzLrjljWLHztNcLnAioi0DV1fJdzHh-Su2roM15Hf9aI7BE-KeaLrf6hL8BRTAjDJ0RPiAJ77jzzBg3HmNGSiAytPeJJUc3yAzYCi-aMbwagZgzZynaHuL5M_PppCNs6KJJwnAp0-pKCJfri9JK1ZvjnhVT1uCT8Rws1s2vcEjAaVWDm0Mn_uo6ZA=="
+     }
+    ]
+   },
+   {
+    "claim": "The decimal place-value system and the concept of zero as a number were developed during the Gupta era.",
+    "signal": "CONFIRMED",
+    "fact": "The decimal place-value system and the mathematical use of zero were formalized in India during the Gupta period (approx. 4th to 6th century CE), notably advanced by mathematicians like Aryabhata in his 499 CE treatise *Aryabhatiya*.",
+    "sources": [
+     {
+      "title": "testbook.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfWCLH5TZg3RLPs3lqwJijIa4p4K8knwA5eyZzLRoJQfVsgMRiBMbQCV_YatEjJKisSkJjeWVtTw2TpYHRWsM0b9HxlAmOjogkaRO_04g-5eVCgoEWZ7aPhesa8PI3_KPv6YKQy4Nyl8v2u1qBoLIqM6yJf7uhilVel0tNFoLLXnqUbvfMJVCslJ8TjQUQ2uBW0McsrVVS7nGu8wRo8pBg1SjssQ=="
+     }
+    ]
+   },
+   {
+    "claim": "Cave sites such as Ajanta and Ellora exemplify the evolution of temple architecture during the classical age.",
+    "signal": "CONFIRMED",
+    "fact": "The rock-cut monuments of Ajanta (dating from the 2nd century BCE to 480 CE) and Ellora (dating from the 5th to 11th centuries CE) showcase the progressive development of ancient Indian rock-cut architecture, encompassing Buddhist, Hindu, and Jain traditions.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7GXDRdnNIFtZyxHXvsDQwlq8RrGQIlZ7KvdqmavcqIhLOfsPu_dge4qxqr8Rmy2xG1qP_pTSNtDAiXTTcN7Zkdurv4pbvTwqz17uHiz0D3CkgiZ6ysAv1g_TdHm9gdKA="
+     },
+     {
+      "title": "drishtiias.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSR5pCcTP0kj_rraNYQvRYXZ3IYP_74jDAEDyfx0fGrllMeEHyrgqU3afGJzbRGpUBTFLCTgX6e3pSGyCHAzgptoE_s43AUdRNOCXMUrVsm9q2Un01L8qrR5rzZPVCBQAU57M41MZWnGo3_ipRpHyqKHEtTAob4v16REX4Mwkf7LGlMeYW2-4GQJg="
+     }
+    ]
+   },
+   {
+    "claim": "Buddhism spread from ancient India to Sri Lanka, Central Asia, China, and Southeast Asia.",
+    "signal": "CONFIRMED",
+    "fact": "Following its rise in ancient India, Buddhism spread widely across Asia through trade routes, royal patronage, and missionaries, reaching Sri Lanka in the 3rd century BCE, Central Asia and China by the early centuries CE, and parts of Southeast Asia by the 1st to 5th centuries CE.",
+    "sources": [
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuLs49gBaRvrP-C895yCyB6VUjPrA4ooJaGXiZNGLcf1cYWizbxTu1LtqR5dylKq-B6Zib2h45x_zdm-o9_vkfgEXJNPXD8V1n5GMvbN6QQu4rhSl4ewu7yJJwy9tdCsWwtOc6arrdeFfGyGxR"
+     },
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYoOgAuibl-Mf-Tj4ZjKOBWG3pV3CBecrlFJDDtZUg8IpVG7f6-AGvX4AaMsC7WUjiMuLxh_S0XFD7A1kdiEaEyKorz2F9mY5Rsu5mOtcIPfp0KrchxeyvoBHBvR01_r5xIm40dKiv0zOB3s0gL-1EQE2NW7Y="
+     },
+     {
+      "title": "studybuddhism.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmkoYH9OPgv2v6uwm6Qi3nJ8WPe79gPXWNuG2IYaKKegx8lCfdpk01cq1wTXIL9NYDupbXBQ1PfBRPB1bge-1NFylF1uVyHRW0jkbw3R2XqYFoDvbogdZ7_kk3k41Q6d4y6OUrfo0s8U-zxrT6bDZHq8DO1grRtuo03VVbxunupsroI2g9_E8rp5owKhtJkTJKljMyPN-XAdS3lycQw_pREFM="
+     },
+     {
+      "title": "pressbooks.pub",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9c6CHLa4rKFE5w3kw9a7Z9mleZnsd94tKb82jTt7rts8O2GlGrUspHrRdMtRFbS1Cu-J1HndbYUKHmHA1uAfGxWV_NKDfqHpAI2XWJ1uuv2oP7qnNeMD-yLLuxleD_PZ-W35VtqjdD1CoTNB60ClMCEtJoYwnUnnRKd7V-0yk5m_SRK7rqrCL1cYd_Es="
+     }
+    ]
+   }
+  ],
+  "wp": {
+   "PARTLY": 4,
+   "CONFIRMED": 4
+  },
+  "wp_claims": [
+   {
+    "claim": "The medieval period of ancient India is generally marked by the end of the Gupta Empire around 500 CE.",
+    "signal": "PARTLY",
+    "fact": "The transition from ancient to medieval India (the early medieval period) is generally marked by the breakdown or decline of the Gupta Empire around the mid-6th century (circa 550 CE) rather than 500 CE.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrTCSuBr1sfTq2ho6cUWSkDIl-nz4Q5oSX2dfFPNRO2U1wvcNJT3YKuO0mUrHNYd-ZfeL7qts-bFPqK0LwLqZNhooj2APug48qKpUniI8x_-cQotYw2Lsgdr5UOm96lavZtA=="
+     }
+    ]
+   },
+   {
+    "claim": "The Neolithic Age of ancient India features cultures such as Bhirrana and Mehrgarh.",
+    "signal": "PARTLY",
+    "fact": "While Mehrgarh is a well-known early farming site featuring an aceramic Neolithic period beginning around 7000 BCE, Bhirrana is primarily characterized as a pre-Harappan and Harappan site in Haryana featuring early levels dating from the 8th–7th millennium BCE that extend into Chalcolithic and Bronze Age developments rather than a classic Neolithic culture.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEItMxHR7qw1va83L9w4v5g9ipe1inxnfwj9th_ee3FzPHrhLNxyPp2NFgzdArJVcswuo0FWB3Qb81lFNlQcuRDhe7EGWx2FcbDwdbdb_I28043lfbiTQ-T1wB9VzLKt7xfAB8T-oMPyg=="
+     },
+     {
+      "title": "researchguru.net",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOFrNTzZ-h9mSyo9n4HqBt3V0jvxHjzRwlWe9lNRXELZA6TAljUjnPMYRejbp-CKzL-WBnaJNg3N9M5j89QzMbN4GKgyyzRRptwhi152m8OK5QgiJJpVP_ygKT-BqGcWDKtI-9bJfyFVW7OT46SelSkcElVNaq"
+     },
+     {
+      "title": "scribd.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvQy56-ZlUcSu6EZRNmJ7dgr7T4A8THq0hhJ-tutXzNh7I2UC0y7ZAwq6hWMaEEbdbMn8h5eCsCiYXuValLgIV_vnZdvUfbh6ocUO561kh4GOqPAkjRNYHo2KEZ7EmyRRB_-WzYtRDG4MmTToqHfltR4og4tHB6ezCnQrEIotxOrRMU7P-BvYoqE61"
+     },
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFST2MzQ9rP2BOLNPsfAHaX-7p-mM15XCj1dg0ep1eLdxp0MaOwVC4qj5jnrRsQvCOlDl6vSHEkDzVOu9aHgwfZK5WMtGSkC6a6r1mucYphCsuhCWNaw6oBUDnd"
+     }
+    ]
+   },
+   {
+    "claim": "The Early Historic period featured the Maurya and Nanda empires emerging in the north.",
+    "signal": "CONFIRMED",
+    "fact": "The Nanda Empire (c. 345–322 BCE) and the Maurya Empire (322–185 BCE) both emerged in northern India during the Early Historic/Iron Age period, originating from the region of Magadha in the Gangetic plains.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETz_cfksm5S6KQyA0M0FpALXx-JqP-VvJfgtdXmxLQgOMM4x2iQwyzqxyX9GbO5RcN8vq6n4jIg6mFLZ0h2A02OIo2PTOLcWH-f6X7NM3fRrPeMkAqmRbP43WTZoHdaS0="
+     },
+     {
+      "title": "clearias.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyU1YCFqXWrEaq70JvjhnQWh4-4WSWMdR-Fm-W4eATMZXjZg-cMqvQXCAfkG9GswoU-fbYPC0kepZCCD5Lezig_h_Ive5NawggyGInB2nKrnyuVBYvSXnsMoKnVaBsG7rDaJcSJmdFuVc="
+     },
+     {
+      "title": "lumenlearning.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwlxH8bKXsbsHsYmDu8qLOnODnTE2R-U7TlcNiS6VY9frf7rtcOkYPVf7L260MEflkVfJaOAl_SVKSeU4RloTr46HuG3yGgVstkyeUXhFVggE3H9GMvzMagxt3WQ3Gh5UT-IGRIRpPxQdxDpxNh3MUUtq7V8K0TJJ4U1ZzIIJCt-bKLVa5MmfhMqMXHQ=="
+     }
+    ]
+   },
+   {
+    "claim": "Classical Period art and music traditions developed into Carnatic and Hindustani music.",
+    "signal": "PARTLY",
+    "fact": "While Indian classical music traditions trace their ancient and classical foundations (such as the *Natyashastra* written between 200 BCE and 200 CE) to a shared origin, the specific divergence into Hindustani and Carnatic music occurred later during the medieval period (primarily after the 13th century).",
+    "sources": [
+     {
+      "title": "anantamias.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6sM6UPnDDo754iRoEG8eo2GBESmEd04btJ8Z3uGisNkD3RgQ2M8YIYyOSLc1j22EKOlNb15aLOmDq8aicZqTlNGfHXCCI0aE4MtEFzE4HTSmxUkc9TFwtGOtfwES_6uIz-izEnGsz"
+     },
+     {
+      "title": "ceramicacademy.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFArIQL8WDWmtuRbqx1puX7TGKR67dxYFtGSo_ntEtL-a79R2CWf8wNXhqoJpPOwoOQqCGQsFnMwC4sbh6GEkdQLAZ9pOr00CJaHmnDNVejFnq7HcEatnR70VPEKAHqJkRHCQCy0ju-Noi6mLi0_lrikZRbX1mA_Q=="
+     }
+    ]
+   },
+   {
+    "claim": "Ancient Indian scripts that evolved across the subcontinent include Brahmi, Tamil-Brahmi, and the Gupta script.",
+    "signal": "CONFIRMED",
+    "fact": "The Brahmi script is well-attested from the 3rd century BCE, and it evolved into regional and later variations across the Indian subcontinent, including Tamil-Brahmi and the Gupta script.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF85wkUcLS3swQ9Lu5P29m-ev7y92sAWM4iRXATxULo98OpWp7df8GQuVYtNC3odYrmXozknZEseQey26OJSPA_zU3-XfKZrF4RFBYzc5eZibSBciGM2is9zF8i2f_KamrFiCA="
+     },
+     {
+      "title": "gacbe.ac.in",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLnqMZjaXRjOK-KbDyf7ilrb_P_MrxrH89x4s3tKVypIxW0CiRq6FfOLyoA65u6INrktLWEVWlSra6Tl_7nSdP7EvgUso_mXJ7qHUOAhUUZ0T473dRwQwEqcSjVqutdtqQ4M7ZOQceUPts"
+     }
+    ]
+   },
+   {
+    "claim": "Ancient Indian martial arts produced during the period include Malla-yuddha and Kalaripayattu.",
+    "signal": "CONFIRMED",
+    "fact": "Ancient Indian martial arts include Malla-yuddha (a combat-wrestling style referenced in Vedic texts and epics like the *Mahabharata*) and Kalaripayattu (an indigenous martial art from Kerala whose roots trace back to around the 3rd century BCE).",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuIAhgHPYAmPfXMUS_jtQDallmkN_sLdNDZ47-2E9yXfAH1SGBgT2HQLLfiZ7wL9nWynB89t8BX70IxblEyxf8pqLGXPLErFns5Jwm3ws-ZdNUksUojvhj2UZjpPWtRaKwAEB9CDaK"
+     },
+     {
+      "title": "historyoffighting.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKIwrcjMbdty1p-LFgECaIlKv8ytSZzSkUWNrkiD1rqjxOzhSR4YXydOEyhE79RY7COcv7XPP_RAGNCuGcewZUWMuJPuGDXjH7pOooXo87WGrbvmV_zBB3sLOxZ5Pmch_k9hLwqb-Y2w5JXRrfWSo="
+     },
+     {
+      "title": "cultureatlas.in",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYevnmnRWSj0BjAvx88wM86gCNbgxuNnqSC4inYx0wlsf9IyI_0-T4GCEkMM4HrtiSFI24bpDjttUwWmBMb_8Kk3zrt2jI0sRiUZS5nDDOpmtQnES2E_uN8dic6QZ7W_o3ZE10"
+     }
+    ]
+   },
+   {
+    "claim": "Medical systems practiced in ancient India included Ayurveda and Siddha medicine.",
+    "signal": "CONFIRMED",
+    "fact": "Ayurveda and Siddha are among India's traditional and ancient systems of medicine, with Ayurveda developing between 2500 and 500 BC and Siddha originating from ancient Dravidian culture and the mystical practices of the Siddhars.",
+    "sources": [
+     {
+      "title": "kerala.gov.in",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEq05KIu_5K5B9spgmcRMhcrY7KUESqRGDUkJg2JgsCrWyTa2PhlD5C4Yo00cZHVAah2ZVSLbmep9yA4pTDrRIWO23hA6PHrcX8EA6-bJwrHzobl5z6tuqdboFbbpD6IfiXXAc9WcWSdENE-nFmAv9pDNYruO6hbm8="
+     },
+     {
+      "title": "nih.gov",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjv6FdUyySgqjwqxwHqorn0HGaj8rBHIXULGkPxV9ssbJ15EFN87AAVtgYjTgGrQOfOCuV-yk4l9wpLe8ChMUFeBdN-MVDfNdcDHMsJfs53q01GLzSviE6i0Df-3ns_8ursu_cw2I="
+     }
+    ]
+   },
+   {
+    "claim": "The chronological span of ancient India begins with early Neolithic settlements around 8000 BCE.",
+    "signal": "PARTLY",
+    "fact": "Standard periodization outlines place the pre-historic Neolithic Age of the Indian subcontinent starting around 8000 BCE, though key early farming settlements like Mehrgarh are specifically dated by archaeological evidence to around 7000 BCE.",
+    "sources": [
+     {
+      "title": "wikipedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4cjsBtSzkynpOfUMCXmoZBfHQNCASxYOqVTIieJ6oEU64mQi1ZHejTjVlP1R2E6ECNMZOrDdX1lBD8R35cOjv-6EgnoSosmb708grH6oAb7URnFJejnWQVkPzf3vzX__8Uqp2WNOliQbDV6Y="
+     },
+     {
+      "title": "kpiasacademy.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeZU1okrQpAbNSKi-bGOtL6us36z41n_YLTuE_NhFSHH3qyP79xl1jw1vKPsZhaUkpIZKe4ZmMFZrxPwzDyJ733IWpGCQSx_0joqEeEfT-exzdH_IFvJ8RtpPkS0E="
+     },
+     {
+      "title": "britannica.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0_6-qoG_--IlNplzXGO4g5KIjMc39BYss5yOHWLndwLo0CamPoYTl4Gle_zf0X5_pwG5ni5rueeL8OCRyoiE-rvogP2evXgKPSphCtS7zigCbhySMMRQEdkUM1dTisQ=="
+     },
+     {
+      "title": "historyatlas.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH08F_ePj_28cMv0Y-MS16MtPh7qSYx_zQpNxbEPdDpmbo55mqQknxLoPPIT3a6R5sPrEqLtqD2qnltyOJ4qYw-QRYofjiP9reDXqXw6u6iZyu76De5TvU-XpIBnzXvo6yt-T0="
+     }
+    ]
+   }
+  ]
+ }
+]

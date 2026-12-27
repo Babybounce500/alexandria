@@ -1,0 +1,135 @@
+{
+ "id": "artificial-intelligence-hardware-and-systems-energy-use-of-ai",
+ "title": "Energy Use of AI",
+ "checked": "2026-12-27 03:25:05",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "A 2021 study by Google and University of California researchers estimated that training the GPT-3 language model consumed on the order of 1,300 megawatt-hours of electricity.",
+   "signal": "CONFIRMED",
+   "fact": "A 2021 study co-authored by researchers from Google and the University of California at Berkeley estimated that training the GPT-3 language model consumed approximately 1,287 megawatt-hours of electricity.",
+   "sources": [
+    {
+     "title": "psu.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUmeAEd4sXMFSV6vcCdFuV35FsZ2I5qpizUF-yRS7RzZMSHWjcDt9t2QWX3dgN_vffU2OYScunjaXdlUtfoKbOFtw-tb7ZssYGH4e2jyoN2FihvaWGh2mpmsf3g0hFbVoqe8oxSjqk3Ex9jTAGLEXCUeLAomlfBtq247hDCFQTyLupYThs0Q=="
+    },
+    {
+     "title": "ecogpt.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrFT7CSQRz6JVfRxNc9coBwZlyVvYLF-ahfBAEbUZeTwDW7TJxhvr9hqH6GsGxGiXzV57Etn6t4EozP7lsYVun2Ib8Of8fxtRsD76tbo-IaDtdhR9tuzJxOSOyEPFi_6jNWPGhIII41nYj2_NX"
+    }
+   ]
+  },
+  {
+   "claim": "The International Energy Agency estimated that data centers of all kinds used roughly 1.5 percent of global electricity in 2024.",
+   "signal": "CONFIRMED",
+   "fact": "According to International Energy Agency (IEA) reports, data centres consumed an estimated 415 terawatt-hours (TWh) globally in 2024, which accounted for roughly 1.5% of total global electricity consumption.",
+   "sources": [
+    {
+     "title": "iea.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1_6Dkm8k48XkJAcXBLqMo10IJGZvBAIQtWRs2ZDnif6UMAzoxGNBQXPbM_F_ezU6hKh-pJmu-ngdObOecU7N0NqblQ-49Gr7Qi_Y3W1gyZIYaQ3LLwm-y6-wL8zD6DAMVa8YjQNUc-9j5QMt2DE3q1QyGAy4="
+    }
+   ]
+  },
+  {
+   "claim": "AI workloads rely heavily on specialized processors such as graphics processing units and tensor processing units to perform matrix multiplications.",
+   "signal": "CONFIRMED",
+   "fact": "AI workloads rely heavily on specialized processors like graphics processing units (GPUs) and tensor processing units (TPUs) because their parallel architectures are optimized to efficiently handle massive matrix multiplications required by neural networks.",
+   "sources": [
+    {
+     "title": "emergent.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9SaURVyDnAEJGhj2oTop2Dwzo-2O8qc0VDX6oTsxe8NvJu73GMq9HS1Gdxdc9KDpUs-BTJ5yp9VQugeYEiyuEQTbfWaOW_FetlxA5uVRmoTlFCcQeOw=="
+    },
+    {
+     "title": "adipod.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFi5RIVmp756WHnmUU_e_Wb_x-8IEKyn3ALAhMe3Z5niGlxKXT_y4Og2-22RFdPozwM6TIK7XU41i3DA6lDeacDuVfbQzqHSdo8c7blwY13mbuQoMBjVVwUG9aJL05wtGiANRDLQA6eVI="
+    },
+    {
+     "title": "savemycert.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhIvpsdXlYokXbDNpT89GMjqEf30CC-9jPApW-VRG6Pc9tE6G9Lx6-nUM1iQDA8zKylhfVxYeFB5WTfLlY_xvM-OKf4x9ea2O8oCI3J9eLCyvYrD_98MJmyZZnEni9TVtQuU27C9Oviw=="
+    }
+   ]
+  },
+  {
+   "claim": "Training a large model involves processing vast datasets over weeks or months while thousands of processors may operate continuously.",
+   "signal": "CONFIRMED",
+   "fact": "Training large foundation models requires processing massive datasets continuously over periods spanning weeks to months utilizing clusters of thousands of specialized processors like GPUs.",
+   "sources": [
+    {
+     "title": "neoxis.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8HNzoyZjuKzVa8TPuKSvTylUJUF3GtSrc-86zUGQtWnuZ69m3t5RvXC55bB5XPN2dbN3OAHvJne16gu0k5d8phiRPPedsAAWXzkBUNh8IK-qGLiIG2RonrWUEANd-PcV1koA="
+    }
+   ]
+  },
+  {
+   "claim": "Inference is the deployment of a trained model to generate responses or classifications.",
+   "signal": "CONFIRMED",
+   "fact": "AI inference is the operational phase in which a pre-trained machine learning model is deployed to process new data and generate predictions, classifications, or generative responses.",
+   "sources": [
+    {
+     "title": "oracle.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyc3SqRErVz5AzZ920ixrI0o88U_MuGWCZ5I0sUSL1QIywyXCj-rFjQewlQ3-Nt14pOK04foOBFabCXp1eXG4Jsm9RCu7jKVoojGZ5fCkBDottOMhYGqXFqUXbaG-I_5CiLW3UBsREYGo85D8Qqa13gbGSz0HAoY3S"
+    },
+    {
+     "title": "suse.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu9i2xCinbZ18_pg3x5CFNB7aq6FfM5x4uOXW5tqUwv9Qg_lGBMd60Q6SpHLyqVkfBBz8xqQ9n6B5j_-IsOCdI812sVe2z0bfTGeBUuI0m71kK75y4cBhC_lIJqNxizwnAyjDUuhHf8WGKnijAC2KfIxfn2VcmDkdL"
+    }
+   ]
+  },
+  {
+   "claim": "Quantization is used to lower the numerical precision of calculations to reduce AI energy use.",
+   "signal": "CONFIRMED",
+   "fact": "Quantization reduces the numerical precision of a model's weights and activations (such as converting from 32-bit floating-point to 8-bit or 4-bit integers), which decreases memory movement and computational complexity to lower AI energy use.",
+   "sources": [
+    {
+     "title": "tue.nl",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu0z7-qvNp24nxLJc9VzsT2aKkXRbHJ1IoaXS1KpBqGYVNkuZuEwq7MWYG2rL5IZIppB--TlzJ_7RVGHBXSWYzPCUkfDjLjTYRNcyZbI3Rqgy8d-0cH-eZ3vlK4dGgwOrXPdaYWAEX6f0u0on8KI87Iuo-OXhBIXVJ4S4q6FRjrduvXhMz5osM7xp0ZSzLVEeEcLjYgv2u22WDmA8_IC0-RTdtveN4boBV_Q6GY_uQ--0Vah-2LgJZgCM="
+    },
+    {
+     "title": "qualcomm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHydoSDxM3Bc7AFh-IM8XhUJVYH4OoXV8Am9CC5tp3Ssu9B7mgvbn0H9OhB0V4cgkIZFlhNtEawkfkKu605npTeNrepRNe5zO1Bfn62SfnpG1pjY2P7Rr2AnreGuwGp0uEM9XHYv4Oww4_RvmCwNDpL22WBd9XF83QINY-8W6CZbuQ="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-eRVI1yCi7pa3AU3qqm2165pjBnXg0g98r3AYzWmF5sPKlJS7eW0D3fKcMbjFf-ZQlTG3oQBBKwTY8rPKL2tFJ60r1gOrhg94YPjQhCXktkvEoW410PRC4xwZ6RO6lfvB_8u3-pXweO2uxmF3GEay3QDAg_aUAmEEKxLHv63i_pNruP3pZdHRH_kzuKqw4m9U5q-DUYQc4n2eo_N6iolB2sHmaL--"
+    }
+   ]
+  },
+  {
+   "claim": "Metrics such as performance per watt are used to compare hardware efficiency.",
+   "signal": "CONFIRMED",
+   "fact": "Metrics like performance per watt (and specialized variations such as tokens per watt or TOPS per watt) are widely utilized by hardware developers and data center operators to evaluate and compare the energy efficiency of AI accelerators.",
+   "sources": [
+    {
+     "title": "github.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGocVksfVfJER5XzcbXC2NStPGYGKkDIma73L9g1F4U5LVeQE4d9h35mgTASD9zoAGOI8x-dm69eDvBu3i8JSEExjQn2JttpbJ5z7JcOb8jGCpN0MEWfWlLadHyg00H-3hp0d4ZUt6QMvr1p8zJttIujftKx7E="
+    },
+    {
+     "title": "semiengineering.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuQ7YXUiV-4GdSJ2-3_ryu70FkTscI2k2FQ0GbFolfp_i9FDl0VNt5BtwtoCw3j8e-lV-MUAhvrrn72mlurpl3jIkUz3SIXQ0xbMW3wZU31iW470rduv9bpsC-h9zhE9dD5NraOgJ5C1krE1vP6_iIEkvshdJtygoo2VCNKYi-ALBGGHpXkNpgFNrTxHBQJ7Jnfgwp1FLmvQapZvFutco="
+    }
+   ]
+  },
+  {
+   "claim": "Energy consumption of AI is measured in units such as kilowatt-hours and megawatts.",
+   "signal": "CONFIRMED",
+   "fact": "Artificial intelligence and data center energy consumption are routinely quantified using units such as kilowatt-hours (kWh) and megawatt-hours (MWh), with global data center electricity consumption reaching roughly 415 TWh in 2024 according to the International Energy Agency (IEA).",
+   "sources": [
+    {
+     "title": "fs-finance.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbCRfNMoptham84gsO4ZJJVXMshdic8WpIbGzU2qQNAYoWEPJlW6PXZRlV8CzkSvZQKxcJhP7cDK_0y_XTpglKGDuAlJ1bZjlPZblORGEACEB--clBluB1VMWt1CXgu1bfMyebJa_sNHDQC-U43uVrVp-z912ndQufvq-4sbh5SGyA"
+    },
+    {
+     "title": "diesl.eu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQaFMpvb4ldxDmePzmUJ-mECNdmhMu_RESxUbhoSvxP0d-RUdSk57J6YPiN-79Tx3H7pHMkp5iRZcWzK9zwokMSFzu7JRAgeKTq4E52cLAymvfGsXKpVuuV0JaR4oP4FGVDEBvbeeuZZXKDSBQ3FyDPjSRS3VN"
+    },
+    {
+     "title": "world-of-physics.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK3kxLpks81cRmOxkvFoXdifcDB5hisJrDYeLfXHbwrkmpMLQnffd2IGn1d7j0DBVDudlog5L-bH0ffhuoO3QwuoI_238iTFPBB58PiYzEeo0QTH1cudgbzVLLAQ83yJVj-UPNPoIgUp7jKOjQ3tAaiPUInzfL1iU="
+    }
+   ]
+  }
+ ]
+}

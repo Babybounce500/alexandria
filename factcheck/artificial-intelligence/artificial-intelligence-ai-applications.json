@@ -1,0 +1,155 @@
+{
+ "id": "artificial-intelligence-ai-applications",
+ "title": "AI Applications",
+ "checked": "2026-12-27 03:21:37",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The development and deployment of AI applications have accelerated since the early twenty-first century.",
+   "signal": "CONFIRMED",
+   "fact": "The development and deployment of artificial intelligence applications have rapidly accelerated since the early twenty-first century, fueled by massive increases in computational power, big data, and breakthroughs in machine learning and deep neural networks.",
+   "sources": [
+    {
+     "title": "weforum.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUyx8Y-B300Kkv32d-f_PDcH7NUkkmILAtqUkOiQuf2WOWcTEgDh2Ar9YU7X-y7-R4iD3iQg0Eq-SGSJV5lO2sgufwY7yR9n4SZ-M1yAWioDWqB0vUdIcsI28faZOsPI8qQJseyc38tDujV_6VCfDToAtYEmsBpXGRiWfdePTGLVTJisXVLzTDATyeJ2uBFAk="
+    },
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGurAgj5AQ72DpXJMyadr0BMauuxVDKbg-vrVK6tTQM6kbHvjgow2MpGPMyDlQ0zHxKMSc8iyl8XgO-d6FTCwQMG9mwnPHL0O4NwdGECF-Z6dKGQbCQ1nX2NFe0_Br2gVBzCdduEowNIVwDeA-SLfQqRujD9G6pwZN_mr0tzaoEMrBJNnSU8UG0FzEn6Me943NZeJNt5VmyiwCBMLFrNQ5FN-wn8beSQcPqX9ykXyncJfrqgS3GJ-_5Y114gyJ5ebH9-yPbC63CifJnY8H1wT3lmg=="
+    }
+   ]
+  },
+  {
+   "claim": "Large language models entered wide public use with the release of ChatGPT in November 2022.",
+   "signal": "CONFIRMED",
+   "fact": "OpenAI officially launched ChatGPT to the public on November 30, 2022, marking a major milestone for the widespread public accessibility and use of large language models.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeasreC2xSsKBUX6ENbMaFgooZRReAbsCuCbSMxGmmpr2MzybptPmftyxSdnmlbxASKjRqTx-vnZXucY7ZgW6N-pG3jr1p97PoDXAoqeoYwUiuBIVN6gNE0Zs="
+    },
+    {
+     "title": "tips.org.za",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETpiju2vEqjni8Uw5MlGY9jKsXtYYEySI_hxtUOA_lzj3zsGF4YhS0AmMv14IjxKiZdJlnUQsZQ6lUK6WkKWYsv7TWWV6dxuhIS3gfiVevafjZ3KkNfmlwHIdY5BzifzIYJx4TwlscYZ0nlcj1UnaCcJ_YX0YmDNlfROyWPnqrxf_hHOBFXL_EXDJY6KlLfefeHSUXafB5bS4G5Nbn9YPBw4UWzKeNhWN1ZKByOCqmeeIJ-rW6T-qHPHR1SHiasUNnFNPud83ddYMsaurU1jahNFCr"
+    }
+   ]
+  },
+  {
+   "claim": "Natural language processing applications include machine translation, speech recognition, sentiment analysis, and conversational agents.",
+   "signal": "CONFIRMED",
+   "fact": "Natural language processing (NLP) is a branch of artificial intelligence that powers widely recognized applications such as machine translation, speech recognition, sentiment analysis, and conversational agents like chatbots and virtual assistants.",
+   "sources": [
+    {
+     "title": "coursera.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKlxoteRSTEdQdrnFA7L9fgBc84axnrKDFxtNjMwbx67kF7SlkyzpYYHRB1Sz3e0LVrikAHLY9yue-6NHgYcshZjtlBPTxVYxWS8IkEaRZ9oEMS4yz0_Lfkrn14dolEpdZawari3ewNuRgxsSGWFwuLcNo"
+    },
+    {
+     "title": "geeksforgeeks.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExlvi_S2_Dce3ZeBM0yeKXWhTcXWUKLbtoJUqEOXiJgyL84gbxUobMNZadNb1ix7PDCMiQdlr0W7OpY6830LOdbgK8tTDsb2wqCSVkmEVwzL86yj4Rf--_J5vsetz82JtpAVgeZvGz-x0Nve9LRjhr7-L_QgrJ38ArsQoc2fDjDNXdpHinmA=="
+    },
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQc3GG7bLV27IWeYFwjUqm2ZOWRAxo-Euc8Um73gOZAcARjiqp7SS-H3HJf8GTbdobvjNG2itPUMfUKUsopq8lR_nA6i-_U_lahHqPOfMUFyR2uKLfzZVKU8Jj5-YHWRgF3xSX7Dz86SVKOsVf5spGrUg="
+    }
+   ]
+  },
+  {
+   "claim": "Computer vision tasks include image classification, object detection, facial recognition, optical character recognition, and semantic segmentation.",
+   "signal": "CONFIRMED",
+   "fact": "Standard computer vision tasks include image classification, object detection, facial recognition, optical character recognition, and semantic segmentation.",
+   "sources": [
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbR-3YnnTSmQ75M1Fw-98Yj7kXIHVdNoXO3aiDVnlKcL9muGJyfh1FVpsn-wLW8Jm1ixIoLebVSIwnwfAhdSCli35HfBeV1lVn693dA9t6Twzl9xLUxhczJnYIB2CqpPScwnNzqMQ="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGq9QDf146FnrbZnmBPPgoHWW9ZUhX_ZthzF1mT1pbkBRG7MMDScL2IwKhjag4EGOrp-ADGFAR9jPb7cIrFVqwDbdFYYN9Gj7GgucdOnO5SrQXMJunaeuufB04yEOpUKoZhozMUqpkwgC3g1KY5pE4FKZzKUYeKF46moPwlEUScLoCtUDzwuiFh8FrtI6LiN0Ue0CAu0E0UiCxMGOjDczP2z1JaXRoAFm_zU77N58UOMyvl10PzmUGJedazuA=="
+    },
+    {
+     "title": "amazon.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGq-xUSer5hrSp0jsH13FFD_slF1LrWcL5wRZ6GmLyYykw-lzRxdIgf1mSvfiI3K33iVgLTSqvEj3pSx0YdBAzmNsWnCbSOb6vUIS4WPAfyD4JhHEIr1Cp90fHF0qPWR7yYUctOqw=="
+    },
+    {
+     "title": "baeldung.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfF9zokM9cBMemr_fDbTd4Y3eE80KzZ61MhaxgNlPRBIAIZdBUAnH1-RQmChYPQ221ixuFC9fNV9pCdAxCZkWeveXQLxN84Ix7F0DIywUhWBX43-XZ1HzCEqwRN1qQ09VCgXqDC1vrzMgNoDpEXBxkgiCp4pdd"
+    }
+   ]
+  },
+  {
+   "claim": "Autonomous mobile robots navigate warehouses and factories using simultaneous localization and mapping.",
+   "signal": "CONFIRMED",
+   "fact": "Autonomous mobile robots (AMRs) operating in dynamic spaces like warehouses and factories utilize sensor fusion and Simultaneous Localization and Mapping (SLAM) algorithms to build maps and navigate their environments in real time.",
+   "sources": [
+    {
+     "title": "expertmarketresearch.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7oMlIlAVy0KOq7aCDVrkoFDOfPGUryE6SzuwKSVmGLStjWmn1rTc-3K8joclTeEjLT3raF6LbROTUhBaJ6hdKaPjS0d4a6Z3iuiu4JkFY-C-X7AxBeF8ErCfDih3xSWb91BwOacnv5fwySQw3yT2UCpXqncCvPlnQ73QlEPpLR-zqoIm8BHqxxKNSlHUo0efqd7L8eYZ5rGHQqhJy"
+    },
+    {
+     "title": "smartlogistix.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqAstRYobfwl6zlgCU4GYNsz-17czNyyOcxs_lo84XbCqvbyrI-STlbOs64ObxW4Q-OE5tjYmo15iOOkdbCcDMPMvd2SNIAjR_-G8oxvrLCC7SREZ0JTBSNjoaYnjNubRE-m2irkIFKIRouSyYva28IDqYsOjeMr128A9RA4qdkcS8j6xnn9SKtoTbYhxXkwUgNMSiWELKWNWv"
+    }
+   ]
+  },
+  {
+   "claim": "DeepMind's AlphaFold predicted protein structures to high accuracy in 2020 to accelerate pharmaceutical research.",
+   "signal": "CONFIRMED",
+   "fact": "In November 2020, DeepMind's AlphaFold (specifically AlphaFold 2) successfully predicted protein structures with atomic-level accuracy at the CASP14 competition, solving a decades-old grand challenge in biology and helping accelerate pharmaceutical and biomedical research.",
+   "sources": [
+    {
+     "title": "deepmind.google",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQQY0Ztv3WUxUJ_82AOFDsDBfSRvHr5dm8lkQogZZepki4alKuaNt2DpgNWNEi7WwzMmgABwKZwgUrNYt7GfWbnQU3s5CSC9zb8Geb7pKXi22nAU249Yc1GfWam3vx1j5C_vd5SohQGX9HE7HT5ebiYTo="
+    },
+    {
+     "title": "europabio.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-p6BKt19XivwBfS5zuOmNtEMKqQCvrdZ2Hnfrx8JbtY_jzG9ADOLq4od1C09oeowfOPwtT8A_Nf1Qy00pS3wchRy0STlgMwP1St5o0Qpbvk0tuOKn0vhXZvP9-SeDwgoteJRTEc0="
+    },
+    {
+     "title": "nih.gov",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpHhONbDAoE3pe7zVjF3aQexWEcNkP0uMbPAQ75xtl6Tv0aiytVNWEI9mjHrXKwTIU0N7-JZaAIJ19I0pgG8y8lJvmo-H7tasV_kZTXT8qgnIQ-JE2UN5jHQazYq7exjUuRxm7ckBL2Q=="
+    }
+   ]
+  },
+  {
+   "claim": "Financial institutions use AI applications for algorithmic trading, credit scoring, anti-money laundering monitoring, and customer service automation.",
+   "signal": "CONFIRMED",
+   "fact": "Financial institutions widely employ artificial intelligence applications—including machine learning and predictive analytics—to execute algorithmic trading, optimize credit scoring, monitor transactions for anti-money laundering compliance, and automate customer service interactions.",
+   "sources": [
+    {
+     "title": "ijamjournal.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxv3tDUzXrYXItBtZDHew8NCeIxfcK7uVI-fMu322_VNDc8PV35b6LO5UWUKkqesPhEWeTdxq7CPx8PpVthbBDSVsuGGOevVJ8GDiFs-LY56XzjAFPa_AiT5uNBMPBWAhxJz1GKwMNsMtic10gkQVIMrul0SrEgcIAvPGX5CgIkAht9_ZYt2Fo24uE1U8="
+    },
+    {
+     "title": "europa.eu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHO084tItk1hqlwoqWT1lAcD-TLfP-Q8Ex8Of_ceKMV3xHICUZMzqRSLlKEp5kLmow9OCam1Fns9_B3U_r15tPRkLN53zPkdoELwrt85STHUr-Lyw9gHNG29WvMRi1vaG4Jmu9IavpW_6vKlFZ8Wu-g4nbrVn94xfAlgcxvIA92E0-4gwfeH5A2ziGmlAshDDUwrFKsgCDjPB481GcdmSuTpt53xMUFbz4="
+    },
+    {
+     "title": "coldai.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGROZUEEE83aVJPu1WrfRjXoo-Tlvja-uP3BsRv4Iyf6wyaxkS1UlNTVqYTEFScjVn2wB_y3hRPE1e5v3X7osGVRfDjFjkF3qB9B5uoGJgowHz0zXnjxWX648nEf3dOsmLQDRgYv54k"
+    },
+    {
+     "title": "sfailabs.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRLUBQC3dN4046enwcEjpaHNyxaOeYFzNxWem8TumkfCMB9EwM24cPCxH-ou4CTz6PmcAavZbj9kw-MmK9itHyShOHY5a6Fw_COBXBkQGO2VZwyEpFppzV3JOfXTDDIb6jVUy2s8pJt0k="
+    }
+   ]
+  },
+  {
+   "claim": "Convolutional neural networks and vision transformers are frequently employed to process visual data at scale.",
+   "signal": "CONFIRMED",
+   "fact": "Convolutional neural networks and Vision Transformers (introduced at scale via Google's 2020 paper \"An Image is Worth 16x16 Words\") are both widely used architectures for processing visual data and large-scale image recognition tasks.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG189UrCRgrMMW3Li1SSvob1WL_95dbW4S82I-KZ8f_1f2JKk2YItaO8Uj8kv6abQDAqH_imRv-CQjb5yGdmQASF6PJ913eEkQsB627FDXZX3RVEGMi"
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZTl95vahXqXG9MWCKa5cJanbV9LmcLySDJgqNDd0kdVb2aaRpfz45bO4zatIN3a-WhDTgkxLt4wLDgUx-LpDW8d0iPOOlnoZJFtisJS9rK_236jlMjRnObflhnqtfmTmwnarpdItfurZpjUaYts5zBgfxy5rQf-S-YJ1PX73WIUV-sBGxSgQEuvdlY0ilMV2Zt59jz6hH0A=="
+    }
+   ]
+  }
+ ]
+}

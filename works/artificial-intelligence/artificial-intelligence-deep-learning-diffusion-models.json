@@ -1,0 +1,24 @@
+{
+ "id": "artificial-intelligence-deep-learning-diffusion-models",
+ "title": "Diffusion Models",
+ "path": [
+  "Artificial Intelligence",
+  "Deep Learning",
+  "Diffusion Models"
+ ],
+ "tier": "normal",
+ "markdown": "Diffusion models are a class of generative artificial intelligence models that produce new data by learning to reverse a gradual noising process. They are trained to remove noise from data samples and can generate images, audio, and other media by starting from random noise and iteratively refining it into a coherent output. Diffusion models have become widely used in image synthesis and related applications since the early 2020s.\n\n## Forward and reverse diffusion\n\nA diffusion model operates by defining two Markov chains. The forward diffusion process gradually adds Gaussian noise to a data sample over a sequence of time steps until the sample is indistinguishable from pure noise. The reverse diffusion process is a learned denoising procedure that starts from random noise and progressively removes noise to reconstruct or generate a data sample. The model is typically implemented as a neural network, often a U-Net or a transformer, that predicts the noise added at a given time step or directly predicts the denoised sample.\n\nTraining involves optimizing the model to predict the noise component at each diffusion step. During sampling, the model applies the reverse process iteratively, often guided by a schedule that controls the amount of noise removed at each step. The number of sampling steps can range from dozens to thousands, depending on the desired quality and computational budget.\n\n## Score-based modeling\n\nDiffusion models are closely related to score-based generative modeling. The score of a data distribution is the gradient of the log-density with respect to the input. By training a network to estimate this score at different noise levels, a model can generate samples through Langevin dynamics or related stochastic differential equations. Score-based diffusion models provide a mathematical framework connecting denoising score matching to the reverse diffusion process, allowing sampling to be interpreted as following the gradient of the data distribution.\n\n## Latent diffusion\n\nLatent diffusion models apply the diffusion process in a compressed latent space rather than directly in pixel space. An autoencoder first maps input data such as images into a lower-dimensional latent representation. Diffusion is then performed on these latents, which reduces computational cost and memory requirements. After the reverse diffusion produces a latent sample, the decoder maps it back to the original data space. This approach underlies several prominent image generation systems and enables conditioning on text prompts through cross-attention mechanisms.\n\n## Conditioning and guidance\n\nDiffusion models can be conditioned on auxiliary information such as text captions, class labels, or images. Classifier-free guidance is a common technique that improves sample alignment with a conditioning signal by interpolating between conditional and unconditional model predictions during sampling. Text-to-image systems typically use a text encoder to produce embeddings that are injected into the diffusion network through attention layers. This allows users to guide generation with natural language descriptions.\n\n## Applications\n\nDiffusion models are used for image generation, image editing, inpainting, super-resolution, and video synthesis. They have also been applied to audio generation, molecular design, and other domains requiring structured data generation. Compared with generative adversarial networks, diffusion models often produce higher sample diversity and more stable training, though they typically require more computational resources for sampling because of the iterative denoising process.\n\n## Comparison with other generative models\n\nDiffusion models differ from generative adversarial networks, which train a generator and discriminator adversarially, and from variational autoencoders, which optimize a variational lower bound on likelihood. Diffusion models explicitly model the data distribution through a denoising objective and do not require an adversarial discriminator. They generally achieve strong likelihood estimates and high-fidelity samples, while sampling speed remains an active area of research through techniques such as distillation and faster solvers.",
+ "related": [
+  "Generative adversarial network",
+  "Variational autoencoder",
+  "Score-based generative modeling",
+  "Latent diffusion model",
+  "Text-to-image model",
+  "Machine learning"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 02:52:12",
+ "gate_problems": []
+}

@@ -1,0 +1,139 @@
+{
+ "id": "artificial-intelligence-hardware-and-systems-graphics-processing-unit",
+ "title": "Graphics Processing Unit",
+ "checked": "2026-12-27 03:25:09",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The term graphics processing unit was popularized by Nvidia with the launch of the GeForce 256 in 1999.",
+   "signal": "CONFIRMED",
+   "fact": "Nvidia popularized the term \"graphics processing unit\" (GPU) when it launched the GeForce 256 on October 11, 1999, marketing it as the world's first single-chip processor with integrated transform, lighting, and rendering engines.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhaOoMBc0NpSBVFBmO3FoeHEY_ga18zThfArR6jHvlLxuTGmEi50Ej1u4fV-NHkcfo1Hbeg2oj_BwpbwzBZ2cAEch3tpDM3SVLU-T7nFLmzZlbSwUfIyKijCfUZRUcg5TS"
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtg-BnJyBUo9hn41xP7kapkROO1SXGRkE1gLCSKkPJUfYNUNRbt0OXOqRK9vBSvT4kGXpkkAQhLmLkKEc2IC8A5YXalaf8FVqZN03FaNuSLTNiajudHHgvb_crJYWzSQ=="
+    },
+    {
+     "title": "computer.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvWMvkPaepAfEWUD8hmojZ3G6pkZWAyEZr0T62XD2t9vdz90w31wnbfWxN2dOd4tKxbPiCtxuVd6rqezvIt6dBq0V3ufp_x0TL7TNf5fvcWK_C9bFkvkm9smtM1eFwhgE2KbGvuBhPsb1LgnSVdKVwmvVkwB-nrn4Ns_MHP-Qaomrs1JUJyzCq"
+    }
+   ]
+  },
+  {
+   "claim": "Nvidia announced CUDA in 2006, which was subsequently released in 2007.",
+   "signal": "CONFIRMED",
+   "fact": "Nvidia officially unveiled and announced CUDA in November 2006, and subsequently released its first public beta and software development kits in early 2007.",
+   "sources": [
+    {
+     "title": "nvidia.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEE4HU1mDCGe45myD8YAsiSPPn53YqzGge4DPpxOsEQlx2zsN1-vF34dfYw6pecDcOXls6wnBj7z7NoNv-PgPdtyHb7CVEWy3GTy5QHqHuhEUIi_979K_aZX9NDCYT2M0Zg"
+    },
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELHD7mAGizDUrDLA8vnCgxM3C5TzqEql63iXegYOZLx9sCS-8k1xQ-QdB4JHc2752tyiE5GaXNX16wif5q1aLL57eeJfx4LbEMoh4QVBW98K6LPJ625xqft-9zoPYVJA=="
+    }
+   ]
+  },
+  {
+   "claim": "Nvidia introduced dedicated tensor cores for matrix multiply-accumulate operations in its Volta architecture in 2017.",
+   "signal": "CONFIRMED",
+   "fact": "Nvidia introduced its first-generation Tensor Cores designed for matrix multiply-accumulate operations with the Volta architecture, unveiled in May 2017.",
+   "sources": [
+    {
+     "title": "nvidia.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnivVRa89ZsaZ0JYL8t2d7SHh41fGtmiMUCunLVspsXC4BIyUDCHtebSd304trMPY0_pKI1zyevl0GpmOZr2UZiuiWTgSWk3eXeqttIdh98Dqm0r_ZNH6DohYMVhffM0DYCIu3xEGUsKXT"
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7FhGSYRbVvFXKv6zb1iKgy1U58RvkPF_kCYudznB252ZFn9KkhyA9Lc8zoJSXGMaPbDcbwPPVqvj31z03SGiC9X4jSqWqweQkyRaRlYwomnnvH78JrgAVANN1Lu2Gd2tm9mqTxjvTqYgiRGvA"
+    }
+   ]
+  },
+  {
+   "claim": "The AlexNet network, trained on two GeForce GPUs, won the ImageNet competition in 2012.",
+   "signal": "CONFIRMED",
+   "fact": "The AlexNet convolutional neural network, trained on two NVIDIA GTX 580 GPUs, won the ImageNet Large Scale Visual Recognition Challenge in 2012.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHySLtxTrXpnaOzwK4fZPM6JmaXl1geddjOOGmPGXdAFu4Ows_A1swW6tXq2y9WZmpjccu_eylVsrlgpptBQdlWRos3VDj8sVjTVhFCZjKwnXrwC1oCbGrOYmUe"
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvMKHTi3IdqORatYz9ZNjBzsapvAvIySWGRyMCs0z9c_WU83gQ3NCWaYbvtLE9DwYx17n9lHPfF5VukkJs5Ort6xMc_8CqG0L2b5V_6yNGK_zGEbt-umMudmiXRHUu4oI00GtKxZuuwuJSLqGV56yoSj4nc8lo7u8hR6dewTvjW6BtL1hIG_HP40YOiTKdcX5M8j19KSWipxoZL2kEvkj6Lw=="
+    }
+   ]
+  },
+  {
+   "claim": "Intel entered the discrete desktop GPU market with its Arc series.",
+   "signal": "CONFIRMED",
+   "fact": "Intel officially entered the discrete desktop GPU market with the launch of its Arc A-series (such as the A750 and A770) in October 2022.",
+   "sources": [
+    {
+     "title": "brand.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyyZ67fRCbdoQND5eRYsswdEalHGabk8lQsniKEfsWsgOYGkkglJXQC9WJWwevp3k8WlfNp9AwBgyeIzbC7sDXaHI2QyrJ2t8HJo6YjafB6kgXYLthUbdLZUDfuQ=="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6G5F6l4v5Wmnpnc5gLWkUMxryNuhVbNm3DQXplqPzhKTZ-t9xSFZoe2nL6bxvfz-k0XHLQZ_Agr3qJ8IV6UD8EWcDBFprbxnBKTqzPl1aZbe_0Vkacm7IjQm36nc="
+    },
+    {
+     "title": "intel.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIDMqsfmYdZJ6C8sGlkNdO9U-XD4mqyHhRPL8P7JoA_83e6KFP531-pUOf40AveBrbXKsOEvWAKrkiwM0wDJis05Y0L_WEaGY27yYZGTtBP_2574o8oEMn7ss_AXf6LBmf1g3Z2pp52kmH5tuuBjbZ"
+    }
+   ]
+  },
+  {
+   "claim": "Advanced Micro Devices acquired ATI, which had previously created the Radeon product line.",
+   "signal": "CONFIRMED",
+   "fact": "Advanced Micro Devices (AMD) completed its $5.4 billion acquisition of ATI Technologies in 2006, a company that originally launched the Radeon graphics product line in April 2000.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-9mn4Xxr4S1KBIj88pSldo46lUjOhBufnmQrh49MgVV_ILMrbua1DN1KAnyz29NGHtT7HoLAhOICpDsEALiKA2xzQ3kkcC1A_Jg4QN77P89bVNyuzdIXuFnE="
+    },
+    {
+     "title": "amd.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKIsMxEoebvwDU_ZbSXHMIRGDzP7nNNrSH0VZn55IXWUhFNUr15KKlIVudE6xS_yUBJvSlZtqQgwskDHNlBpc8dAYpJkvynxaWkwVl03DyHZ2dcEtUeaqZBlnSseukECytKNlNNqR7JG_lvA1zBmR1HVGwUs48Cu2s2vFF05_fhimE-waEwlRq3DYv0zeAerHRyg=="
+    }
+   ]
+  },
+  {
+   "claim": "OpenCL was developed as an open standard for cross-platform parallel programming.",
+   "signal": "CONFIRMED",
+   "fact": "OpenCL (Open Computing Language) was initially created by Apple Inc. and subsequently developed as an open, royalty-free standard by the non-profit technology consortium Khronos Group for cross-platform, parallel programming of heterogeneous systems.",
+   "sources": [
+    {
+     "title": "khronos.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFl9-bj8YneXESpH9LU71KlGI2ZhFNK3dHr-fBc16YbIYK_VrtqEvoWYv4zxlhQFHVPZDEccHH_CSiU_6NLcmkd_muJimlgZD1Of8m-5j1seMIgPUBS"
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGm3VE1-th6BCWKafgxoWSPz2x3gi_idc7WVBz3xGVOFMc9noKnQdkuGKQeOq7FaiCfx__tHJafv7aeBpz8NUI8UQNpF9p8NQqSQvlCI1A70VMIePty5lb5dxE="
+    }
+   ]
+  },
+  {
+   "claim": "Nvidia offers data center products such as the A100 and H100 for high-performance computing and AI infrastructure.",
+   "signal": "CONFIRMED",
+   "fact": "Nvidia offers the A100 and H100 Tensor Core GPUs as data center products designed to accelerate high-performance computing (HPC) and artificial intelligence (AI) infrastructure.",
+   "sources": [
+    {
+     "title": "nvidia.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGV6ahIQZX5ovfHv6H-VRP6k4AujAfSd5TxH41pRCY6zRp77MjW33Um6A3bwnGtwjRr505Hyd0_gQwP5LABPKJacc510duW5NV-L4N6hfWe4RINHCqGPrzkCXkzFG2_txGY3j91"
+    },
+    {
+     "title": "nvidia.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNrMQihxjES_b1Aa8HfC1Yg-RvtM0I0nLA4jAttiokf6Md_Gjei0-ysR0CrKL5jiHe2fOOq2WuqjGH2-KM-nw-SSGYxEUSVqekiTwc6Co5nA31CQnVBPTsRBxqpqiKEGzx2V5W"
+    }
+   ]
+  }
+ ]
+}

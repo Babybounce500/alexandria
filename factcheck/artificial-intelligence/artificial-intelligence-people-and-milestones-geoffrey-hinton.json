@@ -1,0 +1,115 @@
+{
+ "id": "artificial-intelligence-people-and-milestones-geoffrey-hinton",
+ "title": "Geoffrey Hinton",
+ "checked": "2026-12-27 03:35:29",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Geoffrey Hinton was born in London in 1947.",
+   "signal": "CONFIRMED",
+   "fact": "Geoffrey Hinton was born in London, England, on December 6, 1947.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_iqqGzLnIs0HhUdt9RkgMWQIJ613bl1TFJtDdFepxitKiLwGZaAJC7POUposZfOyxHH54vETmiyEP9PjWchru9wpeSl69QbCe-xvqYKt45feU7Ntx4FRB65OtxMR1m5MwnTI="
+    }
+   ]
+  },
+  {
+   "claim": "Geoffrey Hinton earned a PhD in artificial intelligence from the University of Edinburgh in 1978.",
+   "signal": "CONFIRMED",
+   "fact": "Geoffrey Hinton earned his PhD in artificial intelligence from the University of Edinburgh in 1978.",
+   "sources": [
+    {
+     "title": "ed.ac.uk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeWINrqdg68uBueEtKKUDwhNWAiTyZuEZH2PevVQCVacclRXnovOLxB3GXrJWygQnTN9fgOH19oCKYwd_YQfNedZuvuWaHOiFd_7LZqwkKMfXhubAXnMdrM0YVg2NOnuF0OcAAn6QvtD-V9k2qmuHX1MpMTrL5vVbKV1_XjhWUznyXb1yo0GpBnGr9RS0LQiO0otYFFN0neg=="
+    }
+   ]
+  },
+  {
+   "claim": "In 1985, Geoffrey Hinton and Terrence Sejnowski introduced the Boltzmann machine.",
+   "signal": "CONFIRMED",
+   "fact": "In 1985, Geoffrey Hinton, Terrence Sejnowski, and David Ackley published their foundational paper introducing the Boltzmann machine.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuIvhZ1mJc__Yb3JMSytlgblCj_XcT_pY40hpBi8dMQCpHF2xM1X_1qqyTDiS6aCXHthogU6U1QINrBn-srzuV6HkSZDO5WPZRraVEwdQE5IoFS3qTSWjYqzMJTRRNYl_0d6tI9w=="
+    },
+    {
+     "title": "mit.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0iootpls0zo4JSI5Wv8G8axLkNw56xlgqIHtylCQWqovDIs1sty9Xm5XbC6X2TSy4liOt7BhGOjZpgzBkRaj62Pskv1aNFDgViFQo4YAeYSa9aw3l35DxIbpRBq9itJ6I1pFectCu_EUZfd7lU6oo49fU8iq0HuQXitEE3ySpCXcC6Zi6WANBZE9bDClhcpDWgy1jE8p9wTlHZ7qcWVR1oXW7NPe1CCY="
+    }
+   ]
+  },
+  {
+   "claim": "In 2012, Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton developed AlexNet.",
+   "signal": "CONFIRMED",
+   "fact": "In 2012, Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton developed AlexNet, a deep convolutional neural network that won the ImageNet Large Scale Visual Recognition Challenge.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtsi4-aWOPMb6he5QXyeIpWTnFKta1YU5anshb9c7MX1hg1xNNrWwLISFbj4Zm49Io3vdWK7k6HwQaYHMqbMnrXQfFHpoJx_a5i8xN2U4Wwy138uMyy0p-r2jP"
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQOZkRmRP9bCJbLy4JtkXdKWSpDgM-iki9bydUTMHXrOEUpidWFqfJrIsFfyGEQzyZcqpVehC_GZ6d_rremUvg4qnlemXG-qViAYHi3OsFg8YXmNrbz9-OjRPFzhIfZx7vviLypk04HfyIQKeX4a1O9ikCQlPmuQ62I-SZFeZN0brF6DkpWgMPis5LdLrYzJrlt8hdUEMpGhVS3qU5Q8PACw=="
+    }
+   ]
+  },
+  {
+   "claim": "Geoffrey Hinton joined Google in 2013 after Google acquired his company DNNresearch.",
+   "signal": "CONFIRMED",
+   "fact": "Geoffrey Hinton joined Google in March 2013 after Google acquired DNNresearch, a startup he co-founded with two graduate students.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHA0VHZvVoly-T7kkKVQrN8qX43aTt7geyGiDm2J7SlXnbfQ1QbOkwO6D9299mpgeouj7SnYFWxZ0lbktHKcPR_POscuH1OY3adqXCYVtXPnj2zSeR5DNJudWg32QtDRruzVks="
+    },
+    {
+     "title": "vivarium.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFV_CaWnHEzGy_hlUWbcglb1jjJigoqoJu0u5cV24WGvcZ0KHsRUtLlmJndIif53Ie2sk4nXHqdHBfAqmzsRb5fArURKcZ1XC-TfTjtSdkPnZkSZtXsaCU2L5DFm0dfcI-OC4BGI_LEVg=="
+    }
+   ]
+  },
+  {
+   "claim": "Geoffrey Hinton was elected a Fellow of the Royal Society in 1998.",
+   "signal": "CONFIRMED",
+   "fact": "Geoffrey Hinton was elected a Fellow of the Royal Society (FRS) in 1998.",
+   "sources": [
+    {
+     "title": "utoronto.ca",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwM9NLjHdGoRKNQdDZO6pwUoNLBb-0-LC85_88kQHr-CoNtnZ9_YaWaJCpSfEm0v-ejXedAKdyH3vwyEVjs9mMDLYMyC_UpYJJHY9UFQlNpeTLT7CQUNkxMBcCXOG9NvR0Sf7ewRxh5ylExfKuZPcokNWn5_RvCw5EgJl9M5RmYIjJDJrO8nrHOQY-PGovptb_4dAgposeVSxjQvZgBtFMqNNFMG9l8A=="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHviCCDWWkIrGk28uisVeVPkC5JMt3xGL-i0Yf8T_C4lF_HuOXYBxhK7wUlT7Z21yyf7P6fs7wMOVbM_F0KSCuwzXig91Mne6FTUGUkbyAE2t8i5aS067ATxxKYi6czwq4KStw="
+    }
+   ]
+  },
+  {
+   "claim": "In 2018, Geoffrey Hinton shared the Turing Award with Yoshua Bengio and Yann LeCun.",
+   "signal": "CONFIRMED",
+   "fact": "Geoffrey Hinton shared the 2018 ACM A.M. Turing Award with Yoshua Bengio and Yann LeCun for their conceptual and engineering breakthroughs in deep neural networks.",
+   "sources": [
+    {
+     "title": "acm.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5I212sRFtNqlBiF_y_6-xYV6rjxMrMb6V2Vdrq-h6bAhUa083IB7jnfJetWiZiYHBeWJw5t5Z0PzDHH_j0V6ArGUJvNsHq-d2SYc87yQukPS-2cPZFN1gk4FPO7o="
+    }
+   ]
+  },
+  {
+   "claim": "In 2024, Geoffrey Hinton was awarded the Nobel Prize in Physics jointly with John Hopfield.",
+   "signal": "CONFIRMED",
+   "fact": "In 2024, Geoffrey Hinton was jointly awarded the Nobel Prize in Physics with John Hopfield for foundational discoveries and inventions that enable machine learning with artificial neural networks.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWejpUm_-tHRvqI-KVQQtRS33XaTU98AiDXdhXDyvc_j23B-RIncunt3O-c6N9ARrawNzXGQrmuM8V_3leB_pQytqq5eKVynAyoWoy_9TcdqKCN-ZVDqY4vqeDdmF1NBxZ4g=="
+    }
+   ]
+  }
+ ]
+}

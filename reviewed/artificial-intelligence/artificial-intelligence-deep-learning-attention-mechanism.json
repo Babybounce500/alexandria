@@ -1,0 +1,37 @@
+{
+  "id": "artificial-intelligence-deep-learning-attention-mechanism",
+  "title": "Attention Mechanism",
+  "path": [
+    "Artificial Intelligence",
+    "Deep Learning",
+    "Attention Mechanism"
+  ],
+  "tier": "normal",
+  "markdown": "Attention mechanism is a component of deep learning models that dynamically weights different parts of an input sequence when producing an output. Originating in neural machine translation, it allows a model to focus on relevant elements of the source data rather than compressing all information into a single fixed-length representation. The mechanism has since become a foundational building block in natural language processing, computer vision, and other domains, underpinning architectures such as the Transformer.\n\n## Origins and early development\n\nThe attention mechanism was introduced to address limitations of encoder-decoder architectures based on recurrent neural networks. In early sequence-to-sequence models, an encoder compressed an entire input sequence into one fixed-dimensional vector, which a decoder then used to generate an output sequence. This bottleneck made it difficult for models to handle long input sequences, as information from distant parts of the input could be diluted or lost.\n\nIn 2014 Dzmitry Bahdanau, Kyunghyun Cho and Yoshua Bengio proposed a soft alignment mechanism, often called additive attention, and Minh-Thang Luong and colleagues introduced simpler multiplicative variants in 2015. The idea was that the decoder could consult different encoder hidden states at each decoding step. Instead of relying on a single context vector, the model computed a weighted sum of encoder states, where the weights were determined by a compatibility function between the current decoder state and each encoder state. This approach improved translation quality, particularly for longer sentences, and established attention as a distinct module within deep learning.\n\n## Scaled dot-product attention\n\nA widely used formulation is scaled dot-product attention, introduced with the Transformer architecture in the 2017 paper \"Attention Is All You Need\" by Ashish Vaswani and colleagues. It operates on three inputs: queries, keys, and values, typically represented as matrices. For each query, compatibility scores with all keys are computed using dot products, scaled by the square root of the key dimension to stabilize gradients. A softmax function converts these scores into attention weights, which are then used to take a weighted sum of the values.\n\nThis formulation permits efficient parallel computation across all positions in a sequence, unlike recurrent mechanisms that process elements sequentially. The output of an attention layer is a context-aware representation in which each position aggregates information from other positions according to the learned weights.\n\n## Multi-head attention\n\nMulti-head attention extends the basic mechanism by running several attention operations in parallel, each with its own learned linear projections of queries, keys, and values; the original Transformer used eight heads. Each head can attend to different subspaces, and analyses of trained models have found heads that appear to track particular relations such as syntactic dependencies, though many heads are hard to interpret. The outputs of all heads are concatenated and linearly projected to produce the final representation.\n\nThis design increases the model's capacity to attend to multiple types of relationships simultaneously and is a standard component of Transformer-based networks used in language modeling, translation, and vision tasks.\n\n## Self-attention\n\nSelf-attention, also called intra-attention, applies the attention mechanism within a single sequence so that each element can attend to every other element in the same sequence. In a Transformer encoder, self-attention allows tokens to build representations informed by the full context of the input, rather than only by local neighbors as in convolutional networks or by sequential history as in recurrent networks.\n\nIn decoder layers, masked self-attention is used during autoregressive generation. A mask prevents each position from attending to subsequent positions, ensuring that predictions for a token depend only on previously generated tokens. This masking preserves the autoregressive property while retaining the parallelizable attention computation during training.\n\n## Applications beyond text\n\nAlthough attention originated in sequence modeling, it has been adapted to other data modalities. In computer vision, attention mechanisms allow models to weigh image patches or regions according to relevance, and vision Transformers apply self-attention directly to sequences of image patches. Attention has also been used in speech recognition, time-series forecasting, reinforcement learning, and multimodal systems that combine text, images, and audio.\n\nIn many applications, attention weights are visualized as heatmaps to inspect which input elements influenced a particular output, although such visualizations are interpretive aids rather than definitive explanations of model reasoning.\n\n## Computational considerations\n\nA standard self-attention layer computes pairwise interactions between all positions in a sequence, resulting in quadratic memory and compute complexity with respect to sequence length. This limits its direct application to very long sequences, such as high-resolution images or long documents. Researchers have developed sparse attention patterns, low-rank approximations, kernel-based methods, and linear attention variants to reduce this cost, though these often involve trade-offs between efficiency and modeling capacity. FlashAttention (2022) computes exact attention but restructures the computation to reduce memory traffic on GPUs, and is now widely used.\n\n## See also\n\n- Transformer (deep learning)\n- Recurrent Neural Network and LSTM\n- Natural Language Processing\n- Large Language Model\n- Attention Is All You Need\n- Context Window\n",
+  "related": [
+    "Transformer (deep learning)",
+    "Recurrent Neural Network and LSTM",
+    "Natural Language Processing",
+    "Large Language Model",
+    "Attention Is All You Need",
+    "Context Window"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 02:51:47",
+  "gate_problems": [
+    "KI-Selbstbezug"
+  ],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Sachlich korrekt, aber ohne Namen/Jahre; ergaenzt (Fachwissen, ohne Quelle): Bahdanau/Cho/Bengio 2014, Luong 2015, Vaswani et al. 2017 (8 Koepfe), FlashAttention 2022.",
+    "Aussage \"ein Kopf erfasst Syntax\" als Beobachtung abgeschwaecht (nicht allgemein belegt).",
+    "Gate-Treffer Fehlalarm."
+  ],
+  "quality": "freigabefaehig",
+  "review_words": {
+    "before": 719,
+    "after": 817
+  }
+}

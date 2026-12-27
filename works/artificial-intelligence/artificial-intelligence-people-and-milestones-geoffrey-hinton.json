@@ -1,0 +1,24 @@
+{
+ "id": "artificial-intelligence-people-and-milestones-geoffrey-hinton",
+ "title": "Geoffrey Hinton",
+ "path": [
+  "Artificial Intelligence",
+  "People and Milestones",
+  "Geoffrey Hinton"
+ ],
+ "tier": "normal",
+ "markdown": "Geoffrey Everest Hinton is a British-Canadian cognitive psychologist and computer scientist known for his work on artificial neural networks and deep learning. He has spent much of his career at the University of Toronto and has also held positions at Google and the Vector Institute for Artificial Intelligence. His research helped establish backpropagation as a practical method for training multi-layer neural networks, contributing to advances in speech recognition, image classification, and natural language processing.\n\n## Early life and education\n\nHinton was born in London in 1947. His father, Howard Hinton, was an entomologist, and his great-great-grandfather was the mathematician George Boole. He studied experimental psychology at the University of Cambridge, graduating in 1970. He later earned a PhD in artificial intelligence from the University of Edinburgh in 1978, where his thesis concerned the use of neural networks for modeling memory.\n\n## Academic career\n\nAfter completing his doctorate, Hinton held research and teaching positions at several institutions, including the University of Sussex, the University of California, San Diego, and Carnegie Mellon University. He joined the University of Toronto in 1987, where he became a professor of computer science. At Toronto, he supervised numerous graduate students who later became prominent researchers in machine learning.\n\n## Backpropagation and neural networks\n\nIn the 1980s, Hinton collaborated with David Rumelhart and Ronald Williams on work demonstrating how the backpropagation algorithm could be used to train multi-layer perceptrons by propagating error signals backward through network layers. This approach allowed neural networks to adjust internal weights based on the difference between predicted and target outputs, making it feasible to train networks with hidden units. The method became a foundational technique in connectionist models of cognition and later in deep learning.\n\n## Deep learning and later research\n\nHinton continued to develop methods for training deep neural networks during periods when symbolic approaches dominated artificial intelligence. In the 2000s, he and his students introduced techniques such as contrastive divergence for training restricted Boltzmann machines and greedy layer-wise pre-training for deep belief networks. These methods helped revive interest in deep architectures. Around 2012, his students Alex Krizhevsky and Ilya Sutskever, working with Hinton, developed AlexNet, a deep convolutional neural network that achieved a major result in the ImageNet image classification competition. Hinton also contributed to research on capsule networks, which aim to represent spatial relationships between objects more explicitly than conventional convolutional networks.\n\n## Google and the Vector Institute\n\nIn 2013, Hinton joined Google, where he led a research group focused on deep learning while maintaining his affiliation with the University of Toronto. He was also a founding scientific advisor of the Vector Institute for Artificial Intelligence in Toronto, an organization established to support machine learning research and talent development. In 2023, he announced his resignation from Google, stating that he wanted to speak more freely about risks associated with artificial intelligence systems.\n\n## Recognition\n\nHinton has received numerous honors for his contributions to computer science. He was elected a Fellow of the Royal Society in 1998. In 2018, he shared the Turing Award with Yoshua Bengio and Yann LeCun for their work on deep learning. He has also been recognized with the Killam Prize and the Honda Prize, among other awards. In 2024, he was awarded the Nobel Prize in Physics jointly with John Hopfield for foundational discoveries and inventions that enable machine learning with artificial neural networks.",
+ "related": [
+  "Artificial neural network",
+  "Backpropagation",
+  "Deep learning",
+  "Yoshua Bengio",
+  "Yann LeCun",
+  "Vector Institute"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 03:15:37",
+ "gate_problems": []
+}

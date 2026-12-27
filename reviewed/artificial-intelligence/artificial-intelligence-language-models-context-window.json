@@ -1,0 +1,37 @@
+{
+  "id": "artificial-intelligence-language-models-context-window",
+  "title": "Context Window",
+  "path": [
+    "Artificial Intelligence",
+    "Language Models",
+    "Context Window"
+  ],
+  "tier": "normal",
+  "markdown": "A context window is the maximum amount of text that a language model can process at one time, measured in tokens. It determines how much preceding input and generated output the model can attend to when predicting the next token. The size of the context window directly affects a model’s ability to maintain coherence over long passages, recall earlier information, and perform tasks that depend on extensive background material.\n\n## Definition and Measurement\n\nA token is the basic unit of text processed by a language model, which may correspond to a whole word, part of a word, or a single character depending on the tokenization scheme. The context window is expressed as a maximum token count, such as the 2,048 tokens of GPT-3 (2020), 128,000 tokens in several models from 2023 onward, or around a million tokens in some Google Gemini models from 2024. This limit applies to the combined input prompt and the model’s generated output. Once the total exceeds the window, the model cannot directly attend to tokens that fall outside it unless architectural techniques are used to manage the overflow.\n\n## Transformer Architecture and Attention\n\nMost modern language models are based on the transformer architecture, which uses self-attention mechanisms to weigh relationships between all tokens within the context window. During inference, the model computes attention scores between the token being generated and every preceding token inside the window. Because attention computations scale quadratically with sequence length in standard implementations, larger context windows require substantially more memory and processing power. Models typically store key and value vectors for previous tokens in a key-value cache to avoid recomputing them for each new token, and the size of this cache grows with the context window.\n\n## Training and Positional Encoding\n\nA model’s effective context window is constrained by the sequence lengths used during training. If a model is trained on sequences of 2,048 tokens, its attention patterns may not generalize reliably to much longer inputs at inference time. Positional encoding methods, which inject information about token order into the model, also influence how well a model handles positions beyond those seen in training. Some approaches, such as rotary positional embeddings (RoPE, proposed by Jianlin Su and colleagues in 2021), are designed to extrapolate to longer sequences more gracefully than fixed absolute positional embeddings.\n\n## Techniques for Extending Context\n\nSeveral methods allow models to handle inputs longer than their native training context. Fine-tuning on longer sequences can extend the usable window. Methods such as positional interpolation (2023) rescale positional encodings so that pretrained models can attend to longer sequences without full retraining. Sparse attention patterns reduce computation by attending only to a subset of tokens rather than every pair. Retrieval-augmented generation stores external documents in a vector database and inserts only the most relevant passages into the context window, effectively giving the model access to information beyond its immediate memory limit. Summarization and sliding-window strategies discard or compress older tokens to make room for new input within a fixed window.\n\n## Practical Implications\n\nThe context window shapes what tasks a language model can perform reliably. A small window may suffice for short question answering or sentence completion, while tasks such as analyzing long legal documents, summarizing entire books, or maintaining consistency across a lengthy conversation require a much larger window. When relevant information has fallen outside the window, the model cannot use it and may contradict earlier parts of a conversation or omit key facts. Even inside the window, a 2023 study by Nelson Liu and colleagues found that models often use information at the start or end of a long input better than information in the middle, a pattern called \"lost in the middle\". A long window therefore does not guarantee that everything in it is used equally well. Larger windows increase inference costs and latency, so developers often balance window size against computational expense and task requirements.\n\n## See also\n\n- Tokenization\n- Attention Mechanism\n- Retrieval-Augmented Generation\n- Large Language Model\n- Inference Optimization\n- Transformer (deep learning)\n",
+  "related": [
+    "Tokenization",
+    "Attention Mechanism",
+    "Retrieval-Augmented Generation",
+    "Large Language Model",
+    "Inference Optimization",
+    "Transformer (deep learning)"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 02:54:07",
+  "gate_problems": [
+    "KI-Selbstbezug"
+  ],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Fehler: \"lost-in-the-middle\" wurde falsch erklaert (betrifft Information INNERHALB des Fensters, die schlechter genutzt wird, nicht ausserhalb); korrigiert (Liu et al. 2023).",
+    "Ergaenzt (Fachwissen, ohne Quelle): typische Fenstergroessen (GPT-3 2.048, GPT-4 Turbo 128k, Gemini 1.5 bis 1 Mio.), RoPE (Su et al. 2021), Position Interpolation (2023). Konkrete Zahlen koennen veralten, daher vorsichtig formuliert.",
+    "Hinweis: bei Veroeffentlichung Stand der Fenstergroessen datieren."
+  ],
+  "quality": "freigabefaehig",
+  "review_words": {
+    "before": 568,
+    "after": 670
+  }
+}

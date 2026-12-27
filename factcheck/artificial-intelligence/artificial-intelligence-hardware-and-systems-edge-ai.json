@@ -1,0 +1,123 @@
+{
+ "id": "artificial-intelligence-hardware-and-systems-edge-ai",
+ "title": "Edge AI",
+ "checked": "2026-12-27 03:24:59",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Edge AI refers to artificial intelligence algorithms and models that run locally on edge devices rather than exclusively in centralized cloud data centers.",
+   "signal": "CONFIRMED",
+   "fact": "Edge AI is the deployment of artificial intelligence and machine learning models directly on local hardware devices—such as smartphones, IoT sensors, and local servers—rather than relying solely on centralized cloud data centers.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPQUnXjbHR9J9cwAf30bjk7U20npC-NZpKg56I_pzrwy-NYqgL10Bv7aikHwqUSJC4LHLN6FdHgn24nXWY63uZ631Mk7P1iSEavh_eLq_Dyz1rm_aRUgIXwSGBArVdufKV"
+    }
+   ]
+  },
+  {
+   "claim": "Quantization converts model parameters from floating-point representations to lower-precision integers, such as 8-bit or 4-bit formats.",
+   "signal": "CONFIRMED",
+   "fact": "Quantization reduces model memory footprint by mapping high-precision floating-point representations (such as 32-bit or 16-bit) to lower-precision formats like 8-bit or 4-bit integers.",
+   "sources": [
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESexC6YjTZ-uCppCWG_Lh3pjww5vA9SiRECVKB8dO7anj8FbasYwPSmByBHDB5aP6UqpFRHWx_LSntGe5F9N5sCURjB77hvO2gcDly2675nLE3gp2IVDXoUhI6-vGWOF10j24="
+    },
+    {
+     "title": "huggingface.co",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFO3b2RLEJ3bpxc3gYihFgQtkDTVm14cOGwtX82oJVlh3Lk6FYdCj0Zu_zHZJHVeQ4xcn7mq0JMKaZb6gLqwKU-Qiq7vKho24bEyJf0QbA7l0LYetOsrsfgllO9QUpiVz4SbTI0AUtOzAnbeg3gXbViVg56iSqHZHUXc_ksO5x4fMTVnZJbmbNdVCzLWiFq"
+    }
+   ]
+  },
+  {
+   "claim": "Pruning removes redundant connections within neural networks to reduce their computational footprint.",
+   "signal": "CONFIRMED",
+   "fact": "Pruning eliminates non-critical or redundant weights, neurons, and connections from neural networks to decrease their model size and computational footprint, enabling efficient execution on resource-constrained edge devices.",
+   "sources": [
+    {
+     "title": "klyff.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMNQeWWuOPS6eSspQqqp5j9tPQOgu5y38Hterys8C43cLPwB15y0UxKuc8CSCFK7NeJX802G7JwO4wECf3chaUKlhHreFLMJ-7iIaz-AXWDTjKzwpEvdUEMHqSCmSxFYCWaQ=="
+    },
+    {
+     "title": "geeksforgeeks.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHWhwxlPLF9KV0wdVOF9ACE27DBxh17mNOFc8wXnk16ZokH-4Diw7nm7n---qy-vq87onvwb5eqZrKcTBzg0OmRb7637mATMYL3pO6bWcO8sc1NaQcc2yLPeXI151g3-8l1z9ipuJ32XOFmqCWGfA3d3ged1m4utRfSq-dnqaZnzwkl7IBrWMPo4M="
+    }
+   ]
+  },
+  {
+   "claim": "Google described the federated learning approach in 2016 and applied it to keyboard prediction on phones.",
+   "signal": "CONFIRMED",
+   "fact": "Google formally introduced the federated learning approach in a 2016 research paper and subsequently applied it to improve next-word prediction models on the Android keyboard (Gboard).",
+   "sources": [
+    {
+     "title": "smarterarticles.co.uk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAvuFlIiJMqiiik1R-6glRyyfZGun5YYUnZ6e5f82Yyva0I00zAEEAEGAqsT6Y_UPuNGEcoC33iVgC3mir6qhSFilwguL_VNdNTliGIssZBFtxPoV_L9g2EP-3Zwkr6JC7dTarlBMDiGjmGHwRcIaYYM_i_XpuTcyySbUx-GMbuYPZkOt51qSN5btD"
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEitW8UKh2U6vB_-azm42t2y4ePLfOPKLM6qhUz0NKCf31C6WJ_VftW2KpAfGNCRJydoxl9rAmoWp2ejKBTmDGN2i1c_9FvNAzMr4TbDx0kihhwBJivcb1hEKkVsDzFK2Ym4NYK_PW5N1LbEzi2rrtdueQzdZMTeo1zahIKI2GYsV4njHJ1-eiNeYIqvznB59-mBlqV0DJwMOM="
+    }
+   ]
+  },
+  {
+   "claim": "Federated learning involves edge devices computing model updates locally and sending only those model updates to a central server.",
+   "signal": "CONFIRMED",
+   "fact": "Federated learning is a decentralized machine learning approach where edge devices train models locally using their own data and transmit only the resulting model updates to a central server for aggregation.",
+   "sources": [
+    {
+     "title": "builtin.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE97hjjoXzQ9LqPvKpQsClI4ch-5sG2WC5B_i5dk7y8jOmDt5hIpv6jZrbOFHOyHyD8wOO_4MW45WahuviF5-qy1ByOfpfUNFW4OiW2FF34X5iiYZ3XoXvSsTo0tq_CexSsqv9EyRaJTpBhEW8="
+    },
+    {
+     "title": "couchbase.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESBVvU1lJ4oHkobt7ZD6HpVQBANMdpe3uUT1sserFjcwoKf8NZSrUivaASB56IvsuW83zeBHRT7fhDR_w6VisHRA4DIIiQE2gLi9fcWG_KoOIPhExPx3D9KFOliSMQ-SfLiwIswsNb"
+    }
+   ]
+  },
+  {
+   "claim": "Most Edge AI systems perform inference locally by applying a pre-trained model to new data on the device itself.",
+   "signal": "CONFIRMED",
+   "fact": "Edge AI systems primarily execute local on-device inference by running pre-trained, optimized machine learning models against incoming data directly at the data source.",
+   "sources": [
+    {
+     "title": "couchbase.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGk0gsAJC-cxl4SRCC-nvUvQS3RTZueM10CZ1-fMEb1O0gs8ZJt-P4-ukzNjOg5rueR0_D9wWzcPTpapz7r8zjYJlM-Hg16SGqAK_o-mSt2dEOEsTZBbsdARJ4vww=="
+    },
+    {
+     "title": "flolive.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZfDfMvpiLmZOOuhEURWKZ6h0J_Fx1mX0sxfOX-axDrxwYFVBiMGJdzXx6mltOMklMhiFjQ-f-sWyXkZ9cWkkfXcR0cwGRkHCaiGzRAODtdnnPdRuncf3s0Oqd29mzY40idKpKYmBTpz9C2HfqTpiwGzkwun0uWInRACldXgMs7JZzK1dpqwKFcQD3X4EEwF40"
+    }
+   ]
+  },
+  {
+   "claim": "Training usually occurs in the cloud or on powerful on-premise servers using aggregated datasets.",
+   "signal": "CONFIRMED",
+   "fact": "Training for edge AI applications typically takes place in the cloud or in centralized data centers using aggregated datasets where computing power is abundant, while inference is performed locally on edge devices.",
+   "sources": [
+    {
+     "title": "couchbase.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIUWWw1i9SZcSI2o-1T6dEJmIjaUo2UgDOD6FikRyreJ13IpjRHZ-i0zIK23izr-0a_OSe3m0YvT01YJcNjh-AfIikGackcdzs9VhSA8cSExyqYw20-qBta_YVSPw="
+    }
+   ]
+  },
+  {
+   "claim": "Machine learning frameworks that support export to edge runtimes include TensorFlow Lite, PyTorch Mobile, and ONNX Runtime.",
+   "signal": "CONFIRMED",
+   "fact": "Major machine learning frameworks including TensorFlow, PyTorch, and those compatible with the Open Neural Network Exchange (ONNX) specification feature standard paths to export models to lightweight edge runtimes such as TensorFlow Lite, PyTorch Mobile, and ONNX Runtime.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXkGC9qdHDrWORnfjdy2XNaCUt2mFK-OrfYvW4JiuTCOoMbdCRl4aal6RLmqIWIaTQGlmuXXJL3Q7eTH6kS1qv48_MbRmncmfErvQIwfvvRoqnusEPfXOT"
+    },
+    {
+     "title": "samanvya.dev",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFs-xhgcNLsRu8itOywU0zhbYQo6WI8FA0hsaI0WJN1dil_F__FyimTMq8oFYLrqniCx9uhksxG6YW-lgDTx23mOLq3rAsWwlAaoNsShiMRx4W7_D1cHJ070wRmrxuiziUUanJabQ=="
+    }
+   ]
+  }
+ ]
+}

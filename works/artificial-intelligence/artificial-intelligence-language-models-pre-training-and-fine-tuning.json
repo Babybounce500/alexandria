@@ -1,0 +1,24 @@
+{
+ "id": "artificial-intelligence-language-models-pre-training-and-fine-tuning",
+ "title": "Pre-training and Fine-tuning",
+ "path": [
+  "Artificial Intelligence",
+  "Language Models",
+  "Pre-training and Fine-tuning"
+ ],
+ "tier": "normal",
+ "markdown": "Pre-training and fine-tuning are two-stage training methods used in machine learning, particularly in natural language processing and computer vision. In pre-training, a model learns general patterns from a large, often unlabeled dataset before being adapted to a specific task. Fine-tuning then adjusts the pre-trained parameters using a smaller, task-specific dataset, usually with labeled examples. This approach became central to modern language models following advances in deep learning and transfer learning.\n\n## Pre-training\n\nPre-training involves training a model on a broad corpus of data without a specific downstream objective in mind. In language modeling, this typically means predicting masked or next tokens in text drawn from books, websites, code repositories, and other sources. The model learns statistical regularities of language, including grammar, factual associations, reasoning patterns, and coding syntax. Because the dataset is large and unlabeled, pre-training is computationally expensive and often requires thousands of GPU or TPU hours. The result is a base model with general-purpose representations that can be reused across many tasks.\n\n## Fine-tuning\n\nFine-tuning takes a pre-trained model and continues training it on a dataset tailored to a particular application, such as sentiment classification, question answering, or named entity recognition. The task-specific dataset is usually much smaller than the pre-training corpus and contains labeled input-output pairs. During fine-tuning, some or all of the model’s parameters are updated to specialize the general knowledge acquired during pre-training. Learning rates are typically lower than in pre-training to avoid overwriting useful general representations. The process can involve updating only the final classification layer, a subset of intermediate layers, or the entire network.\n\n## Parameter-efficient fine-tuning\n\nFull fine-tuning updates every parameter in a model, which can be impractical for very large models because it requires storing a separate copy of the weights for each task. Parameter-efficient fine-tuning methods address this by freezing most of the pre-trained weights and training only a small number of additional or modified parameters. Examples include adapter modules inserted between transformer layers, prefix tuning, and low-rank adaptation, which decomposes weight updates into smaller matrices. These techniques reduce memory and storage requirements while often retaining performance close to full fine-tuning.\n\n## Instruction tuning and alignment\n\nInstruction tuning is a form of fine-tuning in which a model is trained on examples formatted as natural-language instructions paired with desired outputs. This teaches the model to follow user commands rather than merely complete text patterns. Alignment fine-tuning, often using reinforcement learning from human feedback, further adjusts the model to produce responses that match human preferences regarding helpfulness, safety, and style. These stages typically occur after general pre-training and task-specific fine-tuning, shaping the behavior of conversational models.\n\n## Comparison of stages\n\n| Stage | Data type | Dataset size | Primary goal |\n|-------|-----------|--------------|--------------|\n| Pre-training | Mostly unlabeled | Very large | General representations |\n| Fine-tuning | Labeled, task-specific | Smaller | Task specialization |\n| Instruction tuning | Instruction-response pairs | Moderate | Following directions |\n\n## Applications\n\nPre-training and fine-tuning are used across natural language processing, computer vision, speech recognition, and multimodal systems. In vision, models pre-trained on large image collections are fine-tuned for medical imaging, satellite analysis, or industrial inspection. In language, the pipeline supports chatbots, translation, summarization, and code generation. The approach allows organizations to deploy capable models without training from scratch for every new application, though it still requires significant computational resources and careful data curation.",
+ "related": [
+  "Transfer learning",
+  "Large language model",
+  "Transformer (machine learning)",
+  "Self-supervised learning",
+  "Reinforcement learning from human feedback",
+  "Machine learning"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 02:53:26",
+ "gate_problems": []
+}

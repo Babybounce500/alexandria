@@ -6,7 +6,7 @@
    "Artificial Intelligence"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -17,7 +17,7 @@
    "AI: Foundations"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -29,7 +29,7 @@
    "What is Artificial Intelligence"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -41,7 +41,7 @@
    "History of Artificial Intelligence"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -53,7 +53,7 @@
    "Turing Test"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -65,7 +65,7 @@
    "Narrow, General and Super Intelligence"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -77,7 +77,7 @@
    "Symbolic AI and Expert Systems"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -89,7 +89,7 @@
    "Intelligent Agents"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -101,7 +101,7 @@
    "AI Winters"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -113,7 +113,7 @@
    "Moore's Law and Compute in AI"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -124,7 +124,7 @@
    "Machine Learning"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -136,7 +136,7 @@
    "Machine Learning"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -148,7 +148,7 @@
    "Supervised Learning"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -160,7 +160,7 @@
    "Unsupervised Learning"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -172,7 +172,7 @@
    "Self-Supervised Learning"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -184,7 +184,7 @@
    "Reinforcement Learning"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -196,7 +196,7 @@
    "Overfitting and Regularization"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -208,7 +208,7 @@
    "Cross-Validation"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -220,7 +220,7 @@
    "Feature Engineering"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -232,7 +232,7 @@
    "Decision Trees and Random Forests"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -244,7 +244,7 @@
    "Gradient Boosting"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -256,7 +256,7 @@
    "Support Vector Machines"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -268,7 +268,7 @@
    "k-Means Clustering"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -280,7 +280,7 @@
    "Dimensionality Reduction (PCA)"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -292,7 +292,7 @@
    "Bias-Variance Tradeoff"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -303,7 +303,7 @@
    "Deep Learning"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -315,7 +315,7 @@
    "Artificial Neural Network"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -327,7 +327,7 @@
    "Backpropagation"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -339,7 +339,7 @@
    "Gradient Descent"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -351,7 +351,7 @@
    "Convolutional Neural Network"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -363,7 +363,7 @@
    "Recurrent Neural Network and LSTM"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -375,7 +375,7 @@
    "Transformer (deep learning)"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -387,7 +387,7 @@
    "Attention Mechanism"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -399,7 +399,7 @@
    "Autoencoders"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -411,7 +411,7 @@
    "Generative Adversarial Network"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -423,7 +423,7 @@
    "Diffusion Models"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -435,7 +435,7 @@
    "Batch Normalization"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -447,7 +447,7 @@
    "Activation Functions"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -459,7 +459,7 @@
    "Embeddings"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -471,7 +471,7 @@
    "Mixture of Experts"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -482,7 +482,7 @@
    "Language Models"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -494,7 +494,7 @@
    "Natural Language Processing"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -506,7 +506,7 @@
    "Tokenization"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -518,7 +518,7 @@
    "Word Embeddings"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -530,7 +530,7 @@
    "Large Language Model"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -542,7 +542,7 @@
    "Pre-training and Fine-tuning"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -554,7 +554,7 @@
    "Instruction Tuning and RLHF"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -566,7 +566,7 @@
    "Prompt Engineering"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -578,7 +578,7 @@
    "Retrieval-Augmented Generation"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -590,7 +590,7 @@
    "In-Context Learning"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -602,7 +602,7 @@
    "Hallucination (AI)"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -614,7 +614,7 @@
    "Context Window"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -626,7 +626,7 @@
    "Quantization of Models"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -638,7 +638,7 @@
    "Small Language Models"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -650,7 +650,7 @@
    "Reasoning Models"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -661,7 +661,7 @@
    "Vision, Audio, Multimodal"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -673,7 +673,7 @@
    "Computer Vision"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -685,7 +685,7 @@
    "Image Classification"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -697,7 +697,7 @@
    "Object Detection"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -709,7 +709,7 @@
    "Image Segmentation"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -721,7 +721,7 @@
    "Optical Character Recognition"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -733,7 +733,7 @@
    "Speech Recognition"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -745,7 +745,7 @@
    "Text-to-Speech"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -757,7 +757,7 @@
    "Multimodal AI"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -769,7 +769,7 @@
    "Video Generation"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -781,7 +781,7 @@
    "Text-to-Image Models"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -792,7 +792,7 @@
    "Agents and Robotics"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -804,7 +804,7 @@
    "AI Agent"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -816,7 +816,7 @@
    "Tool Use in LLMs"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -828,7 +828,7 @@
    "Model Context Protocol"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -840,7 +840,7 @@
    "Multi-Agent Systems"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -852,7 +852,7 @@
    "Robotics"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -864,7 +864,7 @@
    "Autonomous Vehicles"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -876,7 +876,7 @@
    "Planning and Search in AI"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -888,7 +888,7 @@
    "Monte Carlo Tree Search"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -900,7 +900,7 @@
    "Embodied AI"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -911,7 +911,7 @@
    "Mathematics for AI"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -923,7 +923,7 @@
    "Linear Algebra for Machine Learning"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -935,7 +935,7 @@
    "Probability Theory"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -947,7 +947,7 @@
    "Bayes' Theorem"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -959,7 +959,7 @@
    "Information Entropy"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -971,7 +971,7 @@
    "Cross-Entropy Loss"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -983,7 +983,7 @@
    "Optimization (mathematics)"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -995,7 +995,7 @@
    "Matrix Calculus"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1007,7 +1007,7 @@
    "Statistics for Machine Learning"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1019,7 +1019,7 @@
    "Softmax Function"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1031,7 +1031,7 @@
    "Kullback-Leibler Divergence"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1042,7 +1042,7 @@
    "Hardware and Systems"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1054,7 +1054,7 @@
    "Graphics Processing Unit"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1066,7 +1066,7 @@
    "Tensor Processing Unit"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1078,7 +1078,7 @@
    "AI Accelerators"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1090,7 +1090,7 @@
    "CUDA"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1102,7 +1102,7 @@
    "Distributed Training"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1114,7 +1114,7 @@
    "Inference Optimization"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1126,7 +1126,7 @@
    "Vector Database"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1138,7 +1138,7 @@
    "MLOps"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1150,7 +1150,7 @@
    "Edge AI"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1162,7 +1162,7 @@
    "Energy Use of AI"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1173,7 +1173,7 @@
    "Ethics, Safety, Law"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1185,7 +1185,7 @@
    "AI Ethics"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1197,7 +1197,7 @@
    "AI Alignment"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1209,7 +1209,7 @@
    "AI Safety"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1221,7 +1221,7 @@
    "Algorithmic Bias"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1233,7 +1233,7 @@
    "Explainable AI"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1245,7 +1245,7 @@
    "Privacy and AI"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1257,7 +1257,7 @@
    "Deepfake"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1269,7 +1269,7 @@
    "Copyright and AI"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1281,7 +1281,7 @@
    "EU AI Act"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1293,7 +1293,7 @@
    "AI Governance"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1305,7 +1305,7 @@
    "Autonomous Weapons"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1317,7 +1317,7 @@
    "Watermarking AI Content"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1328,7 +1328,7 @@
    "AI Applications"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1340,7 +1340,7 @@
    "AI in Healthcare"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1352,7 +1352,7 @@
    "AI in Education"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1364,7 +1364,7 @@
    "AI in Finance"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1376,7 +1376,7 @@
    "AI in Law"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1388,7 +1388,7 @@
    "AI in Science"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1400,7 +1400,7 @@
    "AI in Agriculture"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1412,7 +1412,7 @@
    "AI in Manufacturing"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1424,7 +1424,7 @@
    "AI in Software Development"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1436,7 +1436,7 @@
    "AI Recommendation Systems"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1448,7 +1448,7 @@
    "Fraud Detection"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1459,7 +1459,7 @@
    "People and Milestones"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1471,7 +1471,7 @@
    "Alan Turing"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1483,7 +1483,7 @@
    "Geoffrey Hinton"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1495,7 +1495,7 @@
    "Yann LeCun"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1507,7 +1507,7 @@
    "Yoshua Bengio"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1519,7 +1519,7 @@
    "Demis Hassabis"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "gate_failed",
   "tier": "normal"
  },
  {
@@ -1531,7 +1531,7 @@
    "Ilya Sutskever"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1543,7 +1543,7 @@
    "Dartmouth Workshop"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1555,7 +1555,7 @@
    "Deep Blue"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1567,7 +1567,7 @@
    "AlphaGo"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1579,7 +1579,7 @@
    "AlphaFold"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1591,7 +1591,7 @@
    "ImageNet"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1603,7 +1603,7 @@
    "Attention Is All You Need"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1615,7 +1615,7 @@
    "GPT (language model)"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1627,7 +1627,7 @@
    "BERT (language model)"
   ],
   "domain": "Artificial Intelligence",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1637,7 +1637,7 @@
    "Antiquity"
   ],
   "domain": "Antiquity",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1648,7 +1648,7 @@
    "Ancient Egypt"
   ],
   "domain": "Antiquity",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1659,7 +1659,7 @@
    "Egyptian Pharaohs"
   ],
   "domain": "Antiquity",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1670,7 +1670,7 @@
    "Mesopotamia and Sumer"
   ],
   "domain": "Antiquity",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1681,7 +1681,7 @@
    "Babylon and Assyria"
   ],
   "domain": "Antiquity",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1692,7 +1692,7 @@
    "Ancient Greece"
   ],
   "domain": "Antiquity",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1703,7 +1703,7 @@
    "Athens and Sparta"
   ],
   "domain": "Antiquity",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1714,7 +1714,7 @@
    "Alexander the Great and the Hellenistic World"
   ],
   "domain": "Antiquity",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1725,7 +1725,7 @@
    "Roman Republic"
   ],
   "domain": "Antiquity",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1736,7 +1736,7 @@
    "Roman Empire Rise and Fall"
   ],
   "domain": "Antiquity",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1747,7 +1747,7 @@
    "Ancient Persia"
   ],
   "domain": "Antiquity",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1758,7 +1758,7 @@
    "Ancient India"
   ],
   "domain": "Antiquity",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1769,7 +1769,7 @@
    "Ancient China"
   ],
   "domain": "Antiquity",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1780,7 +1780,7 @@
    "Phoenicians and Carthage"
   ],
   "domain": "Antiquity",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1791,7 +1791,7 @@
    "Celts and Germanic Tribes"
   ],
   "domain": "Antiquity",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1802,7 +1802,7 @@
    "Ancient Philosophy"
   ],
   "domain": "Antiquity",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1813,7 +1813,7 @@
    "Ancient Science and Medicine"
   ],
   "domain": "Antiquity",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1824,7 +1824,7 @@
    "Ancient Engineering and Technology"
   ],
   "domain": "Antiquity",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1835,7 +1835,7 @@
    "Ancient Warfare"
   ],
   "domain": "Antiquity",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1846,7 +1846,7 @@
    "Ancient Trade and Economy"
   ],
   "domain": "Antiquity",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1857,7 +1857,7 @@
    "Ancient Religion and Mythology"
   ],
   "domain": "Antiquity",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1868,7 +1868,7 @@
    "Daily Life in Antiquity"
   ],
   "domain": "Antiquity",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1879,7 +1879,7 @@
    "Writing Systems of Antiquity"
   ],
   "domain": "Antiquity",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1889,7 +1889,7 @@
    "Middle Ages"
   ],
   "domain": "Middle Ages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1900,7 +1900,7 @@
    "Early Middle Ages"
   ],
   "domain": "Middle Ages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1911,7 +1911,7 @@
    "High Middle Ages"
   ],
   "domain": "Middle Ages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1922,7 +1922,7 @@
    "Late Middle Ages"
   ],
   "domain": "Middle Ages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1933,7 +1933,7 @@
    "Byzantine Empire"
   ],
   "domain": "Middle Ages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1944,7 +1944,7 @@
    "Islamic Golden Age"
   ],
   "domain": "Middle Ages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1955,7 +1955,7 @@
    "Vikings and Norse Culture"
   ],
   "domain": "Middle Ages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1966,7 +1966,7 @@
    "Feudalism and Manorialism"
   ],
   "domain": "Middle Ages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1977,7 +1977,7 @@
    "The Crusades"
   ],
   "domain": "Middle Ages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1988,7 +1988,7 @@
    "Medieval Monasticism"
   ],
   "domain": "Middle Ages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -1999,7 +1999,7 @@
    "Medieval Guilds and Towns"
   ],
   "domain": "Middle Ages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2010,7 +2010,7 @@
    "Romanesque and Gothic Architecture"
   ],
   "domain": "Middle Ages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2021,7 +2021,7 @@
    "Medieval Universities and Scholasticism"
   ],
   "domain": "Middle Ages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2032,7 +2032,7 @@
    "Medieval Science and Technology"
   ],
   "domain": "Middle Ages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2043,7 +2043,7 @@
    "Medieval Warfare and Castles"
   ],
   "domain": "Middle Ages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2054,7 +2054,7 @@
    "Daily Life in the Middle Ages"
   ],
   "domain": "Middle Ages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2065,7 +2065,7 @@
    "The Black Death"
   ],
   "domain": "Middle Ages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2076,7 +2076,7 @@
    "Medieval Literature"
   ],
   "domain": "Middle Ages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2087,7 +2087,7 @@
    "Medieval Law and Kingship"
   ],
   "domain": "Middle Ages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2098,7 +2098,7 @@
    "Medieval Agriculture"
   ],
   "domain": "Middle Ages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2109,7 +2109,7 @@
    "Medieval Medicine"
   ],
   "domain": "Middle Ages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2120,7 +2120,7 @@
    "Medieval Trade and the Hanseatic League"
   ],
   "domain": "Middle Ages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2131,7 +2131,7 @@
    "Illuminated Manuscripts and Scriptoria"
   ],
   "domain": "Middle Ages",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2141,7 +2141,7 @@
    "Crafts and Trades"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2152,7 +2152,7 @@
    "Blacksmithing"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2164,7 +2164,7 @@
    "Forge and Tools"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2176,7 +2176,7 @@
    "Iron and Steel Making"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2188,7 +2188,7 @@
    "Forge Welding"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2200,7 +2200,7 @@
    "Heat Treatment of Steel"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2212,7 +2212,7 @@
    "Swordsmithing"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2223,7 +2223,7 @@
    "Carpentry and Woodworking"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2235,7 +2235,7 @@
    "Wood Joints"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2247,7 +2247,7 @@
    "Timber Framing"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2259,7 +2259,7 @@
    "Wood Species and Properties"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2271,7 +2271,7 @@
    "Hand Tools for Wood"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2283,7 +2283,7 @@
    "Furniture Making"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2294,7 +2294,7 @@
    "Masonry and Stonework"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2306,7 +2306,7 @@
    "Stone Cutting"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2318,7 +2318,7 @@
    "Brick Laying"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2330,7 +2330,7 @@
    "Lime Mortar"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2342,7 +2342,7 @@
    "Arches and Vaults"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2353,7 +2353,7 @@
    "Pottery and Ceramics"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2364,7 +2364,7 @@
    "Weaving and Textiles"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2375,7 +2375,7 @@
    "Spinning and Dyeing"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2386,7 +2386,7 @@
    "Leatherworking and Tanning"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2397,7 +2397,7 @@
    "Glassmaking"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2408,7 +2408,7 @@
    "Baking and Bread"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2419,7 +2419,7 @@
    "Brewing and Winemaking"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2430,7 +2430,7 @@
    "Cooperage and Barrel Making"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2441,7 +2441,7 @@
    "Shipbuilding"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2452,7 +2452,7 @@
    "Papermaking and Printing"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2463,7 +2463,7 @@
    "Goldsmithing and Jewelry"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2474,7 +2474,7 @@
    "Clock and Watchmaking"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2485,7 +2485,7 @@
    "Roofing and Thatching"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2496,7 +2496,7 @@
    "Plumbing"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2507,7 +2507,7 @@
    "Electrical Trades"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2518,7 +2518,7 @@
    "Welding"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2529,7 +2529,7 @@
    "Machining and Metalworking"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2540,7 +2540,7 @@
    "Cooking and Culinary Arts"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2551,7 +2551,7 @@
    "Butchery and Food Preservation"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2562,7 +2562,7 @@
    "Gardening and Horticulture"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2573,7 +2573,7 @@
    "Basket Weaving and Rope Making"
   ],
   "domain": "Crafts and Trades",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2583,7 +2583,7 @@
    "Medieval and Ancient Technology"
   ],
   "domain": "Medieval and Ancient Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2594,7 +2594,7 @@
    "Water Mills and Wind Mills"
   ],
   "domain": "Medieval and Ancient Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2605,7 +2605,7 @@
    "The Plough and Medieval Farming Tools"
   ],
   "domain": "Medieval and Ancient Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2616,7 +2616,7 @@
    "Roman Concrete"
   ],
   "domain": "Medieval and Ancient Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2627,7 +2627,7 @@
    "Aqueducts and Roads"
   ],
   "domain": "Medieval and Ancient Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2638,7 +2638,7 @@
    "Siege Engines"
   ],
   "domain": "Medieval and Ancient Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2649,7 +2649,7 @@
    "Medieval Armor"
   ],
   "domain": "Medieval and Ancient Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2660,7 +2660,7 @@
    "Navigation and the Astrolabe"
   ],
   "domain": "Medieval and Ancient Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2671,7 +2671,7 @@
    "The Printing Press"
   ],
   "domain": "Medieval and Ancient Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2682,7 +2682,7 @@
    "Early Clocks"
   ],
   "domain": "Medieval and Ancient Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2693,7 +2693,7 @@
    "Medieval Bridges and Cathedrals"
   ],
   "domain": "Medieval and Ancient Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2704,7 +2704,7 @@
    "Ancient Metallurgy"
   ],
   "domain": "Medieval and Ancient Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2715,7 +2715,7 @@
    "Egyptian Pyramid Construction"
   ],
   "domain": "Medieval and Ancient Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2726,7 +2726,7 @@
    "Greek Mechanics (Archimedes, Hero)"
   ],
   "domain": "Medieval and Ancient Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2737,7 +2737,7 @@
    "Chinese Inventions (paper, gunpowder, compass)"
   ],
   "domain": "Medieval and Ancient Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -2747,7 +2747,7 @@
    "Catholicism"
   ],
   "domain": "Catholicism",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -2758,7 +2758,7 @@
    "Catholic Church History"
   ],
   "domain": "Catholicism",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -2769,7 +2769,7 @@
    "Popes"
   ],
   "domain": "Catholicism",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -2780,7 +2780,7 @@
    "Saints"
   ],
   "domain": "Catholicism",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -2791,7 +2791,7 @@
    "Vatican"
   ],
   "domain": "Catholicism",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -2802,7 +2802,7 @@
    "Catholic Sacraments"
   ],
   "domain": "Catholicism",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -2813,7 +2813,7 @@
    "Catholic Theology"
   ],
   "domain": "Catholicism",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -2824,7 +2824,7 @@
    "Catholic Liturgy and Mass"
   ],
   "domain": "Catholicism",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -2835,7 +2835,7 @@
    "Canon Law"
   ],
   "domain": "Catholicism",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -2846,7 +2846,7 @@
    "Catholic Social Teaching"
   ],
   "domain": "Catholicism",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -2857,7 +2857,7 @@
    "Church Fathers"
   ],
   "domain": "Catholicism",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -2868,7 +2868,7 @@
    "Monastic Orders"
   ],
   "domain": "Catholicism",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -2879,7 +2879,7 @@
    "Ecumenical Councils"
   ],
   "domain": "Catholicism",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -2890,7 +2890,7 @@
    "Catholic Art and Music"
   ],
   "domain": "Catholicism",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -2901,7 +2901,7 @@
    "Marian Devotion"
   ],
   "domain": "Catholicism",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -2912,7 +2912,7 @@
    "Catholic Prayer and Spirituality"
   ],
   "domain": "Catholicism",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -2922,7 +2922,7 @@
    "Religions and Philosophy"
   ],
   "domain": "Religions and Philosophy",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -2933,7 +2933,7 @@
    "Judaism"
   ],
   "domain": "Religions and Philosophy",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -2944,7 +2944,7 @@
    "Christianity"
   ],
   "domain": "Religions and Philosophy",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -2955,7 +2955,7 @@
    "Islam"
   ],
   "domain": "Religions and Philosophy",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -2966,7 +2966,7 @@
    "Hinduism"
   ],
   "domain": "Religions and Philosophy",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -2977,7 +2977,7 @@
    "Buddhism"
   ],
   "domain": "Religions and Philosophy",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -2988,7 +2988,7 @@
    "Taoism and Confucianism"
   ],
   "domain": "Religions and Philosophy",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -2999,7 +2999,7 @@
    "Greek Philosophy"
   ],
   "domain": "Religions and Philosophy",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -3010,7 +3010,7 @@
    "Medieval Philosophy"
   ],
   "domain": "Religions and Philosophy",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -3021,7 +3021,7 @@
    "Modern Philosophy"
   ],
   "domain": "Religions and Philosophy",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -3032,7 +3032,7 @@
    "Ethics"
   ],
   "domain": "Religions and Philosophy",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -3043,7 +3043,7 @@
    "Logic"
   ],
   "domain": "Religions and Philosophy",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -3054,7 +3054,7 @@
    "Epistemology"
   ],
   "domain": "Religions and Philosophy",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -3065,7 +3065,7 @@
    "Political Philosophy"
   ],
   "domain": "Religions and Philosophy",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -3076,7 +3076,7 @@
    "Philosophy of Mind"
   ],
   "domain": "Religions and Philosophy",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -3087,7 +3087,7 @@
    "Mythology of the World"
   ],
   "domain": "Religions and Philosophy",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -3097,7 +3097,7 @@
    "Mathematics"
   ],
   "domain": "Mathematics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3108,7 +3108,7 @@
    "Arithmetic"
   ],
   "domain": "Mathematics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3119,7 +3119,7 @@
    "Algebra"
   ],
   "domain": "Mathematics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3130,7 +3130,7 @@
    "Geometry"
   ],
   "domain": "Mathematics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3141,7 +3141,7 @@
    "Trigonometry"
   ],
   "domain": "Mathematics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3152,7 +3152,7 @@
    "Calculus"
   ],
   "domain": "Mathematics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3163,7 +3163,7 @@
    "Linear Algebra"
   ],
   "domain": "Mathematics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3174,7 +3174,7 @@
    "Probability and Statistics"
   ],
   "domain": "Mathematics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3185,7 +3185,7 @@
    "Number Theory"
   ],
   "domain": "Mathematics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3196,7 +3196,7 @@
    "Discrete Mathematics"
   ],
   "domain": "Mathematics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3207,7 +3207,7 @@
    "Graph Theory"
   ],
   "domain": "Mathematics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3218,7 +3218,7 @@
    "Mathematical Logic"
   ],
   "domain": "Mathematics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3229,7 +3229,7 @@
    "History of Mathematics"
   ],
   "domain": "Mathematics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3240,7 +3240,7 @@
    "Famous Formulas"
   ],
   "domain": "Mathematics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3251,7 +3251,7 @@
    "Financial Mathematics"
   ],
   "domain": "Mathematics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3261,7 +3261,7 @@
    "Physics"
   ],
   "domain": "Physics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3272,7 +3272,7 @@
    "Classical Mechanics"
   ],
   "domain": "Physics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3283,7 +3283,7 @@
    "Thermodynamics"
   ],
   "domain": "Physics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3294,7 +3294,7 @@
    "Electromagnetism"
   ],
   "domain": "Physics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3305,7 +3305,7 @@
    "Optics"
   ],
   "domain": "Physics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3316,7 +3316,7 @@
    "Quantum Mechanics"
   ],
   "domain": "Physics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3327,7 +3327,7 @@
    "Relativity"
   ],
   "domain": "Physics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3338,7 +3338,7 @@
    "Nuclear Physics"
   ],
   "domain": "Physics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3349,7 +3349,7 @@
    "Particle Physics"
   ],
   "domain": "Physics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3360,7 +3360,7 @@
    "Fluid Dynamics"
   ],
   "domain": "Physics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3371,7 +3371,7 @@
    "Astrophysics"
   ],
   "domain": "Physics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3382,7 +3382,7 @@
    "History of Physics"
   ],
   "domain": "Physics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3393,7 +3393,7 @@
    "Units and Measurement"
   ],
   "domain": "Physics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3403,7 +3403,7 @@
    "Chemistry"
   ],
   "domain": "Chemistry",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3414,7 +3414,7 @@
    "Periodic Table"
   ],
   "domain": "Chemistry",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3425,7 +3425,7 @@
    "Chemical Bonds"
   ],
   "domain": "Chemistry",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3436,7 +3436,7 @@
    "Chemical Reactions"
   ],
   "domain": "Chemistry",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3447,7 +3447,7 @@
    "Organic Chemistry"
   ],
   "domain": "Chemistry",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3458,7 +3458,7 @@
    "Inorganic Chemistry"
   ],
   "domain": "Chemistry",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3469,7 +3469,7 @@
    "Biochemistry"
   ],
   "domain": "Chemistry",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3480,7 +3480,7 @@
    "Materials Science"
   ],
   "domain": "Chemistry",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3491,7 +3491,7 @@
    "Alchemy and the History of Chemistry"
   ],
   "domain": "Chemistry",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3502,7 +3502,7 @@
    "Acids and Bases"
   ],
   "domain": "Chemistry",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3513,7 +3513,7 @@
    "Metals and Alloys"
   ],
   "domain": "Chemistry",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3523,7 +3523,7 @@
    "Biology and Nature"
   ],
   "domain": "Biology and Nature",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3534,7 +3534,7 @@
    "Cell Biology"
   ],
   "domain": "Biology and Nature",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3545,7 +3545,7 @@
    "Genetics and DNA"
   ],
   "domain": "Biology and Nature",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3556,7 +3556,7 @@
    "Evolution"
   ],
   "domain": "Biology and Nature",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3567,7 +3567,7 @@
    "Human Anatomy"
   ],
   "domain": "Biology and Nature",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3578,7 +3578,7 @@
    "Neuroscience"
   ],
   "domain": "Biology and Nature",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3589,7 +3589,7 @@
    "Microbiology"
   ],
   "domain": "Biology and Nature",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3600,7 +3600,7 @@
    "Ecology"
   ],
   "domain": "Biology and Nature",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3611,7 +3611,7 @@
    "Botany"
   ],
   "domain": "Biology and Nature",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3622,7 +3622,7 @@
    "Zoology"
   ],
   "domain": "Biology and Nature",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3633,7 +3633,7 @@
    "Marine Biology"
   ],
   "domain": "Biology and Nature",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3644,7 +3644,7 @@
    "Mycology"
   ],
   "domain": "Biology and Nature",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3655,7 +3655,7 @@
    "Paleontology"
   ],
   "domain": "Biology and Nature",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3665,7 +3665,7 @@
    "Earth and Space"
   ],
   "domain": "Earth and Space",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3676,7 +3676,7 @@
    "Solar System"
   ],
   "domain": "Earth and Space",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3687,7 +3687,7 @@
    "Stars and Galaxies"
   ],
   "domain": "Earth and Space",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3698,7 +3698,7 @@
    "Black Holes"
   ],
   "domain": "Earth and Space",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3709,7 +3709,7 @@
    "Cosmology"
   ],
   "domain": "Earth and Space",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3720,7 +3720,7 @@
    "Space Exploration"
   ],
   "domain": "Earth and Space",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3731,7 +3731,7 @@
    "Geology"
   ],
   "domain": "Earth and Space",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3742,7 +3742,7 @@
    "Plate Tectonics"
   ],
   "domain": "Earth and Space",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3753,7 +3753,7 @@
    "Weather and Climate"
   ],
   "domain": "Earth and Space",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3764,7 +3764,7 @@
    "Climate Change"
   ],
   "domain": "Earth and Space",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3775,7 +3775,7 @@
    "Oceans"
   ],
   "domain": "Earth and Space",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3786,7 +3786,7 @@
    "Natural Disasters"
   ],
   "domain": "Earth and Space",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3797,7 +3797,7 @@
    "Mapping and Cartography"
   ],
   "domain": "Earth and Space",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3807,7 +3807,7 @@
    "Medicine and Health"
   ],
   "domain": "Medicine and Health",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -3818,7 +3818,7 @@
    "Human Physiology"
   ],
   "domain": "Medicine and Health",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -3829,7 +3829,7 @@
    "Common Diseases"
   ],
   "domain": "Medicine and Health",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -3840,7 +3840,7 @@
    "Infectious Diseases and Vaccines"
   ],
   "domain": "Medicine and Health",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -3851,7 +3851,7 @@
    "Nutrition"
   ],
   "domain": "Medicine and Health",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -3862,7 +3862,7 @@
    "Sleep"
   ],
   "domain": "Medicine and Health",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -3873,7 +3873,7 @@
    "Mental Health"
   ],
   "domain": "Medicine and Health",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -3884,7 +3884,7 @@
    "First Aid"
   ],
   "domain": "Medicine and Health",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -3895,7 +3895,7 @@
    "Pharmacology"
   ],
   "domain": "Medicine and Health",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -3906,7 +3906,7 @@
    "History of Medicine"
   ],
   "domain": "Medicine and Health",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -3917,7 +3917,7 @@
    "Herbal and Traditional Medicine"
   ],
   "domain": "Medicine and Health",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -3928,7 +3928,7 @@
    "Public Health"
   ],
   "domain": "Medicine and Health",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -3939,7 +3939,7 @@
    "Sports Medicine"
   ],
   "domain": "Medicine and Health",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -3949,7 +3949,7 @@
    "Engineering and Technology"
   ],
   "domain": "Engineering and Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3960,7 +3960,7 @@
    "Mechanical Engineering"
   ],
   "domain": "Engineering and Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3971,7 +3971,7 @@
    "Civil Engineering"
   ],
   "domain": "Engineering and Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3982,7 +3982,7 @@
    "Electrical Engineering"
   ],
   "domain": "Engineering and Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -3993,7 +3993,7 @@
    "Electronics"
   ],
   "domain": "Engineering and Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4004,7 +4004,7 @@
    "Chemical Engineering"
   ],
   "domain": "Engineering and Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4015,7 +4015,7 @@
    "Materials and Manufacturing"
   ],
   "domain": "Engineering and Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4026,7 +4026,7 @@
    "Energy and Power Generation"
   ],
   "domain": "Engineering and Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4037,7 +4037,7 @@
    "Renewable Energy"
   ],
   "domain": "Engineering and Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4048,7 +4048,7 @@
    "Transportation Technology"
   ],
   "domain": "Engineering and Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4059,7 +4059,7 @@
    "Aerospace Engineering"
   ],
   "domain": "Engineering and Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4070,7 +4070,7 @@
    "3D Printing"
   ],
   "domain": "Engineering and Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4081,7 +4081,7 @@
    "Robotics Engineering"
   ],
   "domain": "Engineering and Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4092,7 +4092,7 @@
    "Telecommunications"
   ],
   "domain": "Engineering and Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4103,7 +4103,7 @@
    "Construction Technology"
   ],
   "domain": "Engineering and Technology",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4113,7 +4113,7 @@
    "Computing and Programming"
   ],
   "domain": "Computing and Programming",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4124,7 +4124,7 @@
    "History of Computing"
   ],
   "domain": "Computing and Programming",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4135,7 +4135,7 @@
    "Algorithms and Data Structures"
   ],
   "domain": "Computing and Programming",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4146,7 +4146,7 @@
    "Programming Languages"
   ],
   "domain": "Computing and Programming",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4157,7 +4157,7 @@
    "Python"
   ],
   "domain": "Computing and Programming",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4168,7 +4168,7 @@
    "JavaScript and the Web"
   ],
   "domain": "Computing and Programming",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4179,7 +4179,7 @@
    "Databases"
   ],
   "domain": "Computing and Programming",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4190,7 +4190,7 @@
    "Operating Systems"
   ],
   "domain": "Computing and Programming",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4201,7 +4201,7 @@
    "Computer Networks"
   ],
   "domain": "Computing and Programming",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4212,7 +4212,7 @@
    "Cybersecurity"
   ],
   "domain": "Computing and Programming",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4223,7 +4223,7 @@
    "Cryptography"
   ],
   "domain": "Computing and Programming",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4234,7 +4234,7 @@
    "Software Engineering"
   ],
   "domain": "Computing and Programming",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4245,7 +4245,7 @@
    "Version Control and Git"
   ],
   "domain": "Computing and Programming",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4256,7 +4256,7 @@
    "Cloud Computing"
   ],
   "domain": "Computing and Programming",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4267,7 +4267,7 @@
    "Blockchain"
   ],
   "domain": "Computing and Programming",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4278,7 +4278,7 @@
    "Quantum Computing"
   ],
   "domain": "Computing and Programming",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4289,7 +4289,7 @@
    "Vibe Coding"
   ],
   "domain": "Computing and Programming",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4299,7 +4299,7 @@
    "Economics, Finance, Business"
   ],
   "domain": "Economics, Finance, Business",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4310,7 +4310,7 @@
    "Microeconomics"
   ],
   "domain": "Economics, Finance, Business",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4321,7 +4321,7 @@
    "Macroeconomics"
   ],
   "domain": "Economics, Finance, Business",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4332,7 +4332,7 @@
    "Money and Banking"
   ],
   "domain": "Economics, Finance, Business",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4343,7 +4343,7 @@
    "Stock Markets"
   ],
   "domain": "Economics, Finance, Business",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4354,7 +4354,7 @@
    "Investing Basics"
   ],
   "domain": "Economics, Finance, Business",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4365,7 +4365,7 @@
    "Insurance"
   ],
   "domain": "Economics, Finance, Business",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4376,7 +4376,7 @@
    "Taxes"
   ],
   "domain": "Economics, Finance, Business",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4387,7 +4387,7 @@
    "Accounting"
   ],
   "domain": "Economics, Finance, Business",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4398,7 +4398,7 @@
    "Entrepreneurship"
   ],
   "domain": "Economics, Finance, Business",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4409,7 +4409,7 @@
    "Marketing"
   ],
   "domain": "Economics, Finance, Business",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4420,7 +4420,7 @@
    "Management"
   ],
   "domain": "Economics, Finance, Business",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4431,7 +4431,7 @@
    "Economic History"
   ],
   "domain": "Economics, Finance, Business",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4442,7 +4442,7 @@
    "Behavioral Economics"
   ],
   "domain": "Economics, Finance, Business",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4453,7 +4453,7 @@
    "Retirement and Pensions"
   ],
   "domain": "Economics, Finance, Business",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4464,7 +4464,7 @@
    "Cryptocurrencies"
   ],
   "domain": "Economics, Finance, Business",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4474,7 +4474,7 @@
    "Law and Politics"
   ],
   "domain": "Law and Politics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4485,7 +4485,7 @@
    "Constitutional Law"
   ],
   "domain": "Law and Politics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4496,7 +4496,7 @@
    "Civil Law"
   ],
   "domain": "Law and Politics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4507,7 +4507,7 @@
    "Criminal Law"
   ],
   "domain": "Law and Politics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4518,7 +4518,7 @@
    "International Law"
   ],
   "domain": "Law and Politics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4529,7 +4529,7 @@
    "Contract Law"
   ],
   "domain": "Law and Politics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4540,7 +4540,7 @@
    "Intellectual Property"
   ],
   "domain": "Law and Politics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4551,7 +4551,7 @@
    "Data Protection Law"
   ],
   "domain": "Law and Politics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4562,7 +4562,7 @@
    "Political Systems"
   ],
   "domain": "Law and Politics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4573,7 +4573,7 @@
    "Elections and Democracy"
   ],
   "domain": "Law and Politics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4584,7 +4584,7 @@
    "The European Union"
   ],
   "domain": "Law and Politics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4595,7 +4595,7 @@
    "The United Nations"
   ],
   "domain": "Law and Politics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4606,7 +4606,7 @@
    "History of Law"
   ],
   "domain": "Law and Politics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4617,7 +4617,7 @@
    "Roman Law"
   ],
   "domain": "Law and Politics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4628,7 +4628,7 @@
    "Human Rights"
   ],
   "domain": "Law and Politics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "sensitive"
  },
  {
@@ -4638,7 +4638,7 @@
    "Languages and Linguistics"
   ],
   "domain": "Languages and Linguistics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4649,7 +4649,7 @@
    "Linguistics"
   ],
   "domain": "Languages and Linguistics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4660,7 +4660,7 @@
    "Phonetics and Phonology"
   ],
   "domain": "Languages and Linguistics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4671,7 +4671,7 @@
    "Grammar"
   ],
   "domain": "Languages and Linguistics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4682,7 +4682,7 @@
    "Etymology"
   ],
   "domain": "Languages and Linguistics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4693,7 +4693,7 @@
    "Writing Systems"
   ],
   "domain": "Languages and Linguistics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4704,7 +4704,7 @@
    "Latin"
   ],
   "domain": "Languages and Linguistics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4715,7 +4715,7 @@
    "Ancient Greek"
   ],
   "domain": "Languages and Linguistics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4726,7 +4726,7 @@
    "German"
   ],
   "domain": "Languages and Linguistics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4737,7 +4737,7 @@
    "English"
   ],
   "domain": "Languages and Linguistics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4748,7 +4748,7 @@
    "Spanish"
   ],
   "domain": "Languages and Linguistics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4759,7 +4759,7 @@
    "French"
   ],
   "domain": "Languages and Linguistics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4770,7 +4770,7 @@
    "Italian"
   ],
   "domain": "Languages and Linguistics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4781,7 +4781,7 @@
    "Croatian"
   ],
   "domain": "Languages and Linguistics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4792,7 +4792,7 @@
    "Arabic"
   ],
   "domain": "Languages and Linguistics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4803,7 +4803,7 @@
    "Mandarin Chinese"
   ],
   "domain": "Languages and Linguistics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4814,7 +4814,7 @@
    "Language Learning Methods"
   ],
   "domain": "Languages and Linguistics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4825,7 +4825,7 @@
    "Translation"
   ],
   "domain": "Languages and Linguistics",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4835,7 +4835,7 @@
    "Literature and Arts"
   ],
   "domain": "Literature and Arts",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4846,7 +4846,7 @@
    "World Literature"
   ],
   "domain": "Literature and Arts",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4857,7 +4857,7 @@
    "Poetry"
   ],
   "domain": "Literature and Arts",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4868,7 +4868,7 @@
    "Drama and Theatre"
   ],
   "domain": "Literature and Arts",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4879,7 +4879,7 @@
    "Classical Painting"
   ],
   "domain": "Literature and Arts",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4890,7 +4890,7 @@
    "Sculpture"
   ],
   "domain": "Literature and Arts",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4901,7 +4901,7 @@
    "Architecture"
   ],
   "domain": "Literature and Arts",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4912,7 +4912,7 @@
    "Photography"
   ],
   "domain": "Literature and Arts",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4923,7 +4923,7 @@
    "Film History"
   ],
   "domain": "Literature and Arts",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4934,7 +4934,7 @@
    "Design and Typography"
   ],
   "domain": "Literature and Arts",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4945,7 +4945,7 @@
    "Mythic and Epic Literature"
   ],
   "domain": "Literature and Arts",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4956,7 +4956,7 @@
    "Art History Periods"
   ],
   "domain": "Literature and Arts",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4967,7 +4967,7 @@
    "Comics and Graphic Novels"
   ],
   "domain": "Literature and Arts",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -4999,7 +4999,7 @@
    "History of Music"
   ],
   "domain": "Music",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5010,7 +5010,7 @@
    "Classical Composers"
   ],
   "domain": "Music",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5021,7 +5021,7 @@
    "Instruments"
   ],
   "domain": "Music",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5032,7 +5032,7 @@
    "Gregorian Chant"
   ],
   "domain": "Music",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5043,7 +5043,7 @@
    "Jazz"
   ],
   "domain": "Music",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5054,7 +5054,7 @@
    "Rock and Pop"
   ],
   "domain": "Music",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5065,7 +5065,7 @@
    "Electronic Music"
   ],
   "domain": "Music",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5076,7 +5076,7 @@
    "Music Production"
   ],
   "domain": "Music",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5087,7 +5087,7 @@
    "Opera"
   ],
   "domain": "Music",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5097,7 +5097,7 @@
    "Food, Farming and Home"
   ],
   "domain": "Food, Farming and Home",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5108,7 +5108,7 @@
    "Agriculture"
   ],
   "domain": "Food, Farming and Home",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5119,7 +5119,7 @@
    "Animal Husbandry"
   ],
   "domain": "Food, Farming and Home",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5130,7 +5130,7 @@
    "Soil and Fertilizer"
   ],
   "domain": "Food, Farming and Home",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5141,7 +5141,7 @@
    "Cooking Techniques"
   ],
   "domain": "Food, Farming and Home",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5152,7 +5152,7 @@
    "World Cuisines"
   ],
   "domain": "Food, Farming and Home",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5163,7 +5163,7 @@
    "Fermentation"
   ],
   "domain": "Food, Farming and Home",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5174,7 +5174,7 @@
    "Bread, Cheese and Wine"
   ],
   "domain": "Food, Farming and Home",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5185,7 +5185,7 @@
    "Beekeeping"
   ],
   "domain": "Food, Farming and Home",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5196,7 +5196,7 @@
    "Forestry"
   ],
   "domain": "Food, Farming and Home",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5207,7 +5207,7 @@
    "Home Repair"
   ],
   "domain": "Food, Farming and Home",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5218,7 +5218,7 @@
    "Sustainable Living"
   ],
   "domain": "Food, Farming and Home",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5229,7 +5229,7 @@
    "Survival Skills"
   ],
   "domain": "Food, Farming and Home",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5239,7 +5239,7 @@
    "Geography and Cultures"
   ],
   "domain": "Geography and Cultures",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5250,7 +5250,7 @@
    "Continents and Countries"
   ],
   "domain": "Geography and Cultures",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5261,7 +5261,7 @@
    "Cities of the World"
   ],
   "domain": "Geography and Cultures",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5272,7 +5272,7 @@
    "Rivers, Mountains and Deserts"
   ],
   "domain": "Geography and Cultures",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5283,7 +5283,7 @@
    "Indigenous Cultures"
   ],
   "domain": "Geography and Cultures",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5294,7 +5294,7 @@
    "Cultural Festivals"
   ],
   "domain": "Geography and Cultures",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5305,7 +5305,7 @@
    "Migration"
   ],
   "domain": "Geography and Cultures",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5316,7 +5316,7 @@
    "Languages of the World"
   ],
   "domain": "Geography and Cultures",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5327,7 +5327,7 @@
    "Travel and Exploration"
   ],
   "domain": "Geography and Cultures",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5338,7 +5338,7 @@
    "Maps and Navigation"
   ],
   "domain": "Geography and Cultures",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5349,7 +5349,7 @@
    "Demography"
   ],
   "domain": "Geography and Cultures",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5359,7 +5359,7 @@
    "Modern History"
   ],
   "domain": "Modern History",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5370,7 +5370,7 @@
    "Renaissance"
   ],
   "domain": "Modern History",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5381,7 +5381,7 @@
    "Reformation"
   ],
   "domain": "Modern History",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5392,7 +5392,7 @@
    "Age of Discovery"
   ],
   "domain": "Modern History",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5403,7 +5403,7 @@
    "Scientific Revolution"
   ],
   "domain": "Modern History",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5414,7 +5414,7 @@
    "Enlightenment"
   ],
   "domain": "Modern History",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5425,7 +5425,7 @@
    "Industrial Revolution"
   ],
   "domain": "Modern History",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5436,7 +5436,7 @@
    "French Revolution"
   ],
   "domain": "Modern History",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5447,7 +5447,7 @@
    "World War I"
   ],
   "domain": "Modern History",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5458,7 +5458,7 @@
    "World War II"
   ],
   "domain": "Modern History",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5469,7 +5469,7 @@
    "Cold War"
   ],
   "domain": "Modern History",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5480,7 +5480,7 @@
    "Decolonization"
   ],
   "domain": "Modern History",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5491,7 +5491,7 @@
    "The Digital Revolution"
   ],
   "domain": "Modern History",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5501,7 +5501,7 @@
    "Psychology, Society, Education"
   ],
   "domain": "Psychology, Society, Education",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5512,7 +5512,7 @@
    "Cognitive Psychology"
   ],
   "domain": "Psychology, Society, Education",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5523,7 +5523,7 @@
    "Developmental Psychology"
   ],
   "domain": "Psychology, Society, Education",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5534,7 +5534,7 @@
    "Social Psychology"
   ],
   "domain": "Psychology, Society, Education",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5545,7 +5545,7 @@
    "Learning and Memory"
   ],
   "domain": "Psychology, Society, Education",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5556,7 +5556,7 @@
    "Motivation"
   ],
   "domain": "Psychology, Society, Education",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5567,7 +5567,7 @@
    "Sociology"
   ],
   "domain": "Psychology, Society, Education",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5578,7 +5578,7 @@
    "Anthropology"
   ],
   "domain": "Psychology, Society, Education",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5589,7 +5589,7 @@
    "Pedagogy"
   ],
   "domain": "Psychology, Society, Education",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5600,7 +5600,7 @@
    "Study Techniques"
   ],
   "domain": "Psychology, Society, Education",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5611,7 +5611,7 @@
    "Communication Skills"
   ],
   "domain": "Psychology, Society, Education",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5622,7 +5622,7 @@
    "Leadership"
   ],
   "domain": "Psychology, Society, Education",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5633,7 +5633,7 @@
    "Decision Making"
   ],
   "domain": "Psychology, Society, Education",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5643,7 +5643,7 @@
    "Sports and Games"
   ],
   "domain": "Sports and Games",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5654,7 +5654,7 @@
    "Football (Soccer)"
   ],
   "domain": "Sports and Games",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5665,7 +5665,7 @@
    "Athletics"
   ],
   "domain": "Sports and Games",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5676,7 +5676,7 @@
    "Swimming"
   ],
   "domain": "Sports and Games",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5687,7 +5687,7 @@
    "Martial Arts"
   ],
   "domain": "Sports and Games",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5698,7 +5698,7 @@
    "Chess"
   ],
   "domain": "Sports and Games",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5709,7 +5709,7 @@
    "Board Games"
   ],
   "domain": "Sports and Games",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5720,7 +5720,7 @@
    "Video Games"
   ],
   "domain": "Sports and Games",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5731,7 +5731,7 @@
    "Olympic Games"
   ],
   "domain": "Sports and Games",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5742,7 +5742,7 @@
    "Fitness and Training"
   ],
   "domain": "Sports and Games",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5753,7 +5753,7 @@
    "Mountaineering"
   ],
   "domain": "Sports and Games",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5763,7 +5763,7 @@
    "Curiosities and Legends"
   ],
   "domain": "Curiosities and Legends",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5774,7 +5774,7 @@
    "Titanic Disaster"
   ],
   "domain": "Curiosities and Legends",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5785,7 +5785,7 @@
    "Jack the Ripper Case"
   ],
   "domain": "Curiosities and Legends",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5796,7 +5796,7 @@
    "Bermuda Triangle Legend"
   ],
   "domain": "Curiosities and Legends",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5807,7 +5807,7 @@
    "Famous Unsolved Mysteries"
   ],
   "domain": "Curiosities and Legends",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5818,7 +5818,7 @@
    "Urban Legends"
   ],
   "domain": "Curiosities and Legends",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5829,7 +5829,7 @@
    "Lost Civilizations"
   ],
   "domain": "Curiosities and Legends",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5840,7 +5840,7 @@
    "Great Inventors"
   ],
   "domain": "Curiosities and Legends",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  },
  {
@@ -5851,7 +5851,7 @@
    "Famous Hoaxes"
   ],
   "domain": "Curiosities and Legends",
-  "status": "planned",
+  "status": "drafted",
   "tier": "normal"
  }
 ]

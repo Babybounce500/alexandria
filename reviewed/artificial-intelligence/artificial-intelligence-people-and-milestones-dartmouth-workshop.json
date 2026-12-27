@@ -1,0 +1,38 @@
+{
+  "id": "artificial-intelligence-people-and-milestones-dartmouth-workshop",
+  "title": "Dartmouth Workshop",
+  "path": [
+    "Artificial Intelligence",
+    "People and Milestones",
+    "Dartmouth Workshop"
+  ],
+  "tier": "normal",
+  "markdown": "The Dartmouth Workshop was a summer research project held in 1956 at Dartmouth College in Hanover, New Hampshire, widely regarded as the founding event of artificial intelligence as a distinct academic discipline. Organized by John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon, the workshop brought together researchers from mathematics, psychology, and electrical engineering to explore the hypothesis that every aspect of learning and intelligence could in principle be so precisely described that a machine could simulate it. The term “artificial intelligence” was coined for the proposal and adopted at the meeting. Although the workshop produced no single breakthrough technology, it established a shared research agenda and institutionalized a community that would shape the field for decades.\n\n## Origins and organizers\n\nThe workshop grew out of conversations among John McCarthy, then a mathematician at Dartmouth College, Marvin Minsky of Harvard University, Nathaniel Rochester of IBM, and Claude Shannon of Bell Telephone Laboratories. McCarthy had been developing ideas about machine reasoning and sought to convene specialists who could address the problem of making machines exhibit behavior that would be called intelligent if observed in a human. The four organizers submitted a funding proposal to the Rockefeller Foundation in August 1955, describing a two-month study by ten men. The proposal used the phrase “artificial intelligence” to name the subject, a term McCarthy is credited with introducing; he later said he chose it partly to distinguish the field from cybernetics and from Norbert Wiener's influence. The Rockefeller Foundation provided only part of the requested funds, and Dartmouth College hosted the event on its campus in Hanover, New Hampshire.\n\n## Participants and program\n\nThe workshop took place during the summer of 1956 and ran for roughly six to eight weeks. Attendance was informal and fluid, with roughly ten researchers present at any given time and a larger number visiting for shorter periods. Participants included Allen Newell and Herbert A. Simon of the RAND Corporation and Carnegie Institute of Technology, Ray Solomonoff, Oliver Selfridge, and Trenchard More, along with other invited researchers from institutions such as IBM, Bell Labs, and various universities. The checkers-playing work of Arthur Samuel of IBM was also among the topics of interest. The program consisted of discussions, presentations, and demonstrations rather than a fixed curriculum. Topics included neural networks, automata theory, the simulation of human reasoning, and the use of computers to play games such as chess and checkers. No formal minutes were published, and accounts of the proceedings rely on recollections of participants and later historical reconstructions.\n\n## The Dartmouth proposal\n\nThe original proposal, written by McCarthy, Minsky, Rochester, and Shannon, articulated the central assumption of the field: that “every aspect of learning or any other feature of intelligence can in principle be so precisely described that a machine can be made to simulate it.” The document listed potential research areas such as automatic computers, programming languages for reasoning, neural nets, the theory of the size of a calculation, self-improvement, abstractions, and randomness and creativity. It framed intelligence not as a biological mystery but as a set of processes that could be analyzed, modeled, and implemented on digital computers. This computational view of mind distinguished the workshop from earlier cybernetics discussions and helped define artificial intelligence as a separate field of inquiry.\n\n## Early demonstrations\n\nSeveral participants arrived with working programs that illustrated the workshop’s themes. The most prominent contribution was the Logic Theorist, presented by Allen Newell and Herbert Simon, a program that could prove theorems from Principia Mathematica and that they had developed shortly before the workshop. Samuel's checkers program, which improved its play through experience, was among the earliest examples of machine learning being discussed at the time. These examples showed that symbolic manipulation and search could produce behavior resembling human problem solving, reinforcing the optimism that intelligent machines were within reach.\n\n## Immediate aftermath\n\nThe workshop did not produce a unified research program or a lasting laboratory at Dartmouth. Participants returned to their home institutions, where they continued separate lines of work. McCarthy moved to the Massachusetts Institute of Technology in the late 1950s and to Stanford University in 1962, where he helped establish artificial intelligence laboratories. Minsky and McCarthy together founded the MIT Artificial Intelligence Project in 1959. Newell and Simon continued their research on human problem solving at Carnegie Mellon University. Rochester remained at IBM, contributing to early computer architecture. The personal connections formed at Dartmouth, however, created an informal network that sustained the field through the 1950s and 1960s.\n\n## Legacy\n\nThe Dartmouth Workshop is conventionally cited as the birth of artificial intelligence as a named discipline. It introduced the term “artificial intelligence,” convened many of the researchers who would define the field’s early decades, and established the symbolic, computational approach to intelligence that dominated AI research for years. Later historians have noted that the workshop’s expectations about the speed of progress were overly optimistic, and that many of the problems identified in 1956 remained unsolved for decades. Nevertheless, the meeting remains a reference point for the institutional and intellectual origins of AI.\n\n## See also\n\n- History of Artificial Intelligence\n- Alan Turing\n- Symbolic AI and Expert Systems\n- AI Winters\n- Turing Test\n- What is Artificial Intelligence\n",
+  "related": [
+    "John McCarthy",
+    "Marvin Minsky",
+    "Allen Newell",
+    "Herbert A. Simon",
+    "Logic Theorist",
+    "History of artificial intelligence"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 03:16:05",
+  "gate_problems": [],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Quellenkritisch korrigiert: Samuels Vorfuehrung eines Dame-Programms und Shannons Vortrag ueber Schachmaschinen sind fuer Dartmouth nicht belegt - abgeschwaecht; Rockefeller finanzierte nur teilweise.",
+    "Neu eingefuegt (ohne Quelle): Antrag August 1955 (zehn Personen), McCarthys Motiv gegenueber Kybernetik, MIT 1957, Stanford 1962, AI-Projekt 1959."
+  ],
+  "quality": "freigabefaehig",
+  "fix_notes": [
+    {
+      "was": "MIT-Wechsel Jahr uneinheitlich (1956/57/58)",
+      "warum": "Faktencheck (alex_factcheck) +Selbstpruefung",
+      "quelle": "https://history.computer.org/pioneers/mccarthy.html ; https://amturing.acm.org/award_recipient/mccarthy_1118322"
+    }
+  ],
+  "factfix": true
+}

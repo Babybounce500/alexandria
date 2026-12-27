@@ -1,0 +1,26 @@
+{
+ "id": "artificial-intelligence-people-and-milestones-demis-hassabis",
+ "title": "Demis Hassabis",
+ "path": [
+  "Artificial Intelligence",
+  "People and Milestones",
+  "Demis Hassabis"
+ ],
+ "tier": "normal",
+ "markdown": "Demis Hassabis is a British artificial intelligence researcher, neuroscientist, and entrepreneur best known as a co-founder and chief executive officer of DeepMind Technologies. He played a central role in developing artificial intelligence systems that achieved breakthroughs in board games, protein structure prediction, and scientific discovery. His work combines expertise in computer science, cognitive neuroscience, and game design, and has contributed to the advancement of deep learning and reinforcement learning.\n\n## Early life and education\n\nDemis Hassabis was born in London in 1976 [VERIFY]. He showed an early aptitude for chess, reaching master standard as a teenager, and later studied computer science at the University of Cambridge, graduating from Queens' College [VERIFY]. He subsequently earned a PhD in cognitive neuroscience from University College London, where his research focused on memory and imagination, particularly the role of the hippocampus in episodic future thinking [VERIFY].\n\n## Early career\n\nBefore founding DeepMind, Hassabis worked in the video game industry. He joined Bullfrog Productions as a teenager and contributed to the design and programming of several games, including Theme Park [VERIFY]. He later founded Elixir Studios, a London-based game development company, where he served as creative director on titles such as Republic: The Revolution and Evil Genius [VERIFY]. His experience in game artificial intelligence informed his later interest in creating general-purpose learning systems.\n\n## DeepMind\n\nHassabis co-founded DeepMind Technologies in London in 2010 alongside Shane Legg and Mustafa Suleyman [VERIFY]. The company aimed to build artificial general intelligence by combining machine learning with systems neuroscience. DeepMind developed deep reinforcement learning agents that learned to play Atari 2600 games directly from raw pixel input, and later created AlphaGo, the first computer program to defeat a professional human player at the full-sized game of Go without handicaps [VERIFY]. In 2014, Google acquired DeepMind [VERIFY]. Under Hassabis’s leadership, the lab expanded its research into domains including protein folding, where AlphaFold predicted protein structures with high accuracy, and into strategic games such as chess and shogi through AlphaZero [VERIFY].\n\n## Isomorphic Labs and later work\n\nIn 2021, Hassabis founded Isomorphic Labs, a company focused on applying artificial intelligence to drug discovery [VERIFY]. The company operates as a sister organization to DeepMind under Alphabet Inc. [VERIFY]. Hassabis has continued to lead research at the intersection of AI and biology, emphasizing the use of learned models to accelerate scientific research. He has also written and spoken publicly about the long-term safety and governance of artificial intelligence [VERIFY].\n\n## Recognition\n\nHassabis has received numerous awards for his contributions to artificial intelligence and science. He was elected a Fellow of the Royal Society [VERIFY] and appointed Commander of the Order of the British Empire (CBE) [VERIFY]. He has shared major science and technology prizes with colleagues at DeepMind for work on AlphaFold and related advances [VERIFY].\n\n## Personal life\n\nHassabis is known for maintaining a relatively private personal life. He has described chess as an early influence on his thinking about strategy and intelligence [VERIFY]. He holds dual expertise in artificial intelligence and neuroscience, and has argued that understanding the human brain remains important for building more capable and reliable AI systems [VERIFY].",
+ "related": [
+  "DeepMind",
+  "AlphaGo",
+  "AlphaFold",
+  "Artificial general intelligence",
+  "Shane Legg",
+  "Mustafa Suleyman"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 03:15:49",
+ "gate_problems": [
+  ">8 [VERIFY]"
+ ]
+}

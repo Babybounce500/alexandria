@@ -1,0 +1,123 @@
+{
+ "id": "artificial-intelligence-language-models-context-window",
+ "title": "Context Window",
+ "checked": "2026-12-27 03:27:10",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "A context window is the maximum amount of text that a language model can process at one time, measured in tokens.",
+   "signal": "CONFIRMED",
+   "fact": "A context window is the maximum amount of text that a large language model can process or consider in a single request, measured in tokens.",
+   "sources": [
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDBQpqf8EHj9FBXS18YPwAAtnA3oYJc07twUiQKczzQqNGMHc3lnw4kWJFC80u5qWckqyM2Cv1njlxGtxGrajtYR-xtFER1oK1Ev5tgNrG35SQ798WPVJDLBZl-Ab7M3WwhBPZ"
+    },
+    {
+     "title": "redis.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGh895Rz8TBYK6vg2ydUnIaVrOspx36ftsmGGF96CTgqovvGJArmdbSJCKaLckvZp2_m_n_H132eNi3DUYrf9ZQ5c79dJ2dMHnZXgiHx1fK7uRTBblcdZKIngVzcOq6vw=="
+    }
+   ]
+  },
+  {
+   "claim": "GPT-3 was released in 2020 with a context window of 2,048 tokens.",
+   "signal": "CONFIRMED",
+   "fact": "OpenAI released GPT-3 in 2020 with a context window size of 2,048 tokens.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAN45go51Aic8yYbXDIU3w4D59G-6U9N-3dO9ZQxdXQJJrIBC2VSCxhk_9mbrMenXY__XQWxmcrWirx5Zr7fWz5PBsvVcpX8QcWA_N7C0bF8IaMSiGj_dG8A=="
+    }
+   ]
+  },
+  {
+   "claim": "Rotary positional embeddings (RoPE) were proposed by Jianlin Su and colleagues in 2021.",
+   "signal": "CONFIRMED",
+   "fact": "Rotary positional embeddings (RoPE) were proposed by Jianlin Su and colleagues in their 2021 paper introducing the RoFormer model.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsbMkY4iR65uMkPpMOtJ3XhJgaxgppKrcU09PaFvQCULP-h0Yiig7Z8R8WmUc4XIRtO3q2RzExlbpWYWkHBlov4dx29-Ogvnh5U3V-gJJ3xXlSwf0OVBiyXxnDGHmZgDeDAmDujvUKbrZLgPnIVoyCIqftRJyke1qyctP9Vgrze_mBFfvsJm2zIHoxU54DkpjnQIFpJ352vk60aeTmBlINzUA8yCI="
+    },
+    {
+     "title": "miraheze.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlzs_UIw4X0SA5d-58qXt_4po-Fo0qzT1B-f5rV53SSBvfTvtz2nxtj97SnSBCpYAORW_0Qsv2w2JGwipYx3Jq5MbO8NdKBzFxAiinkLWIZP--aHO1D41tXV413OOSWErWo__hLxegl0y4Aap9dQ=="
+    }
+   ]
+  },
+  {
+   "claim": "Positional interpolation was introduced in 2023 as a method to rescale positional encodings for pretrained models.",
+   "signal": "CONFIRMED",
+   "fact": "Position Interpolation (PI) was introduced in June 2023 as a method to extend the context window sizes of pretrained large language models (such as LLaMA) by linearly down-scaling position indices to match the original training limits.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFG0ANxZ_Gg41ck2TUWzcjSAixluntHsFHNWYdRQbtle42qFsLzu4-1CFptOENsDqRejrr5_ZGyZjcrEJg98SwBKc9PInzm4V18KPO_RRy2DAvFlO3TIQ=="
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0WZ-9380K_Mgyymjn36rqKj6dbAhB0QMK4YSBUqMswneOCdj9RKlClc799Z2BM2DMMh87SfL6-odic2PUkY1Q8jGsdks0uAqPp23a1mChG30NVRSrMw=="
+    }
+   ]
+  },
+  {
+   "claim": "A 2023 study by Nelson Liu and colleagues found that models often use information at the start or end of a long input better than information in the middle, a pattern called lost in the middle.",
+   "signal": "CONFIRMED",
+   "fact": "In their 2023 study titled \"Lost in the Middle: How Language Models Use Long Contexts,\" Nelson Liu and colleagues demonstrated that language model performance is highest when relevant information is at the beginning or end of an input context and degrades significantly when the information is placed in the middle.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOkC0bqYpwEs1pdGBHe3vdeqvIG55p2An2JzZfuHvepvVCkDpH-MNB9lYPs-gxaKY1WpzZakxYF0fK8GYt-CcAgAe0xKPN3k-SZ_3LAsJik4KqXTR4"
+    },
+    {
+     "title": "github.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKsbre8VfcO-w01kAJxt0Cp9TUFj5Cy6Av-H39bCmAKOn1O5nob3wSocCSAW2JG6-LHZcAu1ftlexPHfnGofB_LA_paBMo5kkrrNy4_7Pb5hkwzmxt6l0s9yJHnY5iEeFmCfaflsq9hROMcHjLohw15sWLuvkJFJ9TOGfSsbLYUJWW"
+    }
+   ]
+  },
+  {
+   "claim": "Standard transformer implementations compute attention scores that scale quadratically with sequence length.",
+   "signal": "CONFIRMED",
+   "fact": "Standard transformer self-attention calculates pairwise interactions between every token and every other token, resulting in an $\\mathcal{O}(n^2)$ time and space complexity with respect to sequence length $n$.",
+   "sources": [
+    {
+     "title": "coreweave.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ-BlfiwCE8f7rWDCiAO-sHbSYGar7qn9u1YW6hvnWW5Equ9gt_SdZZ7sF44ctjOLJX6U5K7P_4xTfbo-BsKsvgR8PINE_uZTZ_txi6eLAb1dsstzE15oaj2RsdiBKGCFX7hyGM3HaUNRhANbazqmp5rGtnIAyUhS-sbDh6e6SyHyUIvGIRvw1CVBiX2_58Hbjiz09-9qM2wpl8AYSU_6OCFug85GncQYJVL6uYjGI6jrSmxmCPkKaSybQwv_Yq150lw=="
+    },
+    {
+     "title": "patsnap.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3vncJ54C_f76uijCknOdGc-p_UpIEdGVBT6oJkinT5IIJEIeCQoxBwZeUQDTU78iGTd0kvO96hMUXggnWP8DubBE6dwLydtC3kgsSa5z8cAhtkmszlceK55VG82eR8yvbDVTlrINIcT0oT8Yxwc3K-y11OOi8TuMXYTAyhmdLmNneSMXZjMj-Cn89IkD6fK7NI0YjZzzoMkl2wg_hG00="
+    }
+   ]
+  },
+  {
+   "claim": "Google Gemini models from 2024 feature context windows of around a million tokens.",
+   "signal": "CONFIRMED",
+   "fact": "In February 2024, Google introduced Gemini 1.5 Pro, featuring a context window of up to one million tokens.",
+   "sources": [
+    {
+     "title": "techtarget.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv-utRDS57DHyQOhIuhlPy-BN4LU5HzgNUrP4AUrcU-4ccVIQcWDyNocM1h4RYlLOhIv1Sjut3BeZQQVwnPuJ7JFT-HhWCOS0c0YevfiXx8mK1YyrHG3TLZyRNxWAEfvEuTytBvxSGYwKBJj1ZfDCw94fLUXCBCjbtRBBs7-g43bpnU9tgIm9JF9-XlKsP0A-XhRQ="
+    }
+   ]
+  },
+  {
+   "claim": "Models typically store key and value vectors for previous tokens in a key-value cache to avoid recomputing them for each new token.",
+   "signal": "CONFIRMED",
+   "fact": "Transformer-based large language models utilize a Key-Value (KV) cache during autoregressive inference to store previously computed key and value vectors, avoiding redundant recomputations for past tokens at each generation step.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHfxhiBvV05hwhAmioX6eRlQgz0ZvdnX6_4rQh2Faxc3U-6Zb-BNWRzDUAekR-mkMSxRr_GoPl6jAftIzjyDwslw24m--DhIwG-EjPtfuB9JqLtyHhuIjx0w=="
+    },
+    {
+     "title": "respan.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2yKB2Y56oChlHimecsuYMhChYD7SOQsa2kkEUyD_sB1v1pa9RMZ9k6AUMxYmxSwa7RP_cK41A1QWJweWQkuwiLDeGeN2O_2PgHPVBgIQ0ieSwSFRYisIPUreuGvA="
+    }
+   ]
+  }
+ ]
+}

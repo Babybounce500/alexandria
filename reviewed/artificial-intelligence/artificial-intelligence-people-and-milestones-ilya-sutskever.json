@@ -1,0 +1,30 @@
+{
+  "id": "artificial-intelligence-people-and-milestones-ilya-sutskever",
+  "title": "Ilya Sutskever",
+  "path": [
+    "Artificial Intelligence",
+    "People and Milestones",
+    "Ilya Sutskever"
+  ],
+  "tier": "normal",
+  "markdown": "Ilya Sutskever is a computer scientist known for his contributions to deep learning and artificial intelligence. He co-founded OpenAI and served as its chief scientist, where he helped shape research directions in large-scale neural networks. His work spans foundational advances in sequence modeling, optimization, and the development of generative models that influenced the modern AI field.\n\n## Early life and education\n\nIlya Sutskever was born in 1986 in the Soviet city of Gorky, now Nizhny Novgorod, and his family moved to Israel when he was a child and to Canada around 2002. He studied mathematics at the University of Toronto and completed a doctorate there under Geoffrey Hinton in 2013, placing him within the Toronto group that helped revive interest in deep learning. In 2012 he co-authored the AlexNet paper with Alex Krizhevsky and Hinton, which won the ImageNet competition by a wide margin.\n\n## Research at Google and DNNResearch\n\nAfter Google acquired DNNresearch, the company founded by Hinton, Krizhevsky, and Sutskever, in 2013, Sutskever joined the Google Brain team. In 2014, he co-authored the paper Sequence to Sequence Learning with Neural Networks with Oriol Vinyals and Quoc Le, which showed that recurrent networks could translate between languages by encoding a sentence into a vector and decoding it into another language. He was also a co-author of the dropout regularization paper of 2014.\n\n## OpenAI and generative models\n\nSutskever was a co-founder of OpenAI in December 2015 and served as its chief scientist. The organization pursued research on generative pre-trained transformers, reinforcement learning, and large language models, and Sutskever was a strong advocate of scaling neural networks. In November 2023 he was among the board members who removed chief executive Sam Altman, a decision reversed within days, after which Sutskever expressed regret and left the board. He announced his departure from OpenAI in May 2024.\n\n## Technical contributions\n\nSutskever’s research has addressed optimization methods for training deep neural networks, sequence modeling, and the scaling behavior of large models. He co-authored influential papers on sequence-to-sequence learning, dropout, the importance of initialization and momentum in training deep networks, and the AlexNet image classifier. His work has been cited widely in machine learning literature and has informed the architecture and training procedures used in modern generative AI systems.\n\n## Later work and Safe Superintelligence\n\nIn June 2024, Sutskever announced Safe Superintelligence Inc., co-founded with Daniel Gross and Daniel Levy, with the stated aim of building a safe superintelligence as its single product. The company has said little about its technical approach.\n\n## Recognition\n\nSutskever was elected a Fellow of the Royal Society in 2022 and appears among the most cited researchers in machine learning.\n\n## See also\n\n- Geoffrey Hinton\n- ImageNet\n- Attention Is All You Need\n- GPT (language model)\n- Large Language Model\n- AI Safety\n",
+  "related": [
+    "Geoffrey Hinton",
+    "OpenAI",
+    "Deep learning",
+    "Sequence-to-sequence model",
+    "Artificial general intelligence",
+    "Google Brain"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 03:15:58",
+  "gate_problems": [],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Neu eingefuegt (ohne Quelle): Geburtsort Gorki 1986, Umzug Israel/Kanada, PhD 2013, AlexNet 2012, seq2seq 2014 (Vinyals/Le), Dropout, DNNresearch-Uebernahme 2013, OpenAI-Gruendung Dez. 2015, Altman-Absetzung Nov. 2023, Abgang Mai 2024, SSI Juni 2024 (Gross, Levy), FRS 2022.",
+    "Vage Abschnitte 'Recognition'/'Later work' durch konkrete Angaben ersetzt; DNNresearch-Rolle korrigiert (Mitgruender, nicht nur 'involved')."
+  ],
+  "quality": "vorher-quellenpruefung"
+}

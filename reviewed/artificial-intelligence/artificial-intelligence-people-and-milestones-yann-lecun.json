@@ -1,0 +1,32 @@
+{
+  "id": "artificial-intelligence-people-and-milestones-yann-lecun",
+  "title": "Yann LeCun",
+  "path": [
+    "Artificial Intelligence",
+    "People and Milestones",
+    "Yann LeCun"
+  ],
+  "tier": "normal",
+  "markdown": "Yann LeCun is a French-American computer scientist known for his contributions to machine learning, computer vision, and artificial intelligence. He is a professor at New York University and was for more than a decade Chief AI Scientist at Meta; reports in late 2025 stated that he was leaving the company to found a start-up focused on world models [VERIFY]. His research on convolutional neural networks helped establish deep learning as a dominant approach in artificial intelligence.\n\n## Early life and education\n\nYann LeCun was born in France in 1960. He earned an engineering diploma from the ESIEE school in Paris in 1983 and completed a PhD in computer science at the Université Pierre et Marie Curie in 1987, with a thesis on learning algorithms for neural networks that included an early form of the backpropagation method. He then spent a year as a postdoctoral researcher in Geoffrey Hinton's group at the University of Toronto.\n\n## Convolutional neural networks\n\nIn the late 1980s and 1990s, working at AT&T Bell Laboratories, which he joined in 1988, LeCun developed convolutional neural networks, building on earlier ideas such as Kunihiko Fukushima's neocognitron, a class of artificial neural networks designed to process data with a grid-like topology, such as images. His architecture, called LeNet and refined as LeNet-5 in 1998, used alternating convolutional and subsampling layers to extract hierarchical features from visual inputs. This work demonstrated that neural networks could be trained end-to-end using backpropagation to recognize handwritten digits.\n\nLeCun and his colleagues first applied these networks to recognizing handwritten zip codes from the US Postal Service in 1989, and later helped build a system for reading bank cheques that was deployed commercially in the 1990s. This was one of the earliest large-scale commercial applications of a convolutional neural network.\n\n## Academic career\n\nLeCun joined the faculty of New York University in 2003, where he became a professor at the Courant Institute of Mathematical Sciences and the Center for Data Science. His research has focused on deep learning, computer vision, mobile robotics, and computational neuroscience. He has supervised numerous doctoral students and postdoctoral researchers who have gone on to prominent positions in academia and industry.\n\n## Meta and AI research\n\nIn 2013, LeCun became the founding director of Facebook AI Research, later known as Meta AI. In this role, he helped build an industrial research laboratory dedicated to advancing artificial intelligence through open publication and collaboration with the academic community. He became Meta's Chief AI Scientist in 2018, the year he shared the Turing Award.\n\n## Recognition\n\nIn 2018, LeCun shared the Turing Award with Geoffrey Hinton and Yoshua Bengio for their work on deep learning.\n\n## Views on artificial intelligence\n\nLeCun has been a public advocate for self-supervised learning, an approach in which models learn representations from unlabeled data rather than relying solely on human-annotated examples. He has argued that future artificial intelligence systems should learn world models through observation and interaction, similar to how humans and animals acquire knowledge, and has promoted architectures such as the Joint Embedding Predictive Architecture for this purpose. He has also been a prominent critic of the view that large language models alone will lead to human-level intelligence. He has also expressed skepticism about near-term existential risks from artificial intelligence, emphasizing instead the importance of developing systems that are controllable and beneficial.\n\n## See also\n\n- Geoffrey Hinton\n- Yoshua Bengio\n- Convolutional Neural Network\n- Self-Supervised Learning\n- Optical Character Recognition\n- Alan Turing\n",
+  "related": [
+    "Geoffrey Hinton",
+    "Yoshua Bengio",
+    "Deep learning",
+    "Convolutional neural network",
+    "Backpropagation",
+    "Meta AI"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 03:15:36",
+  "gate_problems": [],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Sachfehler korrigiert: Doktorvater war nicht Bernard Widrow; Ausbildung ESIEE (1983) und Promotion 1987 ergaenzt (Betreuer nicht genannt).",
+    "Aktuelle Rolle bei Meta veraltet: Berichte Ende 2025 ueber Weggang/Start-up - [VERIFY].",
+    "Neu eingefuegt (ohne Quelle): Bell Labs 1988, Postdoc bei Hinton, NYU 2003, LeNet-5 1998, Scheckleser, Meta CAIS 2018, Turing Award 2018, JEPA.",
+    "USPS-Aussage praezisiert (Forschung 1989; kommerziell Scheckleser)."
+  ],
+  "quality": "vorher-quellenpruefung"
+}

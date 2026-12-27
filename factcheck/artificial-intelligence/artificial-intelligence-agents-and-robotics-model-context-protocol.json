@@ -1,0 +1,106 @@
+{
+ "id": "artificial-intelligence-agents-and-robotics-model-context-protocol",
+ "title": "Model Context Protocol",
+ "checked": "2026-12-27 03:20:20",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Model Context Protocol is an open standard for connecting artificial intelligence models to external data sources and tools.",
+   "signal": "CONFIRMED",
+   "fact": "Initially introduced by Anthropic in November 2024, the Model Context Protocol (MCP) is an open standard designed to connect artificial intelligence models and applications to external data sources and tools.",
+   "sources": [
+    {
+     "title": "anthropic.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbmcFRNBUZFpkJ1X4XD4iHnehkQJFouf7OGvilJBHyK1QJ1keTkfpLuXv20gNj_-ZdJAvsvF7E2GEvJvzv7Hfjz_5r4rcqNDYmjH59u__kDNIFeIFTepC3zWcRzQ_w5WDzw9FfDbNsECSPKQ=="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN-QaZbVyfRifMi1P6YDnN49TbE3VIR1vMs0vkdvgBoYNu20rvRPnzP-i5AkioknjVbW8LAYmZRnVKLfqnwYA2whYaVp2KD_QZ_eB6Eyu0K2FRwVCbrJ1xfHP41vEldEtS1KcCJQ674PQ1"
+    }
+   ]
+  },
+  {
+   "claim": "Model Context Protocol was introduced by Anthropic in late 2024.",
+   "signal": "CONFIRMED",
+   "fact": "The Model Context Protocol (MCP) was introduced by Anthropic in November 2024 as an open standard to connect AI assistants to external data sources and tools.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmX1ZelzAO5q1hXR5OG95MroECX9DKLYCi7AalVxdqvzesIFrZVXIPxIftiQRUEFoMs55heCI0Guf5anyds5IIEl1lY6kiAb7w3Wam2oPDhzJEcrJgY2EKNwWQCWhiUrYjB0BT8pOs7-mv"
+    }
+   ]
+  },
+  {
+   "claim": "Model Context Protocol exchanges messages as JSON-RPC 2.0 over a transport.",
+   "signal": "CONFIRMED",
+   "fact": "The Model Context Protocol (MCP) encodes all messages using the JSON-RPC 2.0 specification, which are then transmitted between clients and servers over designated transports such as stdio or Streamable HTTP.",
+   "sources": [
+    {
+     "title": "modelcontextprotocol.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1xJlPFgw-DieGWTRepEIULWKJueNAQYjc8xO8yaBlxP7MNrDc8RWplRTYkoPZxLiPwy-UPyPd61hlpUKK--GxoslIN-vXrsTLnUGAQTn6jyNnGrO4P8llGziIVVPAgiT3fDbJLkI2S-13z1dOc4cTtiy8mhiqIeMx9T7nSD2v"
+    },
+    {
+     "title": "goclaw.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_ySuSlJaJHrkDd3gZovyXUqRwwY3qer7L6rnd7HWRqpOEO-dE_3V4GkRcXMnz_GKoDuHcuK-xpia_keUJXmXMwqNbmHOU9SZMedQdec8_23vhDr6zUIILPUs="
+    }
+   ]
+  },
+  {
+   "claim": "Model Context Protocol supports three primary categories of interaction: resource access, tool invocation, and prompt templates.",
+   "signal": "CONFIRMED",
+   "fact": "The Model Context Protocol (MCP) defines three core capabilities or primitives that servers can expose to clients: resources (for data access), tools (for function invocation), and prompts (for reusable templates).",
+   "sources": [
+    {
+     "title": "modelcontextprotocol.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGd5y4vK7OeBKxqcGxtFdJwYDnbJjHhC3KK0uJ9KwoSW3ul8Wdlyq2UTd-e0mcWct4Z539eMLPLcvO3iu7I0BCxejT-iuYaNKUH8-ITfs86o8nRvE1SnWsbhZwghI3bNvcTY6AOecx3N25nnTyNNsTVGg3UF54UC84="
+    }
+   ]
+  },
+  {
+   "claim": "Later revisions of the specification added authorization based on OAuth for remote servers.",
+   "signal": "CONFIRMED",
+   "fact": "Later revisions of the Model Context Protocol specification added an authorization framework based on OAuth 2.1 for HTTP-based remote servers.",
+   "sources": [
+    {
+     "title": "modelcontextprotocol.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEv-CRCBJyREs0JR-Dh7V71P2w31Zf2lShlnKiWAwoq30JXCxKRShxcPP1x5TSG82wCgDc4uHzp7Ut3FZwEC29FbtsTnlrLyZ_Jb8ncTMetseA3AglZ7cw8sFLMX6tsfJ_vCXteyaW1n-t0lrudDB7Y1vhy0xxxbLjfJMNuFQ=="
+    },
+    {
+     "title": "safeguard.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBy8ivhzo2IF9OkbUWAjKTxF1dXrhfd6cpSHXwUXneXCckp4Yv4XgqHoVxLs7h-5WS2KRb1j7CDxM381uStRytYDXO_bSkkegx5kNLE6pzZyrA95WyJWM_MbL9tWJXxMujCZYKcYG3TvmqZvL_lKFnq9ZHdDFGIuCs1eJjpIheuVZcVkmqNu6KsTl0Xr8Z9TLl1p68XWrs6bPLP-X6v9DqPppSm_nk"
+    }
+   ]
+  },
+  {
+   "claim": "Tool inputs in Model Context Protocol are described with JSON Schema.",
+   "signal": "CONFIRMED",
+   "fact": "In the Model Context Protocol (MCP), each tool definition includes an `inputSchema` field that consists of a JSON Schema object (defaulting to the 2020-12 dialect) defining the expected parameters.",
+   "sources": [
+    {
+     "title": "modelcontextprotocol.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJrhpohHsxdkCUO2hJa9ue4-bMo9vg3-RE7O1KvfRbkSbc-HRAiJ9t7Q6Gw1PlfRMQrvacYIYEf2C-Q9ALY9DAaP_Zt12NAzOLbH6YdTF2dKmr_Q_craY8mZv2S-zGfNYErCEiPs7bWThX8lBCuD1BESyDPJcJ"
+    }
+   ]
+  },
+  {
+   "claim": "OpenAI and Google adopted the protocol in 2025.",
+   "signal": "CONFIRMED",
+   "fact": "OpenAI adopted Anthropic's Model Context Protocol (MCP) in March 2025, and Google followed with support for its Gemini models and SDK in April 2025.",
+   "sources": [
+    {
+     "title": "zdnet.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHiOz5BUJ5J0ITpLNA1N2qLjPbEJAnv6PfxqTYS4IOBZ1AbhnDntPC2eASTZGzeNxLGNXsdtxPK1wn2gdyB22qXwk4f8Xu1ziY5QghBUEm4habCw0CM1wc_UghfBp08aXxfh1QknVrncH99rzJm6BrD_ly6-f6JsgPAQTlISj1TC_2B5_hS5nX1NZOPS0bhMZAtogecWIzI-oXK7X18RqLcvk1h2SClF19gDbgONBM"
+    }
+   ]
+  },
+  {
+   "claim": "Anthropic published reference implementations and client libraries for common programming languages.",
+   "signal": "CONFIRMED",
+   "fact": "When Anthropic open-sourced the Model Context Protocol (MCP) in November 2024, they published the protocol specification alongside software development kits (SDKs) and reference implementations for major programming languages like TypeScript and Python to support both client and server development.",
+   "sources": []
+  }
+ ]
+}

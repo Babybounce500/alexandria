@@ -1,0 +1,33 @@
+{
+  "id": "biology-and-nature-paleontology",
+  "title": "Paleontology",
+  "path": [
+    "Biology and Nature",
+    "Paleontology"
+  ],
+  "tier": "normal",
+  "markdown": "Paleontology is the scientific study of life that existed prior to, and sometimes including, the beginning of the Holocene epoch. It involves the examination of fossils to determine the identity and origin of organisms, their evolutionary relationships, and their interactions with ancient environments. The discipline combines methods from biology and geology to reconstruct the history of life on Earth across hundreds of millions of years.\n\n## History of the discipline\n\nEarly observations of fossils date to classical antiquity, when Greek and Roman scholars recognized that certain stones resembled the remains of once-living creatures. During the seventeenth century, naturalists such as Nicolas Steno established principles linking fossilized objects to organic remains and to layers of sedimentary rock. The term paleontology came into use in the early nineteenth century as the systematic study of fossils became established within natural history. Georges Cuvier demonstrated that fossils represented extinct species, challenging the prevailing view that all species had persisted unchanged since creation. In the mid-nineteenth century, Charles Darwin’s theory of evolution by natural selection provided a framework for interpreting fossil succession as evidence of descent with modification.\n\n## Fossilization and preservation\n\nFossils are the preserved remains or traces of organisms from past geological periods. Most fossils form when hard parts such as bones, shells, or wood are buried by sediment and undergo mineralization, in which groundwater minerals replace original material or fill pore spaces. Other preservation modes include carbonization, in which organic material leaves a thin carbon film, and preservation in amber, ice, or asphalt. Trace fossils record biological activity rather than body parts and include footprints, burrows, and coprolites. The fossil record is incomplete because soft tissues usually decay before preservation, and many sedimentary layers have been eroded or remain inaccessible.\n\n## Major subdisciplines\n\nPaleontology is divided according to the types of organisms studied and the questions asked. Vertebrate paleontology concerns animals with backbones, including fish, amphibians, reptiles, birds, and mammals. Invertebrate paleontology covers animals without backbones, such as mollusks, arthropods, echinoderms, and corals. Paleobotany studies fossil plants, including spores, pollen, leaves, and wood. Palynology focuses on microscopic organic-walled microfossils such as pollen and spores. Micropaleontology examines microscopic fossils, particularly foraminifera and radiolarians, which are widely used in biostratigraphy. Paleoecology reconstructs ancient ecosystems, while taphonomy investigates what happens to an organism from death until discovery as a fossil.\n\n## Methods and dating\n\nPaleontologists collect fossils from sedimentary rock outcrops, quarries, and borehole cores, recording their precise stratigraphic position. Relative dating uses the principle of superposition and fossil succession to establish whether one layer is older or younger than another. Absolute dating relies on radiometric techniques applied to igneous rocks associated with fossil-bearing strata, such as uranium-lead or potassium-argon dating, to assign numerical ages. Comparative anatomy allows paleontologists to compare fossil structures with those of living organisms. In recent decades, techniques such as computed tomography scanning, stable isotope analysis, and, in exceptional cases, ancient biomolecule studies have supplemented traditional morphological work.\n\n## Evolution and extinction\n\nThe fossil record documents major transitions in the history of life, including the emergence of multicellular organisms, the colonization of land by plants and animals, and the origin of birds from theropod dinosaurs. It also records mass extinction events in which a large proportion of species disappeared over geologically short intervals, followed by evolutionary radiations of surviving groups. Notable examples include the end-Permian extinction, associated with the loss of a majority of marine species, and the end-Cretaceous extinction, which eliminated non-avian dinosaurs. Fossil evidence also shows patterns of stasis, gradual change, and punctuated equilibrium in different lineages.\n\n## Society and applications\n\nPaleontology contributes to biostratigraphy, helping geologists correlate rock layers and locate natural resources. It informs understanding of climate change by revealing how ecosystems responded to past shifts in temperature and atmospheric composition. Public engagement occurs through museum exhibitions, fossil parks, and popular science. The collection and trade of fossils are regulated in many countries to protect scientifically important sites, and disputes over fossil ownership and repatriation continue in some regions.",
+  "related": [
+    "Geology",
+    "Evolutionary biology",
+    "Fossil",
+    "Stratigraphy",
+    "Mass extinction",
+    "Natural history"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 03:48:43",
+  "gate_problems": [],
+  "fix_notes": [
+    "quellen: keine URL und keine [1]-Zitate (Quellen fehlen)"
+  ],
+  "mech_gate": {
+    "words": 662,
+    "h2_sections": 6,
+    "has_url": false,
+    "has_citation_1": false,
+    "verify_count": 0
+  }
+}

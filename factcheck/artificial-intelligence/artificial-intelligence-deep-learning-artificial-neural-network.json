@@ -1,0 +1,139 @@
+{
+ "id": "artificial-intelligence-deep-learning-artificial-neural-network",
+ "title": "Artificial Neural Network",
+ "checked": "2026-12-27 03:22:32",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "In 1943, Warren McCulloch and Walter Pitts introduced a computational model of a neuron using binary threshold logic.",
+   "signal": "CONFIRMED",
+   "fact": "In 1943, Warren McCulloch and Walter Pitts published a seminal paper introducing the first simplified computational model of a biological neuron using binary threshold logic.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnyxT-U8rJjoJ6nO2ZfPAM9duJpLMU4iirLFHf2_f2q2shd4aFkGcMNegsRfK6Y2O75CUDZGuqgYd-FLzNlkwlxQ6w_jqoVkpPCcO2kThhfdtbtKKg-6uuG0_I-hiE1J4wY5_H0EIX8nRN7_XGWQnBemEiTIdZrmE-ST8Tt-XAOJGjgjrQIoEG5GNysS_Q0XKtM36lVqlUZaqNRgeRNA=="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBNmFjqo-qlEhimV_ZSeuH2MRZhZill69kcxz4faB7QCMSOD937NctU3_79GbiIxBOYgeRA9sBn4OOpi0EEsT6nbai3VOKxmfjwP53PBU6i47Lr9rxZf-DpCoHPWMs4NX5rGUz5Wj3vazkVkguRXmsp3fMl3igvfivsyDPnr0XCCMSHZxRAbB_Ueej7qBdYhI="
+    }
+   ]
+  },
+  {
+   "claim": "In 1958, Frank Rosenblatt developed the perceptron, which is a single-layer network capable of learning linear classifications.",
+   "signal": "CONFIRMED",
+   "fact": "In 1958, Frank Rosenblatt introduced the perceptron, a single-layer neural network model capable of learning linearly separable classifications.",
+   "sources": [
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoPrq9ZKMpJzYIoBe5rxsDZsGL13Ht3VgHfvvVTPlxX4ohQPChTX2KoI8AFYpiVgfJQ8xOSTZsT8utJem209jthhaxOQmzW76V51gShvrmNdW9bUfHjDE8qnAoRfhrlVa8_ZeMOVknwrzqpYwlGIVrciCxiyVdTi1zZQ=="
+    },
+    {
+     "title": "statworx.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKvG-nxoFCzVNSmxYeSZP0BeFdOoxYyoi_3DR65QAcscuPm35jRcppJ_N8WBqsYI9SXOVEmNOx5On4OKWM7ykc65aL7MXZlMApLshCbCLc-qtCa1V7sLcK6Ak9bkwvm5AuOY-HMBB-rY3WpjdySdddP84W9QfMqZxhoZexdAG_ThrK43adcUi6CXNe1_0Pe5veIdrA-lXWZuaE2FIGyDV2gHs="
+    }
+   ]
+  },
+  {
+   "claim": "John Hopfield introduced a recurrent network in 1982.",
+   "signal": "CONFIRMED",
+   "fact": "In 1982, American physicist John Hopfield published a seminal paper introducing the Hopfield network, a form of recurrent artificial neural network that serves as a content-addressable associative memory.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQES-orNOYA9jYoXNZZdcMnr7hoRSZTtKJPs6s3vXikS4toxKDiu7HfKY5RMMk-88KSGmVGn2fNqIKUsouv5Zh0Yd9jAk-zR5n5yt7SKuBcwVhtmloEEfrSY63I_ftFppO_hK_T6fdaBCGdsJDMOk6M8aZcR"
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzEoTt7w1uFSj3e7ICGPbNNI5-6XQ2IBMlGRlnTCb5Z9V4buF3DL-qlJ0tULVKqZ7HEgjM6Hck-PMpWS1LLEfmlTKHnlw-U99nan-6_fdA632XrfDJH-Uw0u06u8B4pQGdQ_aT"
+    },
+    {
+     "title": "caltech.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHz7BmGYzkf2UXuM6IOZ5-WrAFJbag1zr4l7gq11Op-VCo_pfdOvCNpbRXowA77pfHk3_5Bsll5RKUA1_dzSEr6T0JcUXi5W0jOKQFGjD3xmiCHrqmo3lRTTpxC9wnnIligZGOIgBJj0mys9mAn-7rxTCM6pVnNZFT_Sw=="
+    }
+   ]
+  },
+  {
+   "claim": "David Rumelhart, Geoffrey Hinton, and Ronald Williams popularised backpropagation in 1986.",
+   "signal": "CONFIRMED",
+   "fact": "David Rumelhart, Geoffrey Hinton, and Ronald Williams published their landmark paper \"Learning representations by back-propagating errors\" in 1986, which popularized the backpropagation algorithm for training multi-layer neural networks.",
+   "sources": [
+    {
+     "title": "umontreal.ca",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE70KpjxBUQSM2c52KTjAISlRg6UWqVdvOmUJMf2Ne-rcZHdeQs06nK1AxR-pVqxbMcXXYgDqQ5uy0GTX7njeetbKSjH65Bb5_7-LM-u1s7266K3TkO_cJGaN8BuIvoFZPTpiVZ6fQEyg3TNgtWDoeBEJ1-ERg3le3khakf0DQ="
+    },
+    {
+     "title": "mbrenndoerfer.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNFjayd2h1syHJVMRmcyhBBcRoSz9uADeXhhnfAY-_ifHa0xTEWZTO-5sYJCtrHuZG84FK2WIbZaTXjCLT4U8FvIP2pSjCnhED7Ra1QXssB3JCWuVD4DMpEy5VBUxr-T3JUbADEygAlykFfP-t5WkvkUy0sWp_YgdCqvroVpBWPyzA3bufyQWHgEYfYsYwEKWWQY-wx7pgD_4FBA=="
+    }
+   ]
+  },
+  {
+   "claim": "George Cybenko proved the universal approximation theorem for sigmoid networks in 1989.",
+   "signal": "CONFIRMED",
+   "fact": "George Cybenko published his landmark paper \"Approximation by superpositions of a sigmoidal function\" in 1989, providing a foundational proof for the universal approximation theorem regarding single-hidden-layer feedforward neural networks with continuous sigmoidal activation functions.",
+   "sources": [
+    {
+     "title": "cognitivemedium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyNpR--eH0KQVZS_tLVO6_2CObaUMJ9upTzPSWgSZB-CxcR6h4xfkW43HAANW5whRnBxMCHbTDIsToYXXuXqbvZQzZiamIfEELIWEgg836TDFbwOOHVzUUuJ3DfWzy053lPtviDmjX_eMEiqBM72mu"
+    },
+    {
+     "title": "wpi.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAdch12XTpLVTIyK6EP3Ehi2FdU17Fd70FTyOMCCOOfOLeP8wljXCdf9UJG7ymTAmS-RgHR_pxf0uPmFkCkkRYQReVSA-Ya5zQLDqJ2joDxJoMxw3EEFVfv3kc0IsJHr6-qFzunyo3vPgsJWK8ibzHwA=="
+    },
+    {
+     "title": "world-of-mathematics.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJLjY31_QlrzABjkT16dDvNVlx-8MRxv-laC4jixsP3-EXvgUCM4xNz85KjOEzz96XJfRsShqb1NK-ONWMDrP050PNw-VrLH1pqL5Q3BhIwhJETtrpqHPvnEPojLuR5qSZUc7MTVg-765smkcqYuhs9bRWlpf3MCAaO4G1"
+    }
+   ]
+  },
+  {
+   "claim": "The current resurgence of artificial neural networks began around 2012 when AlexNet won the ImageNet contest.",
+   "signal": "CONFIRMED",
+   "fact": "The modern resurgence of artificial neural networks (deep learning) began in 2012 when a convolutional neural network called AlexNet, developed by Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton, decisively won the ImageNet Large Scale Visual Recognition Challenge.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGm85iBNU4Iz4Pejz7y4Dqu1h2yGtDjbROwEq8lgnhfoMibtwL_ot8ZUEZMvOdDnQlAGtTZDm36oSMuHNgmiowwxdOAvgSyQaPPvDJypVcTIwlUlP3n4Fljlbwa"
+    },
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk-xRGrbskKMvdBZsjtujDsOttJQqYfs-zgaYoUBGRAtqjp4CMWuZn--Us7YNz_MtuSfH_6d94KuUwU2Ug8iprOsbPxD293QSf6WRUSm29Mln_geaZXAxBbJ3D9HxvnyUQ"
+    }
+   ]
+  },
+  {
+   "claim": "Adam was introduced as a variant training algorithm in 2014.",
+   "signal": "CONFIRMED",
+   "fact": "The Adam optimization algorithm was introduced by Diederik Kingma and Jimmy Ba in their seminal 2014 paper titled \"Adam: A Method for Stochastic Optimization\".",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj5Vspb9GY7yIAyrpC3bqMsx2aczT-YUwAuKci-DfkIIVbl5HShj8BQu5eLa8YObG0NzIiOKInaScdGLQIT1xcDKNH-3ByWUi6dBW06j0Q-1Q-jptH"
+    }
+   ]
+  },
+  {
+   "claim": "Convolutional neural networks use convolutional layers and pooling operations to process grid-elike data such as images.",
+   "signal": "CONFIRMED",
+   "fact": "Convolutional neural networks (CNNs) utilize specialized layers, including convolutional layers and pooling operations, to efficiently extract spatial features and process grid-like structures such as digital images.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-ECVNfa5q7_cLabYaPSXQuQjSyxKIBX-hJUFO0EoJrR7XctsLusbXjG2KIAnwhyChhv1Cv_ubBWefdJPTXZz331h7qYASpvkOjqQ8-Fvr5TQ8F9K7d4qejg9cjjdqyLCavi-XaKNA3aIIpXZoyWZ5eqjhqRWYBveXBZIeRJqVdjl1WUfXdiuSHF4A3EcAxvvXMAXCyyzYZqYrkRzfUh6n47s="
+    },
+    {
+     "title": "hpe.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWqiSSHEQdy2JpyuVj1EZevG9AImBMqTBqVkDbQs5puoNHesYVpC21ImTBRpHh4xCuw3sJX9aH7TXvRlxqLZTdZLSLEkK9K78LB_WiuGGXuwVfZZjm3ktReu7fbsn1hAJMaemaao8eUupexzwaIBwZEhGVRtjC4lNprg=="
+    },
+    {
+     "title": "nih.gov",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjMD5CeaOoftt0eITYwRoTLFgKWP_g_0rqT5KXPd_6-6w0V3uRSc5zSAUS1xKlWN35SFgfEaay5R1mpNJoyflTcwZ4Gu1dA4idSUJ8l_0rHdHyQCmJYBVXhaPBzSpWtJj7Ww44C1Xg"
+    }
+   ]
+  }
+ ]
+}

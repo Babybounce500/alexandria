@@ -1,0 +1,147 @@
+{
+ "id": "artificial-intelligence-people-and-milestones",
+ "title": "People and Milestones",
+ "checked": "2026-12-27 03:37:04",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Alan Turing published the paper 'Computing Machinery and Intelligence' in the journal Mind in 1950.",
+   "signal": "CONFIRMED",
+   "fact": "Alan Turing published his seminal paper \"Computing Machinery and Intelligence\" in the philosophical journal *Mind* (Vol. 59, No. 236) in October 1950.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBqAEwlz7CeBygpj1SAkKIIpkb5XFnxkVGo23wf-nQdguLgI5mA2C74PHzJ9fi3jgQyerp5gQsiKuDmz4sUAHA8T0CNyDcROjr5mhIygUJuhBH-cBnxGx69w-20TAnDsIw"
+    },
+    {
+     "title": "pbworks.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjp9gdCwqTAO0Cg3EmFE8fQ28u2Iz2qYfFWs2R0jHa665IsTBFv0QUdlfTHUp2l8sG8b_Qkbkdf_jih5SpZif6IYmDqrahzRsJPyVNaX2PrjHUXA7EJQYfinghj80w2GsDsGZ6nZqY"
+    }
+   ]
+  },
+  {
+   "claim": "Warren McCulloch and Walter Pitts published a paper describing a computational model of neural networks in 1943.",
+   "signal": "CONFIRMED",
+   "fact": "In 1943, Warren McCulloch and Walter Pitts published the landmark paper \"A Logical Calculus of the Ideas Immanent in Nervous Activity,\" which introduced the first mathematical and computational model of artificial neural networks.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8yUxfJAj4oPmDQ3O_VAQvRmvDCmL-jcDlz-gTMMQr4kKgdY_zIydVx7GVTnPZlrdCfyCOQdqrVxvzTJPRMbLZ4Hn8Goy5U2n49YIQXpZ6avieAbr6lrOTYM3QRwVJJhWwGM2KR7y4JYAgxr9l_lUy7AQ_wfwWSftFHaNDHtkPBdnYgk5Wa8c86cyGiYmQNfE="
+    },
+    {
+     "title": "scribd.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfmQQPfaO5ibVNlkpn3R_5NnkA3wSntv5B-BjduK3a9PboR9yCmwh_q2y-yd_nj6bTrsJck5M6fzr7dXKTXZhw1m_NFMRKnzkdf0IZnOxy77dfL3-dk6m5S6nFhe0kV6olMqKDaBPH9SoqxSDOgnGitmE="
+    },
+    {
+     "title": "historyofinformation.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGiO8PNMvY7f3lSWTAScoXz7kRnn5YbPEzOl6Feu_warhdVpCpWkHbEmZuf1yESvrfc89tfHBtNioOuaPa1DADNskyBcpCQl0LOyb1aGyQK1WdBIBs6DMCy4LhAqaXP-1sm3HwjzBuPeu2b3wJ788lag=="
+    }
+   ]
+  },
+  {
+   "claim": "John McCarthy is credited with coining the term 'artificial intelligence' for the 1956 Dartmouth Summer Research Project proposal.",
+   "signal": "CONFIRMED",
+   "fact": "John McCarthy is credited with coining the term \"artificial intelligence,\" which he first used in the title and text of the proposal for the 1956 Dartmouth Summer Research Project submitted in August 1955.",
+   "sources": [
+    {
+     "title": "stanford.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDS22_Yc0mBY4LEDwP3jVSwpr2SH7fo6QgfAWaeoio402Yu0tkLa9hVrusVUiMEqEdkYHjvKq0WNBEwZF-qrmGAN95mbnaWwe60EMBXWi2QUXf8DeJqKxlWVi2p2g3j8vZJ2-XgQTQquNgQ44WiA=="
+    },
+    {
+     "title": "aaai.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuQP46zY3RdnuObmS83ohSLig1CdLzWOwqKALOK0hUvUSfmn3yKPCgmPjjeDQRf099JKrrJLbcspUzRHZMd25lSCSFcpYfMOUVSEp2eYg-LzgVRG4YkFdlnQkS8loeJhAQPoxFRuxv2CTeKzHVOT2dxS8qKLgHJItAwDt1"
+    }
+   ]
+  },
+  {
+   "claim": "The Logic Theorist was developed by Allen Newell, J. C. Shaw, and Herbert Simon at the RAND Corporation.",
+   "signal": "CONFIRMED",
+   "fact": "The Logic Theorist was developed in 1955–1956 by Allen Newell, J. C. Shaw, and Herbert A. Simon while they were associated with the RAND Corporation and the Carnegie Institute of Technology.",
+   "sources": [
+    {
+     "title": "historyofinformation.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaVmhXshsR4m2vzmUPOB92Us27l2c_8gs7M1JXqzWmGYrSYGWgsQzXLlYJ7joPBH3diwukDtM-uNL6OMW2d-oSfmAZFQo0YC3XMQyLcv_h0RTLxTX4KrsDOhHl_y_a8XsbpunHTIRssSb7irg="
+    },
+    {
+     "title": "rand.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8EhC0Iks77hhC3g971QmCp8hH3RrJF-bAk-QgyxOSN-RYVorw-4XlS9SFBOkNP-28tP2zLJleZ0KEP8YJTFtz8MSS0D_UsgG2QMtL8RIPGWaesf3IM4_cZxVbKD_FrUBHiTpd6LD5y8E3EDGC-BjbiCOAMwQ="
+    },
+    {
+     "title": "ahistoryofai.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2Yv8yQWUGKYFVtcY3A4ARDkk_06TPqdPPJehASGZBevxS2KCqAjdVh884tUMd2Z7dTa0LeVutENZD2AxbkwTgFRkLdHEPfB_reHgeb1d044IPdIiis-6ldmTryB6x"
+    }
+   ]
+  },
+  {
+   "claim": "Frank Rosenblatt developed the perceptron at the Cornell Aeronautical Laboratory in the late 1950s.",
+   "signal": "CONFIRMED",
+   "fact": "Frank Rosenblatt developed the perceptron at the Cornell Aeronautical Laboratory in Buffalo, New York, introducing the foundational concepts and computer simulations starting in 1957 and publishing his landmark paper on it in 1958.",
+   "sources": [
+    {
+     "title": "cornell.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHTIluMPJgyIoa67eOsMe4HAxF4b9-T2yBoCfyUIli2v8AsLvmnbLwar6LA6u-0-9A5qE2onj7ng3hxrcqnwyWIhH-vVXsK4QlIbhJyyA14kcvmfYqe5PN0F8FXauN90hjmhN-Z82W0QFLQUHyYgH7J2nZzofq8oRPQ8IQ_n-yzbYSFskmlTHb0OiiNngq4YJ5BWE="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdOisIRQ-wTHeuR7uYF7lkpoUgxpz_tJb29rnfeJNp0UPczdjjkqTFgrNMmXOsE-o3lrbi_Go1GFWQ3md0ZBrCwGYeAzYtmQa0n9WwmceOFa6loM9P_SGvuOPmbtwJ"
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXrRQZynPnKokVMw2JeDn33hkb7qkRAX8YiLgyn0zxgLRMwk8AfDsz1V2aUrn7EkojN_2dNVh0x-IGf5cZmn3jjysglCh_oaHHZEnWK799Fr7i1H2WYXrHP-dKeCry2uFRZ9cV6rXmYcqehMeMOT2L-DUfSJoc3BG10OmiIfW8ZMmY6u1UXFyEwebd6bByIw=="
+    }
+   ]
+  },
+  {
+   "claim": "Marvin Minsky and Seymour Papert published the book Perceptrons in 1969.",
+   "signal": "CONFIRMED",
+   "fact": "Marvin Minsky and Seymour Papert published their influential book *Perceptrons: An Introduction to Computational Geometry* in 1969.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgZWmYMZCmLU1M82TQdSu3GLphhOIW2FlsxLNQ4wI4deNnJ2wqTQcNMgjSCHC0PKm6ZM3OQANxTxWK005XKYOIVXV0Kdmg8-xTrhdK99UuN3uiOlYcORbt_ziVBUCUoDIXiRuzhvc="
+    },
+    {
+     "title": "scirp.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDuq6EK--4-K13w1Y-vyzHGEQrOlzXF3JjZ-O3_710NpqAIwZ8Pea-aeQmUO_wdSjDfST3cOeRQuZwgoM4e-iGVzZtox9l9_baFL67XDscCxRMqDtqji1BlvB0f6py0cp2BlxShno8I0uTliqxQhVGZp_b9e8Huqgq5A=="
+    }
+   ]
+  },
+  {
+   "claim": "IBM’s Deep Blue defeated world chess champion Garry Kasparov in 1997.",
+   "signal": "CONFIRMED",
+   "fact": "In May 1997, IBM's supercomputer Deep Blue defeated reigning world chess champion Garry Kasparov 3.5–2.5 in a historic six-game rematch held in New York City.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJrmsrr4LZ3f99YILt87PKCk1PRyIHoxHkDm5Yb7zsbUjCZAprWgXlzGJT0RmLK0822cRQNtnqGHs0nitl1yHCp2GqBeCkZkKBFMVR9XFDS4qDwUrccvDma80xcnlt0Cn_"
+    },
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHstHcgyg8Efn6CcK-IGTTMRb9aTi07kKKheejOwDBsjjDFNX4kKF7COa1iAMuAbdmebE32JRLsbz_elFBY3c2xRFv4sCug-5WTGxceJXb41lV06jDpN-fwWtCfGLuol8Jq"
+    },
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFMcCyhpexZvN4oucJgU7RjYYRq9v2NLd_07ZIr3ou_VncKQqANEBcNgjk66B9kZSs_X02TL0RMMjQplkEL-cgEOaM6kNlOEk0NTg-KCzkFZp1rn_JZByvNXq-"
+    },
+    {
+     "title": "lichess.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfc2mxUMK8C8b6JWDth4hWC-W3Zz1PtzoIPFeHNZAL9-4nofxJgIFIYNX97a0Rgs9aPrferYM0Yb7xsrrU0P6CtCe_WkzKSM31ApWA_n_1mOyyIX74iKLhfFNCGbKfFc8_"
+    }
+   ]
+  },
+  {
+   "claim": "Geoffrey Hinton, Yann LeCun, and Yoshua Bengio received the Turing Award in 2018 for their work on deep learning.",
+   "signal": "CONFIRMED",
+   "fact": "Geoffrey Hinton, Yann LeCun, and Yoshua Bengio received the 2018 ACM A.M. Turing Award for their conceptual and engineering breakthroughs on deep neural networks.",
+   "sources": [
+    {
+     "title": "acm.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGN1vYKfmNNR_XdXL41W0n27z9GD6aFaxrzkUq2-OP63DL_tVLS34rLkgSqoxnCWdGG-oNpUv3-mcj7GWH0NkxEBYx413kwpgiqCYQ1sZviersAtgEZ6rDAb4ib53Ud"
+    }
+   ]
+  }
+ ]
+}

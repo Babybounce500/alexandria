@@ -1,0 +1,32 @@
+{
+ "id": "artificial-intelligence-agents-and-robotics-robotics",
+ "title": "Robotics",
+ "path": [
+  "Artificial Intelligence",
+  "Agents and Robotics",
+  "Robotics"
+ ],
+ "tier": "normal",
+ "markdown": "Robotics is an interdisciplinary branch of engineering and computer science concerned with the design, construction, operation, and use of robots. A robot is typically defined as a programmable machine capable of carrying out a complex series of actions automatically, often interacting with the physical world through sensors and actuators. The field integrates mechanical engineering, electrical engineering, control theory, computer science, and increasingly artificial intelligence to create systems that can manipulate objects, navigate environments, and perform tasks with varying degrees of autonomy. Robotics applications span manufacturing, medicine, exploration, logistics, and domestic service.\n\n## History\n\nThe word robot was popularised by the play R.U.R. by Czech writer Karel Čapek (written 1920, first staged 1921), who credited his brother Josef with coining it from the Czech word robota, meaning forced labor. The term robotics is generally attributed to the science fiction writer Isaac Asimov, who used it in stories in the early 1940s. The Unimate, an early programmable industrial robot developed by George Devol and Joseph Engelberger, was installed at a General Motors plant in New Jersey in 1961, marking the beginning of industrial robotics. Early robots were largely hard-programmed for repetitive tasks such as spot welding and die casting. During the 1970s and 1980s, research laboratories developed mobile robots and robotic arms with rudimentary vision and force sensing, laying groundwork for modern autonomous systems.\n\n## Core Components\n\nRobots generally consist of a mechanical structure, actuators, sensors, a controller, and software. The mechanical structure, or kinematic chain, may take the form of an articulated arm, a mobile base, or a hybrid configuration. Actuators convert energy into motion and commonly include electric motors, hydraulic cylinders, and pneumatic actuators. Sensors provide information about the robot’s internal state and external environment; common types include encoders, force-torque sensors, cameras, lidar, and inertial measurement units. The controller processes sensor data and sends commands to actuators, while software implements algorithms for perception, planning, and control.\n\n## Kinematics and Control\n\nKinematics describes the relationship between joint motions and the position and orientation of a robot’s end effector. Forward kinematics computes the end-effector pose from joint angles, while inverse kinematics determines the joint angles needed to reach a desired pose. Control strategies range from simple position control to advanced impedance and force control, which allow robots to interact safely with objects and humans. Mobile robots additionally require localization and mapping algorithms, often using simultaneous localization and mapping (SLAM) techniques to determine position within an environment while constructing a map of it.\n\n## Artificial Intelligence and Autonomy\n\nArtificial intelligence enables robots to perceive unstructured environments, recognize objects, make decisions, and adapt to changes. Machine learning, particularly deep learning, is widely used for computer vision tasks such as object detection and grasping. Reinforcement learning allows robots to improve motor skills through trial and error in simulated or real environments. Planning algorithms generate sequences of actions to achieve goals, while task and motion planning integrates high-level task reasoning with low-level movement constraints. Autonomy levels vary from teleoperation, where a human directly controls the robot, to fully autonomous operation in structured or semi-structured settings.\n\n## Major Application Areas\n\nIndustrial robotics remains the largest sector, with robots used for welding, painting, assembly, material handling, and packaging in automotive, electronics, and consumer goods manufacturing. Service robotics includes robots for cleaning, delivery, hospitality, and public spaces. Medical robotics encompasses surgical systems, rehabilitation exoskeletons, and laboratory automation. Field robotics operates in unstructured environments such as agriculture, mining, search and rescue, and space exploration; examples include planetary rovers and underwater autonomous vehicles. Domestic robotics includes vacuum cleaners, lawn mowers, and assistive robots for elderly care.\n\n## Ethics and Society\n\nThe expansion of robotics raises questions about workplace safety, employment displacement, privacy, and liability. Collaborative robots, or cobots, are designed to work alongside humans and incorporate force-limited joints and sensors to reduce injury risk. Autonomous systems in public spaces prompt debate over data collection and decision-making transparency. Military robotics, including unmanned aerial and ground vehicles, is subject to international discussion regarding autonomous weapons and meaningful human control. Regulatory frameworks for robotics continue to evolve in many jurisdictions, addressing certification, cybersecurity, and ethical design principles.\n\n## See also\n\n- Embodied AI\n- Autonomous Vehicles\n- Planning and Search in AI\n- Reinforcement Learning\n- Computer Vision\n- Autonomous Weapons\n",
+ "related": [
+  "Artificial intelligence",
+  "Automation",
+  "Mechatronics",
+  "Control theory",
+  "Unmanned aerial vehicle",
+  "Human–robot interaction"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 03:08:34",
+ "gate_problems": [],
+ "before_words": 660,
+ "status": "review-sonnet",
+ "review_notes": [
+  "Korrigiert: 'localization and navigation' -> SLAM (localization and mapping)",
+  "R.U.R. Entstehung 1920/Auffuehrung 1921, Josef Capek als Urheber des Wortes; Unimate-Erfinder ergaenzt (Fachwissen, ohne Quelle)",
+  "See also ergaenzt"
+ ],
+ "quality": "freigabefaehig"
+}

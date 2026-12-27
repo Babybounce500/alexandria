@@ -1,0 +1,31 @@
+{
+ "id": "artificial-intelligence-hardware-and-systems-mlops",
+ "title": "MLOps",
+ "path": [
+  "Artificial Intelligence",
+  "Hardware and Systems",
+  "MLOps"
+ ],
+ "tier": "normal",
+ "markdown": "MLOps, short for machine learning operations, is a set of practices that combines machine learning, DevOps, and data engineering to deploy and maintain machine learning models in production reliably and efficiently. It addresses the full lifecycle of a model, from data preparation and training to deployment, monitoring, and retraining. The field emerged as organizations sought to apply software engineering discipline to machine learning systems, which differ from traditional software because model behavior depends on data as well as code.\n\n## Origins and motivation\n\nMLOps grew out of the difficulties organizations encountered when moving machine learning models from experimental notebooks to production environments. In traditional software development, DevOps practices automate the building, testing, and deployment of code. Machine learning introduces additional artifacts such as datasets, trained model weights, hyperparameters, and feature transformations, all of which must be versioned and tracked alongside source code. A widely cited 2015 paper by Google engineers, \"Hidden Technical Debt in Machine Learning Systems\", argued that the model code is only a small part of a production system and that data dependencies and glue code create maintenance costs. The term MLOps came into use in the late 2010s, alongside tools such as Kubeflow, TensorFlow Extended and MLflow. Early practitioners adapted continuous integration and continuous delivery pipelines to include model training and validation steps, forming the foundation of what became known as MLOps.\n\n## Core components\n\nMLOps pipelines typically include several distinct stages. Data ingestion and validation ensure that input data meets expected schemas and quality standards before training begins. Feature engineering and feature stores manage the transformation of raw data into model inputs, often allowing features to be reused across training and inference. Model training involves selecting algorithms, tuning hyperparameters, and recording experiments. Model evaluation compares candidate models against validation metrics and business criteria. Deployment packages the model into an inference service, commonly exposed through an application programming interface. Monitoring tracks prediction drift, data drift, and system performance after deployment, triggering retraining when performance degrades.\n\n## Versioning and reproducibility\n\nA central challenge in MLOps is reproducibility, meaning that the same code, data, and configuration should produce the same model. This requires version control not only for source code but also for datasets and model artifacts. Experiment tracking tools record parameters, metrics, and environment dependencies for each training run. Model registries store approved model versions with metadata such as training date, performance scores, and promotion status. Containerization technologies package models with their runtime dependencies, allowing inference services to run consistently across development, staging, and production environments.\n\n## Automation and orchestration\n\nContinuous integration for machine learning extends beyond code linting and unit tests to include data validation and model quality checks. Continuous delivery automates the promotion of validated models to staging and production environments. Continuous training retrains models on new data according to schedules or triggers such as detected drift. Orchestration tools manage dependencies between pipeline steps, handle retries, and allocate compute resources such as central processing units or graphics processing units. Some organizations implement continuous monitoring systems that compare live inference data against training distributions and alert engineers when statistical properties shift.\n\n## Platforms and tooling\n\nMLOps tooling spans open-source frameworks and commercial platforms. Open-source options include experiment tracking libraries, model registry servers, and pipeline orchestration engines that can run on Kubernetes or cloud virtual machines. Cloud providers offer managed services that combine notebook environments, training clusters, model hosting, and monitoring dashboards. Enterprise platforms often integrate with existing identity management, access controls, and audit logging systems to meet governance requirements. The choice of tooling typically depends on team size, model complexity, regulatory constraints, and existing infrastructure investments.\n\n## Governance and risk management\n\nBecause machine learning models can affect decisions in finance, healthcare, and other regulated domains, MLOps includes practices for accountability and risk control. Model documentation records the intended use, training data sources, known limitations, and evaluation results. Access controls restrict who can promote models to production. Audit trails log who trained, approved, or deployed each model version. Some industries require formal model risk management frameworks that include independent validation, stress testing, and periodic recertification before models can remain in production.\n\n## See also\n\n- Vector Database\n- Inference Optimization\n- Distributed Training\n- AI Governance\n- Explainable AI\n- Machine Learning\n",
+ "related": [
+  "DevOps",
+  "Data engineering",
+  "Machine learning",
+  "Model monitoring",
+  "Continuous integration",
+  "Feature store"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 03:11:33",
+ "gate_problems": [],
+ "before_words": 625,
+ "status": "review-sonnet",
+ "review_notes": [
+  "Sachlich korrekt, aber abstrakt; Sculley et al. 2015 und Toolnamen aus Fachwissen, ohne Quelle",
+  "See also ergaenzt"
+ ],
+ "quality": "freigabefaehig"
+}

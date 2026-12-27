@@ -1,0 +1,135 @@
+{
+ "id": "artificial-intelligence-ai-applications-ai-in-finance",
+ "title": "AI in Finance",
+ "checked": "2026-12-27 03:20:54",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Early applications of artificial intelligence in finance emerged in the 1980s with expert systems designed to assist in loan underwriting and credit scoring.",
+   "signal": "CONFIRMED",
+   "fact": "During the 1980s, financial institutions and corporations began deploying rule-based expert systems—such as General Electric's Commercial Loan Analysis Support System (CLASS)—to assist with loan evaluation, risk assessment, and underwriting.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEV9MrATnZpjnxrl7DUelgvLcxS3GW9k-Ml-u0LVCItr_19PfeZPVtUvxTpLIKmYJGNzTAh8BvnPt9wyqb3UkudRprbQ0jRqM53W4DXDnhxuBo0KDw9Uqx8cRbKr6pYmi2hvv8Zgl_PRZ-w6KAmn6rBLx6zQfcFuLlX9ReI"
+    },
+    {
+     "title": "winton.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG1tOB3bUp22Sgf-cnsEhV2uUFUESHMie5FT1_dYYG45JzChlvk40RjAd24AfY9EpkFBwe5oW8dlPDnEbKJiJYVxaOI_SgGFkLdhiFIa7TgQL8bMBNo5rKVt8C8LJMFxNhAR0dhGll7vvzoYlo05g9cxm6Erry5Nbb"
+    }
+   ]
+  },
+  {
+   "claim": "During the 1990s, neural networks began to be applied to pattern recognition tasks such as credit card fraud detection, using systems such as HNC's Falcon from about 1992.",
+   "signal": "CONFIRMED",
+   "fact": "In 1992, HNC Software introduced Falcon Fraud Manager, a neural network-based system designed for real-time payment card fraud detection.",
+   "sources": [
+    {
+     "title": "fico.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8s5bLe6q5oPg0raEKde5RsUJW7O1E8Qbut-kj4CBnwogrXVpgZZLTWebrFREj6UPahfG-hJkzVTJTIkd8Q-87dpT5BozErG6h-oHXRUkIEvCrHMoIokd2ff31KBNpbTJDOOtxyPLgWtgXfCjyoCEK-lbqu1uMIOyUKibSnicXvg=="
+    },
+    {
+     "title": "kdnuggets.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFK6sqzcpl0AeEHkMCqgXBbwPYrn3q8PibYEC-4pqmsoiJiP_d2qQZZz8h6JO5WPwXYZeGTUYwes1gkXG7T4nYuEorRzf0KRcMfWoLUcIqTGgjr303wjVPRcioF5dpf-sBMbjvNOgokdwK92QMaeqqG21mYMSkEmz7kw49DPW4hE4Z5"
+    }
+   ]
+  },
+  {
+   "claim": "Algorithmic trading systems can amplify market stress, as demonstrated during the US flash crash of 6 May 2010 when major indices fell and recovered within minutes.",
+   "signal": "CONFIRMED",
+   "fact": "During the US flash crash of May 6, 2010, major indices like the Dow Jones Industrial Average plunged nearly 1,000 points (about 9%) within minutes before recovering a large portion of those losses, an event exacerbated by automated high-frequency trading algorithms.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnDNhURgpDKuplUOogoBKjj0tLH2eGOzq6jrUBW7SQscIIzjEBMlOHo5HtR5tm3WWYXm3P1bZZ2JjqLTMMgqX2Xk4Qotae2PMY8363cStghwqY_nBieJEQhwN8QDNUZh3H--A="
+    },
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5vpiJiaMhTrGvnwx41vMZaadoLdCoqKS3NUUmxS_TZORo3W8WWhZJDFS_1XxuUTOvlfwDhOBOOaApwKIUSWiRMiV4UsI6WdwT1-tF11IcKhNYZItfW2u5pk0GAIzJjw0="
+    }
+   ]
+  },
+  {
+   "claim": "In the United States, regulatory agencies including the Federal Reserve, the Office of the Comptroller of the Currency, and the Consumer Financial Protection Bureau have addressed the use of automated underwriting and algorithmic decision-making.",
+   "signal": "CONFIRMED",
+   "fact": "U.S. regulatory agencies including the Federal Reserve, the Office of the Comptroller of the Currency (OCC), and the Consumer Financial Protection Bureau (CFPB) have issued joint and individual guidance (such as the 2019 interagency statement on alternative data and subsequent CFPB circulars and OCC frameworks) addressing the risks and compliance requirements of automated underwriting and artificial intelligence in credit decisions.",
+   "sources": [
+    {
+     "title": "steptoe.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEifafu97dCimuh6nv-_UbKf7_Ug2OG7LBE7lk83Sois5Y7WF5qVfXW5WSmVC-JBuLmNcatg8b2OCgmh-KX71EHx5VQIRIxegkbbor7t_sVY9n7seYA3_oxgt99V1xaCXkCUDR_PX-YpNDSKtJKQ20HBSaTObcUp2qNyAQ4du4AMZctmw5HW2letujDxGc267E98FVNvr2dk3_0i4tvWwVKMBLUZjEjbZmq720LtMRuMg=="
+    },
+    {
+     "title": "federalreserve.gov",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUINfvvL_gCagb2SIBiCKAMEorjeibzDzdyZsAko5IchF6jz-xMvwENU6V5QJZpysjjem6kgEjzqo4jYRViZei9SSnreazidSPCrs_-Nbf1Jfc5dYjq_-mOhk5HjCu6vvAJwnXymUBH3lhnUjuBu1Lf_fHL-ErQCYgqvhvGGq2Y8hY0VOpAig="
+    },
+    {
+     "title": "financialservicesperspectives.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0hxL0pUL-SuEfZGGpCPAp92ubX6L_D1wwV7WRdE1Bjqd4exCm2Eg06V1KAIu0txnziiB0a6VXByEG9aWh3fwNop1rjxfRy2Pn-vzUm9sJ63Ax0JjuOZa1U7kwjs0iN7YOxSLiF7KjEV_sY_AmlP3c2CzplTgS0VcDeQZb5xv-9efJKo1p1NM593VZEEvDwj8wV56RMQkwiIeqK6wcazg-aaVy30OpoQsUqjfGYHbaoQ=="
+    }
+   ]
+  },
+  {
+   "claim": "The European Union’s AI Act classifies certain financial AI systems, such as those used for credit scoring, as high-risk.",
+   "signal": "CONFIRMED",
+   "fact": "Under Annex III (Point 5b) of the European Union's AI Act (Regulation (EU) 2024/1689), AI systems intended to be used to evaluate the creditworthiness of natural persons or establish their credit score are explicitly classified as high-risk.",
+   "sources": [
+    {
+     "title": "europa.eu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi1UqqWJbGJTVgrUWPNVMLJQUZ-d4Gf5K8wrYY5CUi2SLXhovBNOBtft2EmL7wvjH8YxnSjH7KNof9xYXV4gFw-hVmOCkKEMbBdBp4-LyUiErqyFso0-BhqYMVTlul89id6mrJ4gE-gnESMSX_j736Cs6KowLcgFvKsXip0835IxbJTcRbMYo7YtDEs8rCD0MTQEAPEyTJdTik84hOAKAL7SXPise2Dcf0XfLlkUCKuC5exRL_q8HHYmBm-ng744P0bb8kKlucqh6xqmOVHTflQQ=="
+    },
+    {
+     "title": "europa.eu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFb2Lbiy775cWLEPluhDHAdFmpdGY15BVjxDwOFH9xidq_kdG2EsVQj25luAqy2w1pH5JkliB1aAFSG0thd5sVPGHRVZcZXsDl5Ask5iXg27tTETkw4Dg2-ns2m40WY-eFWlbrskUFmZwwtjcheKwuL"
+    },
+    {
+     "title": "praxikon.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcaCHaPqGkZl33IT-hDLoZdbSs8OFG_BW6b5lZp0QooB398qD6IOsZ2Wx7Fej_TcLVUV0JV77fqRYrBkHBfZYTeLcH-H97bxTCvYdYvr46QftYGQecp500q9qk7nWDEiBECNZcvzFTafUjyxY="
+    }
+   ]
+  },
+  {
+   "claim": "Machine learning models in credit scoring and underwriting analyze traditional credit bureau data alongside alternative data such as cash-flow patterns, utility payments, and digital footprints.",
+   "signal": "CONFIRMED",
+   "fact": "Modern machine learning models in credit risk assessment enhance traditional credit bureau records by incorporating alternative data streams, including cash-flow patterns, utility and subscription payments, and digital footprints.",
+   "sources": [
+    {
+     "title": "thesciencepostjournal.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHniLVOWIjRnRUL00e0PWfZH67GoJJ87DmwCZjM6iKtcqIlmPso2oiTCByRiKdDpSZoUWkabon7PpJSbOWmOlzN-7AW8bUib1sZ7nEmRVxhh6rRh57fGviEgbGfzVOc91d7wdo4J1ZZ_W-Qrn0vOXC9oIqyeDXI_bYA02BzVmszJXE7"
+    }
+   ]
+  },
+  {
+   "claim": "High-frequency trading firms rely on low-latency models to respond to market data within microseconds.",
+   "signal": "CONFIRMED",
+   "fact": "High-frequency trading (HFT) infrastructure is engineered to process market data and execute orders within single-digit microseconds or nanoseconds using specialized hardware like FPGAs and kernel-bypass techniques.",
+   "sources": [
+    {
+     "title": "punit.co.uk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErlNkz6XOHLZtLEgeBqdbf5V7BNblWhokcoNWfv-ULCbGzfeg1bT_PFPdndDBx0FmiK75bHMQNqzHhzizYhI8CwXhZp7E1ZipXgVKLLYuIraj_t-y3vSY0PmBjbkVk"
+    },
+    {
+     "title": "stackademic.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEP8e2yVTz95I1d75JyvGPKnTwKvv8GKUS5tzn3cgDp8j-dsnv80kUBMIJ2ATZBt-mmiLIiejpAw5FfFY9a8g2tvyjecf7OZbVRZ83Xzuu2a196T_rZJUBKg0GV0ZZDiglnAlMkKBLqSyQk1mbedok5B0ebWSJ5ruoJa9SkyFnqx3xktcOv_7nLplGVGXPKDdZrfkwwC5IYlaba7kDpukMopjjn7Gj8n3-2"
+    }
+   ]
+  },
+  {
+   "claim": "Supervised learning trains models on labeled historical outcomes, such as whether a loan defaulted or a transaction was fraudulent.",
+   "signal": "CONFIRMED",
+   "fact": "Supervised learning models are trained using historical data paired with known target labels—such as whether a past loan resulted in default or a transaction was fraudulent—to learn patterns for future predictions.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVzO0PIWPUDckBQF-4OQ5edZKMes1ay9R2bGMb3W6tFTIrkWKpf7QTA7hb2Z8MB6iiMLOR2AW_1SsNZQIMU3pfZQXViycGEiu6NJf0yLpjX1WgICag-Fcwpp8wlOXvJ_Qv"
+    },
+    {
+     "title": "engineeringletters.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZ2QJMbiehklejplRrubBfZm1hCUPfFKzc-1UjIrjakGspdgux-1GY6CRHv5P6VwDhRVPTEakq5aOdP3s8x83JU1ZAGOGVauourd_8mgxS6kvFqQlfxSPrEE29_K47n0_niz-3xEOzJ8KJvUJEaWQejg3FtN3tUP1nlA=="
+    }
+   ]
+  }
+ ]
+}

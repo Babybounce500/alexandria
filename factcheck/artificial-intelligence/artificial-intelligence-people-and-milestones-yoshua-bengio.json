@@ -1,0 +1,127 @@
+{
+ "id": "artificial-intelligence-people-and-milestones-yoshua-bengio",
+ "title": "Yoshua Bengio",
+ "checked": "2026-12-27 03:36:26",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Yoshua Bengio was born in Paris, France, in 1964.",
+   "signal": "CONFIRMED",
+   "fact": "Yoshua Bengio was born in Paris, France, on March 5, 1964.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIlXZFkYA7r_lRa5TGxNr-ip8kNlip19gmoXlatO1DD20IBsBEvtCT99gLypTElJUNFu45Fjhejjti1qukZIWhzFtRuSmb__Qx44ZfEMxsOtvCCVgz0qJtU5bwj0f7Y559"
+    }
+   ]
+  },
+  {
+   "claim": "Yoshua Bengio completed a bachelor's degree in computer engineering at McGill University in 1986 and a doctorate in 1991.",
+   "signal": "CONFIRMED",
+   "fact": "Yoshua Bengio completed a bachelor's degree in computer engineering (B.Eng.) at McGill University in 1986 and a Ph.D. in computer science in 1991.",
+   "sources": [
+    {
+     "title": "nextomoro.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3-eTo7tJGYSXsIi7J573vlChE5jXrf2THC-8aUFYs70yq3UNf2ZmHuVcxcRc1JKu4WqepykLcsh8HwYxeexEpeETvnRzNDIjwQtmk4AUCQGMv0O_zsGxkHA=="
+    },
+    {
+     "title": "substack.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUcwJJ0qnUeAuIErhUMkdmkLzbHKMKkFbukGm3Em7Qcek8ESUAoH_N8xsH48MAV-uUCrEZGagg11PeUyGV_g6fHPvE36X4syX2tHkmDpkn6-uAsLDqbZWQs6VzaxQ-dvIAFLMpPkTO-kYiiThWhYzl5KEZHREsB1GS3HrHSp4l"
+    }
+   ]
+  },
+  {
+   "claim": "Yoshua Bengio received the ACM A.M. Turing Award in 2018 along with Geoffrey Hinton and Yann LeCun.",
+   "signal": "CONFIRMED",
+   "fact": "Yoshua Bengio received the 2018 ACM A.M. Turing Award alongside Geoffrey Hinton and Yann LeCun for their foundational work on deep neural networks.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZwOBcLFOQgfcn04UUfRa9KhLCvuM8vJYBLxWZ3sNieaK53ZzdHdeoZbCFb3Gt55_oZYA32eb5AQvhPDp1Xfxjye_ekhx4JAee9eW8F7P7n-BvVNa4EEeAANHv1HPUbAEp"
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGus-5_h368yvG3e9NQyfkkLPk8O5gp7BpLm23XDYeHbsDb2wWC5NoBDnUNEJ3875Hq7iooFPp-lZZOpn8IcH-m5lyobJBGLSA3IDs4Kw8dvcsrxxcmc-9FKhs64r4xNf29"
+    }
+   ]
+  },
+  {
+   "claim": "In 1994, Yoshua Bengio and colleagues showed that learning long-term dependencies in recurrent neural networks with gradient descent is difficult.",
+   "signal": "CONFIRMED",
+   "fact": "In 1994, Yoshua Bengio, Patrice Simard, and Paolo Frasconi published the influential paper \"Learning Long-Term Dependencies with Gradient Descent is Difficult,\" demonstrating why gradient-based algorithms face significant obstacles as the duration of temporal dependencies in recurrent neural networks increases.",
+   "sources": [
+    {
+     "title": "scirp.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOAUgKQuBzNSxN-lc8D6q2M_aZtEjSBHaIxoI94q1ZEMNSheF_0Dpnmmh14WHXCbSJpDELpeuITdU0geYBYJsAtsLHH3m3J9e65fhFM305si1QrV8Oowj_5C5X0zW6-aRXFuSdsGL3mZwDDNgN5P72W8t2DzR8INFD"
+    },
+    {
+     "title": "hkbu.edu.hk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9KEiwLi1LK3He-XojyMM-pbfCg_QUbnk7Az-7DIn9DFAtHI6jfiaqfwd2r44hqWVT3e0XLk-cJ_cIsue5DFMHwIoTPlVzLBlncb_ycFLSMqODACalYbh5TVb3bL2oCDKwM10iJbgPcFOr9C4gzqCfOvNt9MXAsjAMAP4rkSf_"
+    }
+   ]
+  },
+  {
+   "claim": "In 2000 and 2003, Yoshua Bengio and his collaborators published foundational work on neural probabilistic language models.",
+   "signal": "CONFIRMED",
+   "fact": "Yoshua Bengio and his collaborators published foundational work on neural probabilistic language models, notably presenting a neural probabilistic language model at NIPS in 2000 and publishing an expanded paper in the Journal of Machine Learning Research in 2003.",
+   "sources": [
+    {
+     "title": "jmlr.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_kyaCQU32qaFKQgX53lZQlj-1YBu0IE0Uk6afzFNtavbOZunQnPGettjXS6QIz7nsZd3Lqn13dxSG72aMoEMCaP9bxZIXpkHRYt0aCStE8jz7_lZheSQfXOvxY1b_uW2uURVDIco-gpvR7sAgzl3MFA=="
+    },
+    {
+     "title": "nips.cc",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHL6x7vAjMD4PLUK-mm8zuo0QqRBmDGXm8HeNTXeNAVAPQaMwRzT8ec1J60vovlXT8Spmr5iBegAS0V4MCa6SiT7HGtgt2JcfxmHVL94dnUHzb2hUjwjT0HXQMUm47nVlWu8lbFptvvVV0Is3H_0vIXH0vVBnSPfjqCNu0PjA=="
+    }
+   ]
+  },
+  {
+   "claim": "In 2014, Dzmitry Bahdanau, Kyunghyun Cho, and Yoshua Bengio introduced an attention mechanism for neural machine translation.",
+   "signal": "CONFIRMED",
+   "fact": "In 2014, researchers Dzmitry Bahdanau, Kyunghyun Cho, and Yoshua Bengio introduced the attention mechanism for neural machine translation in their foundational paper, \"Neural Machine Translation by Jointly Learning to Align and Translate\".",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzB2U7CPd4w110ow5dbrt_hrFZVw-CNfqYYCE9OW-squt1HgbVuY1bKIj4THJb1vcSQ6diGHcRpLQVajx2djKe0gGfTho94ZWZMn806YvvuaeOgH4j"
+    },
+    {
+     "title": "chatoverview.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcmsT45Kf_k0hExHDPKheKMsqedKdSjEhiOLu9x1nhLr_jcSxXtflJLGbZfmzc1IHisqIRP2WUgz6ZRDdBggFZkC6kqr8xshpmjpWKFVyxzaKSi9XjLsUY9d6pRE0zmrxuwLvJolPbP4vaSnbdR7ToTf6Qr7GDpJ9aq08bOTxmnnXlLZnwmEPR8Q=="
+    }
+   ]
+  },
+  {
+   "claim": "The 2014 paper that introduced generative adversarial networks was authored by Ian Goodfellow, Yoshua Bengio, and colleagues at the Université de Montréal.",
+   "signal": "CONFIRMED",
+   "fact": "The foundational 2014 paper introducing generative adversarial networks (\"Generative Adversarial Nets\") was co-authored by Ian Goodfellow, Yoshua Bengio, and six other colleagues at the Université de Montréal.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9HC-TBpN1oO71E4zcjZ1-SxQ3Hfl1-RGClh2za_09DHWneJf-hXYSsZb-RySjcjkbnLYQ804PHu1YkkKwrV4zANSHcr7_OVlZCEbbGyvCbLajCR3Y"
+    },
+    {
+     "title": "jerrycards.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfBp2p4V5k3qn6fiS71vpn-gMiCUToEBvtz3DvzJdgcftrtLwLirlSixbwFruVVOTKoCB19n0yVRpm9di0veMnWNHMhDzy4hArAtuhPV2ExBBJ96g0A5nrxh1ItqWIKpUMHYWKfkTEvTILvG3cYz_guyfpDNF-ApnIC2qVxSxppjVHdNylN3uN0Xv8gT-aWXHVpQr3SQ=="
+    }
+   ]
+  },
+  {
+   "claim": "Yoshua Bengio chaired the International AI Safety Report published in 2025.",
+   "signal": "CONFIRMED",
+   "fact": "Turing Award-winning computer scientist Yoshua Bengio served as the Chair of the International AI Safety Report, which was published in January 2025.",
+   "sources": [
+    {
+     "title": "concordia-ai.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBgwtFZC8nF_GxJfmrwgLD8L37CEfJ4sj_apYcx8Y_ASEuJ5Bw9KYV_lr4cn4P1Wdkm01QUa9LOpmHlEEATyFPM9ToMg13nsytDITPPvDKawDzTcs8tP8su_ROaqb1huWv4BZ-Mtdi3m_UIeMc5AxdwuY5wzFoZw=="
+    },
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdnJdwvgZ5SF8FP7N3DTROSiWl8aHMA_grlKLekUS2EQh3xu9X0elihFmJwvS-hMRkVWTUznPgzH_vQWt0fnFER_LYAStIpESiGATXfmonIsJlD8hMTjQ_sD5pJkVnP7ikCzWJWfSYbT13-tbGhZ3PmYi5CeAik7WIfTJOD-7UJxOsZ13SIc0="
+    }
+   ]
+  }
+ ]
+}

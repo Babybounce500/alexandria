@@ -1,0 +1,135 @@
+{
+ "id": "artificial-intelligence-people-and-milestones-alphago",
+ "title": "AlphaGo",
+ "checked": "2026-12-27 03:34:35",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Google acquired DeepMind in 2014.",
+   "signal": "CONFIRMED",
+   "fact": "Google officially acquired the artificial intelligence lab DeepMind in January 2014 for an estimated sum reported between $400 million and over $500 million.",
+   "sources": [
+    {
+     "title": "theguardian.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeZuHyYf1V8RH99isxveE0MrbSaZvjqOGWinIhyYnVEcOfXzSK29fBEXr1EcHtpYkZ5VLK62zP25ZbtRmphxP0WMPAr0dtyETl5pnqmW3f0jLHlb_-SBq_n2c_GlsWNm8gi2j0mTevlu8SF3286pfxFQnLC7iVrAzhhhsoYXbGOGu6HE2VNx6vqlBo5nMG7vcX6d9vxi3tqr3lZ-b7yKUQsVhmwg=="
+    },
+    {
+     "title": "techcrunch.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkTiqfHuKWwEl1HDIvBLrMa4o8ZiNfBx7M2x07eeKKwUJtSUsQzGVgyiPohuG_yO29kCHE3189JEsTxTr1mx6YhtOyLS0_JKkKS2Ka_SSxEzaL-vVKzinLF_g5JvJiGlPOWaDQ74mp7w=="
+    }
+   ]
+  },
+  {
+   "claim": "Demis Hassabis led the research team that created AlphaGo.",
+   "signal": "CONFIRMED",
+   "fact": "Demis Hassabis is the co-founder and CEO of DeepMind, which developed AlphaGo, the breakthrough AI program that famously defeated a world champion at the game of Go in 2016.",
+   "sources": [
+    {
+     "title": "amacad.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2r2GvoBGfSKXDDLR1wiPUIRleEsDeFZh_YL4Sw1J5XJJvewCo0AW0ph6UvrBu3OHXiSkQ7vIUbk0Kt_j1cLzlQjSpCgvu4yjAzDB_6OTgYGuN4mwx4UBGAW3uAzGXEEhXIg=="
+    }
+   ]
+  },
+  {
+   "claim": "In October 2015, AlphaGo defeated European Go champion Fan Hui five games to zero.",
+   "signal": "CONFIRMED",
+   "fact": "In October 2015, Google DeepMind's AlphaGo defeated European Go champion Fan Hui five games to zero in a closed-door match in London.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcM5L6b5cn1RHvygdnJK9nse_eUgI7cIhpF2S9Bt_X_O9skkjIoQYO0Ocr8ifdQkmu4suSOUUoU0O48fowrMKv2jZgF6dybyJWrxQMEePbp6d2OL61WtazHHlK3kEZZzUjxHW8_Q=="
+    },
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFB1kuA8lfgS0r6JZWiNdEhM7wMb0biwhj6_RKPewcYlcHP1jVFZXSMZYHGJ7e0dLszLSyKTI_cCyD_77mzJOu7yJ-yV7cJTUVQEc7vuQUAivYW-jGEPR1VllfP4l-CpJ8="
+    }
+   ]
+  },
+  {
+   "claim": "In March 2016, AlphaGo played a five-game match against Lee Sedol in Seoul and won four games to one.",
+   "signal": "CONFIRMED",
+   "fact": "In March 2016, Google DeepMind's AlphaGo played a five-game Go match against Lee Sedol in Seoul, South Korea, winning the series four games to one.",
+   "sources": [
+    {
+     "title": "theguardian.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFy5qeJ2OtafO9uc1a-FJbmoN7e9hExlrP_neqwNlwsWQFdgZNY1f0rGbkMSVxfo39ZQBMpSbo7z4W_btopphGcdN8MAxP6hkMwhMmyMR09aAtx5eO_WUdcX1cjhGELoPIGnluWDGEXyJeZsrKG--m0jvyDUQeTx9oOTT34yaMYDgbEyBL3gxSmkRXeqYFnhDSlb2Av8oDjIZMY_cKhNd3r16bHUg=="
+    },
+    {
+     "title": "aiws.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGALkz34FQ5r2lt1SEw8GMMRsLbXMfJ3OF_7P5KRQyXDuVrJPZ4VrZ-xKY5D_lMz_ZTCcuYYJzx9JRaAhb9BC60kuLaxQHHDrK_gPD9Uz8KrL3vQKkKdgyiThLCXvQsJ__50-hqEIkpL06PfTfnWRoFlxlGuEouURsLEGesxa6xz3hX1zMvxHfY"
+    },
+    {
+     "title": "eurisko.com.br",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGc-VcYFqfVErXDtHxKuwysNQjTstbEz6wyjJd4QUBo-BuAgt9Lc6YMUTRO45eFkogevgQ-4bolvX2de5cuQoBwn1MgqKRyEbvCWuk2FrqM74x3EDQx9OMiVjIWTWE8nzgf5wb9GLSVVhfxu2cW4w2AICY4QPNpUylt5Q=="
+    }
+   ]
+  },
+  {
+   "claim": "In May 2017, AlphaGo won a three-game match against Ke Jie at the Future of Go Summit in Wuzhen, China.",
+   "signal": "CONFIRMED",
+   "fact": "In May 2017, AlphaGo won a three-game match against Ke Jie at the Future of Go Summit in Wuzhen, China, defeating him 3–0.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdIc0KyOgvUrYs1KvZOPB24KjcY8b1I4EkBB_v3O8Hm80WFi8dX_pGetPO0TlGVX2YBfKjtADJfD3vI1Tpt4z9K9hGWPadWom75lYZ0PfiI1yOgM9TbwWB_jq08abHn_fS6agmedjN"
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIlwMF3OwVR6VhUuMFL4DjmcVdViM10kYc0ENFEs9nGMZG_tB9c6I58n6UooUX9ogh5yzmWZ9qWhFE0vfuTvyKWPkr5qlqJeAc8uoQbDqynZxAAJ_gB4njZ7IBqkWjau_YbAPotMtJw8w="
+    }
+   ]
+  },
+  {
+   "claim": "DeepMind released AlphaGo Zero in 2017.",
+   "signal": "CONFIRMED",
+   "fact": "DeepMind introduced and published AlphaGo Zero in October 2017, a version of its Go software that learned entirely through self-play without relying on human data.",
+   "sources": [
+    {
+     "title": "miraheze.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWg9PBooHm1DtrNttAXLwC6CAebXgWmPyMsQFtKWoiF7rwnoIVMWyFIJIVn1ef2JcN15o-HIUKje2awSTw8FtN9PeqoZcCK7IuN-csq_KRqX55V3PiIwEcZmqx_BY-kw=="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1yz-xF2uHuSn_p70rg5CVLmwnzo1i4lHZrxc0O6d7ZInrPNr66_qkjbOjdgXsNAEGqcyFpomm2J-nsUzg4fHVwGQUnTQ8ct8ftonoNpvPMABhh73Tn4RqgOR7F4HZt-I="
+    }
+   ]
+  },
+  {
+   "claim": "DeepMind introduced AlphaZero later in 2017 to master Go, chess, and shogi using the same self-play algorithm.",
+   "signal": "CONFIRMED",
+   "fact": "In December 2017, DeepMind introduced AlphaZero, a generalized reinforcement learning algorithm that mastered chess, shogi, and Go entirely through self-play.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrEfzl03yNVhPRyJApzGsUIk9LM8_CtHSc6XuEmF-97b1vyc7m16uM74w8ARdaTcrkv878bgFAs7azqXNKCAPc5NyeaFbl2WkGEAdA383Sskse4sNbXQ=="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9kX1aZxBC1LrclDkzMNRMsHT5Bo6n-zLrw79Rb2pIt5ZHLZZDqhCrpeW4w3bwDEh8oEX7SLJ3TfOPVLI-zRvybSgz73Ouju_m8Rya6eopZ27RW4k1ghMx6702FnA="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfSglC1Vhs4eWNGR-evoi3xHHiQ6hwE75IgN1XtwsWvl2BtbMWucBQygxihOf3Omq9DIJmjKfvDfIeQE2qpoZNqh-QKk0EeRl437QuEhE9P_l1tzJiZXGR5maJfcRZxcWKAa4H4slgnuQGGUHb7pxkrhCT1ns56ohsiHpcL1zTY5vveA-VfSdavoEYSsRS287guylP6RCXgyeKfGBCHQ9h"
+    }
+   ]
+  },
+  {
+   "claim": "DeepMind announced MuZero in 2019 and published it in 2020.",
+   "signal": "CONFIRMED",
+   "fact": "DeepMind introduced the MuZero algorithm via a preprint on arXiv in November 2019 and subsequently published it in the journal *Nature* in December 2020.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEp0j9--NKFfucRBpGaJrDGTZA-Hm-d9uF7yAGEwYPqYA3roybisI9s4RsZKzXgMhaQReGi5ptpzjrArNsQJK30TffcQHWvg2tkkMWBv9eadHiQ92Sx15Aj_tw="
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2yYAs1s968sDZtmjKMi4HXZf2vFLStwHqTcKm-HT6xfK1bM8CNzu4owfy3ZxXnLetEtX4-Mrz4A8l7mLWHiPqFOqjXheVwXlKFEcsC_YE1nrvj_2zqw=="
+    }
+   ]
+  }
+ ]
+}

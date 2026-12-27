@@ -1,0 +1,33 @@
+{
+  "id": "artificial-intelligence-people-and-milestones-demis-hassabis",
+  "title": "Demis Hassabis",
+  "path": [
+    "Artificial Intelligence",
+    "People and Milestones",
+    "Demis Hassabis"
+  ],
+  "tier": "normal",
+  "markdown": "Demis Hassabis is a British artificial intelligence researcher, neuroscientist, and entrepreneur, co-founder and chief executive officer of DeepMind, now part of Google DeepMind. He led the development of AlphaGo and AlphaFold, programs that achieved breakthroughs in the game of Go and in protein structure prediction. In 2024 he shared the Nobel Prize in Chemistry for the latter.\n\n## Early life and education\n\nHassabis was born in London in 1976 to a Greek Cypriot father and a mother from Singapore. A chess prodigy, he reached master standard as a young teenager. He studied computer science at Queens' College, Cambridge, graduating in 1997, and later earned a PhD in cognitive neuroscience at University College London, completed in 2009. His research there examined the role of the hippocampus in memory and in imagining future scenarios.\n\n## Games industry\n\nAt the age of 17, Hassabis joined the game developer Bullfrog Productions, where he worked on Theme Park (1994). In 1998 he founded Elixir Studios, an independent studio in London that released Republic: The Revolution (2003) and Evil Genius (2004) before it closed in 2005. His experience with game artificial intelligence shaped his later interest in learning systems.\n\n## DeepMind\n\nHassabis co-founded DeepMind Technologies in London in 2010 with Shane Legg and Mustafa Suleyman, with the aim of building general-purpose artificial intelligence by combining machine learning with insights from neuroscience. The company first drew wide attention with deep reinforcement learning agents that learned to play Atari 2600 games from raw pixels. Google acquired DeepMind in 2014. In October 2015 its AlphaGo program became the first to defeat a professional player, Fan Hui, at the full-sized game of Go, and in March 2016 it defeated Lee Sedol in a five-game match. The follow-up AlphaZero (2017) mastered chess, shogi, and Go through self-play. In 2023, DeepMind merged with Google Brain to form Google DeepMind, with Hassabis as chief executive.\n\n## AlphaFold and Isomorphic Labs\n\nAlphaFold 2, presented in 2020 at the CASP14 assessment of protein structure prediction, predicted structures with accuracy comparable to experimental methods for many proteins. In 2021 DeepMind published the method and, with the European Bioinformatics Institute, released a database of predicted structures that was later expanded to cover hundreds of millions of proteins. In 2021 Hassabis also founded Isomorphic Labs, a sister company within Alphabet that applies AI to drug discovery.\n\n## Recognition\n\nHassabis was elected a Fellow of the Royal Society in 2018, was appointed Commander of the Order of the British Empire (CBE) in 2017, and was knighted in 2024. With John Jumper he received the Albert Lasker Basic Medical Research Award in 2023, and in 2024 he shared the Nobel Prize in Chemistry with Jumper and David Baker for protein structure prediction and design. He has argued that understanding the brain can help in building more capable AI and has called for international attention to the safety and governance of advanced AI.\n\n## See also\n\n- AlphaGo\n- AlphaFold\n- Geoffrey Hinton\n- Reinforcement Learning\n- AI in Science\n- Ilya Sutskever\n",
+  "related": [
+    "DeepMind",
+    "AlphaGo",
+    "AlphaFold",
+    "Artificial general intelligence",
+    "Shane Legg",
+    "Mustafa Suleyman"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 03:15:49",
+  "gate_problems": [
+    ">8 [VERIFY]"
+  ],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Alle 14 [VERIFY]-Marker (Gate '>8 [VERIFY]') aus Fachwissen geklaert und entfernt; Abschnitt 'Personal life' (inhaltsleer) gestrichen.",
+    "Neu eingefuegt (ohne Quelle, pruefen): Eltern-Herkunft, Cambridge-Abschluss 1997, PhD 2009, Bullfrog mit 17, Elixir 1998-2005, DeepMind-Gruendung 2010 mit Legg/Suleyman, Uebernahme 2014, Fan Hui 2015, Lee Sedol 2016, AlphaZero 2017, Zusammenlegung mit Google Brain 2023, AlphaFold2 CASP14 2020, Isomorphic Labs 2021, FRS 2018, CBE 2017, Ritterschlag 2024, Lasker 2023, Nobelpreis Chemie 2024.",
+    "Bewusst keine Ankuendigung der Preisbegruendung ueber Quelle hinaus."
+  ],
+  "quality": "vorher-quellenpruefung"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "artificial-intelligence-hardware-and-systems-distributed-training",
+  "title": "Distributed Training",
+  "path": [
+    "Artificial Intelligence",
+    "Hardware and Systems",
+    "Distributed Training"
+  ],
+  "tier": "normal",
+  "markdown": "Distributed training is a method in machine learning where the computational workload of training a model is divided across multiple processing units, such as graphics processing units, tensor processing units, or separate physical servers. It is used when a model or its dataset is too large to fit into the memory of a single device, or when training time must be reduced by parallelizing computation. The approach relies on coordinating gradients, model parameters, or data subsets among devices so that they collectively update a shared model. Distributed training is a standard practice in the development of large neural networks, particularly in natural language processing and computer vision.\n\n## Data parallelism\n\nData parallelism replicates the same model on each device and partitions the training dataset into shards. Each device computes gradients on its own shard, and the gradients are then aggregated—typically by averaging—before the model weights are updated. Because every device holds a full copy of the model, the approach requires communication of gradients across devices at every training step, and memory use per device is not reduced. It is most effective when the model fits on a single device but the dataset is very large.\n\n## Model parallelism\n\nModel parallelism splits a single model across multiple devices so that different layers or subgraphs reside on different hardware. A forward pass moves activations from one device to the next, and the backward pass propagates gradients in reverse. This method is used when a model is too large to fit into the memory of one accelerator, such as very deep transformer networks or large language models. Variants include tensor parallelism, as used in the Megatron-LM system from Nvidia (2019), which divides individual tensors or matrix operations across devices within a layer, and pipeline parallelism, introduced in systems such as GPipe (2018), which assigns consecutive layers to different devices and processes multiple micro-batches in an assembly-line fashion to improve hardware utilization.\n\n## Hybrid parallelism\n\nHybrid parallelism combines data parallelism and model parallelism within the same training job. For example, a model may be split across devices using pipeline parallelism, while each pipeline stage is replicated across multiple devices using data parallelism. This allows training of models that exceed single-device memory while also scaling to very large clusters. Hybrid strategies require careful balancing of computation and communication, as different parallelism dimensions impose different communication patterns and memory overheads.\n\n## Communication and synchronization\n\nEfficient distributed training depends on communication primitives such as all-reduce, all-gather, reduce-scatter, and broadcast, which exchange gradients or parameters among devices. Synchronous training waits for all devices to finish their local computation before updating weights, which can be slowed by stragglers. Asynchronous training, as in Google's DistBelief system of 2012, allows devices to update a shared parameter server independently, which can increase throughput but may introduce stale gradients and convergence instability. Hybrid synchronization schemes attempt to balance these trade-offs by updating after a subset of devices reports or by using bounded staleness.\n\n## Implementation frameworks\n\nMachine learning frameworks provide distributed training APIs and backends. Collectives such as all-reduce are usually implemented by libraries like Nvidia's NCCL, and bandwidth-efficient ring all-reduce was brought to deep learning by Baidu Research in 2017 and made widely usable by Uber’s Horovod library. Common approaches include data-parallel wrappers that replicate models across GPUs on a single node, collective communication libraries optimized for GPU clusters, and cluster managers that schedule training jobs across multiple nodes. Frameworks also support mixed-precision training, gradient checkpointing, and optimizer state sharding to reduce memory usage and communication volume at scale.\n\n## Challenges\n\nScaling distributed training introduces several engineering challenges. Communication bandwidth and latency can become bottlenecks as the number of devices increases, particularly for models with large parameter counts. Memory consumption grows with optimizer states, gradients, and activations, necessitating techniques such as ZeRO sharding, introduced in Microsoft's DeepSpeed library, and its counterpart Fully Sharded Data Parallel in PyTorch, as well as activation recomputation. Fault tolerance is also more complex, since a single device failure can interrupt a long-running training job unless checkpointing and recovery mechanisms are in place.\n\n## See also\n\n- Graphics Processing Unit\n- AI Accelerators\n- Large Language Model\n- Energy Use of AI\n- MLOps\n- Moore's Law and Compute in AI\n",
+  "related": [
+    "Machine learning",
+    "Parallel computing",
+    "Neural network",
+    "Graphics processing unit",
+    "Tensor processing unit",
+    "High-performance computing"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 03:11:10",
+  "gate_problems": [],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Sachfehler korrigiert: unsinniger Satz zu Speicher bei Datenparallelismus (jedes Geraet haelt volle Modellkopie, kein Speichergewinn).",
+    "Neu eingefuegt (ohne Quelle): Megatron-LM 2019, GPipe 2018, DistBelief 2012, NCCL/Horovod, ZeRO/DeepSpeed/FSDP."
+  ],
+  "quality": "freigabefaehig",
+  "fix_notes": [
+    {
+      "was": "Ring-all-reduce: Baidu 2017, Horovod (Uber) machte es populaer",
+      "warum": "Faktencheck (alex_factcheck) +Selbstpruefung",
+      "quelle": "https://www.uber.com/us/en/blog/horovod/ ; https://ar5iv.labs.arxiv.org/html/1802.05799"
+    }
+  ],
+  "factfix": true
+}

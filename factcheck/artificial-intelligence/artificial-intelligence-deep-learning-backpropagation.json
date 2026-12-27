@@ -1,0 +1,105 @@
+{
+ "id": "artificial-intelligence-deep-learning-backpropagation",
+ "title": "Backpropagation",
+ "checked": "2026-12-27 03:22:46",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Henry J. Kelley developed related techniques for optimal control in 1960.",
+   "signal": "CONFIRMED",
+   "fact": "Henry J. Kelley published a precursor and a related gradient-based optimization approach using control theory in 1960, which served as an early foundation for backpropagation.",
+   "sources": [
+    {
+     "title": "idsia.ch",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6Wj0CHUVlU70GHW7Cl6mzlgN_g4R9WTVpdgyzFnCQXloWUI66StmAzVWYvqZwDErfSD6CYFbRIaY7IxX6kf7rFPYJ5aPCvOud-SuZ6PMBWyaJ41wC36sHPaeSRN4pmiegAWZ6oFbXdC-peqwIW0MvSmZmAso="
+    }
+   ]
+  },
+  {
+   "claim": "Arthur Bryson developed related techniques for optimal control in 1961.",
+   "signal": "CONFIRMED",
+   "fact": "Arthur Bryson presented early gradient-based optimization and steepest-descent techniques for multi-stage systems using the chain rule in optimal control publications as early as 1961 (such as his paper \"A Gradient Method for Optimizing Multi-stage Allocation Processes\"), which served as mathematical precursors to backpropagation.",
+   "sources": []
+  },
+  {
+   "claim": "Stuart Dreyfus gave a simplified derivation based on the chain rule in 1962.",
+   "signal": "CONFIRMED",
+   "fact": "In 1962, Stuart Dreyfus published a simpler derivation of early backpropagation-style gradient methods for multi-stage systems based solely on the chain rule.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzbMGpVZ8R265bukTiNQFw7Q6Dp7YN1OyXuCpoYcG-9dauCHrrBHVFwJjja0kS_WycziG0IGkn_jbx8ZdZ65_IIrhwTMZi-W0ttWG7_O5EA97U0mhS7F4CH2ShvqazueifE6E="
+    },
+    {
+     "title": "kroneckerwallis.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeLDg5-g8IPJ7Uuto-EYH0omabPYraid0spHgjUOZCYpk6zQvRUw8LqUG6Z6AQFNvKhyGRhsLKhBFbMFyScQS-CAV6eS49bw10mH9FshwPiF-NxUgP93O1MonQz_hHvrJNq2WVw8VfQLJnCRKDa8Ud_bt9"
+    }
+   ]
+  },
+  {
+   "claim": "Seppo Linnainmaa published a master's thesis describing a general method for automatic differentiation in the reverse mode in 1970.",
+   "signal": "CONFIRMED",
+   "fact": "In his 1970 master's thesis at the University of Helsinki, Finnish mathematician Seppo Linnainmaa introduced the reverse mode of automatic differentiation.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKUoIs8wwAo8mY19aPDDKBBIHIeiBh_mGt6QwkQ-jXhX7T2fAuwvrt5UfkZbn1hSo1me6h9ewhvkrEH1nIamqzxrPLJ6HgdhxmngU4pFXtUVo62J640cikXGef4Ly_Wk-1CvJz"
+    }
+   ]
+  },
+  {
+   "claim": "Paul Werbos independently proposed applying backpropagation to neural networks in his 1974 doctoral dissertation.",
+   "signal": "CONFIRMED",
+   "fact": "Paul Werbos introduced the backpropagation algorithm for training artificial neural networks in his 1974 Harvard doctoral dissertation titled *\"Beyond Regression: New Tools for Prediction and Analysis in the Behavioral Sciences\"*.",
+   "sources": []
+  },
+  {
+   "claim": "David Rumelhart, Geoffrey Hinton, and Ronald Williams published a paper demonstrating backpropagation on distributed representations in 1986.",
+   "signal": "CONFIRMED",
+   "fact": "In 1986, David Rumelhart, Geoffrey Hinton, and Ronald Williams published their landmark paper \"Learning representations by back-propagating errors,\" demonstrating how backpropagation could train multi-layer networks to learn internal representations.",
+   "sources": [
+    {
+     "title": "umontreal.ca",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzWwYaP_81kY9obeDH2Yo1_7zkvJegl3ZbM0nBSewNuVIaBje4k3IRW_8IkQhEoBbLUgD4Xowqq_sXjXmK7nNFvzJk-lDeF_SQ39nYgD9ipbY8O_yE_rqRwm1VC95o9t-VlNlzGDdyX7Mb5p-YZbfU0EZmKpytBtG6lU42M64="
+    },
+    {
+     "title": "mbrenndoerfer.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNb0uLpUhNbu6dVXJQeKLVOJlOvGA8LriJ9LDOPBkZIXZW0N96bZw1Q2l-BuXG21b1YxNE_ABWFZLWm3hbU1Q8--WDSyc_b2A7H-cHVooO3mqWamq71rn2YyKcgPgLV7tSFZMZLNsc_hQRGrnS7rBAnhwxiTSq7xPYra-xzOTtW8sCCqqCu4A2BoWsYNhiapEh3ypowGfH0rU9VA=="
+    }
+   ]
+  },
+  {
+   "claim": "Backpropagation relies on the chain rule of calculus to distribute error contributions across layers.",
+   "signal": "CONFIRMED",
+   "fact": "The backpropagation algorithm computes the gradient of the loss function with respect to each weight by systematically applying the chain rule of calculus backward through the network layers.",
+   "sources": [
+    {
+     "title": "toronto.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHBE4bKQAAZDMug3MsogqFbwxND8tPGHcMjpzolspaG2j8lmJZCeUp6odqhZdZB11euFxzbCGociBIs3IiM-XpPim50Zueq2LcB2l1uGoN2cDSbvxiYKukKfjjntlA-gPyfWOq1be9k9cgW3HKYUI4SE5WKoqJL6oZTVw4vS6ME2OpyUjAq-sVsn21OX5KlaI="
+    },
+    {
+     "title": "scifunlab.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdibJHt_Y_vLLMa0GizPl88HdTZWzkSPmjKIIagv7hKpTIZMBibaK_brV2YkC5XUmD2xL06W0saB2NYvwG0wvKOaUVCno3tz0cgTt8SWKOzfGh0LseyG3f4Eb9PHuvB8tAZj3qvjN8AP3HeYYQsSph2Llz1MXnj_cG"
+    }
+   ]
+  },
+  {
+   "claim": "Backpropagation computes the gradient of the loss with respect to every weight by applying the chain rule in two passes.",
+   "signal": "CONFIRMED",
+   "fact": "Training a neural network via backpropagation involves two main phases—a forward pass to compute the network's output and loss, followed by a backward pass that applies the chain rule of calculus to efficiently compute the gradient of the loss with respect to every weight.",
+   "sources": [
+    {
+     "title": "qed-app.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHP8pDHDxy0PbhwjPo8VAugj4yUROQmmNdtC87c2V46ixvelYjojJPSq1EZvt4t6sZNd3914sfZiiiNfgB8WpXDHI0tkzg457Tkbkp8gpclwAckBxo9lV-hNg3p6Nq823fEVEmmTmnR16c5RtZtdBSk"
+    },
+    {
+     "title": "mindstudio.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQyt_WLFbclNSrzERQLCV_JgOesmzfQxj3IBXdvZB5YRQHeBAeWMebTGQV-_VAGI-f1aMOyFg90_2Em4ouqR-Oq3stGIsZbvu4_rPbRXZhEH7wFWzi31U-OSgmEOtEDMIvLhDlpsUJtgJFgInYG6pcpOHkthIeQ3r8FI3Ai8xbdx1F2ExVYg=="
+    }
+   ]
+  }
+ ]
+}

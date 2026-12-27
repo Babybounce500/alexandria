@@ -1,0 +1,123 @@
+{
+ "id": "artificial-intelligence-ai-foundations",
+ "title": "AI: Foundations",
+ "checked": "2026-12-27 03:22:23",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Norbert Wiener named cybernetics in 1948.",
+   "signal": "CONFIRMED",
+   "fact": "Norbert Wiener coined and popularized the term \"cybernetics\" in his landmark 1948 book, *Cybernetics: Or Control and Communication in the Animal and the Machine*, drawing it from the Greek word for a steersman (*kybernētēs*).",
+   "sources": [
+    {
+     "title": "brainmaster.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn3Urbu2cmXrGnecbHsgLUkiM-m-6pPL04s1IVlyaHDSV-cnQYTg_HuZyeJOLtRCBjmbQ7d1Jt3nGiMOgOj0nSgLwtAikYd19eBG1FKqClYRtstq89RXazgwLqlBCnGJ-xWLm-aaXONZ_ETjz4lf1FqHUv2qaOiUgQRiM="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUxvmrsDQ_yk_jJYVe8KrZLTf2dJMOSwd5n4Xx2y8l7FdDvtr2VoDiyzIZV1O7-RcNjjVP2pe3Axy5CN-Di2bYzrpJUU7viQ_udLPrPaKII5-vYpmIGWf7WsoxvH4w"
+    }
+   ]
+  },
+  {
+   "claim": "John McCarthy and Patrick Hayes identified the frame problem in 1969.",
+   "signal": "CONFIRMED",
+   "fact": "John McCarthy and Patrick J. Hayes formally identified and defined the frame problem in their seminal 1969 paper, \"Some Philosophical Problems from the Standpoint of Artificial Intelligence\".",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZQOujH3nyWvAGGw8WEaDj8uXd3yrrDEMmxm0PmK7wigZsg3sxZIOQMWO1lv0e2OHvtZzLa98xr19GmRfWrj5l7-y7fOiUsEcSjQ6waZippR2_5NLxKLTGb4BoTnxEQtCB"
+    }
+   ]
+  },
+  {
+   "claim": "Warren McCulloch and Walter Pitts proposed a mathematical neuron in 1943.",
+   "signal": "CONFIRMED",
+   "fact": "In 1943, Warren McCulloch and Walter Pitts published their seminal paper \"A Logical Calculus of the Ideas Immanent in Nervous Activity,\" introducing the first mathematical model of an artificial neuron.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPDJAcXeTDN1-sUYr5mA04c1ZNUVa_hkyuLZXijbrpd2qqPVA3vkRrRbe0sD83pWsMCJSZ2JK94KUV6QuefKCOWb5DNtaBB78mAxWuV9xTVVJCwF4XAfLnDtjcyjGTRj6DxUykx9KU7PG27jUasusKn_5DP1UUItJaB3-2kAlqttXyEA17yid5a1hpHMpZH5o="
+    }
+   ]
+  },
+  {
+   "claim": "Frank Rosenblatt proposed the perceptron in 1958.",
+   "signal": "CONFIRMED",
+   "fact": "In 1958, psychologist Frank Rosenblatt proposed the perceptron, introducing it as a foundational artificial neural network model in his paper \"The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain\".",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGb6KMUDgQMvu4Ljpp9_a2W8iRiq-Qmq7BEXVfwj-Ximx6uHyrVlA3b-G3M33pUmcFaFm14mCrWxlu_IJbgX-isT0MA_M1oYrzDxCxFoUXuKX0zTo4reIDC8PgCAUAsvkw="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUH_U2qbhox9fx1oaBvgtYs7zkta_EjFJ6pmbLdhNUGL1w2Eig-Nek9C156lWmZ9I_htzTJPqjJa8sanTYBchJ8Sq9jFdxybP1oD2wlmPKqlcahaGwG-yMTlN03Potr6CRExGO2H1AdyhcvVhBFABqSGnFaSbdu8zoeNsKGluZmYq-DNPPPIZTPpZTvxlL"
+    }
+   ]
+  },
+  {
+   "claim": "The backpropagation algorithm was popularised in 1986.",
+   "signal": "CONFIRMED",
+   "fact": "Although earlier versions and mathematical foundations were developed previously, the backpropagation algorithm was widely popularized in 1986 by David Rumelhart, Geoffrey Hinton, and Ronald Williams in their seminal paper demonstrating how it could effectively train multi-layer neural networks.",
+   "sources": [
+    {
+     "title": "mindstudio.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHmCUccrcvS2ajQOaoUN7wb7enVmnSqnwHWovzK8kgnZHKf68bqODNYIcWdOTxn6TkLFkaWjoLjm2ZzUWxawoDqGJ5EtZfPgmk_GI3gUo93tHdzWF2Ehuc5mXzj1fkm_uMcqh2_yeUFIZ4dxcy3tRzks1f06T0q6eDx-VyvtjW61ivJJssHmg="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrkvpPw12l00ySnPVMC9kQGk4vZTJnGciuL1LwqGbKx_gLzflqOEaB4BtpDG5vIckKQyYS0NWsY5cqF-1EJFNZXZyWFmZH5wrlUCWV7xOQyQhkb2X8zGeSLQWxY3G11q1s-ic5Acl3x3cWxb5JHt7xX5xhkqfUeEX_3YVn0X4nHLsdF-pvVB_FpRqi7oDPr-s5qeEhovlz"
+    }
+   ]
+  },
+  {
+   "claim": "Leslie Valiant introduced the probably approximately correct (PAC) learning model in 1984.",
+   "signal": "CONFIRMED",
+   "fact": "Leslie Valiant introduced the probably approximately correct (PAC) learning model in his seminal 1984 paper, \"A Theory of the Learnable\".",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZdmE66IoVTYPxeSN3rnxj3HkKfeR1lyzKf4nYW2-mG4ltiKDpfufeVd_9ckBJClKp1G9WsFc5euCWBR4kVyXBT_ltdVAI4ICMmdb9Q_LRWmeXVdnK2CQbigA31_t-g0G3ipoVk__jeH203-5WmH6ApW73M-vNJ8FnWuEtqsggVGFp3KY-aeq2vHs2EgZDXsyRckOG50i8JK8W4u2AB8VIe7SWMi-MM48="
+    },
+    {
+     "title": "semanticscholar.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEx2YMiv7KReNitmsfwQMJWqhNsVrXNkCuqM1a4u2twXn9yr90EkpDwiCjdRL-qxbrw1NK9l7pK7m71ZcNsK6_BXPoSShG7kQmbEbz5xqym7TyjRR9Xa6kWo5FelFS7AlrGvq1MQ7Aa3gRraDprjjS9cJroRAu2QiggELD3HnuzhA5uGuvgXFq4aQ57jNBjYGUddkMtjEJ99RNv0tnpmziDJl0fEtlH"
+    }
+   ]
+  },
+  {
+   "claim": "Vladimir Vapnik and Alexey Chervonenkis developed Vapnik-Chervonenkis theory from the late 1960s.",
+   "signal": "CONFIRMED",
+   "fact": "Vladimir Vapnik and Alexey Chervonenkis developed Vapnik-Chervonenkis (VC) theory beginning in the 1960s, notably presenting fundamental proofs regarding uniform convergence and empirical processes in 1968.",
+   "sources": [
+    {
+     "title": "ipu.ru",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmX3gp8NdGKDr6ZyawJSzOhAj2YO1FJjE-S1Vy0A-07sHU5uK9BOtjJeTACT767YWImkJV7PQWASznbGpZDNmbhQ7DhI1li6OPBNQ7ekX-tY2AEiO9qg=="
+    },
+    {
+     "title": "eraofai.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeHQ_3OtrJywzZL_tl_00be9FwnKYqwefkpIe5mF_wp96grwwupiE4bwDW7p_gMPbjpYC96L353-Gb5nyZll0n9zjFPTfaSuJfHGzXR-c3XJf5UmVzs-6GZBWxZXXhTTOLU-uuSGeGaH-I__IVKPXV3w=="
+    }
+   ]
+  },
+  {
+   "claim": "Bayesian networks represent variables and their conditional dependencies through directed acyclic graphs.",
+   "signal": "CONFIRMED",
+   "fact": "Bayesian networks are probabilistic graphical models that represent a set of random variables and their conditional dependencies using a directed acyclic graph (DAG).",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8lbVOR6FseIY9DhBGaxDMzfWuWiTpnHcZEL9vk281ammy6S-YdrVtD7rqmnhkeNNhabrnXaGylp94TuW7nzFdBNuqxWBNEw_r9o9B44YiOg-AVbWdnSel7eC8AH0otpn5y69-"
+    },
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIQgVus76P3nmfgh1vC9qxBtW4J3P-FlqVDObLykba2Fly2fPne-M5x9Ng4pWU1BJzigahuso5jI0DRBfgW7rwzUkGlSwerCDt5Z4shW_lyH_pxGdQv8Pe1j5Img6nd68="
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "id": "artificial-intelligence-language-models-reasoning-models",
+ "title": "Reasoning Models",
+ "checked": "2026-12-27 03:29:20",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "In 2022 Jason Wei and colleagues showed that prompting a large model to write out intermediate steps improved results on arithmetic and commonsense tasks.",
+   "signal": "CONFIRMED",
+   "fact": "In 2022, Jason Wei and colleagues published a paper showing that chain-of-thought prompting—instructing large language models to generate a series of intermediate natural language reasoning steps—significantly improves performance on arithmetic, commonsense, and symbolic reasoning tasks.",
+   "sources": [
+    {
+     "title": "aiooze.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFofAcHkvVFhGauGeuJDZruGpiikKXrNGYjzIpLSnFFLAFSkg3IisAGn2UY9oYqWqyUz_aEqLZ_Oy4YDr2BUHBuTaajeTgfcocshPvLdQog_VgEyjD3GE3lecO0nI3ZJI4u1Kl5ezCetXqCNw=="
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGs3dCPMXU8FbFjkiVkZmPgR1dtXfXYPzZVFwDyBPJeSAZTmKlc7vj8s9tZBnXw7xqb9aLTE61XxeVgMCLLZO-a_1k2ta8tUKqkjuDawIcVL2YdCWw="
+    }
+   ]
+  },
+  {
+   "claim": "OpenAI released o1 in September 2024 as the first widely known model trained with reinforcement learning to reason at length.",
+   "signal": "CONFIRMED",
+   "fact": "OpenAI released the o1 model series (initially as o1-preview and o1-mini) on September 12, 2024, as the first widely known models trained with large-scale reinforcement learning to perform complex reasoning via an internal chain of thought.",
+   "sources": [
+    {
+     "title": "openai.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvfeCIp7HbrlLegDJ6iFVI6IPadTUAgLnVEtKp7kbRHbZuzQ7tdAyXOrHCqdezBYeaavUFuP7KGA5tictOzSqRO21dhoB5WpaIQW0pXag33wKCbBZKjFtsLF9gC-CagVa5vSkPbBUYq6uSsg=="
+    },
+    {
+     "title": "vivarium.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNc4gY_X1TllcUXiJyirPkdl9Ca0wTo0gI3Ebd_OU2pO3e9Y__CN2GKXAqVbMDT3GUf2jOli52l4B1FB-7jO3nTcvZJTtM72aDQCzuBN2QBnEfaJjaqH2WCDU="
+    }
+   ]
+  },
+  {
+   "claim": "DeepSeek-R1 was released in January 2025 with open weights and a published training recipe.",
+   "signal": "CONFIRMED",
+   "fact": "DeepSeek-R1 was released on January 20, 2025, with open weights under an MIT license alongside a published technical report detailing its training recipe.",
+   "sources": [
+    {
+     "title": "deepseek.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhg0PQAvIFnvIkD4GjEoQlsCKhzltnEbwtTeHgsJ2OCoiNGgKgn3FaOACqfdVgMJ-s6DhFHEmOXeiwSebQfcLb32RwKfPQ3ulWrRhMNOcwad0idwY1m9YLcxb5Ri0RbsWycqw="
+    },
+    {
+     "title": "deepnoodle.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQmy2naDpE9l1QgjXm1GepE31aG_Ma4WrzCG6wNudg1J2Y_rkCQ4GaR4ELR_AzZiX3rDaLQOutprxIXFL8Qj3Xh_KabLjj0y15ASq9WeEWxPM196v4zkjD-u675VfikNwByFRfHlHGIKl6OSF9mNF16g=="
+    }
+   ]
+  },
+  {
+   "claim": "Reasoning models are language models trained to produce an extended chain of intermediate reasoning before giving a final answer.",
+   "signal": "CONFIRMED",
+   "fact": "Reasoning models (also known as large reasoning models) are large language models fine-tuned using reinforcement learning and specialized training to generate an extended chain of intermediate reasoning steps—such as thinking tokens or reasoning traces—before producing a final answer.",
+   "sources": [
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrr7K8KlV9glrCM4WSIjh0tDCJO_XvcZQilIx_hyjZRblu4DJUNDdge8HC2bqxl22QjznPVFVip9TxUY5v0tUrzMVHj5bq7FzQoHADXI59pI373G3TR5HmK-skE4bf1OiWyLH63Ck="
+    },
+    {
+     "title": "acingai.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGnHBaQPiZ08kvjf23135fKSQH-aD6RB6m5xXUJwW2_BVKp8LF_tdeBW9s_T036Okz4_LGaCG8GtTHG32CfH45BHVYZakirPzosJ-g8FHiyi5fR6-JhbP-M2AjxhZQS2j_9KRHTsQuu9AFyOlHYtdNer-GW_tOuKlkV_LMYg=="
+    },
+    {
+     "title": "santageai.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlRg8ZHg3YkScNooGFjhkB7Cxwn09aso2-g1AdZXGMPtNiWE7inthF5bsgL9J6BK-5QOowdKw5XLCD8Y1zPpoqAs0ITYrwK7l8VYxI1xRp8KDXwnJ0JEzDy67YKnhxiwFRATlRO9OOiWPNww=="
+    }
+   ]
+  },
+  {
+   "claim": "Reasoning models are usually ordinary large language models further trained with reinforcement learning.",
+   "signal": "CONFIRMED",
+   "fact": "Reasoning models (or Large Reasoning Models) are built by taking standard, pre-trained large language models and applying post-training techniques—most notably reinforcement learning—to enable step-by-step chain-of-thought problem solving.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGx3LlGQSrWFnQxmvUGJzzhJhE1ExGF5X-aA7X5VTFUYoNDVFK4YzZQkjFoX_o9w-3qdhouROwlfhGon9rpbUomxnlLDUXlPTztIs2TFghXRm4v0zoFL5y9wA4xmXwm06hmNEM="
+    },
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHj6G2z_hR9x74tvZzt1apJWceIZV1Wmo4LPX0gsV0J65yzJR3gqO-I0UdKc-eqQofZRludiZTOU-a3voUiRw1Djw0FvuokKaPx96_LQG7ZyedbfzjtHr06aHLJyZBG4huR_2G1R4g="
+    },
+    {
+     "title": "vercel.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoj3dIJeY2CGQNrbXZDTzqYGsFwipai3u_Uk1Iivm2fSFqhDRmDUR8oNaB9OClI6akFjqV7cpQOxUbI_C9_PkQ4ddYfNtghxidedv0v43yg0tm6Hn_glwbCWDqjHoTFHRSdxRMZEdVgUWXVQA="
+    }
+   ]
+  },
+  {
+   "claim": "OpenAI's o1 was released in 2024.",
+   "signal": "CONFIRMED",
+   "fact": "OpenAI officially released its o1 reasoning models in 2024, starting with the preview version on September 12, 2024, followed by the general release on December 5, 2024.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv9EPefZRCBVfoVCU_G4bihMyQa0gkTislvCYEFj5aiwAUjixdecB9QCW1vmuMLePe-dapp11ju5i4rBcqHNaYeVfe4vvGjsJcDdg9UX2zSf65oclVwC_CEMCOWiw="
+    },
+    {
+     "title": "hasbeenreleased.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5Sjyval2Zld7ofqqIvpFDCcvRbPPBONn0PSgfyFnlqmuBS2aT0pjdQBbdbqrhRMVXuscvtHL2I97NvZt57l_YWzixkRazKBJ7ViSz0sbs8EhKs-vPFqADCvUfYlvaCw=="
+    }
+   ]
+  },
+  {
+   "claim": "DeepSeek-R1 was released in 2025.",
+   "signal": "CONFIRMED",
+   "fact": "DeepSeek-R1 was officially released by DeepSeek in January 2025 as an open-weights reasoning model.",
+   "sources": [
+    {
+     "title": "epoch.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNM8QeYEuRS9x90WR33bhjTIC2Ny8nKofo5Ed6T60jeKyvhuZC6RCA_Pi4r6tgsKIkHLr3ggV7J0Hi2au0sFRQeY_Tid-FgmoUI5qgL-wnIjeFKBjuEeEizg=="
+    }
+   ]
+  },
+  {
+   "claim": "Early symbolic AI systems performed reasoning through explicit rules and logical inference engines.",
+   "signal": "CONFIRMED",
+   "fact": "Early symbolic AI systems, such as Allen Newell and Herbert A. Simon’s Logic Theorist (1955), relied on explicit symbolic representations, formal logic, and rule-based inference engines to deduce conclusions.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWMoe7HZtqL2jfApDk4YADtLLfxpbTpfkURhvOTxrqgMZ6iFjKDY0L6aBSI4E2zRnYMqoHQ964PsdnFaYnMbm5rscwBSM667WUJGrAsPnOO6vdb7ydCv-XekPUNa6aKsxZv0Y5yRHpTehPVIQMWP0RxI-8XxDlkMqyFSRA72G2gsjjeylAgHSXaczrIgljBEsbaGZM9fvMtgff35GFdCXaWNqj_SOJqZ1UFg=="
+    },
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfdoWFH0GBYvCYm0ZwhsfV9TeJvcX4Q0B3D0ktoq5p0Q2iDa9ZEV-qb6CPX8m_qy69NjCd0SHvCHlr08gE3PsPFOeLIjzbdgdL_Cl6LL4-6vXyoojNNSeGY5hBRO3wopN1"
+    }
+   ]
+  }
+ ]
+}

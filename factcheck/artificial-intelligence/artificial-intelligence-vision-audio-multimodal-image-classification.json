@@ -1,0 +1,135 @@
+{
+ "id": "artificial-intelligence-vision-audio-multimodal-image-classification",
+ "title": "Image Classification",
+ "checked": "2026-12-27 03:37:50",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The convolutional network AlexNet won the ImageNet challenge in 2012 with a far lower error rate than feature-based systems.",
+   "signal": "CONFIRMED",
+   "fact": "In the 2012 ImageNet Large Scale Visual Recognition Challenge, AlexNet won with a top-5 error rate of 15.3%, significantly outperforming the second-best traditional feature-based entry which scored 26.2%.",
+   "sources": [
+    {
+     "title": "blastarlabs.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdJ-HAqGaCz3KCxH5e9xejs6a-L6AWWYy9HRc6GWzLZz5MnUSk51EAFq93Sh-HN1k4KU7neA2r4aIXxQvAm_Vwpgmv9fvfKnAw03BvrIqCikU-6REkH-yIsV4WyGvw_fN-zKgA9At_"
+    },
+    {
+     "title": "neurohive.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFud8MbCdpTHhyALZ14OLTJOHEsgmAP0i-Wf8_BsGfjCyITiX-Llo-j1AJ8WKTFTrSiTWlq3FC4nozaI57E4Jb0xrFQD0h1_yM6xf53UZuCBUp3WHIEhn1WfNou8q4wi3Qxto7NuZZeWS2AMgJXowbACnQ8tg48UV-rCotmJi2wyxBk74p0qW1jIUTbmg0imWO0VqqtsQcpHth_LIfERQ9aEE7FTSSm"
+    }
+   ]
+  },
+  {
+   "claim": "ResNet was introduced in 2015, featuring residual connections that made very deep networks trainable.",
+   "signal": "CONFIRMED",
+   "fact": "ResNet (Residual Network) was introduced in late 2015 by Kaiming He et al. in their paper \"Deep Residual Learning for Image Recognition,\" utilizing shortcut/residual connections to successfully train very deep architectures.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEz_1oVkaY6ROuk6uTF-WO5k7E_p0WP4dK9t4cMWmLzSfw2Cg8aqxrWAHjnUk23O1DiUq1Fr-IkXLmcESTb59WGn9OQ--DynPjrTo1zs1QhSWN7RVQ9Ec5efmVWqxmsYjvtHraJE6HF3c6aRjvyxOE2KM42aCzNCM9ripT5wXv6YArJDyxzb8pcqYxhtbLY8ZQz0Z9AjiXLPlrs_B1b9cFGk2WPMlcHa68BUJGE8QLPiscPlwI2tP4="
+    },
+    {
+     "title": "deepai.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFU7HZSSviOI_kslImfqzjxpGuzOx_pltyU-viBi9VLc5bmWyuGpPxV8HZeF1txShxe382IomyCOOJV0HTjKxZvzkQK9OI9U2_Sk-ThOhzoYlV7rYYSvw2RTwKq6cGtjoOrqe1viuIiCo5bDcLOo-1NDNm-WBRubLb-26MuZxEmPRM="
+    },
+    {
+     "title": "eliladder.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGC5qv0DdZ5YUZDgTf8lGELn4s-HDjuB3saO2IiGUWGINtVlDpOdOIJ71uvHYP6klBrmywp2qTTCa48wOgftAyY5sPi_yMeaZYHGqYr0Z3quzPV-_J-oZ_ZCjl0n4B8UB93dw=="
+    }
+   ]
+  },
+  {
+   "claim": "The Vision Transformer was introduced in 2020 and divides images into fixed-size patches to process them using self-attention mechanisms.",
+   "signal": "CONFIRMED",
+   "fact": "Introduced in 2020 by Dosovitskiy et al., the Vision Transformer (ViT) splits an input image into non-overlapping, fixed-size patches (such as $16 \\times 16$ pixels) and processes them through a standard Transformer encoder using self-attention mechanisms.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmNftwLX1R5cAQXqTVdaV-CBqXxpq1H9F3C4QjOFEfTgP3Wzgxn8osQyWNYAm4uqYf0kE_VZpQWVi3Z73w2jSkPPoNhmHNroWCDM5f7q_oB-tDUwBNwzXcxlHzR2H39SyiB5rh1RZ7rsg3awlr9afFPilKSC2b1UsT_CvcRJfH4A0hOQZNos6bfI2ny5xXuy8E7QMkfZ8GBkqqfTFFLn1k2P2puaKiSoo_id6HLY0QlE5EQd3fORNTAYSTDOH6MKw="
+    },
+    {
+     "title": "memx.app",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFouhXmO1NmEKh9vh2RtCM81vOnozWE9M4OrlvWslZYkyV4hamYuodvZmc_GG9xCJa9eqfYnD7UuFlwFumI3tFP01e9HdsGZUxTflVtzoBKRukFueQzMxDGSvKwELzjB7pPUVE="
+    },
+    {
+     "title": "bitbootcamp.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsoMSUG_an73g5-ew4_DjMtp9-_Z5FuuLQWCXJjj39JywEtBdMkSIiICpNtfTkQtk5j_bOTwzWYqNQzh20XnVElAYOjrqYkMFTSYeHobG3AFaSGEvYxzCHA16uw93jaGkpqSmL72SGEYuOOLCJKzecBJ6kSgiNkkDu8U4njnYxUf7gG2QRSfU-rgNCZTz_75lu0LHZ"
+    }
+   ]
+  },
+  {
+   "claim": "Cross-entropy loss is commonly used as a loss value during the training of image classification models to measure the difference between predicted probabilities and true labels.",
+   "signal": "CONFIRMED",
+   "fact": "Cross-entropy loss is the standard loss function used in image classification models to quantify the difference between a model's predicted probability distribution and the true class labels.",
+   "sources": [
+    {
+     "title": "huggingface.co",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlsLHFefyUyc4I3qnsLmHFUnYn3JafUHhp1gIOoKA4GkrPh2wPraCMYqNTg2fm8XEQbD4XpwWyHKxt20_w48BZ9BDKM7UgYcpTgjOS399XCNRr9nKpPJH3UH-SyErHAHAOWJtEN8caqH2T3xk6r0ZgpDperDyOgkyKoTSC0BtGDIR41lf0Ww=="
+    },
+    {
+     "title": "computervisiononline.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQ7Y-wHlyw-9TNxkvTe_3Pd4eOSRZw0E1dFSg8mjkDNalOvVOTZCdrJIY0qRFXmuLzv3Q7G5mGaz_IGm6UUK0SoHxaU7qT2efrczVh_A09CaNMgi6bb8JBoLU3Xy-K3YgYsZVWEE4azWucSe6eoe5eSNy3"
+    }
+   ]
+  },
+  {
+   "claim": "Optimization algorithms such as stochastic gradient descent or Adam adjust the model's parameters to minimize loss during training.",
+   "signal": "CONFIRMED",
+   "fact": "Optimization algorithms like stochastic gradient descent (SGD) and Adam iteratively update a model's weights and biases using computed gradients to minimize the loss function during training.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhLi2hMi5Jmarsiqgf0gObzMygMZUG1CFAPkk-cjW9nzvtriet_I1Tbq-yKAq25mkurMWnZgbopgFO2F2N90NuF4Tvv_-tb2tA6pd56Q_cfQFToJkDrGqqCA=="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgwyTwlxW3jFmUNa5e8UhSPzvtlyHEOJQztFGAtH7JYdIJS6TbDSQrYFFoh03UbFHmb3pyLgi8PVc2rDqnrXakKHKwfjWJvaQZOHRQqfXsMz-KwjNyuMSGeWKcIWtzxfgGfLfpvNJ4Lm5HVhIEXuW-kP_CdgOmlC-KB9a773y-RCWOj4CyB4ollMdsNBrvS2YO0_aDMkzM42rZqqfR"
+    }
+   ]
+  },
+  {
+   "claim": "Data augmentation techniques include random cropping, horizontal flipping, rotation, and color jittering to increase dataset diversity.",
+   "signal": "CONFIRMED",
+   "fact": "Standard image classification pipelines widely employ data augmentation techniques—including random cropping, horizontal flipping, rotation, and color jittering—to artificially expand training sets, reduce overfitting, and enhance model generalization.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhNeykyeul1qCxTLhKHTJjT7PpU-aKwgqUUKrF4xGGJ7pWorKEi7n_bHsRjXoifgTZIKDvz_XqojfL5klY1GrnTUTyhjTMsL1umoq5XaPgNtFpTLtW0-6nkA=="
+    },
+    {
+     "title": "d2l.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzya6qGAe9OkttkpLC3ZV9DPp288jmdBljmywSk8JPeiGV7ELOSUCwRMBqncNGuWGJWYqZdMvanCtP12fE7Ao6-D-Ss5Uv_XUoCAGO82fh3nWmMssrwmDwEys5lh-w-7OHdX3P0IPvupwbC_k3KGXc-olm8G0b-ywjc7xSNE264wEm35JC"
+    }
+   ]
+  },
+  {
+   "claim": "Accuracy measures the proportion of correctly classified images in classification performance assessment.",
+   "signal": "CONFIRMED",
+   "fact": "In classification performance assessment, accuracy is defined as the metric that measures the proportion of correctly classified images (or instances) out of the total evaluated.",
+   "sources": [
+    {
+     "title": "ijsci.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6LH4cdqLTQlhaz-b9IO0D4e8kO9k7B_i_onkMj97MJlfhtMKzzgMqXpVcZufQ_fOaZyuewOICcRKDKhzBLFTVq_FIKPpO7WAF0_2uuJ9I68av3Z6s29Cv6Xt6h82qGDZhRKgaIE5wiZyfOoeD9_DB2y1sDn7A1LNniytqOqq5UE7UXRSGS48zx48tv7YK66QI9mg8G3s="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJ9k2ciAYW-hmFsiv0bfNhnIJUvHx400fLojDeNv83LOyBgqG2GUpdR2dxMqUU197b3zRz6slL5QxURGl33RJOkRHwQsACSlwFgTftUeFd2FItQB-ywGUaovNGn7vd-8BG1DdxpZRzQ2zwbJLfPyrrTvI5P2nNRCUOL1LG-qhqLfw1W4aW5IhANu61ZImI"
+    }
+   ]
+  },
+  {
+   "claim": "The F1 score provides a harmonic mean of precision and recall for classification models.",
+   "signal": "CONFIRMED",
+   "fact": "The F1 score is calculated as the harmonic mean of precision and recall, serving as a balanced evaluation metric for classification models.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrvDZQCl-jqfHeaEI2hxtoExVTTEja81GBtd1RNUDHoEhz4_2T2bHTaUU8-5dGYAnyMqskC-Og3iKV52uyeoDnCbeYCfosSCCksQss6IoKRbp9HmGLdwwG8ODA"
+    }
+   ]
+  }
+ ]
+}

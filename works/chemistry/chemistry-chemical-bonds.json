@@ -1,0 +1,23 @@
+{
+ "id": "chemistry-chemical-bonds",
+ "title": "Chemical Bonds",
+ "path": [
+  "Chemistry",
+  "Chemical Bonds"
+ ],
+ "tier": "normal",
+ "markdown": "Chemical bonds are the lasting attractions between atoms, ions, or molecules that enable the formation of chemical compounds. These interactions arise from electrostatic forces between charged particles and from the sharing or transfer of electrons. The strength and geometry of bonds determine the physical and chemical properties of substances, including melting point, solubility, reactivity, and molecular shape.\n\n## Ionic bonding\n\nIonic bonding occurs when one atom transfers one or more electrons to another atom, producing positively charged cations and negatively charged anions. The resulting electrostatic attraction holds the ions together in a crystal lattice. This type of bond typically forms between metals and nonmetals with large differences in electronegativity. Ionic compounds are generally hard, brittle solids with high melting points and conduct electricity when molten or dissolved in water, but not in the solid state.\n\n## Covalent bonding\n\nCovalent bonding involves the sharing of electron pairs between atoms, usually between nonmetals. A single covalent bond consists of one shared pair, while double and triple bonds involve two and three shared pairs respectively. Shared electrons occupy molecular orbitals that extend over both nuclei, lowering the potential energy of the system. Covalent compounds may exist as discrete molecules, such as water and methane, or as extended covalent networks, such as diamond and silicon dioxide. Bond polarity depends on the difference in electronegativity between the bonded atoms; equal sharing produces nonpolar bonds, while unequal sharing produces polar bonds.\n\n## Metallic bonding\n\nMetallic bonding is found in metals and alloys, where valence electrons are delocalized across a lattice of positively charged metal ions. The mobile electron sea screens the repulsion between ion cores and provides cohesion, giving metals characteristic properties such as electrical and thermal conductivity, malleability, ductility, and metallic luster. The strength of metallic bonding varies with the number of delocalized electrons and the size of the metal ions.\n\n## Hydrogen bonding\n\nHydrogen bonding is a strong intermolecular attraction that occurs when a hydrogen atom covalently bonded to a highly electronegative atom—typically nitrogen, oxygen, or fluorine—is attracted to a lone pair on another electronegative atom. Although weaker than covalent or ionic bonds, hydrogen bonds significantly influence the structure and behavior of many substances. They account for the unusually high boiling point of water relative to other group 16 hydrides, the secondary structure of proteins such as alpha helices and beta sheets, and the base pairing in DNA.\n\n## Bond theories and models\n\nSeveral models describe chemical bonding. Lewis structures represent valence electrons as dots and bonds as shared pairs, following the octet rule for many main-group elements. Valence bond theory explains bonding through the overlap of atomic orbitals and the hybridization of orbitals to account for molecular geometry. Molecular orbital theory describes electrons as occupying orbitals spread over the entire molecule, with bonding, antibonding, and nonbonding orbitals determined by orbital symmetry and energy. Electronegativity scales, such as the Pauling scale, quantify an atom’s tendency to attract shared electrons and help predict bond polarity.\n\n## Bond characteristics\n\nBond length is the equilibrium distance between the nuclei of two bonded atoms, while bond energy is the energy required to break a bond homolytically in the gas phase. Generally, shorter bonds are stronger, and bond strength increases from single to double to triple bonds between the same pair of elements. Bond angles describe the spatial arrangement of atoms around a central atom and are influenced by electron-pair repulsion, as described by valence shell electron pair repulsion theory. Formal charge and oxidation state are bookkeeping tools used to track electron distribution in Lewis structures and redox reactions, respectively.",
+ "related": [
+  "Atom",
+  "Molecule",
+  "Electronegativity",
+  "Intermolecular force",
+  "Crystal lattice",
+  "Oxidation state"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 03:44:43",
+ "gate_problems": []
+}

@@ -1,0 +1,127 @@
+{
+ "id": "artificial-intelligence-machine-learning-machine-learning",
+ "title": "Machine Learning",
+ "checked": "2026-12-27 03:31:41",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Arthur Samuel coined the term \"machine learning\" in 1959 to describe systems that learn from experience.",
+   "signal": "CONFIRMED",
+   "fact": "American computer scientist Arthur Samuel coined the term \"machine learning\" in 1959 while developing a pioneering checkers-playing program at IBM.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4RzUFwHBTDBBQwE8JK0MqDxYgOpDRHY_abEcmaZnnumTfi4Q68Qj7HaUWHiuVZey3DQ8ZoI-pe_z_9LUdpiW38XG2OBjikM35YzvRYAAb0LBYTeO5D_Y__jZWQj0O6fMYGlkz"
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzfsta3N8OjNVVYzuGj9WmH8OPplskY7Otti3uv4gu6mRDYDVA8AurSEWOQS8CE_vJPgG3KHRqG7pvUgcqwAfwZZuCEJ6LeOZsGel9fN72ml4Ej883XdONjRzdAwAjDgCpamk2RTsn7dUn5Tc_Vmsljyq0I8zX"
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWW3I6bhXVoo7fyzvqYN7dotXMKI5K6fpEidA-LgfIKc3WFgNxzzJFcuu31kzx9HtrMPEo2-bStYWldz08AAwWra---woMIVynusamu71M1DhlJcKOldr8xerkAWfhTP6waJeDXEdErG-dJkbKkED5edFAixEmuYTt6Q=="
+    }
+   ]
+  },
+  {
+   "claim": "Frank Rosenblatt introduced the perceptron, an early trainable neural model, in 1958.",
+   "signal": "CONFIRMED",
+   "fact": "Frank Rosenblatt introduced the perceptron in his foundational 1958 research paper, titled \"The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain\".",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8LnxkqvC_mD4z2DGjkZe9g-A23yUGrdx7m4Gd4LyQ2kTm-tdclrzOvaqlI-tl6O7ERnvGYwJSPCbcU42DUBLgpk-Wl1WWfHWQCp9Rjr14j-Q4a7NKuAmDF4HAnFfTmFVH"
+    }
+   ]
+  },
+  {
+   "claim": "Marvin Minsky and Seymour Papert published the book Perceptrons in 1969.",
+   "signal": "CONFIRMED",
+   "fact": "Marvin Minsky and Seymour Papert published their influential book *Perceptrons: An Introduction to Computational Geometry* in 1969.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFg1SrpajxbVCE7f9nBwsPUH5xG9rlw27X3IGrJA3hCfwSROlh41z9lJVpc-6zBhGPdAd_rQ8kgUNDpdQm8R4NLcKMlqs4YD9ryLxsdQ5dj99i13kVG21FBChuj3wyLJboPYcJZC70="
+    }
+   ]
+  },
+  {
+   "claim": "David Rumelhart, Geoffrey Hinton, and Ronald Williams popularized backpropagation in 1986.",
+   "signal": "CONFIRMED",
+   "fact": "In 1986, David Rumelhart, Geoffrey Hinton, and Ronald Williams published their landmark paper \"Learning representations by back-propagating errors,\" which popularized the backpropagation algorithm for training multi-layer neural networks.",
+   "sources": [
+    {
+     "title": "mbrenndoerfer.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOqzMJ-KvIc7c_VGg47jUXADZR3fBH1EqCeCiU05ibeQW_ZlpmMlqExmnuAc_uvzYpntnRi228g63q5YMjgLyAXUzixMNMm9mdco0wZ6_oF7S74tqR1XjsD92lvAy92BGy1T73W28ipHfCt71Dbbon7NfNSaBaVi0kW1ZS5rp0W6iSxpkgbCZb3duULLIgMMU7k21_rO-CJ2--nA=="
+    },
+    {
+     "title": "umontreal.ca",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5H8J6gkzPy7mgCdxxRXJTko7eh5frr9oZ4LVCb0IlC6YFcvFcLta_Hw4I__kWv1pm_UiAnbXJxYsHR_QrYISPzNC-FQA0WbvrgWBaCS5pgMHfV9LwzvxleRTMt6BCaYHqEDXMgkKbrsWU7J34DUOh8XYIaJoH0-EZgMdLZB4="
+    }
+   ]
+  },
+  {
+   "claim": "The AlexNet image classifier won the ImageNet competition around 2012 by a wide margin.",
+   "signal": "CONFIRMED",
+   "fact": "AlexNet won the ImageNet Large Scale Visual Recognition Challenge in 2012 with a top-5 error rate of 15.3%, significantly outperforming the second-place runner-up entry which had an error rate of 26.2%.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtqzxYDxwCn3i3HDBkN_zvow1vQxQ1Ea6HS2deufZ69t6MSAeqU0kWhY0azdCYq2u1EvgpKpitsauc78UhTDD0LZpFBklNKGlhdYqMOgZo-zS2Z66u60Rtc3s="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQLTCJBxehpABaAoueodgBgfX50Y9RNj4yDDzP6MruVYLAM5xpPju21SrwsTq_f1wpd3v5HsEhvI2AaJvsf6qpvXq-wpUuVb6-u7ZeSK9HzRpqLm5yTBQlueJ-agqzae458RN0Srp35oFaRKYkP3MIs9gynK6745a44yeOnZVV"
+    }
+   ]
+  },
+  {
+   "claim": "Supervised learning uses labeled training data where each example consists of an input paired with a desired output.",
+   "signal": "CONFIRMED",
+   "fact": "Supervised learning is a machine learning paradigm that relies on labeled training datasets consisting of input-output pairs, where each example is explicitly paired with a desired target output or ground truth.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQET1z3m_5iHNIcNXve9i5xqGsyZHMxnkgP0VY4I-e4UlnoOqagpIkyaAfTCIMg2Ug8GScWokCJySyYwrxt6u335o7JK5Z0vn_WbcV7WH56o-dEcqis1ZNS8BqY2mn2KXTfOnrUg29M="
+    },
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSjV42lf4lRpZ2ugtbixbI6uOPrDB4YvyYo8RGA11e32JmC17WB0SZzt7R4aIxF_mPpB-tthsQl9oSBT_YHZpN6jSH5t8cIqgMxQkyEJDE-t9Eb0K-v3MEpV7XpgQflr1JGSxGbv6oWJ4="
+    }
+   ]
+  },
+  {
+   "claim": "Unsupervised learning works with unlabeled data and seeks to discover hidden structures such as groups, clusters, or low-dimensional representations.",
+   "signal": "CONFIRMED",
+   "fact": "Unsupervised learning relies on algorithms to analyze and process unlabeled data sets, using core techniques like clustering and dimensionality reduction to discover hidden structures and patterns without human intervention.",
+   "sources": [
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3KIJJL8KYxf0gM3XZ3ZmU0LCod1l2D99JY6NcO8bn1vCoQbf1-Rmh01gTzvjJhDQPHoSPpTLOh9Uyy7ewaSblcLeO4e273c_0ghntQGWhbwIFHztZGz4M2AxmH0cya3EmQMCd7MZMFAPdIqw="
+    },
+    {
+     "title": "ovhcloud.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo8w-T0Jwl9_ulRbSLQQ_GJmg5cWEzmlM5i08LG8y3r5lqGaA3nsm92snlRs5j-IovmhRBO2St0QThPF8UvdPr24WkT-LfeZz3k2YA8gIE-MgzNNxO2lG9dwIMw3dTQWRShCVMDXENPwQ81rPkWv6j50vE-y0Y"
+    }
+   ]
+  },
+  {
+   "claim": "Overfitting occurs when a model memorizes training data and fails to generalize to unseen examples.",
+   "signal": "CONFIRMED",
+   "fact": "Overfitting happens when a machine learning model learns the training data too closely, including noise and random details, meaning it fails to generalize to new, unseen data.",
+   "sources": [
+    {
+     "title": "stanford.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjuDNuYBONA-54RrZPgbpxfGuVrOOwDY1p-8C2wL3M5A9U1LwB4MaqnfCwqqhq8S2X5P4XWT1TOdAaCV0rvY3eilNXb4kDGQAXKqotRh8QMO8B7AugSHoC88Igwg22mueOkcEm8cO8mLTWiZWUhnAY8A=="
+    },
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9G2hv5b-msTd7BcrWuPnoydRqwWptzjcOsBsorgwbzhX-8_ZUc7ACmz_6u98BaUmVjlMVm1SZDYz1QHJRLoAaOQfbgqNSkXj1gUy40Uz3maFVHeqyWp4hJmxe9gBrqbo0gQD6ZtFP"
+    }
+   ]
+  }
+ ]
+}

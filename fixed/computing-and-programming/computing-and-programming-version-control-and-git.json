@@ -1,0 +1,33 @@
+{
+  "id": "computing-and-programming-version-control-and-git",
+  "title": "Version Control and Git",
+  "path": [
+    "Computing and Programming",
+    "Version Control and Git"
+  ],
+  "tier": "normal",
+  "markdown": "Version control is the practice of tracking and managing changes to files, most commonly source code, over time. Git is a distributed version control system originally created by Linus Torvalds in 2005 to support development of the Linux kernel. Unlike centralized systems, Git gives every developer a complete copy of the project history, allowing work to continue without a network connection and enabling multiple contributors to merge changes independently.\n\n## History\n\nThe first version control systems emerged in the 1970s, with the Source Code Control System developed at Bell Labs and the Revision Control System following in the early 1980s. These early tools tracked changes to individual files rather than entire projects. Concurrent Versions System, introduced in the late 1980s, added support for multiple developers working on the same directory tree, while Subversion, released in 2000, aimed to correct CVS limitations with atomic commits and directory versioning.\n\nGit was created in 2005 after the Linux kernel community lost access to the proprietary BitKeeper system. Linus Torvalds designed Git with an emphasis on speed, data integrity, and support for distributed, non-linear workflows. Junio Hamano took over as maintainer later that year and has remained the project’s principal maintainer. Git’s design stores snapshots of a directory tree rather than recording file-by-file differences, a distinction that shapes how it handles history and merging.\n\n## Core Concepts\n\nA Git repository contains objects, references, and an index. Objects include blobs, which hold file contents; trees, which map filenames to blobs and other trees; commits, which point to a tree and record metadata such as author, timestamp, and parent commits; and tags, which label specific commits. Each object is identified by a SHA-1 hash of its contents, making the history tamper-evident because altering any object changes its identifier.\n\nThe index, also called the staging area, is an intermediate storage area where changes are prepared before they are committed. A commit records a snapshot of the staged files and creates a new point in the project history. Branches are lightweight pointers to commits, allowing developers to switch between lines of development quickly. The default branch in many projects is historically called master, though many hosting services now use main as the default.\n\n## Common Workflows\n\nDevelopers typically begin by cloning a repository, which downloads the full history and checks out a working copy. Changes are made in the working directory, then added to the index with the add command and recorded with commit. The push command sends local commits to a remote repository, while pull fetches and integrates changes from a remote.\n\nBranching supports parallel work. A developer can create a branch for a new feature, make commits on it, and later merge it into the main line of development. Git resolves many merges automatically by finding a common ancestor commit and combining changes. When both sides modify the same part of a file, Git marks a conflict that must be resolved manually before the merge can be completed.\n\nRebasing is an alternative to merging that reapplies a sequence of commits onto a new base commit, producing a linear history. Because rebasing rewrites commit identifiers, it is generally discouraged for branches that have already been shared with other collaborators.\n\n## Distributed Model\n\nGit is distributed, meaning every clone contains the complete project history rather than only the latest files. This allows operations such as committing, viewing history, and comparing revisions to run locally without contacting a server. Synchronization occurs explicitly through push, pull, and fetch operations between repositories.\n\nThere is no enforced central server in Git. Teams often designate one repository as the canonical origin for convenience, but any clone can serve as a source of changes. This model influenced the rise of forking, where a developer copies a repository to propose changes independently, and pull requests, where changes from one repository are reviewed and merged into another.\n\n## Platforms and Ecosystem\n\nWeb-based hosting platforms built around Git became central to software collaboration in the 2010s. GitHub, launched in 2008, added repository hosting, issue tracking, and pull request review on top of Git. GitLab, launched in 2011, offers similar features with options for self-hosting and integrated continuous integration. Bitbucket, operated by Atlassian, supports both Git and Mercurial repositories.\n\nThese platforms provide access control, code review tools, and automated testing pipelines. They do not replace Git itself; rather, they wrap Git repositories with social and administrative features. Desktop clients such as GitKraken, Sourcetree, and GitHub Desktop provide graphical interfaces for users who prefer not to use the command line.\n\n## Comparison with Other Systems\n\nCentralized version control systems such as Subversion and Perforce rely on a single server that stores the authoritative history. Developers check out files, make changes, and commit to the central server. This model simplifies some access-control scenarios but requires network access for most operations and creates a single point of failure.\n\nEarlier distributed systems such as Mercurial and Bazaar emerged around the same time as Git. Mercurial shares Git’s distributed architecture but uses a different command set and internal storage model. Git became dominant in open-source and commercial software development, particularly after the growth of GitHub, though Mercurial remains in use in some projects and organizations.",
+  "related": [
+    "Software development",
+    "Linux kernel",
+    "Source code",
+    "Repository",
+    "Distributed computing",
+    "Concurrent Versions System"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 03:57:31",
+  "gate_problems": [],
+  "fix_notes": [
+    "quellen: keine URL und keine [1]-Zitate (Quellen fehlen)"
+  ],
+  "mech_gate": {
+    "words": 862,
+    "h2_sections": 6,
+    "has_url": false,
+    "has_citation_1": false,
+    "verify_count": 0
+  }
+}

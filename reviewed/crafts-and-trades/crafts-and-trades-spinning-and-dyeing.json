@@ -1,0 +1,29 @@
+{
+  "id": "crafts-and-trades-spinning-and-dyeing",
+  "title": "Spinning and Dyeing",
+  "path": [
+    "Crafts and Trades",
+    "Spinning and Dyeing"
+  ],
+  "tier": "normal",
+  "markdown": "Spinning and dyeing are two sequential textile processes by which raw fibres are converted into coloured yarn suitable for weaving, knitting, or embroidery. Spinning draws out and twists fibres into a continuous thread, while dyeing imparts colour to fibre, yarn, or finished cloth. Both crafts have been practiced since antiquity and were central to household and commercial textile production across many regions before industrialisation.\n\n## Fibre preparation\n\nBefore spinning, raw fibres must be cleaned and aligned. Wool is scoured to remove grease and dirt, then carded or combed to disentangle and parallelise the staples. Flax undergoes retting, breaking, scutching, and hackling to separate long line fibres from short tow. Cotton is ginned to remove seeds and then carded into slivers. Silk filaments are reeled from cocoons after softening the sericin gum in warm water. The quality of preparation affects the evenness, strength, and lustre of the resulting yarn.\n\n## Spinning techniques\n\nHand spinning traditionally uses a spindle or a spinning wheel. A spindle twists fibres by rotating a weighted shaft, while a spinning wheel drives a flyer and bobbin through a treadle mechanism, allowing continuous twisting and winding. The spinner draws out a thin strand of fibre from a prepared bundle, called roving or sliver, and introduces twist to bind the fibres together. The amount of twist determines the yarn’s hardness and elasticity; low-twist yarns are softer and bulkier, while high-twist yarns are smoother and stronger. Yarn may be spun as a single thread or plied by twisting two or more singles together in the opposite direction to balance the yarn and increase durability.\n\n## Dyeing materials and mordants\n\nDyes are derived from plant, animal, mineral, or synthetic sources. Common plant dyes include weld for yellow, madder for red, woad and indigo for blue, and walnut hulls for brown. Animal dyes include kermes and cochineal, an insect dye from the Americas that reached Europe in the sixteenth century, for crimson shades, and Tyrian purple from marine molluscs. Mineral pigments such as ochre and iron-rich earths produce earth tones. Most natural dyes require a mordant to fix the colour to the fibre; alum, iron, tin, and tannin are among the substances historically used. The choice of mordant can shift the final hue, for example turning a yellow dye toward green or olive when iron is present.\n\n## Dyeing processes\n\nDyeing may occur at the fibre, yarn, or cloth stage. In wool dyeing, loose fibre is often dyed before spinning so that differently coloured fibres can be blended into heathered or marled yarns. Yarn dyeing involves winding skeins, immersing them in a heated dye bath, and stirring to ensure even penetration. The dye bath typically contains water, dye stuff, mordant, and sometimes assistants such as cream of tartar or urine to adjust pH. After dyeing, the material is rinsed and dried. Indigo dyeing is distinctive because the dye is insoluble in water and must be reduced in an alkaline vat to a soluble leuco form; the fibre emerges yellow-green and turns blue upon exposure to air as the dye oxidises and fixes to the fibre.\n\n## Tools and equipment\n\nSpinning tools include drop spindles, supported spindles, great wheels, treadle wheels, and later mechanical spinning frames. Dyeing equipment comprises vats or copper kettles for heating the dye bath, stirring sticks, skein winders, drying racks, and thermometers or other means of judging temperature. In larger workshops, dye kitchens feature multiple vats arranged for different colours and fibre types, with drainage and water supply arranged to manage waste liquor.\n\n## Historical development\n\nSpinning and dyeing were domestic crafts in many pre-industrial societies, often performed by women within the household. In medieval Europe, wool spinning and dyeing became organised into guilds in cities such as Florence, Arras, and London, with regulations governing dye quality and apprentice training. The introduction of the spinning wheel in Europe during the Middle Ages increased output compared with the drop spindle. The eighteenth century saw mechanisation through inventions such as the spinning jenny, water frame, and spinning mule, which shifted spinning from homes to factories; James Hargreaves patented the jenny in 1770 after developing it in the mid-1760s, Richard Arkwright's water frame dates from 1769, and Samuel Crompton's mule from 1779. Synthetic dyes, beginning with mauveine, discovered by William Henry Perkin in 1856, gradually replaced many natural dyes in commercial production, though natural dyeing continues in craft and artistic contexts.\n\n## See also\n\n- Weaving and Textiles\n- Leatherworking and Tanning\n- Basket Weaving and Rope Making\n- Ancient Trade and Economy\n- Pottery and Ceramics\n- Medieval Guilds and Towns\n",
+  "related": [
+    "Textile",
+    "Weaving",
+    "Loom",
+    "Mordant",
+    "Natural dye",
+    "Spinning wheel"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 03:26:53",
+  "gate_problems": [],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Neu eingefuegt (ohne Quelle): Jenny/Water Frame/Mule-Daten, Perkin 1856, Koschenille aus Amerika (16. Jh.).",
+    "Roving/Sliver als vorbereitetes Fasergebinde praezisiert."
+  ],
+  "quality": "freigabefaehig"
+}

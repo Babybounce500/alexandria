@@ -1,0 +1,131 @@
+{
+ "id": "artificial-intelligence-deep-learning-mixture-of-experts",
+ "title": "Mixture of Experts",
+ "checked": "2026-12-27 03:23:21",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The Mixture of Experts framework was introduced in 1991 by Robert Jacobs, Michael Jordan, Steven Nowlan, and Geoffrey Hinton.",
+   "signal": "CONFIRMED",
+   "fact": "In 1991, Robert Jacobs, Michael Jordan, Steven Nowlan, and Geoffrey Hinton published the foundational paper \"Adaptive Mixtures of Local Experts\" in the journal *Neural Computation*, introducing the Mixture of Experts framework.",
+   "sources": [
+    {
+     "title": "nih.gov",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1LBz3rWmJflMg_uUxTSmbW950Jo3wftrza6dIQB30g4qV8L4TMMXTvWATgO3uQ9ycF3CwHfrfRotFo3AA7GgoE1anYMwAPx-jeCPkSAP-peJc0vL9jVNIiqfIKhbMKA=="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkvVqzC30pe-vl0Z15pIfyPVRprywPkN9JoeAg1k0TywZKHmzrfPjySYCqinBoeHj1MgnafJblA5OmlY3vJucfL2Ah0wbehM6K5MJHBFC-yMDKDr_GRboF0QtJZFUCDgYcnucR_W0="
+    }
+   ]
+  },
+  {
+   "claim": "Noam Shazeer and colleagues showed in 2017 that sparsely gated expert layers could be inserted between LSTM layers.",
+   "signal": "CONFIRMED",
+   "fact": "In their 2017 paper \"Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer,\" Noam Shazeer and colleagues presented model architectures where a Mixture-of-Experts (MoE) layer was applied convolutionally between stacked LSTM layers.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKRRWxXtWYopuoEgQKnYZt1OFSUpzzcHyck9uRntfSFbS5HB8iZxLF1rdtiM4lOyWeceZgyQqUYksbsMS5YCofPvEmWKqyNOFeRMKE-xqMgDUtVl4oMg=="
+    }
+   ]
+  },
+  {
+   "claim": "Google introduced GShard in 2020 and the Switch Transformer in 2021, applying the mixture of experts idea to transformers.",
+   "signal": "CONFIRMED",
+   "fact": "Google introduced GShard in 2020 to scale Transformer models using a sparsely-gated mixture-of-experts, and followed it up with the Switch Transformer in 2021, which simplified the architecture to a single-expert routing strategy.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFMVUUFtnsnyPyeRpOJJGrGvc4nbhCz3HUV1z8vnd6e3blYkRppY7w3JoYcZJ3PTWZp3s3TsDt6cSxSJAWoH_9CdSCg8jShWrlN9m-ieO_lD2n32jFJw=="
+    },
+    {
+     "title": "intuitivepapers.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwLFoesUQl5iLgUuTgVH3Coz-fh7qBC5QcQx51Jh8VSBot_Ma0RjtsvO6-aY0DWgF0xy6TWrKnaQtiJXqzlA9PEWFWwOmFB5e2ByOC8lkA043L6egHK3lGj0662uUv8wDAhHkc35-Tk1F73akyfpofy759KYKNHduZOy91_6C4QJoYHw=="
+    }
+   ]
+  },
+  {
+   "claim": "Mistral AI released Mixtral 8x7B in 2023 as an open-weight model with eight experts per layer, choosing two per token.",
+   "signal": "CONFIRMED",
+   "fact": "Mistral AI released Mixtral 8x7B in December 2023 as an open-weight sparse mixture-of-experts model where a router network chooses two out of eight experts per layer for each token.",
+   "sources": [
+    {
+     "title": "vivarium.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3TjV-ZCmhbf2BFdLyqaUZH3JfP0JsfTrPOeukiAOkz38QVwZupxCovYArW1EaszhVfYyFR4l9frFILk6S4Gkiupr_mNCm58xPqZ731Pll43gm4nBMynsO9HcBzPVVQiDz5BknWg=="
+    },
+    {
+     "title": "iacompa.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1eXoeT0IJO4wj5s-ni_hRZHdE9GuYgRR9W9UC_zqdTaG6NvSHxtm_IN0n7WbnI975RXx65kdexMjdJS-DaWSVrcdkfLUHj8zgRaYubiMzmdxqm3wFiAyKeRs9tD4RwJCKA3UAgRc="
+    }
+   ]
+  },
+  {
+   "claim": "Hierarchical Mixture of Experts was introduced by Michael Jordan and Robert Jacobs in 1994.",
+   "signal": "CONFIRMED",
+   "fact": "Michael I. Jordan and Robert A. Jacobs introduced the Hierarchical Mixture of Experts (HME) architecture in their seminal 1994 paper titled \"Hierarchical Mixtures of Experts and the EM Algorithm\" published in *Neural Computation*.",
+   "sources": [
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfVyf7yeLRjUTw660P2IZecbpaXQGimCC5qiR7Q9SKlvmkCSFj6O0g76li8QvuzW5t0BTEzZ9vSH4vfUExUFv17E98prpqGNkET5-kqNZrZTWcWe2Ov3-YqZitb3EXXOIX71O3OuozYucpxTPj1S89yqVsgR2hQFI55xI53nn2t4x0yXmRsNiPe4QnoqKNZToh"
+    },
+    {
+     "title": "scirp.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcmKBcQfCI9npqNCwmqhbu7O1P8GL1_2OTnN4ILv8YIRtSOi4FM0d4IMxstteGLK_PMTtAdnwk_htWSx6Uqm75NIdMqMXAGWzrhMG05i4zGs05dNtBYlguB6bm7pIdb_xrjC-5stB-mf-CpJBiePck6_OjutHtQScy"
+    }
+   ]
+  },
+  {
+   "claim": "In modern Mixture of Experts layers, the router typically selects the top-k experts where k equals one or two.",
+   "signal": "CONFIRMED",
+   "fact": "In modern sparse Mixture of Experts architectures, routers commonly utilize top-1 or top-2 gating (such as Google's Switch Transformer using $k=1$ and Mistral's Mixtral 8x7B using $k=2$) to selectively activate only one or two experts per token.",
+   "sources": [
+    {
+     "title": "huggingface.co",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYculcmHPZc4d7N08h_farpbmQ1jeCE1bYN6D1zo74hOJhPoBLpA_E_gFESWmfzNfj0idbcQD5buMZB01eElD0OpkaZV9XRZm2ONc0uEp9o5XlDktj"
+    },
+    {
+     "title": "luiscardoso.dev",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPqjPuwSr8wU_o8q_ZcjWwxiRXjrKmiUMcn0uFCKfeeF2Ix5xAr6pxXW1Eo5j0mXOUIFmb-2pBVTApocIWaDTfvvNqGifBhcZx7fLhszR59sws3uwljFCXyDQsQlM2kGLmNypjEH1XW5Y="
+    }
+   ]
+  },
+  {
+   "claim": "In the Mixtral 8x7B model, two experts are chosen per token out of eight experts per layer.",
+   "signal": "CONFIRMED",
+   "fact": "In the Mixtral 8x7B model released in 2023, each layer consists of 8 feedforward blocks (experts), and a router network chooses two experts to process each token.",
+   "sources": [
+    {
+     "title": "mistral.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnN7vbGA4tFbs9Qh2_Lj5OlH0PwKp98-GYxlJ9xwvmTEdEwDxyDNFKrcNiRk2EX_62ZU7wFs1Ln-5W4bSfCy2QGs8t-0JmCdO9tTOipu2sOUKmshvmvxbRrhl_wuetrBBi"
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9KgstaNQ0mK7bRH1R_Okfi7YFdwhsQTWU0nHJtFW7h2e19LKHZiQ8Spj-u14csmZvbjGDYenxtKQCEk5O34JwfQEt_19kH48-twK7I6bJoFpkWXc07g=="
+    }
+   ]
+  },
+  {
+   "claim": "The original Mixture of Experts formulation was presented in the work titled Adaptive mixtures of local experts.",
+   "signal": "CONFIRMED",
+   "fact": "The original Mixture of Experts formulation was introduced in the 1991 paper titled \"Adaptive mixtures of local experts,\" authored by Robert A. Jacobs, Michael I. Jordan, Steven J. Nowlan, and Geoffrey E. Hinton.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFM9poxwEfLP9OYaGlanlN-mpr-4cj8iC42f__0wuKs6Lic3kClGFRhgV75hIsTdF1kAUo6P8efk8TjTmma_x1HtuAIYIBzR5j-P-oRaXT5-XV_597r2j871SYKTi9Tkr_V-7w56lOMZX4HIPzkhQlwtUx6q1g8APpLsQc="
+    },
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1lkAJVntAWY_6dMcS725B68Fyor_C0Kmc55jUafnNoIYPZzlNj8MskB6GR_D6K-6JTFu8OZ_AVV-Ec1uZgioMPnllVTjggISd32Xs94wMJwgfBKvwtczPr5KJversNHAcgcbE9D0mlWrx4gXmgehrgBpOvgJya_BhA7DHouBZ2OYg0nM7TNgLdOD1"
+    },
+    {
+     "title": "inrialpes.fr",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFisGyy7V32Yd0dH8CMzMUsQ5zGZveUWLrz8lN-md0oGA1R4eE_L4Eb_73nmTv1GSsY9tlPhPkosO_I-h1Z5527BVtKrIznWJDJHIlR6Bfso-89SQLPj3Td-hPTbFgErSaRpcfzIbp_kWxTI8cfEpiDp9JA5fkI1tgQSMIlA=="
+    }
+   ]
+  }
+ ]
+}

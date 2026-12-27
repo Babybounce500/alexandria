@@ -1,0 +1,122 @@
+{
+ "id": "artificial-intelligence-mathematics-for-ai-bayes-theorem",
+ "title": "Bayes' Theorem",
+ "checked": "2026-12-27 03:32:48",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The theorem is named after Thomas Bayes, an English statistician and minister whose work was published posthumously in the eighteenth century.",
+   "signal": "CONFIRMED",
+   "fact": "Named after the English statistician and Presbyterian minister Thomas Bayes, the theorem was found among his papers and published posthumously in the eighteenth century (specifically, in 1763).",
+   "sources": [
+    {
+     "title": "britannica.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJ2G7zSnlvFV8aq-BSyljenHLOUcM6-rxBCwLAzwShYR9B6BxZ9WSL98YaDNtmuSXzK3_zCJ_yl33iqRdh23BiM-rmjkPISCgVXQxDsN0FDMArA7WpCcH4AUM9JEfYgD18Qkde7A=="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwvFI17Ck4h3TSUNMSvaOw7zgy5QJKpsv2g6R3PXHtOVCOb0tEbvLy6HX9u1Ol72e4ABxCiKdVVfuTV24zrIzgW0UkCd7v4f5VYVw-jpOZeGDnnB5eAN_8Pp65ePOoGJ4="
+    }
+   ]
+  },
+  {
+   "claim": "Thomas Bayes presented his ideas in an essay titled \"An Essay towards solving a Problem in the Doctrine of Chances.\"",
+   "signal": "CONFIRMED",
+   "fact": "Thomas Bayes's foundational work on probability was presented posthumously to the Royal Society in 1763 in an essay titled \"An Essay towards solving a Problem in the Doctrine of Chances\".",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE52F9mcGO682XV2p9JXHsKpGFTCBVt6N5CD9I1uAkUs80fuPvlPBsBlcFEvXy-O0hQu3Co4b6dwYp2OB1Yr9CkhaAAWLyqXoPfpXW0di5FzBLh1fDr7hFzEf3b8bL3gNE8VIwCpBndLvkGYF1noWHBN6ckN2p_z3x1hqX8qD4WXDVNrsUf2WdkkJ2M0En2LCa7"
+    },
+    {
+     "title": "scribd.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFn2d5XWoOc3l8wXZZfA81SR9tp74guXdSJom51wfRNsp4NlWlRqs0IcgEY_-nUC2356uqHAJAzvb-fXRFvc7sxwCd9W4d47jutvghiWfrYLkZ5D-3OV3eYBIjKageiHdy9xpqCU025OTV0pn6f4pLGOGqVdD8B69DlvVdV-04syJ3_aTA6uFu-vV-kwmDW8Z2xM-zQfMHVw5glgp7ZsQIrBal4XHMptv41jffQL5VseI1pSmqZZNBMj83vmYDxiT_X8XziClQFv6nV6dWrVqWCZHV-A3KiXYiRXuQUbAyRe84QDk8z3BkCaICBI5sCVF4="
+    }
+   ]
+  },
+  {
+   "claim": "Bayes's essay was read to the Royal Society in 1763 and published in its Philosophical Transactions.",
+   "signal": "CONFIRMED",
+   "fact": "Thomas Bayes's essay, \"An Essay towards Solving a Problem in the Doctrine of Chances,\" was communicated by Richard Price, read to the Royal Society in 1763, and published in volume 53 of its *Philosophical Transactions*.",
+   "sources": [
+    {
+     "title": "scirp.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmYBl63_aySEDBFwq7glsjNIdbLPFymDK9-_cDdvQKqAI4932SyDHhi37_Nzqpkqpu1tSnH3C_Q0quxgve92Gxswl2F0UrF1dLpCK4JgAm_v5XJoRSNKxnncDaQhg69-JzPzLeeyO_tTsiwNEJedSSzwojUjhftFVnaA=="
+    },
+    {
+     "title": "jerrycards.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1MHUAZBERu9vZ-pFkrUs7aejCdW4w-UpWZBgxo43RrcnsY51PvqtC6P7TESnRDcZVNbu5fxLp13N2SGvdYzFsWndVszgLnKHyDnHYH_O8ihn3z1I4OFuRNEWrn29WPj-zH2Hdilisx7jBpQZMyYKcGhujIO7WK-rzMxUsq08CL8NB07m7XUFh9kxx"
+    }
+   ]
+  },
+  {
+   "claim": "Richard Price edited and introduced Bayes's manuscript for publication.",
+   "signal": "CONFIRMED",
+   "fact": "After Thomas Bayes's death, his friend Richard Price edited, supplemented with an appendix and introductory letter, and communicated Bayes's manuscript (\"An Essay towards Solving a Problem in the Doctrine of Chances\") to the Royal Society for publication in 1763.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQ_GyG7q_weh_xYr7ZbkiRLqTL5-VZto4ANGSDf9EcQGThQLuuQ9uZgstORUZyllqVgZwub-0F8jQxkCTePl30q1cVBCNpY4Vyqa_GitJtQ1T39XVONc2UEehqGfkme53OU3lR4mg_lfG9pQe6wsj5WE8absbwFw-wWxz45FRT3SL__CiBrRNMqzd515RT7uZ7"
+    },
+    {
+     "title": "projecteuclid.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7dK3ry9hWwCIsRhDWierUsQl7t7i28nFtQve5mF2rGA4yjWocV4VN42Lxut_omWpSmH2BR_EQ0hOoZYOIpPkqnhwlAUtYUWf7Ps2NyRX5ZCEI7qpF51SezgUezz0Rm_3vRZvLsb_q_X1WC3n-uDjlJaolFwyrnc0zdDE4u65UIQUqLl7HjKAtGBakLdh5q0DtZFlXKAVSFUmFSfy9rEH_e13lIsu060RCBSFKJ6KqdT5TJ2Hx"
+    },
+    {
+     "title": "archive.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDAxdShAGM9p77bFepTJh4COmUj4Z3xXNFidygVT-oTMh34jqBFxBd2bemplDH61pk2NQzcSxISFIvDZD7_baBP-NpL6p32w13WcD-ozuqYqmCt97i1YQgI84xWEKfNvo0YtU="
+    }
+   ]
+  },
+  {
+   "claim": "The French mathematician Pierre-Simon Laplace independently developed similar principles and applied them to problems in astronomy and statistics.",
+   "signal": "CONFIRMED",
+   "fact": "The French mathematician Pierre-Simon Laplace independently discovered and formulated principles of inverse probability (published in 1774), later applying them extensively to problems in astronomy and statistics in his landmark 1812 work *Théorie analytique des probabilités*.",
+   "sources": [
+    {
+     "title": "fluxusfoundation.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGb0FKbZu2-HyL2gIntrMwl_C8EU2RzvG8GMB1_n41S5IG3FKfiZGUX6a0qxfdHDUjSsD8GRt3PixfFA1WLsnbSu24JZKxK8C5ovh-eC6hIb-sAmgoN_4G2dcYvfRLDhHcREQdLGOgDAijp-AOXnEyeYWki4x87be0i4JFDz8f_O570wI11AjmGJtfzxjMJLatr074QjCvSe65Exp0HgTSOtN6pPsYt6yULrZTV3JOsiUHjGPlWYDb1Kd9e4Q_QFfC6B_F9R8pScGbTE_4H4e1Z5ObGuvhIADi03fvHQZRKL-NO"
+    },
+    {
+     "title": "statisticsfundamentals.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEW9A2d7niqMtAo-9rpprcEeD81fcZLQ_B7s1-uUcjWy7y1Ext-LiuXmNgTdJJowu0s8OobLfQ5JqsOoBbnWhaa4ycHLKKx83tx5vQ5zuT1j6m-rL1op_vUdfG8CNgYYWaDbE2yPDbV0c_TDpUQZNBY2kr1h0YH1K4i6spVqFKCVHdJ"
+    }
+   ]
+  },
+  {
+   "claim": "Pierre-Simon Laplace stated and generalised the result in 1774 and in later works.",
+   "signal": "CONFIRMED",
+   "fact": "Pierre-Simon Laplace independently discovered and generalized the theorem of inverse probability in his 1774 memoir \"Mémoire sur la probabilité des causes par les évènemens,\" and continued to refine and expand these results in later works such as his 1812 *Théorie analytique des probabilités*.",
+   "sources": []
+  },
+  {
+   "claim": "In a medical screening illustration where a condition affects 1 percent of a population with a 90 percent detection rate and a 5 percent false-positive rate, a person who tests positive has only about a 15 percent chance of having the condition.",
+   "signal": "CONFIRMED",
+   "fact": "Using Bayes' theorem with a 1% disease prevalence, a 90% detection rate, and a 5% false-positive rate yields a posterior probability of approximately 15.4% for a person who tests positive.",
+   "sources": [
+    {
+     "title": "profrod.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4_fMhmsBUE_G6iO9tbSiCoEw3zNE44qcAoCbsCV1u2On7S7_6utTuW6sOypq3fNWJTErc_zWkd60wV31hBbvQ4Ei7grmBK1Oi2lCSltoXLROf9H8ycegA8v6VpHnYf01x1eQKeqdiPeC9ZwtHEHvL40vvaMFG8dxcDcWkQ6G7iySDpqYTSNsg"
+    }
+   ]
+  },
+  {
+   "claim": "Ignoring the prior probability in medical screening cases is known as the base-rate fallacy.",
+   "signal": "CONFIRMED",
+   "fact": "The base rate fallacy is a cognitive error where individuals evaluate the likelihood of an event—such as a medical diagnosis following a screening test—based solely on specific evidence while completely ignoring the prior probability (base rate) of the condition.",
+   "sources": [
+    {
+     "title": "telldear.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuYEXweBTMBhzHQpm3mPBBmpnaJre2BAs6NEqwv0HANAVEu5a_xWosvWN0H2IlhvMnYIshyHrDRAXDaDIgkOToLDcu7K3P-D8VDlE_1HWcnduPV5SsAJqyATSDN-yCCKkeDI6Mwb1lg4QCoac="
+    },
+    {
+     "title": "statisticsbyjim.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKm04_H-GFOI_4ZkdOdY29sDLDF09pr9YTGLHUEmVe1pyXipyFjKywIzFtLjtLr9w1rHbwClCfCv-QriNuGk8AJCqIFkJCd4_cBovtnX2i-2fT6y8wrvRKtXphK5dFqUfoJ-RYkCTQ1F0eISSTTTkn"
+    }
+   ]
+  }
+ ]
+}

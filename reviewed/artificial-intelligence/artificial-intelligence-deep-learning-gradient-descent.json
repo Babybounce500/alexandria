@@ -1,0 +1,34 @@
+{
+  "id": "artificial-intelligence-deep-learning-gradient-descent",
+  "title": "Gradient Descent",
+  "path": [
+    "Artificial Intelligence",
+    "Deep Learning",
+    "Gradient Descent"
+  ],
+  "tier": "normal",
+  "markdown": "Gradient descent is an iterative optimization algorithm used to minimize a differentiable function by moving in the direction of the steepest decrease of that function. In machine learning and deep learning, it is primarily used to train models by adjusting parameters to reduce a loss function that measures the difference between predicted and actual outputs. The algorithm computes the gradient of the loss function with respect to each parameter and updates the parameters in the opposite direction of the gradient. The size of each update is controlled by a scalar value known as the learning rate.\n\n## Mathematical formulation\n\nGiven a differentiable loss function L(θ) that depends on a vector of parameters θ, gradient descent updates the parameters according to the rule θ := θ − η∇L(θ), where η is the learning rate and ∇L(θ) is the gradient of L with respect to θ. The gradient is a vector of partial derivatives, each indicating the rate of change of the loss with respect to one parameter. Repeated application of this update rule drives the parameters toward a local minimum of the loss function, assuming the learning rate is appropriately chosen and the function satisfies certain smoothness conditions.\n\n## History\n\nThe method of steepest descent was described by Augustin-Louis Cauchy in 1847. The stochastic variant has roots in the stochastic approximation procedure of Herbert Robbins and Sutton Monro (1951), and it became the standard way to train neural networks from the 1980s on, in combination with backpropagation.\n\n## Variants\n\nBatch gradient descent computes the gradient using the entire training dataset before each parameter update. This produces a stable descent direction but can be computationally expensive for large datasets. Stochastic gradient descent computes the gradient using a single randomly selected training example per update, introducing noise that can help escape shallow local minima but results in a less stable convergence path. Mini-batch gradient descent computes the gradient using a small subset of the training data, offering a compromise between computational efficiency and update stability. Mini-batch sizes are commonly chosen as powers of two, such as 32, 64, or 128 examples, though the optimal size depends on the model and hardware.\n\n## Momentum and adaptive methods\n\nMomentum accelerates gradient descent by adding a fraction of the previous update vector to the current update, helping the optimizer traverse flat regions and dampen oscillations in narrow valleys. Nesterov accelerated gradient modifies momentum by computing the gradient at a lookahead position rather than the current position. Adaptive learning rate methods adjust the step size for each parameter individually based on the history of gradients. AdaGrad (2011) accumulates squared gradients to scale down updates for frequently occurring features. RMSprop, proposed by Geoffrey Hinton in a 2012 lecture, uses a moving average of squared gradients to prevent the learning rate from vanishing over time. Adam (Diederik Kingma and Jimmy Ba, 2014) combines momentum with per-parameter adaptive learning rates and bias correction, making it a widely used default optimizer in deep learning; its variant AdamW, which decouples weight decay, is common for training transformers.\n\n## Practical considerations\n\nThe choice of learning rate strongly affects convergence: a rate that is too high can cause divergence or oscillation, while a rate that is too low leads to slow training. Learning rate schedules reduce the learning rate over time, often following step decay, exponential decay, or cosine annealing. Gradient clipping limits the norm of the gradient vector to prevent exploding gradients, particularly in recurrent neural networks. Weight initialization and normalization techniques such as batch normalization influence the curvature of the loss landscape and therefore the behavior of gradient descent. Non-convex loss functions, common in deep neural networks, may contain saddle points and local minima, though empirical evidence suggests that saddle points are often more problematic than local minima in high-dimensional optimization.\n\n## Applications\n\nGradient descent and its variants train feedforward, convolutional, recurrent and transformer networks, and are used in supervised, unsupervised and reinforcement learning. Beyond deep learning, the method is applied to linear and logistic regression and other statistical estimation problems. Distributed implementations compute gradients on many processors in parallel and aggregate them before updating shared parameters, which makes training on very large models and datasets possible.\n\n## See also\n\n- Backpropagation\n- Optimization (mathematics)\n- Matrix Calculus\n- Overfitting and Regularization\n- Batch Normalization\n- Artificial Neural Network\n",
+  "related": [
+    "Backpropagation",
+    "Optimization (mathematics)",
+    "Matrix Calculus",
+    "Overfitting and Regularization",
+    "Batch Normalization",
+    "Artificial Neural Network"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 02:51:14",
+  "gate_problems": [],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Sachlich korrekt. Ergaenzt (Fachwissen, ohne Quelle): Cauchy 1847, Robbins/Monro 1951 (stochastische Approximation), AdaGrad 2011, RMSprop (Hinton, 2012 Vorlesung), Adam 2014, AdamW.",
+    "Leichte Kuerzung des Abschnitts \"Applications\"."
+  ],
+  "quality": "freigabefaehig",
+  "review_words": {
+    "before": 647,
+    "after": 717
+  }
+}

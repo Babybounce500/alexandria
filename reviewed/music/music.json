@@ -1,0 +1,29 @@
+{
+  "id": "music",
+  "title": "Music",
+  "path": [
+    "Music"
+  ],
+  "tier": "normal",
+  "markdown": "Music is an art form and cultural activity whose medium is sound organized in time. Common elements of music include pitch, rhythm, dynamics, timbre, and texture. Music is performed with a vast range of instruments and vocal techniques, ranging from singing to rapping. There are solely instrumental pieces, solely vocal pieces, and pieces that combine singing and instruments. The word derives from Greek mousike, meaning art of the Muses.\n\n## History\n\nThe origins of music are unknown and likely predate recorded history. Archaeological evidence suggests that early humans made music tens of thousands of years ago; flutes carved from bird bone and mammoth ivory found in caves of the Swabian Jura in Germany are about 40,000 years old and are among the oldest known instruments. Ancient civilizations such as those in Mesopotamia, Egypt, Greece, China, and India developed formal musical systems, notation, and theory. In Western Europe, medieval music was dominated by sacred chant, from which polyphony emerged in the course of the Middle Ages and flourished in the Renaissance. The Baroque, Classical, Romantic, and modern periods each introduced new forms, harmonic languages, and instrumental technologies. The twentieth century saw the rise of recorded sound, electronic instruments, and globally distributed popular genres.\n\n## Elements and theory\n\nMusic theory studies the practices and possibilities of music. Pitch refers to the perceived highness or lowness of a sound, while rhythm concerns the timing of sounds and silences. Dynamics describe volume, timbre refers to tone color or quality, and texture describes how different musical lines interact. Harmony involves the simultaneous combination of pitches, and melody is a succession of pitches perceived as a single entity. Musical notation is a system for visually representing music through symbols, allowing compositions to be preserved and performed across time and distance.\n\n## Genres and styles\n\nMusic encompasses an enormous variety of genres and styles, often categorized by historical period, geography, instrumentation, or cultural function. Western art music, commonly called classical music, includes orchestral, chamber, and choral traditions. Popular music includes genres such as rock, pop, hip-hop, jazz, country, and electronic dance music. Traditional and folk music are typically transmitted orally within communities and often accompany dance, ritual, or storytelling. Religious and ceremonial music serves spiritual functions in many cultures. Genre boundaries are frequently fluid, and fusion styles regularly emerge through cross-cultural exchange.\n\n## Instruments and performance\n\nMusical instruments are commonly classified into families such as strings, woodwinds, brass, percussion, and keyboards. The human voice is also treated as an instrument in vocal music. Ensembles range from soloists and small chamber groups to large orchestras, choirs, and bands. Performance practices vary widely, from highly notated concert traditions to improvisational forms such as jazz and certain folk traditions. Conductors, composers, arrangers, producers, and sound engineers all play roles in the creation and presentation of music, particularly in recorded and amplified contexts.\n\n## Psychology and cognition\n\nMusic perception involves complex auditory processing in the human brain. Listening to music can evoke emotional responses, trigger memories, and influence physiological states such as heart rate. Research in music cognition examines how people perceive pitch, rhythm, and musical structure, as well as how musical ability develops. Music therapy is a clinical discipline that uses musical interventions to address physical, emotional, cognitive, and social needs. The presence of music in every known human society suggests deep roots in human cognition and social bonding.\n\n## Culture and society\n\nMusic functions as a marker of identity, a vehicle for social commentary, and a central element of communal life. It accompanies celebrations, mourning, protest, work, and leisure. The music industry encompasses creation, distribution, performance, and consumption, including live concerts, recordings, broadcasting, and streaming. Copyright and intellectual property laws govern the ownership and use of musical works. Digital technology has transformed how music is produced, shared, and monetized, enabling independent artists to reach global audiences while also reshaping traditional industry models.\n\n## See also\n\n- Music Theory\n- History of Music\n- Instruments\n- Classical Composers\n- Jazz\n- Rock and Pop\n",
+  "related": [
+    "Music theory",
+    "Musical instrument",
+    "Music history",
+    "Ethnomusicology",
+    "Music industry",
+    "Song"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v1",
+  "created": "2026-12-27 02:14:00",
+  "gate_problems": [],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Neu eingefuegt (ohne Quelle): ca. 40.000 Jahre alte Floeten der Schwaebischen Alb (Datierung und Material zur Pruefung).",
+    "Sachfehler korrigiert: Polyphonie entstand im Mittelalter, nicht erst in der Renaissance.",
+    "Wortwahl 'universality' abgeschwaecht."
+  ],
+  "quality": "vorher-quellenpruefung"
+}

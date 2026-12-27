@@ -1,0 +1,123 @@
+{
+ "id": "artificial-intelligence-mathematics-for-ai-softmax-function",
+ "title": "Softmax Function",
+ "checked": "2026-12-27 03:33:50",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The softmax function converts a vector of real numbers into a probability distribution where all outputs sum to one.",
+   "signal": "CONFIRMED",
+   "fact": "The softmax function maps an arbitrary vector of real-valued scores into values ranging between 0 and 1, which are normalized to form a valid probability distribution that sums to one.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJkfv8d4sIxP0b78Pnm7qZI-NqhmIypjjiiSV69MYV66uJQIPdF0WFM2rei5iSbqkfk7QK2v8hvo6dT0qGLH0Wpq63Io0gRgB2M9UKUfpV7BYZ351MJPgy4kd7nDcgDT0AAS8p"
+    },
+    {
+     "title": "deepai.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0TtKm_s92cMKBLEjN6V9P_OC49_nrv4ixncxacutFKq6qfmsHETQZ1Fj0gjwlivpIlwT4FdOGvcvv-kN98mgXdoPS3ISbi4Rk2WBtgc-dSVBb50WCIe9NxgQcXtkB8cW1XeW0k5nf97ZMfIKB_cHd-_KQdIyZzkcXHg=="
+    }
+   ]
+  },
+  {
+   "claim": "Every output value produced by the softmax function lies strictly between zero and one.",
+   "signal": "CONFIRMED",
+   "fact": "The softmax function maps a vector of real-valued scores into a probability distribution where every output value lies strictly between zero and one, and the sum of all components equals one.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkDB3M5uokP6Oq4dBWH0Lek9ES7Wgsj9Hi6xeTR69S21VV_byPZ4bVrnTGPCr4EQlS8S_rtRr5xd12Pt59B0_6ONm3PdwADUuIhm7K7wNHCagoib8Yhq2baplnfTtZPB3WpBh4"
+    },
+    {
+     "title": "xbe.at",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0XaKJTUjCJER0L8h2wEB4vDBi4g_9XDFSKooCVx1O5PBeNcxAqB17DLMGWXZ4qzleLIu45nBzWaa-3GAEcwdNpxQrRmmp0sD0HGZR36eosMwgovm5mZQfVo181tzDZUPyZDytpV3qlRlvyWnDgr16fR55ASFn0BEXWJpvQGZEP_HNwJ6z3jGSYpOuIYiEkWiZFA=="
+    }
+   ]
+  },
+  {
+   "claim": "A standard stable implementation of softmax subtracts the maximum component of the input vector from every component before exponentiating to prevent numerical overflow.",
+   "signal": "CONFIRMED",
+   "fact": "To prevent numerical overflow from large exponential inputs, standard stable implementations of the softmax function subtract the maximum component of the input vector from every component.",
+   "sources": [
+    {
+     "title": "blester125.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnz7ZbeEfdn8NgO3FJFx9Iy5VE3xYUjx33LnMvq1XzBx4_8WP2tZvJyV_FtKA9a_M9ea4-daAbCmWA7dXLNgUD3BdvWp8c8cncZMQxXUnjAW6AeDN3xDltXseIQvjW"
+    },
+    {
+     "title": "memx.app",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEHM4b27S9tFplTJXveFNvJ84HoBxf9C0KNjdFEMswOuKwUE0cpBI2q8V0LeGfn4EuOwe38ugWOgQDYq9b10OVpkQ-UR1hVnw9XJIn5-e00Y9kZR_9QjmI-VA7ikWZf8N8"
+    }
+   ]
+  },
+  {
+   "claim": "Dividing the logits by a temperature parameter T before applying softmax controls how peaked the resulting distribution is.",
+   "signal": "CONFIRMED",
+   "fact": "Dividing model logits by a temperature parameter $T$ prior to the softmax function scales the relative gaps between values—where lower temperatures produce a sharper, more peaked distribution and higher temperatures flatten it.",
+   "sources": [
+    {
+     "title": "dejan.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSEopBidsOhpT9ABv877G9uG1vDCbptOBgR0QbuGYi4rMpTcbEGGMJFi-E2fSP3hugBsmIol5IEHDTaeeiYLottKYAHi6EqcfLZS2Dh5s0fw6nuhCKKUeJdDeWTchzJi84rgLw0o7hKwa4TmlkAHEqk12UdBiPtnLji_Pkp_5D"
+    },
+    {
+     "title": "simbrain.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK2JuDPDEJfV1bg9hoZK5jf_roBigNzBW2nqwSZOpPfnIIo97aYT1iVIoahL_MpnLqDn4MzfKxxxtY_NrNdcKHySz4wj8hjaVKMtNMBFH214juX-qbMlkBj8koqMvq0F5jROz5lQVQblFP0vpJhmgx0hXkiI882g=="
+    }
+   ]
+  },
+  {
+   "claim": "For binary classification with two input components, the softmax function is mathematically equivalent to applying the sigmoid function to their difference.",
+   "signal": "CONFIRMED",
+   "fact": "For a two-class problem, dividing the numerator and denominator of the softmax function by the exponential of one component simplifies it directly to the sigmoid function applied to the difference between the two input components.",
+   "sources": [
+    {
+     "title": "tensortonic.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0ttQ0pQAMu6GgjdfpIQDCaC8unZz8-5o2yBwfGe5SaqPV169TvGaGgJPOekk3prRhHlCh61D8fsrNxDKmrackm1w--2txFC59HQXTwypYKUh7mOy27x-nrWWpdljaFridG9Pq32lRDkFhdg=="
+    }
+   ]
+  },
+  {
+   "claim": "The softmax function is the gradient of the log-sum-exp function.",
+   "signal": "CONFIRMED",
+   "fact": "Taking the partial derivative of the log-sum-exp function with respect to each input yields $\\frac{\\exp(x_i)}{\\sum_j \\exp(x_j)}$, confirming that the gradient of the log-sum-exp function is indeed the softmax function.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvgbIhAXhGBZr8HMhjC9gjLuTDr_bB5pWfqQoMgIpcDt0lGi70hhdS-cN7uV4Cm9XfaIY0S_bEFypi7Tf9Tmu_mCEP30Oi4oYJqaSftxq6jvKYK606jt8-Qn_nfQ=="
+    }
+   ]
+  },
+  {
+   "claim": "The gradient of cross-entropy loss with respect to the logits simplifies to the difference between predicted and true probabilities.",
+   "signal": "CONFIRMED",
+   "fact": "When combining the softmax function and cross-entropy loss, the derivative of the loss with respect to the input logits elegantly simplifies to $\\hat{y} - y$, which is the difference between the predicted probabilities ($\\hat{y}$) and the true target probabilities ($y$).",
+   "sources": [
+    {
+     "title": "giaicuuthegioi.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGODnBRj66lWy_oUu-af7mAC-1uDTMj6CEP2pXZFJgAqMyeG3X2VMB-wVIYq9NRHXkT7pXbpKwBlA0XeYcWv46cCkjdNJ3pC13W2bPgG-0cheDfXojcC8MmQfJIOaaCQ-BRFVS6HS4-NcnyJYRoog4v0ElBa0oz"
+    },
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyaD8oeRQhvBXmLslE9kIZLKZdAsLFGH77IJopg7wxUFuQvRvOKf53158Pbo9VGR-W_ge1EW1g71Eopd-zaPIg1-fyFecysI-I9ZxqM1tvwf5BGWFZe7x5DCrlKqFIOX4="
+    }
+   ]
+  },
+  {
+   "claim": "Softmax converts the scaled dot-product scores in the attention mechanism of transformers into weights that sum to one over the positions of a sequence.",
+   "signal": "CONFIRMED",
+   "fact": "Introduced in the 2017 paper \"Attention Is All You Need\" by Vaswani et al., the scaled dot-product attention mechanism applies a softmax function to the scaled dot-product scores to generate attention weights that sum to one across the sequence positions.",
+   "sources": [
+    {
+     "title": "sobalabs.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8ljHRMk0SM6CROEVgmC0cv2vjobCU6e8sjUTzY9RmXK3wcIdDIkx_s0OJhcZ1XiqfjPE-rKY3kozxNnBjS8sYZigt1sFGMws4ZjKeukdkGXsyZ0qkNhPXBDtxapC0j5cwQXws9ixw"
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEii0UFyn73NHeJvAAVStTMPkZ9wJW7r-pV4vv8h5r-2VCRET5K7oxFl98NXWkrWeWURfkH79Ba2ZG6qtSNv0an-eT8fJCm8XvMdvIk3aF_puV0arg-SBcQKw=="
+    }
+   ]
+  }
+ ]
+}

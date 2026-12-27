@@ -1,0 +1,131 @@
+{
+ "id": "artificial-intelligence-ethics-safety-law-ai-ethics",
+ "title": "AI Ethics",
+ "checked": "2026-12-27 03:23:46",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The Gender Shades study was conducted by Joy Buolamwini and Timnit Gebru in 2018.",
+   "signal": "CONFIRMED",
+   "fact": "The \"Gender Shades\" study, titled *Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification*, was co-authored by Joy Buolamwini and Timnit Gebru and published in 2018 at the 1st Conference on Fairness, Accountability and Transparency.",
+   "sources": [
+    {
+     "title": "mlr.press",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXD2yx5F3sYm4VOTF_S9lGo-trRqQKz8YBaQrixqgioRbwwnn6bGfQ0qwGlKKHrHMcJdC5QhSjY6raIWn1kGjDh5dYcP1HIltu49Zr_D8nz5strsXm169fQlAYb2aB-ERPw_iooBj_KVg="
+    }
+   ]
+  },
+  {
+   "claim": "An Amazon recruiting tool was reported in 2018 to have penalized résumés containing the word \"women's\" and was subsequently abandoned.",
+   "signal": "CONFIRMED",
+   "fact": "In October 2018, Reuters reported that Amazon had abandoned an experimental AI recruiting tool developed since 2014 after discovering it penalized résumés containing the word \"women's\" and downgraded graduates of all-women's colleges.",
+   "sources": [
+    {
+     "title": "theguardian.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8gKYGU3nT214sbCR0eHIvLq4rIsW7TeZkJQ8jjV6_rxs3yIIXbJO30tuHx3xzfPjZhnvRaF7IGX3_rDy-iF9TreqZPyV1anfg-dO_g3BHB1hTz223lf6Z3sPy2xcgGkCvBuzGIZS7Gj4-I-lr2XEnRkH54TsLWyIKljQ1XsAfXZMnRkEdWHNr3q7HTzq5ze6I9q1-Z_XJ"
+    },
+    {
+     "title": "mit.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3gNXMTk7E57PXjkuz7sFFBbmtNrR78bHdhweQ4uYsFPvdVUz1GIurk2APbGCwjrwUfgrpo3p8jxafG7Nylxpsa3YBYJ4q2U-VIlYdzpfwaHmaiIEw03S7D-JSI6eKV5Wiitg4GPS7tOVToE_tDZR_KSyaCyBVnS-QzkxAQ09G6S0eTZoSuk9AFdpy2mdBxHlXdA=="
+    },
+    {
+     "title": "scirp.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKxueiSXB8NqhJspZurbZCZScN_E9low-LI66Ikvdn0bIVPP7UHokdRcD5ridAicLWasURPClmnTmgilYgniJQEHd64UADigdUN1tfCWeTUovyvIfzS9gOtU4QG3HBTHzULir84EJSrWYS5YvUhu2amFF_3PrRjido2A=="
+    }
+   ]
+  },
+  {
+   "claim": "A ProPublica analysis of the COMPAS recidivism-risk score was published in 2016.",
+   "signal": "CONFIRMED",
+   "fact": "ProPublica published its landmark investigative report titled \"Machine Bias\" on May 23, 2016, analyzing racial disparities in the COMPAS recidivism-risk scoring algorithm.",
+   "sources": [
+    {
+     "title": "propublica.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgI2H0bJfeiNWrUK5IVWP-9da4spWsR63RijDltW5Vm5eCwPaIVF5ovBglUzTN7duvBBwMovLHAeXKd3aZtSVW8whWa-LR96Cd0vsKy_jU4ZP9PsHY_mlqnljG1ehlToh66poj9LvGbMb9l3VTJl372gs31pwDzrw5w39Yy_ECgfN9MkUx8eOt"
+    },
+    {
+     "title": "propublica.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCWkiKzj_Jc7iOZ1g15Zwuoy-VkEZoZbRuS0PE0qY9LZ8HCzsfbLhGvFmQNSybCqZkrpxlo4XZ3f79PCmr-0PHmftgN0PPEAPiHDgp1TSNgNdbsZYO0kZ5ah1YO6R99cOvDV3Ucdq5MLj5xRxh5ohh9w5UwgN15dm6tgT0QC57Y2DDeqYZrRwAtD4yoRk="
+    }
+   ]
+  },
+  {
+   "claim": "The Asilomar AI Principles were established in 2017.",
+   "signal": "CONFIRMED",
+   "fact": "The Asilomar AI Principles—consisting of 23 guidelines for beneficial artificial intelligence—were formulated and established in January 2017 at the Asilomar Conference on Beneficial AI, organized by the Future of Life Institute.",
+   "sources": [
+    {
+     "title": "techtarget.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFl9xeuSxdHGN8wjM5ow8oJYFla-Q8R4Al1jNABTKKVfEu0JbJJaVPPPH9vc4q39y9mVxFcMoNHgLDhhVJA_3278vUKQ7nPVIz2ocSEFV1Xxz1mvAIljS9mCka0q2RR8cDvvMxD7V86PbBPYkx5TxHCUa5wyQ=="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM2NZFLCJ-yGgN-Y6oLqcKjGxcwKZumk4ISRxoXpyjk1uY6OiXydhMXyDrMek7p2_EUr7IaOjb7MTovkTC5afy3lnMcUVDHH4OmVOLKRt-4AYTR_tYHTaMyvjNJWg-XO0qVI9aoJFbMELl1xd2ZVRO1ySeNI350Ag="
+    }
+   ]
+  },
+  {
+   "claim": "The OECD AI Principles were adopted in 2019.",
+   "signal": "CONFIRMED",
+   "fact": "The OECD AI Principles (formally the OECD Recommendation on Artificial Intelligence) were adopted by member countries in May 2019.",
+   "sources": [
+    {
+     "title": "oecd.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGETAT5VRtoyemm_n5EoMNygqNWcLj9UZNesgz2WUuHtAgawwbdRtdBM6ACg1A1ASnWO5MGXRsMknXZKJMIvMRTkDbq5rzSl_9ZQqBO7H8kISd5t0g"
+    },
+    {
+     "title": "mariecuriealumni.eu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEI1sk14ZDWIGNkhUWkWWHB2Xh-TXnQKD6CcdbJJPoFnW1MilsNwAZlbJ-Cbo2Y31GspRndgxVf41feSMydDNfEw8-S0iGzwiMYtjm820WBU8jzJb1KG_Uh1toYm2qGIvgFBvygpWr3gRCegMUwu4xAX6yqW6yzhO3gjsjR4u1SkxnYWMn3Sg=="
+    }
+   ]
+  },
+  {
+   "claim": "UNESCO's Recommendation on the Ethics of Artificial Intelligence was adopted in 2021.",
+   "signal": "CONFIRMED",
+   "fact": "UNESCO's Member States officially adopted the Recommendation on the Ethics of Artificial Intelligence on November 23, 2021, at the organization's 41st General Conference.",
+   "sources": [
+    {
+     "title": "un.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIpYfHH-ZBUpHBOUa5mSQ1gnw6YajEMOEmWXczW-MI6CyNu1bS4Ik-mcYnClGMpsGPxQPrF8R4uec61vUylrS4jCCzpxPjumdkEs8basklBd__aG_aveFCEDeCciYX43_fdZKvygwl"
+    },
+    {
+     "title": "regulations.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE11P0YecP6Mnp0RxymX1suBTgvB63umidpTTRYPFfx-CclfFwKsBjMwQSzhBttyqYGyzQW5MFSLyZEZYJPsKsxTGP2lZTEzHBu6pzgCpJDuF47o9V6DHl656R-PrQbGgATppeqH99xB5igPnp-xA=="
+    }
+   ]
+  },
+  {
+   "claim": "The European Union's AI Act entered into force in 2024.",
+   "signal": "CONFIRMED",
+   "fact": "The European Union's Artificial Intelligence Act (Regulation (EU) 2024/1689) officially entered into force on August 1, 2024.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFw9pWA9EQPdq0RBSr0u5ObMpRcEyyvucFb8OEsTSWphBukmUqggtcBB7y6DP7Q2k8IyQnsTJ4hFjBeUTk7iPuI3FCY0u6VZui5139zCL3vwA3RBAiOpx4djotpjP5Ok6hk0gBImqPgjQ3e9p5EgQU="
+    }
+   ]
+  },
+  {
+   "claim": "The European Union's AI Act classifies systems by risk level and imposes requirements on high-risk applications.",
+   "signal": "CONFIRMED",
+   "fact": "The European Union's Artificial Intelligence Act (Regulation (EU) 2024/1689) follows a risk-based approach that classifies AI systems into multiple tiers—including prohibited, high-risk, transparency-risk, and minimal-risk—and imposes strict compliance requirements on high-risk applications.",
+   "sources": [
+    {
+     "title": "europa.eu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWngA10MANd_Ku4Qthg4aOR6gsnuRHrR2hfwe8rcMtNle8dgWqfQqPDGcP6gR13p50Ax4Dmqy7PLgPkXxeLrBcAlN-X4AsmugWZjBh6lzB4kINQpewEZ6AErTC-I1wef6J9mGy61C4-9RxPf1X3kcQoCGr-pcLSqtxRLlII6kW"
+    },
+    {
+     "title": "pitch.law",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEy8zfqnz8Grr-kW57MZtXvMFzoynyXyBS-wJquria1A2TsHyefW_2Vw2yZRtHgc3WG2ocK2o9crCsTusjKJRjbIbVybTeDw2HFvZroI61eU0idr960wKPKTM_S93aZLoQ29UXhfbCwWamYACsCTieuDO_foQ=="
+    },
+    {
+     "title": "adherent.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGILQ6jMitexPP2ZEjvJp6y2ox0tYXvj9n51RcFThiRPPq0bMMgtUpMLRAA3vEnU9sSisMXa3EfIAuN2-ORbF2DXjY66bb348p-zrZ2iz_6VKG_FMRg0mjTOUCe1uyhJoJLhBFXbmkQDA3R-RKEo5MJgiiV2vMRY0-sZoC8nw=="
+    }
+   ]
+  }
+ ]
+}

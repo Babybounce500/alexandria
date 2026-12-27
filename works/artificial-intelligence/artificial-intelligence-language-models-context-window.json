@@ -1,0 +1,24 @@
+{
+ "id": "artificial-intelligence-language-models-context-window",
+ "title": "Context Window",
+ "path": [
+  "Artificial Intelligence",
+  "Language Models",
+  "Context Window"
+ ],
+ "tier": "normal",
+ "markdown": "A context window is the maximum amount of text that a language model can process at one time, measured in tokens. It determines how much preceding input and generated output the model can attend to when predicting the next token. The size of the context window directly affects a model’s ability to maintain coherence over long passages, recall earlier information, and perform tasks that depend on extensive background material.\n\n## Definition and Measurement\n\nA token is the basic unit of text processed by a language model, which may correspond to a whole word, part of a word, or a single character depending on the tokenization scheme. The context window is expressed as a maximum token count, such as 2,048, 8,192, or 128,000 tokens. This limit applies to the combined input prompt and the model’s generated output. Once the total exceeds the window, the model cannot directly attend to tokens that fall outside it unless architectural techniques are used to manage the overflow.\n\n## Transformer Architecture and Attention\n\nMost modern language models are based on the transformer architecture, which uses self-attention mechanisms to weigh relationships between all tokens within the context window. During inference, the model computes attention scores between the token being generated and every preceding token inside the window. Because attention computations scale quadratically with sequence length in standard implementations, larger context windows require substantially more memory and processing power. Models typically store key and value vectors for previous tokens in a key-value cache to avoid recomputing them for each new token, and the size of this cache grows with the context window.\n\n## Training and Positional Encoding\n\nA model’s effective context window is constrained by the sequence lengths used during training. If a model is trained on sequences of 2,048 tokens, its attention patterns may not generalize reliably to much longer inputs at inference time. Positional encoding methods, which inject information about token order into the model, also influence how well a model handles positions beyond those seen in training. Some approaches, such as rotary positional embeddings, are designed to extrapolate to longer sequences more gracefully than fixed absolute positional embeddings.\n\n## Techniques for Extending Context\n\nSeveral methods allow models to handle inputs longer than their native training context. Fine-tuning on longer sequences can extend the usable window. Algorithmic approaches such as positional interpolation rescale positional encodings so that pretrained models can attend to longer sequences without full retraining. Sparse attention patterns reduce computation by attending only to a subset of tokens rather than every pair. Retrieval-augmented generation stores external documents in a vector database and inserts only the most relevant passages into the context window, effectively giving the model access to information beyond its immediate memory limit. Summarization and sliding-window strategies discard or compress older tokens to make room for new input within a fixed window.\n\n## Practical Implications\n\nThe context window shapes what tasks a language model can perform reliably. A small window may suffice for short question answering or sentence completion, while tasks such as analyzing long legal documents, summarizing entire books, or maintaining consistency across a lengthy conversation require a much larger window. When relevant information lies outside the window, the model may generate responses that contradict earlier parts of the conversation or omit key facts, a phenomenon sometimes described as lost-in-the-middle behavior. Larger windows increase inference costs and latency, so developers often balance window size against computational expense and task requirements.",
+ "related": [
+  "Transformer (machine learning)",
+  "Tokenization",
+  "Large language model",
+  "Retrieval-augmented generation",
+  "Positional encoding",
+  "Attention mechanism"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 02:54:07",
+ "gate_problems": []
+}

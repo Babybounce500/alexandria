@@ -1,0 +1,143 @@
+{
+ "id": "artificial-intelligence-people-and-milestones-attention-is-all-you-nee",
+ "title": "Attention Is All You Need",
+ "checked": "2026-12-27 03:34:48",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The research paper Attention Is All You Need was published in 2017 and introduced the Transformer architecture.",
+   "signal": "CONFIRMED",
+   "fact": "The landmark research paper \"Attention Is All You Need\" was published in 2017 by researchers at Google and Google Brain, introducing the Transformer deep learning architecture.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEl03nPFoOQaHbOhvEW3beI12VbnW6AGxUqUKa_xCZ9I9cP-eC_xzs6OXogUfusQwngCsDrkOiOMaQjifP19RH2MbdfC2m_Qdq5-kS_zxgzvQkleT1I_w=="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3IOnshzmZPXXWhWRte1Of2ZJBp8mOzolnIS30yt-7eGz-pTo8pNm8kEkckr4aNZR-qEy9CyTn2Xfpq61gVdArnoAx-wLCQHEfpksp_41eUllWuFxX-zdnDQ1FghlqHUiJtRTAt6sm1tCCTFMn"
+    },
+    {
+     "title": "scaledojo.dev",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv34MSBoPbPNX0VbCmgw9CWnyGM-U05QNErk27fWmqxw4pW-SV6GtOJgw67ODFNihHaS7HOd011Xi4r8ersVH0WVfqH21bW1UKuI7YVo2twawWfVQAoBljI7cXTM80fFXLRqns2d3VFnYcD2A="
+    }
+   ]
+  },
+  {
+   "claim": "The paper was authored by researchers at Google Brain, Google Research, and the University of Toronto.",
+   "signal": "CONFIRMED",
+   "fact": "The 2017 paper \"Attention Is All You Need\" was authored by researchers affiliated with Google Brain, Google Research, and the University of Toronto (along with an independent researcher).",
+   "sources": [
+    {
+     "title": "neurips.cc",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnSA5CYeUgnEm53tDCb-6QggJjEa0u926Ji-in6a8Rw8ghG8JsMYU0U_lN8apzbKbE2mg1AB9q4TAhvp6O8lpLqaTGNa3SsQ3GOOtq20rMbW8xlhgE4Q9iy2rVHyBP49XH7F8mU4I1L2jhc_VCWbYyTHVRtQx4NMI="
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqpqlGQJZOH_q-t5ld9c2AXtJHlrvSTiOZD5-vWOAf2AAIVcydgzcqOTFxEaN0UxCgBigTaFejEaAwjv8mY0Q_QMKgKE9HxcGNmkDGQD4UFC9jZ1Xfvw=="
+    }
+   ]
+  },
+  {
+   "claim": "The Transformer architecture replaces recurrent and convolutional layers with an attention mechanism alone.",
+   "signal": "CONFIRMED",
+   "fact": "Introduced in the 2017 paper \"Attention Is All You Need\" by Vaswani et al., the Transformer architecture completely dispenses with recurrence and convolutions, relying solely on attention mechanisms for sequence transduction.",
+   "sources": [
+    {
+     "title": "neurips.cc",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ_Ez7DTH8_sPt4aVdtwlYlKgQjZKZ6IpGx7hqRjboSP_-sIzCw7lkiGcxF2XAvJTBSVPy2oLPFMbxJRWBrso3UoS81IN9iuBSCgC9bq3GnJTyTW22Qlt_qCmSJBKHtfvmWHOtM0VP2ExgtjiL8y4VlWC6lvCSRUw="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF6-ZMAEN0pZeT2Kmi6_4Yzh4ytA8Z3MZ8NNEFEtuk0Oi27idQRFZeJMRB8_MzjfuFvFGAAmOEC24aC_7Il-WMTYhLL0_e9ASvgltwH9xQbIGXwaRQKeVGEIR7kStsXDY7ps8dkC2PPTmsulQz"
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuISsykV0ecVGp9N6XzwgRJldQ4IxHhv-T85RxrIzNJGxqdYGexZHq4l5QGlG3o6m9Ym96_FEsGWinQl3u-dLqQe7mwxeARtwXT62mBDUuMCTJ4S-l73rLChwaE9oyF0vxSVc5X1vh-OGrAAS9q8K7wHc9s6Y7K97-vzACgRV_OANicZ3gVOOsbA3VLDzgamdltw_A50rGMU5Yt4HxxTVt"
+    }
+   ]
+  },
+  {
+   "claim": "The large Transformer model achieved a BLEU score of about 41.8 on English-to-French translation and about 28.4 on English-to-German.",
+   "signal": "CONFIRMED",
+   "fact": "In the 2017 paper \"Attention Is All You Need,\" the large Transformer model achieved a BLEU score of 28.4 on the WMT 2014 English-to-German translation task and 41.8 on the English-to-French translation task.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdkBonlMfuvRrG7faeaVcw0Wv9QL2mIyfk7nzhOpHbDHmndqrRtJ-QLfX8KuUTjrHh5h104DmE0ffH4talgCKydVJOt7hUc2fhI_rFzBmR5oVS4ziR8Q=="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFg_H9xEthI6FpiRuB_4pscsq5bYfo6mo7Ot8UnvMdaj4kwOTR5gLdaZX-H9_Zrve3xhlq8bxpIr1oTi9XWXVKRx1_vPcnU_Se6xWXFIXdCgWBeQmggiIGhrI8MvGUE1LpQ5va5gU-UpkJinwPO"
+    }
+   ]
+  },
+  {
+   "claim": "The base model was reported to train in about twelve hours on eight NVIDIA P100 GPUs.",
+   "signal": "CONFIRMED",
+   "fact": "In the 2017 paper \"Attention Is All You Need,\" the authors reported that their base models were trained for a total of 100,000 steps or about twelve hours on a single machine with eight NVIDIA P100 GPUs.",
+   "sources": [
+    {
+     "title": "neurips.cc",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEno6bbIPhq34eJV_p8ddCJIL2P-XKcPKHUH8EyMS05MxlLOOVxcQiXDBqHUtaFW4UZgJcV7klGQ1f-VxyCp81UFpg1GYZTC4L08wze-dwunxY7A2qMkYR403gxyYjin4B_DXZC9boMN0Z-aSFQjHNIQ30QGMqXVLQ="
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHara1iHaYsS2udwpwT9JOF-HOkDWG5naspUXurLbd5WnzXQHmhX54tO35MQtfNamO9AiV0gzi_U3PDkLJaFh8BhAOjfpRzlA8poBzbPuHhWPtctAus-Q=="
+    }
+   ]
+  },
+  {
+   "claim": "In 2018, researchers introduced BERT as an encoder-only Transformer and GPT as a decoder-only Transformer.",
+   "signal": "CONFIRMED",
+   "fact": "In 2018, Google researchers introduced BERT as an encoder-only Transformer model, and OpenAI researchers introduced the original GPT as a decoder-only Transformer model.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGk3nXhVQ7gSADUgqnvBX9wa5bOpS8aaDV3N7m5S19EkZFpXdkmMn_3VF7pistaTIwpJdc9dGcxrenFY2_ebgi3IbgspeIBYOolfYfI0Lz6DYCJrFQpU-eUt7IHm3DBM6hxFD-4WyeSY_o="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLjVDvudXMIrNYT1ht-E78Wb_Ywg6xv_S5I8lreS-S9zEFb4GOxGIvaFMTHI8u9JJPkQImIk-J2JuEXkO14WpztmLJV-Tjvvsx9dbYzCelb81V97516-pJG7IDEHrgDFs_IBp12rsqWeT1P1b4Y4jN-SalV5rPxe3AjI74OG_Rez-Ee9vMtEm15KwPXVXnv_8q5CcmPadQf73BExpPKSlTG4JYEva5PH_5C42HWQ78DEcc4jhqr1hZPVoaT6L-FZuJfhPi9g=="
+    },
+    {
+     "title": "github.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEb1QWIkHwy2hcO9YrZDbATdB5-cMtN216SURICr8T811qoo-DSm3FX-q59KGJmX1RZI2HTdzpp20Jm8FkyblFcqc7hH8wq22g2wF_VXv7EV6QIpmpFji1eM3shsIxL_RpBTeTDoXotuI5HXd4A-f0IrzzHzdgK3X6OX1uuu63oRiN5Pq-GcAdE7G4nZAyuqqR_GoqaMAzA3W0r"
+    }
+   ]
+  },
+  {
+   "claim": "The paper was presented at the 31st Conference on Neural Information Processing Systems (NeurIPS) in 2017.",
+   "signal": "CONFIRMED",
+   "fact": "The seminal paper \"Attention Is All You Need\" was presented at the 31st Conference on Neural Information Processing Systems (NIPS/NeurIPS 2017) in Long Beach, California.",
+   "sources": [
+    {
+     "title": "neurips.cc",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHo-ZBQc-u-VvKAEb4ISmxfkKmMoC_IkQ_Pp4E62ejY6fsBj60J5ARkz6x4Ya7eLF4RZQnrINkeoIpp3BUVKi33nE49YZci1UPuTvxJDTyczIrNbA1xcMcx0boS0tvWPoLW0WuAWjbVR68tfU-q4XaFr26UOwEqflk="
+    },
+    {
+     "title": "scispace.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpggP-BJBjkgr3tzISf4BCHnEkRwr8al6oVakqAb2yHjSFXeU1A7YlO21yll18EfBXDeM2oPDYqusHBJo0g6iEofGbFcgycB70Lcfztk6J5PwW7ASGAnOi94PRBoi25pXrQucJEhV7lERpIpuzG8x95fijs5v2"
+    }
+   ]
+  },
+  {
+   "claim": "The authors of the paper included Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Lukasz Kaiser, and Illia Polosukhin.",
+   "signal": "CONFIRMED",
+   "fact": "The seminal 2017 machine learning paper \"Attention Is All You Need\" was authored by Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, and Illia Polosukhin.",
+   "sources": [
+    {
+     "title": "nips.cc",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXB2dlcRcea7rb3SzdU0VeKoC4YHJivQC8dVHy-e_V-J2BPg3OL5D7J4d12j48lc0aoE7Gx6C_zKSBxjnNsMXbRub_mQiRfJTwVEdODTaYNKm4gbbBjb_TqUraejjZDJ_gKkAvtxa24a6TAQe4tynrJQ=="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfBeGSVp0sCCuCQN45x9QQ000G2TxM1dqMrachSskhXldO4BQV4nIBpzxaSp2SvT7gcmitSEe2UJBR7KnmDMAx1Zp9lDK3sALtLxNBr0okQuLaVQGwon6m0ATymNNE735Ao8VDR8usUrbvFR2c"
+    }
+   ]
+  }
+ ]
+}

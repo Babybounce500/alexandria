@@ -1,0 +1,34 @@
+{
+  "id": "physics-units-and-measurement",
+  "title": "Units and Measurement",
+  "path": [
+    "Physics",
+    "Units and Measurement"
+  ],
+  "tier": "normal",
+  "markdown": "Units and measurement are the means by which physical quantities are expressed and compared. A physical quantity is a property of a material or system that can be quantified by measurement, such as length, mass, time, electric current, temperature, amount of substance, or luminous intensity. Measurement consists of comparing a quantity with a reference quantity of the same kind, called a unit, and expressing the result as a number multiplied by that unit. The modern international framework for units is the International System of Units, which defines seven base units from which all other units are derived.\n\n## Base units and derived units\n\nThe International System of Units defines seven base units: the metre for length, the kilogram for mass, the second for time, the ampere for electric current, the kelvin for thermodynamic temperature, the mole for amount of substance, and the candela for luminous intensity. Each base unit is associated with a dimension, and units for quantities such as speed, force, energy, pressure, and electric charge are derived by combining base units according to physical relationships. For example, the metre per second is a derived unit of speed, and the newton is a derived unit of force equal to one kilogram metre per second squared.\n\n## Realization of units\n\nA unit is realized through a practical procedure that reproduces its defined value in a laboratory. Since [VERIFY], the base units have been defined by fixing the numerical values of fundamental constants, including the speed of light in vacuum, the Planck constant, the elementary charge, the Boltzmann constant, the Avogadro constant, the luminous efficacy of monochromatic radiation of frequency [VERIFY] hertz, and the caesium hyperfine transition frequency. The metre is realized using the fixed speed of light and the second, the kilogram using the Planck constant, the ampere using the elementary charge, the kelvin using the Boltzmann constant, the mole using the Avogadro constant, and the candela using the fixed luminous efficacy and other constants. The second is realized through the transition frequency of the caesium-133 atom.\n\n## Measurement systems and prefixes\n\nBefore the widespread adoption of the International System of Units, various national and regional systems were used, including the British imperial system and the United States customary units, which retain units such as the foot, pound, and gallon. The metric system, originating in France in the late eighteenth century, introduced decimal relationships between units and served as the historical predecessor of the International System. The International System uses SI prefixes to form decimal multiples and submultiples of units, such as kilo for one thousand, mega for one million, milli for one thousandth, and micro for one millionth. These prefixes attach directly to unit names and symbols, producing units such as the kilometre, milligram, and microsecond.\n\n## Uncertainty and measurement error\n\nEvery measurement result is subject to uncertainty, which expresses the doubt associated with the result. Uncertainty arises from limitations in measuring instruments, environmental influences, observer effects, and statistical fluctuations in repeated observations. It is commonly expressed as a standard uncertainty or an expanded uncertainty with a coverage factor. Measurement error is the difference between a measured value and a true or reference value, and it may be systematic, affecting results in a consistent direction, or random, varying from one observation to another. Calibration compares an instrument against a reference standard to reduce systematic error, while repeatability and reproducibility describe the consistency of results under repeated or varied conditions.\n\n## Dimensional analysis\n\nDimensional analysis examines the relationships between physical quantities by considering their dimensions, such as length, mass, time, and electric current. An equation is dimensionally homogeneous only if all terms have the same dimensions, which provides a check on the validity of physical equations. Dimensionless quantities, such as the refractive index or relative permeability, have no associated unit and are expressed as pure numbers. The Buckingham pi theorem is a method used in dimensional analysis to reduce sets of physical variables into dimensionless groups, which is widely applied in fluid mechanics and engineering scaling.\n\n## Metrology\n\nMetrology is the science of measurement and its application. It encompasses theoretical, practical, and legal aspects, including the development of measurement standards, the maintenance of traceability to national or international references, and the regulation of measuring instruments used in trade, health, and safety. National metrology institutes maintain primary standards and disseminate measurement units through calibration chains. International coordination is conducted through bodies such as the General Conference on Weights and Measures and the International Committee for Weights and Measures, which oversee the definition and evolution of the International System of Units.",
+  "related": [
+    "International System of Units",
+    "Physical quantity",
+    "Metrology",
+    "Measurement uncertainty",
+    "Dimensional analysis",
+    "SI base unit"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 03:43:03",
+  "gate_problems": [],
+  "fix_notes": [
+    "quellen: keine URL und keine [1]-Zitate (Quellen fehlen)",
+    "Inhalt prüfen: 2 [VERIFY]-Markierung(en) offen"
+  ],
+  "mech_gate": {
+    "words": 759,
+    "h2_sections": 6,
+    "has_url": false,
+    "has_citation_1": false,
+    "verify_count": 2
+  }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "artificial-intelligence-language-models-retrieval-augmented-generation",
+ "title": "Retrieval-Augmented Generation",
+ "path": [
+  "Artificial Intelligence",
+  "Language Models",
+  "Retrieval-Augmented Generation"
+ ],
+ "tier": "normal",
+ "markdown": "Retrieval-augmented generation is an artificial intelligence technique that combines a large language model with an external information retrieval system to produce text grounded in retrieved documents. Rather than relying solely on knowledge encoded in model parameters during training, the system searches a corpus for relevant passages at inference time and supplies them as context to the generator. This approach aims to reduce factual errors, enable access to up-to-date or private data, and make model outputs more traceable to source material.\n\n## Architecture\n\nA retrieval-augmented generation system typically consists of three components: a retriever, a corpus of documents, and a generative language model. The retriever converts a user query into a vector representation and compares it against document vectors stored in an index, often using approximate nearest-neighbor search. Retrieved passages are then appended to the original prompt, and the language model generates a response conditioned on both the query and the retrieved text. Documents may be indexed as plain text, chunks, or summaries, and the retrieval step can occur before or during generation.\n\n## Retrieval Methods\n\nEarly systems relied on lexical matching algorithms such as BM25, which score documents based on term frequency and inverse document frequency. Dense retrieval methods encode queries and documents into high-dimensional embeddings using neural networks, allowing semantic similarity to be measured through vector distance. Some systems combine sparse and dense retrieval in a hybrid pipeline, reranking initial results with cross-encoder models that jointly evaluate query-document pairs. The retrieved context is usually limited by the maximum input length of the generative model, requiring strategies for selecting the most relevant passages.\n\n## Training and Fine-Tuning\n\nRetrieval-augmented generation can be implemented with a frozen language model and a separately trained retriever, or with end-to-end training in which gradients flow from the generator back to the retriever. End-to-end optimization typically requires differentiable retrieval and supervised data consisting of queries, retrieved documents, and target responses. Fine-tuning may focus on teaching the model to cite sources, ignore irrelevant retrieved passages, or follow instructions that reference external context. Some approaches train the retriever using reinforcement learning signals derived from generation quality rather than direct relevance labels.\n\n## Applications\n\nThe technique is used in question answering over enterprise knowledge bases, legal and medical document analysis, customer support chatbots, and coding assistants that reference documentation. Because the underlying corpus can be updated without retraining the language model, retrieval-augmented generation is suited to domains where information changes frequently or where data must remain within organizational boundaries. It is also employed to reduce hallucination in long-form generation by anchoring claims to specific retrieved passages, although the model may still misrepresent or omit source content.\n\n## Evaluation and Limitations\n\nEvaluation metrics include answer correctness, citation precision, retrieval recall, and latency. A system can retrieve relevant documents yet still generate inaccurate responses, or retrieve irrelevant documents that distract the generator. Challenges include chunking documents so that context is preserved, handling multi-hop questions that require information from multiple sources, and managing the computational cost of retrieving and processing long contexts at inference time. Privacy and access control must also be enforced at the retrieval layer to prevent unauthorized documents from being included in generated output.",
+ "related": [
+  "Large language model",
+  "Semantic search",
+  "Vector database",
+  "Language model hallucination",
+  "Prompt engineering",
+  "Knowledge base"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 02:53:50",
+ "gate_problems": []
+}

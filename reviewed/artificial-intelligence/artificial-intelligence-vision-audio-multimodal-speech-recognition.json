@@ -1,0 +1,33 @@
+{
+  "id": "artificial-intelligence-vision-audio-multimodal-speech-recognition",
+  "title": "Speech Recognition",
+  "path": [
+    "Artificial Intelligence",
+    "Vision, Audio, Multimodal",
+    "Speech Recognition"
+  ],
+  "tier": "normal",
+  "markdown": "Speech recognition is the technology that enables computers to identify and process spoken language, converting acoustic signals into text or executable commands. It is a subfield of artificial intelligence that intersects with linguistics, signal processing, and machine learning. The technology underpins voice assistants, transcription services, and hands-free device control across consumer electronics, healthcare, and automotive systems.\n\n## Early development\n\nResearch into machine recognition of speech began in the 1950s with systems capable of recognizing isolated digits spoken by a single speaker. One early example was Audrey, developed at Bell Laboratories, which could recognize spoken digits by analyzing formant frequencies. In the 1960s, IBM demonstrated the Shoebox, a device that responded to spoken digits and simple arithmetic commands. These early systems relied on template matching and required users to pause between words, limiting their practical application.\n\n## Hidden Markov models and statistical methods\n\nA major shift occurred from the mid-1970s onward with the adoption of hidden Markov models, which modeled speech as a sequence of statistical states rather than fixed templates. Researchers at institutions including Carnegie Mellon University developed systems such as Harpy, which could recognize a vocabulary of roughly a thousand words. The introduction of large vocabularies and continuous speech recognition was supported by statistical language modeling and the availability of training corpora. During this period, the U.S. Defense Advanced Research Projects Agency funded speech recognition programs that helped standardize evaluation metrics and data sets.\n\n## Feature extraction and acoustic modeling\n\nSpeech recognition systems process raw audio by converting sound waves into digital signals and extracting features that represent the spectral characteristics of speech. Mel-frequency cepstral coefficients, which approximate the ear's non-linear frequency resolution, were long the dominant feature set. Acoustic models map these features to phonetic units such as phonemes, while language models estimate the probability of word sequences. Pronunciation dictionaries link written words to their phonetic representations. Traditional systems combined these components in a pipeline, using algorithms such as the Viterbi algorithm to find the most likely word sequence given an acoustic input.\n\n## Deep learning and end-to-end systems\n\nBeginning in the early 2010s, deep neural networks replaced Gaussian mixture models in acoustic modeling, substantially reducing word error rates. Recurrent neural networks and long short-term memory networks modeled temporal dependencies in speech, while connectionist temporal classification allowed networks to be trained directly on audio and transcript pairs without separate phonetic alignment. More recently, transformer-based architectures and self-supervised learning have enabled end-to-end speech recognition systems that map raw audio to text in a single model. Large pre-trained models, such as OpenAI's Whisper (2022), which was trained on hundreds of thousands of hours of multilingual audio, can be fine-tuned for specific languages, accents, or domains with relatively small amounts of labeled data.\n\n## Applications and challenges\n\nSpeech recognition is used in virtual assistants, automated transcription, call center analytics, accessibility tools, and vehicle infotainment systems. Performance varies with acoustic conditions, speaker accent, speaking style, and language resources. Background noise, reverberation, and overlapping speech remain difficult for many systems. Privacy concerns arise when voice data is recorded and processed on remote servers, leading to increased interest in on-device recognition. Multilingual and code-switching speech, in which speakers alternate between languages, continues to pose challenges for models trained primarily on monolingual data.\n\n## Evaluation and standards\n\nWord error rate is the most common metric for assessing speech recognition accuracy, measuring substitutions, deletions, and insertions relative to a reference transcript. Real-time factor indicates how quickly a system processes audio compared to the duration of the speech. Benchmark data sets such as Switchboard and LibriSpeech have been used to compare research systems, though performance on clean laboratory data does not always generalize to everyday environments. Standards exist mainly for the interface layer, for example the W3C's VoiceXML for spoken dialog markup; the recognition methods themselves are not standardized.\n\n## See also\n\n- Natural Language Processing\n- Text-to-Speech\n- Recurrent Neural Network and LSTM\n- Optical Character Recognition\n- Multimodal AI\n- Self-Supervised Learning\n",
+  "related": [
+    "Natural language processing",
+    "Automatic speech synthesis",
+    "Machine learning",
+    "Signal processing",
+    "Computational linguistics",
+    "Voice user interface"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 02:55:17",
+  "gate_problems": [
+    "KI-Selbstbezug"
+  ],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Neu eingefuegt (ohne Quelle): Whisper 2022, VoiceXML (W3C).",
+    "Vage Standards-Aussage ersetzt; HMM-Zeitraum auf 'ab Mitte der 1970er' praezisiert.",
+    "Gate KI-Selbstbezug Fehlalarm."
+  ],
+  "quality": "freigabefaehig"
+}

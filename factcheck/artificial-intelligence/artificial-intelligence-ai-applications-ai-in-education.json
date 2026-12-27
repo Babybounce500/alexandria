@@ -1,0 +1,139 @@
+{
+ "id": "artificial-intelligence-ai-applications-ai-in-education",
+ "title": "AI in Education",
+ "checked": "2026-12-27 03:20:52",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Research on intelligent tutoring systems began in the 1970s with examples such as the SCHOLAR system on geography.",
+   "signal": "CONFIRMED",
+   "fact": "Research on intelligent tutoring systems began around 1970 with the development of the SCHOLAR system by Jaime Carbonell Sr., which used a semantic network to conduct interactive tutorial dialogues on South American geography.",
+   "sources": [
+    {
+     "title": "achievements.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMWVmf1UeKXqrtuLeeLCRcHlHCq_NFBO60Ro0ZFQsz9PNbVxKnyiZQ_nzLpK9ZxZzbrmkiDre0q2zxmuXySvRiFZ6vZnYZVCDZupVEQHtZCk_TmchwqaNKK3FFtlcaAQb2EDEhJ8biMyWpmI3z9gPfOlFGhTac5l0_hO3YY4GxIts="
+    },
+    {
+     "title": "scispace.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp2ldDutmIpbDNmV0AywaXcBOXPUiTwmPk4e2uq53Jv0C5nf3Uve9fv9Net5P8WBdwz29A2wdEdex3Ckx_bDVTKhHMbEjRrIoFn3_QSLyj7axiMZuraLfQUtpA-4_aa65C5U4-_KsmOPh2cuR1W6qI_cOi4Fub1BsHBrDwqAuQ7kAB4wtdWqy1RJ_eGK6ceyrjPQ=="
+    }
+   ]
+  },
+  {
+   "claim": "In the 1990s, Carnegie Mellon University's cognitive tutors used rule-based student models to guide students through algebra and geometry problems.",
+   "signal": "CONFIRMED",
+   "fact": "In the early 1990s, researchers at Carnegie Mellon University developed Cognitive Tutors utilizing production system models (rule-based cognitive models) to guide students through problem-solving in subjects like algebra and geometry.",
+   "sources": [
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWKThAljp_FQ6OiVLJu1CQFyJFGgo7Lhla9z_yDqvsqGkQ3soDJn75Z0UG4kPfJDGYzYIdH5xe7fqUTxLLWKoSM9C7Lg2SPWuGzJyDPatnlA1uo6IHWpmxSpKDfL9x_emOf4-vcVwcikulym7NvMiyGwbP2gX-AEHfJ-J_q6zJs1MtoNFdtvzGMg=="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhHtwfqLXnG3irO2eSUyd7IuA81Yxmt7JM3pS7E3mzA0LhLjUieIT5hJNffkDoagiZ-uGLHmcKJy4kCc9jIsQPXSj3VDqfpISArukDVGrFgK9fJU-hlKzG57XJc7VOBWy1JxM="
+    }
+   ]
+  },
+  {
+   "claim": "Benjamin Bloom published a finding in 1984 stating that students taught one-on-one performed about two standard deviations better than classroom peers.",
+   "signal": "CONFIRMED",
+   "fact": "In his 1984 paper \"The 2 Sigma Problem,\" educational psychologist Benjamin Bloom published findings showing that the average student receiving one-on-one tutoring combined with mastery learning performed about two standard deviations (2 sigma) higher than students in conventional group classrooms.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKIIR0fwQvnmqrSS2QNSBBnuvfow39wiRZMBtQEg7StwxmRw_qZMCTCnxZM4A7WclcWKFT-xFTbIGTkeu-JBtL_mdzkdqOaHi4z92UnHrnpIQA3oomqFRxF9D_DHTsJ8QBdnAEwEGvnFR-nQA="
+    },
+    {
+     "title": "growthengineering.co.uk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmAUB8l8PYfMY17MDQR9eNxkk-1y3lFEr-MbRvlU-FYCxzIJIE3IHmbwCPP0Yn3gkib_BsIMvV7w3kJ4-tLkEs3uHAjQXo3WnMZlzodM48o4JjMPwnvBvkIS0-IW0aXktrYhpwXWstWYc="
+    }
+   ]
+  },
+  {
+   "claim": "Generative AI models have seen widespread availability since late 2022, including tutoring assistants built on large language models.",
+   "signal": "CONFIRMED",
+   "fact": "Following the widespread availability of generative AI models like ChatGPT in late 2022, large language models have been increasingly adapted to build intelligent tutoring assistants and personalized learning tools in education.",
+   "sources": [
+    {
+     "title": "jmis.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHyJEYOrwLvoMqx4p3_By7dL3519stT951EQKnH2E57CdZqee-HdbsQpz3ehFQkD9c7UgOvUu7vp2jE01yUfRaMN6iyTPJFLWEdsy7fPFIhwxzS9PGTNxxOWOtKVi1kI78gCTnaYs6K__EghoLCmH3"
+    },
+    {
+     "title": "languar.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMe3-g-LwQuIIIo1OwtYi5UdbVwywuYSaIF2QZEYQ0p7JCVNAWLjFvnnYrSoeLNVGpW-q74JF65MmaDcdEhWbecBTbzlfVSt1tvnzZM9_6xIfQy3OQKt5jIFkO5zVhTCkkXe7Xhlo_Qq0P9YAcoA=="
+    }
+   ]
+  },
+  {
+   "claim": "Intelligent tutoring systems are computer-based programs that simulate one-on-one human tutoring by adapting content and feedback to individual learners.",
+   "signal": "CONFIRMED",
+   "fact": "Intelligent tutoring systems are computer-based learning environments that use artificial intelligence to simulate one-on-one human tutoring by dynamically adapting instruction, content, and feedback to each individual learner's needs.",
+   "sources": [
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHe8xheoxR8FwRIFSIuSRMyyNoopJ3JwgTGd5tGs2ToPLWhOZRDDeA4Ytbt7FHq0EM5b7XlUxjVypaHBN9odHrcvj4Y4yPIT7pMEYkx0xr9u7Ay9cA0417GMhN3YdHIvSMuelP2S9dxnqFwSBPm0-VMwWuM-e6gCK6q0rwyM8NyE6RBtw=="
+    },
+    {
+     "title": "coschool.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4OBOyeePUS0UbsyzkN71wWdwjlKPPHMDQJwLomM7nsjrB_cuxkHH7HGFqGMYTJqSDQ7zaYyDqNeJyqtwYOEuSOXmUHm9zgJ4JZJXY7tp1Sj9ifBodHegiDvfACH8iv9Eg6hE7uAXILXv-8z2o4iVGsXdmzko="
+    }
+   ]
+  },
+  {
+   "claim": "Adaptive learning platforms use algorithms to modify educational content based on learner performance and behavior.",
+   "signal": "CONFIRMED",
+   "fact": "Adaptive learning technologies leverage machine learning and artificial intelligence algorithms to continuously track individual student attributes, behaviors, and performance levels, dynamically modifying instructional content and learning paths in real time.",
+   "sources": [
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0hI9WkS69FOH22VQyHuoh2mYp_vx0F72kIyC6MunnD2BmeXT33wkxljUNR49aQ6x7SpcP7m5roMMmcAw18otweW-s6mSTbwk95jJnL0gSsfNLvEZ2-kLAX1rY4CW-qCjwmVtbJgEPyAACBSEYO38-H4lY5D-rusKuOsJNtCu0rZf0ZOBXoGN3HJto039JQNuynwU6IzLsOXfcgcpsQH12LL21914t6370rvCDam4Kjc4="
+    },
+    {
+     "title": "fundacionbankinter.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPU6ItbM1JBr0st7xSAuD_rvgtvfNS53922bCN-OS9vzV6UtQ62Chm7FdHk_ropzohdX_TGMdZqq7Er-ZG8il2kpji7yZKlmoTXFR82XHAUGU_xk4Z9u3pdOQiON3_mOid9oUjmJykDT2G6K-zu3rGZptpckGfARJxGQl1Eb4jNK6W9RPXDO78LT5mmNJLex9bodX99_qFcBhF"
+    }
+   ]
+  },
+  {
+   "claim": "Natural language processing models evaluate written work for grammar, coherence, and relevance to prompts.",
+   "signal": "CONFIRMED",
+   "fact": "Natural language processing and automated writing evaluation systems utilize machine learning models and large language models (such as BERT and GPT) to assess student essays and written work for syntax, grammar, discourse coherence, and prompt alignment.",
+   "sources": [
+    {
+     "title": "myu-group.co.jp",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZ7f3X_WZUPEeb4H4W8XQRV76KzobufY_RK0NYk6hg--0l5CI6MAbh99Ubc-x98-Fw2Idt2bgBxv6E4xPZCOq0HWNy_bdOSfderY4wS7YwFrD4PnoeAvrVDvQ24eK2HRy9cLLUpzaT"
+    },
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8bh5GRwuHslZpCYm_x8KhNgmblm08LF6SJn8VcRW4QB7CcsdbHs-3n04L_UXSRqVWLjXBgf11tKozSrOf21cDfXamaGTsERL0_auyMJVd_TZqvzjJmC5uF7K-PdvX6pp5yYqFZTRSG4CX3CZvFltVWg4ujTHmiq6PJ-KSaqn7bzL2IUFIZqxDb-8ZoEMSng5PpYHm-8upA6ssk3QbD2EpIYQffpLeBAA="
+    },
+    {
+     "title": "semanticscholar.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHvBCMQG1pPXJt6P0fxIlGhZ_pmTkhzyuBAPPWKO3gjHFRbiTJsg-GrC4Le2IV4twfhzYa3kt9sxQPhfHx0Fh2eu9IKiMxJuf3L3O_SzjptIsvMAIaeZruNAsr8X2K2AYrIyD0NTgeo5JoKBUfC0EKZUewDqqB2r-zbclgwgrBdGeFa3w="
+    }
+   ]
+  },
+  {
+   "claim": "Predictive analytics models analyze historical data to identify students at risk of dropping out, allowing advisors to intervene early.",
+   "signal": "CONFIRMED",
+   "fact": "Predictive analytics models process historical student data to run early-warning systems, allowing academic advisors and institutions to proactively intervene and improve student retention rates.",
+   "sources": [
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9SbBeWREI3irabBpbltJVrfHIz7XPviVoi2rM9ufsZJkuogWmr0iX_ibNjqrWwy_mEYEn_FBgyHjG8EnCyUlBi0q3VgdLBbIFHw8MT3SqDABhJNs9WN9JbCcxgQVKndkrkXPDuPWkDAhviWq267sNYRsFnkfBrWp7bw-B3cp6U9w0sif9UZqMmOEtnk-2K-_LTzkdbxqXXoSTA1ICwMhWwAW-iB6Ow7Ka55FZZrZSj8VJNZkejoin1yRZZA=="
+    },
+    {
+     "title": "xenonstack.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLof5eLAK28ZGqMlZmhvWSHpreVVVfUEp8xMQehLm0BrM0P8BvxKnbFfDJ5uAxvOIrd_8__O-ra51M0yoq1IaOgJBGyAVDA6PUzHjpupRKkVDqM6Xhal38RUr45q177IvSJ8jnMnK1oNXLUQQ4wY502ZFjzW-VraBu4pC_FarOsAjy"
+    },
+    {
+     "title": "mkt4edu.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXPa_-P388qPtoVa_JWAIDYYS1EP79vLD-ax_OwapBX1-pNjcO-X1TC1kJz5hLoJwHmjhcOQ5i8LLhNYJT8kqT-ZagFz3Jd17atONEvQfVr8zehhfg_uydJ0qnLKyG3ymTq3LgesYVm8C4V0uVWG9kXGc1Uafms-ptdHRAUw=="
+    }
+   ]
+  }
+ ]
+}

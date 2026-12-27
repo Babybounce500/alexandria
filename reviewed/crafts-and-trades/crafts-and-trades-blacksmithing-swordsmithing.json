@@ -1,0 +1,30 @@
+{
+  "id": "crafts-and-trades-blacksmithing-swordsmithing",
+  "title": "Swordsmithing",
+  "path": [
+    "Crafts and Trades",
+    "Blacksmithing",
+    "Swordsmithing"
+  ],
+  "tier": "normal",
+  "markdown": "Swordsmithing is the craft of forging swords by heating metal and shaping it through hammering, grinding, and heat treatment. Practiced since antiquity across Eurasia and other regions, it combines blacksmithing techniques with specialized metallurgy to produce blades that balance sharpness, toughness, and flexibility. Swordsmiths historically worked in workshops equipped with forges, anvils, hammers, and quenching tanks, often collaborating with polishers, hilt makers, and scabbard makers. The craft has persisted into the modern era as both a historical reproduction trade and a living traditional art.\n\n## Materials and metallurgy\n\nEarly swords were made from bronze, an alloy of copper and tin, cast in molds and then work-hardened. The transition to iron and steel occurred at different times in different regions, with iron blades appearing in the ancient Near East and Europe during the early first millennium BCE. Steel, an alloy of iron and carbon, became the preferred material because its hardness and edge retention could be controlled through heat treatment. Swordsmiths used bloomery iron, pattern-welded steel, crucible steel, and later blast-furnace products depending on local ore quality and technological traditions. The carbon content of the steel determined how hard the blade could become after quenching, while the presence of phosphorus, sulfur, and other trace elements affected its toughness and grain structure.\n\n## Forging and shaping\n\nThe smith heats the metal in a forge fueled by charcoal or coal until it becomes plastic, then hammers it on an anvil to draw out the blade, taper the edges, and form the central ridge or fuller. In pattern welding, rods or bars of iron and steel are twisted, folded, and forge-welded together to create a laminated blank with visible surface patterns and varied mechanical properties. Differential forging allows the smith to leave the spine thicker than the edge, influencing the blade’s balance and flexibility. Once the rough shape is achieved, the blade is filed or ground to refine its geometry before heat treatment.\n\n## Heat treatment\n\nHardening involves heating the steel to a critical temperature and then quenching it rapidly in water, oil, or another medium to form a hard but brittle structure. Tempering follows, reheating the blade to a lower temperature to reduce brittleness and achieve the desired toughness. Differential hardening, most famously associated with Japanese swordsmithing, applies a clay coating of varying thickness to the blade before quenching so that the edge hardens more than the spine, producing a visible temper line. European smiths also used differential techniques in some traditions, though many swords were hardened and tempered more uniformly. The success of heat treatment depends on precise temperature control, quenching speed, and the steel’s composition.\n\n## Finishing and assembly\n\nAfter heat treatment, the blade is polished with abrasive stones or fine grit to remove scale and reveal the steel’s surface. In Japanese practice, polishing is a separate, highly refined craft that can take weeks and brings out the hamon and grain pattern. European blades were often ground and polished to a bright finish, sometimes with etched or engraved decoration. The smith then fits the tang into a hilt made of wood, horn, bone, or metal, secured with rivets or peening. Guards, pommels, and scabbards are typically made by specialized craftsmen, though some swordsmiths completed entire weapons in their own workshops.\n\n## Regional traditions\n\nJapanese swordsmithing developed distinct methods such as the use of tamahagane steel produced in a tatara furnace, repeated folding of the billet, and clay differential hardening, resulting in blades such as the tachi and katana. European medieval swordsmiths produced pattern-welded blades in the early Middle Ages, and swords inscribed Ulfberht, made from about the ninth to the eleventh century, were often of high-carbon crucible steel; later smiths made monosteel swords with fullers, crossguards, and varied hilt forms. Chinese swordsmiths forged both straight double-edged jian and single-edged dao, often using high-carbon steel with differential heat treatment. In the Indian subcontinent, wootz steel was used to make blades with a distinctive watered appearance, while Middle Eastern traditions produced curved swords such as the scimitar and shamshir. Each tradition reflects local ore resources, fuel availability, combat requirements, and aesthetic values.\n\n## Modern practice\n\nContemporary swordsmithing includes the reproduction of historical blades using traditional forging methods, as well as the creation of functional and decorative swords with modern steels and power tools. In Japan, swordsmiths must complete an apprenticeship of several years and obtain a license, and some are recognized as holders of intangible cultural heritage. Museums, historical martial arts groups, and collectors maintain demand for historically accurate blades, while modern metallurgy allows for consistent performance in swords made for cutting practice or display.\n\n## See also\n\n- Blacksmithing\n- Forge and Tools\n- Iron and Steel Making\n- Heat Treatment of Steel\n- Forge Welding\n- Medieval Warfare and Castles\n",
+  "related": [
+    "Blacksmithing",
+    "Bladesmithing",
+    "Japanese sword",
+    "Pattern welding",
+    "Heat treatment",
+    "Katana"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 03:24:30",
+  "gate_problems": [],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Neu eingefuegt (ohne Quelle): Ulfberht-Schwerter (9.-11. Jh., Tiegelstahl).",
+    "Japanische Lizenz-Aussage praezisiert; Rest sachlich stimmig."
+  ],
+  "quality": "freigabefaehig"
+}

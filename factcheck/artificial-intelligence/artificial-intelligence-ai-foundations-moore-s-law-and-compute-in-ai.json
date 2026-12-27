@@ -1,0 +1,135 @@
+{
+ "id": "artificial-intelligence-ai-foundations-moore-s-law-and-compute-in-ai",
+ "title": "Moore's Law and Compute in AI",
+ "checked": "2026-12-27 03:21:57",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Gordon Moore published his observation about the doubling of components on an integrated circuit in 1965.",
+   "signal": "CONFIRMED",
+   "fact": "Gordon Moore published his seminal paper \"Cramming more components onto integrated circuits\" in the April 19, 1965 issue of *Electronics* magazine, observing that the number of components per integrated circuit had been doubling annually.",
+   "sources": [
+    {
+     "title": "computerhistory.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdB-Fmyl5rZzXsINlDoYcpa0-cxGBHNKNToZ3cumZ1KF4nhmDRCZd71zNikjDQe-7mkdUYjbd8syMPOFdmfImM8odU7RWEFbalXd0liZenSg0rsqyjKXnX5LOHHGZFvMpxdyqIfN_8502r-SRALJPJE5kchs_nKrN1WiVIHQn3KSKZ43eKMG9iMYophW0GBqa7Oe14D3lHuCMX"
+    },
+    {
+     "title": "jerrycards.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsFHB5WWEAo3nHhvSY8i7eE4NvLLoIli6qPHzMGG_doIZOTgxw4In2xXW5PLC5OmlbCHSR_0aXSgMZkYKVIoN9J1V8u8OAGkis15fCR7T2CZR2LmaRkp94jvq6aOk2l7gXlASB-vqpkmi2HC8YQ999pZn8fZh4_3RsHNsivnMIODJtER3bun2GSYgME90="
+    }
+   ]
+  },
+  {
+   "claim": "Gordon Moore revised his forecast in 1975 to a doubling of integrated circuit components every two years.",
+   "signal": "CONFIRMED",
+   "fact": "In a 1975 IEEE paper (\"Progress in Digital Integrated Electronics\"), Gordon Moore updated his original 1965 forecast of an annual component doubling, revising the rate of integrated circuit density growth to a doubling every two years.",
+   "sources": [
+    {
+     "title": "auburn.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEU3RQokHSVUabIe68R4iAp_0K5Kh2zLQ3W14JgCkvAKScMsYZZkvpUeMQtL5-JZE94x0ABQMscCJhKWELjevx0FWmT5Z2SKTxOM0g-Ti2XRcf-TTyNFU4LxqNnGmxhRXxzEJHX7bbtZVjFHpPERi97xY6PvGQXs8lgIX_hsKRAvTOVkEEeKAD6sXyy558="
+    },
+    {
+     "title": "quora.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFupRQZ6JkpB9Fqu8939f-1ttBJsqGaPsH-OdCwfumETsPrIL2e_B_H4YFZ8mQIZg_BFE_72F0Ybq1bu_c_mr5zrq0VN56xlvkxlnyGjOTLgYTCcxLJ1y2vVBZe6ipHARWhhztr-1gEcndWXuwWApTgU7SLJMEJkCQ3g9QVcqtZJYpWTJ6wryWXLi7XjxgyPtNiREki4X6SQaV0bcgZeiSMJ_dVaa5zKd1tjWkoEgNs"
+    }
+   ]
+  },
+  {
+   "claim": "An analysis published by OpenAI in 2018 estimated a compute doubling time of about 3.4 months between 2012 and 2018 for training the largest AI models.",
+   "signal": "CONFIRMED",
+   "fact": "In May 2018, OpenAI published an analysis titled \"AI and Compute\" revealing that since 2012, the amount of compute used to train the largest AI models had grown exponentially with a 3.4-month doubling time.",
+   "sources": [
+    {
+     "title": "openai.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuTZT61fGaQtbZCfQS-n453mUIBhP8toU2yKc0w33ppdSOVGWB2qBrP8xUjgmZucd5BQdvB2t1swSa4I1PdQNj_xB5YJ2yLRinpgFN54HPl5Px7tj_KiuUgrDYdGEh"
+    },
+    {
+     "title": "vivarium.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmu8AVfThlU249SljlYMVEMFcKDIptCujYV5erADIr_WGsN5C3BCTbvcI5URlV5V67xAe23wghZn-e9l8k5Fs5FDJSn5AyPNSuFXRBqX1qm1Hw56F8AcWmlXq_wjPt-1r30UGV7ma4"
+    }
+   ]
+  },
+  {
+   "claim": "Tensor processing units are specialized application-specific integrated circuits developed by Google.",
+   "signal": "CONFIRMED",
+   "fact": "Tensor Processing Units (TPUs) are custom-designed application-specific integrated circuits (ASICs) developed by Google starting in 2015 to accelerate machine learning and artificial intelligence workloads.",
+   "sources": [
+    {
+     "title": "google.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRJgLl1v2mGsBOfyHVRkQW-fEPdGIToQXY2sWDFoV1MxsKWFD8QLFesb8ftQ4J5AdlKy8p_SdzxieqdRYNDls2Z9wF-Snk4Ol7R9Bve0UWVT9r"
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFemuZnMzGCMu7U_kZpsD8h0XgOhoVW4zVM2362pLLZDSwym-BEplUyj3H4Tn3p9_HBWd8isTN1ov2P-orO_aCk1CMD0C6YToYdr7mA-3wtTZfaIGpfYMcQsSGEHVI4mxypJfbg1xGaPe1d"
+    }
+   ]
+  },
+  {
+   "claim": "Frequency scaling ended around 2005 when Dennard scaling broke down and power density limited clock speeds.",
+   "signal": "CONFIRMED",
+   "fact": "Around 2005, the breakdown of Dennard scaling caused supply voltages to stall because of leakage currents, creating a \"power wall\" that halted exponential clock speed increases.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKAOKRBHDbNVhP4pXyFGD1Rcndz_jVbEt6hA6ljo9w9mq6rF6VnBZllGNaxw7-wv0kBypvW6Z6DkgxFjqSylBjUjCldQEjrE7ulm-q0gI95KtmZOaGpLDZiG8XhFLplI260lU="
+    },
+    {
+     "title": "centerconsulting.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERmHAbKBSs6AK-w1urCyl6wfkcs7rT95WPPHk3g5zLBPkSiYBATg0y9D74DC1EGkjXOHfKdRvdeXTt0dUYxutPpCVqny5-21cMWk4bLJjBeVD2O28PWSbj-Yh52A-0my3jJwro51SATfcJ7Pt3hEGl9campjvNWWnK8_aC"
+    }
+   ]
+  },
+  {
+   "claim": "Jared Kaplan and colleagues at OpenAI published a paper in 2020 that identified empirical scaling relationships between model size, dataset size, training compute, and task performance.",
+   "signal": "CONFIRMED",
+   "fact": "In January 2020, Jared Kaplan, Sam McCandlish, and colleagues at OpenAI published \"Scaling Laws for Neural Language Models,\" which identified that cross-entropy loss follows power-law relationships relative to model size, dataset size, and training compute.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFACMzJ-blSLMvVRid4uxqizR4m-ZoBUeJGjokYdKPqkHSgjK7IQjMj6fp5mQKkmNWhEIrqNKC4Eqhkmd7j01ZfW1Nwu0GJEC2SH3qDmuU7Ch8urjse8w=="
+    },
+    {
+     "title": "cobuildx.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgPWKO5Z7gyQZkbvsNB5jKV2T0qzaSZDFK6g1UGIqGMul-cqhAyZzFxx2ur3JZaSomwCO0diFRVDGhKU9XtFmgqLnt30mECTVj-fBWs91pOx0Fb79ItuiF9vzzCudg"
+    }
+   ]
+  },
+  {
+   "claim": "Gordon Moore served as the director of research and development at Fairchild Semiconductor before later co-founding Intel.",
+   "signal": "CONFIRMED",
+   "fact": "Gordon Moore served as the director of research and development at Fairchild Semiconductor before co-founding Intel alongside Robert Noyce in 1968.",
+   "sources": [
+    {
+     "title": "nae.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqH-wiVFoUEdBOpedhZCYhmC17U31YESbMfslwddIVEiLxc9toBVlCX2zi3aCCpNNlC6OsmPXi1ubSrOj5j1G1alY8aXQ7ewF62AvHdv_DxaPz8i2GFqsZvb3sadUQ575yFg=="
+    },
+    {
+     "title": "invent.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEK6tTnBOMtsBjC-jFfIjVYSEVAdhPOQrGtENoLN_8xUmVp_Y5Isyu4jGRGrm5hFWCuC3sBTtM4OyFcmx9fa3mS0w1BrM4yI7iI0ZBgCguGBGCIMDlWeQsRprXOyj3_Dnja9wU="
+    }
+   ]
+  },
+  {
+   "claim": "Researchers increasingly adopted graphics processing units for machine learning workloads following experiments conducted between 2009 and 2012 that trained neural networks on Nvidia GPUs.",
+   "signal": "CONFIRMED",
+   "fact": "Between 2009 and 2012, researchers such as Andrew Ng at Stanford and Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton at the University of Toronto demonstrated dramatic speedups by training large neural networks on Nvidia GPUs, culminating in the breakthrough AlexNet model in 2012.",
+   "sources": [
+    {
+     "title": "nvidia.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMWha0GBvWW8BdMVwV20Pgq0UIWeB-4LuwJDd0uWWvfJjILD38unhN4YmfptJX5DQbQM9HOpv8kT1Z5qSNBGK-Z8lwlxA5AGiDMUTfvPQOWdEUbz04RDE9iWaWZsoY8cOyo0m5UnaCcC7bsWnhiKi3FBCeN2BlEacpvFzxumtNZpsBBg=="
+    },
+    {
+     "title": "jerrycards.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGB3AGwvHliV4P47cRMclJYNxwqKL33Z3RugRTPSQwk-NJVk7yk03koJLrXcoMHuaFvBhG2Ol2yZRD42hddtCR2o4F_83yBZrCVWmiQ4kO-U8ojvnam1UgTi6CyezfVWAvN6v1QePIX5l5N98EDIVG-B9nL_raL2C40R2xYdz6YpbJKnbPGS5JXNgnOECu4i1zzL2ika1ER"
+    },
+    {
+     "title": "nvidia.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4CDaEfxRFxSMOsEDe9AeLH4qL_MoRD3e2jDChjguag484_gl73QwdiQuOEdbi4LlUVRHCDpupcoqCBdodTMKIs4fIMixtIQhmeVD0wLv_Ubu-2Ge-NyTb3VU9w5PqoCEI4-701sKxkfm44wBUrxbUC5Ne8X2jAYIArycW-MAin3U="
+    }
+   ]
+  }
+ ]
+}

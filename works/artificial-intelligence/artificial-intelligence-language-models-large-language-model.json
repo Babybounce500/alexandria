@@ -1,0 +1,24 @@
+{
+ "id": "artificial-intelligence-language-models-large-language-model",
+ "title": "Large Language Model",
+ "path": [
+  "Artificial Intelligence",
+  "Language Models",
+  "Large Language Model"
+ ],
+ "tier": "normal",
+ "markdown": "Large language models are artificial intelligence systems trained on vast collections of text to understand and generate human language. They process input as sequences of tokens and predict subsequent tokens based on statistical patterns learned during training. These models form the basis of many contemporary conversational agents, writing assistants, and code-generation tools.\n\n## Architecture and training\n\nMost large language models are built on the transformer architecture, introduced in 2017, which uses self-attention mechanisms to weigh relationships between words across long distances in a text. Models are typically organized into layers of attention heads and feed-forward networks, with parameter counts ranging from hundreds of millions to hundreds of billions.\n\nTraining occurs in stages. The first stage, often called pre-training, involves unsupervised learning on large corpora drawn from sources such as web pages, books, and computer code. The model learns to predict the next token in a sequence, gradually capturing grammar, factual associations, reasoning patterns, and programming syntax. A second stage, fine-tuning or alignment, may use supervised instruction data and reinforcement learning from human feedback to shape responses toward helpfulness and safety.\n\n## Capabilities and applications\n\nLarge language models can perform tasks including summarization, translation, question answering, creative writing, and software code generation. They operate through in-context learning, where examples provided in the prompt guide behavior without changing model weights. Some systems integrate external tools such as calculators, search engines, or code interpreters to extend their abilities beyond text generation.\n\nApplications span customer service chatbots, programming assistants, document analysis, and educational tutoring. Models are accessed through application programming interfaces, web interfaces, or local installations, depending on licensing and technical requirements.\n\n## Evaluation and limitations\n\nPerformance is commonly assessed using benchmarks that test general knowledge, mathematical reasoning, coding ability, and common-sense understanding. Human evaluations also measure helpfulness, harmlessness, and honesty in dialogue settings.\n\nKnown limitations include the generation of false or unsupported statements, sensitivity to prompt wording, and difficulty with very long contexts despite architectural advances. Models may reproduce biases present in training data and can struggle with tasks requiring precise arithmetic or up-to-date factual knowledge unless augmented with external information.\n\n## Safety and governance\n\nResearchers and developers employ techniques such as reinforcement learning from human feedback, red-teaming, and content filters to reduce harmful outputs. Concerns include the potential for generating misinformation, facilitating phishing or malware creation, and reproducing copyrighted material. Governance discussions focus on transparency about training data, model capabilities, and deployment practices, as well as the environmental cost of training large models due to energy consumption.\n\n## Open and proprietary models\n\nLarge language models are released under different licensing regimes. Proprietary models are accessible only through vendor-controlled interfaces, while open-weight models permit download and local modification. The availability of open models has enabled independent researchers to study interpretability, fine-tune systems for specialized domains, and run inference on consumer hardware.",
+ "related": [
+  "Transformer (machine learning)",
+  "Natural language processing",
+  "Generative artificial intelligence",
+  "Machine learning",
+  "Artificial intelligence",
+  "Tokenization"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 02:53:19",
+ "gate_problems": []
+}

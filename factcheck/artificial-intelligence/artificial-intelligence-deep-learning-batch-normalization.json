@@ -1,0 +1,114 @@
+{
+ "id": "artificial-intelligence-deep-learning-batch-normalization",
+ "title": "Batch Normalization",
+ "checked": "2026-12-27 03:22:51",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Batch normalization was introduced in 2015 by Sergey Ioffe and Christian Szegedy.",
+   "signal": "CONFIRMED",
+   "fact": "Batch normalization was introduced in 2015 by researchers Sergey Ioffe and Christian Szegedy in their seminal paper titled \"Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift.\"",
+   "sources": []
+  },
+  {
+   "claim": "A 2018 study by Shibani Santurkar and colleagues argued that batch normalization makes the loss landscape smoother rather than reducing covariate shift.",
+   "signal": "CONFIRMED",
+   "fact": "In a 2018 study titled \"How Does Batch Normalization Help Optimization?\", Shibani Santurkar and co-authors demonstrated that batch normalization improves training by making the optimization landscape significantly smoother rather than by reducing internal covariate shift.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkFZNEH6zm9U07sT52J79C7A7IE06vvHbdWu65l4KQ4ci-1aFY_HVIT-Od6na9vGMflHDy-GdZRgTaU6pPShHLbT_uOSYojVTZBirBfbEqxv4Jc4mCQQ=="
+    }
+   ]
+  },
+  {
+   "claim": "Layer normalization was introduced by Jimmy Ba, Jamie Kiros, and Geoffrey Hinton in 2016.",
+   "signal": "CONFIRMED",
+   "fact": "Layer normalization was introduced by Jimmy Lei Ba, Jamie Ryan Kiros, and Geoffrey E. Hinton in a research paper published in July 2016.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0h95dFcy3H7lahsNYrpA56WY3KPMhAOPdMkSdJFaxYQTzSmT3FqgksXDFnJmk_aNn0XefKSpp4qgIOmuUUfaacDmJocWQLHjyDxjDfoypv36lHwi7"
+    }
+   ]
+  },
+  {
+   "claim": "Group normalization was developed by Yuxin Wu and Kaiming He in 2018.",
+   "signal": "CONFIRMED",
+   "fact": "Group Normalization was developed by researchers Yuxin Wu and Kaiming He in 2018 as an alternative to Batch Normalization.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWCX8iSMx4kOvTYH4chljsAiMkpCGcTwj-C508XAlsXqROj9E-6Z_kxL9psUlYG4CODyqr4xYs7E7EjostNDWmYMPoT_AHYckTCnxJCzLDrqII_2afVw=="
+    }
+   ]
+  },
+  {
+   "claim": "Layer normalization computes statistics across features for each individual instance rather than across the batch.",
+   "signal": "CONFIRMED",
+   "fact": "Introduced by Jimmy Lei Ba, Jamie Ryan Kiros, and Geoffrey E. Hinton in 2016, Layer Normalization computes the mean and variance statistics across all the hidden units/features of a single training case rather than across a mini-batch.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdgWniD_kfChR6o1biHuZxjPGZAtpa_6nchD3IeiaIbnfxkCsFnM6Jo-af335gS8Q5U7ls2j37d8Y39xa5Lgdj4V6YrxVKp_yMIPlKprvBQ2p9Ka34Bg=="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhyFnFvsIt_36Nj4_WpGknHkJ6VMOeuGqXxYVsyKR1T_ra00snmkHbd9xBuIiWzp-izm9JsKpSn6nofUBn2aGd8ZnTn4kuqwcDCZ3Y9Fp7vjP1aw9xPH7q8Uz3XsohieIfKOvIEKEg-EJCnLjmv1Z8Jy3acA44HCYX7CWxfjNps9whGff0kD3e_0MWvxIR2zt1cnBQgLk5RH60N0OOh5LC1s1Rvodh"
+    }
+   ]
+  },
+  {
+   "claim": "Batch normalization normalizes the inputs to each layer to achieve zero mean and unit variance across a mini-batch.",
+   "signal": "CONFIRMED",
+   "fact": "Introduced by Sergey Ioffe and Christian Szegedy in 2015, batch normalization standardizes the inputs to a layer by calculating the mean and variance across a mini-batch to achieve zero mean and unit variance.",
+   "sources": [
+    {
+     "title": "tensortonic.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECQp747iqk73U6wfAil4OBwXcWK1gVtHkbDs_azUUfg2Vrj599vOpmTWI613gfmX-L_2NHijYwOPVv91tqvCDt4xN5pcYhSuj9Gbyr5Auvt8Aji7mztFI7a2I7SJk3OOv50lbK0doKAOlw0Tz9oSVc2u-fF-qMOiJLfQ=="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7TrxDkBZEk7_qHXGj7TNVRlXUnUijFY-Qc9izVX3vINdue8Pu1gveRogzSpkMt5b_Kc1y8IIRLx6Zv-R26TjvvueZZ5xxSThiaMoxEBi6vuuG04HQ8Yv4CH0JABXfbEE2BC2WoSxL"
+    },
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL_CmfZhfKfjs5BQbO8ohglhlSSmR7FvJaHjvSW96AvJzWB6Jn5wnwO_n2KdPvzaetmta3pV-Qbwo5JaYuQT7Q7faDnrPlswvvb2vYWKFstyi8CJk6qmWsT2ghcYCS5Yqk"
+    }
+   ]
+  },
+  {
+   "claim": "During inference, batch normalization uses running estimates of mean and variance rather than batch statistics.",
+   "signal": "CONFIRMED",
+   "fact": "Introduced in the 2015 paper by Sergey Ioffe and Christian Szegedy, Batch Normalization uses running estimates of the mean and variance during inference (evaluation) to ensure deterministic outputs for individual inputs, rather than computing statistics from the current mini-batch.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYLg6WFy_tZn4N2rNW_mYsWx2QfndUjmGni69y-x5viD8N4b_F-hMgLHOgpXFlTGWF_Kg0py-NSJav-36iKBrzPPy9xLDK-lYziT9l7d_7jYbmKLiGDdTM2jZ2VxAVt6ksRgcIaZFLhHL_6GLsw92Tx22KwP4imM8hxfQpsJ4y7GhX824EJcjIlktwoeNgctFvbBk="
+    },
+    {
+     "title": "d2l.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFX_cQQ2lMLqJWhpj9wjwEEYiumnlMKgLhVFauQzF4NEcUUfzX9BrCPWWZpqhSMt3iXmdu_ut8CWDweRv2sbuCVSsy2GOKWQ7VzSEcYO3JYk6vPut4Y4iRtYajE8ozQM7XW_IonsbPhkKu_2H5dcgXHOA=="
+    }
+   ]
+  },
+  {
+   "claim": "Batch normalization scales and shifts normalized values using two learnable parameters named gamma and beta.",
+   "signal": "CONFIRMED",
+   "fact": "Introduced in the 2015 paper by Sergey Ioffe and Christian Szegedy, Batch Normalization scales and shifts the normalized activations using two learnable parameters denoted as $\\gamma$ (gamma) for scaling and $\\beta$ (beta) for shifting.",
+   "sources": [
+    {
+     "title": "geeksforgeeks.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyvPiU6yf3mNhDYyuWHGm-3zxqpAStjU2eBaXFfEuvd8EbGODCU6TC_R8vZDyzkRzktJKzhVCu1MJHu4ZuRpZo2MnnxcToi2Wj3f03X4i_rGSZNJA8Pki80RitAyiIurCnOMf4htLpQg9xsilFN9e9J8w1jjxblSO-_JCbvTsTWZFxJGg5YIrdcQ=="
+    },
+    {
+     "title": "github.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9Ioy4NJ3X777_YbUCjO7-Qb9igAoq8D5YY7SO2aXqmFSJrPA5nb0eE7MMnAlYLEF2RBLEyptsXa8d_Gvvltk5VJ1QL77EvzF9vTPJd4f5SYISL4o87x37Y0iiLQ33Z4minngTSzF03LHqRQVTSjcM7ORjmkCBGWHdiCGEYbfmAtjN4OmO8q1WOEFYlkxA748JeJaLGKaxSlseMuYBeCCb5NQd5LOR"
+    }
+   ]
+  }
+ ]
+}

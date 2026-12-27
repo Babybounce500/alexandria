@@ -1,0 +1,130 @@
+{
+ "id": "artificial-intelligence-vision-audio-multimodal",
+ "title": "Vision, Audio, Multimodal",
+ "checked": "2026-12-27 03:41:40",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Early work in computer vision in the 1960s focused on low-level tasks such as edge detection and shape recognition using handcrafted algorithms.",
+   "signal": "CONFIRMED",
+   "fact": "Early computer vision research in the 1960s—exemplified by pioneers like Larry Roberts in his 1963 MIT thesis on extracting 3D solids from 2D images—heavily relied on handcrafted algorithms and heuristic-based edge detection and shape recognition within constrained environments like \"blocks worlds.\"",
+   "sources": []
+  },
+  {
+   "claim": "A major shift in computer vision occurred around 2012 with the adoption of deep learning, particularly convolutional neural networks trained on large labeled image datasets.",
+   "signal": "CONFIRMED",
+   "fact": "In 2012, a convolutional neural network called AlexNet won the ImageNet Large Scale Visual Recognition Challenge by a massive margin, proving the viability of deep learning on large labeled datasets and triggering a paradigm shift in computer vision.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEx2K4vutgjtkhP7xo3PIgJsBB9dU1DYteGrhABp1QPKN177spxYHo7Tx99YA5TiZ8BI7pFwipDRrAzJrtD3NXwKSSLa81NE9SJvPX-5VG24-QjwemyPLS5HkLg"
+    },
+    {
+     "title": "ic.ac.uk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsl68M6OpIH6_wsy9aMcncyiCdlpVb2zCRYp_J4acAcjclzpindRiFNfAqksKqKo_hitzdGjchx1A2gI0SVRe7W4ua5u1-RgUaHIQr_JhZrtWDT-qgKV6KkZ3qc5YZL15PayW3Umcx-4Mn7ZUyq23XwB1jjg=="
+    },
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDiDzdy31SceDrYng--XqW-Hf6K52eG1-M8H61_h29BXMcVx_cXHtQA-lf9cetC-An63BJY9sQEteqDRi1GJ_7uQn_bU6-PFHE92hJiTYbwF6LKDuOp1mvXopQ0CbYRh1G"
+    }
+   ]
+  },
+  {
+   "claim": "Traditional audio systems relied on digital signal processing techniques such as Fourier transforms, mel-frequency cepstral coefficients, and hidden Markov models.",
+   "signal": "CONFIRMED",
+   "fact": "Traditional audio and speech processing pipelines heavily relied on digital signal processing techniques such as the Fast Fourier Transform (FFT), Mel-frequency cepstral coefficients (MFCCs) for feature extraction, and hidden Markov models (HMMs) for acoustic modeling.",
+   "sources": [
+    {
+     "title": "geeksforgeeks.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHduOhFkd1ChwarowGzdIlHN1mImcNIXyN9oqnCmAghzv4LNj8d1npgbI5pbbULYhKO9NEvQpfsxhXh0Jlzfbjgbkk-C_i9RP5avXznUYJcXURZjwp5_58qHmWqs9640VEovN-MvBX18ifFW_ACDFIR0iXSLfNOQQsCOB311WSZWsmoIZy0Tx6pYWTpzKtPltVb7HJXprg-GQ=="
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESoCS4KoLzUgdDd0Ll30XyX9El517BU1CN5xQex0rtTaaRjMQWLikLHhW2TcxmA6NyP9GElV-A29BGcAt2VSpOu55zSgrT8N-kyrlU3NMHO7pCaAs0if2QPQ=="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErd3BvTC5Lap0hZeupr8jvNfemgLXYTc5ForHSvOoQLe0SAGgDDG1hZZBdmEK6FsR0LAfnUZMnMXXXPrPMzzPcBUSuf2D26yaYgO3gJj-sPILAPe4d1nfzd8i-0vOyjJENwK50TFrNSjSv_w0yZ4HjqBl-Ul2TAcFHaLOjlDv9mKdSSvdkw9ASMhyi-bUwduAyS1ljV9s7oSFjW9xA-jN1uKWnMrnjGdWj"
+    }
+   ]
+  },
+  {
+   "claim": "In the 2010s, recurrent neural networks and later transformer-based architectures improved accuracy in audio processing by modeling temporal dependencies in audio sequences.",
+   "signal": "CONFIRMED",
+   "fact": "During the 2010s, recurrent neural networks (such as LSTMs) and subsequent transformer-based architectures revolutionized audio processing by effectively capturing both short-term and long-term temporal dependencies in sequential audio data.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFP77fHbJ1DfDogolZcEbBN4bLp8-nS-P4WSrd31nZssxlj-8d_Cfbl0WXQp6XZ8t0rZd0omSC94mmVACg8Otf_-fJSygRm69zWhx3tkuLGWAgiWPrlqg=="
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESazNEBvdy5xSLeli7_vDYUQ7baqBZ_igyw_8IE-AByb2iQcBGJqvJVyGHvMfKXRrnk0bAoczFIZ4_QtVYmYirxlc3Ct9R9gNv494SyxtC1cSu3Lh91Q=="
+    }
+   ]
+  },
+  {
+   "claim": "Early multimodal research in the late 20th century combined speech and lip-reading for improved recognition in noisy environments.",
+   "signal": "CONFIRMED",
+   "fact": "Early audio-visual speech recognition research in the 1990s combined computational speech and visual tracking (lip-reading) to improve automated recognition performance in noisy environments.",
+   "sources": [
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyQCJdpbvN4xTFt-dkT3NtrY3UwdLzfZFz562_cZlb8Gt-bcH_j-fCe2XCxiFrs3lSh7IgOI6fntWMnf1I0-4Ju0QkG1mTPtBhyzERJ0i2V8hGUBbrRGRao08zVFu0IZxDt4eOXeAVaeLtbclX02Fou9XqKPCfP78xk7hkwFZow1pYqi6xQemEoXzmB-KL1HPY8OEznafFSVZvlCCoH0U7n7AXdqc="
+    },
+    {
+     "title": "cambridge.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgP8hlinYSAoUmtQbDTZx_M04FHpyOgFQnDeLaE_PG3DDBRk6XlU09niIx6ocJq79VCa7_TMVU57nq4m_4GvT2fwI7586Yqz-12MO7Eywy180gOe_NiCMfHaUI6Uy2zTtWdTanICbwwHq7oXPlwsyPOJ5isg1Hx4DhHKuYwK4BR2UKWhKG89Uv9XT7HuNK9gCtp8AEkdiwY6OKN87V2Rk-zvBOItrj4f14atn93SE1HyofTxS_CEqmUM3NB9l71IZriBKHz665DmDnZamtqSXO0DO1FkT4Mfny3U22u2cgTDtj"
+    }
+   ]
+  },
+  {
+   "claim": "The CLIP model, released in 2021, used contrastive learning to align visual and linguistic representations in a shared embedding space.",
+   "signal": "CONFIRMED",
+   "fact": "Released by OpenAI in January 2021, the Contrastive Language-Image Pre-training (CLIP) model uses a contrastive learning objective to jointly train image and text encoders, aligning their representations within a shared embedding space.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKRXARtLPfNq509_nfV4RAca5PLj4XYF5cbfCflVbHM_HEXVQwFWc4GV527VLkh3bTS9VHoMffTRfAyXC5vZairgb8gu7Yx_P5D-gBgiapkSJnuqWXyVH37Bog5EQd4pBhO-SOKuysNSyVtSt7m4d4lXQH_1HqT-birBvbrkx48n7C"
+    },
+    {
+     "title": "vivarium.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFye9F36xwsvyzmOjehD132FdRE471YFua8KxNY-23821qKQ-FpFTBNu4SWRc2PKcb8z0ttKKjBUIwAJNvlwYuyRyVC_isgJEI2KGRl3qg9KnSPo0jneRF_AkNkew=="
+    }
+   ]
+  },
+  {
+   "claim": "Vision models commonly use convolutional neural networks or vision transformers that divide images into patches and apply self-attention mechanisms.",
+   "signal": "CONFIRMED",
+   "fact": "Vision models commonly employ convolutional neural networks or vision transformers, such as the Vision Transformer (ViT) introduced in 2020, which divide images into patches and apply self-attention mechanisms.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElRTtgb7_CbSBYymA5H8hKvqzd3ZDQSYfW-eUV8GoNyjweaVXiim_paOZLDKfm1ZNhQt7PRFHDpf_4rYchcjMc2O0H1-djJmx9IwG8Jttikh0Y39k46w3sy_qfFITmnSw4_Acp-C9EidEO-lQgXjVKBMb0Rc6n5QWcQHrb5F4NAfE0xvcF70tKeP7OR45UtftCwWBRk68hp-SDZ2PfL3BRJr-AgjovlEqOsv6GXhprZmbDD13JpS5eGvE="
+    },
+    {
+     "title": "roboflow.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcBaZB6oLHvgfW5awzOVJ_RJxJSUmAoefLNaQRU0V8FzFqQdk4ieKiRcazA4TciyED8nnJaYrRRq4sWGD1AQ7CP4eP5YIOBPnE8n94ltUKn3iHWqESwcGSrSiJBNno-N1YH0w="
+    }
+   ]
+  },
+  {
+   "claim": "Audio models often employ one-dimensional convolutions over waveforms or spectrograms, with transformers used for longer-range context.",
+   "signal": "CONFIRMED",
+   "fact": "Modern audio architectures (such as Conformer and hybrid models) frequently leverage one-dimensional convolutions to process local patterns in raw waveforms or spectral features, paired with transformers or self-attention layers to model longer-range context.",
+   "sources": [
+    {
+     "title": "patsnap.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTI6dd4etemtr4QKPYrNOvvPZpcoDHJcrCxDrSR5iaYWa0b_RHBeHeow0w7JmxdT23VF15ZT4W_aXJN0ts7pdrNOrmMfgRFgTr1LTOBmWibbp-zc-eBkFYsZZWIome1BBNZXpWPikWjjQunz31HqesfvKYJu1K7a7Mu8SbFhRk2JgDNuJmsVqWroUN-wiOd3pa05pZ4F8IOJZ-3Ned"
+    },
+    {
+     "title": "miraheze.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZILXmGavAZjZwg9CqV_pAc8CCxwq5YV9Mg2n0E-nlZWrldF5nXkjP5MxxuUisI2OWxRHyC0H8-xZ3PHK9D2c91g_5ODph9s3x00qPdGluQI3aupUxsoH7m6uxX-I="
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "artificial-intelligence-deep-learning-backpropagation",
+  "title": "Backpropagation",
+  "path": [
+    "Artificial Intelligence",
+    "Deep Learning",
+    "Backpropagation"
+  ],
+  "tier": "normal",
+  "markdown": "Backpropagation is an algorithm used to train artificial neural networks by computing the gradient of a loss function with respect to each weight in the network. It propagates the error from the output layer backward through the network, allowing weights to be adjusted iteratively to reduce prediction error. The method is central to supervised learning in deep learning and underlies the training of multilayer perceptrons, convolutional neural networks, and recurrent neural networks. Backpropagation relies on the chain rule of calculus to distribute error contributions across layers.\n\n## Origins and early development\n\nThe mathematical foundation of backpropagation is the chain rule for differentiating composite functions. In the 1960s, researchers in control theory and cybernetics explored gradient-based methods for adjusting parameters in adaptive systems. Henry J. Kelley (1960) and Arthur Bryson (1961) developed related techniques for optimal control, and Stuart Dreyfus (1962) gave a simplified derivation based on the chain rule.\n\nIn 1970, Seppo Linnainmaa published a master's thesis describing a general method for automatic differentiation in the reverse mode, which later became recognized as an early form of backpropagation for computational graphs. Paul Werbos independently proposed applying backpropagation to neural networks in his 1974 doctoral dissertation, suggesting that the algorithm could train multilayer networks by propagating errors backward through layers.\n\nThe method gained wider attention in the 1980s when David Rumelhart, Geoffrey Hinton, and Ronald Williams published a 1986 paper demonstrating backpropagation on distributed representations. Their work showed that multilayer networks could learn internal features from data, helping to revive interest in neural networks after a period of limited enthusiasm.\n\n## Mathematical formulation\n\nA feedforward neural network consists of layers of units connected by weighted edges. Each unit computes a weighted sum of its inputs, adds a bias, and applies a nonlinear activation function. The network produces an output, which is compared to a target using a loss function such as mean squared error or cross-entropy.\n\nBackpropagation computes the gradient of the loss with respect to every weight by applying the chain rule in two passes:\n\n1. Forward pass: inputs propagate through the network to produce activations and a final loss value.\n2. Backward pass: starting at the output layer, the algorithm computes the error signal for each unit and propagates it backward to earlier layers, multiplying by derivatives of activation functions and weights along the way.\n\nThe resulting gradients indicate how each weight should change to reduce the loss. These gradients are then used by an optimization algorithm, most commonly stochastic gradient descent or one of its variants, to update the weights.\n\n## Training procedure\n\nTraining a network with backpropagation proceeds iteratively over a dataset. For each mini-batch of examples, the network performs a forward pass to compute predictions and loss, then a backward pass to compute gradients. The optimizer updates weights using the gradients, typically with a learning rate that controls step size. This cycle repeats for many epochs until the loss stabilizes or a validation metric stops improving.\n\nPractical training requires several design choices beyond the backpropagation algorithm itself. These include the choice of activation function, weight initialization, learning rate schedule, regularization techniques such as dropout or weight decay, and the batch size. Vanishing or exploding gradients can occur in very deep networks when gradients become extremely small or large during backward propagation, motivating the use of residual connections, batch normalization, and careful initialization schemes.\n\n## Variants and extensions\n\nStandard backpropagation computes exact gradients for a given network architecture. Several extensions adapt the method to different settings:\n\n- The gradients can be used with full-batch, mini-batch or single-example updates; this choice belongs to the optimizer, not to backpropagation itself.\n- Backpropagation through time applies the algorithm to recurrent neural networks by unrolling the network across time steps.\n- Convolutional networks use backpropagation with weight sharing, where gradients for shared filters are accumulated across spatial locations.\n- Approximate variants such as feedback alignment and direct feedback alignment replace the transpose of forward weights with fixed random matrices during the backward pass, reducing biological plausibility concerns and memory requirements.\n\n## Role in deep learning\n\nBackpropagation became the dominant training method for deep neural networks following increases in computational power and the availability of large labeled datasets. Graphics processing units enabled efficient parallel computation of the matrix operations required by forward and backward passes. In frameworks such as PyTorch and TensorFlow, backpropagation is implemented as reverse-mode automatic differentiation, which builds a computational graph during the forward pass and traverses it backward. Memory for stored activations can be reduced by gradient checkpointing, which recomputes some activations instead of storing them.\n\nDespite its success, backpropagation has limitations. It generally requires differentiable loss and activation functions, labeled training data for supervised tasks, and substantial memory to store activations during the backward pass. Research continues into alternatives that reduce these requirements, though backpropagation remains the standard approach for training most deep learning models.\n\n## See also\n\n- Gradient Descent\n- Artificial Neural Network\n- Recurrent Neural Network and LSTM\n- Activation Functions\n- Matrix Calculus\n- Geoffrey Hinton\n",
+  "related": [
+    "Gradient Descent",
+    "Artificial Neural Network",
+    "Recurrent Neural Network and LSTM",
+    "Activation Functions",
+    "Matrix Calculus",
+    "Geoffrey Hinton"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 02:51:11",
+  "gate_problems": [],
+  "status": "review-sonnet",
+  "review_notes": [
+    "Historie korrekt (Kelley 1960, Bryson 1961, Linnainmaa 1970, Werbos 1974, Rumelhart/Hinton/Williams 1986); Jahre fuer Kelley/Bryson ergaenzt (Fachwissen, ohne Quelle).",
+    "Fehler: \"Stochastic backpropagation\" ist keine Variante der Backpropagation, sondern des Optimierers (SGD); korrigiert.",
+    "Ergaenzt: Rolle der automatischen Differentiation in PyTorch/TensorFlow, Aktivierungsspeicher/Checkpointing."
+  ],
+  "quality": "freigabefaehig",
+  "review_words": {
+    "before": 772,
+    "after": 833
+  }
+}

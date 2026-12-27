@@ -1,0 +1,139 @@
+{
+ "id": "artificial-intelligence-language-models-retrieval-augmented-generation",
+ "title": "Retrieval-Augmented Generation",
+ "checked": "2026-12-27 03:29:24",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The term retrieval-augmented generation was introduced in a 2020 paper by Patrick Lewis and colleagues at Facebook AI Research.",
+   "signal": "CONFIRMED",
+   "fact": "The term retrieval-augmented generation (RAG) was introduced in the 2020 paper \"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks\" by Patrick Lewis and colleagues at Facebook AI Research (and University College London).",
+   "sources": [
+    {
+     "title": "neurips.cc",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgmqmiCQ_z70RdG0SzcNO-2t6iKeyBs44wz7YxZVcR6K8uQM7OvAKYdK5r9wSdX8aZe7tQGnSjatHIPiHEQLOlLmTQ7Oh_altGJUPMmdnzVEG8rEiHK3a9QmXqQt0795GhqePp2MIisxXNah_K14cAbaTqbW4ZwzvxJW-ZmX-QLu4YteBF6YZet7Y5GaFIVg=="
+    },
+    {
+     "title": "bitbootcamp.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQFrOrXParB_q7Eh2SV1bq11jHeC9zNDQ9LR9wvA_uI1VIsYjx7Srk10vbeZLme39OzBIjFBXCEG3i6zl-jFZNK5_qk5LtEOtQilY_091G5XpoUzwf6wf4zc8x6j7WdzN2--xVxM3_QkJbi0DbeRmCw5XZIfZ4r1ykk9ZrL7wIm3jKjEj_3aFLtWjZvdx1EEG8wvKSZg=="
+    },
+    {
+     "title": "alphaxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMWHe7xmUhQDtFM-kBumxyeALc5lfHnxvvP0p1MZmpM8a9PAQZVcTzOIYA7p8li2ZjXxOwLbhuqEvPOK_gFQqo01LaK8sFMtCWtsrXtjy0FCTJ623b9-3OYjFlM1s="
+    }
+   ]
+  },
+  {
+   "claim": "Google's REALM and the dense passage retriever appeared in the year 2020.",
+   "signal": "CONFIRMED",
+   "fact": "Google's REALM and the Dense Passage Retriever (DPR) both first appeared in research papers published in the year 2020 (at ICML and EMNLP, respectively).",
+   "sources": [
+    {
+     "title": "scottyih.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1-_3kv6gPBersgSViA8B3bvDZ1KgrrqB9YXprGUc-f2QpAwhCMlI5IcJ2e-mtDRcQYal0yN9eNP5wipM3oos7Ppn0mf2eI4PhuuIZHvfi6rqQcPDzmElKNwPUyG1XoRpfqA=="
+    },
+    {
+     "title": "research.google",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGE8owpwwEclMGt0iML_yIsZPrm--WD2qzORaOVcAqXvFWiQWDcMATC659h0OlevX--2Oy1sejNZ1vM2yZ3j-TyE3eCVNsXIKhxu7hNZrhG0mpSLwBwuwM6hCaNmq0nZLD1rSqtb0aaPSNNCvMgonGCa66vTT5UF2e8Ry_76ra5SIwvCNJXIdrzZCgpnB71zWVW9A="
+    }
+   ]
+  },
+  {
+   "claim": "Retrieval-augmented generation combines a large language model with an external information retrieval system to produce text.",
+   "signal": "CONFIRMED",
+   "fact": "Retrieval-augmented generation (RAG) is an architectural framework, first introduced in 2020, that combines large language models with external data sources and retrieval systems to generate accurate and context-aware text.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEe0rSW-c4LquAA1jnIpGHtRnTKKdClc4yvoE1jyLafJ7zb-VdaAm6SrMTKsRqz_FLK2JHDxsmTMDV2a5FbFdys6cuWajppuANQpfVGxyhU0JdrmULtvCZS0PWJaKm7s_pT5dmLBe-1I61DVlNzKCo8Cfk="
+    },
+    {
+     "title": "google.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDsAEKcsQeyzDXmiau5q28GaKUd_uU3bzRnBp21l-whpIpsNtOW-w8N4kj6awyiBUi-C_kpTJsDO0rWPmBCBwIdx0n4xUQb3yS5EqoLM5Z-ptMZNRbBJLBvGR_2fUdxdaXI7ZeGxRhdSRWOKGM4EYM5AKkifz4EA=="
+    }
+   ]
+  },
+  {
+   "claim": "BM25 is a lexical matching algorithm that scores documents based on term frequency and inverse document frequency.",
+   "signal": "CONFIRMED",
+   "fact": "BM25 (Best Matching 25) is a lexical ranking function developed in the 1990s for the Okapi information retrieval system that scores documents based on term frequency and inverse document frequency, incorporating term saturation and document length normalization.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqatr3VcKVtJeNfJaZQIg_WKXiCljsCWZ09GcHZursQ1GI8P_dWl-MwazgcAKE74H8gg-Uoq1tJvTM0ysy3vZa3N8QyaZHLSbF4rpWfKBMs4CcSwmzk-U9lQpD4SgJ6hhUuu9f_dMeHFe7bLLfofxaXgO0HvuuToza_sddSi7ynQdJl29jo8mSgYqle_eoVGOLczCCG4T_Qw=="
+    },
+    {
+     "title": "keenable.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2Xz_5DIpBMh3qqsCzg9DzKVXpNIj4af2tcKsaYcGBUd7NZV6V5fuFqCO6eLUb6t8co_BzvvEnK1bSSo3zFRkenwaSvo7QJhanzd7gLfCXDYxy-Qkswyk="
+    }
+   ]
+  },
+  {
+   "claim": "Cross-encoder models jointly evaluate query-document pairs to rerank initial results in hybrid retrieval pipelines.",
+   "signal": "CONFIRMED",
+   "fact": "Cross-encoder models process query-document pairs jointly through a self-attention mechanism to output a precise relevance score, functioning as a second-stage reranker in hybrid retrieval and RAG pipelines.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVWIbtWXmaGy3865FV8YCTLEDstIBQpAnl557mEyOl76XH-c8HGU3GFP3ZFFqDvmAcr8yKSTnyLJTgfTreEK_Ts5mhiroO2bzxJc8tiNxQF0wKsq7bleK2XrrmKNgaBPZC35qkZAJLG0UtjboivrCE_tEWsWgRdMg9oSegbxqxM15DHBSlt13RmTPQ"
+    },
+    {
+     "title": "kunwar.page",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDqO9YOCAjqThHxBirb86F8fd_SeoqE8riZrc_KEBrtxW0Q50x1G1QK1nrZt1QXBM_Pc-L5bA0qv5j2B5vhgFrT6-U85NxtaNgRX1FfGUbBkk_T70MT2P0xpGojnjxp4SlUl6ekkiCU4fq8fN0KLUSmy-jrESYQg=="
+    }
+   ]
+  },
+  {
+   "claim": "Retrieval-augmented generation systems typically consist of a retriever, a corpus of documents, and a generative language model.",
+   "signal": "CONFIRMED",
+   "fact": "Retrieval-augmented generation (RAG) systems integrate a retriever component, an external corpus or knowledge base of documents, and a generative language model to ground responses in external data.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETH33zGqSgAm6HkexWZXG6YqWejzavoQaSxx7-bsbN-V-1KlulsRg8Xfddfq58jrARvIvpAKHat1k7FyWRVf-05NUgzmti3Z0BGrTgcbP_d2qUTe7IJdw33k5SqUaSqDmz5jzlZs1atQ4FR5BvI5Ny434="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJBpFvKeGSh-ZEqjsOqg_iJRCR8Q7DeCaJyjyRiTfGi6ug8oqIQGncP9XxVpsl_NPhgI6i-durXyjM6J8LdNc8Szm23Z7Dr0Ty-r1piiNm30VgutqYrNMxRfUk63z2BqcEULUXpXKwRZ6T5tZUE0tCQn5pHpZDr8BORjybmCD2IUU_nVqPOeQzCGhTaREwqqR9e_EjM8BKsX-krCaL1fcgPw=="
+    }
+   ]
+  },
+  {
+   "claim": "Dense retrieval methods encode queries and documents into high-dimensional embeddings using neural networks.",
+   "signal": "CONFIRMED",
+   "fact": "Dense retrieval methods utilize deep neural network encoders (such as bi-encoders based on architectures like BERT) to map queries and documents into continuous, high-dimensional vector spaces for semantic matching.",
+   "sources": [
+    {
+     "title": "emergentmind.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqf7hPVUJLoQfC7nIluOdz24kDxsRZmMYhzRlVkhWIFGC9PVrUrMJyjoGqyrQsPpYIwAey-T4CnoJdGI490ZlJaUDFJfeEiwB6yYo0DAM8jPSqiFMOPx1I6qisGpraikSugIMQ2s6U4mS5lVC5hJwoaExy7hU="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTF8WLh6SQ51XAnIi-IQgjK7ZaA0syAYQM5v8DVNILIiZHGgCTVR8UYXrWrwB_r3EQaeFbrt5OXDY1-srUsyI2FgFrtttxKnHsuOcICZHqX3HpBvG56WQgZ1jh2vd2D8oryK-Ct7Mv_LiA2U56XbJLSnc2FeYsIbpPq5rEtmn0DTBsb9-0CG2M-S2lnqzTI2HqalSFVq4EOwlR113OlSil4mskbNw="
+    }
+   ]
+  },
+  {
+   "claim": "Retrieval-augmented generation can be implemented with a frozen language model and a separately trained retriever, or with end-to-end training.",
+   "signal": "CONFIRMED",
+   "fact": "Retrieval-augmented generation (RAG) can indeed be implemented using a frozen language model combined with a separately trained retriever, or through end-to-end joint training frameworks (as originally introduced by Lewis et al. in 2020).",
+   "sources": [
+    {
+     "title": "huggingface.co",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrmRVDK_fXwmKwKS8Rs6Vv8yxSj5VqFvEzjO5ZH4J_UNymDkCaWzC9vyfgt5_5cKgYK5F3SsoTSmVzwTnHRYt3_FICrOWyCdm9_MRuGaEtBDwYDvunqDs6usZJhBlbibT5CMlxGuyN7A=="
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHW59gRiMrQ77Za2pl4xWdG5sRqs_RMlUvk_i4vf_ri8wYtxp6jzLc--4oN1CFkZ4gxKFd6Zps-PDrWws4p87HB5-DdsSU6VliEWRY3yst57KT9Q21tdA=="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEV3a-xDSF45gDCQxmw_erY5CpOhHVQi9A18OdVwEUVUsEYJKwBv8_A3dStpQdiE8Y5lr6v7U5bBKp_R_IcVGCvWkPzcGfVfccoCZyGoXIcgEMWjRhy-vPy1vZayrqmOApxmJ8dZMlJkZG8cCxDB4z5baOPLDWIgb8WzntI_z8YRWoICaR0739pew=="
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "id": "artificial-intelligence-deep-learning-generative-adversarial-network",
+ "title": "Generative Adversarial Network",
+ "checked": "2026-12-27 03:23:11",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Generative adversarial networks were introduced in 2014 by Ian Goodfellow and colleagues.",
+   "signal": "CONFIRMED",
+   "fact": "Generative adversarial networks (GANs) were introduced in 2014 by Ian Goodfellow and his colleagues at the Université de Montréal in a foundational paper titled \"Generative Adversarial Nets\".",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHl0g-zmVaM0h2DIaLpBwQhfVkSropv1itLCc2RHrk3_uxO0a_awq9_Qrc61NXZcLLmRzEitFxEDlUCjQpbKmdO2AnLBz5_Z89vUuOIPF76bEZE2Diw5dn2AhFO1VfbGDeRnV9IjxkqtuUDGR26PEfA8Lk="
+    },
+    {
+     "title": "toronto.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0UecKM2GywcGruLRKRadb2Yye8z9ob9kZr-6Rkj-nEpK8TOk4m3rZqViMIFS_OI4rIx_OOzRJ6OoHXr5CM8YWKGcCec41O-axz4xNkKZprA6_l-mapE0tSYRP1eGAqTChH5UniPghexm9oCspOyAVQbaAi3GtWFHCKj4gZYpkLBQzgIQ6Ec5flvBzp7pU4oDvEVMjJwwJyPGu5G5DgCci0YNKUFyoSPFGwGw="
+    }
+   ]
+  },
+  {
+   "claim": "The Wasserstein loss was introduced in 2017 to provide more stable gradients and better convergence properties.",
+   "signal": "CONFIRMED",
+   "fact": "The Wasserstein GAN (WGAN) framework was introduced in 2017 by Martin Arjovsky, Soumith Chintala, and Léon Bottou to utilize the Wasserstein distance, providing smoother, more stable gradients and avoiding issues like vanishing gradients and mode collapse.",
+   "sources": [
+    {
+     "title": "geeksforgeeks.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1oulgTY_t5Ohdi3TEzkACs6W69I-O5eFXT_I5AhMyy1gLY2b5asNuKenY33sb-EaswkdXZzw--OMBimgMXAmaDQbf4F14ns9Xf-8p39PkqtOHdkvPVpIn6OqnSp998jCygHXoA51_6I0hCqMIDidLELHYiFhZ7Pn0Qw_7M_50Ks0SaBboV11jsv2HsBFkYSvf-eBYi5bkIX6J1ZfL3xTrKgzut5VaGsL6yROLfuZmCQ=="
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbKbQ9iiOs1EwSTpSvrE-ZOgX0oorjj8wrl1lv4TSY7BHlg_XzTWzdQq-6EEd4T8dRNoHkpvJF4oP7swbKY9FqnsOX0LYiScCp7X4Pa-_bGyNk-HOb"
+    },
+    {
+     "title": "gopenai.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFz-rLEhOjNM-inH41NilcogaA5p1mgJs8NNEl6mUMb-L9H4APErfwYuKkdIflvAp3Z5hqa8mMABsG2bLBZufLkmMlpL9VCRl8QyMZTx4ZFimN2v9P_BcYc8M6nrMaaVHlx2lhJW97X7f0dha5tfhgEpF6HgQS7jIiwe4t-wcJKa6b6knwZKT9zpBR7o6gV2A=="
+    }
+   ]
+  },
+  {
+   "claim": "Deep convolutional GANs, also known as DCGANs, were introduced in 2015 and replace fully connected layers with convolutional architectures.",
+   "signal": "CONFIRMED",
+   "fact": "Introduced in 2015 by Alec Radford, Luke Metz, and Soumith Chintala, Deep Convolutional GANs (DCGANs) replaced fully connected layers with convolutional architectures to stabilize training and improve image generation quality.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzY64GsqBBCz2zmLwNw2Y0vNsDC1cU5qIjJOmiUwh1kAC2eQI1BQbgKHsZUdZYbejzS1ZwEzPRbZ4nhn7kc-ICmZSZ3ORk4OMSaOkrtnQ84PXPXOCkvB3yHaHGn3BSPkp0Wnl_l9NGgnPLe_VKn5KbI8XWWPFQ_jfhBGgs6PZTUkNWkqmC-3_4rKY6Zn3dQRM4IMOUIcnlJxgpCcpqpFLDiIIsNowuvGGi-w=="
+    }
+   ]
+  },
+  {
+   "claim": "Cycle-consistent GANs, or CycleGANs, were introduced in 2017 to learn image-to-image translation without paired training examples.",
+   "signal": "CONFIRMED",
+   "fact": "Cycle-Consistent Adversarial Networks (CycleGANs) were introduced by researchers in 2017 to perform unpaired image-to-image translation using a cycle consistency loss function without requiring direct training pairs.",
+   "sources": [
+    {
+     "title": "github.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGd9LFfvhzJQUaJ0V8-F9aH_psY4GkYJYS-U4x9_TQFRno__-A466J_3yBApxa6abBS3fhKy6tCIJXfIk8R994fOOoV6mupHgODZ0kCaEi6e_TBTDGPj5T6mg=="
+    },
+    {
+     "title": "huggingface.co",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcj18M8tySvwZZE4oE8htH5w9Z8XBTfsrH2FcOcJfYnshADM4xZ4CXHS-XrL15ZVdeERoAKKJkNJOo6LJCcKPxLrpPDM3pyROH9_vj3RBVrBNicsyPHq6F_7dHGJ-ZQ7lqkvQaGHQjayhlptT8zACodQKJFiBC19rfwh9XNRWOEYUnJfeN55xuzHBqnYJcBZKwEi41YBdg3FQF9ZGcY8xKXkgydfQ="
+    }
+   ]
+  },
+  {
+   "claim": "NVIDIA's StyleGAN was introduced in 2018 and separates high-level style attributes from low-level structural details.",
+   "signal": "CONFIRMED",
+   "fact": "Introduced by NVIDIA researchers in December 2018, StyleGAN features a style-based generator architecture that automatically separates high-level attributes (such as pose and identity) from fine, stochastic structural details (such as hair and freckles).",
+   "sources": []
+  },
+  {
+   "claim": "Diffusion models have replaced GANs as the leading approach for image generation since about 2021.",
+   "signal": "CONFIRMED",
+   "fact": "Landmark research published in 2021 (such as OpenAI's \"Diffusion Models Beat GANs on Image Synthesis\" presented at NeurIPS) demonstrated that diffusion models could outperform GANs in image quality and distribution coverage, leading them to replace GANs as the leading approach.",
+   "sources": [
+    {
+     "title": "nips.cc",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFi5pZuI7hZwed307OlfFbdKnWbKu-PshJ7IO4qbNOGDxgmaKUgiLbCUt_YUFUdcFUGVFT8-zgcFlE87hAfJPXtCi6I-8W_sNdZxR6DgSSM7da0f0z1hWsRfy1ue7haUACpqfCmK5WojzzjZCHPrcr_J4KCs82I8wPMrqulWMigPXVlGdbjYj2kTtJvg=="
+    }
+   ]
+  },
+  {
+   "claim": "The generator takes a random noise vector as input and transforms it into a synthetic data sample.",
+   "signal": "CONFIRMED",
+   "fact": "In a Generative Adversarial Network (GAN)—first introduced by Ian Goodfellow and his colleagues in 2014—the generator network takes a random noise vector as input and maps it to a high-dimensional space to produce a synthetic data sample.",
+   "sources": [
+    {
+     "title": "preprints.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBRWzf9DBzXi8sfTskgt9gL5v5LbJulBsHGSFItHPoJnncv1JQlRvz5PxrerMBqbbQHEkHNkh2L3KIFwWGYAOw1G_L9fPtRdsq6uyPJWmJdIkzYYYOqhGyjR1eGQwV-ADYQxwj4ATZfPt0WDBy8ZVI17iX2Dgls_i4PhStr7CWMqr25qcNG2mkdQItgXBu2t0="
+    },
+    {
+     "title": "unece.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSoWJ4DtRI078VREvGdtU6cCsOktcMKlrSNhZMId1Qd72dFmnCFIWzR1zQLBH38nWlIsMMLhjP60G_o5nr8pwkv9Q3CQZQ-dD79TH_9Mv3Ut2J0DQpb9QDjgygsSs8AZ4DqriU6ML3donTPApRx8CuuDmgIwVqjVIXMpmtIXj2ZMs="
+    },
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmRmHy5Jp03VYxhlaYocB2HFvc6t3cACPpttt1DQFK1-iDzDMF8CkoyypLFlOXZr6_bnMbe49Em8-1-432qlR7kIejSTgN6EreHbR18rl9LACMEskzuJUWjtEb0wUEOKU2rhXXkx-0TTpwC_oTGlskQFGhK5MeyC_XwUNS-lrHSoDtW1bBAJaarXyoLI6HrCpTwAksZcUPAvVZB0EgOQFoLiNH6IFora1e-w=="
+    }
+   ]
+  },
+  {
+   "claim": "The original GAN formulation uses a minimax objective derived from game theory.",
+   "signal": "CONFIRMED",
+   "fact": "Introduced by Ian Goodfellow and co-authors in 2014, the original Generative Adversarial Network (GAN) paper frames the training process as a two-player zero-sum game using a minimax objective function.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-kfLDDMDiylnJTnBEcH3tTDkoeVMO35p6dRWPXMeObsCCBjZi_DJk9ZJWS26RkaDb5-44yyb9gsUWZYTM9MBL514nEOsscJngwvdMJOcfq0SJMtAx"
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkvITlMN3zbUE4Jjk5YhNKlvub0jRXA80OXZVsZbgDPx_r-Vnijz0j9sWcQ21aCGygfGN-aUErTHYKATmG9tiwl6EaUeAlZbC6SX6fi17JbGl3Wol5qwooXx1HnX_aw93cKiljqzKRINz1K_FXocqUeeO4x48lJzSpk3HnSRO9Tyb_cc3AKvtl9adWfQsCGqPZMlQk3R_9v1lw2L_rLarssQoIn9Oy"
+    },
+    {
+     "title": "cornell.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQCJpc4N1qxhj8aBqwy8-v1dN_1t1g7DrEsBHMUAmXtqH1iIc97GppIDyIUgV7JV1RsXp6qffLO7Po947dZMPEdtJaJSigFMHukFhKjxColqhxCBAjX0BvetF--3m9VeYOaWr0ja8wetl3h8UNvvbD6BOhjy3AZisw2JTJbYXFyy0FSy9zPtBFgbhdW_HW1e8y5Swu"
+    }
+   ]
+  }
+ ]
+}

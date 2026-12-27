@@ -1,0 +1,33 @@
+{
+  "id": "food-farming-and-home-survival-skills",
+  "title": "Survival Skills",
+  "path": [
+    "Food, Farming and Home",
+    "Survival Skills"
+  ],
+  "tier": "normal",
+  "markdown": "Survival skills are techniques and knowledge used to sustain human life in environments where ordinary infrastructure, food supply, shelter, or medical care is unavailable or compromised. These skills encompass the procurement of water, food, and shelter, the treatment of injury, navigation, and signaling for rescue. They are practiced in wilderness settings, during natural disasters, and in military or emergency preparedness contexts. The body of knowledge draws on traditional indigenous practices, outdoor recreation, and formal survival training.\n\n## Water procurement and purification\n\nAccess to potable water is typically the most immediate physiological priority in a survival situation. Methods for obtaining water include collecting rainwater, melting snow or ice, extracting moisture from certain plants, and locating natural sources such as springs, streams, or dew. Water collected from natural sources is generally treated before consumption to reduce the risk of pathogens. Common treatment methods include boiling, chemical disinfection using iodine or chlorine compounds, and filtration through porous materials such as ceramic, charcoal, or fine fabric. Solar disinfection, which uses ultraviolet radiation and heat in clear containers exposed to sunlight, is another documented method.\n\n## Shelter and thermoregulation\n\nMaintaining core body temperature is critical for survival, particularly in cold, wet, or windy conditions. Shelters range from improvised lean-tos and debris huts constructed from branches, leaves, and snow to more durable structures using tarps, emergency blankets, or natural caves. Fire provides heat, enables the cooking of food, purifies water, and serves as a signaling device. Fire-making techniques include friction-based methods such as the bow drill and hand drill, percussion using flint and steel, and modern tools such as lighters or ferrocerium rods. Tinder, kindling, and fuel wood are selected and arranged to sustain combustion under prevailing weather conditions.\n\n## Food acquisition\n\nFood procurement in survival contexts involves identifying edible plants, fungi, and insects, as well as capturing or harvesting animals. Knowledge of local flora is essential to avoid toxic species, and many traditional survival curricula emphasize the universal edibility test or regional field guides for plant identification. Animal food sources may be obtained through fishing, trapping, snaring, or hunting with improvised or carried tools. Processing methods include gutting, skinning, cooking, smoking, and drying to preserve meat and reduce spoilage. In coastal or intertidal environments, shellfish and seaweed may provide nutrition, though some species accumulate toxins and require local knowledge for safe consumption.\n\n## Navigation and orientation\n\nNavigation skills allow a person to determine direction and move toward safety or a known location. Techniques include using a magnetic compass, reading topographic maps, and observing natural indicators such as the position of the sun, stars, wind patterns, and vegetation growth. In the Northern Hemisphere, the sun rises in the east and sets in the west, while Polaris marks approximate north at night. Dead reckoning, pacing, and terrain association are used to track movement when instruments are unavailable. Signaling for rescue may involve signal fires, whistles, mirrors, bright clothing, or ground-to-air symbols constructed from contrasting materials.\n\n## First aid and health maintenance\n\nBasic medical skills address injuries and illnesses that can become life-threatening without professional care. These include wound cleaning and bandaging, splinting fractures, treating burns, managing hypothermia and heatstroke, and recognizing signs of dehydration or infection. Improvised materials such as clothing, strips of fabric, or branches may serve as bandages or splints. Maintaining hygiene, protecting feet, and preventing insect bites are also considered part of health maintenance in prolonged survival scenarios.\n\n## Training and transmission\n\nSurvival skills are taught through military survival programs, outdoor education organizations, scouting movements, and civilian survival schools. Instruction often combines classroom study with field exercises in controlled environments. Much traditional knowledge has been transmitted within indigenous communities through direct observation and practice, adapted to specific ecosystems such as boreal forests, deserts, tundra, or tropical rainforests. Modern survival literature and courses frequently emphasize preparedness, risk assessment, and the psychological factors that influence decision-making under stress.",
+  "related": [
+    "Bushcraft",
+    "Wilderness first aid",
+    "Orienteering",
+    "Emergency preparedness",
+    "Foraging",
+    "Fire starting"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 04:10:50",
+  "gate_problems": [],
+  "fix_notes": [
+    "quellen: keine URL und keine [1]-Zitate (Quellen fehlen)"
+  ],
+  "mech_gate": {
+    "words": 642,
+    "h2_sections": 6,
+    "has_url": false,
+    "has_citation_1": false,
+    "verify_count": 0
+  }
+}

@@ -1,0 +1,143 @@
+{
+ "id": "artificial-intelligence-people-and-milestones-alphafold",
+ "title": "AlphaFold",
+ "checked": "2026-12-27 03:34:30",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "AlphaFold is an artificial intelligence system developed by Google DeepMind to predict the three-dimensional structure of proteins from their amino acid sequences.",
+   "signal": "CONFIRMED",
+   "fact": "Developed by Google DeepMind, AlphaFold is an artificial intelligence system that uses deep learning to predict the three-dimensional structures of proteins from their primary amino acid sequences with high atomic accuracy.",
+   "sources": [
+    {
+     "title": "ebi.ac.uk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrsTY6ZaUqwOwZwO-buSGNmDb8LkcMkJJo6wd67AkVfBtEqkqCEsijGEBJsp889IFyUX0v2v7LzNCZHNFZ5cCe3pqhrCy7zgQPAT09QBryEnA="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8BoJz9KJjVgWGjf0Teb8TWHWbFL0BozlksPDSfI_LOZ4Y5Wuy4vTHDgE75kP5XaTPJqUv4t6XqzFT4XCPldEZjTeuL0Q5SK64qfUEBHTxYHx7C5w3bnrDi4aQyg=="
+    },
+    {
+     "title": "laskerfoundation.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDy_odbBIuvh76Dnljqk7JNBshjC-8T2sGjQKbMSRb0MyGUQJyck1kOoybxwSNiGpWmJCVtyjP6f0Ko0qWvvkMBj_qs3cl3Xft_ifVW91m8fV_V0zYPG6qYZYr20pKyJwobTdaNhlgVGZGPmbFIae2j2-SZ3xH940BvgIHmUyhnGKmQH8MIJgUZhIhI9r0KPWR9K4="
+    }
+   ]
+  },
+  {
+   "claim": "The first version of AlphaFold was introduced in 2018 and participated in the 13th Critical Assessment of Structure Prediction experiment.",
+   "signal": "CONFIRMED",
+   "fact": "The first version of AlphaFold was introduced by DeepMind in 2018 and placed first in the 13th Critical Assessment of Structure Prediction (CASP13) experiment.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoToQH7ZWOwxJPVH4t7gs1dxYfwGCbc0jtSKfscVKZUb4wMw1aMfcDJPoHFJytM3CtKBEhOd2cnSXSwWtOfNdeCmk1AIOj_4_0ChzZy-aRmOEvnN-v7o-ITnyyJvg="
+    }
+   ]
+  },
+  {
+   "claim": "AlphaFold 2 won the 2020 CASP14 assessment and demonstrated accuracy comparable to experimental methods for many proteins.",
+   "signal": "CONFIRMED",
+   "fact": "AlphaFold 2 won the 14th Critical Assessment of Structure Prediction (CASP14) assessment held in 2020, achieving atomic-level accuracy comparable to experimental methods for many protein targets.",
+   "sources": [
+    {
+     "title": "ebi.ac.uk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8OC1kZmes5g2Kh6Nb6C-Zt82t8UdLibbn9BaJjOVjGay39kbgl7VE1aMsMWj2UIeRMMgwn2vAUQYYKEPcLOixquySWU0sZlB6d8W4jw89efI7SBjlNQjK7Vr0WNtBhIQKZDVznIkxjSX6cSQyJVVTY_ngdrIajsRa3EaQTg2xoTgpU9Vrb36c_At8hrf38-brAUPlQpGX_F4RELx2j_GgKKpVtNP4SQG6LDeQRcNp2wL8-BD5JzUPfWoNJj_WpoBsrN-JDE5DIfs="
+    },
+    {
+     "title": "deepmind.google",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZo73Cevlqzq-E3zFqFjJaGgEX2c_8NFjLGbCR3OJoOPSDbYKXpHQd3gf8QPkV82f0JnzaiPtkfwDlK1U9iAK7uy5I1NDYtJVm_XyA5WgFCTUqLe-WjevAmRq-cl8qY0A="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8hK0hg8oJfoY03wph2H4nZMy10unHhAOei7xgkoaQlqz4FYipnHfz_ks-8t39wzHXr3uAmfwy1EeC6B1ySS7Tq64aykQnyt7CJbWVj_QU-k8alMLc9dJmD7k1hRbB2SdfJoj3oYynAz0x4VnZIaVgodMvufTFmOYxcm4E-TDBaYOT8R8RVhS_EkHpCB5XXOrDDAAh06E2n4m7twksOoKm_uNNQN8MTxCzLASDIPs="
+    }
+   ]
+  },
+  {
+   "claim": "AlphaFold 3 was announced in 2024 together with Isomorphic Labs, extending predictions to protein complexes and other biomolecules.",
+   "signal": "CONFIRMED",
+   "fact": "Developed jointly by Google DeepMind and Isomorphic Labs, AlphaFold 3 was announced in May 2024, extending its predictive capabilities beyond individual proteins to protein complexes, DNA, RNA, ligands, and other biomolecules.",
+   "sources": [
+    {
+     "title": "isomorphiclabs.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8J47Fanjm7F2JV-RtUrnNPiMYQH4xDrVmftOYAs5WJ1A3_qnKBOus-EuklfHwckwZW4uCGZc5Ft-PSLuM5_08pPr6gWV5xXDNhCZ7OBbIipEjYw8iOgFAE7nwpvWjxHnZjRCeUH1yyoi3ZZWjNYvkwjGKvZWpd1Xg9c7zt6PhP_AHrMu3gJTcIHbIt969oXrzBZArSzjA_t2Hnps4FJRkaP9hPxu0sGwBS-4="
+    },
+    {
+     "title": "miraheze.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvzy2_HWrk3OLjsKlTMZBqtWwfAdI8SEOjjPolAnnvV_Z0jpWvqEfxQwiOM0YCXec0yiFfn0lS6cGJ-xnyEJfyZpuyid63j71EPmpmZ4mB2wvFT_HIggaFz9j9k161"
+    }
+   ]
+  },
+  {
+   "claim": "John Jumper and Demis Hassabis shared the 2024 Nobel Prize in Chemistry for their work on AlphaFold.",
+   "signal": "CONFIRMED",
+   "fact": "Demis Hassabis and John Jumper were jointly awarded one half of the 2024 Nobel Prize in Chemistry for their work on protein structure prediction using their AI model, AlphaFold.",
+   "sources": [
+    {
+     "title": "nobelprize.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhG3rVqZyfx0QviMqyRW2fAE2XATf58DaOQTiaimFM7wlfw9JGWhj70F63pQkI0pvNEut3fu6_ewdX3W_TN7KKyfEguQZQuvx4CVaYFcwaP3NpzELLyoWtZD27DMdmbESB3ulC7ohBY-vLH2Ng4BoK5X_9DZw="
+    },
+    {
+     "title": "deepmind.google",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8E3iT8_h0jZDSKi3XFC9BwOMaR2EBds2R78vsMKhXZtpOMXhZy7fPiDi7wq6OStocKPsqBHSAk7YDwTZ8BUe3-7Ngw7Rr9_jU7woUaRUnjuHp6yGxbgjQtuXjsjjvQXqgucThn-z_tWc5EVFdtRaqSNdTCSmOyqaxuSqTeYZuX3I1RM7rpYsHjEtRbHbwFA=="
+    }
+   ]
+  },
+  {
+   "claim": "Google acquired DeepMind, the British artificial intelligence company that created AlphaFold, in 2014.",
+   "signal": "CONFIRMED",
+   "fact": "Google acquired the British artificial intelligence company DeepMind in January 2014, which later developed the protein-structure prediction system AlphaFold.",
+   "sources": [
+    {
+     "title": "theguardian.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMVacKTvd_toWmTVKnYw3kkIzaefMDT0FQjxRYW0uePkQBsnCeb52hPqt9RHSfFvK_fDhOgj-4g2rbHcrc6d1O5p5OmffOC-_l82BLwr5evkKRZ_BeK4FBeUlpJRszjrZWmDlq9heUFYnFJaQlmj6vigndd6CV5sivpKhv7dDcZMxcKo-WDolAyNzNrE2VwF3OqSYDVTFedlKquMeI-bCUYmSFAw=="
+    },
+    {
+     "title": "techcrunch.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMMAapzH41rU-gmAlle09PCCP-tgta-gIxfagla8aOHmLG4xZUFDT4rqUptEO0Sd20JMn2shOeUSLsC0HqNvt7kS-Ntqr_jErIjHBEFtWTZdYeE49f8fGXd4nEk9A7QlrPm8RnPFj4uA=="
+    }
+   ]
+  },
+  {
+   "claim": "DeepMind released the source code and model parameters for AlphaFold 2 in 2021 along with the AlphaFold Protein Structure Database.",
+   "signal": "CONFIRMED",
+   "fact": "In July 2021, DeepMind released the source code and model parameters for AlphaFold 2 alongside the launch of the AlphaFold Protein Structure Database in collaboration with EMBL-EBI.",
+   "sources": [
+    {
+     "title": "nvidia.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgiqtb0BuXaHVQg01DWzCgH_BekvptElbwxUQAjwAhW2nVl6403yu4jFWT0xET_7SaCdsIclGeGQSGtQfJaThwjz2pIW7whIshTWbBBr4KCyrkiygpFVbCqOCtsK5NIgfloxjyrISr5dy6omSEzrXd7DEm"
+    },
+    {
+     "title": "proteiniq.io",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN1nPBPda-QcNU3P5GL2VQdt3IS4gGvYFY5Ok_nfv0Aw6b0Wdwa2kjNbjshvdTfDo4wKBv5bZZxCu3jQPDD_ZPGP7U29U5GYABgFgUiCR2wCdNvQW4nMGKwsQZUrLVMShT9G01ZeA="
+    },
+    {
+     "title": "mindwalkai.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFK0j0gF8Ba5pzBoW2XHRFrZeDfVl3UDABFTMZtCdRuRzAFH2Qm278gYpyUoyvFmrkaVvq7bZVQ1GFJyGvG-P-FY9HcSom3WOpm7B0zXZ2_Xm3OjPY9hWJdnmGSHrXdZHE9nKlZhyXapQIB-sDZTjL8_fmacQfGByyJflgQGA=="
+    }
+   ]
+  },
+  {
+   "claim": "In 2022, the AlphaFold Protein Structure Database was expanded to more than 200 million predicted structures covering most catalogued proteins.",
+   "signal": "CONFIRMED",
+   "fact": "In July 2022, Google DeepMind and EMBL's European Bioinformatics Institute (EMBL-EBI) expanded the AlphaFold Protein Structure Database to over 200 million predicted structures, covering nearly all catalogued proteins known to science.",
+   "sources": [
+    {
+     "title": "deepmind.google",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhD8lwdKPSYNHUGjXIZC6-Pc3QZehmNMBAYVOKrFRNkwBI21Hcl5_t1C4JUgPFXkFtqiZt7jrJk3ADImD1Coq71YINN778qDb_u6Uwv03BGPN8iYNTwtQbMRIOKTl7ZaY="
+    },
+    {
+     "title": "endpoints.news",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM6WOX6-CnhOp3E27A7MPh-wFN6348Y44SqmxG1Om8mtVy0KXI3lBhYqo74YWfHx_7-RImIhQkPgIS8vI-pfAAwoliEBnh69r0aagU31HvwQpQcamKfJ6ZE1ONOTDPWSBkeTbQ2VH9iMTJcF55Joxe6cglXsy9Uo0s3TwCbzWBqvHEA_ZkUdE8rkX86q7KFGYgAuKY2hQ2ycYlvYDS18r7LTCs7jUVu0yhZZVsWELw4Q=="
+    },
+    {
+     "title": "coreweave.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBh9Drs3lK3SUy1kVpvqUzh85AqULPopLefuzp8b8-EkXQtQPQZbmWtWTY3lJbwZOxpDiHOr4qVACW8F2ugdgZL9p4-SQsk6kDsyUmAJ88_DLm2j8Cz23hbhJX7p1YPB6iHmFtBAGkO66bAWaswx0NQSvHLGHss996VxeqpT_ij2_6cZrb64OT3Bh-PrSnTKWp7lenJdCoFveypaWLPUPsxmI7Bvp_F2pIH6aGfP7iVkIYmOIBs4SqvMI_oOL0cusyRlMdFQt7jGGEmmxS"
+    }
+   ]
+  }
+ ]
+}

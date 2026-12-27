@@ -1,0 +1,24 @@
+{
+ "id": "crafts-and-trades-masonry-and-stonework-brick-laying",
+ "title": "Brick Laying",
+ "path": [
+  "Crafts and Trades",
+  "Masonry and Stonework",
+  "Brick Laying"
+ ],
+ "tier": "normal",
+ "markdown": "Brick laying is the craft of constructing walls, partitions, arches, and other structures by placing individual bricks in courses and bonding them with mortar. It is a fundamental branch of masonry and stonework, distinguished by the use of fired clay units of standardized shape and size. The practice dates back to ancient civilizations and remains central to contemporary building construction. Brickwork combines structural function with architectural expression through variations in bond pattern, color, and joint finish.\n\n## Materials and Tools\n\nBricks are typically made from clay or shale that is molded, dried, and fired in a kiln. Common types include common bricks for structural work, facing bricks for exposed surfaces, engineering bricks for high strength and low water absorption, and refractory bricks for fireplaces and furnaces. Mortar consists of a binder such as lime or Portland cement mixed with sand and water, with proportions adjusted for strength, workability, and durability. Essential tools include the trowel for spreading mortar, the spirit level and plumb line for checking alignment, the jointer for finishing mortar joints, the brick hammer for cutting or shaping units, and the line and pins for maintaining straight courses.\n\n## Bonds and Patterns\n\nThe arrangement of bricks in a wall is called the bond. Stretcher bond, in which bricks are laid lengthwise with each course offset by half a brick, is the most common pattern for single-skin walls. English bond alternates courses of headers and stretchers and is traditionally used for thick load-bearing walls. Flemish bond alternates headers and stretchers within the same course, creating a decorative appearance. Other patterns include stack bond, where vertical joints align continuously, and herringbone or basket weave, used mainly for paving. The choice of bond affects structural strength, resistance to moisture penetration, and visual character.\n\n## Construction Process\n\nWork begins with setting out the wall using a line and pins to establish levels and alignment. Mortar is spread on the foundation or previous course with a trowel, and bricks are bedded into the mortar bed, tapped into position, and checked for level and plumb. Vertical joints, called perpends, are filled as each brick is laid. As the wall rises, the mason builds up corners or ends first, known as quoins or leads, then fills in between using the line as a guide. Joints are struck or pointed once the mortar has stiffened to compact the mortar and shed water. Cutting bricks to fit openings or closures is done with a brick hammer or bolster chisel.\n\n## Reinforcement and Structural Considerations\n\nLoad-bearing brick walls rely on the compressive strength of the brick and mortar, as well as the bonding pattern, to carry vertical loads. For taller structures or walls subject to lateral forces, reinforcement may be introduced in the form of horizontal bed-joint reinforcement, vertical bars in hollow cores, or concrete lintels over openings. Cavity walls consist of two leaves separated by an air gap or insulation, with wall ties connecting the leaves to improve weather resistance and structural stability. Movement joints are incorporated at intervals to accommodate thermal expansion and prevent cracking.\n\n## Finishing and Maintenance\n\nThe appearance and weather resistance of brickwork depend heavily on joint finishing. Common joint profiles include flush, weather-struck, recessed, and tuck-pointed joints, each affecting how water runs off the surface. Over time, mortar may deteriorate due to frost action, salt crystallization, or water ingress, requiring repointing—the careful removal of damaged mortar and replacement with new mortar matched in composition and strength to the original. Bricks themselves may suffer from spalling if moisture becomes trapped and freezes, making proper detailing of sills, copings, and damp-proof courses essential.",
+ "related": [
+  "Masonry",
+  "Mortar",
+  "Stone masonry",
+  "Tuck pointing",
+  "Cavity wall",
+  "Brickwork"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 03:26:17",
+ "gate_problems": []
+}

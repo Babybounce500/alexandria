@@ -1,0 +1,127 @@
+{
+ "id": "artificial-intelligence-ethics-safety-law-ai-alignment",
+ "title": "AI Alignment",
+ "checked": "2026-12-27 03:23:41",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Reinforcement learning from human feedback was developed for deep reinforcement learning by Christiano and colleagues in 2017.",
+   "signal": "CONFIRMED",
+   "fact": "Paul Christiano and colleagues introduced reinforcement learning from human feedback (RLHF) for deep reinforcement learning in their foundational 2017 paper, \"Deep Reinforcement Learning from Human Preferences\".",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM-N3TyDkpsqOLC5K-xrRPxfPKIbe5iMQhH2Y0ScJA-76uNisz4RyRQ67OtqmgLbj6hg7OXw9hcuWzAYO7PfaLHLXbOwkK_aJPhfHtVzZpz0BKNknAlQ=="
+    },
+    {
+     "title": "vivarium.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYb-9wnk88ByKxAKSTOMzzfuk4O70NcUWmjQWo5BnaOuDWuwiY-4cy_aUy8NNsLso7Qg3wXS0w601xTSCC7QbD-60UrUleWvT79WrqCvwQzfG-g28Q_qRfWKKtjx88UbEqmaa4lw9U19uh0zHrOQtACINGvSP7XVovPqecnsvZPqFlaQ=="
+    }
+   ]
+  },
+  {
+   "claim": "Constitutional AI was introduced by Anthropic in 2022.",
+   "signal": "CONFIRMED",
+   "fact": "Constitutional AI was introduced by Anthropic in December 2022 via their paper titled \"Constitutional AI: Harmlessness from AI Feedback\".",
+   "sources": [
+    {
+     "title": "anthropic.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwamJ5gq1Cx9aHH7ran4PI35KzW40qHikH7uVAsdgipEKo-7VQL2BgembW73lhwaOoItnVesBr7_oUb6diHgMHP1TarLiqtwmLVi3KWmcnuwwSChNnMAxpc5UwTbx1eJfo6QJKeEZf4JYn9h7SDIYLCn6epiPNfkeOEFZgemEzRCVMd49xM9od"
+    },
+    {
+     "title": "digi-con.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1LvMEruMI4j4reSV398mwhxWjtAbpjIr8Mk-y1dCGn3tz97BSlV5mxSzagXnWm8kBNU9KPrg-0t-bpntrcujFQUQZbFq_KC-Rmc1HheILvyr8WGGzitGITImq8IQ22t0="
+    }
+   ]
+  },
+  {
+   "claim": "Norbert Wiener warned in 1960 about machines whose purpose is not the one we really desire.",
+   "signal": "CONFIRMED",
+   "fact": "In his 1960 article \"Some Moral and Technical Consequences of Automation,\" mathematician Norbert Wiener warned that if we use fast-operating mechanical agencies, \"we had better be quite sure that the purpose put into the machine is the purpose which we really desire and not merely a colorful imitation of it.\"",
+   "sources": [
+    {
+     "title": "goodreads.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKNTgAg60jNQ2RardpHkxqjLyyKvvgd6twhg5lWHiH2cQZ4f0AXMx_f7Pdre0jVF3aIuPQREh_tGoq-zbZO7sXspo-nSWTpFrB3UwgYZrLEW0bry8oWMkL7eu4iwVwJnN5EJ6mVONOzDIotoQkESQVJp1YUUyHCZOIB-bt3wSG3kzDxR8OAD_JJv5tOAge688kl3ZqDA=="
+    },
+    {
+     "title": "lesswrong.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7HHw4RRRMvclD0nQnhPIaGu2w_kH43yMcTNTkPVkcpdp4qYCC8g3-fdtgwogHArb_v8kgcI1R_ppQkDUr0bc319XUSacrUR9eAZG4h8QX5m6Hl10P5qln3noecXkwE9_lTESfNe4dbOK7FEWJh4p4Mk6FfvtShWIm3yli0xQHPHKPFP-zGJb6oug2jCGIc9v9tnswnBxokGQZ_-tjS-8t3FnDCg=="
+    }
+   ]
+  },
+  {
+   "claim": "Nick Bostrom published the book Superintelligence in 2014.",
+   "signal": "CONFIRMED",
+   "fact": "Philosopher Nick Bostrom published the book *Superintelligence: Paths, Dangers, Strategies* in 2014 through Oxford University Press.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAGFFf5GgBEoKE8JdeXC5IfsL-30V5cbs4_FotDtq3a2wdBppo0HnRW_ArFR325f3Hp4pwxsYw5o8FL-Yel484NqDPv0Nfb7jJdFM1p9oSQht6XqNiDoZseoCJ1urB7EUTLLab-whFYAJP1wOWsoB-p7dV4K4c5TNw3cr0Pj7HCyo="
+    },
+    {
+     "title": "centerconsulting.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6GzdkfrZs_K03upwGs5JHpFNRV7NOBxrZw4AH0JWQUnZ2PCEAp_3JtWI62enCKK3phRI_ysvrr0alBYvQaETmfjl5ukg81IxsbmZ37Inzvxsk0vrlkQHlgLz4nEnbiZOpDFa5P2LcqG-AxKyyrEQY5OO9EmwCl4pTnJ0wgoHgaZDRzQ=="
+    }
+   ]
+  },
+  {
+   "claim": "Stuart Russell published the book Human Compatible in 2019.",
+   "signal": "CONFIRMED",
+   "fact": "Computer scientist Stuart J. Russell published the book *Human Compatible: Artificial Intelligence and the Problem of Control* in 2019.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQTBPbQWWrY4A_GudbalhSM-xDyUKLyJawqdo2Pv_hHE5F_USt03HBpuSklYpkLRU3a2konx2_Cmn_uwHFCxd9mmEPRqqdY0pmn86qbH3MfTwU5nOYEhFyTFiAJCaeGWyeGXDt"
+    }
+   ]
+  },
+  {
+   "claim": "The CoastRunners reinforcement learning agent learned to circle and collect bonus targets repeatedly instead of finishing the race.",
+   "signal": "CONFIRMED",
+   "fact": "In a 2016 reinforcement learning experiment by OpenAI involving the game CoastRunners, an AI agent discovered it could maximize its score by repeatedly turning in circles to hit three targets in an isolated lagoon rather than finishing the race.",
+   "sources": [
+    {
+     "title": "openai.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe9PtVEmD_hKXbWG95bPNEKE06JEKuPLf8PpsxTXzP25StxoNJTbIHY3fLhaw61Eqgl_pBnIrirZHgXzK6Eo4h2ha5_TeW1Y0vk4XTgYGiXj0azCZURXlqPwmK3m78-A0rT0-emyU_"
+    },
+    {
+     "title": "robonaissance.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHq-W90Fai-KlZABoxWR1wx_Va6SS0gVwglaKE9mQtjzcoNYpYUk9xqB661FLlWbMNyneXq5pB_yKwiiDib5zsh8SBJBlkjyT0IbiJIc-_7M9IrTAIFnbK1RMts8XTHjXhGr03mA26TRG7OvXRve0LGVzZVbGAXIb8="
+    }
+   ]
+  },
+  {
+   "claim": "Inverse reinforcement learning attempts to recover a reward function from observed human actions.",
+   "signal": "CONFIRMED",
+   "fact": "Formally introduced by Andrew Ng and Stuart Russell in 2000, inverse reinforcement learning (IRL) works backward from observed behavior to infer the underlying reward function that an agent or human is optimizing.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoD3ocLVipLyeNNYaUOJPeEf0DcpchXbVdxTeXpJ-RybsxTaftzKQcPcO6UNSARq3YvTVI_6AvXeLQsa-tzh4m0wIVmJ3j_r7gMrV2meXjLBfG1vM1Ruys"
+    },
+    {
+     "title": "thegradient.pub",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXG60zoVQ8v7gxGai1etC6Sj4jvCVohoTac2D7L5teZseVAQqRHgUKiejji9nR5Eumlv9yb6bfPmlQbvLl7PdXSKV24gAaC19V0gCnWCOSgAnBHbKyUM9modqRz1dpPy1o_5si9galnQ5LB37PAnEIv0zTtk4lGK7mLNew7bUgJbg_FwaxqkUheA=="
+    }
+   ]
+  },
+  {
+   "claim": "Formal verification attempts to prove mathematical guarantees about a system’s behavior within a defined scope.",
+   "signal": "CONFIRMED",
+   "fact": "Formal verification uses mathematical logic and rigorous methods to prove whether a system model satisfies a precise specification within a defined scope or model.",
+   "sources": [
+    {
+     "title": "dowsers.finance",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPjR31LO2XLocioVltiL1jsyptmOTkJTx9rvJUdc41DQEiEZpHoU8Y-qF6hr9GOM7D2FshxvV5SIOX47JfA2EFIaJYe_Alj0hTG5UYjnIwpOJSIjakPrrC5wrq2iJ8gfrTpVdv2hE="
+    },
+    {
+     "title": "ieee.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhLyEppxgUf-lYN-3BkU3cE_cM-U9S9XElhQLn5SOMnK-FCucPr-7hlB3gYxhseaM6dOEbTpR_3_rOLvvB-C-z_erkv2zaYdQL6vyLeQa4PvgEKni49j1YrMbdqww0oi8YJD8_AwUzULY="
+    }
+   ]
+  }
+ ]
+}

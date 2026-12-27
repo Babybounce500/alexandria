@@ -1,0 +1,134 @@
+{
+ "id": "artificial-intelligence-language-models-natural-language-processing",
+ "title": "Natural Language Processing",
+ "checked": "2026-12-27 03:28:14",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Warren Weaver suggested in a 1949 memorandum that machine translation could be treated like code-breaking.",
+   "signal": "CONFIRMED",
+   "fact": "In his influential July 1949 memorandum titled \"Translation,\" Warren Weaver proposed that natural language translation could be approached as a cryptography problem, famously suggesting that a text in a foreign language like Chinese was simply an English text encoded in a \"Chinese code\".",
+   "sources": [
+    {
+     "title": "aclanthology.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwegUgnVLwd0LHTyOgRG957JKmBHD17Jjhqe6t0rzikOAxS4pLMdoNJxpcNZNB13JnVQBY-5vcGlim7hEzKFfoDtZBXgk2a9KlVXy6CwSaCdrSEWa8-rP955j-KNWEcD3khAL5vlNED4zM3gIr7A2FG0l8cD99pm3dHg96"
+    },
+    {
+     "title": "mt-archive.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCtm43FdCiCEliFQcT2ND9aXf1MjRDllgvb8hg8HFf7hpXLqKnHrQ0M_3TbmgXH1JsRtGPABt7pK0g0e0Q7_G90TcywMeK1VWfXR5ln86nHYqHpQHM6GO4DXiqa2MdBhJKMSg="
+    },
+    {
+     "title": "historyofinformation.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSpdM3__eec8TUaRJWKzIat4gUUaaLkE2ngrvEbnmStSpKtYZLNyJBBfPZSSfKYDNln3JQQOmQPzKnhwrtHNZZ_Tu5JYVNeE76AgoGwV7EJnGhq6XNM8F1y0KU1f0vkbkMiUTJY-W0ekFq0TQ="
+    }
+   ]
+  },
+  {
+   "claim": "The Georgetown–IBM experiment of 1954 demonstrated a Russian-to-English translation system using about sixty sentences, roughly 250 words, and a handful of grammar rules.",
+   "signal": "CONFIRMED",
+   "fact": "Conducted on January 7, 1954, the Georgetown–IBM experiment successfully translated more than 60 Russian sentences into English using an IBM 701 computer, relying on a vocabulary of 250 lexical items (words) and just 6 grammar rules.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeBfazoPTAtb_Bo0By88kiSaja5EGt6Z4lItlpdRmtny4fwUtJ9c9g4tnDavwNL7r0yMMqo5aED78pPiNOvNM1vxLEB4cWZcqPCZf8Aiv_VDY6pMO6ws5D3kJqouk8orXOwteL4SMcsBRbtmalNkgrbioshzk="
+    },
+    {
+     "title": "scribd.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZaRI8iBh_hMS73xjKABX7f-Oo5aPbPFrijzyRVbneMP-GF0m1j-SPTaZebUthzjjly9TM5SJBPprP4r6u2gbTUB-tK1-xknJnW7yw4Dq8jicmG6OTYAuIDSRdMWMWxcuyrN8GvR4sEaXJRsKSxYfAdLu-2_fpZAo55Wf3pdV_AA=="
+    }
+   ]
+  },
+  {
+   "claim": "The ALPAC report of 1966 judged machine translation to be disappointing, leading to a cut in government funding.",
+   "signal": "CONFIRMED",
+   "fact": "Published in November 1966, the Automatic Language Processing Advisory Committee (ALPAC) report concluded that machine translation was slower, more expensive, and less accurate than human translation, which resulted in a sharp reduction and prolonged freeze of U.S. government funding for research in the field.",
+   "sources": [
+    {
+     "title": "achievements.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6s06AN_-PT-nbQ_Q_qo0iaKYp0N8qomg27JT330YGY88-jAxjWX3_YMxEnrPGhUuI4N-T0lRI1NKkY82W47TvI-Pm3OCKOn-KwqMk6xLni1Sgu4uBLFElF-fbRLh5it0DuWmUkvUCktxGl2qO2PKzKi4iGyY7N1XJivH0_9_V"
+    },
+    {
+     "title": "scribd.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHq1cAyG93mnJ4SemQWiDP2oxnBnRjup5IzUgZEb52D2xFovO4lmNjSzsHCnAbN9GTd6bEw9bl3KZ0TP_8cPpym_sIlXPf0s7xiv5HljbpqKZZyzTRjFd7z2qow4sqXqXlZ"
+    },
+    {
+     "title": "eraofai.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHx85ne9pqD409tjOkfmR0bf4HlYbIxB1FuE6uDL846ePXgDRliiRMW4VR1mtoQJV4teMH0JNEmSsTXPsPRaz-tZkV7ohWIRuoPdmGgZ7sV5ZswPTq8sTEGXB58k6ssTr0PGg=="
+    }
+   ]
+  },
+  {
+   "claim": "ELIZA was created in 1966 to demonstrate that simple pattern matching could simulate conversation.",
+   "signal": "CONFIRMED",
+   "fact": "Developed by Joseph Weizenbaum at MIT between 1964 and 1967 and described in a landmark 1966 paper, ELIZA used simple pattern matching and substitution to simulate human conversation.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0rwQRByACCtOkTOPvYd5CvhxhsuX9AZb1oo_dLYJckF3tQEMIIrkV9bZ3KP1cbxe8-6uV3VyHI70MDkYB8mHKn0weVCRmmfLTtW13toG68DsKHW6K3EeH"
+    },
+    {
+     "title": "liacademy.co.uk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHjgPeK_l-HllQHRBWAAbQ56m6hNXA4urlq_BhM8EIbmQmGTmHOIABfVwIgnoOfP8PjTC9efa2TRZyMBffI8T6b4ZKVQeKguCJeuxcfHa7nTnNvBd92G_3ydYd3qQc4dHH0VyFM5pDSHhnu_-ilFDTy-mDHwqWdkREMiZd8w=="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElSW8emM-cZp1Iw7i3E1s5ZTExU931OQkvVzfjNvSv5oMpNOKeIS6b4CqN2f-HDW-elx3YOoyW0oB6znye5Cb9akSSOPrzntiL72vhxyi2j6lpeEcWOj6Hs6F0TMcqsov-7WXLhnM8CPkZyAeux2MRbvBwo_ZxSmIsG5pztrRyPj18KC9HD3xyr_SMnD_FJ58l0aXMIyf3omRVyMIg"
+    }
+   ]
+  },
+  {
+   "claim": "IBM researchers developed influential statistical translation models during the late 1980s and 1990s.",
+   "signal": "CONFIRMED",
+   "fact": "In the late 1980s and early 1990s, researchers at IBM's Thomas J. Watson Research Center (including Peter F. Brown, Fredrick Jelinek, and Robert L. Mercer) developed a foundational sequence of statistical machine translation models, publishing landmark papers starting around 1988–1990.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeI8ZwljL3oHzYpcDE8d-3qmE_L_J5emkgTGKAUcAvdZqFXMVaTldWWLhJ0IKEdG38yVoZK8eOgZ0KEurpalLwi0dLqzlDJpD6eA9s1PqB8tsAWq3A6mQwIKsg9ggAG9hu2eB92znpi2RQjiQq7qNZrjI="
+    },
+    {
+     "title": "itlibra.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDisaFimHMrHwV4TsmkMdhEB1b0ucu5Gy4hp2ul8qlXgmV-5Zmlvafg9TgYGy-ViVUIvNdRK5W75ON0hB-aRYypxgQ7N7j3vlq7yvNU_mV77THNm_5cF0O5gNWoPlv_LFHtQ6r_p0AVA_5dZcu-w=="
+    },
+    {
+     "title": "achievements.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7VATHQaVGsd6IOmI9cxJIVBFGm4LDFJzsHkPSfvS0pkW9EIiBM16c7y-LUrEsTrwZPBq31a_XmFDjnTtbivM7Y6pRY3BtkvjZn_hx8vnMPZaCEUbIaeFSVFhN9g9l6CIpDpTuE8G0AWX91I4tWuC-Bsakmu7ovA=="
+    }
+   ]
+  },
+  {
+   "claim": "Word embeddings such as word2vec and GloVe represent words as dense vectors in a continuous space.",
+   "signal": "CONFIRMED",
+   "fact": "Word embeddings such as Word2Vec (introduced by Google in 2013) and GloVe (developed at Stanford in 2014) represent words as dense numerical vectors in a continuous vector space to capture semantic and syntactic relationships.",
+   "sources": []
+  },
+  {
+   "claim": "The transformer architecture was introduced in the year 2017.",
+   "signal": "CONFIRMED",
+   "fact": "The transformer architecture was introduced in the seminal 2017 paper \"Attention Is All You Need\" by researchers at Google.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbNJwxMS6dEZOrbNgLL_4RwbPcdQ1-aU6hvS6dlXJ6IAF-Wov73SGDlLNdzoDFdxphu-8kvofnxp302BHp9zGVBycgxCzBjulc6Srocn7SX-8BAS7nruO14kmU8G4mH3cPWTKUSPI6z3on4my9cg=="
+    }
+   ]
+  },
+  {
+   "claim": "Both BERT and GPT were introduced in the year 2018.",
+   "signal": "CONFIRMED",
+   "fact": "Both OpenAI's original GPT (GPT-1) and Google's BERT were introduced in the year 2018 (GPT in June 2018 and BERT in October 2018).",
+   "sources": [
+    {
+     "title": "pages.dev",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqbK67INjxVUKt-Q7H73IPcNOdu9gmtSA3osg44cCrw_9fzUKXaIuD-hrxpwXva0Wb2cuMWDzOkcIHBKyORkMSmu4LYzBRtQwqAKajA_mZ60s7XmbXD_lJzboAgJt17RWNsgBGi1vJdZLltttN_GNJ-WuGqD5N"
+    },
+    {
+     "title": "taskade.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMhPNmezEMfB1dbPaGeA9VpYlxnzJHOPd-PGe2QHlxhlKovBSYew0939iSGvRKIBiJRYiMTUlTPAb8LXE4nDrm951leAyB7C7-sxiEMw6MAykKHoEOw9CAKCidM1b_67TuGy1f"
+    }
+   ]
+  }
+ ]
+}

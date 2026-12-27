@@ -1,0 +1,143 @@
+{
+ "id": "artificial-intelligence-hardware-and-systems-tensor-processing-unit",
+ "title": "Tensor Processing Unit",
+ "checked": "2026-12-27 03:26:09",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The Tensor Processing Unit is an application-specific integrated circuit developed by Google for accelerating machine learning workloads.",
+   "signal": "CONFIRMED",
+   "fact": "The Tensor Processing Unit (TPU) is a custom application-specific integrated circuit (ASIC) developed by Google, deployed internally starting in 2015, specifically designed to accelerate machine learning and neural network workloads.",
+   "sources": [
+    {
+     "title": "google.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHj86aAFJ9Ui147YyAWm4PDgXnbxirJSAFxBjuBH8y3hw7_P5gCJowSwbcfXT7SZpPAWS_iU-_FS_nJTz4mXNqOkBixEztLuSzfpK4VUxi8AI_A"
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkcouLyHmBYEhvozjU1tX2r1vYJ9mH-SWhmM0uYJUpxswpLCJbU6RiN5uzfSQXIRz_YiUx7C5pQd1x8CKxaL9SYaKZuhYcMNjYY6u3Krt71yX43mBo0xYVzOJKbg7oyOPE3TDaDMwaQeeA"
+    },
+    {
+     "title": "google.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdl1OB62szlatWpo_Y08rdL4NCPlmcv5kK_g5LxEIWiUgd6XZxwka-V89FdM5D2BDxMk5_IaLER9W82FWixjpzVhstQly6ln3LpI-L4oR6WyFZi1IEQA13zN7Z3xY3RVXjvGNdRcfJ1b7l"
+    }
+   ]
+  },
+  {
+   "claim": "Google began deploying Tensor Processing Units in its data centers around 2015 to support inference for production services.",
+   "signal": "CONFIRMED",
+   "fact": "Google began deploying its first-generation Tensor Processing Unit (TPU v1) in data centers in 2015 to accelerate neural network inference for production services like Google Search, Translate, and Photos.",
+   "sources": [
+    {
+     "title": "research.google",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqiDFMi9nStisVuN8vGH-hez8lqAxTtupm95E7BIkviGi9bSf_iIaK4r7kDpafg63OShJn09w6nPKYI7baGUpwX1aQLAs_9H_C2sDNQ_zNNU9BP2cPQZevVYf67qy1shClXjzZ_SiOW9e_9UaRVv7B6KCjQmzRed7OTAD1SMkJhi32hOQXwt78KNWve5Jo-iT21Q=="
+    },
+    {
+     "title": "aiwiki.com.my",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9NVuAKO21teje-P7wNAt-42_ddqr_HHz-juYtWnTMzHNgbVsKN3S3iV2M736M4bCHIR8bgJ3Yjuiw_-ZYOB79XBvcTksfvwEJH8q7zt19AFYx9WJGFGLf7fVl"
+    },
+    {
+     "title": "eetimes.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-XJdFyABjgt6RvKeON6_JAwbo-qFHAcmNyoMqoMtVIGQsOk7pN1pjylMtjQ0pt1L8ORjCaWLlLAmA7h7TSqNo4ERAvELTbz8qd9p-0hRbLu0IOXSjxmCJ3V_5l4X_pWxs8fICPw=="
+    }
+   ]
+  },
+  {
+   "claim": "The first generation of the Tensor Processing Unit was announced publicly in 2016.",
+   "signal": "CONFIRMED",
+   "fact": "Google officially announced the first-generation Tensor Processing Unit (TPU) publicly in May 2016 at the Google I/O conference, though it had been deployed internally since 2015.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx5jdIoNf7pI9sWrgx0ekNHhBeHrg5Cg0DqVXXMmJvipGRQb3jkGNWi_iblEUSFDdDVLGW_vm4iKc19qLrOOGdG8JTXHA03jHET0FpdR5olv2_8n1Zu3evzZDo1Bq38-Tt4mi01oMDa7coSyqGwlOy-gfFut8b7lLrq5rHXj2D4-AvW791-CPKNyBqUhcS8h1lQyf_ER7rdD-wlA=="
+    },
+    {
+     "title": "articsledge.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfc7moNm11n0L78lYstfvMpRy5skWPIragHIH6UQ8Lyl6erJVXc9WfqyUSy19X9eGFl-iDpkPhCnmTEXGARopmNC5vG8IV_ZanZNpK5C136TzdLZcvixnV3m-F6f4AnQx9oaAwZCyUFQ4bcbUY-rVqkQ=="
+    },
+    {
+     "title": "google.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH67LLAnRh8Es5x_eAE2IQSTgqLqOwjT5nfjY0FgjSeNuG2E87kVwtKZ8sQDQVBC_jddOpzp60MW86HtW2EL7BTYOgzC5wUYDFMEBXIv6AOIU-uuhX9JwlCU1QpIhY81v9aWKyl6gwfaYCXH8xrt4uOPSBK25Y20BAK4WT_yPXxHQ=="
+    }
+   ]
+  },
+  {
+   "claim": "A 2017 paper by Norman Jouppi and colleagues described the first-generation Tensor Processing Unit in detail.",
+   "signal": "CONFIRMED",
+   "fact": "In 2017, Norman Jouppi and colleagues published a paper titled \"In-Datacenter Performance Analysis of a Tensor Processing Unit\" at the ISCA conference, detailing Google's first-generation custom ASIC deployed since 2015.",
+   "sources": [
+    {
+     "title": "gwern.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLp26FN6Hz6XIf6oUcqZpF2le3agTLQkqU2jcMn-N6keuY6A2rRmWaqRmhlnHBWOPWjb5VKTAcQL7dYnKjZZI84Ve8I8dtNY6S-a5jC7xVgUbquj5Z8koYds7Cr7lA5W9bqlkznMbnGxAynWjJV9g="
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJEJTG0krg2N18NaAHZOq7Z_BYxNWuSLmCLUHWdlpleq5pxkks-Z29FQito9k1rIFPoybc56nY8K3VRgdCyw6Lx247J83LzyOnAYvpHFGMHJfTgbFpyw=="
+    }
+   ]
+  },
+  {
+   "claim": "The second generation of the Tensor Processing Unit was announced in 2017 with added floating-point support.",
+   "signal": "CONFIRMED",
+   "fact": "Google announced the second-generation Tensor Processing Unit (TPU v2) in May 2017 at Google I/O, introducing floating-point support (via the bfloat16 format) to handle both training and inference.",
+   "sources": [
+    {
+     "title": "techcrunch.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYpZpaH2yHAxiK_uUJoBD21edIOVsN-e8YkQi_0BhQkkPn3_dCiKUNYh-6zwUBTToT2hdbNOGpIrbq_agSHGcpLYOwzmmB4gN6QIPIjCY1_9zZymw1hcplMaEKyrN1Dm5Ic6gELcz75BPF46sQkPoKuiDoCmVFXhzBmTUXnLcRPyX36iTWCOJiAsuc7HLzCYZ6d131vmQ-3fRYzA=="
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7wr5lgPd49LxnK4XhTU9rPJZNOVYSC_0Z0KK-Ss2pwTesG5oFuFktfjQnHi7LtASCTPJZZU0mPR5_9yO0VBFmHViCuYXtXj3gl9Wzc70sXtH4eWi5_qHKqMxCXsZmS9YpdXPq1RXdQkuJ"
+    }
+   ]
+  },
+  {
+   "claim": "Google began offering Cloud TPUs to outside customers in 2018.",
+   "signal": "CONFIRMED",
+   "fact": "Google began making its Tensor Processing Units (TPUs) available to outside customers for third-party use via the Google Cloud Platform in February 2018.",
+   "sources": [
+    {
+     "title": "forbes.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCCo-c0wA0SwVcpExqLscoF7u3BW54IqVEfYgVr4trjPjyoHpl4MOo2nKBVSci2OcJdvBYyeN8xEzq7iQLJz7tXRR5GlFWeCPU_1ua8H__ij0yrhwqdzum5Ec0kg7OdzHJvZQwmLclOvchc3xzW0rlKxleNnPg8mtKO1v72dMfQtHBAcSEfnntPiX8zLbMeJDLNMwZrv_IBrdFMY2s"
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2K0fW9vhP9JjZMvO1z2GP281VPcL2iC1em6tHG776DJopJpQyfIb835i-gM3oEKyjFvSKyODwhFsT2_uul8CXZARt1bNs9yhULYYLVt5geRDUOPLPsUyoqELVcP9isYfZS1IVWh5a50wL"
+    }
+   ]
+  },
+  {
+   "claim": "The Tensor Processing Unit was developed alongside Google’s TensorFlow software framework.",
+   "signal": "CONFIRMED",
+   "fact": "Google developed its custom application-specific integrated circuit (ASIC), the Tensor Processing Unit (TPU), internally starting around 2015 to accelerate workloads for its TensorFlow machine learning framework.",
+   "sources": [
+    {
+     "title": "geeksforgeeks.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQpMMKuyRhARmdZegF3lxm6fGep8vJkGpJgT2CWwO9HlzQXJgtLGXRC-fN2QZmPsCnobr0oJoH5Vh_rAOnRN5IFQPavbmDvdhi_NK3WXyQQAH-JryJNQE6jVqtG5wyXGpjD-mpsAPbrVNQ1zEj95fdSD4ObC0hJ5rUYJTvsJXSZdbVjJ1nLpOCXYKx"
+    },
+    {
+     "title": "techtarget.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJsalu8D-HRLWdqSvt08CDwgwG0wbD9WiiG7uyIBWz29vXY6UEYZMhRYmdHiNrbe9zSIg6uL_rH459u6QdMH6XC6Ms8zqXj6WhnVJ3ojjdMJsE2ECC9NMqB0EL36MqgJTSXprORt6iAiQ8soWPQr7H_jQUV36kpIs="
+    }
+   ]
+  },
+  {
+   "claim": "The first-generation Tensor Processing Unit featured a 65,536-unit 8-bit multiply-accumulate array and inference-only operation.",
+   "signal": "CONFIRMED",
+   "fact": "The first-generation Tensor Processing Unit (TPU v1), detailed in a 2017 study by Jouppi et al., featured a $256 \\times 256$ matrix multiplication unit containing 65,536 8-bit multiply-accumulate units and was built strictly for inference-only operation.",
+   "sources": [
+    {
+     "title": "emergentmind.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE52badYd_b2kr7cJxTyuhAf16lY_B-ZZZbkM9-Ucwkgzyk_AgnIkKcqsFT6FVTBQ5LTb08pAWCutCTUhVS5JAASZIZkI0yUjCtc1lvmA4em3VvsBLwxnRwjqB7ZrGOAkQ9JPV9th5-Yi9dBGYnMvWtrqFJ"
+    },
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGr8syFvvJeDxn_o66zICKtneNRKja8-b0S7yU-W3Ves2Si7uHvsTyn16PkLc9gISYt5-coAqrELg77hOTKHm-n6KO74BGOAzSb9Rgr3ZDxlgXEQP-rIAif89REGfTBMMI="
+    }
+   ]
+  }
+ ]
+}

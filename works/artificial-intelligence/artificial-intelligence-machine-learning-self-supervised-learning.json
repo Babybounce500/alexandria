@@ -1,0 +1,24 @@
+{
+ "id": "artificial-intelligence-machine-learning-self-supervised-learning",
+ "title": "Self-Supervised Learning",
+ "path": [
+  "Artificial Intelligence",
+  "Machine Learning",
+  "Self-Supervised Learning"
+ ],
+ "tier": "normal",
+ "markdown": "Self-supervised learning is a machine learning paradigm in which models are trained using supervisory signals derived automatically from the input data itself, rather than from manually annotated labels. It occupies an intermediate position between supervised learning, which relies on human-provided labels, and unsupervised learning, which seeks structure without any prediction target. The approach has become especially prominent in natural language processing and computer vision, where large quantities of unlabeled text and images are readily available but expert labeling is expensive or impractical.\n\n## Core principle\n\nIn self-supervised learning, a portion of the input is masked, removed, or otherwise altered, and the model is trained to predict the missing or corrupted part from the remaining context. The input data therefore serves as its own supervision: no external annotator is required to create the training objective. Common implementations include predicting a masked word in a sentence, forecasting a future frame in a video, or reconstructing a rotated or color-distorted image. The learned representations can then be transferred to downstream tasks such as classification, segmentation, or translation, often with only a small amount of labeled data for fine-tuning.\n\n## Pretext tasks\n\nA pretext task is an auxiliary objective designed to force the model to capture useful structure in the data. In language modeling, the model predicts the next token given preceding tokens, a task that requires syntactic and semantic understanding. In masked language modeling, random tokens are hidden and the model must infer them from bidirectional context. In computer vision, pretext tasks have included predicting the relative position of image patches, solving jigsaw puzzles, colorizing grayscale images, and estimating image rotation. Contrastive methods treat different augmented views of the same image as positive pairs and different images as negative pairs, encouraging the encoder to produce similar representations for semantically related inputs while pushing unrelated examples apart.\n\n## Contrastive and generative approaches\n\nSelf-supervised methods are commonly divided into contrastive and generative families. Contrastive learning compares representations across multiple examples within a batch, using objectives such as normalized temperature-scaled cross entropy loss to maximize agreement between positive pairs and minimize it for negative pairs. Notable frameworks include SimCLR, MoCo, and CLIP, which align image and text embeddings through large-scale paired data. Generative self-supervised learning, by contrast, trains models to reconstruct or predict parts of the input, as in masked autoencoders for vision or autoregressive language models. Some systems combine both strategies, using a generative decoder alongside a contrastive encoder.\n\n## Applications\n\nLarge language models are typically pre-trained self-supervised on vast corpora of text before being fine-tuned for question answering, summarization, or code generation. In computer vision, self-supervised pre-training on unlabeled image collections has improved performance on object detection, semantic segmentation, and medical image analysis, particularly when labeled examples are scarce. The method is also used in speech recognition, where models predict future audio segments or masked spectrogram frames, and in reinforcement learning, where self-supervised auxiliary tasks help agents learn state representations without dense reward signals.\n\n## Evaluation and limitations\n\nThe quality of self-supervised representations is usually assessed through linear probing, where a simple classifier is trained on frozen features, or through fine-tuning on labeled downstream benchmarks. A central limitation is the computational cost of pre-training on massive datasets, which requires substantial processing power and storage. Another concern is that models may learn shortcuts or dataset-specific biases rather than generalizable concepts, and the choice of pretext task strongly influences what knowledge is captured. Evaluating whether representations transfer fairly across domains and demographic groups remains an active area of research.",
+ "related": [
+  "Representation learning",
+  "Transfer learning",
+  "Contrastive learning",
+  "Masked language model",
+  "Foundation model",
+  "Unsupervised learning"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 02:49:34",
+ "gate_problems": []
+}

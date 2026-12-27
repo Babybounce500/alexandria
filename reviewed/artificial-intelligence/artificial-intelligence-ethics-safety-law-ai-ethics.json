@@ -1,0 +1,32 @@
+{
+ "id": "artificial-intelligence-ethics-safety-law-ai-ethics",
+ "title": "AI Ethics",
+ "path": [
+  "Artificial Intelligence",
+  "Ethics, Safety, Law",
+  "AI Ethics"
+ ],
+ "tier": "normal",
+ "markdown": "AI ethics is the branch of applied ethics concerned with the moral principles and practices governing the development, deployment, and use of artificial intelligence systems. It addresses questions about how automated decision-making affects individuals, groups, and societies, and seeks to establish standards for responsible innovation in machine learning, robotics, and related technologies.\n\n## Core principles\n\nAI ethics frameworks commonly emphasize fairness, transparency, accountability, privacy, and human oversight. Fairness concerns the avoidance of unjust discrimination in algorithmic outcomes, particularly when systems are trained on historical data that may encode social biases. Transparency refers to the ability to understand how an AI system arrives at a decision, often described as explainability or interpretability. Accountability assigns responsibility for harms caused by AI systems to developers, deployers, or operators. Privacy addresses the collection, storage, and use of personal data in training and inference. Human oversight maintains that significant decisions affecting people should remain subject to human review and intervention.\n\n## Bias and discrimination\n\nMachine learning models can reproduce or amplify biases present in training data, leading to disparate impacts across demographic groups. Documented cases include the 2018 Gender Shades study by Joy Buolamwini and Timnit Gebru, which found markedly higher error rates for darker-skinned women in commercial gender-classification systems; a recruiting tool at Amazon that was reported in 2018 to have penalised résumés containing the word \"women's\" and was abandoned; and the debate over the COMPAS recidivism-risk score after a 2016 ProPublica analysis. Mitigation strategies include auditing datasets for representation, testing models for disparate impact, and adjusting model objectives or post-processing outputs to reduce demographic disparities.\n\n## Safety and alignment\n\nAI safety research focuses on ensuring that systems behave in ways that are robust, predictable, and aligned with human intentions. This includes technical work on adversarial robustness, where small, intentional perturbations to inputs cause model failures, and on reward specification, where poorly defined objectives lead to unintended behaviors. Alignment concerns the broader challenge of ensuring that autonomous systems pursue goals consistent with human values, particularly as systems grow more capable and operate with less direct supervision.\n\n## Governance and regulation\n\nGovernments and international bodies have developed policy instruments to govern AI. Statements of principle preceded binding rules, among them the Asilomar AI Principles (2017), the OECD AI Principles (2019) and UNESCO's Recommendation on the Ethics of Artificial Intelligence (2021). The European Union's AI Act, which entered into force in 2024, classifies systems by risk level and imposes requirements on high-risk applications such as biometric identification, critical infrastructure, and employment screening. Other jurisdictions have issued executive orders, algorithmic accountability bills, or sector-specific rules for autonomous vehicles and medical devices. Corporate governance approaches include internal ethics review boards, impact assessments, and public disclosure of model capabilities and limitations.\n\n## Labor and economic impact\n\nThe automation of cognitive and manual tasks raises questions about job displacement, wage polarization, and the changing nature of work. AI systems are used in customer service, software development, logistics, and creative production, altering demand for certain skills while creating demand for others. Ethical discussions consider the distribution of productivity gains, the responsibility of employers to retrain workers, and the role of social safety nets in managing labor market transitions.\n\n## Environmental and resource considerations\n\nTraining large machine learning models requires substantial computational power, electricity, and hardware, contributing to carbon emissions and electronic waste. The concentration of AI development in a small number of well-resourced organizations raises concerns about access, competition, and the environmental cost of scaling models. Some ethical frameworks now include sustainability as a criterion for responsible AI, weighing performance gains against energy consumption and hardware lifecycle impacts.\n\n## See also\n\n- AI Alignment\n- AI Safety\n- Algorithmic Bias\n- Explainable AI\n- EU AI Act\n- AI Governance\n",
+ "related": [
+  "Machine learning",
+  "Algorithmic bias",
+  "Autonomous weapons",
+  "Data privacy",
+  "Corporate social responsibility",
+  "Technology assessment"
+ ],
+ "ai_generated": true,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v2",
+ "created": "2026-12-27 03:11:53",
+ "gate_problems": [],
+ "before_words": 539,
+ "status": "review-sonnet",
+ "review_notes": [
+  "Allgemeine Beispiele durch konkrete Faelle ersetzt (Gender Shades 2018, Amazon-Recruiting 2018, COMPAS/ProPublica 2016) - aus Fachwissen, ohne Quelle",
+  "Prinzipien-Dokumente (Asilomar 2017, OECD 2019, UNESCO 2021) und AI-Act-Inkrafttreten 2024 ergaenzt",
+  "See also ergaenzt"
+ ],
+ "quality": "freigabefaehig"
+}

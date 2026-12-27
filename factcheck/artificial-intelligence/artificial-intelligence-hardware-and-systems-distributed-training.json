@@ -1,0 +1,132 @@
+{
+ "id": "artificial-intelligence-hardware-and-systems-distributed-training",
+ "title": "Distributed Training",
+ "checked": "2026-12-27 03:24:54",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 7,
+  "CONTRADICTED": 1
+ },
+ "claims": [
+  {
+   "claim": "Tensor parallelism was used in the Megatron-LM system from Nvidia, released in 2019.",
+   "signal": "CONFIRMED",
+   "fact": "Tensor parallelism was introduced by NVIDIA Research in the September 2019 Megatron-LM framework paper (Shoeybi et al.) to split individual weight matrices within Transformer layers across multiple GPUs.",
+   "sources": [
+    {
+     "title": "llms.blog",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuyUaYn8RWq824LHvoGhtHy2SegNCMxhosCJGgiVk6e_IvDB5i_IFaoeBaiBONuLJ8pBYkthQ-5pszsJdDjRDprjlkv3RuxXSa0ZgK2tK71yI1dVpjPmZUA2DRb5Ci7Gcvnd9hAtgOhoplDD2pKx1KlvbtixKg5ZhAqZWMTZSLUyRw7RrtcZcqlbaBBf25OoPMRP20RVBgSXMqsW-3g4-8pqjnRbW3gU7Oo9SomtxFNt6VrnjJjN-RIkqM9iNIPnLZOEgFdg=="
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIqVlEE3M73-EsAj3yw44mVrd4dXQoHNKRLuJ19Z2oVaGHds6Rhg4edtOiqf3fEK__5O0hmZ1tl2-jEYm9moiURfBdrB8ZcAc6lyShoGpZgpOnvJ34mw=="
+    }
+   ]
+  },
+  {
+   "claim": "Pipeline parallelism was introduced in systems such as GPipe in 2018.",
+   "signal": "CONFIRMED",
+   "fact": "Pipeline parallelism using micro-batching was introduced by Google researchers in the GPipe library, detailed in a paper published in November 2018.",
+   "sources": [
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGaiAROqPcm-bKTkkJx8EOGquIFECXGzb19bscWfpNsUEFvC4jRiltFiqfsAHg2kyChebkYLOg8lyHulxyyLUiseQAi3yDPDfGuVEkE4PVWY_S9sCg5wMKiF2Cg73jTOzwWQ=="
+    },
+    {
+     "title": "ultralytics.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6iEIZZ7QUcro0sTfhBZku2wsQqtrieKEf0CbeH_Y_D2Fnf1Rg3FnBZH64suwBFWeOMaIa8dC99Zqy4Fk9EEhDVdgeZljLGvaaOULDNi7zczwqTjn2kvHXSMCzGNIj2apnL4mKFrnG66Y7pg8rjSU="
+    }
+   ]
+  },
+  {
+   "claim": "Google's DistBelief system, which allowed devices to update a shared parameter server independently, was released in 2012.",
+   "signal": "CONFIRMED",
+   "fact": "Google introduced its DistBelief deep learning framework in 2012 via a seminal paper describing how model replicas update a centralized parameter server asynchronously using techniques like Downpour SGD.",
+   "sources": [
+    {
+     "title": "google.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAGjXsR202GKx6spE_gtck4gPRVdsq7DYRTZfBaBgiGrsdVBWGpwqHwxW9PvLk7Y3VsWbCUrRGMGA9cN80VMTH7cfGSa_Bmu1ItSlsWts8FhxxQ5--tmTvKF4jwn0bYg91xCXyDd_NMKJBajAxGWixKny7Z7zIzGhs2Q=="
+    },
+    {
+     "title": "issarice.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPwYfUxekwiNHnBZ7rKlIrjVlNd3pYVCUL4sewDiKU5sessUZtQ51KYaL2XgDk0UMFnKewe0oAw9DAFCuFx_h8nHDrt5ns7VqAV3C1Rwr_LH9sViohxy3IZrixnE85wipQtjAKr6OCrLLPTAv1I_9E3-A="
+    },
+    {
+     "title": "github.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvk8uDaXSQ7QNueFD8G63jLSxZSYf3ZWFaCW2TsE_AVIArb-4fkahnw02fFd2zZaMOTM6zApuCLOKGV2N9SelR53KEjHqLSUGzqcxFxuKpdtWqMil9bArSQA7mYGNCSZ0TfEpB7OT0d7RZlqIZmtVCXDN8PTcf-1DVC3n9"
+    }
+   ]
+  },
+  {
+   "claim": "Bandwidth-efficient ring all-reduce was popularized in deep learning by Horovod.",
+   "signal": "CONTRADICTED",
+   "fact": "The bandwidth-efficient ring all-reduce algorithm was first introduced and popularized in deep learning by Baidu Research in 2017, rather than Horovod (which was subsequently released by Uber later that year to build upon and integrate those techniques).",
+   "sources": [
+    {
+     "title": "iitd.ac.in",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1i7Fuq1AXXFIEDn_P5LRjg3hL8VcRwoqnU6fDB2HiJyaumZVLl5e3u0aQY4GxsgjjJ77M-tBjYu-Tqve9dO9Q6OL7W3CBNcpIKPRekq81W5WrfVNt48Xaa70aWndUzYur3-ylHRTbFiCRDsfIjiue_coqb-8L9hUvrRq1UsqH"
+    },
+    {
+     "title": "arxiv.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfkmOsr1RYtnan2pAabjkba8tCa3lfui3Gl9gD1j_COCdHLK3ad6EXuLjVs8lQ0dgn3RZ4st4IPdBVkcPhvFjOIWrH-JRT42OaTVrbuYnRrFB5onWC"
+    }
+   ]
+  },
+  {
+   "claim": "ZeRO sharding was introduced in Microsoft's DeepSpeed library.",
+   "signal": "CONFIRMED",
+   "fact": "ZeRO (Zero Redundancy Optimizer) sharding was introduced by Microsoft in February 2020 as a core memory-optimization technology within their open-source DeepSpeed deep learning library.",
+   "sources": [
+    {
+     "title": "microsoft.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHO2dSHr4TIrZT9IliObeQEuSE97a2opXJhw6Xe1lHU4vr_BBbHA8ZFVRz_oF8iMKWtIWd-iaTFWt19LJiJ9WGOwpQsRdxkgrHju55-V3G8xQSTBhQQbeasLvSqNttIifIHVDb3TTNiO1U4lNUDl_0w6YxE5Qr1XYCVFbnecwjh1g-MnawLiy91N9uXMjeONbSsfll_vvaVSH0PJgpCF4sn6vnMxxthIx5_E_vdvLHPVKtqhjz6CdoPMj63lyyYhqA_QX_ZyA=="
+    },
+    {
+     "title": "microsoft.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-pOfTI5lNty2AztR3AzPq_zS2JYinugMhG5Ta01nilTdw9fTyErILT7GTJFaOLaFQbZU6ZSZCCI5-ugw9GkycAMQgS71KN8ReI_z_tMD4YvT8i9yiUDsCkl6Z5iftcyPsDcnUbNT4i8FkcFF539mlOkBbhLpfSsLga7RJK2K8sB4XHPa6uVW-1nsEx-2b1k1r6HmMBLP28BscVZE0KFop5iyWijCA"
+    }
+   ]
+  },
+  {
+   "claim": "Data parallelism replicates the same model on each device and partitions the training dataset into shards.",
+   "signal": "CONFIRMED",
+   "fact": "In data parallelism, an identical, complete copy of the model is placed on each computing device, while the training dataset is partitioned into mini-batches or shards processed independently by each device.",
+   "sources": [
+    {
+     "title": "gcpstudyhub.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEefWE3NOOL6Y2YjGQVXqdW_Vy_JgDtMabG7TdfBDaOCjDcsqKtBen79UgPw-OEAQEYCKIy6QRT4OHXFlw5SXXTFkYwGXXmAVEAmT4FNYn96U86WpbjyFYfZQBmkE8SQF6OzWuaXv2hb9qx8hafjg6F_yPlmOA0gryuBgoOoJRK5VplrsuszH49QPSeSilxlrEmK6rwRmGY4uGmf27poxy07If-BMfH7nFtx1A="
+    },
+    {
+     "title": "capa.cloud",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxsH7ZJy8WzlU6FYgp-Nx_WIf-pGHg4lqz-GIBSsT66vTcPl_iUH50c1ix-iovZRLuwxwwJg8Yr-oNHkd-EkiZlicGGgGl4tGM1TxJ1fq7_vBRq-0NpsRWueBp2N06QfHsuT5PkNHyjkW7"
+    }
+   ]
+  },
+  {
+   "claim": "Model parallelism splits a single model across multiple devices so that different layers or subgraphs reside on different hardware.",
+   "signal": "CONFIRMED",
+   "fact": "Model parallelism is a distributed machine learning technique that partitions a neural network across multiple devices so that different layers, parameters, or subgraphs reside on separate hardware to accommodate models too large for a single device.",
+   "sources": [
+    {
+     "title": "emergent.sh",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHL_n03fKVxWa7RK3O6XDFkJSVKA9CirMzUNHmqQqerPxPg2axme9ULePpFVDIuJdouewjtAlsoJ5GacGAnXaRjDgCuaq0Ddk6fQFF5KLP1qYbqspyiIDKhQavMKTvL__4WGrlN"
+    },
+    {
+     "title": "miraheze.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEACsAb50O0i1TqiCqPQGJ6WvOQPYT2W6txVt4mFehRgoXRw4_1O7637ZvxFIUgooCzgZzFrY3dYcvr1IoGnqvqNG3AHetjHsDpsPYK3r847BTh-A-BkSaYsXN9vqqUq-rknzFQ"
+    }
+   ]
+  },
+  {
+   "claim": "Synchronous training waits for all devices to finish their local computation before updating weights.",
+   "signal": "CONFIRMED",
+   "fact": "In synchronous distributed training, all participating devices (workers) operate in lockstep, computing their local gradients and waiting until every device finishes its computation before aggregating the gradients via an all-reduce operation to update the model weights.",
+   "sources": [
+    {
+     "title": "apxml.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEi2PwWGhJrIkg4emapevme_e2yUkHyLlRc8fxkzazbWPo9xvCUx1PnjJ3-abHBa6IcvJfmnh3PdOXiOu3NRdvLt_r3d0lO-FzwYDLfVC0o0KlRsdS7NPQtN2fAKo8WfyBOR46Mzk-o9YWF9UFFt2H9iaF9c6ojssrHWY4hRtsERraAGIWqulx2cexjrhsQWFyU0k1qnCnXwxajM3T2VhTiRcUGkjRG9sULVNsyePFIOylel1Oz3858TVFLcs7uqnBmYKYjJnkt0ZU="
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "artificial-intelligence-vision-audio-multimodal-object-detection",
+ "title": "Object Detection",
+ "checked": "2026-12-27 03:38:40",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "The Scale-Invariant Feature Transform was introduced in 1999.",
+   "signal": "CONFIRMED",
+   "fact": "The Scale-Invariant Feature Transform (SIFT) algorithm was introduced by computer scientist David Lowe in 1999.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9R2x7_0vV2uo1Mg1VQSs0QdNb3Na5KBzXOeBVJRYMmiOS4SDJR-N6q5dLJxhgm6RPDZ3vxpQJqX60tQBENLh5iA1v9c4k36RhqsefWGRcQEGOd0QrnGpP8eb30YadO2-K4oQzqmS4ywfwdbKDJs3u7UVcyQ=="
+    }
+   ]
+  },
+  {
+   "claim": "The Histogram of Oriented Gradients feature descriptor was introduced in 2005.",
+   "signal": "CONFIRMED",
+   "fact": "The Histogram of Oriented Gradients (HOG) feature descriptor was introduced in 2005 by researchers Navneet Dalal and Bill Triggs in their CVPR paper titled \"Histograms of Oriented Gradients for Human Detection\".",
+   "sources": [
+    {
+     "title": "pyimagesearch.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTmJ8DbtesF_QPLTS1O-hKTPQZlAmEmebv3ljDXUE_O7pCewL21ARWm43lh36PGO4Qz0frIKhhfv-YVlhZGuY0p-GnehPvQQlbhBQACL2XitIjCyoK-nDFrcvDKZw7OOK3pqUPEXy3stbENtB1N4XxbhuxO87sBErlmgDCXJ9nav_LE8eJvgrCZlIToIEwGSK3ncz-usLJwm24LGhy50NF"
+    }
+   ]
+  },
+  {
+   "claim": "The Viola-Jones detector was introduced in 2001.",
+   "signal": "CONFIRMED",
+   "fact": "The Viola-Jones object detection framework was proposed and introduced in 2001 by researchers Paul Viola and Michael Jones.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0WXHPA3JVt4qD5qjIm3x8c6qBZ7qJuGDfhkut1yRbhQsQuyZ-15Rofgrjx8la3wyA-NtaGyQYe_yHDD6yzD30E4tjpHaLrF69mbaVli1ZNpWEuUT5l9aPrzrUkqoDLqbKr3jXelxjUYt2Niv0dBzFakgW4Bu0PelFM7dks7KI2Rg="
+    }
+   ]
+  },
+  {
+   "claim": "Region-based convolutional networks began with R-CNN in 2014.",
+   "signal": "CONFIRMED",
+   "fact": "Region-based convolutional networks began with the introduction of R-CNN (Regions with CNN features) by Ross Girshick et al. at the IEEE Conference on Computer Vision and Pattern Recognition (CVPR) in 2014.",
+   "sources": [
+    {
+     "title": "geeksforgeeks.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1QddZOJAwYHec7XC40t49hoQ2QGVTa60fxtoo1pRhfm6vEAMkWmLafjl1TARTi3MR8Mv6tzY_DBdilK9uXE-LOHFsMaDawdLTfcUJ3tK7PDhkeQgrIb2KujfoKkfJAYViyDo_bjOccPpSnn45vEBghTWKv8M6LCzE7Kv2urHd3BrjoYUwsVnFGGjQZ-4="
+    },
+    {
+     "title": "thecvf.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlLbUUplv6mJd8IPtJuR1HtFUjwDiR9xVebsTel4XoPKTEx5p_krQh9c42T88FNlHLn_PYxgJiGypCMqya9SnjjGQO6mJmUReUf0R5kgQWdRRnIXEl2KoNLCOy2bAceMJFq1KsHsoxUvZGgjUZBuLQiPrEybGXoVA7fij0pSukYn5HuxDP-acuMxksdA78hvO_Ojpl5g2g6cMmz-rXiJ1DhQ=="
+    }
+   ]
+  },
+  {
+   "claim": "CornerNet was introduced in 2018.",
+   "signal": "CONFIRMED",
+   "fact": "CornerNet was introduced in 2018 by Hei Law and Jia Deng in their paper \"CornerNet: Detecting Objects as Paired Keypoints,\" presented at the European Conference on Computer Vision (ECCV).",
+   "sources": [
+    {
+     "title": "thecvf.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG94VzOOY-_Une-gpAihSK2ez_zKncrnNx2emw5yIWJ07o_4Rps__nRAd8mKVGhKY1zLIG3oDgD4dKRx6-6WRcr4Mbd0LtY5HOJ2m9RHjsRNwyqELG3AZoKceefwDSNWRJvXtUI_r7NGNdlOTQkF-ERMLzdHFd9ok0exsBgICpg06wABpPcJy9v2q9ZP_A8ZId5b6xO5kNPQk4f4ijZkvTezQXI"
+    }
+   ]
+  },
+  {
+   "claim": "CenterNet was introduced in 2019.",
+   "signal": "CONFIRMED",
+   "fact": "CenterNet was introduced in 2019 through two prominent object detection research papers (\"Objects as Points\" and \"CenterNet: Keypoint Triplets for Object Detection\") published in April and October 2019.",
+   "sources": [
+    {
+     "title": "thecvf.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEG1-tgps2ryMakYECoZDh2A53WUomVzswdEx4YYsF1yNO5U_e-GEHZif6a9voUKH5ipOudFT7d_vE7V8EJ_Oj2mq012QkoDZlWFPD6J_C-hY0KotvChxRj60-Y0X763Zrcp60B3r5-V21F5QEG4Oi7MNvWgZDMr67RZTifSTgSJAUvvJw_-ax73uPojgrZ6x7xhtr0TdlgVPZQ2e_pQdDUS9IDBPcQpI_KahZMLxQKrWP7N_EU"
+    },
+    {
+     "title": "huggingface.co",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWn8ryMlEUWPrjkertwzYi0LAL2nrOTIMgm3z8zATiQZQMOaT1mzcpNBTzvifWDSNwcpJwcL5Q372eg4kRD29DB0KoJuLkRr3lQClRAF0El5EFcU4BeAUgB-ef2Gtz"
+    }
+   ]
+  },
+  {
+   "claim": "DETR was introduced as a transformer-based detector in 2020.",
+   "signal": "CONFIRMED",
+   "fact": "DETR (DEtection TRansformer) was introduced by Facebook AI Research in 2020 as a novel object detection framework that reformulates object detection as a direct set prediction problem using a Transformer encoder-decoder architecture.",
+   "sources": [
+    {
+     "title": "roboflow.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXdQUTF9prSV7FGOlqzW4m3YDB33dTIRDajB-YPld4rJkQcsjb3D0zK6v-5143EcswCe1Ks26YIX1YmE0YkOdpabS_gEBxGhWDkeiEnQ_fkxqJmKPwoZwTeUWk4Q=="
+    },
+    {
+     "title": "ecva.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyoKH0UtZKm52gsjAPfHl71wtWYLtGdph1R9nxOGX9BJB9IcBvM5USnwZZ_b8sLrz1QPq4pOsWCMZ6_WHId3BRVib_-1OcEIaiCXbgU-_8OEO3u_xOGAXP6etkqc8_70CY7s1V9__XoA7ao3N2ZaDMIcJtfCJl8E1adV22"
+    }
+   ]
+  },
+  {
+   "claim": "Object detection models are commonly trained on datasets including Pascal VOC, MS COCO, and Open Images.",
+   "signal": "CONFIRMED",
+   "fact": "Pascal VOC, MS COCO, and Open Images are widely recognized, standard benchmark datasets historically and commonly used to train and evaluate computer vision models for object detection.",
+   "sources": [
+    {
+     "title": "researchgate.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOUNYfJAi6EBKedyLuXVLkuW7eJDz4R0LgXKp82-Xy4Blun2gfOtYjHtXWlNyfN7gtpZZZT4_yk74tq1p1vNTV8g2V9x5_PWH9Lqk_yC5EJck9noBAWurS_pOteQKF51eAuioHJnQBVw0-_A-oOfjMuggr6SASaybbi-bSP1FOnIeukfC6hzfJK7js2wwjYxFN0zCPpI4y1NJJxrE-RXKMvxG86kQc"
+    },
+    {
+     "title": "ultralytics.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGngu1Pzqs_ow6zhu82Ezj14KEouHyPC1y-ZjjuI3ExpodiPrXpQk4tjvQM_9sCipzHfWRK52lkld8YokNXM--w8zQjTUZuXh5eXypVw-eExg2D8aVNim03raBgkokAO_O5qnigKqw="
+    }
+   ]
+  }
+ ]
+}

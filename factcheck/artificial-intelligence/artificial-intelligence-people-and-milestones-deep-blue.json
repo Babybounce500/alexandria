@@ -1,0 +1,119 @@
+{
+ "id": "artificial-intelligence-people-and-milestones-deep-blue",
+ "title": "Deep Blue",
+ "checked": "2026-12-27 03:35:18",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "Deep Blue was a chess-playing computer developed by IBM that became the first machine to win a chess game and a match against a reigning world chess champion under standard tournament time controls.",
+   "signal": "CONFIRMED",
+   "fact": "In February 1996, IBM's Deep Blue became the first computer to win a game against a reigning world champion (Garry Kasparov) under standard time controls, and in May 1997, it became the first to win a match against a reigning world champion under standard tournament time controls.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEesIlC20qisowGM00mrrKGk4vuVPektKnWY0ri1G2nSnbSlmBoDdgU8ZIt_hxmZfkgmdFpJOmaqP9QJGmkW_sa_McV2v2PpkCH8ASbRhnpfVW-sGoFVUx4bqAawZBKFxARRPpoM3r0FSzvF7O6"
+    },
+    {
+     "title": "fandom.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnGTTp89Ddouca_Sdhr-gNAZ1CbUcmfZsvEhGVaEGRiVUjQqR6HQISr3r3FWnXK5gdTchbY2YzKDMiu8lMDRum8Nfgz4sZprTd0CJrPOrbs0HdrWH5M9QTScqADQ=="
+    }
+   ]
+  },
+  {
+   "claim": "Feng-hsiung Hsu began work on a chess machine called ChipTest at Carnegie Mellon University in 1985.",
+   "signal": "CONFIRMED",
+   "fact": "In 1985, Feng-hsiung Hsu began work on a chess-playing machine called ChipTest as a graduate student at Carnegie Mellon University.",
+   "sources": [
+    {
+     "title": "historyofinformation.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEodDXK82EUx2pOIzWFGm6zscEw9JT3Du_KkLgXClcfmqMrJxbhkW8U5lQ3uWA9PMvSGXF2bJAt-pt8Kdam_9RVrzFxgYOhBrSvcbmn4HKVAJYerEvTsQ3qgoFouggNG2b2KI5eh-4-ang="
+    }
+   ]
+  },
+  {
+   "claim": "Feng-hsiung Hsu and Murray Campbell joined IBM in 1989 to continue the work as Deep Blue.",
+   "signal": "CONFIRMED",
+   "fact": "In 1989, researchers Feng-hsiung Hsu and Murray Campbell joined IBM Research to continue working on a chess-playing supercomputer project that eventually led to Deep Blue.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0_KTiVfa6OqC3xkcsIkUdd335HrUENdCYw9hi_bhHUVPVOBciyVzlopK2RBWt404sBxIdBtG01PiLlpIMO-_LPSrbhQm8eO398jU5TSkGnSVfST7WcmKfUMn8I3t5_xCUOn_C1NZVUOjpDBz7Hw=="
+    },
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwaGAMz311eDkx9tug237B6i4AthsukncO-JNlLxWLMc2FB6K5DsrG4h8uZ5YUMp0BDH6hq6AkcgDdTymmN3ortOljMMCc6z1MsEMEsefYJXmIwddzEz3Q5exe"
+    }
+   ]
+  },
+  {
+   "claim": "The 1997 version of Deep Blue was designed to examine roughly 200 million positions per second.",
+   "signal": "CONFIRMED",
+   "fact": "The 1997 version of IBM's Deep Blue supercomputer was capable of evaluating approximately 200 million chess positions per second.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDDkMBgvc31vkqYbcTwt_Euf7NTiegN8BW4bF4AZM3i-dXMJIeQSgY24c8ufHF66egMW0uZ3IcO2rvK-cyIYTLnjTsUPPk_zdGXP4mCOq7mT5egcdAjEiHCvOB3e7RNDqS"
+    }
+   ]
+  },
+  {
+   "claim": "Deep Blue first played Garry Kasparov in a six-game match in Philadelphia in February 1996.",
+   "signal": "CONFIRMED",
+   "fact": "IBM's supercomputer Deep Blue played its first six-game match against reigning world chess champion Garry Kasparov in Philadelphia from February 10 to February 17, 1996.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGndS5OKHs54_tUQsDcgcIqxnTE6WO2Hk9xLkqwTEeDUU0Xmd07_qnxJRuWlJAmuYlT3O8D5V4sr_MOfhd1pmxIhvF3Q08eftaOeC_XugSbHffWsnRJiUDpuzMnS40H3IkWe8eumup5NvjXuj6FqCY3i0_v"
+    },
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEN0Ij5-VnQVwLjbMcnZsvRET3hCQ8qQhy9tbeOTjqnylWfs_MChSnDeN4ouLSAVAVdvZXMQhrkmWv3elmjY4lQ5z9rngrmgLVf0WsLYs35iLaAZTkW09rAFyfLgngaXLSe"
+    }
+   ]
+  },
+  {
+   "claim": "Garry Kasparov won the February 1996 match four games to two against Deep Blue.",
+   "signal": "CONFIRMED",
+   "fact": "Garry Kasparov won the February 1996 chess match in Philadelphia against IBM's Deep Blue supercomputer with a score of four games to two (4–2).",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJn4-k2OaHX4jIKRgskl48bSq-OQapvYnS13XqLfbsBEwoPyzD1heZ8Xee-k37g3KMwkSbP7c2u-daxRU3XMzFt-ZKYZv04FXYgpHLL-ggOz00myfBBXlvSp1mLVR4zGr2fSD9OpqpCEyKFqjvGi3_vNZr"
+    }
+   ]
+  },
+  {
+   "claim": "The rematch between Deep Blue and Garry Kasparov was held in New York City in May 1997.",
+   "signal": "CONFIRMED",
+   "fact": "The six-game chess rematch between World Champion Garry Kasparov and IBM's supercomputer Deep Blue took place in New York City in May 1997, resulting in a 3½–2½ victory for Deep Blue.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFU1TmsT49PdCsBClC1lI7wxWtswkqIYh3qGQFyta92aOKhGpD5seJz7HlGdA1-KqoUmnPvrZZCKjl6VD9dKIBeWZunFR4IBaYsf-XA8uOdanWwEWRiV4LyZPu9rHgPUTyEdFbu_dl0TUo8xoFGdaE_C5Gi"
+    },
+    {
+     "title": "computerhistory.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUvt0MTNBasRRh_OXF6zQ2q8tZAdiLkuJ7uXC7QgFW4fdt2NGP5OLbr0_xfZnep8yY_yqQ3VP-eprmY-kdpS8GwRTxChpq41oERHZuzaZoWfEyQ_SeqNduORL03adTDwS-YBu0R4uvQ3blqQ1T5Q=="
+    }
+   ]
+  },
+  {
+   "claim": "Deep Blue won the May 1997 rematch against Garry Kasparov with a score of 3.5 to 2.5.",
+   "signal": "CONFIRMED",
+   "fact": "In the May 1997 rematch held in New York City, IBM's supercomputer Deep Blue defeated reigning world chess champion Garry Kasparov with a score of 3.5 to 2.5.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFArtqwoSLdWz2q6f8kxeBUjuLEapMeYnzMrgA0t75ByC6GfdsXaSGwrrGGeLD4ninf8hMgInaKCK0NI2id47kJ878TvIMFZ50QcH6EV_C6bv6RNZFXfk86Gssri-5MW3Wc4T0G2Xxe_U6_iBuXJnYrPZ7_"
+    },
+    {
+     "title": "ferz.co",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVvkZxtxF5q3goRnQPG6KBPWfOMR0vS9WN1kSpWtCKVzQMi6gWB7Df2lKXAhrdEIvTYzh1RsFW982IIX4j6nhztnnkr2pqGaWg-Zl-KOHjdSAWKWAJeoGF-CIpuictQWpsZyDc"
+    }
+   ]
+  }
+ ]
+}

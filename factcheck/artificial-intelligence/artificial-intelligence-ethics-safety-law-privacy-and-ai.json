@@ -1,0 +1,147 @@
+{
+ "id": "artificial-intelligence-ethics-safety-law-privacy-and-ai",
+ "title": "Privacy and AI",
+ "checked": "2026-12-27 03:24:29",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 8
+ },
+ "claims": [
+  {
+   "claim": "A 2021 study by Nicholas Carlini and colleagues extracted verbatim training sequences, including personal information, from the GPT-2 language model.",
+   "signal": "CONFIRMED",
+   "fact": "In a 2021 USENIX Security paper, Nicholas Carlini and colleagues demonstrated a training data extraction attack on GPT-2 that successfully recovered hundreds of verbatim training sequences, including personally identifiable information such as names, phone numbers, and email addresses.",
+   "sources": [
+    {
+     "title": "usenix.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHihdjkUXj4EImLOhOQzqOkgwYvIx66_K4UJyklvKnmW-kEnAuLB_VY1Ew30MUGuGZnUhfZgKMUf6VQm7pQGZjuWspFZiU0vaCya_lmTFQFYyXJMOOZeu4XezqYzYEN1vyN-areZQVGoT6K8AF8Xn3be4PoAkUBpfZyUNbw2GgsvVmXQ6PLxojT"
+    },
+    {
+     "title": "arunbaby.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFHFZb23aWrnLh5XrevpY5Oa6oLgIuR3K1OQ_2MKVFx1U76bTWIq3yRryknMJRgGp-XfNuerh5ciVrrjRMT0ddWJeaTSrBgPE6gNNzQsLuttyUbCHm1C1TPCS_t3JFisyA3PacxwmaqknYho67LUMcs4pDDzkCzPUj2EBmpFI2utIZ1JCmGaqKbTvGUQiCO-YjLz7U-OzBvukPVh2xEsIlwsscEMF2ew=="
+    }
+   ]
+  },
+  {
+   "claim": "In 2023 the Italian data protection authority briefly restricted ChatGPT on privacy grounds before service resumed.",
+   "signal": "CONFIRMED",
+   "fact": "In March 2023, the Italian data protection authority (Garante) temporarily restricted ChatGPT over privacy concerns and GDPR compliance issues, before service resumed in late April 2023 after OpenAI implemented required changes.",
+   "sources": [
+    {
+     "title": "mit.edu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFMskICcBIPDoJJbZOukNaG0pOp0tFBGEZ75YXASO_KPGvZAykxlZbgHqzIcgNiRQjHLtFNww_Y7xCSu7mIAvH1d4fDKfXK_6G6IFTkrfgJBseRB_c6-vKL5k9YqhNMtzA75EAPaP35ezxqpSOAmyj6mk5a5SesiwpRufwYZRHrQoNIPATGV6opmbCX5N0HnQsC--Wsg=="
+    },
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmAxZoAWPIoKFyIoWO-448IY73J--n6V-D0cytDoQ7heCrYWiyVsXyyzIACHsR5VlVN_7eFQLtR_A-jHcAcbBpgwfSYaq1F8MVGIlpQoaWWw-K8jJHalmuhkS25z7bD8LmD3XlMJaaNxBr7j12dBVK_vCB8KpwaC8JGUpBGrTDQWkt9h5RW3_H5YQcD8h6iwVFplt_VxwK"
+    }
+   ]
+  },
+  {
+   "claim": "The European Union's General Data Protection Regulation requires a lawful basis for processing personal data, provides rights to access and erasure, and mandates data protection impact assessments for high-risk processing.",
+   "signal": "CONFIRMED",
+   "fact": "Under the European Union's General Data Protection Regulation (GDPR), processing personal data requires a lawful basis, grants data subjects rights such as access and erasure, and mandates Data Protection Impact Assessments (DPIAs) for processing operations that are likely to result in a high risk to individuals.",
+   "sources": [
+    {
+     "title": "ico.org.uk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkF0GyNivA7AcdlUwpHh7FyVdcmeVhI_d1c2ozQ70gCwv8cZ8NSlGxYA7JY8Nzllh0I-qLY8hXHcbmhjwjApvWl76rG2CavWx3fB0nKMekvkZVVAXMv4v-n2lzBo0ldTO5zpUB4gmmsr0YkZ48gMQjm-eHpd06SExQ40BROtncTWh6iff2X8GomFquODdGClc4tpk2RU0NvFJmD8C7Cwp-EDIE3uLix4KNRL9N9O-f3EVpc4rrEHC2F8PZV-ghT7PHRFpKpd1OEvK7hbVr2ajPnI-hNe-gCtg4nMcOKTVkjuBbhA=="
+    },
+    {
+     "title": "europa.eu",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtstH7Rj3qOPqzJ9CJalZiNu8p2cWb4l_092KWissETNTmqMSMjagv-CKjbsEmpzBWP_jmBtFr1TY7qCM5nL4BANMh2nvaFzGu2oZe43Z-qUtL8LIqyycAv8MSFKfefHTLSQGM-WNFHRdmFLt2qkuJnuWMqH2lVE0J49V6bJx5Qgl45i1_tIaLleZtxthLVLQjtzTBSAW_mdTrhMJ2K-ARGiE_AOyR"
+    },
+    {
+     "title": "luxgap.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVIJc-tR4ZqW1eBZhUbQSwujv1QhQQIQxlhuhKdMIMaDWfNYix2JNTOyCRpiMhD4NHw6bi2X0dkRStsUrwVplsYt6TPBy6LO3_k6cunvqIJ_UDjWR7M_q2FRfzKSqP3jvS2Q=="
+    }
+   ]
+  },
+  {
+   "claim": "The EU AI Act classifies certain AI systems as high-risk and sets requirements for data governance, transparency, and human oversight.",
+   "signal": "CONFIRMED",
+   "fact": "The EU AI Act (Regulation (EU) 2024/1689) establishes a risk-based framework that classifies certain AI systems as high-risk and imposes strict requirements for data governance, transparency, and human oversight.",
+   "sources": [
+    {
+     "title": "trendaisecurity.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgwq3l0ErNfeVrm_fNXMDZishweSbgVzkXIcGTdtmv7okpH2o0wkbAms9s1eAn5oHuANR4sk_rQ-JNIw8qhqkxbHerQcEuId1hDGZ2TEIvpCuIRWJdamhNatCLHfj5a8Umd7MrWmMcviOeFI8M"
+    },
+    {
+     "title": "euaiact.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9huys-wqVBWEmQKDq6c64GRGfJVrF6sQcmelcwaGdM6-ILP7OcYsTTLMKxUTAnO4x-Inra6UGwgWpQgQSYmBOf6u26xn8cPw_CSpqAvP8pDm65701peuRYA=="
+    },
+    {
+     "title": "praxikon.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyIQQphnRlLPvIvKb2z-UEv_I5sHh4r3e0frU3yz1JKM0e8MisGDgB0vWuMjU7zF1-fRug6Uxi2VlRui_BVYkli4lLdpu3wRJdRHQaELJIQXSIuwmVsdzE4SU--ypn2yzyAg=="
+    }
+   ]
+  },
+  {
+   "claim": "The Health Insurance Portability and Accountability Act in the United States governs health information.",
+   "signal": "CONFIRMED",
+   "fact": "Enacted in 1996, the Health Insurance Portability and Accountability Act (HIPAA) establishes federal standards in the United States to protect sensitive medical records and personal health information from unauthorized disclosure.",
+   "sources": [
+    {
+     "title": "cdc.gov",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1_oCGeqL-JLwJxKdH9dQImaQha-hutMYY0M3ufStdaBCNzhYqa5vMRJ-IBQxHbjdIO_bEQoB4W3fKXApM2voI_c-7NI1r3eAfhQ5z7Gmlf93pM2knn8KzFwioHG6cLLJql2aCKMGVJOtKewsUN4zEhJX1RutT1XemV09fl5jPji1YC0mUj_yWR-cevoL-yRi2m8cTaQfcjg2wq_h-laZXRblo"
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkKh82lWHG4lQmHWQJji6FEaly5xBBhM5Pjvi488KquBzmf2YnVx7_fQuRR0oAe03ETBVekS-raTBvsBMMmGHxIu7joqXmCxwzY5Z772s_kC9Ga-a7f47LDXLEbIYBmDo-WVZ3xWAa2lOvuXliY4LTd6GkYsAt751wKKNKR9mfE1Q32QzFKkU="
+    },
+    {
+     "title": "facingourrisk.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXBSa9CdmE2VbYi9a2o3kfqLM_fXNoQJeJczzhrhuR5ukPvWrFKxfdzIsCQ2OG25U0TL8KF7vBZG48BJ89SUhi5z4JvYRMa2DdNL3Ygyg0KYVxZkx5z0ibrzMgL5oiUetfniFlAYosHgMx4zKX2P54bmgw3O2wBft2MYa7AuvJnKqJMXnvbMLbbqMZGk22Von45wScZleZ_xU="
+    }
+   ]
+  },
+  {
+   "claim": "The California Consumer Privacy Act grants consumers rights over their personal information.",
+   "signal": "CONFIRMED",
+   "fact": "Enacted in 2018, the California Consumer Privacy Act (CCPA) grants consumers fundamental rights over their personal information, including the rights to know, delete, correct, and opt out of the sale or sharing of their data.",
+   "sources": [
+    {
+     "title": "ca.gov",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiGKmwyowfGgohxXiMpSyTqe3xLuM4KUTRAeY_OSMg9opyhEUvr_kNRDKix2HF9Bcv3ylDULJcC4vHQ1W79Pu3qKtJ51ohPR0kOttK_5lDhIlfDmeb"
+    },
+    {
+     "title": "privacyrights.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3P2gCYmtfNtaprCb8-TqQmJTKao1PfFvzjipj5AXkztz5GdEYtMv1nd85GGk6zD-zFfdCd11Ma1i-aLF_qmFTy8zDJWq5FfXol_ZQbKlE6z01NPdDKWUWDFPhFvEvVIoN_P_48iSMacQsbd3KjY--i_6b6l-Qmqp3QA=="
+    }
+   ]
+  },
+  {
+   "claim": "China's Personal Information Protection Law establishes rules for the handling of personal information, including requirements for separate consent for sensitive data and restrictions on cross-border transfers.",
+   "signal": "CONFIRMED",
+   "fact": "Enacted in August 2021 and effective November 1, 2021, China's Personal Information Protection Law (PIPL) regulates personal data handling, mandating separate consent for sensitive personal information and strict compliance mechanisms for cross-border data transfers.",
+   "sources": [
+    {
+     "title": "datahash.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEonugjMV6Xh4hWe_y8iNpaT2JHFWAjvG50TdmsAXPgv-BzK6-QFxOGbIirpC0Uw-qNhVHGMfDA9ZHViHXJTI-aKjt4gold-t4-8ujfL0jDj237TiqWliosQ4EyfxSBAaa2qtiohjzsFaq0dnCufIPrFpTabkeqaGiWGOREitE="
+    },
+    {
+     "title": "ecosire.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7Pb04dsXETK7CwzGvYriJ8-gP4eDIjBwlhNJguFbRKsQso1M-tQayxhZCCpTcG2yfm6ESswbLSPNMksBUsmFeGpZ8bo4vw22Sy9W-xqmRIWiZjqFCEabroMH3wcPzRHcI9AR8gggtJDw="
+    },
+    {
+     "title": "pcpd.org.hk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWdf3CAx3t3cK0zDNriAdABfErNqJxzYuf4iS1SsjY1VO8mJ4WGG1q_RduNXs0BYImWcjUBBQmpaC4BnYiPVRX_Ux9-rKMxxkjIVVk1kpA5lyPMRGHwCet-6ipO1Vk3jh30IjeQlUFHV8kqn0KQ67Zx8ToNIFh5xXbnRMtWiF6-qNK-Ngm"
+    }
+   ]
+  },
+  {
+   "claim": "Differential privacy adds statistical noise to datasets or model outputs so that the presence or absence of any single individual's data cannot be reliably determined.",
+   "signal": "CONFIRMED",
+   "fact": "Differential privacy introduces carefully calibrated statistical noise into data computations, queries, or model training processes so that an observer cannot reliably determine whether any single individual's data is present.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErzZz4_9f4y6thyS3i-cc5wrkCHq4bsyChBBBn3eRaV09VMc0eSg2h5egiLfOON28AO-z9bbc8WNZme9LyBSfHg-DA85xMd7J8CJCD704YWB5ZUxVfIO0mwgcfOXB0cascJUPCzHmD"
+    },
+    {
+     "title": "bluegen.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGm-y3KnhEUO_gGrHuuMLWROb9x5tWfwjRNP2GqDi8o4azGzC5ymCwBbDFx6R9EFcBqNIBwlE2RXhzZ-IhHFtVAaq3Z7dsgmpdvlpEnZywI_G7N6TpiDyd3H7Ms4xIWDjfr3Izp8gAM5oDFwwrp5fvnwW2kOfC0BED3JdmSkKEEX2C7TQ="
+    }
+   ]
+  }
+ ]
+}

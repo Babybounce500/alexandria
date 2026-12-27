@@ -1,0 +1,140 @@
+{
+ "id": "artificial-intelligence-ai-foundations-ai-winters",
+ "title": "AI Winters",
+ "checked": "2026-12-27 03:21:44",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "PARTLY": 1,
+  "CONFIRMED": 7
+ },
+ "claims": [
+  {
+   "claim": "The term 'AI winter' was popularised at the 1984 meeting of the American Association for Artificial Intelligence by Marvin Minsky and Roger Schank.",
+   "signal": "PARTLY",
+   "fact": "The term \"AI winter\" was popularized during a panel discussion at the 1984 annual meeting of the American Association for Artificial Intelligence (AAAI) featuring researchers like Marvin Minsky, Roger Schank, and Drew McDermott.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdMSPy3Xu_O3XOk-ixOYHutqd8U63CE4HyrbIRo1Y8vYiufLnyd6LqfYAh2q8GL3P7cLt-6kRcbqMsJP77yaBJ9ZlPYlJsmzpKVIDTS04XPZkSnzeBrtuWOON8-WY="
+    },
+    {
+     "title": "rework.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdoiFckuHTXXWfgm-fgR6ama-_YSJP7rRWrK49r4_1Sn738a1oJV9At6if5EO05oLu9WD2QBFmgqGcXw_FYzjltN1B397ZW1IA0K7pTX9UQe8y9U3j5MyDrESC9dzzSAZyE5EwLCEsJiobL0Tt3OZJOIqsgNDsQO0UcvugYPONVN8="
+    }
+   ]
+  },
+  {
+   "claim": "Artificial intelligence emerged as a distinct field at the 1956 Dartmouth workshop.",
+   "signal": "CONFIRMED",
+   "fact": "Artificial intelligence officially emerged as a distinct field during the Dartmouth Summer Research Project on Artificial Intelligence, a workshop held in 1956 and organized by John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8xpByX9MYXMGDj7CPMcT7B0gFqyoOuOi0HLYzLF_zefAIZJavnjPPFzedhKizgU42Xk_EU39EotG_lwQSY1UrWztDFba4nYQKjwWPROb9Ej5tYjDiFXDKUvL8Ssx6ejO6Vz4-2vc="
+    },
+    {
+     "title": "sydney.edu.au",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLG7SkY_v78cy_mwzXcdJ2iQKMh9mqKhM6Zp0A5j9NWS1WZAiiQt7_K-mlSDzzWZOZ9Cl6yd1D4SVPRWtV-_mQqQcNODbi-7SGlcv5H9FH_Du1Glc4JE0cxkAEiPduDYtjbphcIv3f74SHhER6i4xVm3rz-itAg0g30VxcrZt0BEAqws34POLv5Tq51-hCitZk2znv-Bk5QAJDx4AC_Q=="
+    }
+   ]
+  },
+  {
+   "claim": "The 1966 ALPAC report judged machine translation slower, less accurate, and more expensive than human translation.",
+   "signal": "CONFIRMED",
+   "fact": "The 1966 Automatic Language Processing Advisory Committee (ALPAC) report concluded that machine translation was slower, less accurate, and more expensive than human translation.",
+   "sources": [
+    {
+     "title": "achievements.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRFhz2H9_atZjfvQbfgjkW8r0tTg7YBqRHhMbbIKP64MgIoaJsV7jASxhBMVjlZgW_2KZKIYqINO4WUDpWaXbljTkwS8egP7zCBqsWc9dX8KzemDMjHdhHrFAz5SdkskbjewmyR19rxPlCqnpT4LAHZQc6sVPw84iMDzHpAIBK1g=="
+    },
+    {
+     "title": "axistranslations.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfMShGkJ0KRtdMsYfNLEFc38yuEfD8HJljpWGMR9V-kPR-bDEOxfsvSRY1NWx55vHyDc3Un2JAw6uKk0u9BPaihQTXUD9SZJqrfsLXf51mpEOUuPtsThU5nxbzQZcho039kTLzi-hBUx2gZk7qIlu2NBd3IxuBZ8B7uZ2jeevsRWEy2ml3tG_eWhDiJS4="
+    }
+   ]
+  },
+  {
+   "claim": "In 1969, Marvin Minsky and Seymour Papert published the book Perceptrons, which showed that single-layer perceptrons cannot compute functions such as exclusive-or.",
+   "signal": "CONFIRMED",
+   "fact": "In 1969, Marvin Minsky and Seymour Papert published the book *Perceptrons*, which mathematically demonstrated that single-layer perceptrons are incapable of computing basic functions such as the exclusive-or (XOR).",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQLRgL4-U1K3V8mZdW-DN9W6KsUxs-RGNc1LIRf1Y-KJET2AOuqVjNR1J7HIzuwdXaii0028rGUoXXs180d5qz97Fpw6ACBB1f2d6d9NHsHPeUJ5ukFjU65E4kvtYZ9YAPkdkSTJM="
+    },
+    {
+     "title": "shapeofintelligence.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHR0r2m2yRCvruwnk89vykFGWqKCeBLhpb7M94CKa4xmhAu0lcO9HGmKZ80X2XuwfqTvI8eBoDp1mGiwsZD2s9qJyGfYQvGhF78rzV3-GLU56dsRzqox2LJQk_ZaaGOxXWpMf_KZ9MANbCSkJ3tz8vR47ZPynI="
+    }
+   ]
+  },
+  {
+   "claim": "Sir James Lighthill's 1973 report for the Science Research Council concluded that artificial intelligence had failed to meet its ambitious aims.",
+   "signal": "CONFIRMED",
+   "fact": "In his 1973 report titled *Artificial Intelligence: A General Survey* for the British Science Research Council, Sir James Lighthill concluded that core areas of artificial intelligence had failed to achieve the major impacts and grandiose objectives that had been promised.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6g702Rkax6Y9XdWIIhLZ_Yyttk-OBlcOX0rjilChDCyO9ZMq8cFFxpwyWS0wAf7quThU_IiLvxEbS4AyHhdwuyijnuD0b82dlw57G7TGYBa3yhSqW7ZHEGzMEmCTvvJMh0Ry3"
+    },
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1FhF5sQ9QgWPULtzrkhfZNlD7NTKe-uJ3a6FcpPdONAuztpAYJkk3yqWVIHg5Ktqrn5TvA1CE5xkard-xzhQbaCvsPPuqwwaCb8wC64m4rOYHVZmi65Egz23jGJ76cduX"
+    }
+   ]
+  },
+  {
+   "claim": "Japan's Ministry of International Trade and Industry launched the ten-year Fifth Generation Computer Systems project in 1982.",
+   "signal": "CONFIRMED",
+   "fact": "In 1982, Japan's Ministry of International Trade and Industry (MITI) officially launched the ten-year Fifth Generation Computer Systems (FGCS) project to advance artificial intelligence and parallel computing.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmlqj7xrwrC-6Wxb_KRcs1DjrQ414RxNkOmfEySEf-IjksWTFB2PC6CsJFdUcZBOVAYtukd2qqGFyGdXrc9BYvwuljCQrZt011vOgNB1Xj7g0hlhTlOvIihjtOnJDTFMrbAqeZgwzV8AxOthtZyTq_2NhZNg=="
+    },
+    {
+     "title": "computinghistory.org.uk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJxsAumMIgbEhykwHzPxecdCSSa0_HTvSOwDHzGhOJBSmLaBHMid82AXNUR5ScIa8Mu7jYLjcEgGgHB4VTXWn3xlzHbG4lQjXDC6CkXLuZo5ZtpewCkHK23Bg6XTvbFGrbu68VdR188_W2T33hea_hukw9GNrEx869WrDvnOilExgsZj-xodJ1qpg4GEWuXg=="
+    }
+   ]
+  },
+  {
+   "claim": "The market for Lisp machines collapsed around 1987 as ordinary workstations became cheaper and faster.",
+   "signal": "CONFIRMED",
+   "fact": "In 1987, the specialized Lisp machine market collapsed as cheaper, high-performance general-purpose workstations (such as those from Sun Microsystems) and standard desktop computers rapidly caught up in performance due to Moore's Law.",
+   "sources": [
+    {
+     "title": "medium.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhpfUv3bFR9JzZfxbgewSmaTmjbBCpK-vFoMZLOoyAK7dl57SJXQoET8q8TPOMkr6fVseuOXFw9DxiiLifX5UIDbkhKiL_zlg_mvXzkgrvo3nzYgaCdtolwALCJeJK80INWs3US9dXRqS7axxabpEcKviRhPtoI54K-ofjhBAjcs8G3a018tjPOwdyTfqQSmFq3WKsZpItwvaovVIxkk0c"
+    },
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKvROqE96Cj9hiTlp3Wt0KIqhzUasLzVCsmTFFg3Iu7ExnYZ4IhLAXxQBaaSPmA0S-5TqsDi1BatZEho_RFjLxr5rNr92OewvkoBTcygat1BlIUJnGTgOV0imDy2IPIA=="
+    },
+    {
+     "title": "note.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhmzC4VUnj-lozgaNXjaz7ZFrUnTwQTVebJE6fxKUmUsSl5QfYyxCUyfkKMBldXk8bfyErXPbVKQ24FUh3yf6kLbwU7qjX0HAcu1PiubzpjCVuJyuqtFKoYOapDRLEDrKCHg=="
+    }
+   ]
+  },
+  {
+   "claim": "IBM's Deep Blue defeated world chess champion Garry Kasparov in 1997.",
+   "signal": "CONFIRMED",
+   "fact": "In May 1997, IBM's supercomputer Deep Blue defeated reigning world chess champion Garry Kasparov 3.5–2.5 in a historic six-game rematch.",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUBguS7pGeoyEV7WZPOlsR4KIt7_bVo31NY6_Hz6pRFASya7E4aBJe34DOnKR8fsKCu2g9r8wWXUagLgc1zzDNvC99FPSBJyr_T4ktt70iEZmvTGi5VKuOfdYM4h1wF2s="
+    },
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtBBtbJZZjtjlHoxt6ZjPU2-hSSEgC78oiBFdmowPvzwZZ977Lqc91NLdvnfwOu2FmKD3g50qxA-XqtqvnAPoVT_hSRcl3kByutgGoqY8BMPuVMzH-5qcoEmMb42DXLcA="
+    },
+    {
+     "title": "ibm.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj_ltP5Sz2Obax3tCcRYlEKAwQKUqEKyy0DrQqHXpONIj0lbesSi0XOA1tifIqcNEkd1xhIRhbFnv4Gpllw2FG4RbvpF6r1hZRloEnJj21wW62OBSKmTUDYxI="
+    }
+   ]
+  }
+ ]
+}

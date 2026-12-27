@@ -1,0 +1,127 @@
+{
+ "id": "artificial-intelligence-ai-foundations-symbolic-ai-and-expert-systems",
+ "title": "Symbolic AI and Expert Systems",
+ "checked": "2026-12-27 03:22:07",
+ "tool": "gemini-flash-lite+google-search (vorlaeufig; Pruefer Sonnet/Master)",
+ "counts": {
+  "CONFIRMED": 7,
+  "PARTLY": 1
+ },
+ "claims": [
+  {
+   "claim": "The philosopher John Haugeland nicknamed symbolic AI 'good old-fashioned AI' in 1985.",
+   "signal": "CONFIRMED",
+   "fact": "In his 1985 book *Artificial Intelligence: The Very Idea*, philosopher John Haugeland coined the term \"Good Old-Fashioned AI\" (GOFAI) to describe classical symbolic artificial intelligence.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9sL6O3H8Nsijw8Q1Y40wrlNFtxkMPE_APJD9xUzTYpag_K-u8Z0Zml-HwJG04xXKidy8T9puSAshyI9KKdfxf_H_Hywo0o5TKPtVqKC4H99CynILQ0bKC"
+    },
+    {
+     "title": "ivyglobal.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExrkPRKIjzW4YZhpF9MZtPbxuYZZkgpIVJFzuGi4DzGjncJHG9n8PKGoSK1gOxRlAlGeMaEEr9sIiFi06y0al9SEDXVornUgx37tsQGekpDEwU6Ju0hUELh1_oOLN_o3v3eOPuryrZulSxSpq8mvqkfYapC0RmLxsIXvDmkqeAlZFtJoBiBCftuDTD8ULx8XKvZc6ytN0opzh3UPA="
+    }
+   ]
+  },
+  {
+   "claim": "John McCarthy created the Lisp programming language in 1958.",
+   "signal": "CONFIRMED",
+   "fact": "Computer scientist John McCarthy began developing the Lisp programming language in 1958 while at the Massachusetts Institute of Technology (MIT).",
+   "sources": [
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbWr7hpSM4UmIcpEDsuKBingsDKITJENgan6DU4Sf0JyuEbOumuKnk-VD8zejTCeiO1xUiEZjrmIjvNBqZ1lRAB_rBDUzxwSv-iYbWay2tCbgT00DE9rg2mUlZhcLU__w8"
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlLkeCvYs-JRLRu9rIv1MSSaVtW6xt85PHw4zG354yMwwPiLD8fCdt9iYk7SV3TiXh8vPwekDk7wEr8C7msDKbpEFfXYmPKTcOUiLasy9AaR3b2wAAN9bzTW8gPmtXrxm7bJ4B45VvtCTWptsBQKI="
+    }
+   ]
+  },
+  {
+   "claim": "Prolog was developed in France and Scotland in the early 1970s.",
+   "signal": "PARTLY",
+   "fact": "Prolog was conceived and first implemented in 1972–1973 in Marseille, France, by Alain Colmerauer and Philippe Roussel, while its theoretical procedural interpretation and further development were shaped in collaboration with Robert Kowalski at the University of Edinburgh, Scotland.",
+   "sources": []
+  },
+  {
+   "claim": "Allen Newell, J. C. Shaw, and Herbert Simon developed the Logic Theorist in the mid-1950s.",
+   "signal": "CONFIRMED",
+   "fact": "Allen Newell, J. C. Shaw, and Herbert Simon developed the Logic Theorist in 1955–1956, widely considered the first artificial intelligence program.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqrrwQPdcTA_TT84cyDQ20eradeDnLvba-rjphPns6dPAIYKnaKZNjDwGWJNHPN71p331-Y7LT5brIl_sQMzeXbcbzrRyecOHgUAjhU_7vzxAZlq0Bik-nlwMX9eKHs4ELRw=="
+    },
+    {
+     "title": "britannica.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgLj4r3YfQYffZ5S_n9Ou6GConhk6DbwS7FhHXw02aU1jMEo56ji4sAhdmJ8mdxS28NcF9UVJvJPvtvxnf7YqobpdIhd3k8bqzZn39r6rBFKs6KpqSPcOPAKa64gVUhjj-PG_hzKx2vxjz"
+    }
+   ]
+  },
+  {
+   "claim": "DENDRAL was developed at Stanford University in the 1960s to infer molecular structures from mass spectrometry data.",
+   "signal": "CONFIRMED",
+   "fact": "Developed at Stanford University starting in the mid-1960s (specifically beginning around 1963–1965) by researchers including Edward Feigenbaum, Bruce Buchanan, and Joshua Lederberg, DENDRAL was a pioneering expert system designed to infer organic molecular structures from mass spectrometry data.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFC5_c3OpaRBD8oXsXWL9iDv3LanQGFFv6pO7DbmDnvJclwurC_7OUpqOJR3-x-3gpWxZ5j7XaES4eh-vAovVg7qec-cKrkvs9dp1KqzyUbqspuvu2sP8WNVsea"
+    },
+    {
+     "title": "museumofai.org.uk",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQ4r6EaT_OZWQdh5ltnpxNZoRP6wMLo9M7BVnHiQxBhlOgbkonFCJQt2m2M83fSyIrBNFk4plAA0nB_QpcAy_UTO1JJ3wIXu134o9nfpsQ83kwnWHofYrgDvLwY7DmrTB5dEBzHuqsmFFuaQuv6-Q="
+    },
+    {
+     "title": "achievements.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHL6YVfn-99Vx-kqXBpKBNkxVIxsshTXf0s4CnttSxobq48KW2sjrXEOlDAVjhm_S21Y6eFY1ZgHRqNFNQTwI_m6qw_Nh75UJlmB8eIo0sUWVec45YiGa_oeaGaDySzn6E3kdRH0wCjEowaffZxW6Z3XtKtvInhxRb8E3CHLvw="
+    }
+   ]
+  },
+  {
+   "claim": "Edward Shortliffe and colleagues developed MYCIN at Stanford in the early 1970s.",
+   "signal": "CONFIRMED",
+   "fact": "Edward Shortliffe and colleagues developed the MYCIN expert system at Stanford University starting in the early 1970s as part of his doctoral research.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH33L3UL_9pFUbQEvwKhBpWdG9-Wmht8PfFdcVm9vE0nOwx3i2wZRj16ocrE__CG4njW4Dt8COrp7ixOOrSbX6u81adE4EwDwpr4N7oFRwRb3xkpmLeTixW"
+    },
+    {
+     "title": "telefonicatech.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvYFgL6-VHpI8conB-2tcOj2yaNQIFnIdpSOJgCUmhv7fkKb6JeNmTVfCgFYjFiVa8Y-Pv01-J5WIOLZGzP09uynFATvokpN2VVSb348y2vItyi7qUUT8zoOS6pqNnJ2hBXnKLLFFzeKXoUeqaa4fniW19fhsVcRoNdbtK-dQ2M9AzgNkKpUR_zN26HxAZT0pvsQ=="
+    }
+   ]
+  },
+  {
+   "claim": "XCON at Digital Equipment Corporation was used to configure VAX computer orders.",
+   "signal": "CONFIRMED",
+   "fact": "Developed by John McDermott at Carnegie Mellon University and deployed in 1980, XCON (originally known as R1) was a landmark rule-based expert system used by Digital Equipment Corporation to automatically configure orders for VAX computer systems.",
+   "sources": [
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFh4jyXV3fES8JjGZrr9XNxZGaS2dizH87JKXc3oBDKABBUHBcnvVJiT8WFZK6C95E_EW6XMyWDt9nfYFhrtVqLJ3fhSJCJpM0YWGa9qDkItrq2Y4ECw_U"
+    },
+    {
+     "title": "achievements.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrEz2UK4A4fdo7sKlcBEcevB2ettOXLsbZZu4JoslpW1UEmwTb0t63pE0KToE8wZ9NisAbe4_XyzjNjzlisFEGHe-VsVOshQrAaudn4dvfkCRC9Wyrj6lgnQzr7JtNNky-Z2kW7aQ75d_zdfhxkehKNw=="
+    }
+   ]
+  },
+  {
+   "claim": "Specialized hardware known as Lisp machines was offered by vendors to run symbolic AI software efficiently in the 1980s.",
+   "signal": "CONFIRMED",
+   "fact": "In the 1980s, specialized computers known as Lisp machines were commercialized by vendors like Symbolics, Lisp Machines Inc. (LMI), Texas Instruments, and Xerox to efficiently execute symbolic AI software and expert systems.",
+   "sources": [
+    {
+     "title": "aiinnovationsunleashed.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUl6oEJJVmqREz0GCRuR7xH6miXQSW9W1hZreyi7D9WzUthL0XnLmY6JCf0X1dIJ2a3JBtPG1rhdd7KtnvgwokqZkR3-B1hGWJGX3w4fFs_7rfL28ytgBnaBADbKrbTMQmi55Vp7_1YQwKExvDvVN26TUtFp0GCJULNzJ32h0k6R7kmbBn1prrN8IJ0rl_4nsO215UE37626Lsto7WnOGNIHYawsZGMU-y1ONJ95i-CMmItHy6Ugtfk4qq0Y36gNwl"
+    },
+    {
+     "title": "wikipedia.org",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmPim9skQiu07eWIkRroT_3cuhvRnmlEhSvRTMx_K_naB8ub6rspnqMZRAt_KLpCFoluAhIPFZTVEUosyK9_8ge3TbWzsCXVHsN0H0hfYCcj864t1OTDY9YsRtUVAU6Q=="
+    }
+   ]
+  }
+ ]
+}

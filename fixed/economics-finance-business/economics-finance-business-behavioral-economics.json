@@ -1,0 +1,34 @@
+{
+  "id": "economics-finance-business-behavioral-economics",
+  "title": "Behavioral Economics",
+  "path": [
+    "Economics, Finance, Business",
+    "Behavioral Economics"
+  ],
+  "tier": "sensitive",
+  "markdown": "Behavioral economics is a field of economic analysis that incorporates insights from psychology into models of human decision-making. It examines how cognitive biases, emotions, social preferences, and bounded rationality affect the choices of individuals and institutions, often producing outcomes that deviate from the predictions of classical economic theory. The discipline has developed since the late twentieth century and is now applied in public policy, finance, marketing, and organizational design.\n\n## Origins and intellectual foundations\n\nBehavioral economics emerged as a distinct field in the 1970s and 1980s, primarily through the work of psychologists Daniel Kahneman and Amos Tversky. Their research on judgment under uncertainty identified systematic patterns in how people assess probabilities and evaluate gains and losses. Earlier contributions came from Herbert Simon, who introduced the concept of bounded rationality in the 1950s, arguing that decision-makers operate with limited information and cognitive capacity rather than optimizing perfectly. The field also draws on the tradition of institutional economics and on critiques of expected utility theory that date back to the mid-twentieth century.\n\n## Core concepts\n\nA central idea in behavioral economics is bounded rationality, which holds that people use simplified rules of thumb, or heuristics, when making complex decisions. Prospect theory, developed by Kahneman and Tversky, describes how individuals evaluate potential outcomes relative to a reference point rather than in absolute terms, and how losses typically loom larger than equivalent gains—a phenomenon known as loss aversion. Other widely studied effects include anchoring, where initial information disproportionately influences subsequent judgments; the endowment effect, in which people value items they own more highly than identical items they do not own; and present bias, the tendency to overweight immediate rewards relative to future ones. Mental accounting refers to the practice of categorizing and treating money differently depending on its source or intended use, even when money is fungible.\n\n## Applications in public policy\n\nBehavioral economics has influenced government policy through the design of choice architecture, which alters the way options are presented to steer decisions without restricting freedom of choice. Default options, simplification of forms, and simplified disclosure are common tools. In the United Kingdom, the Behavioural Insights Team was established in 2010 to apply these methods to areas such as tax collection, retirement savings, and public health. Similar units have since been created in other national and subnational governments. Applications include automatic enrollment in pension plans, organ donation opt-out systems, and energy-use feedback reports that compare household consumption to neighborhood averages.\n\n## Applications in finance and markets\n\nIn finance, behavioral economics challenges the efficient market hypothesis by documenting anomalies such as excess volatility, momentum, and bubbles that are difficult to explain with fully rational agents. Behavioral finance studies how overconfidence, herd behavior, and loss aversion affect trading decisions and asset prices. Retail investors may hold losing investments too long or sell winning investments too soon, patterns consistent with the disposition effect. These insights have been used by asset managers and regulators to design products and disclosures that account for predictable investor errors.\n\n## Criticism and debates\n\nSome economists argue that behavioral findings are context-specific and do not always aggregate to predictable market-level outcomes. Others contend that the field lacks a unified theoretical framework comparable to neoclassical economics, instead offering a collection of disparate effects. Ethical questions have also been raised about nudging, particularly regarding transparency, paternalism, and whether policymakers should influence choices that individuals might make differently under full information. Proponents respond that behavioral models improve predictive accuracy and that all choice environments involve some form of architecture, whether intentional or not.\n\n## Research methods\n\nBehavioral economists commonly use laboratory experiments, field experiments, and observational data to test hypotheses about decision-making. Experiments often involve incentivized tasks in which participants receive real payments based on their choices. Neuroeconomics, a related subfield, uses brain imaging and physiological measures to study the neural basis of economic decisions. Replication efforts in the 2010s and 2020s have led to greater attention to sample size, preregistration, and the robustness of behavioral findings across different populations and settings.",
+  "related": [
+    "Cognitive psychology",
+    "Prospect theory",
+    "Nudge theory",
+    "Bounded rationality",
+    "Behavioral finance",
+    "Experimental economics"
+  ],
+  "ai_generated": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "prompt_version": "v2",
+  "created": "2026-12-27 04:00:56",
+  "gate_problems": [],
+  "fix_notes": [
+    "quellen: keine URL und keine [1]-Zitate (Quellen fehlen)",
+    "sensibel: volle Prüfung nötig"
+  ],
+  "mech_gate": {
+    "words": 667,
+    "h2_sections": 6,
+    "has_url": false,
+    "has_citation_1": false,
+    "verify_count": 0
+  }
+}
