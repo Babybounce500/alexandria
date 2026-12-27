@@ -9,7 +9,7 @@ Statische Seite ohne Framework, ohne CDN, ohne Server-Code. Alles läuft im Brow
 | `index.html` | Einstieg (Repo-Root, damit GitHub Pages ihn findet) |
 | `web/app.js` | Oberfläche, Hash-Routing, Markdown-Renderer |
 | `web/search.js` | Suchmaschine (läuft auch in Node, wird vom Test benutzt) |
-| `web/style.css` | Layout, Hell/Dunkel, responsiv |
+| `web/style.css` | Layout im KI-Kurs-Stil, Hell/Dunkel, responsiv; `web/fonts/` Orbitron |
 | `web/data/*.json` (+ `*.js`) | `index` (Suchindex), `tree`, `related`, `stats`, `corpus` (Markdown aller Artikel). Die `.js`-Kopien sind der Fallback für `file://`, wo `fetch` blockiert ist. |
 | `web/a/<id>.json` | Artikel einzeln (Text, Badges, Review-Notizen, Quellen, Verwandte, Vor/Zurück), lazy geladen |
 | `tools/alex_site.py` | Generator (nur Python-Standardbibliothek) |
@@ -73,3 +73,15 @@ Repo → Settings → Pages → Source „Deploy from a branch“ → Branch `ma
 - Review-Notizen und Quellen gibt es im `file://`-Modus nicht (nur über Webserver/Pages), Text und Suche funktionieren.
 - Deutsch-Suche beruht auf einem kleinen Wörterbuch; die Artikel selbst sind englisch.
 - Der Status im Katalog spiegelt Review/Faktencheck noch nicht wider; die Qualitätsstufe kommt aus den Dateien.
+
+## Design (Look and Feel des englischen KI-Kurses)
+
+Vorlage: `E:\AI-COURSE-LIVE` (`kunde.css`, `kopf.js`). Gleiche Tokens (Navy/Teal/NVIDIA-Grün, Hell-Variante weiß mit dunkelgrünem Akzent), Orbitron für Überschriften, runde Karten mit feiner Randlinie, Tag-Pillen, Fokus-Ring in Gelb. **Dunkel ist Standard**, Umschalter in der Kopfzeile (`localStorage` `alex-theme`).
+
+- **Kopfzeile**: Logo „ALEXANDRIA“, Navigation (Start, Wissensgebiete, Statistik, Suche), Suchleiste mit `/`-Hinweis, Link „AI Course“ (https://babybounce500.github.io/ai-course-en-preview/), Hell/Dunkel. Unter 1100 px Burger mit Drawer (Navigation + Wissensbaum), unter 760 px Such-Symbol statt Leiste (Suchseite hat eigenes Feld).
+- **Start**: Hero mit Suchfeld und Chips, Kennzahlen, 26 farbige Gebietskarten (SVG-Symbol, Fortschrittsbalken, 3 Beispielartikel), „Zuletzt verbessert“, „Entdecken“ (Zufallsartikel), A–Z.
+- **Routen neu**: `#/domains` (Gebietsübersicht mit Filter). Gebietsseite: Kopf mit Zahlen, Unterthemen als Kartengruppen. Artikel: Lesespalte 70ch/18px/1.7, sticky Inhaltsverzeichnis mit Abschnitts-Hervorhebung, Lesefortschritt oben, Tag-Pillen, Verwandte als Karten, Vor/Zurück, „Nach oben“.
+- **Statistik**: Donut (SVG) und Balken (CSS) im Kursstil, Tabelle bleibt.
+- **Barrierearmut**: Sprunglink, ARIA, Fokus-Ring, `prefers-reduced-motion`, 44-px-Ziele.
+- **Schriften** (`web/fonts/`, lokal, kein CDN): Orbitron Variable (woff2), Lizenz **SIL OFL 1.1** (`web/fonts/OFL.txt`).
+- Tests: Selektor „verwandte Artikel“ im Test jetzt `.rel-grid .acard`.

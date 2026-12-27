@@ -9,3 +9,5 @@
 7. **Publish**: only `approved` works, with the label "AI-generated, reviewed on <date>" and noindex until the owner decides otherwise.
 
 Rate limits: max 2 workers; the runner stops after 5 failures in a row (service check). Estimated throughput 2 works per ~25 s (measured in the pilot: 74 drafts in about 12 minutes of wall time with 2 workers).
+
+Expansion and the automatic assembly line: see `docs/AUSBAU-PLAN.md` and `docs/FLIESSBAND.md` (German).

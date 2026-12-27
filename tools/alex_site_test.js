@@ -120,7 +120,7 @@ async function smoke() {
     ok(await c.ev(`(document.querySelector('h1')||{}).textContent==='Turing Test'`), 'Artikelseite: Titel');
     ok(await c.ev(`document.querySelectorAll('.abody h2').length>2 && document.querySelectorAll('.toc li').length>2`), 'Artikelseite: Ueberschriften + Inhaltsverzeichnis');
     ok(await c.ev(`!!document.querySelector('.notice') && document.querySelectorAll('.badges .badge').length>=3`), 'Artikelseite: Hinweisbanner + Badges');
-    ok(await c.ev(`document.querySelectorAll('.box .artlist li').length>=3`), 'Artikelseite: verwandte Artikel');
+    ok(await c.ev(`document.querySelectorAll('.rel-grid .acard').length>=3`), 'Artikelseite: verwandte Artikel');
     await nav('#/d/catholicism', 1500); await c.shot(out + '/alex-domain.png');
     ok(await c.ev(`document.querySelectorAll('.group').length>=1`), 'Domaenenseite: Unterthemen-Gruppen');
     await nav('#/stats', 1500); await c.shot(out + '/alex-stats.png');

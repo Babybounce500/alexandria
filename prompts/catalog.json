@@ -1,0 +1,592 @@
+{
+ "version": "v3.0",
+ "created": "2026-12-27",
+ "default_set": "v2",
+ "stages": [
+  "plan",
+  "write",
+  "gate",
+  "factcheck",
+  "fix",
+  "review",
+  "crosslink",
+  "tags",
+  "summary",
+  "translate"
+ ],
+ "note": "Aufbau und Nutzung: docs/FLIESSBAND.md, Lader: tools/alex_prompts.py. Platzhalter {{name}}.",
+ "prompts": [
+  {
+   "id": "system-concept",
+   "kind": "system",
+   "type": "concept",
+   "stage": "write",
+   "purpose": "Nemotron schreibt den Rohtext, Artikeltyp concept: Begriff, Theorie, Epoche, Volk, Sammelbegriff",
+   "file": "system/concept.md",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "temperature": 0.3,
+   "max_tokens": 3500,
+   "enable_thinking": false,
+   "samples": [
+    "sample-concept-1",
+    "sample-concept-2"
+   ]
+  },
+  {
+   "id": "system-culture-practice",
+   "kind": "system",
+   "type": "culture-practice",
+   "stage": "write",
+   "purpose": "Nemotron schreibt den Rohtext, Artikeltyp culture-practice: Brauch, Fest, Sport, Spiel, soziale Praxis",
+   "file": "system/culture-practice.md",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "temperature": 0.3,
+   "max_tokens": 3500,
+   "enable_thinking": false,
+   "samples": [
+    "sample-culture-practice-1",
+    "sample-culture-practice-2"
+   ]
+  },
+  {
+   "id": "system-curiosity-legend",
+   "kind": "system",
+   "type": "curiosity-legend",
+   "stage": "write",
+   "purpose": "Nemotron schreibt den Rohtext, Artikeltyp curiosity-legend: Legende, Sagengestalt, Hoax, Raetsel, Kuriositaet",
+   "file": "system/curiosity-legend.md",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "temperature": 0.3,
+   "max_tokens": 3500,
+   "enable_thinking": false,
+   "samples": [
+    "sample-curiosity-legend-1",
+    "sample-curiosity-legend-2"
+   ]
+  },
+  {
+   "id": "system-event",
+   "kind": "system",
+   "type": "event",
+   "stage": "write",
+   "purpose": "Nemotron schreibt den Rohtext, Artikeltyp event: Historisches Ereignis oder abgrenzbarer Vorgang",
+   "file": "system/event.md",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "temperature": 0.3,
+   "max_tokens": 3500,
+   "enable_thinking": false,
+   "samples": [
+    "sample-event-1",
+    "sample-event-2"
+   ]
+  },
+  {
+   "id": "system-object-invention",
+   "kind": "system",
+   "type": "object-invention",
+   "stage": "write",
+   "purpose": "Nemotron schreibt den Rohtext, Artikeltyp object-invention: Gegenstand, Stoff, Geraet, Erfindung, Speise, Instrument",
+   "file": "system/object-invention.md",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "temperature": 0.3,
+   "max_tokens": 3500,
+   "enable_thinking": false,
+   "samples": [
+    "sample-object-invention-1",
+    "sample-object-invention-2"
+   ]
+  },
+  {
+   "id": "system-person",
+   "kind": "system",
+   "type": "person",
+   "stage": "write",
+   "purpose": "Nemotron schreibt den Rohtext, Artikeltyp person: Person des oeffentlichen Lebens, in der Regel verstorben",
+   "file": "system/person.md",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "temperature": 0.3,
+   "max_tokens": 3500,
+   "enable_thinking": false,
+   "samples": [
+    "sample-person-1",
+    "sample-person-2"
+   ]
+  },
+  {
+   "id": "system-place",
+   "kind": "system",
+   "type": "place",
+   "stage": "write",
+   "purpose": "Nemotron schreibt den Rohtext, Artikeltyp place: Ort, Landschaft, Bauwerk, Route",
+   "file": "system/place.md",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "temperature": 0.3,
+   "max_tokens": 3500,
+   "enable_thinking": false,
+   "samples": [
+    "sample-place-1",
+    "sample-place-2"
+   ]
+  },
+  {
+   "id": "system-science-method",
+   "kind": "system",
+   "type": "science-method",
+   "stage": "write",
+   "purpose": "Nemotron schreibt den Rohtext, Artikeltyp science-method: Experiment, Messverfahren, mathematische oder wissenschaftliche Methode",
+   "file": "system/science-method.md",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "temperature": 0.3,
+   "max_tokens": 3500,
+   "enable_thinking": false,
+   "samples": [
+    "sample-science-method-1",
+    "sample-science-method-2"
+   ]
+  },
+  {
+   "id": "system-species-nature",
+   "kind": "system",
+   "type": "species-nature",
+   "stage": "write",
+   "purpose": "Nemotron schreibt den Rohtext, Artikeltyp species-nature: Tier, Pflanze, Pilz, Fossil",
+   "file": "system/species-nature.md",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "temperature": 0.3,
+   "max_tokens": 3500,
+   "enable_thinking": false,
+   "samples": [
+    "sample-species-nature-1",
+    "sample-species-nature-2"
+   ]
+  },
+  {
+   "id": "system-technique-craft",
+   "kind": "system",
+   "type": "technique-craft",
+   "stage": "write",
+   "purpose": "Nemotron schreibt den Rohtext, Artikeltyp technique-craft: Handwerk, Verfahren, Kunsttechnik",
+   "file": "system/technique-craft.md",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "temperature": 0.3,
+   "max_tokens": 3500,
+   "enable_thinking": false,
+   "samples": [
+    "sample-technique-craft-1",
+    "sample-technique-craft-2"
+   ]
+  },
+  {
+   "id": "system-work-text",
+   "kind": "system",
+   "type": "work-text",
+   "stage": "write",
+   "purpose": "Nemotron schreibt den Rohtext, Artikeltyp work-text: Literarisches, musikalisches oder wissenschaftliches Werk, Handschrift, Rechtstext",
+   "file": "system/work-text.md",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "temperature": 0.3,
+   "max_tokens": 3500,
+   "enable_thinking": false,
+   "samples": [
+    "sample-work-text-1",
+    "sample-work-text-2"
+   ]
+  },
+  {
+   "id": "sample-concept-1",
+   "kind": "sample",
+   "type": "concept",
+   "stage": "write",
+   "purpose": "Few-Shot-Muster (gekuerzt), aus Modellwissen, nicht quellengeprueft",
+   "title": "Water Table",
+   "domain": "Earth and Space",
+   "file": "samples/concept-1.md",
+   "words": 452
+  },
+  {
+   "id": "sample-concept-2",
+   "kind": "sample",
+   "type": "concept",
+   "stage": "write",
+   "purpose": "Few-Shot-Muster (gekuerzt), aus Modellwissen, nicht quellengeprueft",
+   "title": "Lingua Franca",
+   "domain": "Languages and Linguistics",
+   "file": "samples/concept-2.md",
+   "words": 452
+  },
+  {
+   "id": "sample-culture-practice-1",
+   "kind": "sample",
+   "type": "culture-practice",
+   "stage": "write",
+   "purpose": "Few-Shot-Muster (gekuerzt), aus Modellwissen, nicht quellengeprueft",
+   "title": "Tug of War",
+   "domain": "Sports and Games",
+   "file": "samples/culture-practice-1.md",
+   "words": 429
+  },
+  {
+   "id": "sample-culture-practice-2",
+   "kind": "sample",
+   "type": "culture-practice",
+   "stage": "write",
+   "purpose": "Few-Shot-Muster (gekuerzt), aus Modellwissen, nicht quellengeprueft",
+   "title": "Name Day",
+   "domain": "Geography and Cultures",
+   "file": "samples/culture-practice-2.md",
+   "words": 435
+  },
+  {
+   "id": "sample-curiosity-legend-1",
+   "kind": "sample",
+   "type": "curiosity-legend",
+   "stage": "write",
+   "purpose": "Few-Shot-Muster (gekuerzt), aus Modellwissen, nicht quellengeprueft",
+   "title": "Lemming Suicide Myth",
+   "domain": "Curiosities and Legends",
+   "file": "samples/curiosity-legend-1.md",
+   "words": 451
+  },
+  {
+   "id": "sample-curiosity-legend-2",
+   "kind": "sample",
+   "type": "curiosity-legend",
+   "stage": "write",
+   "purpose": "Few-Shot-Muster (gekuerzt), aus Modellwissen, nicht quellengeprueft",
+   "title": "Vanishing Hitchhiker",
+   "domain": "Curiosities and Legends",
+   "file": "samples/curiosity-legend-2.md",
+   "words": 447
+  },
+  {
+   "id": "sample-event-1",
+   "kind": "sample",
+   "type": "event",
+   "stage": "write",
+   "purpose": "Few-Shot-Muster (gekuerzt), aus Modellwissen, nicht quellengeprueft",
+   "title": "Opening of the Stockton and Darlington Railway",
+   "domain": "Modern History",
+   "file": "samples/event-1.md",
+   "words": 427
+  },
+  {
+   "id": "sample-event-2",
+   "kind": "sample",
+   "type": "event",
+   "stage": "write",
+   "purpose": "Few-Shot-Muster (gekuerzt), aus Modellwissen, nicht quellengeprueft",
+   "title": "Eruption of Mount Pelée in 1902",
+   "domain": "Modern History",
+   "file": "samples/event-2.md",
+   "words": 424
+  },
+  {
+   "id": "sample-object-invention-1",
+   "kind": "sample",
+   "type": "object-invention",
+   "stage": "write",
+   "purpose": "Few-Shot-Muster (gekuerzt), aus Modellwissen, nicht quellengeprueft",
+   "title": "Miner's Safety Lamp",
+   "domain": "Everyday Things and Inventions",
+   "file": "samples/object-invention-1.md",
+   "words": 429
+  },
+  {
+   "id": "sample-object-invention-2",
+   "kind": "sample",
+   "type": "object-invention",
+   "stage": "write",
+   "purpose": "Few-Shot-Muster (gekuerzt), aus Modellwissen, nicht quellengeprueft",
+   "title": "Accordion",
+   "domain": "Music",
+   "file": "samples/object-invention-2.md",
+   "words": 450
+  },
+  {
+   "id": "sample-person-1",
+   "kind": "sample",
+   "type": "person",
+   "stage": "write",
+   "purpose": "Few-Shot-Muster (gekuerzt), aus Modellwissen, nicht quellengeprueft",
+   "title": "Louis Braille",
+   "domain": "Modern History",
+   "file": "samples/person-1.md",
+   "words": 441
+  },
+  {
+   "id": "sample-person-2",
+   "kind": "sample",
+   "type": "person",
+   "stage": "write",
+   "purpose": "Few-Shot-Muster (gekuerzt), aus Modellwissen, nicht quellengeprueft",
+   "title": "Maria Mitchell",
+   "domain": "Earth and Space",
+   "file": "samples/person-2.md",
+   "words": 411
+  },
+  {
+   "id": "sample-place-1",
+   "kind": "sample",
+   "type": "place",
+   "stage": "write",
+   "purpose": "Few-Shot-Muster (gekuerzt), aus Modellwissen, nicht quellengeprueft",
+   "title": "Hadrian's Wall",
+   "domain": "Antiquity",
+   "file": "samples/place-1.md",
+   "words": 421
+  },
+  {
+   "id": "sample-place-2",
+   "kind": "sample",
+   "type": "place",
+   "stage": "write",
+   "purpose": "Few-Shot-Muster (gekuerzt), aus Modellwissen, nicht quellengeprueft",
+   "title": "Strait of Gibraltar",
+   "domain": "Geography and Cultures",
+   "file": "samples/place-2.md",
+   "words": 432
+  },
+  {
+   "id": "sample-science-method-1",
+   "kind": "sample",
+   "type": "science-method",
+   "stage": "write",
+   "purpose": "Few-Shot-Muster (gekuerzt), aus Modellwissen, nicht quellengeprueft",
+   "title": "Double-Blind Trial",
+   "domain": "Medicine and Health",
+   "file": "samples/science-method-1.md",
+   "words": 444
+  },
+  {
+   "id": "sample-science-method-2",
+   "kind": "sample",
+   "type": "science-method",
+   "stage": "write",
+   "purpose": "Few-Shot-Muster (gekuerzt), aus Modellwissen, nicht quellengeprueft",
+   "title": "Triangulation (Surveying)",
+   "domain": "Mathematics",
+   "file": "samples/science-method-2.md",
+   "words": 467
+  },
+  {
+   "id": "sample-species-nature-1",
+   "kind": "sample",
+   "type": "species-nature",
+   "stage": "write",
+   "purpose": "Few-Shot-Muster (gekuerzt), aus Modellwissen, nicht quellengeprueft",
+   "title": "European Eel",
+   "domain": "Biology and Nature",
+   "file": "samples/species-nature-1.md",
+   "words": 439
+  },
+  {
+   "id": "sample-species-nature-2",
+   "kind": "sample",
+   "type": "species-nature",
+   "stage": "write",
+   "purpose": "Few-Shot-Muster (gekuerzt), aus Modellwissen, nicht quellengeprueft",
+   "title": "Cork Oak",
+   "domain": "Biology and Nature",
+   "file": "samples/species-nature-2.md",
+   "words": 423
+  },
+  {
+   "id": "sample-technique-craft-1",
+   "kind": "sample",
+   "type": "technique-craft",
+   "stage": "write",
+   "purpose": "Few-Shot-Muster (gekuerzt), aus Modellwissen, nicht quellengeprueft",
+   "title": "Lithography",
+   "domain": "Crafts and Trades",
+   "file": "samples/technique-craft-1.md",
+   "words": 442
+  },
+  {
+   "id": "sample-technique-craft-2",
+   "kind": "sample",
+   "type": "technique-craft",
+   "stage": "write",
+   "purpose": "Few-Shot-Muster (gekuerzt), aus Modellwissen, nicht quellengeprueft",
+   "title": "Hand Papermaking",
+   "domain": "Crafts and Trades",
+   "file": "samples/technique-craft-2.md",
+   "words": 449
+  },
+  {
+   "id": "sample-work-text-1",
+   "kind": "sample",
+   "type": "work-text",
+   "stage": "write",
+   "purpose": "Few-Shot-Muster (gekuerzt), aus Modellwissen, nicht quellengeprueft",
+   "title": "Aesop's Fables",
+   "domain": "Literature and Arts",
+   "file": "samples/work-text-1.md",
+   "words": 433
+  },
+  {
+   "id": "sample-work-text-2",
+   "kind": "sample",
+   "type": "work-text",
+   "stage": "write",
+   "purpose": "Few-Shot-Muster (gekuerzt), aus Modellwissen, nicht quellengeprueft",
+   "title": "Robinson Crusoe",
+   "domain": "Literature and Arts",
+   "file": "samples/work-text-2.md",
+   "words": 445
+  },
+  {
+   "id": "sonnet-review",
+   "kind": "module",
+   "stage": "review",
+   "purpose": "Vollstaendige inhaltliche Pruefung eines Artikels (sensible Themen, Stichproben)",
+   "file": "modules/sonnet-review.md",
+   "model": "claude-sonnet",
+   "temperature": 0.2,
+   "max_tokens": 6000,
+   "placeholders": [
+    "findings",
+    "markdown",
+    "tier",
+    "title",
+    "type"
+   ]
+  },
+  {
+   "id": "sonnet-fix",
+   "kind": "module",
+   "stage": "fix",
+   "purpose": "Gezielte Korrektur einzelner Befunde, Struktur und Rest des Textes bleiben erhalten",
+   "file": "modules/sonnet-fix.md",
+   "model": "claude-sonnet",
+   "temperature": 0.1,
+   "max_tokens": 6000,
+   "placeholders": [
+    "findings",
+    "id",
+    "markdown",
+    "title",
+    "type"
+   ]
+  },
+  {
+   "id": "factcheck-extract",
+   "kind": "module",
+   "stage": "factcheck",
+   "purpose": "Pruefbare Einzelbehauptungen auswaehlen, riskante zuerst",
+   "file": "modules/factcheck-extract.md",
+   "model": "gemini-flash-lite-latest",
+   "temperature": 0.1,
+   "max_tokens": 1500,
+   "placeholders": [
+    "markdown",
+    "n",
+    "title"
+   ]
+  },
+  {
+   "id": "title-tags",
+   "kind": "module",
+   "stage": "tags",
+   "purpose": "Titel pruefen und Schlagwoerter vergeben",
+   "file": "modules/title-tags.md",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "temperature": 0.1,
+   "max_tokens": 400,
+   "placeholders": [
+    "domain",
+    "markdown",
+    "title",
+    "type"
+   ]
+  },
+  {
+   "id": "related-articles",
+   "kind": "module",
+   "stage": "crosslink",
+   "purpose": "Verwandte Artikel nur aus dem Katalog waehlen",
+   "file": "modules/related-articles.md",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "temperature": 0.1,
+   "max_tokens": 300,
+   "placeholders": [
+    "candidates",
+    "markdown",
+    "title"
+   ]
+  },
+  {
+   "id": "summary-2-sentences",
+   "kind": "module",
+   "stage": "summary",
+   "purpose": "Zusammenfassung in genau zwei Saetzen fuer Karten und Suche",
+   "file": "modules/summary-2-sentences.md",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "temperature": 0.2,
+   "max_tokens": 160,
+   "placeholders": [
+    "markdown",
+    "title"
+   ]
+  },
+  {
+   "id": "translate-en-de",
+   "kind": "module",
+   "stage": "translate",
+   "purpose": "Uebersetzung Englisch nach Deutsch",
+   "file": "modules/translate-en-de.md",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "temperature": 0.2,
+   "max_tokens": 5000,
+   "placeholders": [
+    "markdown",
+    "title"
+   ]
+  },
+  {
+   "id": "translate-de-en",
+   "kind": "module",
+   "stage": "translate",
+   "purpose": "Uebersetzung Deutsch nach Englisch",
+   "file": "modules/translate-de-en.md",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "temperature": 0.2,
+   "max_tokens": 5000,
+   "placeholders": [
+    "markdown",
+    "title"
+   ]
+  },
+  {
+   "id": "diversity-new-topics",
+   "kind": "module",
+   "stage": "plan",
+   "purpose": "Neue Themen aus Abdeckungsluecken vorschlagen",
+   "file": "modules/diversity-new-topics.md",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "temperature": 0.7,
+   "max_tokens": 2500,
+   "placeholders": [
+    "domain",
+    "existing",
+    "gaps",
+    "n",
+    "subtopic"
+   ]
+  },
+  {
+   "id": "gate-second-opinion",
+   "kind": "module",
+   "stage": "gate",
+   "purpose": "Zweitmeinung zu maschinellen Auffaelligkeiten, nie zur Wahrheit von Fakten",
+   "file": "modules/gate-second-opinion.md",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "temperature": 0.0,
+   "max_tokens": 300,
+   "placeholders": [
+    "findings",
+    "markdown",
+    "title"
+   ]
+  }
+ ]
+}
