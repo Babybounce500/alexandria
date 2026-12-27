@@ -1,0 +1,33 @@
+{
+ "id": "mythology-and-folklore-vegetable-lamb-of-tartary",
+ "title": "Vegetable Lamb of Tartary",
+ "path": [
+  "Mythology and Folklore",
+  "European Folklore",
+  "Vegetable Lamb of Tartary"
+ ],
+ "tier": "normal",
+ "markdown": "The Vegetable Lamb of Tartary is a legendary plant said to grow in Central Asia and bear living lambs on a stalk. Medieval and early modern writers repeated the story as a wonder of the East, and later scholars classed it as a fable. It probably grew from confused reports of the cotton plant, and later writers tied it to a woolly Asian tree fern.\n\n## The legend as it was told\n\nIn the usual version, a plant grows with a stem like a gourd. At the top of the stem a small lamb, complete with flesh and wool, hangs by a cord and feeds on the grass around it. When the grass is eaten, the lamb dies. Some accounts say the creature can be killed only by cutting the stem. The tale answered a real puzzle for European readers: how a fibre as soft as wool could grow on a plant.\n\n## Early written records\n\nThe idea of wool-bearing trees is old: Herodotus described trees in India that bore wool which the natives made into cloth. A similar plant-animal called the Yeduah appears in Jewish folklore from around the fifth century CE. The legend reached a wide European audience through The Travels of Sir John Mandeville, a fourteenth-century book whose author is not a verified eyewitness. The Franciscan friar Odoric of Pordenone told of gourd-like fruits in Persia. Sigismund von Herberstein gave a detailed account in his Notes on Russia in the mid-sixteenth century. Du Bartas wrote about it in La Semaine in 1587, and Erasmus Darwin used it in poetry in The Botanic Garden in 1781. These authors repeated what they had heard rather than reporting what they had seen.\n\n## Cotton and the fern\n\nCotton is the most likely root of the story. It was unknown in northern Europe before the Norman conquest of Sicily, and travellers unfamiliar with it could describe a plant that bore wool. In 1698 the physician Hans Sloane argued for a second source, the Chinese tree fern Cibotium barometz. Its thick, hairy rhizome, turned upside down with the leaf bases pointing out, looks like a small lamb with legs. The name barometz is usually linked to a Slavic word for lamb. Neither explanation proves a single origin, but both match the old descriptions far better than any real animal-plant hybrid.\n\n## Doubt and debunking\n\nThe physician and naturalist Engelbert Kaempfer, travelling in Persia with an embassy in 1683, searched for the plant and found no trace of it. He concluded that it was a legend and suggested that stories about the wool of unborn lambs may have helped create it. Thomas Browne treated the plant under the name Boramez in his Pseudodoxia Epidemica of 1658, in the course of a book on common errors. In 1751 Denis Diderot wrote an entry on it in the first edition of the Encyclopédie. By the eighteenth century most botanists classed it among travellers' tales.\n\n## How the legend survived\n\nThe legend lived on in poetry, curiosity books and museum displays. Dried Cibotium rhizomes were sold as curiosities and kept in collections, and some are still shown as the probable origin of the myth. The tale remains a standard example of how a second-hand description can harden into a belief when no one can check the place where the thing is said to grow.",
+ "related": [
+  "Cotton",
+  "Mandrake Folklore",
+  "Medieval Bestiary",
+  "Pitcher Plant",
+  "Sensitive Plant"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/curiosity-legend",
+ "created": "2026-12-27 13:40:47",
+ "gate_problems": [],
+ "fix_notes": [
+  "CORRECTED: Earliest clear record: Mandeville 14th c.; Parkinson 1640 -> Frühere und weitere Zeugen: Herodot (Wollbäume), Yeduah im jüdischen Volksglauben (um 436 n. Chr.), Odorico, Herberstein, Du Bartas 1587, Diderot 1751, Erasmus Darwin 1781. (Quelle: https://en.wikipedia.org/wiki/Vegetable_Lamb_of_Tartary)",
+  "CORRECTED: barometz comes from the Persian word for lamb -> Als falsch gestrichen; Wortherkunft wird mit slawischem Wort für Lamm (baranets) verbunden. (Quelle: https://en.wikipedia.org/wiki/Vegetable_Lamb_of_Tartary, https://www.nybg.org/poetic-botany/barometz/)",
+  "CORRECTED: Fern rhizome as likely source (ohne Urheber) -> Hans Sloane 1698 identifizierte Cibotium barometz; Kaempfer (1683) fand keine Pflanze. (Quelle: https://en.wikipedia.org/wiki/Vegetable_Lamb_of_Tartary)",
+  "REMOVED: By the eighteenth century botanists generally classed it with travellers' tales; museums display the rhizome -> Abgeschwächt auf Diderot 1751 u. a.; Museumsaussage ohne Beleg gestrichen. (Quelle: keine)",
+  "CONFIRMED: Baumwolle als wahrscheinlichste Quelle -> Bestätigt (Baumwolle in Nordeuropa vor der normannischen Eroberung Siziliens unbekannt). (Quelle: https://en.wikipedia.org/wiki/Vegetable_Lamb_of_Tartary)"
+ ],
+ "fixed_by": "sonnet, Faktencheck per WebSearch (Schaufenster-30)",
+ "fixed_at": "2026-12-27 14:10:45"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "writing-scripts-and-books-nushu",
+ "title": "Nüshu",
+ "path": [
+  "Writing, Scripts and Books",
+  "Scripts of the World",
+  "Nüshu"
+ ],
+ "tier": "normal",
+ "markdown": "Nüshu is a script once used only by women in Jiangyong County, Hunan province, China. Its characters are thin, slanted strokes that record the local Chinese dialect in songs, letters and embroidered cloth. It survived because women were long barred from the classical education given to men.\n\n## A script made by women\n\nNüshu means \"women's writing\" in Chinese. Unlike Chinese characters, which are built from strokes inside a square, Nüshu characters are drawn with fine, slanted lines that look like embroidery. Each sign stands for a syllable of the local Jiangyong dialect rather than a whole word. Women learned it from mothers, sisters and sworn sisters, not from teachers in a school. Men could read some of it, but they rarely wrote it. The script was used for personal life, not for government or religion.\n\n## How a Nüshu text was made\n\nA woman might write a third day book, a cloth booklet given to a friend on the third day after her marriage. She stitched the characters into the fabric with needle and thread, or wrote them on paper with a fine brush. The book contained songs of farewell, advice about married life and wishes for the friend's future. Because the dialect has sounds that standard Chinese writing does not show well, Nüshu could record words that ordinary characters could not. A single page might take days to finish, and the finished book was passed from hand to hand among women in the same village network.\n\n## Where it came from\n\nScholars do not know when Nüshu began. Some pieces of embroidery and paper are believed to date from the late nineteenth century, but older examples may have been lost because cloth rots and paper burns. The region had a custom of sworn sisterhood, in which girls made lifelong bonds outside their birth families. Nüshu travelled along those bonds. It was not taught in schools and had no official status. When foot binding ended and girls began to attend school in the twentieth century, they learned standard Chinese instead, and Nüshu stopped being passed on.\n\n## Two women who carried it into view\n\nYang Huanyi was born in Jiangyong County and learned Nüshu from her sworn sisters. She became known as the last woman who had learned the script in the old way, before schools replaced it. She died in 2004. He Yanxin, also from Jiangyong, learned Nüshu as a child and later taught it to researchers and visitors. She showed how the characters were stitched into cloth and explained the songs in the local dialect. Their work meant the script was recorded by outsiders before the last generation of users died. Both women lived in the same county, but they belonged to different villages and learned different sets of songs.\n\n## What remains uncertain\n\nVery few Nüshu texts survive from before the twentieth century, so scholars cannot say how old the script really is or whether it changed over time. Some researchers think it grew from Chinese characters that were simplified and slanted; others think it may have borrowed shapes from local embroidery patterns. Because most surviving examples were written down by male scholars after 1980, the record may reflect what those scholars chose to collect. The number of women who ever used it is unknown. Today Nüshu is taught in cultural centres and shown in museums, but it is no longer a living means of daily communication among women in Jiangyong.",
+ "related": [
+  "Chinese Characters"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 13:41:18",
+ "gate_problems": []
+}

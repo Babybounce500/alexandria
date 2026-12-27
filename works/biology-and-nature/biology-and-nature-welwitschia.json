@@ -1,0 +1,23 @@
+{
+ "id": "biology-and-nature-welwitschia",
+ "title": "Welwitschia",
+ "path": [
+  "Biology and Nature",
+  "Plants and Trees",
+  "Welwitschia"
+ ],
+ "tier": "normal",
+ "markdown": "Welwitschia (*Welwitschia mirabilis*) is a desert plant that grows only in the Namib Desert of Namibia and Angola. It produces just two leaves during its whole life, and those leaves keep growing for centuries. The plant is a gymnosperm, meaning its seeds are not enclosed in a fruit, and it belongs to a lineage separate from flowering plants and conifers.\n\n## Two leaves for a lifetime\n\nA seedling sends out a pair of strap-shaped leaves from a short, woody stem. These leaves never fall off and are never replaced. They can reach several metres in length and split into ribbons as wind and sand tear their edges. The stem grows wider rather than taller, forming a low disc that may exceed one metre across. Rainfall in its range can fall below twenty millimetres a year, so the plant survives on fog that drifts inland from the Atlantic Ocean.\n\n## How it takes water\n\nThe leaves absorb moisture directly from fog, and a deep taproot reaches for water far below the surface. Stomata on the leaves open mainly at night, reducing water loss in the daytime heat. The plant uses crassulacean acid metabolism, a form of photosynthesis that stores carbon dioxide at night and uses it by day. This combination lets it keep its leaves green through long dry spells.\n\n## Male and female plants\n\nWelwitschia produces cones rather than flowers. Male and female cones grow on separate plants. Male cones release pollen that the wind carries to female cones, which then develop seeds with papery wings. Insects visit the cones and may help transfer pollen, though wind is thought to be the main carrier. A single female plant can produce thousands of seeds, but few seedlings survive the first dry years.\n\n## History and names\n\nThe Austrian botanist Friedrich Welwitsch collected the plant in Angola in 1859 and sent specimens to the botanist Joseph Dalton Hooker at Kew Gardens. Hooker named the genus after Welwitsch and the species *mirabilis*, meaning wonderful. Local people have long known the plant under names such as onyanga, and its leaves have been used as food for animals and, in times of scarcity, for people.\n\n## Threats and protection\n\nThe species is not currently listed as endangered, but collecting, off-road vehicles and mining damage individual plants and their habitat. Because it grows so slowly, a damaged plant may take many decades to recover. Namibia protects populations within national parks and communal conservancies, and trade in wild plants is regulated. Botanical gardens in several countries grow the species from seed, though it remains difficult to cultivate outside its desert range.",
+ "related": [
+  "Bristlecone Pine",
+  "Ginkgo",
+  "Namib Desert",
+  "Metre"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 13:42:21",
+ "gate_problems": []
+}

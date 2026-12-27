@@ -1,0 +1,25 @@
+{
+ "id": "buildings-and-monuments-yakhchal",
+ "title": "Yakhchal",
+ "path": [
+  "Buildings and Monuments",
+  "Building Types",
+  "Yakhchal"
+ ],
+ "tier": "normal",
+ "markdown": "A yakhchal is a domed ice store built in the deserts of Iran, designed to keep ice frozen through the summer. Its thick walls, underground chamber and wind-catching tower work together to keep heat out and draw cool air in. The word means ice pit in Persian, and the buildings date from at least the seventeenth century, though some may be older.\n\n## How the building works\n\nA yakhchal is built around a deep, conical or cylindrical pit dug into the ground, often lined with brick and plastered with a waterproof mixture of lime, ash, egg whites and goat hair called sarooj. Above the pit rises a tall dome, sometimes twenty metres high, which shades the chamber and lets warm air collect near the top while cold air stays below. Thick walls, sometimes two metres thick at the base, slow the entry of daytime heat. A windcatcher on the roof catches prevailing breezes and pulls air down into the chamber, while small vents near the top let warm air escape. Ice was stored in layers separated by straw, and the entrance was kept narrow and often shaded by a porch so that warm air rushed in only briefly when ice was removed.\n\n## Making ice in the desert\n\nIce was made in winter in shallow, shaded basins built beside the yakhchal, often on land facing north so it received little direct sun. Water was spread thinly over the surface at night, when clear desert skies let heat radiate away and the surface froze even when the air stayed above freezing. A low wall around the basin blocked wind and kept the water still. In the morning, workers broke the ice into blocks and carried them into the yakhchal before the sun grew strong. Some sites also used a long east-west wall to shade the basins all day. Because the process depended on clear nights and dry air, it worked reliably in the Iranian plateau but not in humid coastal regions.\n\n## Real examples\n\nThe yakhchal in Meybod, Yazd province, dates from the Safavid period and has a conical dome rising above a large brick-lined pit, with a windcatcher on its roof. The Abarkuh yakhchal, also in Yazd province, is older and larger, with thick walls and a storage chamber said to hold ice well into the autumn. The yakhchal at Kerman stands near the edge of the Lut Desert, where summer temperatures are among the highest in Iran, and its deep pit kept ice frozen long after the surrounding ground had heated up. These buildings served different communities: Meybod and Abarkuh sat on trade routes and supplied merchants and townspeople, while smaller village yakhchals served only a few households. All three share the same basic form but differ in size, the height of the dome and the number of windcatchers.\n\n## Decline and survival\n\nYakhchals fell out of use in the twentieth century as factories began making artificial ice and electric refrigerators reached Iranian towns. Many were abandoned, and some were demolished to make room for roads or new houses. Others survive because they are made of brick and earth, materials that decay slowly in dry air, and because local people still remember their use. A few have been repaired as historic monuments, though restoration is difficult because sarooj plaster must be renewed regularly and the original ice-making basins have often been built over. The buildings are now studied as examples of passive cooling, meaning they control temperature without fuel or electricity.",
+ "related": [
+  "Ice Trade",
+  "Qanat",
+  "Caravanserai",
+  "Hammam",
+  "Stepwell",
+  "Windcatcher"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 13:40:37",
+ "gate_problems": []
+}

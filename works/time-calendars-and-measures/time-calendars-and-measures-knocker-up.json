@@ -1,0 +1,25 @@
+{
+ "id": "time-calendars-and-measures-knocker-up",
+ "title": "Knocker-Up",
+ "path": [
+  "Time, Calendars and Measures",
+  "Clocks and Timekeeping",
+  "Knocker-Up"
+ ],
+ "tier": "normal",
+ "markdown": "A knocker-up was a person paid to wake workers before dawn so they could reach factories, docks and mines on time. The trade flourished in industrial Britain from the late eighteenth century until the early twentieth century, when cheap alarm clocks made it obsolete. It was one of several human timekeeping jobs that kept industrial schedules running before personal timepieces were common.\n\n## Waking the mill town\n\nA knocker-up walked a regular round through streets of back-to-back houses, tapping on bedroom windows with a long stick or a pea-shooter until the occupant stirred. Clients paid a few pence a week, and the knocker-up often worked from four o'clock in the morning until seven. In mill towns such as Bradford and Manchester, whole rows depended on the same person arriving at the same window each morning. The job required a good memory for addresses, a loud enough tap to wake a sleeper, and the discipline to work every day, including Sundays in places where mills ran six days a week.\n\n## Tools and the morning round\n\nThe best-known tool was a bamboo or cane pole, sometimes ten or twelve feet long, which let the knocker-up reach upper-floor windows without entering the house. Some carried a short tube filled with dried peas, blowing them against the glass to make a sharp sound. Others used a small hammer or simply knuckles. A client might mark the desired wake-up time with a chalked number on the window frame or a card in the sill. The knocker-up moved house to house in the dark, often before street lamps were lit, and finished before the first shift hooter sounded at the mill gate.\n\n## Who did the work\n\nThe trade attracted older people, the disabled, and anyone who could not manage a full factory shift. Women were common in the profession, sometimes working with children in tow. In some towns a knocker-up also served as a night watchman or a lamplighter, combining several small paid rounds into one income. Because the pay was low and the hours unsocial, few did it by choice; it was a job of necessity in an economy that offered little security to those without strength for mill work.\n\n## Decline and disappearance\n\nCheap, reliable alarm clocks became widely available after the 1870s, and by the 1920s most working households could afford one. Electricity and factory sirens also reduced the need for a personal wake-up call. The last professional knocker-ups are recorded in northern English towns in the 1920s and 1930s, though a few lingered in dockyards and mining villages into the 1940s. The trade left almost no formal records, and most of what is known comes from oral history and local newspapers.\n\n## Meaning and memory\n\nHistorians treat the knocker-up as evidence of how industrial time was imposed on bodies before clocks were personal possessions. The job shows that punctuality was not simply a matter of individual discipline but a paid service, bought by workers who could not risk being late and fined by employers who were. In fiction and local memory the figure survives as a symbol of a working day that began before sunrise, and of a time when telling the hour still required someone else to knock.",
+ "related": [
+  "Clock and Watchmaking",
+  "Marine Time Ball",
+  "Railway Chronometer",
+  "Noon Mark",
+  "Sundial",
+  "English"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/culture-practice",
+ "created": "2026-12-27 13:41:00",
+ "gate_problems": []
+}

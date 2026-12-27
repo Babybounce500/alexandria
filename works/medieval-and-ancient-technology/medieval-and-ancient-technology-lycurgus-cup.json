@@ -1,0 +1,23 @@
+{
+ "id": "medieval-and-ancient-technology-lycurgus-cup",
+ "title": "Lycurgus Cup",
+ "path": [
+  "Medieval and Ancient Technology",
+  "Mechanisms and Materials",
+  "Lycurgus Cup"
+ ],
+ "tier": "normal",
+ "markdown": "The Lycurgus Cup is a Roman cage cup made of dichroic glass, which appears green in reflected light and red when light passes through it. It dates to the fourth century CE and is named for the myth of King Lycurgus shown in its relief. The colour change comes from particles of gold and silver dispersed through the glass at nanometre scale.\n\n## The object and its decoration\n\nThe cup stands about 16 centimetres tall and measures roughly 13 centimetres across its widest point. Its body is a thin shell of glass pierced with deep openwork, leaving a cage of vertical bars around the central scene. The figures stand in high relief and are connected to the outer cage by fine bridges, a technique that makes the object exceptionally fragile. The decoration shows King Lycurgus entangled in vines, while a figure identified as Ambrosia is rescued from him. The cup is now held in the British Museum in London.\n\n## How the colour changes\n\nThe glass contains tiny particles of gold and silver alloy, each about 50 to 100 nanometres across. When light strikes the surface, the particles scatter shorter wavelengths, so the cup looks green from outside. When light passes through the glass, longer wavelengths are transmitted more strongly, so the cup glows red from within. This effect depends on the size and concentration of the particles rather than on pigments or dyes. Modern analysis has shown that the metal particles are evenly distributed through the glass, which suggests they were introduced while the glass was molten.\n\n## Making a cage cup\n\nA Roman glassworker would first blow or cast a thick blank of glass containing the metal particles. The outer cage and the figures were then cut away from the solid blank using drills and abrasive wheels, leaving the thin walls and connecting bridges. Because the glass is brittle, any slip could destroy the piece, and surviving cage cups are rare. The Lycurgus Cup is one of the best-preserved examples, and its figural scene is more elaborate than on most other cage cups. Whether the same workshop made both the glass and the cutting is not known.\n\n## Later history and modern study\n\nThe cup entered the collection of the Rothschild family in the nineteenth century and was bought by the British Museum in 1958. In the 1990s, scientists using electron microscopy identified the metal particles and explained the colour change as an optical effect. The cup has since been studied as an early example of what is now called nanotechnology, though the Roman makers cannot have understood the physics involved. Replicas made with modern methods have confirmed that the effect depends on the particle size and the direction of light.",
+ "related": [
+  "Egyptian Faience",
+  "Wootz Steel",
+  "Colour Terms",
+  "Physics"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 13:41:51",
+ "gate_problems": []
+}

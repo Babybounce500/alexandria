@@ -1,0 +1,25 @@
+{
+ "id": "mathematics-sangaku",
+ "title": "Sangaku",
+ "path": [
+  "Mathematics",
+  "Numerals, Methods and Mathematicians",
+  "Sangaku"
+ ],
+ "tier": "normal",
+ "markdown": "Sangaku are wooden tablets inscribed with Euclidean geometry problems, hung as offerings at Shinto shrines and Buddhist temples in Japan. The practice flourished during the Edo period, from 1603 to 1868, when Japan was largely closed to foreign contact. Each tablet typically bears a diagram, a problem statement, and sometimes a solution written in classical Japanese or Chinese characters.\n\n## The tablets and their setting\n\nA sangaku tablet was usually made of wood and painted, with the geometry drawn in ink and the text added below or beside it. Worshippers, priests, or local scholars hung them in shrine halls or temple corridors, where they remained exposed to weather and time. The problems were not prayers in the usual sense, but mathematical gifts to the gods, intended to demonstrate skill and devotion. Many tablets have been lost, but several hundred survive in collections across Japan, particularly in the regions around Tokyo, Kyoto, and Nagoya.\n\n## What the problems ask\n\nMost sangaku problems concern circles, triangles, and spheres arranged inside one another. A common type asks for the radius of a circle tangent to two given circles and a straight line, or for the side length of a square inscribed in a sector. Solvers had to derive relationships from a diagram alone, often without measurements, and express the answer as a formula or a numerical value. Some tablets state only the problem, leaving the proof to the reader, while others include a full solution written in classical Japanese or Chinese characters.\n\n## Who made them and why\n\nThe writers came from many walks of life: samurai, merchants, farmers, and temple students. During the Edo period, private mathematics schools called juku spread through towns, and wasan, the native Japanese mathematics, became a popular accomplishment. A farmer might solve a problem in winter evenings and donate the tablet after the harvest. The act of hanging a tablet combined public display with religious offering, so the mathematics was visible to the whole community rather than kept in a private notebook.\n\n## Wasan and the outside world\n\nJapanese mathematicians developed wasan independently, using methods such as elimination and series expansion that resemble but predate contact with Western calculus. Seki Takakazu, active in the late seventeenth century, created notation and techniques for solving equations that later appeared in sangaku problems. Because Japan restricted foreign books and travel, much of this work grew from Chinese and Japanese sources, though Dutch learning entered through Nagasaki in the eighteenth century. Whether sangaku geometry drew on any European texts remains uncertain, and scholars describe the tradition as largely self-contained.\n\n## Survival and study\n\nAfter the Meiji Restoration of 1868, Western mathematics replaced wasan in schools, and the custom of hanging sangaku faded. Collectors and scholars began preserving the tablets in the twentieth century, photographing inscriptions and translating the problems. Modern geometers have found that some sangaku results anticipate theorems published later in the West, while others contain errors or incomplete proofs. The tablets are now studied as evidence of how mathematics circulated outside universities and academies, treated as both a discipline and a public offering.",
+ "related": [
+  "Geometry",
+  "Seki Takakazu",
+  "Counting Rods",
+  "Carl Friedrich Gauss",
+  "Sophie Germain",
+  "Maria Gaetana Agnesi"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 13:42:00",
+ "gate_problems": []
+}

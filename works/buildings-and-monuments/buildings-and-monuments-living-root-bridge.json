@@ -1,0 +1,25 @@
+{
+ "id": "buildings-and-monuments-living-root-bridge",
+ "title": "Living Root Bridge",
+ "path": [
+  "Buildings and Monuments",
+  "Bridges, Tunnels and Waterworks",
+  "Living Root Bridge"
+ ],
+ "tier": "normal",
+ "markdown": "A living root bridge is a footbridge made by guiding the aerial roots of the Indian rubber fig across a river until they thicken and knit together into a walkway. These structures grow in the Khasi and Jaintia Hills of Meghalaya, in north-eastern India, where heavy monsoon rain makes wooden bridges rot quickly. A mature bridge can carry several people at once and may last for centuries.\n\n## How the bridge grows\n\nBuilders select a rubber fig tree on each bank and train its aerial roots across the gap, often using hollowed betel-nut trunks as channels that protect the young roots and direct their growth. As the roots reach the far side they are planted in the soil, where they thicken and send out secondary roots that graft onto one another. The process takes fifteen to twenty years before the bridge can bear weight, and it keeps strengthening as the tree grows. The Khasi people call the tree jengi, and the bridges are known locally as jingkieng jri.\n\n## The climate that makes it possible\n\nMeghalaya receives some of the highest rainfall in the world, with Mawsynram and Cherrapunji each recording more than eleven thousand millimetres in an average year. Wooden structures decay within a few years in this humidity, while steel rusts and concrete cracks under landslip and root pressure. A fig bridge, by contrast, gains strength from the very moisture that destroys other materials, because the aerial roots thrive in damp air and the living tissue can repair small breaks. The bridges span streams that swell violently during the monsoon from June to September.\n\n## Known crossings\n\nThe double-decker root bridge at Nongriat, near Cherrapunji, has two walkways one above the other and is among the most photographed examples. Other long-lived bridges exist at Mawlynnong, Rangthylliang and Kudeng Rim, each serving footpaths between villages and fields. Some bridges are thought to be several hundred years old, though exact ages are hard to establish because no dated planting record survives for most sites. Unlike a built bridge, which is finished on opening day, a root bridge has no single completion date; it is usable long before it reaches full strength.\n\n## Use and change\n\nVillagers use the bridges daily to reach fields, markets and neighbouring settlements, and they require no imported material or regular repair beyond occasional guiding of new roots. Since the early 2000s, some bridges have also become destinations for visitors, which brings income but also wear from foot traffic. Community groups and the state forest department have begun planting new fig trees to replace ageing spans, treating the bridges as living infrastructure rather than monuments. Concrete footbridges have been built nearby in some places, but many residents still prefer the root spans for everyday crossings.",
+ "related": [
+  "Cantilever Bridge",
+  "Covered Bridge",
+  "Inca Rope Bridge",
+  "Suspension Bridge",
+  "Fig Wasp",
+  "Monsoon"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 13:40:46",
+ "gate_problems": []
+}

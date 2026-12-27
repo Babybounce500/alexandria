@@ -1,0 +1,34 @@
+{
+ "id": "trade-routes-and-commodities-rai-stones",
+ "title": "Rai Stones",
+ "path": [
+  "Trade Routes and Commodities",
+  "Money and Exchange Objects",
+  "Rai Stones"
+ ],
+ "tier": "normal",
+ "markdown": "Rai stones are large disc-shaped stones with a hole in the centre, made and treasured by the people of Yap in Micronesia, in the western Pacific. They are used in major exchanges such as marriage, inheritance and political alliances. They range from a few centimetres across to about 3.6 metres, and their value depends on size, craftsmanship and history.\n\n## Where the stone came from\n\nYap has no limestone suited to the purpose, so the discs were made from crystalline limestone, later identified as calcite, quarried mainly on Palau, about 400 kilometres to the west. Yapese oral tradition credits a man named Anagumang and his companions with finding the stone about 500 to 600 years ago. Archaeologists have found stone money discs in various stages of production at several quarries on Palau, and the quarrying was done with shell tools. Larger stones were moved by canoe or by bamboo raft, and stones were often lost at sea.\n\n## Sizes and the largest stone\n\nThe stones form a wide range. The smallest known disc is about 3.5 centimetres across, which is small enough to hold in the hand. Most discs are 30 to 50 centimetres across, and the largest known, on Rumung island, is 3.6 metres across, 50 centimetres thick and weighs about 4,000 kilograms. The Yapese name is raay, and the stones are also called fei. Large stones stayed where they were set up, while small ones could be carried in exchanges.\n\n## How ownership changed\n\nA large stone was too heavy to move after a sale, so ownership was recorded in oral history rather than by the stone's location. When ownership changed, the transfer was added to the stone's history, and the stone could stay where it stood. One stone that was lost at sea was still treated as owned. This story has often been used by economists, and in 1991 Milton Friedman compared the system with the gold vault of the Federal Reserve Bank of New York. A 2022 paper by Jo Lindsay Walton challenged many Western accounts of the stones.\n\n## What made one stone worth more\n\nValue depended on size, craftsmanship and history. A stone's history included who brought it, how it was obtained, and whether anyone died during transport. Stones were used for important transactions such as marriage, inheritance, political deals, alliances and the ransom of the dead after a battle. Only rarely were they exchanged for food.\n\n## Outside contact\n\nThe first clear European record of the stones is a British ship's log of 23 August 1843. In 1871 David Dean O'Keefe helped the Yapese obtain stones in exchange for copra and trepang. Quarrying stopped in the early twentieth century, after trade disputes between Spanish and German interests. Today about 6,000 large rai stones are on Yap and several are in museums around the world.\n\n## What remains today\n\nRai stones are still exchanged in the traditional manner, and they are a national symbol that appears on Yap's licence plates. The United States dollar is the everyday currency. The history of the stones shows that a form of money can work without being portable, provided a community keeps a shared record of who owns what, and it also shows how often a striking story about money is told by people who did not live in the system.",
+ "related": [
+  "Cowrie Shell Money",
+  "Knife Money",
+  "Maria Theresa Thaler",
+  "Barter",
+  "Money and Banking"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 13:40:58",
+ "gate_problems": [],
+ "fix_notes": [
+  "CORRECTED: Discs 'more than three metres'; Maße -> Kleinste 3,5 cm, meist 30-50 cm, größte (Rumung) 3,6 m, 50 cm dick, ca. 4.000 kg. (Quelle: https://en.wikipedia.org/wiki/Rai_stones)",
+  "CORRECTED: David O'Keefe, Irish-American, shipped stone in 1870s and 1880s -> Belegt: 1871 half O'Keefe den Yapesen gegen Kopra und Trepang Steine zu beschaffen; Nationalität und 1880er gestrichen. (Quelle: https://en.wikipedia.org/wiki/Rai_stones)",
+  "CORRECTED: German administrators regulated, marks circulated -> Gestrichen; belegt: Abbau endete Anfang 20. Jh. nach Handelsstreit Spanien/Deutschland. (Quelle: https://en.wikipedia.org/wiki/Rai_stones)",
+  "CORRECTED: Stones carried by bamboo rafts and small canoes, men died at sea -> Belegt: Kanus oder Bambusflöße, Steine oft auf See verloren. (Quelle: https://blog.hmns.org/2015/05/hard-currency-stone-money-of-the-yap-islands)",
+  "CONFIRMED: Stone lost at sea still owned; Value by history -> Bestätigt; Friedman 1991, Walton 2022 neu ergänzt. (Quelle: https://en.wikipedia.org/wiki/Rai_stones)",
+  "CONFIRMED: Palau ca. 400 km entfernt -> Bestätigt (westlich). (Quelle: https://en.wikipedia.org/wiki/Rai_stones)"
+ ],
+ "fixed_by": "sonnet, Faktencheck per WebSearch (Schaufenster-30)",
+ "fixed_at": "2026-12-27 14:11:12"
+}

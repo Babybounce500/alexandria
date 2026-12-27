@@ -1,0 +1,25 @@
+{
+ "id": "seafaring-and-navigation-marshall-islands-stick-charts",
+ "title": "Marshall Islands Stick Charts",
+ "path": [
+  "Seafaring and Navigation",
+  "Navigation Methods",
+  "Marshall Islands Stick Charts"
+ ],
+ "tier": "normal",
+ "markdown": "Marshall Islands stick charts are navigation aids made from palm ribs, coconut fibre and cowrie shells, used by Marshallese sailors to record ocean swells and island positions. They belong to the central Pacific island group of the Marshall Islands, where they were made and used from at least the nineteenth century. The charts do not show coastlines to scale; they encode how waves bend around land.\n\n## Materials and what they mean\n\nA chart is built from the midribs of palm fronds, lashed together with coconut fibre. Straight sticks mark the direction of regular swells, while curved sticks show where waves meet an island and are thrown back or bent around it. Small cowrie shells stand for islands, and larger shells may mark island groups. The maker binds the pieces into a frame that can be held in the hands and studied before departure. Nothing on the chart represents distance in miles or degrees; it is a memory device for patterns learned at sea.\n\n## How the charts are read\n\nMarshallese navigation depends on reading swell patterns. As an ocean swell approaches an island, part of its energy is reflected back toward the source, while part is refracted around the island and meets on the far side. A sailor feels these changes in the motion of the canoe and matches them to the arrangement of sticks on the chart. The charts were studied ashore, not carried on the voyage, because the navigator keeps the pattern in mind while steering. The method works beyond sight of land, where the sea itself carries information about nearby islands.\n\n## Making and use\n\nCharts were made by experienced navigators, often older men who had spent years sailing between atolls in outrigger canoes. Each chart was personal; one man's arrangement of sticks could be hard for another to read. They were used to plan voyages between the Ratak and Ralik chains, the two island groups of the Marshall Islands, and to teach younger sailors how islands disturb the swell. Missionaries and colonial administrators collected many charts in the late nineteenth and early twentieth centuries, after which regular use declined as imported maps and compasses became available.\n\n## What outsiders understood\n\nEuropean visitors first described the charts in the nineteenth century and often mistook them for crude maps because they do not show scale or fixed directions. German anthropologists in the colonial period made drawings and bought examples for museums in Hamburg and Berlin. Only later did scholars recognise that the sticks record swell refraction rather than coastlines. The charts survive today mainly in museum collections, and the knowledge they encode is held by a small number of Marshallese navigators.\n\n## Later navigation\n\nMarshallese sailors now use compasses, GPS and printed charts on many routes, and few new stick charts are made. The old charts remain evidence that Pacific navigation was based on close observation of the sea, not only on stars and dead reckoning. They show that an island can be located by the way it shapes the waves around it, long before it appears on the horizon.",
+ "related": [
+  "Portolan Chart",
+  "Dead Reckoning",
+  "Mariner's Compass",
+  "Sounding Line",
+  "Pitcairn Islands",
+  "German"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 13:40:00",
+ "gate_problems": []
+}

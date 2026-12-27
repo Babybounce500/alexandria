@@ -1,0 +1,24 @@
+{
+ "id": "physics-pitch-drop-experiment",
+ "title": "Pitch Drop Experiment",
+ "path": [
+  "Physics",
+  "Phenomena and Experiments",
+  "Pitch Drop Experiment"
+ ],
+ "tier": "normal",
+ "markdown": "The pitch drop experiment is a long-running demonstration that pitch, a black tar-like substance derived from petroleum or coal tar, is a very viscous liquid rather than a solid. It answers the question of whether pitch flows at room temperature by waiting years for a single drop to detach from a funnel. The experiment belongs to physics and has run continuously since 1927 at the University of Queensland in Brisbane, Australia.\n\n## What pitch is\n\nPitch is a dark, sticky residue left after distilling tar or petroleum. At room temperature it looks solid: it can be shattered with a hammer and holds its shape for years. Yet its molecules move slowly enough that it behaves as a fluid over long periods. Its viscosity, a measure of resistance to flow, is estimated to be about 100 billion times that of water. The experiment does not measure this number directly; it shows that flow happens at all.\n\n## How the experiment works\n\nThomas Parnell, the first professor of physics at the University of Queensland, set up the apparatus in 1927. He heated pitch until it was liquid enough to pour into a glass funnel, then sealed the stem and let it cool for three years. In 1930 he cut the stem open, allowing the pitch to hang freely. A glass bell jar covers the funnel to keep out dust and air currents. A camera now watches the drop around the clock, and a time stamp marks each fall.\n\n## The falls on record\n\nThe first drop fell in December 1938, eight years after the stem was opened. The second followed in February 1947, and the third in April 1954. The fourth fell in May 1962, the fifth in August 1970, and the sixth in March 1979. After a long gap, the seventh fell in July 1988, the eighth in November 2000, and the ninth in April 2014. No human has ever seen a drop fall in person; each was recorded by camera or discovered afterward.\n\n## Why the timing matters\n\nEach fall separates a mass of pitch from the funnel, but the interval between falls is not fixed. The eighth drop took more than thirteen years to form, while earlier gaps were shorter. Temperature changes in the building alter the pitch's viscosity: warmer pitch flows faster, cooler pitch flows more slowly. The experiment cannot give a precise viscosity because the funnel geometry and the changing mass of the hanging pitch make the flow rate hard to model. It remains a demonstration rather than a precision measurement.\n\n## What it shows and what it does not\n\nThe experiment shows that materials can look solid and still flow, challenging the everyday distinction between solid and liquid. It does not prove that glass in old windows flows downward, a common claim that studies of medieval glass do not support. It also does not measure a universal constant; different batches of pitch behave differently. The Queensland experiment continues, and a tenth drop is expected in the coming years.",
+ "related": [
+  "Oil Drop Experiment",
+  "Non-Newtonian Fluid",
+  "Superfluidity",
+  "Geometry",
+  "Physics"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/science-method",
+ "created": "2026-12-27 13:42:05",
+ "gate_problems": []
+}

@@ -1,0 +1,25 @@
+{
+ "id": "mythology-and-folklore-tsukumogami",
+ "title": "Tsukumogami",
+ "path": [
+  "Mythology and Folklore",
+  "Asian and Pacific Folklore",
+  "Tsukumogami"
+ ],
+ "tier": "normal",
+ "markdown": "Tsukumogami are objects in Japanese folklore said to acquire a spirit after one hundred years of use. The category covers tools, vessels and instruments that have worn out through service, and the belief is part of the wider class of beings known as yokai, spirits or monsters of Japanese tradition. Scholars treat the idea as folklore rather than historical fact.\n\n## The story as it is told\n\nIn the usual version, an everyday object that has served for a hundred years awakens with awareness. A discarded sandal may hop about, a broken tea bowl may weep, and an old biwa, a Japanese lute, may play itself at night. Some tales say neglected tools turn spiteful, while objects treated with care become gentle guardians. The hundred-year mark is not a hard rule in every telling; some stories speak of ninety-nine years, and others of tools that gain a spirit through long devotion rather than age alone.\n\n## The oldest known evidence\n\nThe earliest clear record appears in the Tsukumogami ki, a scroll tale probably written in the fourteenth century during Japan's Muromachi period. The story describes old tools and utensils that gain spirits and are gathered at a temple for a memorial service. A later illustrated version, the Tsukumogami emaki, survives from the sixteenth century and shows animated household items. The belief also drew on Buddhist ideas about the souls of things and on annual rites for worn-out implements, such as the needle festival in which old sewing needles are stuck into soft food and offered at a shrine.\n\n## Explanations\n\nScholars agree that the hundred-year limit is a literary device rather than an observed fact. A plausible explanation is that the tales encouraged thrift and respect for tools in a society where replacing an object cost real labour and money. Animism, the belief that objects and natural features possess a spirit, also made the idea easy to accept. Speculation that the stories preserve memories of actual Shinto rituals for tools remains unproven, because the surviving texts are late and the ritual evidence is thin.\n\n## Afterlife\n\nThe concept entered modern popular culture through yokai collections, manga and video games, where tsukumogami often appear as mischievous household spirits. Museums and craft workshops sometimes retell the tales to promote the repair and reuse of objects. The idea has also appeared outside Japan in fiction about sentient tools, though such retellings usually drop the Buddhist memorial context that gave the original stories their meaning.",
+ "related": [
+  "Yokai",
+  "Tanuki in Folklore",
+  "Kitsune",
+  "Baku (Dream Eater)",
+  "Tengu",
+  "Namazu"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/curiosity-legend",
+ "created": "2026-12-27 13:40:23",
+ "gate_problems": []
+}

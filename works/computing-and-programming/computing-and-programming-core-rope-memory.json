@@ -1,0 +1,25 @@
+{
+ "id": "computing-and-programming-core-rope-memory",
+ "title": "Core Rope Memory",
+ "path": [
+  "Computing and Programming",
+  "Computing History and Curiosities",
+  "Core Rope Memory"
+ ],
+ "tier": "normal",
+ "markdown": "Core rope memory is a read-only computer memory in which programs are stored by threading wires through or around small magnetic rings. It was used in the Apollo Guidance Computer, which guided spacecraft to the Moon in the 1960s and 1970s. The pattern of wires, rather than magnetisation inside the rings, decides whether each bit is a one or a zero.\n\n## How the wires store bits\n\nEach memory plane holds many tiny ferrite rings threaded onto a grid of wires. A sense wire passes through a ring to record a one, while it bypasses the ring to record a zero. When a drive wire carries a current, every ring on that line changes its magnetic state. A ring threaded by a sense wire induces a pulse in it; a ring bypassed by the sense wire produces nothing. Reading all sense wires at once gives one complete word. Because the pattern is fixed by the wire layout, the memory cannot be altered by accident or by radiation in flight.\n\n## Woven by hand\n\nPrograms were converted into wire patterns on paper, then threaded through the rings by hand, mostly by women at textile factories near Boston. A single mistake meant unpicking and redoing the work. The finished modules were sealed in metal cases and potted in compound to survive vibration. Each Apollo flight computer held 36 kilowords of fixed memory, equivalent to about 72 kilobytes, plus 2 kilowords of erasable magnetic-core memory. The rope memory weighed less than the alternatives and occupied little space, important in a spacecraft where every kilogram had to be lifted from Earth.\n\n## From the Raytheon factory to the Moon\n\nRaytheon built the Apollo Guidance Computer under contract to the Massachusetts Institute of Technology Instrumentation Laboratory. Engineers there, led by Charles Stark Draper, designed the computer and its software. Margaret Hamilton directed the software team and insisted on error detection and restart protection. The first flight computer flew on Apollo 7 in Earth orbit in October 1968; later machines guided Apollo 8 to the Moon and Apollo 11 to its landing. During the Apollo 11 descent, the computer's software recognised an overload and shed low-priority tasks, allowing the landing to continue.\n\n## What earlier memory could not do\n\nMagnetic-core memory stores each bit by magnetising a ring clockwise or anticlockwise, so it can be rewritten many times, but it is volatile unless power is maintained and it needs more rings per bit. Delay-line memory sends pulses through a tube of mercury or wire and waits for them to return, which makes access slow and sensitive to temperature. Core rope memory is non-volatile and dense, but it cannot be changed after manufacture, so every correction required a new module. A program error found late meant weaving a new rope, not typing a patch.\n\n## Successors and what replaced it\n\nSemiconductor read-only memory took over in the 1970s because chips could be made faster, held more data, and could be updated in some forms by erasing with ultraviolet light or electrical signals. Magnetic-core memory itself survived in some roles into the 1970s before dynamic random-access memory became cheaper. Core rope memory remains a rare example of software that was literally woven, and its Apollo modules are preserved in museums as evidence of how programs were built when transistors were expensive and reliability mattered more than convenience.",
+ "related": [
+  "Magnetic-Core Memory",
+  "Delay-Line Memory",
+  "Software Bug",
+  "Software Engineering",
+  "ENIAC",
+  "Mercury (Element)"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 13:43:11",
+ "gate_problems": []
+}

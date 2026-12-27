@@ -1,0 +1,33 @@
+{
+ "id": "computing-and-programming-water-integrator",
+ "title": "Water Integrator",
+ "path": [
+  "Computing and Programming",
+  "Computing History and Curiosities",
+  "Water Integrator"
+ ],
+ "tier": "normal",
+ "markdown": "The water integrator, called the hydraulic integrator in Russian, was an early Soviet analog computer built in 1936 by Vladimir Sergeevich Lukyanov. It solved problems by moving water through interconnected pipes and chambers. Water levels in the chambers represented stored numbers, and the flow rates between them represented mathematical operations. It could solve differential equations, including the partial differential equations that describe how heat or pressure spreads through a material.\n\n## Why it was built\n\nOne account says that Lukyanov developed the device to study how temperature cracks occur in concrete during the construction of railway bridge supports, and that he had worked on railway construction in the late 1920s. Equations that describe the spreading of heat are partial differential equations, which are slow and laborious to solve by hand. Water offered an analogy: the flow of water through a network of vessels follows equations of the same form, so the machine could be set up to behave like the problem and its behaviour read off.\n\n## The early machines\n\nThe early versions of the 1930s were made of tin and glass tubes, and each unit could handle only one problem. In that period the integrator was the only computer in the Soviet Union for solving partial differential equations. In 1941 Lukyanov introduced a modular design that could be assembled for different problems, including two-dimensional and three-dimensional versions. Because the connections could be rearranged, the same machine could be set up for a new problem, and it could run the same calculation many times with different settings. Its strength was that it dealt with a whole field of values at once.\n\n## From laboratory device to production\n\nBetween 1949 and 1955 a standardised unit version was developed at the NIISCHETMASH Institute. In 1955 the Ryazan plant began serial production under the name IGL. Integrators were exported to Czechoslovakia, Poland, Bulgaria and China. One source dates an earlier production run to 1949 at the Moscow Plant of Calculating Machines, and an estimate cited elsewhere is about 150 units, so the sources differ on the numbers and the dates. The integrator was one of the first analog computers to be made in series.\n\n## Use and longevity\n\nThe integrators were used in designing the Karakum Canal in the 1940s and the Baikal-Amur Mainline in the 1970s, and in fields such as geology, mine construction, metallurgy and rocket production. Water analog computers remained in Soviet use into the 1980s, which is much later than the date often given for their decline. Two hydraulic integrators are preserved in the Polytechnic Museum in Moscow. Some popular accounts say that Lukyanov received a Stalin Prize, but this could not be confirmed.\n\n## A wider family of machines\n\nHydraulic integrators belong to a family of analog computers that also includes the MONIAC, which used flowing water to model an economy. Electronic analog computers, which use voltages in place of water, became widely used later and were easier to rebuild for a new problem. Digital computers eventually took over, because they can be programmed for any calculation and give numbers instead of levels. The water integrator remains an example of how a physical system can be used to compute another, and of how long a machine of this kind can stay in use when no cheaper way of solving the problem exists.",
+ "related": [
+  "MONIAC",
+  "Analytical Engine",
+  "Punched Card",
+  "Colossus Computer",
+  "ENIAC"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 13:42:51",
+ "gate_problems": [],
+ "fix_notes": [
+  "CORRECTED: Lukyanov worked on thermal power plants and heating networks -> Eine Quelle: Anlass Temperaturrisse in Beton bei Eisenbahnbrückenpfeilern; er arbeitete Ende der 1920er im Eisenbahnbau. (Quelle: https://www.amusingplanet.com/2019/12/vladimir-lukyanovs-water-computer.html, https://en.wikipedia.org/wiki/Water_integrator)",
+  "CORRECTED: Built 'in the 1930s'; first model 1936; output as graphs on paper -> 1936 bestätigt; 'Papierkurven' nicht belegt, gestrichen; 1941 modulare Bauweise. (Quelle: https://en.wikipedia.org/wiki/Water_integrator)",
+  "CORRECTED: Never mass-produced; into the 1950s -> Serienfertigung ab 1955 (Rjasan, IGL), Export CSSR, Polen, Bulgarien, China; Einsatz bis in die 1980er. (Quelle: https://en.wikipedia.org/wiki/Water_integrator)",
+  "REMOVED: Stalin Prize ('year not certain') -> Preis nicht bestätigt; als unbestätigt gekennzeichnet. (Quelle: keine)",
+  "CORRECTED: Used for power stations/heating -> Belegt: Karakum-Kanal (1940er), BAM (1970er), Geologie, Bergbau, Metallurgie, Raketenbau. (Quelle: https://en.wikipedia.org/wiki/Water_integrator)"
+ ],
+ "fixed_by": "sonnet, Faktencheck per WebSearch (Schaufenster-30)",
+ "fixed_at": "2026-12-27 14:13:03"
+}

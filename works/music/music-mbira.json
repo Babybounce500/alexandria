@@ -1,0 +1,25 @@
+{
+ "id": "music-mbira",
+ "title": "Mbira",
+ "path": [
+  "Music",
+  "Instruments of the World",
+  "Mbira"
+ ],
+ "tier": "normal",
+ "markdown": "The mbira is a lamellaphone, an instrument whose sound comes from plucked metal tongues fixed to a board. It belongs to the Shona people of Zimbabwe, where it has accompanied ceremonies and gatherings for centuries. Its defining feature is the set of metal keys, each tuned to a different note and played with the thumbs and index fingers.\n\n## How the instrument sounds\n\nThe mbira consists of between twenty and twenty-four metal tongues mounted on a hardwood soundboard. Each tongue is fixed at one end and left free at the other, so that pressing and releasing it makes the metal vibrate. The board itself acts as a resonator, and players often place the instrument inside a large dried gourd to make the sound louder and fuller. Bottle caps or small shells wired to the soundboard add a buzzing rattle that blends with the notes. The player holds the board with both hands and plucks the keys with the thumbs and index fingers, producing two or more notes at once. Because the keys are arranged in alternating groups, the hands can weave separate melodic lines that cross and answer each other.\n\n## Tuning and the music played\n\nDifferent Shona communities use different tunings, and no single standard pitch governs all mbiras. The most common forms are the nyunga nyunga, with fifteen keys, and the nhare, with more keys and a deeper range. Players learn pieces by ear, and each composition follows a repeating cycle in which several parts interlock. One hand may keep a steady pattern while the other adds variations, so that the music changes gradually without ever stopping. The repertoire includes songs for entertainment and pieces associated with particular occasions. Because the instrument is quiet, it suits small rooms and outdoor gatherings rather than large halls.\n\n## The instrument in ceremony\n\nAmong the Shona, the mbira is central to the bira, an all-night ceremony at which families call on ancestral spirits. Players perform set pieces while participants sing, clap and dance, and some people become possessed by the spirits being invited. The music is therefore not merely entertainment but a means of addressing the dead and asking for guidance or rain. The instrument is also played at weddings, funerals and social events, where the mood is lighter. Missionaries in the colonial era sometimes discouraged the mbira because of its link to ancestral religion, yet the practice survived in rural areas and later re-emerged in towns.\n\n## From village to stage\n\nIn the 1950s the instrument maker and teacher Dumisani Maraire began to teach the nyunga nyunga outside Zimbabwe, first in the region and later at the University of Washington in the United States. His work introduced the mbira to students who had never heard African lamellaphones, and several of them became teachers and builders themselves. At the same time, Zimbabwean musicians such as Thomas Mapfumo adapted mbira patterns to electric guitars and drums, creating a style called chimurenga music. Modern makers now use spring steel from old car seats or bicycle spokes, and some instruments are fitted with pickups for amplified performance. The basic design, however, remains close to the older wooden boards.\n\n## Instruments it resembles\n\nOther African lamellaphones include the kalimba, a modern commercial version with fewer keys and a simpler tuning, and the sanza, found in several central African societies. The balafon, also listed among related titles, is a wooden-keyed xylophone with gourd resonators, so it shares the African idiophone family but not the plucked-tongue principle. The steelpan, another listed title, is a tuned drum from Trinidad whose notes are hammered into a metal surface rather than cut as free tongues. None of these instruments has the mbira’s combination of a hand-held soundboard, alternating thumb keys and interlocking cyclical music.",
+ "related": [
+  "Balafon",
+  "Steelpan",
+  "Berimbau",
+  "Djembe",
+  "Instruments",
+  "Bicycle"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 13:43:22",
+ "gate_problems": []
+}

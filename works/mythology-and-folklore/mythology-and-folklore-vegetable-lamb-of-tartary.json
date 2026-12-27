@@ -1,0 +1,25 @@
+{
+ "id": "mythology-and-folklore-vegetable-lamb-of-tartary",
+ "title": "Vegetable Lamb of Tartary",
+ "path": [
+  "Mythology and Folklore",
+  "European Folklore",
+  "Vegetable Lamb of Tartary"
+ ],
+ "tier": "normal",
+ "markdown": "The Vegetable Lamb of Tartary is a legendary plant said to grow in Central Asia and bear living lambs from its stem. Medieval and early modern writers treated it as a real plant, though modern scholars classify it as a fable. The story probably grew from confused reports of cotton plants and dried fern rhizomes.\n\n## The legend as it was told\n\nIn the usual version, a plant grows in Tartary with a stem like a gourd. At the top of the stem hangs a small lamb, complete with bones, blood and wool, connected to the plant by a navel-like cord. The lamb grazes on the grass around it. When the nearby grass is eaten, the lamb dies, and the plant withers. Some versions say wolves can reach the lamb only by cutting the stem, while others describe the creature as unable to move far from its root. The tale served as an explanation for how an animal could be part plant, and it appeared in bestiaries and travel accounts as a wonder of the East.\n\n## Early written records\n\nOne of the earliest clear records comes from the fourteenth-century traveler John Mandeville, whose book describes a plant in the East that bore gourds containing tiny lambs. In the sixteenth century, the Austrian scholar Sigismund von Herberstein wrote about reports from Muscovy concerning a Scythian plant that produced a lamb. The English writer John Parkinson discussed the vegetable lamb in his 1640 botanical work, treating it as a plant reported from distant lands. These authors were repeating second-hand stories rather than describing something they had seen themselves, and their accounts differ on where the plant grew and how the lamb was attached.\n\n## Cotton and the fern\n\nThe most likely source is the cotton plant, whose burs open to reveal white fibres that can look like wool from a distance. Travellers unfamiliar with cotton may have described the plant as bearing lambs. Another candidate is the woolly fern Cibotium barometz, whose thick, hairy rhizome, when stripped of its leaf bases, can resemble a small skinned lamb with four stubby legs. The scientific name barometz itself comes from the Persian word for lamb. Neither explanation is proven, but both fit the details in old accounts better than an actual animal-plant hybrid.\n\n## Belief and doubt\n\nFor centuries the vegetable lamb occupied a grey area between fact and fable. Some scholars accepted it because distant plants and animals were genuinely strange to Europeans, while others doubted that a plant could nourish an animal through a shared cord. By the eighteenth century, botanists generally classed it with other travellers' tales. Modern scholars regard it as a legend rather than a zoological fact, though they disagree on whether a single traveller invented it or whether it grew from garbled reports of real plants.\n\n## Later life\n\nThe legend survived in encyclopedias, dictionaries of plants and books of curiosities long after botanists had dropped it. It has appeared in poetry and fiction as a symbol of impossible hybrids, and it is still retold in collections of medieval marvels. Museums and botanical gardens sometimes display the woolly fern rhizome as the likely original of the story. The tale remains a standard example of how a second-hand description can harden into a believed fact when no one can check the distant place where it supposedly grows.",
+ "related": [
+  "Cotton",
+  "Mandrake Folklore",
+  "Pitcher Plant",
+  "Sensitive Plant",
+  "English",
+  "Poetry"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/curiosity-legend",
+ "created": "2026-12-27 13:40:47",
+ "gate_problems": []
+}

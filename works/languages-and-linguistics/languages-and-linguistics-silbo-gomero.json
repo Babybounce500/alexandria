@@ -1,0 +1,23 @@
+{
+ "id": "languages-and-linguistics-silbo-gomero",
+ "title": "Silbo Gomero",
+ "path": [
+  "Languages and Linguistics",
+  "Curiosities of Language",
+  "Silbo Gomero"
+ ],
+ "tier": "normal",
+ "markdown": "Silbo Gomero is a whistled form of Spanish spoken on La Gomera, one of the Canary Islands. Speakers replace ordinary speech with whistles that carry the vowels and consonants of Spanish across deep ravines. It is used by a small community of islanders and is taught in local schools to keep it alive.\n\n## How the whistles carry speech\n\nSilbo Gomero turns spoken Spanish into two whistled tones that rise and fall in pitch. The higher tone stands for the vowels i and e, while the lower tone stands for a and o; the vowel u is produced by moving between them. Consonants appear as breaks, changes in pitch direction or shifts in loudness. A listener who knows Spanish can therefore hear whole sentences in whistled form. The sound travels up to three kilometres across the island's steep valleys, far farther than a shouted voice.\n\n## A worked example\n\nTake the Spanish sentence \"¿Dónde está el agua?\" meaning \"Where is the water?\". A speaker whistles the stressed syllable of dónde with a rising pitch on the high tone for o, then drops to the low tone for e. The word está follows with a short break for the s and a steady low tone for a. The word el is rendered as a high tone for e, and agua moves from low a through high a to a final low a. Each consonant is shown by a pause or a sharp change in the whistle, so a trained listener hears the question clearly across a ravine.\n\n## History and setting\n\nShepherds on La Gomera developed the whistled speech long before modern roads, using it to send messages across the island's barrancos, the deep gorges that cut through the volcanic landscape. When Spanish settlers arrived after the fifteenth-century conquest, the local Guanche language faded, and shepherds adapted their whistling to Spanish instead. By the mid-twentieth century the practice was dying as telephones and roads spread. In 1999 the government of the Canary Islands made Silbo Gomero a compulsory subject in primary schools on La Gomera, and UNESCO added it to its list of intangible cultural heritage in 2009.\n\n## Real cases and comparison\n\nOn La Gomera, shepherds still use Silbo Gomero to call each other between fields and to warn of lost animals, while schoolchildren demonstrate it for visitors in towns such as Vallehermoso. In the Pyrenees, the village of Aas once had a whistled form of Basque used for similar mountain communication, but it has nearly disappeared. In Turkey, villagers in Kuşköy whistle Turkish across the Pontic Mountains, though mobile phones have sharply reduced its everyday use. All three systems adapt a spoken language to whistles, but only Silbo Gomero is taught as a school subject and protected by an international heritage listing.\n\n## Open questions and misunderstandings\n\nSilbo Gomero is not a separate language but a whistled version of Spanish, so a Spanish speaker who does not know the whistling code cannot understand it. Researchers disagree on how much of the original Guanche whistling survived in the modern system, because early records are thin. Some outsiders assume the whistles imitate birds, but islanders use them for ordinary conversation, news and warnings. Another common error is to think anyone can learn it quickly; producing clear consonants by whistle takes months of practice, and the island's dialect of Spanish shapes the sounds in ways that are still being documented.",
+ "related": [
+  "Whistled Language",
+  "Spanish",
+  "Drum Language",
+  "Click Consonant"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 13:43:07",
+ "gate_problems": []
+}

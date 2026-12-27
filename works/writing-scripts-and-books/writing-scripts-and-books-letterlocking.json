@@ -1,0 +1,25 @@
+{
+ "id": "writing-scripts-and-books-letterlocking",
+ "title": "Letterlocking",
+ "path": [
+  "Writing, Scripts and Books",
+  "Books and Writing Materials",
+  "Letterlocking"
+ ],
+ "tier": "normal",
+ "markdown": "Letterlocking is the practice of folding a letter sheet so that it becomes its own envelope, then sealing it shut with wax, thread or adhesive. The folds, slits and tucks were meant to show whether anyone had opened the letter before it reached its recipient. The technique was common in Europe and North America from the sixteenth century into the nineteenth century.\n\n## How a letter locks itself\n\nA letterlocker starts with a single sheet of paper that carries the message on one side. The sheet is folded into a small packet, often by folding the corners inward and then folding the whole sheet again. A slit cut in one corner can take a strip of the same paper, which is then threaded through and tucked back into itself. Sealing wax is dripped over the join and stamped with a signet ring or seal matrix. If the wax is broken or the paper strip pulled out, the tampering is visible.\n\nThe folds themselves can be the lock. In one common form, the corners are folded to the centre and the resulting flaps are tucked into slits cut in the sheet. No glue or string is needed, but opening the packet tears the paper. A worker judges the fold by the sharpness of the crease and by whether the packet lies flat without springing open.\n\n## Materials and tools\n\nThe paper must fold cleanly without cracking along the crease. Rag paper, made from linen or cotton rags, was the usual choice from the sixteenth to the eighteenth century because its long fibres withstand repeated folding. Thinner machine-made paper became common in the nineteenth century but tears more easily at the lock.\n\nSealing wax, a mixture of resin and pigment, softens when heated and hardens as it cools. A metal seal matrix pressed into the soft wax leaves a coat of arms, initials or a device that is hard to copy exactly. A knife cuts the slits, a bone folder creases the paper, and a thread or strip of paper may pass through the folds. The wax is a risk to the worker: it is melted over a flame or a charcoal brazier, so spills can burn the skin and the fumes can irritate the throat.\n\n## Evidence from surviving letters\n\nThe earliest well-documented examples come from early modern Europe. A letter locked by Queen Elizabeth I of England in 1573 survives in the Lambeth Palace Library, folded with a slit and sealed with wax. The Dutch statesman Johan de Witt used a complex spiral lock on letters in the 1660s, and Mary, Queen of Scots, sealed a letter the night before her execution in 1587 with a lock that required the paper to be torn to open.\n\nIn North America, letters from the American Revolution period often use the same spiral and tuck-and-slit forms. A collection of more than 2,600 locked letters from a seventeenth-century Dutch postal trunk, known as the Brienne collection, was studied by scholars in the 2010s and 2020s. X-ray microtomography let researchers read the contents without breaking the seals, showing how the locks related to the social rank of the sender.\n\n## Kinds of lock\n\nLetterlocks are sorted by how the sheet is closed. The spiral lock winds a strip of paper around the folded packet and tucks the end under itself. The tuck-and-slit lock folds flaps into slits cut in the paper. The triangle fold brings the corners to a point and seals them together. Some letters use several locks at once, with wax over a paper strip and a second seal over the flap.\n\nA finished piece can be read by looking at the closure. A spiral lock leaves a narrow paper tail wrapped around the packet. A tuck-and-slit lock shows small triangular flaps at the edges. Wax seals often carry an impression, while a lock without wax leaves only the paper folds. The number of folds and the position of the slits can suggest where and when the letter was written, though similar forms appear in several countries.\n\n## Decline and present study\n\nThe gummed envelope, mass-produced from the 1840s onward, made letterlocking unnecessary for everyday mail. By the late nineteenth century most private letters were sent in ready-made envelopes, and the old folds survived mainly in legal documents and ceremonial correspondence.\n\nScholars began to study letterlocking as a distinct field in the early twenty-first century, using the term for the whole range of folding and sealing techniques. Conservators now treat a locked letter as an object with evidence in its folds, not just as a text to be transcribed. The Brienne collection and the Elizabeth I letter remain two of the best-known bodies of evidence.",
+ "related": [
+  "Envelope",
+  "Bookbinding",
+  "Wax Tablet",
+  "Iron Gall Ink",
+  "Girdle Book",
+  "Cotton"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/technique-craft",
+ "created": "2026-12-27 13:41:42",
+ "gate_problems": []
+}

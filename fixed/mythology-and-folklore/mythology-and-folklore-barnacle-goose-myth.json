@@ -1,0 +1,34 @@
+{
+ "id": "mythology-and-folklore-barnacle-goose-myth",
+ "title": "Barnacle Goose Myth",
+ "path": [
+  "Mythology and Folklore",
+  "European Folklore",
+  "Barnacle Goose Myth"
+ ],
+ "tier": "normal",
+ "markdown": "The barnacle goose myth is a medieval European belief that barnacle geese grew from goose barnacles on driftwood rather than hatching from eggs. It treated a migratory bird as if it were a kind of shellfish. The belief took hold because the geese were never seen nesting, and it was repeated for centuries.\n\n## How the tale was told\n\nAccording to the story, barnacle geese began as barnacles clinging to timber floating in the sea. The shells opened, and birds emerged, feathered and ready to fly. Some versions said the birds grew on trees that hung over the water, and writers drew trees bearing geese as fruit. Because the birds were thought to come from wood and sea growth, some writers treated them as fish rather than fowl, which would have made them acceptable food during fasts.\n\n## The oldest written evidence\n\nThe earliest detailed account comes from Gerald of Wales, who wrote his Topographia Hibernica after a trip to Ireland in 1183 to 1186 and published it around 1187 to 1188. He described geese forming from fir wood in the sea and claimed to have seen more than a thousand embryos. Alexander Neckam, who died in 1217, described a bird called the bernekke arising from fir wood soaked in the sea. He does not mention any papal ruling. Later bestiaries copied the idea with pictures of trees bearing birds. John Gerard's Generall Historie of Plantes of 1597 refers to the goose tree, barnakle tree or tree bearing geese and repeats the account. These authors were not trying to deceive; they were reporting what they had been told, and they had no way to see the real nesting sites.\n\n## What observers actually saw\n\nBarnacle geese breed in the high Arctic, in places such as Greenland and Spitsbergen, far from medieval observers. They return to Britain, Ireland and the Low Countries each autumn, appearing in flocks as if from nowhere. Goose barnacles, meanwhile, hang from driftwood on long stalks, and their feathery feeding limbs resemble small plumes. A person who found a log covered in barnacles and then saw geese on the shore could easily link the two. The error lasted because the true nesting grounds were remote and because authority repeated what experience could not check.\n\n## The church and the fast days\n\nMany modern accounts say that Pope Innocent III banned eating barnacle geese in Lent at the Fourth Lateran Council in 1215. The council's records do not contain such a ban, and Kees van der Lugt argues that the Lent debate did not concern barnacle geese at all. The story is therefore a secondary legend about the myth, and it should not be quoted as a fact about the council. What is certain is that the myth was discussed in religious contexts because the classification of the animal could matter for food on fast days.\n\n## Decline of the belief\n\nCarl Linnaeus named the goose barnacle Lepas anatifera in 1758 and included the myth in an appendix, Animalia Paradoxa, which was dropped from later editions. Charles Darwin's monograph on barnacles of 1851 is described as the first rigorous scientific rejection of the idea. Late nineteenth-century research on migration showed that the geese nest in Greenland and northern Scandinavia. Older versions continued as folklore even after naturalists rejected them.\n\n## Why it survived\n\nThe myth lasted because it solved several problems at once. It explained where the geese came from, it suited the categories of fast-day food, and it matched what people could see on a beach. It also travelled well in bestiaries and sermons, where a strange animal made a memorable lesson. Barnacle geese hatch from eggs like other geese, and the phrase barnacle goose survives as a shorthand for a belief accepted because it is convenient rather than because it is true.",
+ "related": [
+  "Medieval Bestiary",
+  "Barnacle",
+  "Bird Migration",
+  "Mandrake Folklore",
+  "Middle Ages"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/curiosity-legend",
+ "created": "2026-12-27 13:40:15",
+ "gate_problems": [],
+ "fix_notes": [
+  "CORRECTED: Innocent III 1215 verbot Barnacle-Gänse an Fastentagen; Council of Basel 1431 wiederholte das -> Verbot ist in den Konzilsakten nicht belegt (van der Lugt); Basel 1431 ohne Beleg gestrichen. (Quelle: https://en.wikipedia.org/wiki/Barnacle_goose_myth)",
+  "CORRECTED: Gerald of Wales 'around 1187', Irland-Besuch -> Reise 1183-1186, Veröffentlichung um 1187-88; behauptete mehr als tausend Embryonen gesehen zu haben. (Quelle: https://en.wikipedia.org/wiki/Barnacle_goose_myth)",
+  "CORRECTED: Alexander Neckam repeated ... (um 1215) -> Neckam (gest. 1217) beschreibt die 'bernekke'; erwähnt kein päpstliches Verbot. (Quelle: https://en.wikipedia.org/wiki/Barnacle_goose_myth)",
+  "REMOVED: 1555 Olaus Magnus: Gänse legen Eier; Bacon und Ray hielten es für falsch -> Nicht belegt, gestrichen. (Quelle: keine)",
+  "CORRECTED: Arctic exploration made nests impossible to ignore (17. Jh.) -> Ersetzt durch Linné (Animalia Paradoxa), Darwins Rankenfüßer-Monografie 1851, Zugforschung des späten 19. Jh. (Quelle: https://en.wikipedia.org/wiki/Barnacle_goose_myth)",
+  "CONFIRMED: Gerard 1597 'Goose tree' -> Bestätigt. (Quelle: https://en.wikipedia.org/wiki/Barnacle_goose_myth)"
+ ],
+ "fixed_by": "sonnet, Faktencheck per WebSearch (Schaufenster-30)",
+ "fixed_at": "2026-12-27 14:10:53"
+}

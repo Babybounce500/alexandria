@@ -1,0 +1,25 @@
+{
+ "id": "writing-scripts-and-books-rongorongo",
+ "title": "Rongorongo",
+ "path": [
+  "Writing, Scripts and Books",
+  "Scripts of the World",
+  "Rongorongo"
+ ],
+ "tier": "normal",
+ "markdown": "Rongorongo is a set of glyphs carved on wooden tablets from Rapa Nui, also called Easter Island, in the southeastern Pacific Ocean. No one has read them with certainty, and scholars do not agree whether they record language or serve as mnemonic signs. About two dozen objects survive, most held in museums outside the island.\n\n## What the glyphs look like\n\nThe signs are incised into wood with stone tools or shark teeth. They show human figures, birds, fish, plants, canoes and abstract shapes, drawn in a small and consistent style. Most tablets are made of toromiro wood, though some use driftwood or other local timber. The writing runs in lines that reverse direction at the end of each row, so the reader turns the tablet between lines. This method is called reverse boustrophedon. Some tablets were also used as reimiro, ornaments worn around the neck, which means the carving may have had a display purpose as well as a recording one.\n\n## How the tablets were found\n\nMost surviving tablets left Rapa Nui in the nineteenth century, carried away by missionaries, traders and naval officers. One tablet is in the collection of the Congregation of the Sacred Hearts of Jesus and Mary, another reached the Bishop Museum in Honolulu, and others are in Paris, London, Washington and Santiago. Catholic missionaries arrived on the island in 1866, and by then the islanders had already suffered slave raids and introduced disease. Few Rapa Nui people could explain the tablets to outsiders, and those who tried gave conflicting accounts. Because the objects were removed without records of where each was found, archaeologists cannot link them to particular houses or sites.\n\n## Attempts at reading\n\nScholars have compared the glyphs with the island's oral chants, genealogies and creation stories, but no translation has won acceptance. Some researchers treat the signs as a true writing system that records spoken Rapa Nui; others call them proto-writing or a memory aid for recitation. A small number of tablets contain a sequence that may be a lunar calendar, but this reading rests on resemblance rather than decipherment. The script has no known ancestor and no known descendant, so there is no bilingual inscription to act as a key, as the Rosetta Stone did for Egyptian hieroglyphs. Without such a key, every proposed reading remains a hypothesis.\n\n## What the tablets may have recorded\n\nIf the glyphs do encode language, they may have listed genealogies, chants, navigation instructions or ritual formulas. Some tablets show repeated sequences that could be refrains or names, while others mix figures in ways that resemble narrative scenes. The small surviving corpus makes it hard to tell whether the signs stand for words, syllables or ideas. The decline of the tradition is tied to the population collapse of the nineteenth century, when slave raiders took many islanders away and missionaries discouraged older practices. Whether any islanders still read the glyphs after that point is unknown.\n\n## Why the script matters\n\nRongorongo is one of the few writing systems invented without a clear model from another literate society, if it is writing at all. It stands beside the Indus script and the scripts of Easter Island's neighbours as a case of independent invention under debate. The tablets also show how colonial collecting removed cultural objects from their communities, leaving gaps that later scholars cannot fill. For the Rapa Nui people, the glyphs are part of a heritage whose meaning remains open.",
+ "related": [
+  "Boustrophedon",
+  "Linear B",
+  "Indus Script",
+  "Nüshu",
+  "Egyptian Hieroglyphs",
+  "Writing Systems"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 13:41:20",
+ "gate_problems": []
+}

@@ -1,0 +1,25 @@
+{
+ "id": "biology-and-nature-diving-bell-spider",
+ "title": "Diving Bell Spider",
+ "path": [
+  "Biology and Nature",
+  "Insects, Spiders and Small Creatures",
+  "Diving Bell Spider"
+ ],
+ "tier": "normal",
+ "markdown": "The diving bell spider (*Argyroneta aquatica*) is the only spider that spends almost its whole life under water. It lives in slow-moving ponds and canals across Europe and parts of Asia, where it builds a silk chamber filled with air. This underwater air supply lets it breathe, rest and raise its young without surfacing for long periods.\n\n## A spider that lives under water\n\nMost spiders die quickly if they are submerged, but this species is adapted to ponds, lakes and slow streams with plenty of underwater plants. It is small, with females reaching about fifteen millimetres in body length and males slightly larger. Its abdomen is covered in fine hairs that trap a layer of air against the body when it dives, giving it a silvery sheen. It hunts underwater prey such as small insects and crustaceans, and it mates and lays eggs beneath the surface. It only leaves the water to moult or to move to a new pond.\n\n## Building the diving bell\n\nThe spider spins a sheet of silk between submerged plant stems and anchors it at the edges. It then goes to the surface, traps a bubble of air against the hairs on its abdomen and legs, and carries the bubble down. It releases the air inside the silk sheet, where it collects as a dome-shaped chamber. The spider repeats the trips until the bell is large enough to enter. Oxygen dissolves into the air from the surrounding water, while carbon dioxide drifts out, so the bell can act like a physical gill. The spider must still add fresh air from time to time, especially on warm days when its need for oxygen rises.\n\n## Feeding, mating and young\n\nThe female spends most of her life inside her bell, rushing out to seize prey that brushes against the silk or swims nearby. She brings captured insects back into the air chamber to eat them. The male builds a smaller bell nearby and visits the female's chamber to mate. After mating, the female lays her eggs inside the bell and guards the egg sac until the spiderlings hatch. The young remain in the bell for a short period before spinning their own tiny chambers and hunting for themselves. Cannibalism among siblings has been observed in captivity, though it is unclear how often it happens in the wild.\n\n## Enemies and hazards\n\nFish, frogs and water birds prey on the spider when it leaves the bell or when the chamber is torn. A damaged bell loses its air and forces the spider to rebuild quickly or risk drowning. Pond drainage, pollution and the loss of underwater vegetation remove both its hunting grounds and its anchor points. Because the species depends on still or slow-moving water with plant cover, it has disappeared from some regions where wetlands were drained in the twentieth century. It is not listed as globally threatened, but local populations are patchy and vulnerable to habitat change.\n\n## Name and study\n\nThe species was first described by the Swedish naturalist Carl Clerck in 1757. Its scientific name means \"silver net,\" referring to the air film on its body. Early naturalists debated whether the spider breathed through its skin or carried air down, and the diving bell was confirmed by direct observation in the nineteenth century. Modern studies have measured the gas exchange between the bell and the water, showing that the chamber can supply much of the spider's oxygen needs. It remains the best-known example of an air-breathing animal that constructs its own breathing space under water.",
+ "related": [
+  "Water Strider",
+  "Trapdoor Spider",
+  "Orb Web",
+  "Army Ant",
+  "Monarch Butterfly",
+  "Silkworm"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 13:42:12",
+ "gate_problems": []
+}

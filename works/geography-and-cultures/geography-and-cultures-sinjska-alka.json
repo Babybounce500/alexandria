@@ -1,0 +1,23 @@
+{
+ "id": "geography-and-cultures-sinjska-alka",
+ "title": "Sinjska Alka",
+ "path": [
+  "Geography and Cultures",
+  "Festivals and Customs",
+  "Sinjska Alka"
+ ],
+ "tier": "normal",
+ "markdown": "Sinjska Alka is an equestrian tournament held each August in Sinj, a town in inland Dalmatia, Croatia. Riders on horseback gallop at full speed and try to strike a small iron ring hanging from a rope with a lance. The event commemorates the defence of Sinj against an Ottoman siege in 1715 and has been protected by UNESCO as intangible cultural heritage since 2010.\n\n## The ring and the lance\n\nThe Alka consists of two concentric iron rings joined by three bars, suspended across the main street at a height of about three metres. The rider must hit the centre ring with a wooden lance while galloping at full speed. A hit in the centre scores three points, the middle ring two points and the outer ring one point. The rider who collects the most points over three rounds wins the tournament. The course is about 160 metres long, and the rider has only seconds to aim before passing beneath the ring.\n\n## Who may ride\n\nOnly men born in the Sinj region may take part, and they must belong to one of the local Alka societies. Each rider wears a historical uniform of red jacket, white trousers, black boots and a plumed hat. The horses are local animals trained to run straight through a crowd while the rider leans to one side to strike. A squire rides beside each competitor to hand him a fresh lance after each attempt. Women are not permitted to compete as riders, though they take part in the organisation and the surrounding festivities.\n\n## The day of the tournament\n\nThe tournament opens with a procession through the town, led by the alkar, the commander of the event, and followed by the riders in formation. The main competition takes place on the Sunday nearest to 18 August, the anniversary of the lifting of the 1715 siege. Before the first ride, a mass is held in the Franciscan monastery, which preserves relics from the siege. Spectators line both sides of the street, and the town fills with visitors from across Croatia and abroad.\n\n## History and meaning\n\nThe tournament recalls the defence of Sinj by about seven hundred townspeople and soldiers against an Ottoman force estimated at several thousand in August 1715. The Venetians, who ruled Dalmatia at the time, credited the victory to the intercession of the Virgin Mary, whose icon is kept in the local monastery. The first organised Alka in its present form dates to the early nineteenth century, though the custom may be older. It was suspended during the Second World War and revived afterwards. Participants describe it as a mark of local identity and continuity, while historians note that its present shape was fixed in the nineteenth and twentieth centuries.\n\n## Protection and debate\n\nUNESCO inscribed Sinjska Alka on the Representative List of the Intangible Cultural Heritage of Humanity in 2010. The town limits the number of riders each year to preserve the quality of the horses and the safety of the course. Some critics have questioned the exclusion of women from riding and the restriction to men born in the region, while organisers say the rules protect a specific local heritage. The tournament draws thousands of visitors each year, and local authorities manage the crowds with barriers and ticketed stands.",
+ "related": [
+  "Carnival of Rijeka",
+  "Up Helly Aa",
+  "Naadam",
+  "Tournament (Medieval)"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/culture-practice",
+ "created": "2026-12-27 13:43:33",
+ "gate_problems": []
+}

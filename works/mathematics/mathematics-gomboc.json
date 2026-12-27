@@ -1,0 +1,25 @@
+{
+ "id": "mathematics-gomboc",
+ "title": "Gömböc",
+ "path": [
+  "Mathematics",
+  "Curious and Marginal Mathematics",
+  "Gömböc"
+ ],
+ "tier": "normal",
+ "markdown": "The Gömböc is a convex, homogeneous three-dimensional body with exactly one stable and one unstable point of equilibrium. It was first constructed in 2006 by the Hungarian mathematicians Gábor Domokos and Péter Várkonyi. If placed on a flat surface, it always returns to the same resting position, no matter how it is tipped.\n\n## The two balance points\n\nA body resting on a plane can be in stable equilibrium, where a small push makes it return to rest, or in unstable equilibrium, where any push makes it move away. A sphere has infinitely many such points, while an ordinary pebble usually has several stable ones. The Gömböc has one of each, which makes it a mono-monostatic body. The stable point is the single position in which it can rest without toppling, and the unstable point is the single position in which it can balance perfectly but falls at the slightest disturbance.\n\n## Why the shape works\n\nThe body must be convex, meaning that any line segment joining two points inside it lies entirely inside it, and homogeneous, meaning its mass is spread evenly throughout. Domokos and Várkonyi proved that such a body cannot exist in two dimensions and that in three dimensions its surface must satisfy strict curvature conditions. The stable point lies at the bottom of a shallow, rounded depression, while the unstable point sits on a narrow ridge. Every other point on the surface sends the body rolling toward the stable one, so its motion is predictable even though the shape looks irregular.\n\n## From proof to object\n\nThe mathematicians published their existence proof in 2006, showing that the shape was mathematically possible but not giving a practical form. They then worked with engineers to turn the equations into a manufacturable object, because the required surface tolerances are extremely tight. The first physical Gömböc was made later that year from polished metal, and examples have since been produced in materials including plexiglass and aluminium. Each one must be machined to within a few hundredths of a millimetre, or the extra flat spots create additional balance points and destroy the property.\n\n## What it is good for\n\nThe Gömböc has no standard industrial use, but it serves as a physical example in geometry and mechanics courses. Domokos has also suggested that the shape helps explain how some tortoises with high-domed shells can right themselves after turning over: their shell geometry creates a single stable resting position, so a small movement of the legs rolls the animal back onto its feet. The connection remains a hypothesis rather than a proven biological rule, and the mathematics does not claim that real shells are perfect Gömböcs.\n\n## Copies and limits\n\nSeveral universities and museums now hold Gömböcs, and small versions are sold as mathematical objects. A body with uniform density is essential; adding a weight inside would create new equilibrium points and spoil the effect. The shape also works only on a flat horizontal plane, and air resistance or a soft surface can change its behaviour. It is not a perpetual-motion device: friction eventually brings it to rest at the single stable point.",
+ "related": [
+  "Reuleaux Triangle",
+  "Fractal",
+  "Four Colour Theorem",
+  "Mathematics",
+  "Aluminium",
+  "Geometry"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 13:41:57",
+ "gate_problems": []
+}

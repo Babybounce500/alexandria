@@ -1,0 +1,25 @@
+{
+ "id": "middle-ages-mali-empire",
+ "title": "Mali Empire",
+ "path": [
+  "Middle Ages",
+  "World Regions 500-1500",
+  "Mali Empire"
+ ],
+ "tier": "normal",
+ "markdown": "The Mali Empire was a West African state that ruled much of the western Sudan between the thirteenth and fifteenth centuries. It grew from the Mandinka heartland of the upper Niger River and controlled trade routes that carried gold, salt and kola nuts across the Sahara. Its rulers were Muslim, and its cities became centres of Islamic scholarship. The empire is best known for the wealth of Mansa Musa and for the libraries and mosques of Timbuktu.\n\n## Rise of the Mandinka\n\nSundiata Keita founded the Mali Empire after defeating the king of Sosso at the battle of Kirina around 1235. He united the Mandinka clans and took control of the gold fields of Bambuk and Bure, which had supplied the older kingdom of Ghana. Sundiata ruled from Niani, on the upper Niger, and established the Gbara, a council of elders and clan heads that advised the mansa. Oral tradition preserved his deeds in the Epic of Sundiata, performed by griots. The new state replaced smaller chiefdoms with a central authority that could raise armies and collect tribute. Sundiata converted to Islam while keeping ties to local religious practices, setting a pattern for later rulers.\n\n## Government and economy\n\nThe mansa ruled through governors who administered conquered provinces, while local chiefs kept their posts if they paid tribute and sent troops. The empire stretched from the Atlantic coast to the bend of the Niger, covering parts of modern Mali, Senegal, Guinea and Niger. Gold dust and nuggets were the main currency, with salt mined at Taghaza carried south in caravans. Traders paid duties at border towns, and the mansa kept a share of gold production. Arab writers such as al-Umari described Mali as richer than any neighbouring state, though their figures rest on second-hand reports. The economy also depended on millet and sorghum grown along the Niger floodplain, and on cattle herding in the drier north.\n\n## Mansa Musa and his pilgrimage\n\nMansa Musa, Sundiata’s grandnephew or grandson, ruled from about 1312 to 1337. In 1324 he travelled to Mecca with a caravan said to include thousands of attendants and a large quantity of gold. His spending in Cairo lowered the value of gold there for years, according to the Egyptian historian al-Maqrizi. On his return he brought back architects and scholars, including the Andalusian poet and architect al-Sahili. Musa built mosques in Timbuktu and Gao and made Islam a mark of royal status. He did not force conversion on his subjects, many of whom kept older beliefs. Stories of his pilgrimage reached Europe, where Mali appeared on fourteenth-century maps as a land of gold.\n\n## Timbuktu and scholarship\n\nTimbuktu grew from a seasonal camp into a walled city at the meeting point of river and desert routes. Under Musa and his successors it housed the Sankore mosque and madrasa, where scholars studied law, theology, astronomy and medicine. Private libraries collected manuscripts written in Arabic and in African languages using Arabic script. The fourteenth-century traveller Ibn Battuta visited Mali around 1352 and praised the safety of its roads and the strictness of its justice. Scholars from North Africa came to teach, while local families copied books by hand. Timbuktu never had a single university in the European sense, but its mosques and private homes functioned as schools for generations.\n\n## Decline and succession\n\nAfter Musa’s death, the empire remained large but weaker. Successors struggled to control distant provinces, and the Tuareg seized Timbuktu around 1433. The Songhai, centred at Gao, broke away and expanded westward, taking over Mali’s trade routes and gold fields. By the late fifteenth century Mali had shrunk to its Mandinka heartland, though the mansa still ruled from Niani. Portuguese sailors reached the West African coast in the 1440s and began trading directly with coastal peoples, bypassing the desert caravans that had enriched Mali. The empire faded rather than fell in a single battle, and its memory survived in oral tradition and in the Arabic chronicles of visitors who had seen its cities at their height.",
+ "related": [
+  "Mansa Musa",
+  "Songhai Empire",
+  "Kingdom of Ghana (Wagadu)",
+  "Swahili City-States",
+  "Epic of Sundiata",
+  "Ibn Battuta"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 13:41:36",
+ "gate_problems": []
+}

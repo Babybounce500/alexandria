@@ -1,0 +1,32 @@
+{
+ "id": "modern-history-great-emu-war",
+ "title": "Great Emu War",
+ "path": [
+  "Modern History",
+  "Lesser-Told Events",
+  "Great Emu War"
+ ],
+ "tier": "normal",
+ "markdown": "The Great Emu War was a military operation against emus in the Campion district of Western Australia from 2 November to 10 December 1932. Soldiers armed with two Lewis machine guns were sent to protect wheat farms from large numbers of birds. The emus scattered whenever the troops approached, and the operation ended without solving the problem. It became a standing joke about the limits of military force against wildlife.\n\n## Wheat farmers after the war\n\nMany wheat farmers in the district were former soldiers who had been given farmland after the First World War. The Great Depression began in 1929 and wheat prices fell, and the farmers were struggling. About 20,000 emus moved into cultivated land, where they damaged crops and fences, and the broken fences let rabbits in. A deputation of ex-soldiers asked the defence minister, Sir George Pearce, for machine guns. He agreed on conditions: the Western Australian government would pay for the transport of the troops, and the farmers would supply food, accommodation and payment for the ammunition.\n\n## The first attempt\n\nMajor Gwynydd Purves Wynne-Aubrey Meredith led the operation, with Sergeant S. McMurray and Gunner J. O'Halloran. They had two Lewis guns and 10,000 rounds. Rain delayed the start until 2 November. On 4 November the soldiers set an ambush near a dam, where they met more than a thousand emus. The gun jammed after twelve birds had been killed, and the rest ran off. Estimates of the total number killed in this first phase range from 50 to 500, with the higher figure coming from the settlers. Meredith's official report recorded no casualties among his men. Pearce withdrew the troops on 8 November after negative press coverage in the local newspapers.\n\n## The second attempt\n\nUnder pressure from farmers and from the premier of Western Australia, a second attempt was approved by 12 November and began on 13 November. About 40 emus were killed in the first two days, and by early December the rate was roughly 100 a week. Meredith was recalled on 10 December. In his final report he claimed 986 confirmed kills from 9,860 rounds, that is ten rounds for each confirmed kill, and he said that 2,500 wounded birds had died later. The historian Greg Beyer calls this figure highly disputed and likely inflated. The ornithologist Dominic Serventy described how the emus dispersed like guerrillas, which made the military equipment uneconomic. Meredith himself compared the birds to Zulus, saying that even dum-dum bullets could not stop them. Some conservationists in the United Kingdom protested against the cull.\n\n## Aftermath\n\nFarmers asked for military help again in 1934, 1943 and 1948, and the government refused each time. A bounty system, in place since 1923, continued, and 57,034 bounties were claimed over six months in 1934. Fencing to keep pests out became a popular solution. In 1950 half a million rounds of .303 ammunition were released to farmers.\n\n## A story that grew\n\nThe episode became an internet meme in the 2010s. A parody trailer made in 2018 led to a film shown at the Monster Fest in 2023, and a feature film announced in 2021 had not begun filming as of 2026. The Great Emu War is a case where the telling has grown larger than the facts. It was a small operation of three soldiers and two guns, and its fame comes from the contrast between a machine gun and a flightless bird. The numbers in Meredith's report are the main evidence, and they should be read with the caution that historians apply to them.",
+ "related": [
+  "Cod Wars",
+  "Great Molasses Flood",
+  "World War I",
+  "Great Depression"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/event",
+ "created": "2026-12-27 13:43:32",
+ "gate_problems": [],
+ "fix_notes": [
+  "CORRECTED: Only a handful of emus killed -> Erste Phase 50-500 (12 beim ersten Hinterhalt); Meredith meldete 986 (9.860 Schuss) plus 2.500 Verwundete, von Historikern als überhöht bezeichnet. (Quelle: https://en.wikipedia.org/wiki/Emu_War)",
+  "CORRECTED: Operation withdrawn 10 December; Pearce said in parliament emus won -> Abzug 8. November (erste Phase), zweite Phase 13.11.-10.12.; Pearce-Zitat ohne Beleg gestrichen. (Quelle: https://en.wikipedia.org/wiki/Emu_War)",
+  "CORRECTED: Bounties 'tens of thousands' -> Bounty-System seit 1923; 57.034 Prämien in sechs Monaten 1934; Anträge 1934, 1943, 1948 abgelehnt. (Quelle: https://en.wikipedia.org/wiki/Emu_War)",
+  "CORRECTED: Names: Meredith 'G. P. W.' -> Major Gwynydd Purves Wynne-Aubrey Meredith, Sgt. McMurray, Gunner O'Halloran, zwei Lewis-Gewehre, 10.000 Schuss. (Quelle: https://en.wikipedia.org/wiki/Emu_War)",
+  "CONFIRMED: Campion, 2 Nov 1932 -> Bestätigt. (Quelle: https://en.wikipedia.org/wiki/Emu_War)"
+ ],
+ "fixed_by": "sonnet, Faktencheck per WebSearch (Schaufenster-30)",
+ "fixed_at": "2026-12-27 14:13:59"
+}

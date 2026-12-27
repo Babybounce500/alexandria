@@ -1,0 +1,25 @@
+{
+ "id": "textiles-and-dress-sea-silk",
+ "title": "Sea Silk",
+ "path": [
+  "Textiles and Dress",
+  "Fibres and Dyes",
+  "Sea Silk"
+ ],
+ "tier": "normal",
+ "markdown": "Sea silk is a textile fibre spun from the byssus threads that the pen shell Pinna nobilis secretes to anchor itself to the seabed. The threads are combed from the shell, cleaned, spun and woven into a fabric that glows with a golden sheen. The craft survives today only in a few hands on Sardinia, where it has been practised for centuries.\n\n## The animal and its threads\n\nPinna nobilis is a large bivalve mollusc that can reach more than a metre in length and lives upright in sandy seabeds of the Mediterranean. It fastens itself with byssus, a bundle of strong protein threads secreted by its foot. Each thread is fine, elastic and naturally golden, and the shell produces enough of them over its lifetime to supply a small amount of fibre. Harvesting the threads does not kill the animal if done carefully, but removing the shell from the seabed does. The species has suffered mass mortality from disease and habitat loss, and it is now protected across much of the Mediterranean.\n\n## From seabed to loom\n\nWorkers collect the byssus by hand, usually by diving, then wash it to remove salt and marine matter. The fibres are combed, twisted into yarn and woven on a narrow loom. Because the yield from one shell is small, a single scarf or shawl may require threads from many animals. The finished cloth is light, warm and lustrous, and it keeps its golden colour without dye. The process is entirely manual and cannot be scaled up, which is why sea silk has always been a luxury rather than a commodity.\n\n## History and rarity\n\nAncient writers mention a golden fabric from the Mediterranean that may have been sea silk, though identifying it precisely is difficult because the sources do not name the fibre. In Sardinia, the craft is associated with the island of Sant'Antioco, where families have kept the technique alive into the twenty-first century. Chiara Vigo, a weaver there, has continued the tradition and has spoken of receiving the knowledge through her family. Because the pen shell is protected, legal sea silk today can only come from existing stocks or from threads gathered before protection took effect, making new cloth almost impossible to produce.\n\n## Why it never became common\n\nSea silk never competed with silk from the silkworm or with wool because its supply was fixed by the size and number of shells, and because gathering the threads demanded diving skill and patience. A weaver could not simply order more fibre, as a silk merchant could order more cocoons. The fabric was valued for its colour and its story rather than for durability in everyday wear. As finer and cheaper textiles became available, sea silk retreated from fashion and survived only as a local craft and a curiosity for collectors.\n\n## Successors and substitutes\n\nNo true substitute reproduces the colour and texture of sea silk, though ordinary silk, mercerised cotton and synthetic fibres can be dyed gold to imitate its appearance. The decline of the pen shell means that even traditional weavers now work with limited material, and most pieces made today are small display items rather than garments. The craft endures as evidence of how a textile can be shaped by a single species and a single sea.",
+ "related": [
+  "Silk",
+  "Tyrian Purple",
+  "Lotus Silk",
+  "Spider Silk",
+  "Qiviut",
+  "Cashmere Wool"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 13:40:00",
+ "gate_problems": []
+}

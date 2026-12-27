@@ -85,3 +85,9 @@ Vorlage: `E:\AI-COURSE-LIVE` (`kunde.css`, `kopf.js`). Gleiche Tokens (Navy/Teal
 - **Barrierearmut**: Sprunglink, ARIA, Fokus-Ring, `prefers-reduced-motion`, 44-px-Ziele.
 - **Schriften** (`web/fonts/`, lokal, kein CDN): Orbitron Variable (woff2), Lizenz **SIL OFL 1.1** (`web/fonts/OFL.txt`).
 - Tests: Selektor „verwandte Artikel“ im Test jetzt `.rel-grid .acard`.
+
+## Slides-Lesemodus
+Jede Artikelseite hat den Button "Als Slides lesen" (Taste S). Der Artikel wird clientseitig in `web/app.js` (`buildDeck`) aus dem vorhandenen Markdown in Folien zerlegt: Titelfolie, je Abschnitt Folien mit ca. 60-90 Wörtern (Tabellen, Listen, Code eigene Folie), Schlussfolie mit verwandten Artikeln und Prüfhinweis. Inhalt kommt aus demselben Whitelist-Renderer wie der Artikel (nur DOM-Methoden).
+- Route: `#/a/<id>/slides/<n>` (Browser-Zurück blättert zurück).
+- Tasten: Pfeile, Leertaste (Shift+Leertaste zurück), Bild auf/ab, Home/End, G oder T Inhaltsverzeichnis, F Vollbild, + / - Schriftgröße (wird gemerkt), Esc zurück zum Artikel, S ebenfalls beenden. Touch: Wischen; Klick auf die Ränder.
+- Gestaltung in `web/style.css` (Abschnitt "Folien-Lesemodus", Klasse `.slv`), Tests in `tools/alex_site_test.js`.

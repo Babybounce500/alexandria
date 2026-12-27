@@ -1,0 +1,23 @@
+{
+ "id": "modern-history-great-emu-war",
+ "title": "Great Emu War",
+ "path": [
+  "Modern History",
+  "Lesser-Told Events",
+  "Great Emu War"
+ ],
+ "tier": "normal",
+ "markdown": "The Great Emu War was a military operation against emus in Western Australia in late 1932. Soldiers armed with machine guns were sent to the Campion district after large flocks of the flightless birds damaged wheat crops during the harvest. The birds scattered whenever the troops approached, and the operation ended without reducing their numbers.\n\n## Wheat farmers after the war\n\nReturned soldiers from the First World War had taken up wheat farms around Campion and Walgoolan under soldier-settlement schemes. The Great Depression sent wheat prices down, and the government promised subsidies only if the farmers harvested a crop. Emus, which had moved inland from the scrub after breeding season, broke through fences and ate the standing grain. The farmers asked the defence minister, Sir George Pearce, for military help.\n\n## The first attempt\n\nMajor G. P. W. Meredith of the Seventh Heavy Battery of the Royal Australian Artillery led the operation, with two soldiers and two Lewis guns. The troops reached Campion on 2 November 1932 and tried to herd emus into range near a dam. The birds split into small groups and ran out of gun range, and one gun jammed after a few shots. The soldiers estimated that only a handful of emus were killed over several days.\n\n## The second attempt\n\nThe operation resumed on 13 November after rain had delayed it. Meredith set up an ambush near a dam where emus came to drink, but the birds stayed beyond range and the guns overheated. He then mounted one Lewis gun on a truck, hoping to chase the flocks, but the rough ground made the vehicle too unsteady to aim. The military withdrew on 10 December. Pearce later said in parliament that the emus had won.\n\n## What followed\n\nThe government refused further military action and instead offered a bounty on emus killed by hunters. Local farmers continued to shoot the birds, and records show that bounties claimed tens of thousands of emus in the following years. The episode became a symbol of the limits of military force against wildlife, though it had little effect on national policy.",
+ "related": [
+  "Cod Wars",
+  "Great Molasses Flood",
+  "World War II",
+  "Great Depression"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/event",
+ "created": "2026-12-27 13:43:32",
+ "gate_problems": []
+}

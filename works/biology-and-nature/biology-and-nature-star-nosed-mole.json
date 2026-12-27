@@ -1,0 +1,24 @@
+{
+ "id": "biology-and-nature-star-nosed-mole",
+ "title": "Star-Nosed Mole",
+ "path": [
+  "Biology and Nature",
+  "Mammals and Birds",
+  "Star-Nosed Mole"
+ ],
+ "tier": "normal",
+ "markdown": "The star-nosed mole (*Condylura cristata*) is a small mammal of eastern North America whose nose bears twenty-two pink, finger-like tentacles. It lives in wet meadows, marshes and the banks of slow streams, where it tunnels through soft soil. Its nose is one of the fastest touch organs known among mammals.\n\n## The star on its face\n\nThe tentacles ring the nostrils and are covered with tiny sensory organs called Eimer's organs. Each organ holds several nerve endings that respond to pressure and texture. The animal touches its surroundings constantly as it moves, sweeping the star back and forth over soil and water. The brain devotes a large area to the star, and the central tentacles are used most often. Scientists have mapped this brain region and found that it resembles the visual cortex of animals that hunt by sight.\n\n## Finding food by touch\n\nThe mole eats earthworms, aquatic insects, larvae and small crustaceans. It can identify and swallow prey in under a quarter of a second, faster than most mammals can react to a visual cue. Underwater it blows small bubbles onto objects and inhales them again, using the scent trapped in the bubble to follow a trail. This makes it one of the few mammals known to smell underwater. Its front feet are broad and clawed, shaped like paddles for digging through mud.\n\n## Tunnels and daily life\n\nIt digs shallow surface tunnels for feeding and deeper burrows for nesting and shelter. The nest is a chamber lined with dry grass and leaves, often below a log or hummock. It is active by day and night and does not hibernate. In winter it forages beneath the ice of ponds and streams. Females give birth to a litter of four to seven young in late spring. The newborn are hairless and their tentacles are folded against the face, opening within the first weeks of life.\n\n## Enemies and habitat\n\nOwls, hawks, foxes, mink and large fish take adults and young. The star-nosed mole ranges from the Atlantic coast west to the Great Lakes and north into parts of Canada. It needs moist soil and cannot survive in dry ground. Drainage of wetlands and the conversion of wet meadows to farmland have removed habitat in places, but the species remains widespread and is not listed as threatened.\n\n## Touch as fast as sight\n\nExperiments show that the mole decides whether an object is edible in about eight milliseconds after first contact. That speed approaches the time a human needs to recognize a simple image. Its touch system handles many separate points of information at once, rather than scanning one spot after another. Researchers study the animal to learn how brains process touch quickly, and to compare a touch-based world with a vision-based one.",
+ "related": [
+  "Naked Mole-Rat",
+  "Platypus",
+  "Echidna",
+  "Vampire Bat",
+  "Hoatzin"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 13:42:14",
+ "gate_problems": []
+}

@@ -1,0 +1,22 @@
+{
+ "id": "computing-and-programming-water-integrator",
+ "title": "Water Integrator",
+ "path": [
+  "Computing and Programming",
+  "Computing History and Curiosities",
+  "Water Integrator"
+ ],
+ "tier": "normal",
+ "markdown": "The Water Integrator is an analog computer built in the Soviet Union during the 1930s that solved differential equations by tracking the flow of water through glass tubes. Water levels stood for changing quantities, and the machine produced answers as graphs traced on paper. It was one of several hydraulic computers developed before electronic calculators made such devices obsolete.\n\n## What the machine computed\n\nThe Water Integrator solved differential equations, which describe how a quantity changes over time or across space. Such equations were central to designing dams, power stations and heating systems, where engineers needed to know how pressure, temperature or flow varied from one point to another. The machine handled equations with several variables at once, something that could take days to work out by hand. Its output appeared as curves drawn on moving paper, giving engineers a direct picture of how a system behaved under different conditions.\n\n## Water as the calculating medium\n\nThe computer consisted of a network of glass tubes, tanks, taps and pumps. Water flowed through the tubes at rates controlled by adjustable valves, and the height of water in each tank represented a number. As levels rose or fell, they changed the flow into connected tanks, so the physical movement of water mirrored the mathematical relationship between variables. A pen attached to a float traced the changing level onto paper, producing a continuous graph. Because water has weight and inertia, the machine responded smoothly rather than in discrete steps, which suited problems where change was gradual.\n\n## Vladimir Lukyanov and his team\n\nThe machine was designed by Vladimir Lukyanov, a Soviet engineer who worked on thermal power plants and heating networks. He led a small team at a research institute in Moscow, where they built the first working model in 1936. Lukyanov had seen earlier hydraulic calculators abroad, but his version was larger and more flexible, able to handle more complex equations than the small demonstration models he knew of. The team refined the design through the late 1930s and early 1940s, producing several improved versions. Lukyanov later received the Stalin Prize for the work, though the exact year of the award is not certain.\n\n## Use in Soviet engineering\n\nThe Water Integrator was used mainly in power engineering and construction. It helped calculate temperature distribution in the walls of thermal power stations, where heat moves unevenly through metal and brick. It also assisted in designing heating systems for buildings, where engineers needed to predict how water temperature dropped as it travelled through pipes. The machine could run the same calculation many times with different valve settings, letting engineers compare options quickly. Several units were built and kept in research institutes, but they were never mass-produced or sold commercially.\n\n## Successors and what replaced it\n\nHydraulic integrators were part of a wider family of analog computers that included the MONIAC, built in New Zealand to model national economies, and various electrical analog machines. Electronic analog computers using voltages instead of water appeared in the 1940s and 1950s, offering faster operation and easier reconfiguration. Digital computers eventually took over entirely, because they could be programmed for any calculation and gave exact figures rather than graphs. The Water Integrator remained in limited use into the 1950s, after which it was preserved as a curiosity of early computing.",
+ "related": [
+  "MONIAC",
+  "Analytical Engine",
+  "Punched Card"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 13:42:51",
+ "gate_problems": []
+}

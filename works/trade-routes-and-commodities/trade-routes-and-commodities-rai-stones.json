@@ -1,0 +1,25 @@
+{
+ "id": "trade-routes-and-commodities-rai-stones",
+ "title": "Rai Stones",
+ "path": [
+  "Trade Routes and Commodities",
+  "Money and Exchange Objects",
+  "Rai Stones"
+ ],
+ "tier": "normal",
+ "markdown": "Rai stones are large, flat discs of limestone used as money on Yap, an island in the western Caroline Islands of the Pacific Ocean. They range from small discs a few centimetres across to wheels more than three metres in diameter, with a hole in the centre. Their value depends on size, age, and the difficulty of bringing them to Yap.\n\n## Where the stone came from\n\nYap has no limestone, so the discs were quarried on Palau, some four hundred kilometres to the southwest. Yapese crews sailed there in bamboo rafts and small canoes, cut the stone with shell and stone tools, and shaped it into discs. The voyage back was dangerous, and men sometimes died at sea. Because the stone was hard to obtain and could not be forged locally, it became a store of wealth. The best stone was a pale, chalky limestone that weathered to a greenish colour.\n\n## How ownership changed\n\nA rai stone was too heavy to move after a sale, so the new owner simply acknowledged that the stone now belonged to him. The stone might remain outside the previous owner's house, or beside a village path, while everyone in the community remembered the transfer. Oral testimony served as the record of ownership. One famous stone was lost overboard during a storm while being brought from Palau; it lay on the seabed, yet the community still accepted it as valid money because witnesses agreed it had existed and changed hands.\n\n## What made one stone worth more\n\nSize mattered, but so did history. A stone that had cost many lives to bring back was worth more than one acquired easily. Stones linked to a famous chief or to a particular voyage carried extra prestige. The hole in the centre allowed a pole to be passed through so several men could carry a smaller disc, but the largest stones were never moved at all. Value was settled by negotiation between the parties, often for a major transaction such as a daughter's dowry, the purchase of land, or a political alliance.\n\n## Outside interest and decline\n\nIn the nineteenth century, foreign traders arrived with iron tools and began quarrying limestone on Palau more efficiently. One Irish-American, David O'Keefe, shipped large quantities of stone to Yap in the 1870s and 1880s in exchange for copra and other goods. The sudden increase in supply reduced the value of newly made stones, though older stones kept their standing. German administrators later regulated the trade, and by the early twentieth century German marks and other coins circulated alongside the stones. Rai stones continued to be used for ceremonial payments after that.\n\n## What remains today\n\nSome rai stones still stand outside houses and meeting houses on Yap, and they are exchanged at weddings and other important occasions. The United States dollar is the everyday currency, but the stones remain a symbol of wealth and identity. Their history shows that money does not have to be portable or scarce by nature; it only needs a community that agrees on its ownership and its worth.",
+ "related": [
+  "Cowrie Shell Money",
+  "Knife Money",
+  "Manilla (Money)",
+  "Maria Theresa Thaler",
+  "Tea Brick",
+  "Jiaozi (Banknote)"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 13:40:58",
+ "gate_problems": []
+}

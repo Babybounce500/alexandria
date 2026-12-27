@@ -1,0 +1,25 @@
+{
+ "id": "middle-ages-al-jazari",
+ "title": "Al-Jazari",
+ "path": [
+  "Middle Ages",
+  "Medieval People",
+  "Al-Jazari"
+ ],
+ "tier": "normal",
+ "markdown": "Al-Jazari was a Muslim engineer and craftsman who worked in the Artuqid court of southeastern Anatolia in the late twelfth and early thirteenth centuries. His surviving manuscript, The Book of Knowledge of Ingenious Mechanical Devices, describes about one hundred machines and gives instructions for building them. He is remembered for automata, water-raising devices and early programmable mechanisms.\n\n## Life at the Artuqid court\n\nAl-Jazari's full name was Badi' al-Zaman Abu al-'Izz ibn Ismail ibn al-Razzaz al-Jazari. He served the Artuqid rulers in Diyarbakir, a city on the Tigris in what is now southeastern Turkey, for several decades. His father had worked for the same dynasty before him. He completed his book in 1206 and dedicated it to the Artuqid ruler Nasir al-Din Mahmud. Little else is certain about his life, and no portrait or building by him survives.\n\n## The book and its machines\n\nThe Book of Knowledge of Ingenious Mechanical Devices is divided into six categories, including water clocks, vessels for drinking, fountains and machines for raising water. Each entry names the parts, explains how to assemble them and describes the effect. The surviving copies are illustrated manuscripts, some made more than a century after his death. The text mixes practical craft knowledge with geometry and the properties of water and air.\n\n## Water clocks and automata\n\nOne of his best-known devices is the elephant clock, a water-powered automaton in which a figure strikes a drum every half hour while a bird calls and a serpent moves. Another is the castle clock, about three and a half metres high, which displayed the zodiac and opened doors to reveal figures at each hour. His peacock fountain offered water for washing and then a towel, operated by floats and weights. These machines used water flowing at a controlled rate to move figures and mark time.\n\n## Raising water and programmable motion\n\nAl-Jazari described several pumps, including a double-acting suction pump driven by a water wheel and a crank-driven device that raised water for irrigation. He used the crankshaft to turn continuous rotation into back-and-forth motion, one of the earliest clear descriptions of the mechanism. Some of his fountains and musical automata used pegged drums, an early form of programming in which the position of pegs determined the sequence of movements.\n\n## Later reputation\n\nHis book circulated in manuscript among craftsmen and scholars in the Islamic world and reached Europe in translation centuries later. Modern engineers have rebuilt several of his designs from his drawings and found that they work as described. He stands alongside other medieval engineers such as the Banu Musa and al-Isfizari as a writer who recorded practical knowledge rather than only theory.",
+ "related": [
+  "Al-Khwarizmi",
+  "Al-Biruni",
+  "Ibn al-Haytham",
+  "Avicenna",
+  "Fibonacci",
+  "Gerbert of Aurillac"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/person",
+ "created": "2026-12-27 13:41:45",
+ "gate_problems": []
+}

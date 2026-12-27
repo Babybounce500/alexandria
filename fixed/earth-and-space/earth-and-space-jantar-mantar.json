@@ -1,0 +1,33 @@
+{
+ "id": "earth-and-space-jantar-mantar",
+ "title": "Jantar Mantar",
+ "path": [
+  "Earth and Space",
+  "Astronomy and Space Curiosities",
+  "Jantar Mantar"
+ ],
+ "tier": "normal",
+ "markdown": "Jantar Mantar in Jaipur, Rajasthan, is an open-air observatory built by Sawai Jai Singh II, the Rajput king who founded Jaipur. Its stone and masonry instruments measure time, predict eclipses, track stars and determine the height of celestial bodies, all by eye and without lenses. UNESCO inscribed it on the World Heritage List in 2010 and describes it as the most significant and best-preserved historic observatory in India.\n\n## Stone instruments for the sky\n\nJai Singh II built several observatories, and the first was in Delhi in 1724. The Jaipur observatory followed in 1728. It was completed in 1734, and construction continued at Jaipur until 1738. Most sources count 19 instruments at the site, though other counts give 22, of which 16 are masonry. The complex covers about 1.87 hectares, or roughly 18,700 square metres. The name Jantar Mantar comes from Sanskrit words that mean instrument and calculation. The instruments are fixed in place, which means that each is built for the latitude of Jaipur.\n\n## The Samrat Yantra\n\nThe largest instrument, the Vrihat Samrat Yantra, is the world's largest stone sundial. It is about 88 feet, or 27 metres, high, and its face is angled at 27 degrees, which is the latitude of Jaipur. It is claimed to tell time to about two seconds. In practice there are limits to this: the penumbra of the sun's edge can be up to 30 millimetres wide, which makes the scale's increments of one millimetre of little practical use, and subsidence has misaligned some instruments.\n\n## Other instruments and what they measured\n\nThe Jai Prakash Yantra consists of two hemispherical bowl-based sundials that let an observer move inside the instrument. The Ram Yantra is an upright structure used to find the sun's altitude and azimuth. The Chakra Yantra has four semicircular arcs that give the sun's declination at four set times, corresponding to noon at four observatories around the world. The Yantra Raj is a bronze astrolabe 2.43 metres across that is used once a year to calculate the Hindu calendar. Together the instruments were used to calculate the positions of the sun and moon, the timing of eclipses and the beginning of the seasons.\n\n## Reading the sky without lenses\n\nThe instruments are fixed to the ground because their scales are marked on the structures themselves. An observer reads a shadow on a scale, or looks along an edge toward a star, and notes the position against a marked arc. A larger instrument can carry finer divisions, but the limit, as the sundial shows, is the blur of the sun's shadow, so a very large scale does not by itself give a very high precision.\n\n## Tables and sources\n\nJai Singh's astronomical tables, the Zij-i Muhammad Shahi, drew heavily on earlier work by Ulugh Beg and Philippe de La Hire, adjusted for precession and for the difference in longitude between Paris and Delhi. The tables had little significance outside India. The observatory therefore draws on Islamic, Indian and European astronomical work.\n\n## Restoration and protection\n\nAfter Jai Singh's death in 1743 observation declined. The site was restored under Ram Singh, with work completed in 1876, and again under Madho Singh II in 1901, and further restoration took place in 2006. It was declared a national monument in 1948. A visitor today finds the complex in the heart of Jaipur, near the City Palace, with paths between the instruments. The Samrat Yantra rises above the other structures, and on a sunny day its shadow can be seen moving across the scale.",
+ "related": [
+  "Tycho Brahe",
+  "Halley's Comet",
+  "Sundial",
+  "Stepwell"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/place",
+ "created": "2026-12-27 13:42:36",
+ "gate_problems": [],
+ "fix_notes": [
+  "CORRECTED: Five observatories between 1724 and 1734 (Delhi, Jaipur, Ujjain, Mathura, Varanasi); Jaipur begun 1728 -> Delhi 1724, Jaipur 1728, vollendet 1734, Bau bis 1738; Aufzählung der weiteren Orte gestrichen. (Quelle: https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur)",
+  "CORRECTED: Samrat Yantra 6 cm per minute; two seconds -> Höhe 27 m, Fläche 1,87 ha; Genauigkeit 'ca. 2 Sekunden' nur behauptet; Penumbra bis 30 mm. (Quelle: https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur)",
+  "CORRECTED: Restored 1902 by the Madras government under Major Arthur Garrett -> Restaurierung Ram Singh (1876), Madho Singh II (1901), 2006; Nationaldenkmal 1948; 'Madras'/Garrett gestrichen. (Quelle: https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur)",
+  "CORRECTED: Instruments incl. 'Nadivalaya', Digamsa -> Yantra Raj (Astrolabium 2,43 m), Chakra Yantra (4 Bögen), Ram Yantra, Jai Prakash aus Wikipedia belegt. (Quelle: https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur)",
+  "REMOVED: Plaques in Hindi and English; open daily; about five hectares -> Gestrichen bzw. durch 1,87 ha ersetzt. (Quelle: https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur)",
+  "CONFIRMED: UNESCO 2010; 19 Instrumente -> Bestätigt (andere Zählung 22). (Quelle: https://whc.unesco.org/en/list/1338)"
+ ],
+ "fixed_by": "sonnet, Faktencheck per WebSearch (Schaufenster-30)",
+ "fixed_at": "2026-12-27 14:12:44"
+}

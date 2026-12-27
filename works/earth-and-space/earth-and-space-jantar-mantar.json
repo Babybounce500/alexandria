@@ -1,0 +1,25 @@
+{
+ "id": "earth-and-space-jantar-mantar",
+ "title": "Jantar Mantar",
+ "path": [
+  "Earth and Space",
+  "Astronomy and Space Curiosities",
+  "Jantar Mantar"
+ ],
+ "tier": "normal",
+ "markdown": "Jantar Mantar is an open-air observatory in Jaipur, Rajasthan, built in the early eighteenth century by Sawai Jai Singh II, a Rajput ruler and amateur astronomer. Its nineteen large masonry instruments were designed to measure time, track celestial bodies and predict eclipses without lenses or glass. The site sits in the heart of Jaipur, near the City Palace, and remains one of the best-preserved pre-telescopic observatories in the world.\n\n## Stone instruments for the sky\n\nJai Singh II commissioned five observatories between 1724 and 1734, in Delhi, Jaipur, Ujjain, Mathura and Varanasi. The Jaipur complex, begun around 1728, is the largest and the most complete. Its instruments are made of masonry, marble and bronze, fixed to the ground so they cannot shift with temperature or use. Each one is aligned to Jaipur's latitude, about 27 degrees north, so that its scales read directly against the local sky. The name Jantar Mantar comes from Sanskrit words meaning instrument and calculation.\n\n## The Samrat Yantra and how it works\n\nThe largest instrument, the Samrat Yantra, is a giant sundial about 27 metres high. Its gnomon, a sloping wall aligned with Earth's axis, casts a shadow across two curved quadrants marked in hours and minutes. A shadow moves across the face at about six centimetres per minute, allowing an observer to read local time to within about two seconds. Smaller versions of the same design stand at the other observatories, but none matches the Jaipur instrument in size or precision.\n\n## Other instruments and what they measured\n\nThe Jai Prakash Yantra consists of two bowl-shaped depressions whose inverted surfaces map the sky; an observer standing inside can read the altitude and azimuth of a star or planet. The Ram Yantra uses two circular buildings with central pillars to measure the same coordinates for objects near the horizon. The Nadivalaya is a pair of plates, one facing north and one south, that show when the sun crosses the celestial equator. The Chakra Yantra is a ring that measures the sun's declination, while the Digamsa indicates azimuth. Together they allowed calculations of solar and lunar positions, eclipses and the monsoon's arrival.\n\n## Use, decline and protection\n\nThe observatory was used by Jai Singh's court astronomers, who compared their readings with Persian and European tables. After his death in 1743, regular observations faded, and by the nineteenth century the instruments had fallen into disrepair. The Madras government restored the Jaipur site in 1902 under Major Arthur Garrett. It became a protected monument under Indian law and was named a UNESCO World Heritage Site in 2010. It is still used occasionally for teaching and public observation.\n\n## What a visitor sees today\n\nThe complex covers about five hectares in central Jaipur, with paths between the instruments and low walls keeping visitors from climbing on them. The Samrat Yantra dominates the northern end, its shadow moving visibly across the dial on a sunny day. Nearby, the Jai Prakash bowls sit open to the sky, and small plaques in Hindi and English explain each instrument's function. The site is open daily, and the instruments remain fixed exactly as their builders left them.",
+ "related": [
+  "Tycho Brahe",
+  "Halley's Comet",
+  "Lunar Laser Ranging",
+  "Supernova of 1054",
+  "Instruments",
+  "English"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/place",
+ "created": "2026-12-27 13:42:36",
+ "gate_problems": []
+}
