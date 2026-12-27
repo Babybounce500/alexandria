@@ -17,3 +17,7 @@ Rules: only public general knowledge (topic titles) is sent to the model; no sec
 - **Sensitive domains** (Catholicism, Religions and Philosophy, Law and Politics, Medicine and Health, Economics/Finance/Business) still need 100 % human review. Do not rely on them for medical, legal, financial or religious decisions.
 - Open `[VERIFY]` markers mark claims that could not be confirmed.
 - Texts based on Wikipedia would require attribution under CC BY-SA 4.0; see `docs/LICENSES.md`.
+
+## Website
+
+`index.html` (Root) + `web/` ist die statische Übersichtsseite mit Baum und Suche, Aufbau siehe `docs/SITE.md`. Neu bauen: `py -3 tools/alex_site.py`. Die Seite ist per `<meta name="robots" content="noindex">` in `index.html` für Suchmaschinen gesperrt, bis Daniel freigibt (Zeile löschen, um sie freizugeben). GitHub Pages: Settings → Pages → Branch `main`, Ordner `/ (root)`.

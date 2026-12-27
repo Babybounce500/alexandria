@@ -1,0 +1,75 @@
+# Alexandria Website
+
+Statische Seite ohne Framework, ohne CDN, ohne Server-Code. Alles läuft im Browser, auch offline (`index.html` per Doppelklick).
+
+## Dateien
+
+| Pfad | Inhalt |
+|---|---|
+| `index.html` | Einstieg (Repo-Root, damit GitHub Pages ihn findet) |
+| `web/app.js` | Oberfläche, Hash-Routing, Markdown-Renderer |
+| `web/search.js` | Suchmaschine (läuft auch in Node, wird vom Test benutzt) |
+| `web/style.css` | Layout, Hell/Dunkel, responsiv |
+| `web/data/*.json` (+ `*.js`) | `index` (Suchindex), `tree`, `related`, `stats`, `corpus` (Markdown aller Artikel). Die `.js`-Kopien sind der Fallback für `file://`, wo `fetch` blockiert ist. |
+| `web/a/<id>.json` | Artikel einzeln (Text, Badges, Review-Notizen, Quellen, Verwandte, Vor/Zurück), lazy geladen |
+| `tools/alex_site.py` | Generator (nur Python-Standardbibliothek) |
+| `tools/alex_site_test.js` | Tests (Node, ohne Pakete) |
+
+Gesamtgröße `web/` ca. 11 MB.
+
+## Befehle
+
+```
+py -3 tools/alex_site.py                 # Daten neu erzeugen (nach JEDEM Lauf von alex_run.py / Review / Factfix)
+node tools/alex_site_test.js             # Daten- und Suchtests + Chrome-Smoketest (file://)
+node tools/alex_site_test.js --no-browser
+```
+
+`alex_site.py` liest nur (`catalog.json`, `works/`, `reviewed/`, `fixed/`, `factcheck/`, `factfix-backup/`) und schreibt nur nach `web/`. Es ändert weder den Katalog noch Artikel.
+
+## Ordnungslogik
+
+- **Baum**: Domäne (26) → Unterthema → Artikel, so wie `catalog.json` (`path`) und `tools/taxonomy.js` es vorgeben. Der Überblicksartikel einer Domäne steht oben, Artikel eines Unterthemas, die dessen Namen tragen, stehen kursiv zuerst. Blätter ohne Unterthema liegen in „Weitere Themen“. Vor/Zurück folgt der Baumreihenfolge.
+- **Status** (Spalte `status` im Katalog, die Wahrheit): `planned`, `drafted`, `gate_failed`, `reviewed`, `approved`, `published`. Bisher ist praktisch alles `drafted`, weil die Review-Stufen noch nicht in den Katalog zurückgeschrieben werden.
+- **Qualitätsstufe** (aus den vorhandenen Dateien abgeleitet, je Werk die weiterverarbeitetste Fassung `fixed > reviewed > works`):
+  0 KI-Entwurf (nur `works/`) · 1 mechanisch bereinigt (`fixed/`) · 2 KI-Review durch Sonnet (`reviewed/`) · 3 Review + Faktencheck (`factcheck/`, bei 11 Artikeln zusätzlich „Fakten korrigiert“ aus `factfix-backup/`).
+- **Sensibel**: `tier = sensitive` (Katholizismus, Religion/Philosophie, Recht/Politik, Medizin, Wirtschaft). „Sensibel ohne Review“ = Stufe < 2.
+- **[VERIFY]**: Zähler je Artikel; die Statistikseite listet alle mit Textstelle.
+- **Verwandte Artikel**: TF-IDF-Kosinus (offline in Python) plus Verweise aus `related` und „See also“/„Related:“-Abschnitten (Titel werden gegen den Katalog aufgelöst).
+- Nichts ist „menschlich freigegeben“. Jede Artikelseite zeigt dafür das Hinweisbanner.
+
+## Suche
+
+Komplett im Browser. Beim ersten Fokus des Suchfelds wird `corpus.json` (ca. 3 MB) geladen und der Index in <1 s gebaut.
+
+| Eingabe | Wirkung |
+|---|---|
+| `neural network` | alle Wörter, Treffer mit allen Wörtern zuerst |
+| `"black death"` | exakte Phrase |
+| `pope -avignon` / `-"holy see"` | Ausschluss |
+| `backprop` | Präfix (ab 3 Zeichen) |
+| `neural netwrk` | Tippfehler (Distanz 1 ab 4 Zeichen, 2 ab 8) und „Meintest du …?“ |
+| `ML`, `RAG`, `GPU` | Abkürzungen ↔ Langform (aus dem Text „Name (ABK)“ gewonnen plus feste Liste) |
+| `maschinelles Lernen`, `Wikinger`, `Ägypten` | Deutsch → englische Artikel (kleines Wörterbuch in `search.js`, Umlaute egal) |
+
+Ranking: BM25 mit Feldgewichten Titel 5, Tags 3, Überschriften 2, Text 1, Bonus für Titeltreffer. Filter: Domäne, Status, Qualität, Länge, sensibel, mit [VERIFY]. Sortierung: Relevanz, A–Z, Länge, Qualität. Tastatur: `/` Suche fokussieren, Pfeile + Enter in Vorschlägen und Trefferliste, `Esc` leert.
+
+Neue Synonyme: `DE_SYN` in `web/search.js` oder die feste Liste in `alex_site.py` (`syn |= {…}`).
+
+## Routen
+
+`#/` Start · `#/d/<domain>` · `#/a/<id>` · `#/search?q=…&d=…&ql=…&st=…&len=…&s=1&v=1&sort=…` · `#/stats`
+
+## noindex
+
+`index.html` enthält `<meta name="robots" content="noindex">`. Entfernen, sobald Daniel die Seite freigibt: diese eine Zeile (markiert mit Kommentar) löschen, neu pushen. Zusätzlich optional `robots.txt` anlegen.
+
+## GitHub Pages aktivieren
+
+Repo → Settings → Pages → Source „Deploy from a branch“ → Branch `main`, Ordner `/ (root)` → Save. Adresse: https://babybounce500.github.io/alexandria/ . `web/` und `index.html` müssen eingecheckt sein (`web/data`, `web/a` sind generiert, aber gehören ins Repo, weil Pages kein Python ausführt). Der Ordner `tools/`, `works/` usw. wird mit veröffentlicht, weil Pages den Root ausliefert; die MASTER-Rohdaten gehören nicht ins Repo.
+
+## Bekannte Grenzen
+
+- Review-Notizen und Quellen gibt es im `file://`-Modus nicht (nur über Webserver/Pages), Text und Suche funktionieren.
+- Deutsch-Suche beruht auf einem kleinen Wörterbuch; die Artikel selbst sind englisch.
+- Der Status im Katalog spiegelt Review/Faktencheck noch nicht wider; die Qualitätsstufe kommt aus den Dateien.
