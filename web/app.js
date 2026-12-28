@@ -1063,7 +1063,8 @@
   }
   // ---------- machine translation (optional; hidden when no endpoint is configured) ----------
   // Endpoint: window.ALEX_TRANSLATE_URL overrides. The key lives only on the server.
-  var TRANSLATE_URL = (window.ALEX_TRANSLATE_URL !== undefined ? window.ALEX_TRANSLATE_URL : 'https://glow-up-gemini.replit.app/translate');
+  var TRANSLATE_URL = (window.ALEX_TRANSLATE_URL !== undefined ? window.ALEX_TRANSLATE_URL : 'https://alexandria-engine.replit.app/api/translate');   // Alexandria Engine: caches every translation in the database
+  var TR_CODES = { German: 'de', Spanish: 'es', French: 'fr', Italian: 'it', Portuguese: 'pt', Polish: 'pl', Dutch: 'nl', Turkish: 'tr', Russian: 'ru', Arabic: 'ar', Chinese: 'zh', Japanese: 'ja' };
   var TR_LANGS = ['German', 'Spanish', 'French', 'Italian', 'Portuguese', 'Polish', 'Dutch', 'Turkish', 'Russian', 'Arabic', 'Chinese', 'Japanese'];
   function downloadText(name, mime, text) {
     var u = URL.createObjectURL(new Blob([text], { type: mime }));
@@ -1081,11 +1082,11 @@
     function show(node) { if (shown.parentNode === body) body.replaceChild(node, shown); shown = node; }
     btn.addEventListener('click', function () {
       var lang = sel.value; btn.disabled = true; status.textContent = 'Translating to ' + lang + ' ...';
-      fetch(TRANSLATE_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text: a.md, lang: lang }) })
-        .then(function (r) { if (r.status === 429) throw new Error('Too many requests, please try again later.'); if (!r.ok) throw new Error('Translation is unavailable right now.'); return r.json(); })
+      fetch(TRANSLATE_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ article_id: a.id, lang: TR_CODES[lang] }) })
+        .then(function (r) { if (r.status === 429) throw new Error('Too many requests, please try again later.'); if (r.status === 404) throw new Error('This article cannot be translated yet.'); if (!r.ok) throw new Error('Translation is unavailable right now.'); return r.json(); })
         .then(function (j) {
-          if (!j || typeof j.text !== 'string') throw new Error('Unexpected answer.');
-          cur = { lang: lang, text: j.text };
+          if (!j || typeof j.md !== 'string') throw new Error('Unexpected answer.');
+          j.text = j.md; cur = { lang: lang, text: j.text };
           var tn = el('div', { class: 'tr-text' }); tn.appendChild(renderMarkdown(j.text, ctx).node); tn.setAttribute('lang', lang === 'Chinese' ? 'zh' : lang === 'Japanese' ? 'ja' : lang === 'Arabic' ? 'ar' : '');
           show(tn); banner.textContent = 'Machine translation (' + lang + '). It may contain errors; the English article is the reference.';
           banner.hidden = false; exp.hidden = false; back.hidden = false; status.textContent = j.cached ? 'Loaded from cache.' : 'Done.';
