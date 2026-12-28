@@ -652,3 +652,7 @@ body.lb-on{overflow:hidden}
 .gloss-close{min-height:32px;padding:0 10px;border:1px solid var(--linie);border-radius:var(--r);background:var(--bg-tief);color:var(--text);cursor:pointer}
 .gloss-popup p{line-height:1.5;overflow-wrap:anywhere}
 .gloss-popup>a{display:block;margin:10px 0;font-size:13px;overflow-wrap:anywhere}
+.translate-row{margin-top:12px;align-items:center;gap:8px}
+.translate-row [hidden]{display:none}
+.translate-row select{font:inherit;padding:6px 8px;border-radius:6px;background:var(--bg,#fff);color:inherit;border:1px solid currentColor}
+.translate-row .notice{flex-basis:100%;margin:4px 0 0}

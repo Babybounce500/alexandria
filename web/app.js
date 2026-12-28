@@ -1061,6 +1061,47 @@
     }
     return null;
   }
+  // ---------- machine translation (optional; hidden when no endpoint is configured) ----------
+  // Endpoint: window.ALEX_TRANSLATE_URL overrides. The key lives only on the server.
+  var TRANSLATE_URL = (window.ALEX_TRANSLATE_URL !== undefined ? window.ALEX_TRANSLATE_URL : 'https://glow-up-gemini.replit.app/translate');
+  var TR_LANGS = ['German', 'Spanish', 'French', 'Italian', 'Portuguese', 'Polish', 'Dutch', 'Turkish', 'Russian', 'Arabic', 'Chinese', 'Japanese'];
+  function downloadText(name, mime, text) {
+    var u = URL.createObjectURL(new Blob([text], { type: mime }));
+    var l = el('a', { href: u, download: name }); document.body.appendChild(l); l.click(); l.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 2000);
+  }
+  function translateControls(a, ctx, origNode, body) {
+    if (!TRANSLATE_URL) return null;
+    var sel = el('select', { id: 'tr-lang', 'aria-label': 'Target language' }, TR_LANGS.map(function (l) { return el('option', { value: l, text: l }); }));
+    var btn = el('button', { type: 'button', class: 'knopf knopf-zweit', id: 'tr-btn', text: 'Translate' });
+    var status = el('span', { class: 'meta', id: 'tr-status', role: 'status' });
+    var exp = el('button', { type: 'button', class: 'knopf knopf-zweit', text: 'Export (.md)', hidden: 'hidden' });
+    var back = el('button', { type: 'button', class: 'knopf knopf-zweit', text: 'Show English', hidden: 'hidden' });
+    var banner = el('p', { class: 'notice', role: 'note', hidden: 'hidden' });
+    var cur = null, shown = origNode;
+    function show(node) { if (shown.parentNode === body) body.replaceChild(node, shown); shown = node; }
+    btn.addEventListener('click', function () {
+      var lang = sel.value; btn.disabled = true; status.textContent = 'Translating to ' + lang + ' ...';
+      fetch(TRANSLATE_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text: a.md, lang: lang }) })
+        .then(function (r) { if (r.status === 429) throw new Error('Too many requests, please try again later.'); if (!r.ok) throw new Error('Translation is unavailable right now.'); return r.json(); })
+        .then(function (j) {
+          if (!j || typeof j.text !== 'string') throw new Error('Unexpected answer.');
+          cur = { lang: lang, text: j.text };
+          var tn = renderMarkdown(j.text, ctx).node; tn.setAttribute('lang', lang === 'Chinese' ? 'zh' : lang === 'Japanese' ? 'ja' : lang === 'Arabic' ? 'ar' : '');
+          show(tn); banner.textContent = 'Machine translation (' + lang + '). It may contain errors; the English article is the reference.';
+          banner.hidden = false; exp.hidden = false; back.hidden = false; status.textContent = j.cached ? 'Loaded from cache.' : 'Done.';
+        })
+        .catch(function (e) { status.textContent = e && e.message ? e.message : 'Translation failed.'; })
+        .then(function () { btn.disabled = false; });
+    });
+    back.addEventListener('click', function () { show(origNode); banner.hidden = true; back.hidden = true; exp.hidden = true; status.textContent = ''; });
+    exp.addEventListener('click', function () {
+      if (!cur) return;
+      downloadText(a.t.replace(/[^\w-]+/g, '-').toLowerCase() + '.' + cur.lang.toLowerCase() + '.md', 'text/markdown;charset=utf-8',
+        '# ' + a.t + '\n\n> Machine translation (' + cur.lang + ') of an Alexandria article. The English original is the reference.\n\n' + cur.text + '\n');
+    });
+    return el('div', { class: 'knopf-reihe translate-row' }, sel, btn, back, exp, status, banner);
+  }
+
   function viewArticle(id) {
     var it = APP.byId[id]; if (!it) return notFound();
     navSelect(it.d, id);
@@ -1101,6 +1142,8 @@
       var aim = imgFor(id); if (aim) body.appendChild(articleFigure(aim, a.t));
       linkGlossaryTerms(r.node, APP.glossary && APP.glossary.items);
       body.appendChild(r.node);
+      var trBox = translateControls(a, ctx, r.node, body);
+      if (trBox) head.appendChild(trBox);
       var tocLinks = [];
       if (r.toc.length > 1) {
         var tocn = el('nav', { class: 'toc', 'aria-label': T.toc }, el('h2', { text: T.contents }),
