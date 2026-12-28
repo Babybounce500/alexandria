@@ -95,19 +95,42 @@
   }
   function norm(s) { return String(s).toLowerCase().replace(/[−–]/g, '-').replace(/[^0-9a-z./-]/g, ''); }
   function numval(s) { s = String(s).trim().replace(/,/g, '').replace(/[−–]/g, '-'); var m = /^(-?\d+)\s*\/\s*(\d+)$/.exec(s); if (m) return Number(m[1]) / Number(m[2]); var d = /-?\d+(?:\.\d+)?/.exec(s); return d ? Number(d[0]) : NaN; }
+  function mcOptions(e) {   // correct answer + 3 plausible wrong ones, shuffled deterministically per question
+    var ans = String(e.answer).trim(), seed = 7; for (var i = 0; i < e.q.length; i++) seed = (seed * 31 + e.q.charCodeAt(i)) >>> 0;
+    function rnd() { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; }
+    var bad = [], m = /^(-?\d+)\s*\/\s*(\d+)$/.exec(ans);
+    if (m) { var n = +m[1], d = +m[2]; bad = [d + '/' + n, (n + 1) + '/' + d, n + '/' + (d + 1), (n * 2) + '/' + d, (n - 1) + '/' + d]; }
+    else {
+      var t = /-?\d+(?:\.\d+)?/.exec(ans);
+      if (t) {
+        var v = Number(t[0]), dec = (t[0].split('.')[1] || '').length, whole = Number.isInteger(v);
+        [v + 1, v - 1, v * 2, v / 2, v + 2, v - 2, v + 10, v - 10, v * 10, -v].forEach(function (c) {
+          if (!isFinite(c) || c === v || (whole && !Number.isInteger(c))) return;
+          bad.push(ans.replace(t[0], String(+c.toFixed(Math.max(dec, 2)))));
+        });
+      }
+    }
+    var seen = {}; seen[ans] = 1; bad = bad.filter(function (b) { if (seen[b]) return false; seen[b] = 1; return true; });
+    for (var k = bad.length - 1; k > 0; k--) { var r = Math.floor(rnd() * (k + 1)), tmp = bad[k]; bad[k] = bad[r]; bad[r] = tmp; }
+    var all = [ans].concat(bad.slice(0, 3));
+    for (var q = all.length - 1; q > 0; q--) { var w = Math.floor(rnd() * (q + 1)), x = all[q]; all[q] = all[w]; all[w] = x; }
+    return all;
+  }
   function exercise(e, k) {
     var sol = el('div', { class: 'sol', hidden: true }, el('p', null, el('strong', { text: 'Answer: ' }), e.answer), el('p', { text: e.steps })), fb = el('span', { class: 'fb', role: 'status' });
     var row = el('div', { class: 'row' });
-    if (e.num) {
-      var inp = el('input', { type: 'text', 'aria-label': 'Your answer for exercise ' + k, inputmode: 'decimal', autocomplete: 'off' });
-      var chk = el('button', { class: 'knopf', type: 'button', text: 'Check' });
-      chk.onclick = function () {
-        var a = numval(inp.value), b = numval(e.answer);
-        if (isNaN(a)) { fb.className = 'fb no'; fb.textContent = 'Enter a number.'; return; }
-        var ok = Math.abs(a - b) <= Math.max(0.01, Math.abs(b) * 0.005);
-        fb.className = 'fb ' + (ok ? 'ok' : 'no'); fb.textContent = ok ? 'Correct.' : 'Not yet. Try again or show the solution.';
-      };
-      row.appendChild(inp); row.appendChild(chk);
+    if (e.num) {   // numeric exercise -> multiple choice (clear which form of the answer is wanted); wrong options are derived from the answer
+      var opts = el('div', { class: 'opts' }), done = false;
+      mcOptions(e).forEach(function (ch) {
+        var b = el('button', { class: 'knopf opt', type: 'button', text: ch });
+        b.onclick = function () {
+          if (done) return; done = true;
+          var ok = ch === String(e.answer); b.className += ok ? ' ok' : ' no';
+          fb.className = 'fb ' + (ok ? 'ok' : 'no'); fb.textContent = ok ? 'Correct.' : 'Not quite. The answer is: ' + e.answer;
+        };
+        opts.appendChild(b);
+      });
+      row.appendChild(opts);
     }
     var show = el('button', { class: 'knopf', type: 'button', text: 'Show solution' }); show.onclick = function () { sol.hidden = !sol.hidden; show.textContent = sol.hidden ? 'Show solution' : 'Hide solution'; };
     row.appendChild(show); row.appendChild(fb);
