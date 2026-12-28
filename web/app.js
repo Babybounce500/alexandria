@@ -1086,7 +1086,7 @@
         .then(function (j) {
           if (!j || typeof j.text !== 'string') throw new Error('Unexpected answer.');
           cur = { lang: lang, text: j.text };
-          var tn = renderMarkdown(j.text, ctx).node; tn.setAttribute('lang', lang === 'Chinese' ? 'zh' : lang === 'Japanese' ? 'ja' : lang === 'Arabic' ? 'ar' : '');
+          var tn = el('div', { class: 'tr-text' }); tn.appendChild(renderMarkdown(j.text, ctx).node); tn.setAttribute('lang', lang === 'Chinese' ? 'zh' : lang === 'Japanese' ? 'ja' : lang === 'Arabic' ? 'ar' : '');
           show(tn); banner.textContent = 'Machine translation (' + lang + '). It may contain errors; the English article is the reference.';
           banner.hidden = false; exp.hidden = false; back.hidden = false; status.textContent = j.cached ? 'Loaded from cache.' : 'Done.';
         })
@@ -1141,8 +1141,8 @@
       var body = el('div', { class: 'abody' });
       var aim = imgFor(id); if (aim) body.appendChild(articleFigure(aim, a.t));
       linkGlossaryTerms(r.node, APP.glossary && APP.glossary.items);
-      body.appendChild(r.node);
-      var trBox = translateControls(a, ctx, r.node, body);
+      var origWrap = el('div', { class: 'tr-orig' }); origWrap.appendChild(r.node); body.appendChild(origWrap);   // fragment -> element, so Translate can swap it
+      var trBox = translateControls(a, ctx, origWrap, body);
       if (trBox) head.appendChild(trBox);
       var tocLinks = [];
       if (r.toc.length > 1) {
