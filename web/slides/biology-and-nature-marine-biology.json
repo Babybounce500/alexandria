@@ -1,0 +1,164 @@
+{
+ "v": 1,
+ "id": "biology-and-nature-marine-biology",
+ "title": "Marine Biology",
+ "hook": "Marine biology studies organisms that live in the ocean and other saltwater environments.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "History of marine biology",
+   "bullets": [
+    {
+     "term": "Early observations",
+     "text": "Early observations of marine life date to antiquity, with classical scholars recording fish and mollusks."
+    },
+    {
+     "term": "Systematic study",
+     "text": "Systematic study expanded as naturalists joined expeditions to collect and describe specimens."
+    },
+    {
+     "term": "marine laboratories",
+     "text": "The establishment of marine laboratories and research stations provided permanent facilities."
+    }
+   ],
+   "src": "History",
+   "narration": "Early observations of marine life date to antiquity, with classical scholars recording fish and mollusks. Systematic study expanded as naturalists joined expeditions to collect and describe specimens. The establishment of marine laboratories and research stations provided permanent facilities."
+  },
+  {
+   "type": "bullets",
+   "title": "Major Marine Habitats",
+   "bullets": [
+    {
+     "term": "intertidal zone",
+     "text": "The intertidal zone is the area between high and low tide marks."
+    },
+    {
+     "term": "neritic zone",
+     "text": "The neritic zone extends from the low tide line to the edge of the continental shelf."
+    },
+    {
+     "term": "Benthic habitats",
+     "text": "Benthic habitats refer to the seafloor itself, including sandy bottoms and rocky reefs."
+    },
+    {
+     "term": "Coral reefs",
+     "text": "Coral reefs, mangrove forests, kelp forests, and estuaries are among the most productive coastal ecosystems."
+    }
+   ],
+   "src": "Major Marine Habitats",
+   "narration": "The intertidal zone is the area between high and low tide marks. The neritic zone extends from the low tide line to the edge of the continental shelf. Benthic habitats refer to the seafloor itself. Coral reefs, mangrove forests, kelp forests, and estuaries are among the most productive coastal ecosystems."
+  },
+  {
+   "type": "bullets",
+   "title": "Marine Organisms",
+   "bullets": [
+    {
+     "term": "Phytoplankton",
+     "text": "Phytoplankton are microscopic photosynthetic organisms that form the base of many marine food webs."
+    },
+    {
+     "term": "Zooplankton",
+     "text": "Zooplankton drift with currents and serve as food for larger organisms."
+    },
+    {
+     "term": "Fishes",
+     "text": "Fishes are the most diverse group of marine vertebrates."
+    },
+    {
+     "term": "Seabirds",
+     "text": "Seabirds, marine mammals, and saltwater crocodiles also depend on marine environments."
+    }
+   ],
+   "src": "Marine Organisms",
+   "narration": "Phytoplankton are microscopic photosynthetic organisms that form the base of many marine food webs. Zooplankton drift with currents and serve as food for larger organisms. Fishes are the most diverse group of marine vertebrates. Seabirds, marine mammals, and saltwater crocodiles also depend on marine environments."
+  },
+  {
+   "type": "list",
+   "title": "Research Methods",
+   "items": [
+    {
+     "label": "Field methods",
+     "text": "Field methods include visual surveys by divers, trawling and netting, and sediment coring."
+    },
+    {
+     "label": "Tagging",
+     "text": "Tagging and telemetry track the movements of fish, turtles, and marine mammals."
+    },
+    {
+     "label": "Remote sensing",
+     "text": "Remote sensing from satellites measures sea surface temperature and chlorophyll concentration."
+    }
+   ],
+   "src": "Research Methods",
+   "narration": "Field methods include visual surveys by divers, trawling and netting, and sediment coring. Tagging and telemetry track the movements of fish, turtles, and marine mammals. Remote sensing from satellites measures sea surface temperature and chlorophyll concentration. Long-term monitoring programs record changes in water quality."
+  },
+  {
+   "type": "bullets",
+   "title": "Human Interactions and Applications",
+   "bullets": [
+    {
+     "term": "fisheries management",
+     "text": "Marine biology intersects with human activities in fisheries management, aquaculture, and conservation."
+    },
+    {
+     "term": "coral reef",
+     "text": "Knowledge of coral reef ecology informs restoration efforts after bleaching events."
+    },
+    {
+     "term": "ocean acidification",
+     "text": "The field also contributes to climate science by studying ocean acidification."
+    }
+   ],
+   "src": "Human Interactions and Applications",
+   "narration": "Marine biology intersects with human activities in fisheries management, aquaculture, conservation, and biotechnology. Knowledge of coral reef ecology informs restoration efforts after bleaching events. The field also contributes to climate science by studying ocean acidification. Pollution and overfishing are major concerns addressed through marine biological research."
+  },
+  {
+   "type": "bullets",
+   "title": "Education and Careers",
+   "bullets": [
+    {
+     "term": "undergraduate study",
+     "text": "Training in marine biology typically begins with undergraduate study in biology."
+    },
+    {
+     "term": "scientific diving",
+     "text": "Fieldwork often requires scientific diving certification and boat handling skills."
+    },
+    {
+     "term": "research scientist",
+     "text": "Roles include research scientist, conservation planner, fisheries manager, and policy advisor."
+    }
+   ],
+   "src": "Education and Careers",
+   "narration": "Training in marine biology typically begins with undergraduate study in biology. Fieldwork often requires scientific diving certification and boat handling skills. Marine biologists work in universities, government agencies, and nonprofit organizations. Roles include research scientist, conservation planner, and policy advisor."
+  },
+  {
+   "type": "quiz",
+   "question": "The area between high and low tide marks is called which zone?",
+   "choices": [
+    "intertidal zone",
+    "neritic zone",
+    "oceanic zone"
+   ],
+   "answer": "The intertidal zone is the area between high and low tide marks.",
+   "src": "Major Marine Habitats",
+   "narration": "The intertidal zone is the area between high and low tide marks, where organisms experience regular exposure to air. The neritic zone extends from the low tide line to the edge of the continental shelf. Beyond the shelf lies the oceanic zone."
+  },
+  {
+   "type": "summary",
+   "title": "Key takeaways",
+   "points": [
+    "Marine biology studies life from microscopic plankton to marine mammals.",
+    "Marine ecosystems range from intertidal zones to the deep sea.",
+    "Marine biologists support fisheries management and conservation."
+   ],
+   "narration": "Marine biology studies life from microscopic plankton to marine mammals. Marine ecosystems range from intertidal zones to the deep sea. Marine biologists support fisheries management and conservation. The insights matter for pollution, habitat destruction, and climate science."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:39",
+  "tries": 1
+ }
+}

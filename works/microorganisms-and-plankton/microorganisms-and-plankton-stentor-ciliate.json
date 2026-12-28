@@ -1,0 +1,25 @@
+{
+ "id": "microorganisms-and-plankton-stentor-ciliate",
+ "title": "Stentor (Ciliate)",
+ "path": [
+  "Microorganisms and Plankton",
+  "Single Cells",
+  "Stentor (Ciliate)"
+ ],
+ "tier": "normal",
+ "markdown": "Stentor is a trumpet-shaped single-celled organism in the group of ciliates, which are protozoans covered in hair-like organelles called cilia. It lives attached to plants or debris in still freshwater, where it beats its cilia to draw bacteria and algae into its mouth. The cell can reach two millimetres long, making it one of the largest free-living protozoans visible without a microscope.\n\n## Shape and surface\n\nThe cell body flares like a trumpet, with a wide opening at one end and a narrow stalk at the other. A ring of cilia around the rim beats in waves to pull water and food inward. Along the side runs a spiral band of cilia called the membranelle, which helps sort particles by size. The stalk attaches the cell to a surface, and the cell can contract the stalk to pull its body down out of sight. Inside, a large nucleus shaped like a string of beads sits near the centre, and contractile vacuoles pump out excess water that enters by osmosis.\n\n## Feeding and movement\n\nStentor feeds mainly on bacteria, algae and other small protozoans drawn in by the rim cilia. Food passes into a mouth opening called the cytostome and is enclosed in vacuoles where enzymes break it down. Undigested material leaves through a fixed spot on the cell surface. Although it usually stays fixed by its stalk, Stentor can detach and swim by beating body cilia in coordinated waves. It can also glide over surfaces using cilia along its underside. When disturbed, the cell contracts into a ball within a fraction of a second, a response driven by fibres that shorten across the cytoplasm.\n\n## Decisions without a brain\n\nStentor responds to repeated irritation by changing its behaviour. If a weak stimulus such as a fine glass needle touches the cell, it first contracts. With repeated touches it stops contracting and keeps feeding, a form of learning called habituation. If the stimulus becomes stronger, the cell may detach and swim away instead. These responses come from changes in the cell membrane and internal calcium levels, not from nerves. Researchers have used Stentor to show that a single cell can weigh different signals and choose among reactions without a nervous system.\n\n## Reproduction and repair\n\nStentor divides by splitting across its width, producing two smaller cells that each regrow the missing half. It can also exchange genetic material with another cell through a temporary bridge in a process called conjugation. If part of the cell is cut off, the remaining fragment can regrow missing structures such as the mouth or the stalk. A fragment containing the nucleus can rebuild the whole cell, while a fragment without one cannot. This ability made Stentor a classic subject for studies of how cells organise their parts and rebuild lost organs.\n\n## Where it lives and what threatens it\n\nStentor is common in ponds, ditches and slow-moving water across Europe, North America and Asia. It attaches to submerged plants, algae or sediment and tolerates water rich in nutrients. Some species carry green algae inside their bodies and gain food from the algae's photosynthesis. Its predators include rotifers, small crustaceans and other protozoans. Because it is easy to culture and large enough to handle with fine tools, Stentor remains widely used in laboratories studying regeneration, behaviour and cell biology.",
+ "related": [
+  "Cell Biology",
+  "Decision Making",
+  "Paramecium",
+  "Euglena",
+  "Amoeba"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 19:26:43",
+ "gate_problems": []
+}

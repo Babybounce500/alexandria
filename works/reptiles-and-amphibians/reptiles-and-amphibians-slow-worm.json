@@ -1,0 +1,28 @@
+{
+ "id": "reptiles-and-amphibians-slow-worm",
+ "title": "Slow Worm",
+ "path": [
+  "Reptiles and Amphibians",
+  "Lizards and Crocodilians",
+  "Slow Worm"
+ ],
+ "tier": "normal",
+ "markdown": "The slow worm (*Anguis fragilis*) is a legless lizard found across much of Europe and parts of western Asia. Despite its snake-like appearance, it has eyelids, ear openings and a notched rather than forked tongue. It spends much of its time beneath stones, logs and leaf litter, feeding on slugs and other soft-bodied invertebrates.\n\n## Body and movement\n\nA slow worm grows to about forty to fifty centimetres from snout to tail tip, with females usually longer than males. Its body is covered in smooth, shiny scales that overlap like roof tiles, giving it a glossy appearance. Unlike snakes, it has movable eyelids and small external ear openings on each side of the head. Its tongue is notched at the tip rather than deeply forked. It moves by pushing its body against the ground in gentle waves, without the broad belly scales that help snakes grip surfaces. The tail is long and can make up more than half of its total length.\n\n## Defence and survival\n\nWhen seized by a bird, mammal or other predator, a slow worm can shed its tail at a weak point inside the vertebrae. The detached tail wriggles for several minutes, drawing the attacker's attention while the lizard escapes. A new tail grows back over months, though it is usually shorter and blunter than the original. The species name *fragilis* refers to this easily broken tail. Its uniform brown, grey or bronze colour blends with soil and dead leaves, and it often remains still when approached. It may also press its body flat against the ground to avoid detection.\n\n## Feeding and daily life\n\nSlow worms hunt mainly at dusk and after rain, when slugs, snails, earthworms and spiders are active. They swallow prey whole, using small backward-pointing teeth to hold it. They bask in patches of sun but rarely lie fully exposed, instead warming themselves beneath metal sheets, compost heaps or flat stones. In cold regions they hibernate underground from roughly October to March, sometimes sharing shelters with dozens of others. In milder parts of the range they may remain active through much of winter.\n\n## Reproduction\n\nMating takes place in spring, often after males have fought by intertwining their bodies and biting one another's necks. Slow worms are ovoviviparous: the female keeps the eggs inside her body, and the young hatch internally before she gives birth to live offspring. A litter usually numbers between six and twelve, though larger litters occur. Each newborn is about seven to ten centimetres long and can feed on small invertebrates within days. Females do not breed every year in cooler climates, because they need enough warmth to develop the embryos.\n\n## People and the species\n\nGardeners often welcome slow worms because they eat slugs, yet many people kill them in the belief that they are snakes or venomous. They are harmless and cannot bite hard enough to break human skin. In Britain they are protected by law, making it illegal to kill, injure or sell them, and they are a priority species for conservation in several countries. Habitat loss from tidy gardens, intensive farming and the removal of hedgerows has reduced their numbers in some areas. Providing refuges such as corrugated metal sheets or log piles can help local populations.",
+ "related": [
+  "Frilled Lizard",
+  "Texas Horned Lizard",
+  "Flying Dragon (Lizard)",
+  "Gecko Feet",
+  "Thorny Devil",
+  "Basilisk Lizard",
+  "Marine Iguana",
+  "Gila Monster"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 19:05:41",
+ "gate_problems": []
+}

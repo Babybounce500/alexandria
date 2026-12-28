@@ -1,0 +1,27 @@
+{
+ "id": "clean-energy-storage-and-grids-hornsdale-power-reserve",
+ "title": "Hornsdale Power Reserve",
+ "path": [
+  "Clean Energy Storage and Grids",
+  "Hornsdale Power Reserve"
+ ],
+ "tier": "normal",
+ "markdown": "Hornsdale Power Reserve is a large lithium-ion battery storage facility near Jamestown in South Australia. It was built by Tesla for Neoen and began operating in December 2017. With an initial capacity of 100 megawatts and 129 megawatt-hours, it was then the world's largest battery of its kind. It stores electricity from the Hornsdale Wind Farm and releases it to stabilise the state grid when supply and demand fall out of balance.\n\n## Site and construction\n\nThe reserve sits on land next to the Hornsdale Wind Farm, about 20 kilometres north of Jamestown in the Mid North region of South Australia. Neoen, a French renewable-energy company, contracted Tesla to design and build the battery under an agreement signed in 2017. Construction took roughly 100 days, and the facility entered service on 1 December 2017. It used Tesla Powerpack units, each containing battery modules, inverters and control equipment housed in weatherproof enclosures. The original installation delivered 100 megawatts of power and stored 129 megawatt-hours of energy. A 2020 expansion added about 50 megawatts of capacity, bringing the total to roughly 150 megawatts. The site connects to the high-voltage transmission network through substations and transformers that link it to the wider South Australian grid.\n\n## How it works\n\nThe battery stores direct current electricity in lithium-ion cells and converts it to alternating current through power inverters when it is needed on the grid. Its battery management system monitors temperature, voltage and charge level across thousands of individual cells to keep operation within safe limits. The facility can respond to grid disturbances in milliseconds, far faster than conventional thermal power stations can ramp up or down. It provides frequency control, absorbing surplus power when generation exceeds demand and injecting power when frequency drops. It also stores energy from the adjacent wind farm when output is high and releases it during periods of low wind or high consumer demand. Software controlled by the Australian Energy Market Operator decides when the battery charges or discharges, based on market signals and system-security needs.\n\n## Grid events and role\n\nSouth Australia relies heavily on wind and solar generation, which can vary with the weather. In 2016 a statewide blackout left most of the state without power after storm damage tripped transmission lines and wind farms shut down. Hornsdale was built partly to reduce the risk of similar events. Since 2017 it has responded to numerous frequency disturbances, including trips at large coal and gas generators in other states. By injecting power within fractions of a second, it has helped keep the grid frequency within the required band and avoided the need for load shedding. It also provides contingency reserves, meaning it can replace lost generation quickly while slower power stations start up. Market reports have shown that the battery has lowered the cost of frequency-control services by competing with gas-fired generators that previously dominated that market.\n\n## Expansion and later years\n\nIn 2020 Neoen completed an expansion that increased the power capacity from 100 to about 150 megawatts while adding storage capacity. The upgrade used the same site and connection point, with additional Tesla battery units installed alongside the original equipment. The expanded facility can store more energy and deliver it for longer periods, which improves its ability to manage extended periods of low renewable output. By the early 2020s the reserve had operated for several years without major safety incidents, though lithium-ion batteries require continuous cooling and monitoring to reduce fire risk. The project demonstrated that utility-scale batteries could provide essential grid services at commercial scale, encouraging similar installations elsewhere in Australia.\n\n## Comparable projects\n\nHornsdale was one of the first utility-scale lithium-ion batteries built to provide system-security services rather than only energy arbitrage. The Moss Landing Power Plant in California later opened with a larger capacity, and the Dinorwig Power Station in Wales provides pumped-hydro storage on a comparable scale but uses water and gravity instead of chemical cells. Unlike Dinorwig, which needs a mountain reservoir and tunnels, Hornsdale can be built on flat land next to existing generation. Other Australian states have since commissioned large batteries, including facilities in Victoria and New South Wales, though Hornsdale remains one of the best-known early examples of grid-scale lithium-ion storage.",
+ "related": [
+  "Grid energy storage",
+  "Moss Landing Power Plant",
+  "Dinorwig Power Station",
+  "Battery management system",
+  "Smart grid",
+  "Virtual power plant"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/place",
+ "created": "2026-12-28 00:31:07",
+ "gate_problems": []
+}

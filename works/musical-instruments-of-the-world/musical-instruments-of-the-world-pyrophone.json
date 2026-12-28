@@ -1,0 +1,27 @@
+{
+ "id": "musical-instruments-of-the-world-pyrophone",
+ "title": "Pyrophone",
+ "path": [
+  "Musical Instruments of the World",
+  "Percussion and Curiosities",
+  "Pyrophone"
+ ],
+ "tier": "normal",
+ "markdown": "The pyrophone is a musical instrument in which flames inside glass tubes make columns of air sound. It was invented in France in the 1870s by Frédéric Kastner, who called it the organ of fire. A keyboard opens gas valves, and each note burns at a pitch set by the length of its tube.\n\n## How the flame sings\n\nA burner at the base of each tube sends a steady jet of gas upward. The flame heats the air at the bottom of the tube, and the warm air rises in pulses. Each pulse sets the air column inside the tube vibrating at its natural pitch, so a long tube sounds low and a short tube sounds high. The glass tube acts as a resonator, strengthening one frequency while damping others. A keyboard controls the gas supply to each burner, so pressing a key starts or stops the note. The sound continues only while the flame burns, and the player cannot easily swell or fade a note once it has begun.\n\n## Kastner's instrument\n\nFrédéric Kastner, son of the composer and music theorist Georges Kastner, built his first pyrophone in Paris around 1873. He patented it in France and exhibited it at the 1878 Exposition Universelle, where visitors could hear an instrument whose pipes burned with visible flames. He wrote music for it and hoped orchestras would adopt it, but the instrument remained rare. Contemporary reports describe the tone as soft and flute-like, though the hiss of gas and the flicker of flame made it as much a spectacle as a musical voice.\n\n## Building and playing it\n\nEach pyrophone consists of a bank of glass tubes mounted over a gas manifold, with a keyboard connected to individual valves. The tubes are open at both ends, and the burner sits just inside the lower mouth. The player presses keys to admit gas, lights the burners, and controls the flow so each tube speaks cleanly. If the gas pressure is too low the tube stays silent; if it is too high the flame blows out or roars instead of singing. The instrument needs a steady gas supply, ventilation for heat and fumes, and regular tuning of tube lengths, which makes it impractical for ordinary concert use.\n\n## What it could not do\n\nThe pyrophone never found a place in the orchestra or the home. Its tone was quiet compared with brass and strings, and it could not shape a note after ignition the way a singer or a violinist can. The open flames raised safety fears in halls filled with gaslight, and the instrument consumed gas continuously while it played. Few composers wrote for it, and few builders copied Kastner's design. It survives today mainly as a curiosity in collections and as an occasional demonstration of acoustics.\n\n## Flame instruments after Kastner\n\nLater builders have made pyrophones for exhibitions and sound art, sometimes using propane instead of coal gas and adding electronic ignition. The principle also appears in the Rijke tube, a simple vertical tube with a heated gauze inside that sounds a loud tone when the heat is in the right place. Neither the historical pyrophone nor its modern descendants became standard instruments, but they show how combustion can produce a controlled musical pitch.",
+ "related": [
+  "Organ Building",
+  "Water Organ",
+  "Hydraulophone",
+  "Flame Test",
+  "Sea Organ (Zadar)"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:40:22",
+ "gate_problems": []
+}

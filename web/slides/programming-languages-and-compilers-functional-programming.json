@@ -1,0 +1,173 @@
+{
+ "v": 1,
+ "id": "programming-languages-and-compilers-functional-programming",
+ "title": "Functional programming",
+ "hook": "Functional programming is a style of writing computer programs in which functions are treated as values and programs avoid changing stored data",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Functional programming",
+   "text": "Functional programming is a style of writing computer programs in which functions are treated as values and programs avoid changing stored data",
+   "src": "",
+   "narration": "Functional programming is a style of writing computer programs in which functions are treated as values and programs avoid changing stored data. It belongs to the family of declarative programming, where code describes what to compute rather than giving step-by-step orders."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Functional",
+     "text": "Functional programming is a style of writing computer programs in which functions are treated as values and programs avoid changing stored data"
+    },
+    {
+     "term": "step-by-step",
+     "text": "It belongs to the family of declarative programming, where code describes what to compute rather than giving step-by-step orders"
+    },
+    {
+     "term": "Alonzo Church",
+     "text": "The approach traces back to the lambda calculus, a formal system developed by Alonzo Church in the 1930s, and to Lisp…"
+    }
+   ],
+   "src": "",
+   "narration": "Functional programming is a style of writing computer programs in which functions are treated as values and programs avoid changing stored data. It belongs to the family of declarative programming, where code describes what to compute rather than giving step-by-step orders."
+  },
+  {
+   "type": "bullets",
+   "title": "Functions as values",
+   "bullets": [
+    {
+     "term": "programming",
+     "text": "In functional programming, a function can be passed to another function as an argument or returned as a result"
+    },
+    {
+     "term": "higher-order",
+     "text": "A function that takes another function as input is called a higher-order function"
+    },
+    {
+     "term": "apply-twice",
+     "text": "For example, a program might define a function called apply-twice that takes a function f and a value x, then returns f(f(x))"
+    },
+    {
+     "term": "If",
+     "text": "If f adds one to a number, applying it twice to five produces seven"
+    }
+   ],
+   "src": "Functions as values",
+   "narration": "In functional programming, a function can be passed to another function as an argument or returned as a result. A function that takes another function as input is called a higher-order function."
+  },
+  {
+   "type": "bullets",
+   "title": "No changing state",
+   "bullets": [
+    {
+     "term": "themselves",
+     "text": "A core rule is that functions should not alter variables outside themselves or change their own inputs"
+    },
+    {
+     "term": "functions",
+     "text": "Such functions are called pure"
+    },
+    {
+     "term": "Given",
+     "text": "Given the same arguments, a pure function always returns the same result…"
+    },
+    {
+     "term": "increments",
+     "text": "A function that adds two numbers is pure; a function that adds two numbers and then increments a global counter is not"
+    }
+   ],
+   "src": "No changing state",
+   "narration": "A core rule is that functions should not alter variables outside themselves or change their own inputs. Such functions are called pure. Given the same arguments, a pure function always returns the same result, and it has no side effects such as writing to memory or printing text."
+  },
+  {
+   "type": "bullets",
+   "title": "Recursion instead of loops",
+   "bullets": [
+    {
+     "term": "Because",
+     "text": "Because variables are not reassigned, repetition is usually written as recursion, where a function calls itself with a smaller piece of data"
+    },
+    {
+     "term": "To",
+     "text": "To add the numbers in a list, a functional program might split the list into its first item and the rest…"
+    },
+    {
+     "term": "functional",
+     "text": "Many functional languages optimise a special form called tail recursion so that it uses no more memory than an ordinary loop"
+    },
+    {
+     "term": "Haskell",
+     "text": "Haskell, Erlang and Clojure rely heavily on this pattern, while Lisp and Scheme made it central from their earliest implementations"
+    }
+   ],
+   "src": "Recursion instead of loops",
+   "narration": "Because variables are not reassigned, repetition is usually written as recursion, where a function calls itself with a smaller piece of data. To add the numbers in a list, a functional program might split the list into its first item and the rest, add the first item to the result of adding the rest, and stop when the list is empty."
+  },
+  {
+   "type": "bullets",
+   "title": "Languages and examples",
+   "bullets": [
+    {
+     "term": "Lisp",
+     "text": "Lisp, developed at the Massachusetts Institute of Technology in the late 1950s, was the first widely used language to treat functions as…"
+    },
+    {
+     "term": "ML",
+     "text": "ML, designed by Robin Milner in the 1970s, added strong type inference, which lets the computer work out the types of values…"
+    },
+    {
+     "term": "Haskell",
+     "text": "Haskell, named after the logician Haskell Curry, is a pure functional language in which even input and output are handled through special…"
+    },
+    {
+     "term": "Erlang",
+     "text": "Erlang, created at Ericsson in the 1980s for telephone switches, uses functional programming inside lightweight processes that exchange messages"
+    }
+   ],
+   "src": "Languages and examples",
+   "narration": "Lisp, developed at the Massachusetts Institute of Technology in the late 1950s, was the first widely used language to treat functions as data. ML, designed by Robin Milner in the 1970s, added strong type inference, which lets the computer work out the types of values without the programmer writing them down."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and misunderstandings",
+   "bullets": [
+    {
+     "term": "Functional",
+     "text": "Functional programs can use more memory than imperative ones because they create new data instead of overwriting old data"
+    },
+    {
+     "term": "Input",
+     "text": "Input and output, which inherently change the world outside the program, require special techniques such as monads in Haskell"
+    },
+    {
+     "term": "SQL",
+     "text": "The style is not the same as declarative programming in general: SQL is declarative but not functional…"
+    },
+    {
+     "term": "Nor",
+     "text": "Nor does functional programming mean a program has no state at all; it means state is passed explicitly between functions rather than…"
+    }
+   ],
+   "src": "Limits and misunderstandings",
+   "narration": "Functional programs can use more memory than imperative ones because they create new data instead of overwriting old data. Input and output, which inherently change the world outside the program, require special techniques such as monads in Haskell."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Functional programming is a style of writing computer programs in which functions are treated as values and programs avoid changing stored data",
+    "In functional programming, a function can be passed to another function as an argument or returned as a result",
+    "A core rule is that functions should not alter variables outside themselves or change their own inputs"
+   ],
+   "narration": "Functional programming is a style of writing computer programs in which functions are treated as values and programs avoid changing stored data. It belongs to the family of declarative programming, where code describes what to compute rather than giving step-by-step orders."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 01:13:27",
+  "tries": 0,
+  "noquiz": true
+ }
+}

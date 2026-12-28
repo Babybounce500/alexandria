@@ -1,0 +1,25 @@
+{
+ "id": "internet-history-and-culture-ip-over-avian-carriers",
+ "title": "IP over Avian Carriers",
+ "path": [
+  "Internet History and Culture",
+  "Foundations",
+  "IP over Avian Carriers"
+ ],
+ "tier": "normal",
+ "markdown": "IP over Avian Carriers is a joke networking standard that proposes sending Internet Protocol packets by bird instead of wire or radio. It was written as an April Fools' Day document in 1990 and later carried out once with homing pigeons. The experiment showed that birds can move data, though slowly and unreliably.\n\n## The document\n\nThe proposal appeared as Request for Comments 1149, dated 1 April 1990, and was written by D. Waitzman of the BBN Technologies consulting firm. It described IP over Avian Carriers, or IPAC, as a way to transmit datagrams using birds such as homing pigeons. The text specified that each packet would be written on a small piece of paper and attached to a bird's leg, and that the receiving station would remove the message and enter it into the network. Waitzman noted that avian carriers provided high delay and low throughput, and that the service was prone to loss from predators, weather and hunters. The document was published by the Internet Engineering Task Force, the body that develops technical standards for the Internet, as one of its humorous April Fools' Day issues.\n\n## How it was meant to work\n\nThe standard treated each bird as a single link in a network path. A sender would attach a data-carrying message to a carrier and release it; when the bird reached its home loft, a receiver would transcribe the message into a computer. The proposal suggested using multiple birds to improve reliability, since any one bird might not return. It also recommended that messages be kept short, because a bird can carry only a limited weight. Waitzman estimated that a flock could achieve a useful bandwidth if enough birds flew at once, even though each individual journey took hours. The joke lay in applying the formal language of networking to a method that predates electricity.\n\n## The 2001 test\n\nIn April 2001 the Bergen Linux user group in Norway carried out the first recorded test of the standard. They attached three small data packets, each written on a slip of paper, to the legs of homing pigeons and released them about five kilometres from their loft. One bird returned within an hour, while the other two did not come back at all. The group measured the effective throughput as extremely low and noted that the birds were vulnerable to attack by other animals. The test was reported in technology news outlets and confirmed that the protocol worked in principle, though it was far slower than any conventional network. A second attempt in 2002 by a South African information technology company used pigeons to carry data between two offices and drew similar conclusions.\n\n## Why the joke endures\n\nRequest for Comments documents are normally serious technical proposals, so a humorous one stands out. IP over Avian Carriers is still cited when network engineers want to illustrate latency, the time a message takes to travel, or to point out that bandwidth alone does not make a connection useful. The standard has been reprinted in collections of Internet humour and referenced in talks about networking history. Its survival shows how a single joke document can become part of the shared culture of a technical community.",
+ "related": [
+  "Pigeon Post",
+  "Request for Comments",
+  "TCP/IP",
+  "Packet Switching",
+  "Homing Pigeon"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/curiosity-legend",
+ "created": "2026-12-27 23:17:03",
+ "gate_problems": []
+}

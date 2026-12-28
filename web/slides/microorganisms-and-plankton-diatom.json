@@ -1,0 +1,149 @@
+{
+ "v": 1,
+ "id": "microorganisms-and-plankton-diatom",
+ "title": "Diatom",
+ "hook": "Diatoms are single-celled algae with walls made of silica, the same mineral as glass.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "silica",
+     "label": "mineral that makes up diatom walls"
+    },
+    {
+     "value": "golden-brown",
+     "label": "colour from chlorophyll and accessory pigments"
+    },
+    {
+     "value": "auxospores",
+     "label": "special cells that restore full size"
+    },
+    {
+     "value": "diatomaceous earth",
+     "label": "thick deposits of shells on the ocean floor"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "Building a glass shell",
+   "src": "A shell of glass",
+   "steps": [
+    {
+     "head": "Dissolve",
+     "text": "Silica is dissolved in water."
+    },
+    {
+     "head": "Deposit",
+     "text": "Silica is deposited inside a membrane."
+    },
+    {
+     "head": "Push out",
+     "text": "The wall is pushed out of the cell."
+    },
+    {
+     "head": "Fit",
+     "text": "Two halves fit together like a box and lid."
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Light and movement",
+   "src": "Light and movement",
+   "bullets": [
+    {
+     "term": "photosynthesis",
+     "text": "Diatoms carry out photosynthesis using chlorophyll and accessory pigments."
+    },
+    {
+     "term": "golden-brown",
+     "text": "Accessory pigments give diatoms a golden-brown colour."
+    },
+    {
+     "term": "mucus",
+     "text": "Some species secrete mucus and glide along surfaces."
+    },
+    {
+     "term": "weight",
+     "text": "Diatoms adjust their weight by storing oils or changing salt content."
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "Division and size",
+   "src": "Reproduction and size",
+   "steps": [
+    {
+     "head": "Split",
+     "text": "A diatom divides by splitting its shell in two."
+    },
+    {
+     "head": "Keep",
+     "text": "Each daughter keeps one half and grows a new inner half."
+    },
+    {
+     "head": "Shrink",
+     "text": "The average size of the population falls with every division."
+    },
+    {
+     "head": "Restore",
+     "text": "Auxospores restore the full size when cells become too small."
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "Blooms and ooze",
+   "src": "Blooms and silica ooze",
+   "steps": [
+    {
+     "head": "Bloom",
+     "text": "Diatoms multiply into blooms when light and nutrients are abundant."
+    },
+    {
+     "head": "Sink",
+     "text": "Shells sink when the bloom ends."
+    },
+    {
+     "head": "Build up",
+     "text": "Shells form thick deposits called diatomaceous earth or silica ooze."
+    },
+    {
+     "head": "Mine",
+     "text": "People mine these deposits for abrasive, filter aid and insulation."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Why does the average size of a diatom population fall with every division?",
+   "choices": [
+    "Because the old half cannot enlarge",
+    "Because auxospores restore full size",
+    "Because silica makes the cell heavy",
+    "Because they store oils"
+   ],
+   "answer": "Each daughter keeps one old half and grows a new inner half, and the old half cannot enlarge, so cells get smaller over divisions.",
+   "src": "Reproduction and size"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Diatoms have silica walls like glass.",
+    "Division makes cells smaller until auxospores restore size.",
+    "Diatom blooms feed aquatic life and form silica ooze."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:25:57",
+  "tries": 3
+ }
+}

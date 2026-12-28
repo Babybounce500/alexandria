@@ -1,0 +1,149 @@
+{
+ "v": 1,
+ "id": "deserts-and-drylands-richat-structure",
+ "title": "Richat Structure",
+ "hook": "A giant bullseye in the Sahara, the Richat Structure has guided astronauts since the early space age.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "40 kilometres",
+     "label": "diameter of the Richat Structure"
+    },
+    {
+     "value": "100 million years ago",
+     "label": "intrusion of volcanic rocks during Pangaea breakup"
+    },
+    {
+     "value": "12th century",
+     "label": "founding of Ouadane"
+    },
+    {
+     "value": "1930s",
+     "label": "first description by French geologists"
+    },
+    {
+     "value": "1960s",
+     "label": "Gemini astronauts photographed it"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Shape and rock layers",
+   "bullets": [
+    {
+     "term": "dome",
+     "text": "The structure is a symmetrical dome about 40 kilometres in diameter."
+    },
+    {
+     "term": "quartzite",
+     "text": "Resistant quartzite ridges alternate with softer valleys in concentric rings."
+    },
+    {
+     "term": "breccia",
+     "text": "The central area includes breccia and volcanic rocks such as rhyolite and gabbro."
+    },
+    {
+     "term": "erosion",
+     "text": "Erosion stripped away softer material and left hard quartzite standing as ridges."
+    }
+   ],
+   "src": "Shape and rock layers"
+  },
+  {
+   "type": "process",
+   "title": "How it formed",
+   "steps": [
+    {
+     "head": "Dome pushed up",
+     "text": "Molten rock intruded into the crust roughly 100 million years ago."
+    },
+    {
+     "head": "Layers lifted",
+     "text": "Overlying sedimentary layers rose into a broad arch."
+    },
+    {
+     "head": "Rings cut",
+     "text": "Wind and water wore away the dome over tens of millions of years."
+    },
+    {
+     "head": "Impact rejected",
+     "text": "No shock minerals or impact crater were found."
+    }
+   ],
+   "src": "How it formed"
+  },
+  {
+   "type": "list",
+   "title": "Human presence and study",
+   "items": [
+    {
+     "label": "Nomadic herders",
+     "text": "They have crossed the Adrar Plateau area for generations."
+    },
+    {
+     "label": "Ouadane",
+     "text": "Founded in the 12th century as a trading and religious town."
+    },
+    {
+     "label": "French geologists",
+     "text": "First described the structure in the 1930s."
+    },
+    {
+     "label": "Gemini missions",
+     "text": "Astronauts photographed it from space during the 1960s."
+    }
+   ],
+   "src": "Human presence and study"
+  },
+  {
+   "type": "bullets",
+   "title": "Protection and access",
+   "bullets": [
+    {
+     "term": "national park",
+     "text": "No formal national park protects the Richat Structure."
+    },
+    {
+     "term": "tracks",
+     "text": "Tracks from Ouadane lead toward the site through difficult terrain."
+    },
+    {
+     "term": "statute",
+     "text": "No specific statute for the Richat Structure is in force."
+    }
+   ],
+   "src": "Protection and access"
+  },
+  {
+   "type": "quiz",
+   "question": "Why do geologists reject an impact origin for the Richat Structure?",
+   "choices": [
+    "It is too circular",
+    "No shock minerals or impact crater found",
+    "It is too old",
+    "Astronauts say so"
+   ],
+   "answer": "Geologists found no evidence of shock minerals or an impact crater, so an extraterrestrial origin is rejected.",
+   "src": "How it formed"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Richat Structure is a 40 kilometre wide eroded dome in Mauritania known as the Eye of the Sahara.",
+    "It formed from uplift and erosion, not from an asteroid impact.",
+    "It lies near Ouadane with no formal park or specific protection statute."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:57:15",
+  "tries": 1
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "v": 1,
+ "id": "minerals-and-rocks-labradorite",
+ "title": "Labradorite",
+ "hook": "A dark stone flashes blue, green, gold or copper as you move it, thanks to thin layers inside the crystal.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1770s",
+     "label": "Moravian missionaries recorded the stone on the Labrador coast"
+    },
+    {
+     "value": "6",
+     "label": "Mohs hardness lower bound"
+    },
+    {
+     "value": "2.7",
+     "label": "specific gravity about"
+    },
+    {
+     "value": "Nain",
+     "label": "town near the type locality Paul's Island"
+    },
+    {
+     "value": "Finland",
+     "label": "source of spectrolite variety"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "How the colours appear",
+   "bullets": [
+    {
+     "term": "labradorescence",
+     "text": "The shifting colour effect is called labradorescence."
+    },
+    {
+     "term": "layers",
+     "text": "Thin layers inside the crystal reflect light and create the colour flashes."
+    },
+    {
+     "term": "angle",
+     "text": "The colour seen depends on the angle of light and observation."
+    }
+   ],
+   "src": "How the colours appear"
+  },
+  {
+   "type": "bullets",
+   "title": "Composition and crystal form",
+   "bullets": [
+    {
+     "term": "triclinic",
+     "text": "Crystals grow in the triclinic system with unequal axes."
+    },
+    {
+     "term": "cleavage",
+     "text": "Two directions of cleavage meet at nearly ninety degrees."
+    },
+    {
+     "term": "streak",
+     "text": "Its streak is white and specific gravity is about 2.7."
+    }
+   ],
+   "src": "Composition and crystal form"
+  },
+  {
+   "type": "list",
+   "title": "Where it is found",
+   "items": [
+    {
+     "label": "Paul's Island",
+     "text": "Type locality near the town of Nain on the Labrador coast."
+    },
+    {
+     "label": "Newfoundland",
+     "text": "Significant deposits also occur here."
+    },
+    {
+     "label": "Madagascar",
+     "text": "Significant deposits also occur here."
+    },
+    {
+     "label": "Finland",
+     "text": "Source of spectrolite with strong colour range."
+    },
+    {
+     "label": "Russia",
+     "text": "Significant deposits also occur here."
+    },
+    {
+     "label": "Ukraine",
+     "text": "Significant deposits also occur here."
+    }
+   ],
+   "src": "Where it is found"
+  },
+  {
+   "type": "bullets",
+   "title": "Use and human history",
+   "bullets": [
+    {
+     "term": "gemstone",
+     "text": "Labradorite is cut as a gemstone for beads and cabochons."
+    },
+    {
+     "term": "spectrolite",
+     "text": "A trade name for Finnish labradorite with intense colour."
+    },
+    {
+     "term": "medicine",
+     "text": "The stone has no recorded role in traditional medicine."
+    }
+   ],
+   "src": "Use and human history"
+  },
+  {
+   "type": "compare",
+   "title": "How to tell it apart",
+   "columns": [
+    {
+     "head": "Labradorite",
+     "points": [
+      "Strong flashes of colour",
+      "Two cleavage directions",
+      "Grey to dark base colour"
+     ]
+    },
+    {
+     "head": "Moonstone",
+     "points": [
+      "Soft white or blue sheen",
+      "Called adularescence",
+      "Different internal structure"
+     ]
+    }
+   ],
+   "src": "How to tell it apart"
+  },
+  {
+   "type": "quiz",
+   "question": "Why does labradorite flash different colours as the viewer moves?",
+   "choices": [
+    "Because of thin internal layers reflecting light",
+    "Because it contains pigment",
+    "Because it is faceted like a diamond",
+    "Because it changes composition in light"
+   ],
+   "answer": "Thin internal layers reflect light at boundaries, and the colour depends on the angle of light and observation.",
+   "src": "How the colours appear"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Labradorite flashes colour from thin internal layers, not pigment.",
+    "It is a plagioclase feldspar between albite and anorthite.",
+    "It is used as a gemstone and has no role in traditional medicine."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:31:03",
+  "tries": 2
+ }
+}

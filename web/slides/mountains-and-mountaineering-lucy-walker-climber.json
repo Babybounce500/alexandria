@@ -1,0 +1,153 @@
+{
+ "v": 1,
+ "id": "mountains-and-mountaineering-lucy-walker-climber",
+ "title": "Lucy Walker (Climber)",
+ "hook": "Lucy Walker became the first woman to climb the Matterhorn in July 1871, wearing a long skirt.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1836",
+     "label": "birth year in Liverpool"
+    },
+    {
+     "value": "1871",
+     "label": "year of Matterhorn ascent"
+    },
+    {
+     "value": "22 July 1871",
+     "label": "summit date"
+    },
+    {
+     "value": "1907",
+     "label": "first president of Ladies' Alpine Club"
+    },
+    {
+     "value": "1913",
+     "label": "end of presidency"
+    },
+    {
+     "value": "1916",
+     "label": "year of death"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "A Quaker family and early walks",
+   "bullets": [
+    {
+     "term": "Lucy Walker",
+     "text": "Born in Liverpool in 1836 into a Quaker family."
+    },
+    {
+     "term": "William Walker",
+     "text": "Her father took the family on walking holidays in the Lake District and the Alps."
+    },
+    {
+     "term": "Alpine Club",
+     "text": "She joined as an honorary member because women could not become full members."
+    },
+    {
+     "term": "Melchior Anderegg",
+     "text": "A Swiss mountain guide from Saas Fee who became her regular companion."
+    }
+   ],
+   "src": "A Quaker family and early walks"
+  },
+  {
+   "type": "timeline",
+   "title": "The Matterhorn ascent",
+   "events": [
+    {
+     "when": "1865",
+     "what": "Edward Whymper's party first climbed the Matterhorn, but four men died on the descent."
+    },
+    {
+     "when": "July 1871",
+     "what": "Walker set out from Zermatt with her father, brother Horace, and guides."
+    },
+    {
+     "when": "22 July 1871",
+     "what": "She reached the summit, becoming the first woman to stand on the peak."
+    }
+   ],
+   "src": "The Matterhorn ascent"
+  },
+  {
+   "type": "list",
+   "title": "Other climbs and the Ladies' Alpine Club",
+   "items": [
+    {
+     "label": "Balmhorn",
+     "text": "She led the first ascent by a woman in August 1871."
+    },
+    {
+     "label": "Other peaks",
+     "text": "Repeated ascents of the Eiger, the Wetterhorn and the Finsteraarhorn."
+    },
+    {
+     "label": "Ladies' Alpine Club",
+     "text": "Founded in London in 1907 to give women climbers their own organisation."
+    },
+    {
+     "label": "Presidency",
+     "text": "She was first president from 1907 until 1913."
+    }
+   ],
+   "src": "Other climbs and the Ladies' Alpine Club"
+  },
+  {
+   "type": "bullets",
+   "title": "Reception and later life",
+   "bullets": [
+    {
+     "term": "Alpine Journal",
+     "text": "Contemporary reports treated her ascent as a notable achievement."
+    },
+    {
+     "term": "Alpine Club",
+     "text": "She was not allowed to join as a full member."
+    },
+    {
+     "term": "1916",
+     "text": "After her death in 1916, her place was sometimes overshadowed by male climbers."
+    },
+    {
+     "term": "single day",
+     "text": "The story that she climbed the Matterhorn in a single day from Zermatt is doubtful."
+    }
+   ],
+   "src": "Reception and later life"
+  },
+  {
+   "type": "quiz",
+   "question": "Why was the Ladies' Alpine Club founded?",
+   "choices": [
+    "To give women climbers an organisation of their own",
+    "To replace the Alpine Club",
+    "To organise walking holidays in the Lake District",
+    "To allow women to become full members of the Alpine Club"
+   ],
+   "answer": "It was founded in London because the Alpine Club remained closed to women.",
+   "src": "Other climbs and the Ladies' Alpine Club"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Lucy Walker was the first woman to climb the Matterhorn in 1871.",
+    "She led climbs and became the first president of the Ladies' Alpine Club.",
+    "Women were excluded from full membership in the Alpine Club for decades."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:52:37",
+  "tries": 1
+ }
+}

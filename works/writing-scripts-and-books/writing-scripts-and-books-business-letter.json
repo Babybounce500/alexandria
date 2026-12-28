@@ -1,0 +1,26 @@
+{
+ "id": "writing-scripts-and-books-business-letter",
+ "title": "Business Letter",
+ "path": [
+  "Writing, Scripts and Books",
+  "Business Letter"
+ ],
+ "tier": "normal",
+ "markdown": "A business letter is a formal document sent between organisations or between an organisation and an individual for professional purposes. It follows conventions of layout, address, salutation and close that distinguish it from personal mail. Such letters have carried orders, complaints, contracts and notices since the spread of commercial printing and postal networks.\n\n## Parts of the letter\n\nA standard business letter begins with the sender's address, followed by the date and the recipient's name and address. The salutation uses a title and surname, such as Dear Mr Smith, or Dear Sir or Madam when the recipient is unknown. The body states the purpose in short paragraphs, and the close uses Yours sincerely when the recipient is named, or Yours faithfully when it is not. The sender signs above a typed name and title. Many organisations add a reference line, an attention line or enclosure notation below the signature block.\n\n## Common forms\n\nLetters of inquiry ask for prices, catalogues or terms before a purchase. A quotation states the cost and conditions under which a seller will supply goods. An order confirms what is wanted, in what quantity and at what price. A letter of complaint describes faulty goods or poor service and requests a remedy, while an adjustment letter grants or refuses that remedy. Collection letters remind a customer of an overdue account, moving from a polite reminder to a formal demand as the debt ages.\n\n## Layout and style\n\nMost business letters use block format, in which every line begins at the left margin. Modified block places the date, close and signature block toward the centre. Punctuation after the salutation and close may be open, with no comma, or closed, with a comma. Style guides advise plain words, short sentences and the active voice. A letter should state its purpose in the first paragraph and avoid slang, contractions and emotional language. Typed letters became standard in offices after the spread of the typewriter in the late nineteenth century.\n\n## Legal and commercial weight\n\nA signed business letter can bind its writer or organisation. An acceptance of an offer sent by letter may create a contract when the terms are clear. A letter of credit, issued by a bank, promises payment to a seller once documents prove that goods have been shipped. Notices of termination, default or force majeure are often sent by letter because the date of receipt starts legal time limits. Courts may treat a letter as evidence of what was agreed, promised or refused.\n\n## From paper to screen\n\nBusiness letters were once dictated to a typist, signed in ink and sent by post, with copies kept in letterpress books or carbon copies. Telex and fax allowed faster transmission in the twentieth century, and email now carries much routine correspondence. Organisations still use formal letters for contracts, legal notices and official records, sometimes sending them as attached PDFs. Some jurisdictions recognise electronic signatures as equivalent to ink signatures, while others require paper for certain filings.",
+ "related": [
+  "Formal language",
+  "Letter of Credit",
+  "Letter of Marque",
+  "Letter from Birmingham Jail",
+  "Business continuity planning"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/culture-practice",
+ "created": "2026-12-28 01:08:05",
+ "gate_problems": []
+}

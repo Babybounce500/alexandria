@@ -1,0 +1,184 @@
+{
+ "v": 1,
+ "id": "fishes-and-ichthyology-icefish",
+ "title": "Icefish",
+ "hook": "Icefishes are Antarctic fish whose colourless blood lacks haemoglobin and red cells, surviving only in near-freezing, oxygen-rich water.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "sixteen",
+     "label": "species in family Channichthyidae"
+    },
+    {
+     "value": "twenty-five to fifty",
+     "label": "centimetres in length depending on species"
+    },
+    {
+     "value": "two to four",
+     "label": "times the blood volume of a similar red-blooded fish"
+    },
+    {
+     "value": "minus one point nine",
+     "label": "degrees Celsius freezing point of blood without protection"
+    },
+    {
+     "value": "four",
+     "label": "degrees Celsius above which heat stress can kill"
+    },
+    {
+     "value": "1928",
+     "label": "year the first icefish was described by Ditlef Rustad"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "A body built for cold water",
+   "bullets": [
+    {
+     "term": "Channichthyidae",
+     "text": "Icefishes belong to the family Channichthyidae with about sixteen species."
+    },
+    {
+     "term": "length",
+     "text": "They grow to lengths of twenty-five to fifty centimetres depending on species."
+    },
+    {
+     "term": "skin",
+     "text": "Their skin lacks scales and their gills are unusually large."
+    },
+    {
+     "term": "oxygen",
+     "text": "Dense blood vessel networks near skin and gills let oxygen dissolve directly into the blood."
+    }
+   ],
+   "src": "A body built for cold water"
+  },
+  {
+   "type": "bullets",
+   "title": "Blood without red cells",
+   "bullets": [
+    {
+     "term": "haemoglobin",
+     "text": "Most icefish species lack haemoglobin and red blood cells altogether."
+    },
+    {
+     "term": "plasma",
+     "text": "Icefishes rely on oxygen dissolved directly in the blood plasma."
+    },
+    {
+     "term": "cold water",
+     "text": "Cold water holds more dissolved oxygen than warm water, and Antarctic waters are rich in it."
+    },
+    {
+     "term": "blood volume",
+     "text": "Their blood volume can be two to four times that of a red-blooded fish of similar size."
+    }
+   ],
+   "src": "Blood without red cells"
+  },
+  {
+   "type": "process",
+   "title": "Antifreeze in the veins",
+   "steps": [
+    {
+     "head": "Salt lowers freezing point",
+     "text": "Southern Ocean water can fall below the freezing point of fresh water without freezing."
+    },
+    {
+     "head": "Blood would freeze",
+     "text": "Icefish blood would freeze at about minus one point nine degrees Celsius unless protected."
+    },
+    {
+     "head": "Antifreeze glycoproteins",
+     "text": "These proteins bind to tiny ice crystals and stop them from growing."
+    },
+    {
+     "head": "Protein sources",
+     "text": "Antifreeze proteins enter through food and are made in the liver and pancreas."
+    },
+    {
+     "head": "Heat stress",
+     "text": "Water above about four degrees Celsius can kill an icefish from heat stress."
+    }
+   ],
+   "src": "Antifreeze in the veins"
+  },
+  {
+   "type": "bullets",
+   "title": "Feeding and reproduction",
+   "bullets": [
+    {
+     "term": "predators",
+     "text": "Icefishes are predators that eat krill, small fish and other crustaceans."
+    },
+    {
+     "term": "mouths",
+     "text": "They use large mouths to swallow prey almost half their own length."
+    },
+    {
+     "term": "hunting",
+     "text": "Some species hunt in open water while others stay near the seabed."
+    },
+    {
+     "term": "spawn",
+     "text": "They spawn in winter or early spring, laying large yolky eggs on the bottom."
+    }
+   ],
+   "src": "Feeding and reproduction"
+  },
+  {
+   "type": "bullets",
+   "title": "People, science and protection",
+   "bullets": [
+    {
+     "term": "Ditlef Rustad",
+     "text": "The first icefish was described in 1928 by Norwegian zoologist Ditlef Rustad."
+    },
+    {
+     "term": "Norwegian Antarctic Expedition",
+     "text": "Rustad noticed colourless blood during the Norwegian Antarctic Expedition."
+    },
+    {
+     "term": "ancestor",
+     "text": "Loss of haemoglobin happened once in the family's ancestor tens of millions of years ago."
+    },
+    {
+     "term": "bycatch",
+     "text": "Commercial trawling for Antarctic toothfish sometimes catches icefish as bycatch."
+    }
+   ],
+   "src": "People, science and protection"
+  },
+  {
+   "type": "quiz",
+   "question": "Why can icefishes survive without haemoglobin?",
+   "choices": [
+    "Their blood contains red cells instead",
+    "Cold Antarctic water holds lots of dissolved oxygen",
+    "They breathe air at the surface",
+    "They do not need oxygen"
+   ],
+   "answer": "Cold Antarctic water is rich in dissolved oxygen, which enters the blood plasma directly through the skin and gills.",
+   "src": "Blood without red cells"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Icefishes lack haemoglobin and red cells and rely on oxygen-rich cold Antarctic water.",
+    "Antifreeze glycoproteins stop their blood from freezing in the Southern Ocean.",
+    "Warming oceans threaten them because warmer water holds less oxygen."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:03:38",
+  "tries": 1
+ }
+}

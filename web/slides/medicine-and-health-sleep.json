@@ -1,0 +1,161 @@
+{
+ "v": 1,
+ "id": "medicine-and-health-sleep",
+ "title": "Sleep",
+ "hook": "Sleep is a naturally recurring state of mind and body, essential for the restoration of several body systems.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Sleep",
+   "facts": [
+    {
+     "value": "two",
+     "label": "main types of sleep: REM and non-REM"
+    },
+    {
+     "value": "three",
+     "label": "stages of non-REM sleep"
+    },
+    {
+     "value": "14 to 17",
+     "label": "hours per day newborns sleep approximately"
+    }
+   ],
+   "narration": "Sleep is divided into two main types, REM sleep and non-REM sleep. Non-REM sleep consists of three stages. Newborns sleep approximately 14 to 17 hours per day in fragmented periods."
+  },
+  {
+   "type": "bullets",
+   "title": "Stages of Sleep",
+   "bullets": [
+    {
+     "term": "Stage N1",
+     "text": "Stage N1 is the transition from wakefulness to sleep, marked by theta waves."
+    },
+    {
+     "term": "Stage N3",
+     "text": "Stage N3, also called slow-wave sleep or deep sleep, is characterized by delta waves."
+    },
+    {
+     "term": "REM sleep",
+     "text": "REM sleep is associated with vivid dreaming, rapid eye movements, and temporary muscle atonia."
+    }
+   ],
+   "src": "Stages of Sleep",
+   "narration": "Stage N1 is the transition from wakefulness to sleep. Stage N2 features sleep spindles and K-complexes. Stage N3 is considered the most restorative phase. A typical sleep cycle lasts approximately 90 to 120 minutes and repeats four to six times per night."
+  },
+  {
+   "type": "process",
+   "title": "Physiology and Regulation",
+   "steps": [
+    {
+     "head": "circadian rhythm",
+     "text": "The circadian rhythm is governed by the suprachiasmatic nucleus in the hypothalamus."
+    },
+    {
+     "head": "Sleep-wake homeostasis",
+     "text": "Sleep-wake homeostasis tracks the need for sleep based on the duration of prior wakefulness."
+    },
+    {
+     "head": "glymphatic system",
+     "text": "During sleep, the glymphatic system becomes more active, clearing metabolic waste."
+    }
+   ],
+   "src": "Physiology and Regulation",
+   "narration": "Sleep is regulated by two primary processes. The circadian rhythm is governed by the suprachiasmatic nucleus in the hypothalamus. Sleep-wake homeostasis tracks the need for sleep based on prior wakefulness. During sleep, the glymphatic system becomes more active."
+  },
+  {
+   "type": "bullets",
+   "title": "Sleep Disorders",
+   "bullets": [
+    {
+     "term": "insomnia",
+     "text": "Common sleep disorders include insomnia, characterized by difficulty falling or staying asleep."
+    },
+    {
+     "term": "sleep apnea",
+     "text": "Sleep apnea involves repeated interruptions in breathing during sleep."
+    },
+    {
+     "term": "narcolepsy",
+     "text": "Common sleep disorders include narcolepsy, marked by excessive daytime sleepiness and sudden sleep attacks."
+    }
+   ],
+   "src": "Sleep Disorders",
+   "narration": "Common sleep disorders include insomnia, sleep apnea, narcolepsy, and restless legs syndrome. Insomnia is characterized by difficulty falling or staying asleep. Sleep apnea involves repeated interruptions in breathing during sleep. Diagnosis often involves polysomnography, a comprehensive recording during sleep."
+  },
+  {
+   "type": "compare",
+   "title": "Health Effects and Functions",
+   "columns": [
+    {
+     "head": "Adequate sleep",
+     "points": [
+      "Adequate sleep supports memory consolidation and emotional regulation",
+      "Adequate sleep supports immune function and metabolic health"
+     ]
+    },
+    {
+     "head": "Chronic sleep deficiency",
+     "points": [
+      "Chronic sleep deficiency is associated with increased risk of type 2 diabetes and depression",
+      "Sleep deprivation affects attention, working memory, and decision-making"
+     ]
+    }
+   ],
+   "src": "Health Effects and Functions",
+   "narration": "Adequate sleep supports memory consolidation, emotional regulation, immune function, and metabolic health. Chronic sleep deficiency is associated with increased risk of type 2 diabetes and depression. Sleep deprivation affects attention, working memory, and decision-making. Growth hormone is primarily secreted during slow-wave sleep."
+  },
+  {
+   "type": "process",
+   "title": "Sleep Across the Lifespan",
+   "steps": [
+    {
+     "head": "Newborns",
+     "text": "Newborns sleep approximately 14 to 17 hours per day in fragmented periods."
+    },
+    {
+     "head": "Infancy",
+     "text": "Sleep patterns consolidate during infancy and early childhood, with naps gradually disappearing."
+    },
+    {
+     "head": "Adolescents",
+     "text": "Adolescents experience a biological shift toward later sleep and wake times."
+    },
+    {
+     "head": "Adults",
+     "text": "Adults generally require seven to nine hours of sleep per night, though individual needs vary."
+    }
+   ],
+   "src": "Sleep Across the Lifespan",
+   "narration": "Newborns sleep approximately 14 to 17 hours per day in fragmented periods. Sleep patterns consolidate during infancy and early childhood. Adolescents experience a biological shift toward later sleep and wake times. Adults generally require seven to nine hours of sleep per night."
+  },
+  {
+   "type": "quiz",
+   "question": "The text says REM sleep is associated with what?",
+   "choices": [
+    "vivid dreaming",
+    "deep sleep only",
+    "daytime sleepiness"
+   ],
+   "answer": "The text says REM sleep is associated with vivid dreaming and temporary muscle atonia.",
+   "src": "Stages of Sleep",
+   "narration": "REM sleep follows the non-REM stages in each cycle. It is associated with vivid dreaming and rapid eye movements. Temporary muscle atonia prevents the acting out of dreams. The two modes alternate during repeating sleep periods."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Sleep is a naturally recurring state of mind and body.",
+    "Sleep occurs in repeating periods that alternate between REM sleep and non-REM sleep.",
+    "Adequate sleep supports memory consolidation, emotional regulation, and immune function."
+   ],
+   "narration": "Sleep is a naturally recurring state of mind and body. Sleep occurs in repeating periods that alternate between REM sleep and non-REM sleep. Adequate sleep supports memory consolidation, emotional regulation, and immune function."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:43",
+  "tries": 1
+ }
+}

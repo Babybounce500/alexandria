@@ -1,0 +1,197 @@
+{
+ "v": 1,
+ "id": "literature-and-arts-design-and-typography",
+ "title": "Design and Typography",
+ "hook": "Design and typography are interrelated fields concerned with the visual arrangement of language and imagery to convey information, shape perception, and support communication across printed and digital media",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Design and Typography",
+   "text": "Design and typography are interrelated fields concerned with the visual arrangement of language and imagery to convey information, shape perception, and support communication across printed and digital media",
+   "src": "",
+   "narration": "Design and typography are interrelated fields concerned with the visual arrangement of language and imagery to convey information, shape perception, and support communication across printed and digital media."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Design",
+     "text": "Design and typography are interrelated fields concerned with the visual arrangement of language and imagery to convey information, shape perception…"
+    },
+    {
+     "term": "Typography",
+     "text": "Typography focuses specifically on the selection, arrangement, and appearance of type, while design encompasses broader compositional decisions including layout, color, imagery…"
+    },
+    {
+     "term": "Together",
+     "text": "Together they form a core discipline within graphic design and visual communication, with roots in manuscript culture and printing technology and continued…"
+    }
+   ],
+   "src": "",
+   "narration": "Design and typography are interrelated fields concerned with the visual arrangement of language and imagery to convey information, shape perception, and support communication across printed and digital media."
+  },
+  {
+   "type": "bullets",
+   "title": "Historical development",
+   "bullets": [
+    {
+     "term": "Western",
+     "text": "The origins of Western typography lie in the handwritten scripts of medieval manuscripts, where scribes developed formal book hands such as Carolingian…"
+    },
+    {
+     "term": "Johannes Gutenberg",
+     "text": "The invention of movable type by Johannes Gutenberg in Mainz around the mid-fifteenth century transferred these scribal forms into metal matrices…"
+    },
+    {
+     "term": "Early",
+     "text": "Early typefaces, including the blackletter used in the Gutenberg Bible and the roman types developed by Nicolas Jenson in Venice…"
+    },
+    {
+     "term": "Claude Garamond and Robert Granjon",
+     "text": "During the sixteenth century, type designers such as Claude Garamond and Robert Granjon refined roman and italic forms…"
+    }
+   ],
+   "src": "Historical development",
+   "narration": "The origins of Western typography lie in the handwritten scripts of medieval manuscripts, where scribes developed formal book hands such as Carolingian minuscule and Gothic blackletter."
+  },
+  {
+   "type": "bullets",
+   "title": "Typographic classification",
+   "bullets": [
+    {
+     "term": "Typefaces",
+     "text": "Typefaces are commonly classified by historical period and formal characteristics"
+    },
+    {
+     "term": "Serif",
+     "text": "Serif typefaces feature small projecting strokes at the ends of letterforms and include old style, transitional, modern, and slab serif categories"
+    },
+    {
+     "term": "Sans",
+     "text": "Sans serif typefaces lack these terminal strokes and emerged prominently in the nineteenth and twentieth centuries for signage and advertising"
+    },
+    {
+     "term": "Script",
+     "text": "Script typefaces imitate handwriting, while monospaced typefaces assign equal horizontal width to each character, a legacy of typewriter technology"
+    }
+   ],
+   "src": "Typographic classification",
+   "narration": "Typefaces are commonly classified by historical period and formal characteristics. Serif typefaces feature small projecting strokes at the ends of letterforms and include old style, transitional, modern, and slab serif categories."
+  },
+  {
+   "type": "bullets",
+   "title": "Layout and composition",
+   "bullets": [
+    {
+     "term": "Typographic",
+     "text": "Typographic layout organizes text and image on a page or screen through the use of grids, margins, columns, and whitespace"
+    },
+    {
+     "term": "Typographic",
+     "text": "Typographic hierarchy establishes visual order by varying type size, weight, style, and spacing to distinguish headings, subheadings, body text, captions…"
+    },
+    {
+     "term": "Leading",
+     "text": "Leading, the vertical distance between lines of text, tracking, the uniform spacing across a range of characters, and kerning…"
+    },
+    {
+     "term": "Justification",
+     "text": "Justification determines how text aligns within a measure, with options including flush left, flush right, centered, and fully justified alignment"
+    }
+   ],
+   "src": "Layout and composition",
+   "narration": "Typographic layout organizes text and image on a page or screen through the use of grids, margins, columns, and whitespace. Typographic hierarchy establishes visual order by varying type size, weight, style, and spacing to distinguish headings, subheadings, body text, captions, and other textual elements."
+  },
+  {
+   "type": "bullets",
+   "title": "Printing and reproduction technologies",
+   "bullets": [
+    {
+     "term": "Letterpress",
+     "text": "Letterpress printing, dominant from the fifteenth through the mid-twentieth century, transfers ink from raised metal type to paper under pressure"
+    },
+    {
+     "term": "typesetting",
+     "text": "The Linotype and Monotype systems, introduced in the late nineteenth century, mechanized typesetting by casting entire lines or individual characters from molten…"
+    },
+    {
+     "term": "Offset",
+     "text": "Offset lithography, which became widespread in the twentieth century, transfers an inked image from a plate to a rubber blanket and then…"
+    },
+    {
+     "term": "Phototypesetting",
+     "text": "Phototypesetting, prevalent from the mid-twentieth century, replaced metal type with photographic images of characters projected onto film or paper…"
+    }
+   ],
+   "src": "Printing and reproduction technologies",
+   "narration": "Letterpress printing, dominant from the fifteenth through the mid-twentieth century, transfers ink from raised metal type to paper under pressure. The Linotype and Monotype systems, introduced in the late nineteenth century, mechanized typesetting by casting entire lines or individual characters from molten metal."
+  },
+  {
+   "type": "bullets",
+   "title": "Digital and screen typography",
+   "bullets": [
+    {
+     "term": "Screen",
+     "text": "Screen typography presents distinct challenges related to pixel grids, screen resolution, and rendering technologies"
+    },
+    {
+     "term": "Hinting",
+     "text": "Hinting instructions embedded in digital fonts adjust glyph shapes to align with display pixels at small sizes…"
+    },
+    {
+     "term": "Responsive",
+     "text": "Responsive design adapts typographic layout to varying screen dimensions and orientations, often using fluid type scales and flexible grids"
+    },
+    {
+     "term": "Web",
+     "text": "Web typography relies on font embedding technologies that allow designers to specify typefaces beyond those installed on a user’s device"
+    }
+   ],
+   "src": "Digital and screen typography",
+   "narration": "Screen typography presents distinct challenges related to pixel grids, screen resolution, and rendering technologies. Hinting instructions embedded in digital fonts adjust glyph shapes to align with display pixels at small sizes, while anti-aliasing smooths edges by varying pixel opacity."
+  },
+  {
+   "type": "bullets",
+   "title": "Professional practice and education",
+   "bullets": [
+    {
+     "term": "Typographic",
+     "text": "Typographic practice is carried out by graphic designers, type designers, art directors, and production artists working in publishing, advertising, branding…"
+    },
+    {
+     "term": "Type",
+     "text": "Type design is a specialized discipline involving the drawing of letterforms, spacing, kerning, and font engineering"
+    },
+    {
+     "term": "Professional",
+     "text": "Professional organizations and type foundries publish type specimens, distribute fonts, and maintain archives of historical and contemporary designs"
+    },
+    {
+     "term": "Education",
+     "text": "Education in design and typography is offered through art schools, universities, and technical programs…"
+    }
+   ],
+   "src": "Professional practice and education",
+   "narration": "Typographic practice is carried out by graphic designers, type designers, art directors, and production artists working in publishing, advertising, branding, and digital product design. Type design is a specialized discipline involving the drawing of letterforms, spacing, kerning, and font engineering."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Design and typography are interrelated fields concerned with the visual arrangement of language and imagery to convey information, shape perception…",
+    "The origins of Western typography lie in the handwritten scripts of medieval manuscripts, where scribes developed formal book hands such as Carolingian…",
+    "Typefaces are commonly classified by historical period and formal characteristics"
+   ],
+   "narration": "Design and typography are interrelated fields concerned with the visual arrangement of language and imagery to convey information, shape perception, and support communication across printed and digital media."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:42",
+  "tries": 0,
+  "noquiz": true
+ }
+}

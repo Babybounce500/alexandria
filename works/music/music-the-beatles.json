@@ -1,0 +1,25 @@
+{
+ "id": "music-the-beatles",
+ "title": "The Beatles",
+ "path": [
+  "Music",
+  "The Beatles"
+ ],
+ "tier": "normal",
+ "markdown": "The Beatles were a British rock band from Liverpool, active from 1960 to 1970. John Lennon, Paul McCartney, George Harrison and Ringo Starr wrote most of their songs and recorded them at Abbey Road Studios in London. They reshaped popular music by treating the recording studio as an instrument and by writing their own material at a time when most performers sang songs written by professionals.\n\n## From Liverpool clubs to worldwide fame\n\nThe group formed in Liverpool in 1960, when Lennon, McCartney and Harrison were teenagers. They played long sets in clubs in Hamburg, Germany, before returning to Liverpool to perform at the Cavern Club. Brian Epstein became their manager in 1961 and arranged an audition with George Martin at EMI's Parlophone label. Starr joined as drummer in 1962, completing the lineup. Their first single, \"Love Me Do\", reached number seventeen in the United Kingdom in October 1962. \"Please Please Me\" reached number one in early 1963, and the album of the same name stayed at the top of the British charts for thirty weeks. By late 1963, fans screaming at concerts and buying records in huge numbers led newspapers to call the excitement Beatlemania.\n\n## Songs, records and studio experiments\n\nLennon and McCartney wrote most of the Beatles' songs, often working face to face and finishing each other's ideas. Harrison contributed songs such as \"Taxman\" and \"While My Guitar Gently Weeps\", while Starr sang lead on tracks including \"With a Little Help from My Friends\". The band recorded at Abbey Road Studios with producer George Martin, who added orchestral arrangements and tape effects. On \"Tomorrow Never Knows\", Lennon's voice was run through a rotating speaker, and the drums were recorded with close microphones. \"A Day in the Life\" ends with a forty-piece orchestra sliding upward from its lowest to its highest note. The 1967 album Sgt. Pepper's Lonely Hearts Club Band used layered tapes, reversed recordings and sound effects to make a record that could not be reproduced exactly on stage.\n\n## Films, tours and the end of live performance\n\nThe Beatles starred in A Hard Day's Night in 1964 and Help! in 1965, both directed by Richard Lester. The films mixed comic scenes with musical performances and influenced later music videos. They stopped touring in 1966 after a final concert at Candlestick Park in San Francisco, saying that screaming fans made it impossible to hear the music. They continued to record together, releasing the double album known as the White Album in 1968 and Abbey Road in 1969. Business disagreements over their company Apple Corps and personal tensions grew during the sessions for Let It Be, filmed in January 1969. The group broke up in April 1970, when McCartney announced he was leaving.\n\n## What changed in popular music\n\nBefore the Beatles, most British and American singers recorded songs written by professional songwriters in offices such as the Brill Building in New York. The Beatles showed that a performing group could write its own hits, play its own instruments and still reach the largest audience. Their albums were listened to as complete works rather than collections of singles. Other bands began to spend longer in the studio and to experiment with sound. Their success also made Liverpool a destination for music visitors and helped British acts dominate American charts in the middle of the 1960s.\n\n## Later reputation and surviving work\n\nThe Beatles have sold more than six hundred million recordings worldwide, according to industry estimates. Their songs remain in regular use in films, advertisements and cover versions by other musicians. Harrison died in 2001 and Lennon was shot dead in New York in 1980. McCartney and Starr continue to perform and release new music. The Beatles' catalogue is controlled by companies including Sony/ATV and by the estates of the four members. Scholars still debate whether their importance comes from their songwriting, their studio work or the scale of their audience.",
+ "related": [
+  "Folk and Popular Music Styles",
+  "History of Music",
+  "Music Production",
+  "Music"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-28 00:50:35",
+ "gate_problems": []
+}

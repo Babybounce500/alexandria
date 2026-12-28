@@ -1,0 +1,203 @@
+{
+ "v": 1,
+ "id": "music-classical-composers",
+ "title": "Classical Composers",
+ "hook": "Classical composers are musicians who create works within the Western art music tradition, typically notated in musical scores and performed by orchestras, chamber ensembles, or soloists",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Classical Composers",
+   "text": "Classical composers are musicians who create works within the Western art music tradition, typically notated in musical scores and performed by orchestras, chamber ensembles, or soloists",
+   "src": "",
+   "narration": "Classical composers are musicians who create works within the Western art music tradition, typically notated in musical scores and performed by orchestras, chamber ensembles, or soloists."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Classical",
+     "text": "Classical composers are musicians who create works within the Western art music tradition, typically notated in musical scores and performed by orchestras…"
+    },
+    {
+     "term": "Baroque",
+     "text": "The tradition spans several centuries and encompasses distinct stylistic periods, including the Baroque, Classical, Romantic, and modern eras"
+    },
+    {
+     "term": "Composers",
+     "text": "Composers in this tradition often write symphonies, concertos, operas, chamber music, and solo works, employing standardized forms such as sonata-allegro, rondo…"
+    },
+    {
+     "term": "preserved",
+     "text": "Their music is preserved through written notation and continues to be performed and studied worldwide"
+    }
+   ],
+   "src": "",
+   "narration": "Classical composers are musicians who create works within the Western art music tradition, typically notated in musical scores and performed by orchestras, chamber ensembles, or soloists."
+  },
+  {
+   "type": "bullets",
+   "title": "Historical Periods",
+   "bullets": [
+    {
+     "term": "Johann Sebastian Bach",
+     "text": "The Baroque era, roughly spanning the seventeenth century to the mid-eighteenth century, featured composers such as Johann Sebastian Bach, George Frideric Handel…"
+    },
+    {
+     "term": "Music",
+     "text": "Music from this period often emphasized counterpoint, ornamentation, and the basso continuo, with major forms including the fugue, concerto grosso…"
+    },
+    {
+     "term": "Joseph Haydn",
+     "text": "The Classical period, centered in the late eighteenth century, is associated with composers such as Joseph Haydn, Wolfgang Amadeus Mozart…"
+    },
+    {
+     "term": "particularly",
+     "text": "This era prioritized clarity, balance, and formal structure, particularly in the symphony, string quartet, and piano sonata"
+    }
+   ],
+   "src": "Historical Periods",
+   "narration": "The Baroque era, roughly spanning the seventeenth century to the mid-eighteenth century, featured composers such as Johann Sebastian Bach, George Frideric Handel, and Antonio Vivaldi."
+  },
+  {
+   "type": "bullets",
+   "title": "Training and Professional Pathways",
+   "bullets": [
+    {
+     "term": "Classical",
+     "text": "Classical composers traditionally undergo extensive training in music theory, counterpoint, harmony, orchestration, and analysis"
+    },
+    {
+     "term": "conservatories",
+     "text": "Many study at conservatories or university music departments, where they receive instruction in composition and instrumental performance"
+    },
+    {
+     "term": "Historical",
+     "text": "Historical apprenticeship models also played a significant role, with younger composers studying under established masters"
+    },
+    {
+     "term": "Professional",
+     "text": "Professional composers have historically relied on patronage from aristocrats, churches, or royal courts"
+    }
+   ],
+   "src": "Training and Professional Pathways",
+   "narration": "Classical composers traditionally undergo extensive training in music theory, counterpoint, harmony, orchestration, and analysis. Many study at conservatories or university music departments, where they receive instruction in composition and instrumental performance."
+  },
+  {
+   "type": "bullets",
+   "title": "Major Genres and Forms",
+   "bullets": [
+    {
+     "term": "Classical and Romantic",
+     "text": "The symphony, a large-scale orchestral work typically in multiple movements, became a central genre during the Classical and Romantic periods"
+    },
+    {
+     "term": "instruments",
+     "text": "The concerto features a solo instrument or group of instruments contrasted with an orchestra"
+    },
+    {
+     "term": "Chamber",
+     "text": "Chamber music, including the string quartet and piano trio, is written for small ensembles and often performed in intimate settings"
+    },
+    {
+     "term": "Opera",
+     "text": "Opera combines music, drama, and staging, with composers writing both the musical score and, in some cases…"
+    }
+   ],
+   "src": "Major Genres and Forms",
+   "narration": "The symphony, a large-scale orchestral work typically in multiple movements, became a central genre during the Classical and Romantic periods. The concerto features a solo instrument or group of instruments contrasted with an orchestra."
+  },
+  {
+   "type": "bullets",
+   "title": "Notable Composers and Works",
+   "bullets": [
+    {
+     "term": "Johann Sebastian Bach",
+     "text": "Johann Sebastian Bach composed the Brandenburg Concertos, the Well-Tempered Clavier, and numerous cantatas and organ works"
+    },
+    {
+     "term": "Wolfgang Amadeus Mozart",
+     "text": "Wolfgang Amadeus Mozart wrote more than forty symphonies, operas including The Marriage of Figaro and Don Giovanni, and numerous piano concertos"
+    },
+    {
+     "term": "Ludwig",
+     "text": "Ludwig van Beethoven’s nine symphonies, particularly the Fifth and Ninth, along with his late string quartets, remain central to the repertoire"
+    },
+    {
+     "term": "Richard Wagner’s",
+     "text": "Richard Wagner’s operas, including The Ring of the Nibelung and Tristan und Isolde, transformed nineteenth-century music drama"
+    }
+   ],
+   "src": "Notable Composers and Works",
+   "narration": "Johann Sebastian Bach composed the Brandenburg Concertos, the Well-Tempered Clavier, and numerous cantatas and organ works. Wolfgang Amadeus Mozart wrote more than forty symphonies, operas including The Marriage of Figaro and Don Giovanni, and numerous piano concertos."
+  },
+  {
+   "type": "bullets",
+   "title": "Compositional Techniques",
+   "bullets": [
+    {
+     "term": "Counterpoint",
+     "text": "Counterpoint involves the combination of independent melodic lines, reaching a high point in the fugues of Bach"
+    },
+    {
+     "term": "Sonata",
+     "text": "Sonata form, developed during the Classical period, typically presents contrasting themes in an exposition, develops them in a central section…"
+    },
+    {
+     "term": "Serialism",
+     "text": "Serialism, associated with Schoenberg and his students, organizes pitch, rhythm, and other musical parameters according to predetermined series"
+    },
+    {
+     "term": "Orchestration",
+     "text": "Orchestration refers to the art of assigning musical lines to specific instruments, with composers such as Berlioz, Rimsky-Korsakov…"
+    }
+   ],
+   "src": "Compositional Techniques",
+   "narration": "Counterpoint involves the combination of independent melodic lines, reaching a high point in the fugues of Bach. Sonata form, developed during the Classical period, typically presents contrasting themes in an exposition, develops them in a central section, and restates them in a recapitulation."
+  },
+  {
+   "type": "bullets",
+   "title": "Preservation and Performance",
+   "bullets": [
+    {
+     "term": "Classical",
+     "text": "Classical compositions are preserved primarily through musical notation, including autograph manuscripts, published scores, and critical editions"
+    },
+    {
+     "term": "Performers",
+     "text": "Performers interpret these scores under the direction of conductors in orchestral and operatic contexts, or independently in solo and chamber settings"
+    },
+    {
+     "term": "Musicologists",
+     "text": "Musicologists edit historical scores, study composer correspondence, and document performance practices to inform contemporary interpretations"
+    }
+   ],
+   "src": "Preservation and Performance",
+   "narration": "Classical compositions are preserved primarily through musical notation, including autograph manuscripts, published scores, and critical editions. Performers interpret these scores under the direction of conductors in orchestral and operatic contexts, or independently in solo and chamber settings."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Igor Stravinsky’s The Rite of Spring, premiered in ____, marked a turning point in modern orchestral writing through its rhythmic complexity and dissonance.",
+   "answer": "1913 - Igor Stravinsky’s The Rite of Spring, premiered in 1913, marked a turning point in modern orchestral writing through its rhythmic complexity and dissonance",
+   "src": "Notable Composers and Works",
+   "narration": "Johann Sebastian Bach composed the Brandenburg Concertos, the Well-Tempered Clavier, and numerous cantatas and organ works. Wolfgang Amadeus Mozart wrote more than forty symphonies, operas including The Marriage of Figaro and Don Giovanni, and numerous piano concertos."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Classical composers are musicians who create works within the Western art music tradition, typically notated in musical scores and performed by orchestras…",
+    "The Baroque era, roughly spanning the seventeenth century to the mid-eighteenth century, featured composers such as Johann Sebastian Bach, George Frideric Handel…",
+    "Classical composers traditionally undergo extensive training in music theory, counterpoint, harmony, orchestration, and analysis"
+   ],
+   "narration": "Classical composers are musicians who create works within the Western art music tradition, typically notated in musical scores and performed by orchestras, chamber ensembles, or soloists."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:12",
+  "tries": 0
+ }
+}

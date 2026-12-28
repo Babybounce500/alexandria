@@ -1,0 +1,166 @@
+{
+ "v": 1,
+ "id": "law-and-politics-data-protection-law",
+ "title": "Data Protection Law",
+ "hook": "Data protection law sets rules for collecting and using personal data while balancing privacy with organizational interests.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1981",
+     "label": "Council of Europe convention on automated data processing"
+    },
+    {
+     "value": "1995",
+     "label": "European Union Data Protection Directive"
+    },
+    {
+     "value": "2018",
+     "label": "General Data Protection Regulation became directly applicable"
+    }
+   ],
+   "narration": "The article highlights three key dates. The Council of Europe adopted its convention on automated data processing in 1981. The European Union's Data Protection Directive followed in 1995. The General Data Protection Regulation became directly applicable in 2018."
+  },
+  {
+   "type": "timeline",
+   "title": "Historical development",
+   "events": [
+    {
+     "when": "1970s",
+     "what": "Early data protection statutes emerged in Europe."
+    },
+    {
+     "when": "1974",
+     "what": "The Privacy Act of 1974 governed federal agency records in the United States."
+    },
+    {
+     "when": "1981",
+     "what": "The Council of Europe adopted a convention on automated data processing."
+    },
+    {
+     "when": "1995",
+     "what": "The Data Protection Directive created a harmonized framework across member states."
+    }
+   ],
+   "narration": "Early data protection statutes emerged in Europe during the 1970s. The Privacy Act of 1974 governed federal agency records in the United States. The Council of Europe adopted its convention in 1981, and the European Union's directive followed in 1995.",
+   "src": "Historical Development"
+  },
+  {
+   "type": "list",
+   "title": "Core legal principles",
+   "items": [
+    {
+     "label": "Purpose limitation",
+     "text": "Restricts the use of data to the specific purposes disclosed at collection."
+    },
+    {
+     "label": "Data minimization",
+     "text": "Collect only data that is adequate, relevant, and necessary for those purposes."
+    },
+    {
+     "label": "Accountability",
+     "text": "Controllers must demonstrate compliance with these principles."
+    }
+   ],
+   "narration": "Purpose limitation restricts the use of data to the purposes disclosed at collection. Data minimization obliges controllers to collect only data that is adequate, relevant, and necessary. Accountability places the burden on controllers to demonstrate compliance.",
+   "src": "Core Legal Principles"
+  },
+  {
+   "type": "bullets",
+   "title": "Rights of data subjects",
+   "bullets": [
+    {
+     "term": "right of access",
+     "text": "Allows a person to confirm whether their data is being processed and to receive a copy."
+    },
+    {
+     "term": "erasure",
+     "text": "The right to erasure enables deletion in specified circumstances."
+    },
+    {
+     "term": "Data portability",
+     "text": "Data portability entitles individuals to receive their data in a machine-readable format."
+    }
+   ],
+   "narration": "Individuals, referred to as data subjects, enjoy a cluster of enforceable rights. The right of access allows a person to confirm whether their data is processed. Data portability entitles individuals to receive their data in a structured, machine-readable format.",
+   "src": "Rights of Data Subjects"
+  },
+  {
+   "type": "definition",
+   "title": "Regulatory enforcement",
+   "term": "Supervisory authorities",
+   "text": "Monitor compliance, investigate complaints, and impose corrective measures.",
+   "example": "Corrective measures may include warnings, reprimands, and administrative fines.",
+   "narration": "Supervisory authorities monitor compliance, investigate complaints, and impose corrective measures. Corrective measures may include warnings, reprimands, bans on processing, and administrative fines. Cross-border transfers are generally restricted unless safeguards are in place.",
+   "src": "Regulatory Enforcement and International Transfers"
+  },
+  {
+   "type": "compare",
+   "title": "Sectoral and jurisdictional approaches",
+   "columns": [
+    {
+     "head": "European Union",
+     "points": [
+      "Employs a comprehensive omnibus regulation.",
+      "Is supplemented by national legislation in member states."
+     ]
+    },
+    {
+     "head": "United States",
+     "points": [
+      "Relies primarily on sectoral statutes.",
+      "Adds a growing number of comprehensive state privacy laws."
+     ]
+    }
+   ],
+   "narration": "The European Union employs a comprehensive omnibus regulation that applies to most processing within its scope. The United States relies primarily on sectoral statutes, alongside a growing number of comprehensive state privacy laws.",
+   "src": "Sectoral and Jurisdictional Approaches"
+  },
+  {
+   "type": "bullets",
+   "title": "Emerging issues",
+   "bullets": [
+    {
+     "term": "artificial intelligence",
+     "text": "Contemporary data protection law confronts challenges posed by artificial intelligence and profiling."
+    },
+    {
+     "term": "biometric identification",
+     "text": "Challenges also include biometric identification and the Internet of Things."
+    }
+   ],
+   "narration": "Contemporary data protection law confronts challenges posed by artificial intelligence, large-scale profiling, and biometric identification. Regulators have examined whether consent remains meaningful. Debates continue over the extraterritorial reach of these statutes.",
+   "src": "Emerging Issues"
+  },
+  {
+   "type": "quiz",
+   "question": "Which principle requires collecting only data that is necessary?",
+   "choices": [
+    "data minimization",
+    "purpose limitation",
+    "storage limitation"
+   ],
+   "answer": "Data minimization obliges controllers to collect only data that is adequate, relevant, and necessary.",
+   "narration": "The article lists several fair information principles. Data minimization obliges controllers to collect only data that is adequate, relevant, and necessary for their purposes. The correct option names this principle.",
+   "src": "Core Legal Principles"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Data protection law governs collection, storage, use, and destruction of personal data.",
+    "Individuals hold enforceable rights such as access, rectification, and erasure.",
+    "Emerging technologies challenge the meaning of consent."
+   ],
+   "narration": "Data protection law governs the collection, storage, use, and destruction of personal data. Individuals hold enforceable rights such as access, rectification, and erasure. Emerging technologies challenge whether consent remains meaningful in complex algorithmic contexts."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:48:09",
+  "tries": 1
+ }
+}

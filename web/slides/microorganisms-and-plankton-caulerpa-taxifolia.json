@@ -1,0 +1,139 @@
+{
+ "v": 1,
+ "id": "microorganisms-and-plankton-caulerpa-taxifolia",
+ "title": "Caulerpa Taxifolia",
+ "hook": "A single-celled seaweed escaped from an aquarium and reshaped seabeds across national borders.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1984",
+     "label": "first noticed off Monaco"
+    },
+    {
+     "value": "2000",
+     "label": "found in two lagoons near Adelaide"
+    },
+    {
+     "value": "one hundred metres",
+     "label": "maximum depth where it grows"
+    },
+    {
+     "value": "thirty centimetres",
+     "label": "can grow longer than this"
+    },
+    {
+     "value": "several square metres",
+     "label": "can spread across this area"
+    }
+   ]
+  },
+  {
+   "type": "definition",
+   "title": "One cell, many nuclei",
+   "term": "coenocytic",
+   "text": "A body made of one cell containing many nuclei sharing a common cytoplasm.",
+   "src": "A single cell on a large scale"
+  },
+  {
+   "type": "timeline",
+   "title": "Spread across waters",
+   "events": [
+    {
+     "when": "1984",
+     "what": "first noticed off Monaco"
+    },
+    {
+     "when": "late 1990s",
+     "what": "covered thousands of hectares along France, Italy, Spain, Croatia and Tunisia"
+    },
+    {
+     "when": "2000",
+     "what": "found in two coastal lagoons near Adelaide"
+    }
+   ],
+   "src": "Where it grows and how it spreads"
+  },
+  {
+   "type": "process",
+   "title": "How it crowds out life",
+   "steps": [
+    {
+     "head": "Chemicals deter grazers",
+     "text": "Caulerpenynes deter grazing fish and sea urchins."
+    },
+    {
+     "head": "Mats shade seabed",
+     "text": "Thick mats prevent light from reaching plants beneath."
+    },
+    {
+     "head": "Native life disappears",
+     "text": "Native algae, sponges and small invertebrates vanish under the cover."
+    },
+    {
+     "head": "Fragments start new patches",
+     "text": "Fragments drift on currents or ride on boat anchors and fishing nets."
+    }
+   ],
+   "src": "Why it crowds out other life"
+  },
+  {
+   "type": "list",
+   "title": "Control efforts",
+   "items": [
+    {
+     "label": "Plastic sheets and chlorine",
+     "text": "Harmed other organisms and worked only on small areas."
+    },
+    {
+     "label": "Australian lagoon closures",
+     "text": "Authorities closed parts and removed the seaweed by hand."
+    },
+    {
+     "label": "Sea slug considered",
+     "text": "Release was rejected because the risk to native species was too great."
+    },
+    {
+     "label": "Import and sale bans",
+     "text": "Banned in several countries; Mediterranean spread has slowed."
+    }
+   ],
+   "src": "Efforts to control it"
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "The damage began with a single release from an aquarium and grew across national borders.",
+   "src": "A warning from an aquarium"
+  },
+  {
+   "type": "quiz",
+   "question": "Why did officials decide not to release the sea slug that eats Caulerpa?",
+   "choices": [
+    "It would not eat the seaweed",
+    "The risk to native species was too great",
+    "It was too expensive to breed",
+    "It only lives in Australia"
+   ],
+   "answer": "Officials decided the risk to native species was too great.",
+   "src": "Efforts to control it"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Caulerpa taxifolia is one cell with many nuclei and can regrow from a tiny fragment.",
+    "Its mats shade the seabed and its chemicals deter grazers, reducing native variety.",
+    "The invasion began with an aquarium release and shows how one act can cross borders."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:27:41",
+  "tries": 2
+ }
+}

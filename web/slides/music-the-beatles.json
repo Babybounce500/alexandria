@@ -1,0 +1,238 @@
+{
+ "v": 1,
+ "id": "music-the-beatles",
+ "title": "The Beatles",
+ "hook": "The Beatles were a British rock band from Liverpool, active from 1960 to 1970",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1960",
+     "label": "from Liverpool, active from to 1970"
+    },
+    {
+     "value": "1961",
+     "label": "became their manager in and arranged an audition with"
+    },
+    {
+     "value": "1962",
+     "label": "joined as drummer in , completing the lineup"
+    },
+    {
+     "value": "1963",
+     "label": "number one in early , and the album of"
+    },
+    {
+     "value": "1967",
+     "label": "The album Sgt"
+    }
+   ],
+   "narration": "The Beatles were a British rock band from Liverpool, active from 1960 to 1970. John Lennon, Paul McCartney, George Harrison and Ringo Starr wrote most of their songs and recorded them at Abbey Road Studios in London."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "The Beatles",
+   "text": "The Beatles were a British rock band from Liverpool, active from 1960 to 1970",
+   "src": "",
+   "narration": "The Beatles were a British rock band from Liverpool, active from 1960 to 1970. John Lennon, Paul McCartney, George Harrison and Ringo Starr wrote most of their songs and recorded them at Abbey Road Studios in London."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1960",
+     "what": "The Beatles were a British rock band from Liverpool, active from 1960 to 1970"
+    },
+    {
+     "when": "1961",
+     "what": "Brian Epstein became their manager in 1961 and arranged an audition with George Martin at EMI's Parlophone label"
+    },
+    {
+     "when": "1962",
+     "what": "Starr joined as drummer in 1962, completing the lineup"
+    },
+    {
+     "when": "1963",
+     "what": "\"Please Please Me\" reached number one in early 1963, and the album of the same name stayed at…"
+    },
+    {
+     "when": "1967",
+     "what": "The 1967 album Sgt"
+    },
+    {
+     "when": "1964",
+     "what": "The Beatles starred in A Hard Day's Night in 1964 and Help!"
+    }
+   ],
+   "narration": "The Beatles were a British rock band from Liverpool, active from 1960 to 1970. John Lennon, Paul McCartney, George Harrison and Ringo Starr wrote most of their songs and recorded them at Abbey Road Studios in London."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "British",
+     "text": "The Beatles were a British rock band from Liverpool, active from 1960 to 1970"
+    },
+    {
+     "term": "John Lennon",
+     "text": "John Lennon, Paul McCartney, George Harrison and Ringo Starr wrote most of their songs and recorded them at Abbey Road Studios in…"
+    },
+    {
+     "term": "instrument",
+     "text": "They reshaped popular music by treating the recording studio as an instrument and by writing their own material at a time when…"
+    }
+   ],
+   "src": "",
+   "narration": "The Beatles were a British rock band from Liverpool, active from 1960 to 1970. John Lennon, Paul McCartney, George Harrison and Ringo Starr wrote most of their songs and recorded them at Abbey Road Studios in London."
+  },
+  {
+   "type": "bullets",
+   "title": "From Liverpool clubs to worldwide fame",
+   "bullets": [
+    {
+     "term": "Liverpool",
+     "text": "The group formed in Liverpool in 1960, when Lennon, McCartney and Harrison were teenagers"
+    },
+    {
+     "term": "Hamburg",
+     "text": "They played long sets in clubs in Hamburg, Germany, before returning to Liverpool to perform at the Cavern Club"
+    },
+    {
+     "term": "Brian Epstein",
+     "text": "Brian Epstein became their manager in 1961 and arranged an audition with George Martin at EMI's Parlophone label"
+    },
+    {
+     "term": "Starr",
+     "text": "Starr joined as drummer in 1962, completing the lineup"
+    }
+   ],
+   "src": "From Liverpool clubs to worldwide fame",
+   "narration": "The group formed in Liverpool in 1960, when Lennon, McCartney and Harrison were teenagers. They played long sets in clubs in Hamburg, Germany, before returning to Liverpool to perform at the Cavern Club."
+  },
+  {
+   "type": "bullets",
+   "title": "Songs, records and studio experiments",
+   "bullets": [
+    {
+     "term": "Lennon and McCartney",
+     "text": "Lennon and McCartney wrote most of the Beatles' songs, often working face to face and finishing each other's ideas"
+    },
+    {
+     "term": "Harrison",
+     "text": "Harrison contributed songs such as \"Taxman\" and \"While My Guitar Gently Weeps\", while Starr sang lead on tracks including \"With a Little…"
+    },
+    {
+     "term": "Abbey Road Studios",
+     "text": "The band recorded at Abbey Road Studios with producer George Martin, who added orchestral arrangements and tape effects"
+    },
+    {
+     "term": "Tomorrow Never Knows",
+     "text": "On \"Tomorrow Never Knows\", Lennon's voice was run through a rotating speaker, and the drums were recorded with close microphones"
+    }
+   ],
+   "src": "Songs, records and studio experiments",
+   "narration": "Lennon and McCartney wrote most of the Beatles' songs, often working face to face and finishing each other's ideas. Harrison contributed songs such as \"Taxman\" and \"While My Guitar Gently Weeps\", while Starr sang lead on tracks including \"With a Little Help from My Friends\"."
+  },
+  {
+   "type": "bullets",
+   "title": "Films, tours and the end of live performance",
+   "bullets": [
+    {
+     "term": "Hard Day's Night",
+     "text": "The Beatles starred in A Hard Day's Night in 1964 and Help!"
+    },
+    {
+     "term": "Richard Lester",
+     "text": "in 1965, both directed by Richard Lester"
+    },
+    {
+     "term": "performances",
+     "text": "The films mixed comic scenes with musical performances and influenced later music videos"
+    },
+    {
+     "term": "Candlestick Park",
+     "text": "They stopped touring in 1966 after a final concert at Candlestick Park in San Francisco…"
+    }
+   ],
+   "src": "Films, tours and the end of live performance",
+   "narration": "The Beatles starred in A Hard Day's Night in 1964 and Help! in 1965, both directed by Richard Lester. The films mixed comic scenes with musical performances and influenced later music videos."
+  },
+  {
+   "type": "bullets",
+   "title": "What changed in popular music",
+   "bullets": [
+    {
+     "term": "British and American",
+     "text": "Before the Beatles, most British and American singers recorded songs written by professional songwriters in offices such as the Brill Building in…"
+    },
+    {
+     "term": "instruments",
+     "text": "The Beatles showed that a performing group could write its own hits, play its own instruments and still reach the largest audience"
+    },
+    {
+     "term": "collections",
+     "text": "Their albums were listened to as complete works rather than collections of singles"
+    },
+    {
+     "term": "Other",
+     "text": "Other bands began to spend longer in the studio and to experiment with sound"
+    }
+   ],
+   "src": "What changed in popular music",
+   "narration": "Before the Beatles, most British and American singers recorded songs written by professional songwriters in offices such as the Brill Building in New York. The Beatles showed that a performing group could write its own hits, play its own instruments and still reach the largest audience."
+  },
+  {
+   "type": "bullets",
+   "title": "Later reputation and surviving work",
+   "bullets": [
+    {
+     "term": "recordings",
+     "text": "The Beatles have sold more than six hundred million recordings worldwide, according to industry estimates"
+    },
+    {
+     "term": "advertisements",
+     "text": "Their songs remain in regular use in films, advertisements and cover versions by other musicians"
+    },
+    {
+     "term": "Harrison",
+     "text": "Harrison died in 2001 and Lennon was shot dead in New York in 1980"
+    },
+    {
+     "term": "McCartney and Starr",
+     "text": "McCartney and Starr continue to perform and release new music"
+    }
+   ],
+   "src": "Later reputation and surviving work",
+   "narration": "The Beatles have sold more than six hundred million recordings worldwide, according to industry estimates. Their songs remain in regular use in films, advertisements and cover versions by other musicians."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The group formed in Liverpool in ____, when Lennon, McCartney and Harrison were teenagers.",
+   "answer": "1960 - The group formed in Liverpool in 1960, when Lennon, McCartney and Harrison were teenagers",
+   "src": "From Liverpool clubs to worldwide fame",
+   "narration": "The group formed in Liverpool in 1960, when Lennon, McCartney and Harrison were teenagers. They played long sets in clubs in Hamburg, Germany, before returning to Liverpool to perform at the Cavern Club."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Beatles were a British rock band from Liverpool, active from 1960 to 1970",
+    "The group formed in Liverpool in 1960, when Lennon, McCartney and Harrison were teenagers",
+    "Lennon and McCartney wrote most of the Beatles' songs, often working face to face and finishing each other's ideas"
+   ],
+   "narration": "The Beatles were a British rock band from Liverpool, active from 1960 to 1970. John Lennon, Paul McCartney, George Harrison and Ringo Starr wrote most of their songs and recorded them at Abbey Road Studios in London."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:51:41",
+  "tries": 0,
+  "noquiz": false
+ }
+}

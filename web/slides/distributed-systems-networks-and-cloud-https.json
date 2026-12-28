@@ -1,0 +1,222 @@
+{
+ "v": 1,
+ "id": "distributed-systems-networks-and-cloud-https",
+ "title": "HTTPS",
+ "hook": "HTTPS is the secure form of the Hypertext Transfer Protocol, the system by which web browsers fetch pages from servers",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1994",
+     "label": "Netscape introduced HTTPS in for its Navigator browser, and"
+    },
+    {
+     "value": "443",
+     "label": "a server on port"
+    },
+    {
+     "value": "2014",
+     "label": "issuing free certificates in , which made widespread adoption"
+    },
+    {
+     "value": "2012",
+     "label": "as a standard in , lets a site tell"
+    }
+   ],
+   "narration": "HTTPS is the secure form of the Hypertext Transfer Protocol, the system by which web browsers fetch pages from servers. It wraps ordinary HTTP inside Transport Layer Security, a cryptographic layer that encrypts data and confirms the identity of the far end."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "HTTPS",
+   "text": "HTTPS is the secure form of the Hypertext Transfer Protocol, the system by which web browsers fetch pages from servers",
+   "src": "",
+   "narration": "HTTPS is the secure form of the Hypertext Transfer Protocol, the system by which web browsers fetch pages from servers. It wraps ordinary HTTP inside Transport Layer Security, a cryptographic layer that encrypts data and confirms the identity of the far end."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1994",
+     "what": "Netscape introduced HTTPS in 1994 for its Navigator browser, and by the early 2020s most public websites used…"
+    },
+    {
+     "when": "2014",
+     "what": "Let's Encrypt began issuing free certificates in 2014, which made widespread adoption easier for small sites"
+    },
+    {
+     "when": "2012",
+     "what": "HTTP Strict Transport Security, introduced as a standard in 2012…"
+    }
+   ],
+   "narration": "HTTPS is the secure form of the Hypertext Transfer Protocol, the system by which web browsers fetch pages from servers. It wraps ordinary HTTP inside Transport Layer Security, a cryptographic layer that encrypts data and confirms the identity of the far end."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "HTTPS",
+     "text": "HTTPS is the secure form of the Hypertext Transfer Protocol, the system by which web browsers fetch pages from servers"
+    },
+    {
+     "term": "HTTP",
+     "text": "It wraps ordinary HTTP inside Transport Layer Security, a cryptographic layer that encrypts data and confirms the identity of the far end"
+    },
+    {
+     "term": "Netscape",
+     "text": "Netscape introduced HTTPS in 1994 for its Navigator browser, and by the early 2020s most public websites used it by default"
+    }
+   ],
+   "src": "",
+   "narration": "HTTPS is the secure form of the Hypertext Transfer Protocol, the system by which web browsers fetch pages from servers. It wraps ordinary HTTP inside Transport Layer Security, a cryptographic layer that encrypts data and confirms the identity of the far end."
+  },
+  {
+   "type": "bullets",
+   "title": "How the connection begins",
+   "bullets": [
+    {
+     "term": "HTTPS",
+     "text": "A browser starts an HTTPS session by contacting a server on port 443"
+    },
+    {
+     "term": "encryption",
+     "text": "The two sides perform a handshake in which they agree on a version of the protocol, choose encryption methods, and exchange keys"
+    },
+    {
+     "term": "certificate",
+     "text": "The server sends a digital certificate that names its owner and is signed by a certificate authority trusted by the browser"
+    },
+    {
+     "term": "If",
+     "text": "If the certificate is missing, expired, or issued for a different name, the browser shows a warning instead of the page"
+    }
+   ],
+   "src": "How the connection begins",
+   "narration": "A browser starts an HTTPS session by contacting a server on port 443. The two sides perform a handshake in which they agree on a version of the protocol, choose encryption methods, and exchange keys."
+  },
+  {
+   "type": "bullets",
+   "title": "Certificates and trust",
+   "bullets": [
+    {
+     "term": "certificate",
+     "text": "A certificate binds a domain name to a public key and carries the digital signature of a certificate authority"
+    },
+    {
+     "term": "Browsers",
+     "text": "Browsers and operating systems ship with lists of authorities they accept, and an authority can vouch for another authority…"
+    },
+    {
+     "term": "Let's Encrypt",
+     "text": "Let's Encrypt began issuing free certificates in 2014, which made widespread adoption easier for small sites"
+    },
+    {
+     "term": "Certificates",
+     "text": "Certificates have lifetimes, and site operators must renew them before they lapse"
+    }
+   ],
+   "src": "Certificates and trust",
+   "narration": "A certificate binds a domain name to a public key and carries the digital signature of a certificate authority. Browsers and operating systems ship with lists of authorities they accept, and an authority can vouch for another authority, forming a chain that ends at a root certificate stored locally."
+  },
+  {
+   "type": "bullets",
+   "title": "What it protects and what it does not",
+   "bullets": [
+    {
+     "term": "Encryption",
+     "text": "Encryption hides the contents of traffic from anyone on the same Wi-Fi network, from an internet service provider…"
+    },
+    {
+     "term": "advertisements",
+     "text": "It also prevents an attacker from altering a page in transit, such as inserting advertisements or changing a bank account number"
+    },
+    {
+     "term": "including",
+     "text": "This matters most on networks the user does not control, including cafés and airports"
+    },
+    {
+     "term": "HTTPS",
+     "text": "HTTPS does not conceal the destination server, because the name is visible during connection setup and in some newer encrypted extensions"
+    }
+   ],
+   "src": "What it protects and what it does not",
+   "narration": "Encryption hides the contents of traffic from anyone on the same Wi-Fi network, from an internet service provider, and from intermediaries between the user and the server."
+  },
+  {
+   "type": "bullets",
+   "title": "Deployment and modern forms",
+   "bullets": [
+    {
+     "term": "Servers",
+     "text": "Servers obtain certificates from authorities, install them, and configure the web server to listen on port 443"
+    },
+    {
+     "term": "HTTP",
+     "text": "Many operators redirect all plain HTTP traffic to the secure address"
+    },
+    {
+     "term": "HTTP Strict Transport Security",
+     "text": "HTTP Strict Transport Security, introduced as a standard in 2012, lets a site tell browsers to use only HTTPS for a set…"
+    },
+    {
+     "term": "HTTP",
+     "text": "HTTP/2 and HTTP/3 assume encryption in practice, even though the specifications do not strictly require it"
+    }
+   ],
+   "src": "Deployment and modern forms",
+   "narration": "Servers obtain certificates from authorities, install them, and configure the web server to listen on port 443. Many operators redirect all plain HTTP traffic to the secure address."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and the wider web",
+   "bullets": [
+    {
+     "term": "encryption",
+     "text": "The encryption ends at the server, so the operator of that server can read everything the visitor sent"
+    },
+    {
+     "term": "HTTPS",
+     "text": "A compromised server, or one compelled by legal order, can expose user data regardless of HTTPS"
+    },
+    {
+     "term": "Content",
+     "text": "Content delivered from multiple domains, such as advertisements or analytics scripts, may each have separate certificates and separate trust relationships"
+    },
+    {
+     "term": "Mixed",
+     "text": "Mixed content occurs when a secure page loads images or scripts over plain HTTP, weakening the protection"
+    }
+   ],
+   "src": "Limits and the wider web",
+   "narration": "The encryption ends at the server, so the operator of that server can read everything the visitor sent. A compromised server, or one compelled by legal order, can expose user data regardless of HTTPS."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Let's Encrypt began issuing free certificates in ____, which made widespread adoption easier for small sites.",
+   "answer": "2014 - Let's Encrypt began issuing free certificates in 2014, which made widespread adoption easier for small sites",
+   "src": "Certificates and trust",
+   "narration": "A certificate binds a domain name to a public key and carries the digital signature of a certificate authority. Browsers and operating systems ship with lists of authorities they accept, and an authority can vouch for another authority, forming a chain that ends at a root certificate stored locally."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "HTTPS is the secure form of the Hypertext Transfer Protocol, the system by which web browsers fetch pages from servers",
+    "A browser starts an HTTPS session by contacting a server on port 443",
+    "A certificate binds a domain name to a public key and carries the digital signature of a certificate authority"
+   ],
+   "narration": "HTTPS is the secure form of the Hypertext Transfer Protocol, the system by which web browsers fetch pages from servers. It wraps ordinary HTTP inside Transport Layer Security, a cryptographic layer that encrypts data and confirms the identity of the far end."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 01:13:21",
+  "tries": 0,
+  "noquiz": false
+ }
+}

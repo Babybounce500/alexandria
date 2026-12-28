@@ -1,0 +1,173 @@
+{
+ "v": 1,
+ "id": "medieval-and-ancient-technology-greek-mechanics-archimedes-hero",
+ "title": "Greek Mechanics (Archimedes, Hero)",
+ "hook": "Greek mechanics combined geometric reasoning with levers, pulleys, screws, and automated devices.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Greek mechanics in brief",
+   "facts": [
+    {
+     "value": "287",
+     "label": "Archimedes lived in Syracuse from about 287"
+    },
+    {
+     "value": "212",
+     "label": "Archimedes lived until about 212 BCE"
+    },
+    {
+     "value": "1269",
+     "label": "William of Moerbeke translated Archimedes from Greek"
+    }
+   ],
+   "narration": "Archimedes lived in Syracuse, Sicily, from about 287 to 212 BCE. William of Moerbeke translated many works of Archimedes directly from Greek in 1269. Greek mechanics combined abstract geometric reasoning with the design of levers, pulleys, screws, and automated devices."
+  },
+  {
+   "type": "bullets",
+   "title": "Archimedes of Syracuse",
+   "bullets": [
+    {
+     "term": "law of the lever",
+     "text": "Archimedes is credited with formulating the law of the lever."
+    },
+    {
+     "term": "On Floating Bodies",
+     "text": "His work On Floating Bodies established that a body in a fluid is pushed up by displaced fluid."
+    },
+    {
+     "term": "Archimedean screw",
+     "text": "The Archimedean screw raised water for irrigation and the removal of bilge water."
+    }
+   ],
+   "src": "Archimedes of Syracuse",
+   "narration": "Archimedes lived in Syracuse, Sicily, from about 287 to 212 BCE. He is credited with formulating the law of the lever. His work On Floating Bodies established that a body immersed in a fluid experiences an upward force equal to the weight of the fluid it displaces."
+  },
+  {
+   "type": "bullets",
+   "title": "Hero of Alexandria",
+   "bullets": [
+    {
+     "term": "Pneumatica",
+     "text": "The Pneumatica details the aeolipile, a hollow sphere that rotates when steam escapes."
+    },
+    {
+     "term": "Mechanica",
+     "text": "In Mechanica, Hero presented a theory of the five simple machines."
+    },
+    {
+     "term": "Automata",
+     "text": "Automata describes temple mechanisms and self-moving theatrical stages."
+    }
+   ],
+   "src": "Hero of Alexandria",
+   "narration": "Hero of Alexandria worked in Roman Egypt during the first century CE, likely associated with the Museum of Alexandria. His surviving treatises include Pneumatica and Automata. In Mechanica, which survives only in Arabic translation, he presented a theory of the five simple machines."
+  },
+  {
+   "type": "list",
+   "title": "Simple machines and statics",
+   "items": [
+    {
+     "label": "Archimedes",
+     "text": "provided geometric proofs for the equilibrium of levers and compound pulley systems."
+    },
+    {
+     "label": "Hero",
+     "text": "classified machines and described their use in construction, warfare, and entertainment."
+    }
+   ],
+   "src": "Simple machines and statics",
+   "narration": "Greek mechanical theory treated the lever, pulley, wheel and axle, wedge, and screw as devices that transform force. Archimedes provided geometric proofs for the equilibrium of levers. Hero classified machines and described their use in construction, warfare, and entertainment."
+  },
+  {
+   "type": "compare",
+   "title": "Hydrostatics and pneumatics",
+   "columns": [
+    {
+     "head": "Archimedes",
+     "points": [
+      "explained buoyancy and the stability of floating bodies",
+      "applied hydrostatics to shipbuilding and testing gold crowns"
+     ]
+    },
+    {
+     "head": "Hero",
+     "points": [
+      "explored air as a substance that could be compressed and heated",
+      "the aeolipile showed air pressure and steam could generate motion"
+     ]
+    }
+   ],
+   "src": "Hydrostatics and pneumatics",
+   "narration": "Greek mechanics addressed the behavior of fluids at rest and in motion. Archimedes explained buoyancy and the stability of floating bodies. Hero explored air as a substance that could be compressed, heated, and used to produce motion."
+  },
+  {
+   "type": "bullets",
+   "title": "Automata and military engineering",
+   "bullets": [
+    {
+     "term": "catapults",
+     "text": "Greek engineers developed catapults, ballistae, and siege towers."
+    },
+    {
+     "term": "Syracuse",
+     "text": "Archimedes was traditionally associated with defensive machines during the Roman siege of Syracuse in 212 BCE."
+    },
+    {
+     "term": "Antikythera",
+     "text": "The Antikythera mechanism used gear trains to model astronomical cycles."
+    }
+   ],
+   "src": "Automata and military engineering",
+   "narration": "Greek engineers developed catapults, ballistae, and siege towers. Archimedes was traditionally associated with defensive machines during the Roman siege of Syracuse in 212 BCE. The Antikythera mechanism used gear trains to model astronomical cycles."
+  },
+  {
+   "type": "list",
+   "title": "Transmission and legacy",
+   "items": [
+    {
+     "label": "Banu Musa",
+     "text": "were influenced by Greek mechanical texts translated into Arabic."
+    },
+    {
+     "label": "Ctesibius of Alexandria",
+     "text": "is credited with the force pump and the water organ."
+    },
+    {
+     "label": "William of Moerbeke",
+     "text": "translated many works of Archimedes directly from Greek in 1269."
+    }
+   ],
+   "src": "Transmission and legacy",
+   "narration": "Greek mechanical texts circulated in the Eastern Roman Empire. They were translated into Arabic during the eighth and ninth centuries CE, influencing engineers such as the Banu Musa. Ctesibius of Alexandria, who worked in the third century BCE, is credited with the force pump."
+  },
+  {
+   "type": "quiz",
+   "question": "Which device did Hero describe with steam jets escaping from opposing nozzles?",
+   "choices": [
+    "The aeolipile",
+    "The Archimedean screw",
+    "The Antikythera mechanism"
+   ],
+   "answer": "The aeolipile, a hollow sphere on a boiler that rotates when steam escapes.",
+   "src": "Hero of Alexandria",
+   "narration": "The question asks which device spins when steam escapes from opposing nozzles. Hero described the aeolipile in the Pneumatica. The aeolipile is a hollow sphere mounted on a boiler."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Greek mechanics joined geometric reasoning with practical devices.",
+    "Archimedes established buoyancy and the principle of the lever.",
+    "Greek mechanical texts influenced Arabic and medieval engineers."
+   ],
+   "narration": "Greek mechanics joined geometric reasoning with practical devices. Archimedes established buoyancy and the principle of the lever. Greek mechanical texts were translated into Arabic and influenced medieval engineers."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:14",
+  "tries": 1
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "v": 1,
+ "id": "mathematics-probability-and-statistics",
+ "title": "Probability and Statistics",
+ "hook": "Probability provides a framework for quantifying uncertainty, while statistics draws conclusions from observed data.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Key facts",
+   "facts": [
+    {
+     "value": "Seventeenth",
+     "label": "Century when Pascal and Fermat worked on games of chance"
+    },
+    {
+     "value": "Eighteenth",
+     "label": "Century when Bernoulli and de Moivre followed with key results"
+    },
+    {
+     "value": "Kolmogorov",
+     "label": "Formalized probability using measure theory"
+    }
+   ],
+   "narration": "Probability and statistics have a long history with several key milestones. Pascal and Fermat worked on games of chance in the seventeenth century. Andrey Kolmogorov formalized probability using measure theory."
+  },
+  {
+   "type": "definition",
+   "title": "Probability theory",
+   "term": "Probability space",
+   "text": "A sample space of possible outcomes, a collection of events, and a probability measure.",
+   "example": "Random variables map outcomes to numerical values.",
+   "src": "Probability theory",
+   "narration": "Probability theory assigns numerical measures to events. A probability space consists of a sample space of possible outcomes, a collection of events, and a probability measure. Random variables map outcomes to numerical values."
+  },
+  {
+   "type": "bullets",
+   "title": "Descriptive statistics",
+   "bullets": [
+    {
+     "term": "Central tendency",
+     "text": "Measures include the mean, median, and mode."
+    },
+    {
+     "term": "Dispersion",
+     "text": "Measures include the range, variance, and standard deviation."
+    },
+    {
+     "term": "Graphs",
+     "text": "Histograms, box plots, and scatter plots visualize distributions."
+    }
+   ],
+   "src": "Descriptive statistics",
+   "narration": "Descriptive statistics summarize and organize features of a data set. Measures of central tendency include the mean, median, and mode. Graphical methods such as histograms visualize distributions and relationships between variables."
+  },
+  {
+   "type": "list",
+   "title": "Inferential statistics",
+   "items": [
+    {
+     "label": "Estimation",
+     "text": "Point estimates and confidence intervals estimate population parameters."
+    },
+    {
+     "label": "Hypothesis testing",
+     "text": "Test statistics and p-values evaluate claims about populations."
+    },
+    {
+     "label": "Regression",
+     "text": "Regression models relationships between a dependent variable and independent variables."
+    }
+   ],
+   "src": "Inferential statistics",
+   "narration": "Inferential statistics uses data from a sample to make generalizations about a population. Estimation involves point estimates and confidence intervals. Hypothesis testing evaluates claims using test statistics and p-values."
+  },
+  {
+   "type": "compare",
+   "title": "Two inference frameworks",
+   "columns": [
+    {
+     "head": "Frequentist",
+     "points": [
+      "Treats parameters as fixed but unknown quantities",
+      "Interprets probability as long-run relative frequency"
+     ]
+    },
+    {
+     "head": "Bayesian",
+     "points": [
+      "Treats parameters as random variables with prior distributions",
+      "Updates beliefs with observed data using Bayes’ theorem"
+     ]
+    }
+   ],
+   "src": "Statistical inference frameworks",
+   "narration": "Two major frameworks guide statistical inference. Frequentist inference treats parameters as fixed but unknown quantities. Bayesian inference treats parameters as random variables with prior distributions, updating beliefs with observed data."
+  },
+  {
+   "type": "bullets",
+   "title": "Applications",
+   "bullets": [
+    {
+     "term": "Medicine",
+     "text": "Clinical trials rely on statistical methods to assess treatment efficacy."
+    },
+    {
+     "term": "Economics",
+     "text": "Statistics model risk, market behavior, and econometric relationships."
+    },
+    {
+     "term": "Engineering",
+     "text": "Engineering uses reliability theory and quality control."
+    }
+   ],
+   "src": "Applications",
+   "narration": "Probability and statistics are applied across disciplines. In medicine, clinical trials rely on statistical methods to assess treatment efficacy. In economics and finance, they model risk and market behavior."
+  },
+  {
+   "type": "timeline",
+   "title": "History",
+   "events": [
+    {
+     "when": "Seventeenth century",
+     "what": "Pascal and Fermat corresponded on games of chance"
+    },
+    {
+     "when": "Eighteenth century",
+     "what": "Jacob Bernoulli's law of large numbers followed"
+    },
+    {
+     "when": "Twentieth century",
+     "what": "Kolmogorov formalized the axiomatic basis of probability"
+    }
+   ],
+   "src": "History",
+   "narration": "Early developments in probability arose from correspondence between Pascal and Fermat in the seventeenth century. Jacob Bernoulli's law of large numbers followed in the eighteenth century. Andrey Kolmogorov later worked on the axiomatic basis of probability."
+  },
+  {
+   "type": "quiz",
+   "question": "What does the frequentist approach interpret probability as?",
+   "answer": "Frequentist inference interprets probability as long-run relative frequency.",
+   "choices": [
+    "Long-run relative frequency",
+    "Personal belief only",
+    "Number of sample points"
+   ],
+   "src": "Statistical inference frameworks",
+   "narration": "Two major frameworks guide statistical inference. Frequentist inference treats parameters as fixed but unknown quantities. It interprets probability as long-run relative frequency, which is a central idea of that approach."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Probability quantifies uncertainty and statistics draws conclusions from data.",
+    "Descriptive and inferential statistics serve different purposes.",
+    "Probability and statistics form the foundation for inference in many fields."
+   ],
+   "narration": "Probability and statistics are branches of mathematics concerned with random phenomena and data. Probability quantifies uncertainty, while statistics draws conclusions from observed data. Together they form the foundation for inference in science, engineering, and economics."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:13",
+  "tries": 1
+ }
+}

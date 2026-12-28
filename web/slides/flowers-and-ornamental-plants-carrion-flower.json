@@ -1,0 +1,168 @@
+{
+ "v": 1,
+ "id": "flowers-and-ornamental-plants-carrion-flower",
+ "title": "Carrion Flower",
+ "hook": "Some flowers smell like rotting flesh to trick insects into carrying pollen.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "dimethyl disulfide",
+     "label": "chemical that smells like rotting meat"
+    },
+    {
+     "value": "dimethyl trisulfide",
+     "label": "chemical that smells like rotting meat"
+    },
+    {
+     "value": "two metres",
+     "label": "titan arum bloom height"
+    },
+    {
+     "value": "one metre",
+     "label": "Rafflesia arnoldii flower width"
+    },
+    {
+     "value": "twenty centimetres",
+     "label": "Stapelia gigantea flower width"
+    },
+    {
+     "value": "twenty-four to forty-eight hours",
+     "label": "titan arum bloom opening time"
+    }
+   ]
+  },
+  {
+   "type": "definition",
+   "title": "What counts as a carrion flower",
+   "term": "carrion flower",
+   "text": "A flowering plant whose blooms smell like rotting flesh or dung and depend on carrion insects for pollination.",
+   "src": "What counts as a carrion flower"
+  },
+  {
+   "type": "process",
+   "title": "How the trap works",
+   "steps": [
+    {
+     "head": "Insect lands",
+     "text": "A fly lands on a bloom that looks and smells like dead meat."
+    },
+    {
+     "head": "Illusion",
+     "text": "Dark red or mottled surface and warmth strengthen the illusion."
+    },
+    {
+     "head": "Pollen sticks",
+     "text": "The insect crawls inside searching for an egg-laying site and finds none."
+    },
+    {
+     "head": "Transfer",
+     "text": "Pollen sticks to its body and moves to another bloom of the same species."
+    },
+    {
+     "head": "No reward",
+     "text": "The plant offers no nectar and no egg-laying site."
+    }
+   ],
+   "src": "How the trap works"
+  },
+  {
+   "type": "list",
+   "title": "Where the strategy evolved",
+   "items": [
+    {
+     "label": "arum family",
+     "text": "Includes the titan arum of Sumatra."
+    },
+    {
+     "label": "stapeliads",
+     "text": "Succulents of the dogbane family from southern and eastern Africa."
+    },
+    {
+     "label": "birthwort family",
+     "text": "Also contains carrion-scented species."
+    }
+   ],
+   "src": "Where the strategy evolved"
+  },
+  {
+   "type": "compare",
+   "title": "Real cases compared",
+   "columns": [
+    {
+     "head": "titan arum",
+     "points": [
+      "grows in Sumatra rainforests",
+      "flowers after many years of leaf growth",
+      "bloom opens for twenty-four to forty-eight hours"
+     ]
+    },
+    {
+     "head": "Rafflesia arnoldii",
+     "points": [
+      "largest single flower of any plant",
+      "sometimes reaching one metre across",
+      "lives inside a vine"
+     ]
+    },
+    {
+     "head": "Stapelia gigantea",
+     "points": [
+      "from southern Africa",
+      "pale hairy flowers up to twenty centimetres across",
+      "can flower repeatedly through a season"
+     ]
+    }
+   ],
+   "src": "Real cases compared"
+  },
+  {
+   "type": "bullets",
+   "title": "Questions and misunderstandings",
+   "bullets": [
+    {
+     "term": "smell",
+     "text": "The smell does not mean the plant is decaying or dangerous."
+    },
+    {
+     "term": "insects",
+     "text": "In most species they leave after a short visit, carrying pollen."
+    },
+    {
+     "term": "stapeliads",
+     "text": "Many stapeliads are small and widespread in cultivation."
+    }
+   ],
+   "src": "Questions and misunderstandings"
+  },
+  {
+   "type": "quiz",
+   "question": "Why do carrion flowers smell like rotting flesh?",
+   "choices": [
+    "To repel herbivores",
+    "To attract carrion insects for pollination",
+    "Because the plant is decaying",
+    "To provide food for insects"
+   ],
+   "answer": "The odour attracts flies, beetles and other insects that normally lay eggs on carrion, and these insects carry pollen between flowers.",
+   "src": "Questions and misunderstandings"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A carrion flower uses the smell of decay to attract pollinating insects.",
+    "The strategy evolved independently in several unrelated plant families.",
+    "The insects are not trapped and usually leave carrying pollen."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:22:14",
+  "tries": 2
+ }
+}

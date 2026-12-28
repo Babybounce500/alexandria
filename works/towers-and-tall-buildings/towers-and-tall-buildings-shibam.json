@@ -1,0 +1,27 @@
+{
+ "id": "towers-and-tall-buildings-shibam",
+ "title": "Shibam",
+ "path": [
+  "Towers and Tall Buildings",
+  "Towers",
+  "Shibam"
+ ],
+ "tier": "normal",
+ "markdown": "Shibam is a walled town in the Hadhramaut valley of eastern Yemen, famous for its cluster of mud-brick tower houses rising five to eleven storeys above the desert floor. The buildings date mainly from the sixteenth century, though some are older, and were built by local merchants and families who used height for defence and status. Shibam is often called the Manhattan of the desert because of its dense vertical skyline.\n\n## Setting and construction\n\nThe town sits on a rocky spur above the Wadi Hadhramaut, a seasonal river that carries floodwater after rain. Builders made the towers from sun-dried mud bricks mixed with straw, laid on stone foundations that lift the lowest floors above ground moisture. Walls are thick at the base and taper toward the top, a shape that carries the weight of upper storeys. Wooden beams from date palms run through the walls to bind the brickwork and support the floors. The upper rooms have small windows with wooden lattice screens that admit air while blocking direct sun.\n\n## Who lived there and why\n\nThe towers housed extended families, with the ground floor often used for animals and storage, and living quarters above. Height protected residents from floods and from raids by rival groups in the valley. Wealthy merchants who had traded across the Indian Ocean paid for the tallest houses, and the number of storeys displayed a family's standing. The surrounding wall, also of mud brick, enclosed the town and its palm groves, which provided food and shade.\n\n## Maintenance and decay\n\nMud brick erodes in rain, so owners replaster the outer walls every few years, usually before the rainy season. Heavy rains in 2008 damaged several towers and collapsed parts of the town wall. Floods in 1996 and 2009 also weakened foundations. Because the material is cheap and local, repairs can be made quickly, but they require continuous labour and skilled masons who know the traditional mix of earth, straw and water.\n\n## Protection and conflict\n\nUNESCO listed Shibam as a World Heritage site in 1982, recognising it as an outstanding example of traditional human settlement. The civil war in Yemen, which escalated in 2015, has cut off funding and made conservation work difficult. Airstrikes near the town have shaken some buildings, and the lack of maintenance has left several towers at risk of collapse. Access for foreign experts has been limited since the conflict began.\n\n## A skyline among towers\n\nShibam shares the idea of tall urban buildings with San Gimignano in Italy and Bologna, where medieval families built stone towers for prestige, but Shibam's towers are made of earth and rise in a desert valley rather than a European city. The Qutb Minar in India and the Minaret of Jam in Afghanistan are also tall brick structures, yet they stand alone as religious monuments instead of forming a residential skyline. Musgum mud huts in Cameroon use similar earth-building techniques, but their domed houses are low and round, not multi-storey dwellings.",
+ "related": [
+  "San Gimignano",
+  "Two Towers, Bologna",
+  "Qutb Minar",
+  "Minaret of Jam",
+  "Musgum Mud Huts"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/place",
+ "created": "2026-12-27 23:43:14",
+ "gate_problems": []
+}

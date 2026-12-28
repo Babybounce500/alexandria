@@ -1,0 +1,24 @@
+{
+ "id": "cheese-and-dairy-casu-martzu",
+ "title": "Casu Martzu",
+ "path": [
+  "Cheese and Dairy",
+  "Cheeses",
+  "Casu Martzu"
+ ],
+ "tier": "normal",
+ "markdown": "Casu martzu is a Sardinian sheep's-milk cheese in which cheese fly larvae are deliberately introduced to break down the curd. It is made on the Italian island of Sardinia and eaten while the maggots are still alive. The name means \"rotten cheese\" in Sardinian, and its defining feature is the soft, weeping paste produced by insect digestion.\n\n## Making the cheese\n\nProducers begin with pecorino sardo, a hard cheese made from raw sheep's milk. They cut the top off a wheel and leave it outdoors so that the cheese fly Piophila casei can lay eggs in the exposed paste. A single female can lay hundreds of eggs, which hatch into larvae within days. The maggots tunnel through the cheese, excreting enzymes that liquefy fats and proteins. The result is a soft, creamy interior that weeps a clear liquid called lagrima. When the cheese is judged ready, the top is replaced and the wheel is aged for several more weeks.\n\n## Eating it\n\nCasu martzu is served in thin slices on Sardinian flatbread, often with a strong red wine such as cannonau. Diners either eat the larvae with the cheese or remove them first. The maggots can jump several centimetres when disturbed, so some eaters hold their hand over the slice or wear eye protection. The flavour is sharp, piquant and ammoniated, much stronger than ordinary pecorino. Because the larvae break down the structure of the cheese, the texture is soft and spreadable rather than firm and granular.\n\n## Law and tradition\n\nEuropean Union food hygiene rules generally forbid the sale of food containing live insects, and casu martzu cannot be sold legally in Italy or across the EU. Sardinian producers have made it for generations as a domestic food, and the practice survives in rural areas despite the ban. In 2009 the Italian Ministry of Agricultural, Food and Forestry Policies listed it among traditional agri-food products, a status that recognises local heritage without overriding health law. The European Food Safety Authority has assessed Piophila casei as a potential carrier of intestinal myiasis, a condition in which larvae survive in the human gut.\n\n## Other insect cheeses\n\nCasu martzu is not the only cheese shaped by insects. Milbenkäse from Germany relies on dust mites to ripen quark, and some traditional French cheeses have been known to develop mite populations naturally. Unlike casu martzu, these cheeses are usually eaten after the insects have died or been brushed away. The Sardinian cheese remains unusual because the larvae are expected to be alive at the table, and because their activity is invited rather than prevented.",
+ "related": [
+  "Pecorino Romano",
+  "Milbenkäse",
+  "Cheese Ageing",
+  "Limburger"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:28:21",
+ "gate_problems": []
+}

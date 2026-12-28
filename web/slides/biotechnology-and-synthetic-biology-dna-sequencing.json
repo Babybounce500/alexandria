@@ -1,0 +1,225 @@
+{
+ "v": 1,
+ "id": "biotechnology-and-synthetic-biology-dna-sequencing",
+ "title": "DNA sequencing",
+ "hook": "DNA sequencing is the laboratory process of determining the exact order of the four chemical bases—adenine, cytosine, guanine and thymine—that make up a molecule of DNA",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1977",
+     "label": "by Frederick Sanger in , added modified bases called"
+    },
+    {
+     "value": "1995",
+     "label": "bacterium Haemophilus influenzae, in"
+    },
+    {
+     "value": "1990",
+     "label": "Genome Project, launched in , used Sanger machines at"
+    },
+    {
+     "value": "2014",
+     "label": "handheld device released in can sequence DNA in the"
+    }
+   ],
+   "narration": "DNA sequencing is the laboratory process of determining the exact order of the four chemical bases—adenine, cytosine, guanine and thymine—that make up a molecule of DNA."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "DNA sequencing",
+   "text": "DNA sequencing is the laboratory process of determining the exact order of the four chemical bases—adenine, cytosine, guanine and thymine—that make up a molecule of DNA",
+   "src": "",
+   "narration": "DNA sequencing is the laboratory process of determining the exact order of the four chemical bases—adenine, cytosine, guanine and thymine—that make up a molecule of DNA."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1977",
+     "what": "The first widely used method, developed by Frederick Sanger in 1977, added modified bases called dideoxynucleotides that lack…"
+    },
+    {
+     "when": "1995",
+     "what": "Sanger sequencing dominated for roughly twenty years and produced the first complete genome of a free-living organism…"
+    },
+    {
+     "when": "1990",
+     "what": "The Human Genome Project, launched in 1990, used Sanger machines at centres in the United States…"
+    },
+    {
+     "when": "2014",
+     "what": "A handheld device released in 2014 can sequence DNA in the field and has been used to track…"
+    }
+   ],
+   "narration": "DNA sequencing is the laboratory process of determining the exact order of the four chemical bases—adenine, cytosine, guanine and thymine—that make up a molecule of DNA."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "DNA",
+     "text": "DNA sequencing is the laboratory process of determining the exact order of the four chemical bases—adenine, cytosine…"
+    },
+    {
+     "term": "Reading",
+     "text": "Reading that order reveals the instructions a cell uses to build proteins and pass traits to its offspring"
+    },
+    {
+     "term": "biotechnology",
+     "text": "The technique is central to biotechnology, medicine and genetics"
+    }
+   ],
+   "src": "",
+   "narration": "DNA sequencing is the laboratory process of determining the exact order of the four chemical bases—adenine, cytosine, guanine and thymine—that make up a molecule of DNA."
+  },
+  {
+   "type": "bullets",
+   "title": "The chemistry of reading DNA",
+   "bullets": [
+    {
+     "term": "DNA",
+     "text": "DNA is a double helix made of two strands held together by base pairs: adenine pairs with thymine…"
+    },
+    {
+     "term": "Sequencing",
+     "text": "Sequencing works by copying one strand while stopping the copy at each base, then sorting the fragments by length to read the…"
+    },
+    {
+     "term": "Frederick Sanger",
+     "text": "The first widely used method, developed by Frederick Sanger in 1977, added modified bases called dideoxynucleotides that lack the chemical group needed…"
+    },
+    {
+     "term": "Each",
+     "text": "Each stopped fragment ends at a known base, and fluorescent labels let a machine identify that base as the fragments move through…"
+    }
+   ],
+   "src": "The chemistry of reading DNA",
+   "narration": "DNA is a double helix made of two strands held together by base pairs: adenine pairs with thymine, and cytosine pairs with guanine. Sequencing works by copying one strand while stopping the copy at each base, then sorting the fragments by length to read the sequence."
+  },
+  {
+   "type": "bullets",
+   "title": "From gels to mass production",
+   "bullets": [
+    {
+     "term": "Sanger",
+     "text": "Sanger sequencing dominated for roughly twenty years and produced the first complete genome of a free-living organism, the bacterium Haemophilus influenzae…"
+    },
+    {
+     "term": "Sanger",
+     "text": "The Human Genome Project, launched in 1990, used Sanger machines at centres in the United States…"
+    },
+    {
+     "term": "Newer",
+     "text": "Newer approaches, grouped as next-generation sequencing, break DNA into millions of short pieces, read them in parallel and reassemble them with computers"
+    },
+    {
+     "term": "sequencing",
+     "text": "By the early 2020s, sequencing a human genome costs under one thousand dollars and can be completed in a day"
+    }
+   ],
+   "src": "From gels to mass production",
+   "narration": "Sanger sequencing dominated for roughly twenty years and produced the first complete genome of a free-living organism, the bacterium Haemophilus influenzae, in 1995. The Human Genome Project, launched in 1990, used Sanger machines at centres in the United States, Britain and elsewhere to publish a draft human genome in 2001 at a cost of several hundred million dollars."
+  },
+  {
+   "type": "bullets",
+   "title": "Nanopore and single-molecule methods",
+   "bullets": [
+    {
+     "term": "Nanopore",
+     "text": "Nanopore sequencing threads a single DNA strand through a microscopic pore in a membrane"
+    },
+    {
+     "term": "characteristic",
+     "text": "An electric current flows through the pore, and each base changes the current in a characteristic way as it passes"
+    },
+    {
+     "term": "DNA",
+     "text": "A handheld device released in 2014 can sequence DNA in the field and has been used to track Ebola and Zika virus…"
+    },
+    {
+     "term": "Single-cell",
+     "text": "Single-cell sequencing isolates one cell, amplifies its tiny amount of DNA and reads its genome…"
+    }
+   ],
+   "src": "Nanopore and single-molecule methods",
+   "narration": "Nanopore sequencing threads a single DNA strand through a microscopic pore in a membrane. An electric current flows through the pore, and each base changes the current in a characteristic way as it passes."
+  },
+  {
+   "type": "bullets",
+   "title": "What the sequence tells us",
+   "bullets": [
+    {
+     "term": "interpreted",
+     "text": "A genome sequence is a long string of letters that must be interpreted"
+    },
+    {
+     "term": "Researchers",
+     "text": "Researchers compare it with reference sequences to find variants linked to disease, trace ancestry or identify pathogens"
+    },
+    {
+     "term": "DNA",
+     "text": "In cancer, sequencing tumour DNA can show mutations that drive growth and suggest drugs that target them"
+    },
+    {
+     "term": "Rare",
+     "text": "Rare disease clinics use sequencing to diagnose children whose symptoms do not match known conditions"
+    }
+   ],
+   "src": "What the sequence tells us",
+   "narration": "A genome sequence is a long string of letters that must be interpreted. Researchers compare it with reference sequences to find variants linked to disease, trace ancestry or identify pathogens."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and responsible use",
+   "bullets": [
+    {
+     "term": "Errors",
+     "text": "Errors occur when bases are misread, especially in repetitive DNA, and assembly mistakes can join fragments from the wrong place"
+    },
+    {
+     "term": "Storing",
+     "text": "Storing and analysing genomic data requires substantial computing power and expertise"
+    },
+    {
+     "term": "Because",
+     "text": "Because sequence data can reveal health risks and family relationships, laboratories follow rules on consent, privacy and the return of results"
+    },
+    {
+     "term": "DNA",
+     "text": "In some countries, police use genetic genealogy by comparing crime-scene DNA with public databases…"
+    }
+   ],
+   "src": "Limits and responsible use",
+   "narration": "Errors occur when bases are misread, especially in repetitive DNA, and assembly mistakes can join fragments from the wrong place. Storing and analysing genomic data requires substantial computing power and expertise."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The first widely used method, developed by Frederick Sanger in ____, added modified bases called dideoxynucleotides that lack the chemical group needed to extend the chain.",
+   "answer": "1977 - The first widely used method, developed by Frederick Sanger in 1977, added modified bases called dideoxynucleotides that lack the chemical group needed to extend the chain",
+   "src": "The chemistry of reading DNA",
+   "narration": "DNA is a double helix made of two strands held together by base pairs: adenine pairs with thymine, and cytosine pairs with guanine. Sequencing works by copying one strand while stopping the copy at each base, then sorting the fragments by length to read the sequence."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "DNA sequencing is the laboratory process of determining the exact order of the four chemical bases—adenine, cytosine…",
+    "DNA is a double helix made of two strands held together by base pairs: adenine pairs with thymine…",
+    "Sanger sequencing dominated for roughly twenty years and produced the first complete genome of a free-living organism, the bacterium Haemophilus influenzae…"
+   ],
+   "narration": "DNA sequencing is the laboratory process of determining the exact order of the four chemical bases—adenine, cytosine, guanine and thymine—that make up a molecule of DNA."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:57",
+  "tries": 0
+ }
+}

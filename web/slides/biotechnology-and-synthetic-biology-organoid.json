@@ -1,0 +1,179 @@
+{
+ "v": 1,
+ "id": "biotechnology-and-synthetic-biology-organoid",
+ "title": "Organoid",
+ "hook": "An organoid is a miniature, three-dimensional model of an organ grown from stem cells in a laboratory dish",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Organoid",
+   "text": "An organoid is a miniature, three-dimensional model of an organ grown from stem cells in a laboratory dish",
+   "src": "",
+   "narration": "An organoid is a miniature, three-dimensional model of an organ grown from stem cells in a laboratory dish. Organoids self-organise into cell types and structures that resemble the tissue they imitate, such as the lining of the gut or the folded surface of the brain."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "three-dimensional",
+     "text": "An organoid is a miniature, three-dimensional model of an organ grown from stem cells in a laboratory dish"
+    },
+    {
+     "term": "Organoids",
+     "text": "Organoids self-organise into cell types and structures that resemble the tissue they imitate…"
+    },
+    {
+     "term": "Scientists",
+     "text": "Scientists use them to study development, disease and drug responses without experimenting directly on people"
+    }
+   ],
+   "src": "",
+   "narration": "An organoid is a miniature, three-dimensional model of an organ grown from stem cells in a laboratory dish. Organoids self-organise into cell types and structures that resemble the tissue they imitate, such as the lining of the gut or the folded surface of the brain."
+  },
+  {
+   "type": "bullets",
+   "title": "What counts as an organoid",
+   "bullets": [
+    {
+     "term": "architecture",
+     "text": "An organoid must grow from stem cells, arrange itself into several cell types, and reproduce at least part of an organ's architecture"
+    },
+    {
+     "term": "qualify",
+     "text": "A flat sheet of cells in a dish does not qualify, nor does a tumour removed from a patient"
+    },
+    {
+     "term": "Organoids",
+     "text": "Organoids are also not whole organs: they lack blood vessels, nerves and immune cells, and they are usually smaller than a pea"
+    },
+    {
+     "term": "organ-on-a-chip",
+     "text": "The term is sometimes confused with organ-on-a-chip, which describes a microfluidic device that may contain organoid tissue but is defined by its…"
+    }
+   ],
+   "src": "What counts as an organoid",
+   "narration": "An organoid must grow from stem cells, arrange itself into several cell types, and reproduce at least part of an organ's architecture. A flat sheet of cells in a dish does not qualify, nor does a tumour removed from a patient."
+  },
+  {
+   "type": "bullets",
+   "title": "How organoids are made",
+   "bullets": [
+    {
+     "term": "Researchers",
+     "text": "Researchers begin with stem cells taken from an embryo or reprogrammed from an adult cell, such as a skin cell"
+    },
+    {
+     "term": "structural",
+     "text": "They place the cells in a gel that mimics the body's structural scaffold and add signalling molecules that tell the cells which…"
+    },
+    {
+     "term": "Intestinal",
+     "text": "Intestinal stem cells, for example, form hollow spheres lined with the same cell types found in the gut wall"
+    },
+    {
+     "term": "Brain",
+     "text": "Brain organoids develop zones that resemble the cerebral cortex, with neurons that fire electrical signals"
+    }
+   ],
+   "src": "How organoids are made",
+   "narration": "Researchers begin with stem cells taken from an embryo or reprogrammed from an adult cell, such as a skin cell. They place the cells in a gel that mimics the body's structural scaffold and add signalling molecules that tell the cells which organ to imitate."
+  },
+  {
+   "type": "bullets",
+   "title": "Where the method came from",
+   "bullets": [
+    {
+     "term": "twenty-first",
+     "text": "The modern organoid field grew from stem-cell research in the early twenty-first century"
+    },
+    {
+     "term": "Netherlands",
+     "text": "In 2009, a team in the Netherlands grew miniature intestines from single mouse stem cells…"
+    },
+    {
+     "term": "Soon",
+     "text": "Soon afterwards, researchers in Austria and the United Kingdom produced brain organoids from human stem cells"
+    },
+    {
+     "term": "architecture",
+     "text": "The method replaced older approaches that relied on flat cell cultures or animal organs, neither of which reproduces human tissue architecture as…"
+    }
+   ],
+   "src": "Where the method came from",
+   "narration": "The modern organoid field grew from stem-cell research in the early twenty-first century. In 2009, a team in the Netherlands grew miniature intestines from single mouse stem cells, showing that adult tissue stem cells could rebuild an organ's structure outside the body."
+  },
+  {
+   "type": "bullets",
+   "title": "Real examples compared",
+   "bullets": [
+    {
+     "term": "Intestinal",
+     "text": "Intestinal organoids from patients with cystic fibrosis are used to test whether a drug will restore the function of a faulty protein…"
+    },
+    {
+     "term": "Brain",
+     "text": "Brain organoids have been exposed to the Zika virus to show how infection disrupts the growth of the developing cortex…"
+    },
+    {
+     "term": "Liver",
+     "text": "Liver organoids are being tested as potential grafts for damaged liver tissue, though none has yet been transplanted into a person"
+    },
+    {
+     "term": "replacement",
+     "text": "These cases differ in purpose: one matches drugs to a patient, one traces a disease mechanism, and one aims at replacement tissue"
+    }
+   ],
+   "src": "Real examples compared",
+   "narration": "Intestinal organoids from patients with cystic fibrosis are used to test whether a drug will restore the function of a faulty protein in that individual's gut cells."
+  },
+  {
+   "type": "bullets",
+   "title": "Open questions and criticism",
+   "bullets": [
+    {
+     "term": "Organoids",
+     "text": "Organoids remain incomplete models because they lack a blood supply and connections to other organs…"
+    },
+    {
+     "term": "Brain",
+     "text": "Brain organoids raise ethical questions because their organised neural activity could, in principle, approach something closer to sentience…"
+    },
+    {
+     "term": "Results",
+     "text": "Results also vary between laboratories, and organoids do not capture the whole-body effects of a drug…"
+    },
+    {
+     "term": "Researchers",
+     "text": "Researchers therefore treat organoids as one tool among many, not as a replacement for animal studies or clinical trials"
+    }
+   ],
+   "src": "Open questions and criticism",
+   "narration": "Organoids remain incomplete models because they lack a blood supply and connections to other organs, which limits how long they can survive and how mature they become."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: In ____, a team in the Netherlands grew miniature intestines from single mouse stem cells, showing that adult tissue stem cells could rebuild an organ's structure outside the body.",
+   "answer": "2009 - In 2009, a team in the Netherlands grew miniature intestines from single mouse stem cells, showing that adult tissue stem cells could rebuild an organ's structure outside the body",
+   "src": "Where the method came from",
+   "narration": "The modern organoid field grew from stem-cell research in the early twenty-first century. In 2009, a team in the Netherlands grew miniature intestines from single mouse stem cells, showing that adult tissue stem cells could rebuild an organ's structure outside the body."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "An organoid is a miniature, three-dimensional model of an organ grown from stem cells in a laboratory dish",
+    "An organoid must grow from stem cells, arrange itself into several cell types, and reproduce at least part of an organ's architecture",
+    "Researchers begin with stem cells taken from an embryo or reprogrammed from an adult cell, such as a skin cell"
+   ],
+   "narration": "An organoid is a miniature, three-dimensional model of an organ grown from stem cells in a laboratory dish. Organoids self-organise into cell types and structures that resemble the tissue they imitate, such as the lining of the gut or the folded surface of the brain."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:58",
+  "tries": 0
+ }
+}

@@ -1,0 +1,265 @@
+{
+ "v": 1,
+ "id": "modern-history-age-of-discovery",
+ "title": "Age of Discovery",
+ "hook": "The Age of Discovery was a period in European history during which overseas exploration expanded dramatically, connecting Europe with the Americas, Africa, and Asia through sustained maritime contact",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1488",
+     "label": "In , Bartolomeu Dias rounded the"
+    },
+    {
+     "value": "1492",
+     "label": "completing the Reconquista in"
+    },
+    {
+     "value": "1519",
+     "label": "which set sail in , completed the first circumnavigation"
+    },
+    {
+     "value": "1494",
+     "label": "Treaty of Tordesillas in divided newly discovered lands outside"
+    },
+    {
+     "value": "1497",
+     "label": "Cabot reached Newfoundland in , while later expeditions sought"
+    }
+   ],
+   "narration": "The Age of Discovery was a period in European history during which overseas exploration expanded dramatically, connecting Europe with the Americas, Africa, and Asia through sustained maritime contact."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Age of Discovery",
+   "text": "The Age of Discovery was a period in European history during which overseas exploration expanded dramatically, connecting Europe with the Americas, Africa, and Asia through sustained maritime contact",
+   "src": "",
+   "narration": "The Age of Discovery was a period in European history during which overseas exploration expanded dramatically, connecting Europe with the Americas, Africa, and Asia through sustained maritime contact."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1488",
+     "what": "In 1488, Bartolomeu Dias rounded the Cape of Good Hope, demonstrating that the Atlantic and Indian Oceans were…"
+    },
+    {
+     "when": "1492",
+     "what": "Spain entered overseas exploration after completing the Reconquista in 1492"
+    },
+    {
+     "when": "1519",
+     "what": "Ferdinand Magellan’s expedition, which set sail in 1519, completed the first circumnavigation of the globe after his death…"
+    },
+    {
+     "when": "1494",
+     "what": "The Treaty of Tordesillas in 1494 divided newly discovered lands outside Europe between Spain and Portugal along a…"
+    },
+    {
+     "when": "1497",
+     "what": "English explorers such as John Cabot reached Newfoundland in 1497, while later expeditions sought a Northwest Passage through…"
+    },
+    {
+     "when": "1569",
+     "what": "The Mercator projection, introduced in 1569, allowed sailors to plot constant compass bearings as straight lines…"
+    }
+   ],
+   "narration": "The Age of Discovery was a period in European history during which overseas exploration expanded dramatically, connecting Europe with the Americas, Africa, and Asia through sustained maritime contact."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "European",
+     "text": "The Age of Discovery was a period in European history during which overseas exploration expanded dramatically, connecting Europe with the Americas, Africa…"
+    },
+    {
+     "term": "Beginning",
+     "text": "Beginning in the fifteenth century and continuing into the seventeenth century, the era was driven by Portuguese and Spanish voyages…"
+    },
+    {
+     "term": "established",
+     "text": "These journeys established new sea routes, initiated colonial settlement, and began the global exchange of plants, animals, peoples, and diseases"
+    },
+    {
+     "term": "fundamentally",
+     "text": "The period fundamentally reshaped world economies, political boundaries, and cultural interactions"
+    }
+   ],
+   "src": "",
+   "narration": "The Age of Discovery was a period in European history during which overseas exploration expanded dramatically, connecting Europe with the Americas, Africa, and Asia through sustained maritime contact."
+  },
+  {
+   "type": "bullets",
+   "title": "Portuguese exploration and the Atlantic islands",
+   "bullets": [
+    {
+     "term": "Portuguese",
+     "text": "Portuguese maritime expansion began under the patronage of Prince Henry the Navigator in the early fifteenth century"
+    },
+    {
+     "term": "Sponsored",
+     "text": "Sponsored voyages sailed down the western coast of Africa, seeking direct access to gold and the spice trade while bypassing overland routes…"
+    },
+    {
+     "term": "Portuguese",
+     "text": "Portuguese caravels, small ships equipped with lateen and square sails, proved well suited to exploration along unknown coasts"
+    },
+    {
+     "term": "Bartolomeu Dias",
+     "text": "In 1488, Bartolomeu Dias rounded the Cape of Good Hope, demonstrating that the Atlantic and Indian Oceans were connected"
+    }
+   ],
+   "src": "Portuguese exploration and the Atlantic islands",
+   "narration": "Portuguese maritime expansion began under the patronage of Prince Henry the Navigator in the early fifteenth century. Sponsored voyages sailed down the western coast of Africa, seeking direct access to gold and the spice trade while bypassing overland routes controlled by North African and Middle Eastern intermediaries."
+  },
+  {
+   "type": "bullets",
+   "title": "Spanish voyages and the Americas",
+   "bullets": [
+    {
+     "term": "Spain",
+     "text": "Spain entered overseas exploration after completing the Reconquista in 1492"
+    },
+    {
+     "term": "That",
+     "text": "That year, Christopher Columbus, sailing under the Spanish crown, reached islands in the Caribbean…"
+    },
+    {
+     "term": "Subsequent",
+     "text": "Subsequent voyages by Columbus and other navigators explored the Greater Antilles, the mainland coast of Central America, and northern South America"
+    },
+    {
+     "term": "Ferdinand Magellan’s",
+     "text": "Ferdinand Magellan’s expedition, which set sail in 1519, completed the first circumnavigation of the globe after his death in the Philippines…"
+    }
+   ],
+   "src": "Spanish voyages and the Americas",
+   "narration": "Spain entered overseas exploration after completing the Reconquista in 1492. That year, Christopher Columbus, sailing under the Spanish crown, reached islands in the Caribbean, believing he had arrived at the outskirts of Asia."
+  },
+  {
+   "type": "bullets",
+   "title": "Northern European entry",
+   "bullets": [
+    {
+     "term": "England",
+     "text": "England, France, and the Netherlands launched their own overseas ventures in the sixteenth and seventeenth centuries"
+    },
+    {
+     "term": "English",
+     "text": "English explorers such as John Cabot reached Newfoundland in 1497, while later expeditions sought a Northwest Passage through the Arctic to Asia"
+    },
+    {
+     "term": "French",
+     "text": "French explorers, including Jacques Cartier, sailed up the St. Lawrence River and claimed territory in what became Canada"
+    },
+    {
+     "term": "Asian",
+     "text": "The Dutch Republic entered the Asian trade in the late sixteenth century, challenging Portuguese dominance"
+    }
+   ],
+   "src": "Northern European entry",
+   "narration": "England, France, and the Netherlands launched their own overseas ventures in the sixteenth and seventeenth centuries. English explorers such as John Cabot reached Newfoundland in 1497, while later expeditions sought a Northwest Passage through the Arctic to Asia."
+  },
+  {
+   "type": "bullets",
+   "title": "Navigation, ships, and cartography",
+   "bullets": [
+    {
+     "term": "Long-distance",
+     "text": "Long-distance voyages depended on improvements in shipbuilding and navigation"
+    },
+    {
+     "term": "maneuverability",
+     "text": "The caravel and later the carrack combined cargo capacity with maneuverability, while the galleon became a heavily armed vessel suited to both…"
+    },
+    {
+     "term": "Navigators",
+     "text": "Navigators used the magnetic compass, the astrolabe, and later the cross-staff and backstaff to determine latitude"
+    },
+    {
+     "term": "Dead",
+     "text": "Dead reckoning, the practice of estimating position from speed and direction, remained essential on open oceans"
+    }
+   ],
+   "src": "Navigation, ships, and cartography",
+   "narration": "Long-distance voyages depended on improvements in shipbuilding and navigation. The caravel and later the carrack combined cargo capacity with maneuverability, while the galleon became a heavily armed vessel suited to both trade and warfare."
+  },
+  {
+   "type": "bullets",
+   "title": "The Columbian Exchange",
+   "bullets": [
+    {
+     "term": "Eastern and Western Hemispheres",
+     "text": "The sustained contact between the Eastern and Western Hemispheres initiated a widespread transfer of organisms and peoples"
+    },
+    {
+     "term": "European",
+     "text": "European, African, and Asian crops such as wheat, rice, coffee, and sugarcane were introduced to the Americas, while American plants including maize…"
+    },
+    {
+     "term": "Horses",
+     "text": "Horses, cattle, sheep, and pigs transformed agriculture and transportation in the Americas"
+    },
+    {
+     "term": "Indigenous",
+     "text": "The exchange also carried diseases to which Indigenous populations had no prior exposure, including smallpox, measles, and influenza"
+    }
+   ],
+   "src": "The Columbian Exchange",
+   "narration": "The sustained contact between the Eastern and Western Hemispheres initiated a widespread transfer of organisms and peoples. European, African, and Asian crops such as wheat, rice, coffee, and sugarcane were introduced to the Americas, while American plants including maize, potatoes, tomatoes, and cacao spread to Europe, Africa, and Asia."
+  },
+  {
+   "type": "bullets",
+   "title": "Global consequences",
+   "bullets": [
+    {
+     "term": "communication",
+     "text": "The Age of Discovery integrated previously separate regions into a single worldwide network of trade and communication"
+    },
+    {
+     "term": "Silver",
+     "text": "Silver mined in Potosí and Mexico flowed to Europe and Asia, financing trade and influencing monetary systems from Spain to China"
+    },
+    {
+     "term": "European",
+     "text": "European states established overseas colonies and trading empires, while Indigenous political structures in the Americas were dismantled or subordinated"
+    },
+    {
+     "term": "Spanish America",
+     "text": "The era also produced new social hierarchies based on ancestry and labor status, particularly in Spanish America…"
+    }
+   ],
+   "src": "Global consequences",
+   "narration": "The Age of Discovery integrated previously separate regions into a single worldwide network of trade and communication. Silver mined in Potosí and Mexico flowed to Europe and Asia, financing trade and influencing monetary systems from Spain to China."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: In ____, Bartolomeu Dias rounded the Cape of Good Hope, demonstrating that the Atlantic and Indian Oceans were connected.",
+   "answer": "1488 - In 1488, Bartolomeu Dias rounded the Cape of Good Hope, demonstrating that the Atlantic and Indian Oceans were connected",
+   "src": "Portuguese exploration and the Atlantic islands",
+   "narration": "Portuguese maritime expansion began under the patronage of Prince Henry the Navigator in the early fifteenth century. Sponsored voyages sailed down the western coast of Africa, seeking direct access to gold and the spice trade while bypassing overland routes controlled by North African and Middle Eastern intermediaries."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Age of Discovery was a period in European history during which overseas exploration expanded dramatically, connecting Europe with the Americas, Africa…",
+    "Portuguese maritime expansion began under the patronage of Prince Henry the Navigator in the early fifteenth century",
+    "Spain entered overseas exploration after completing the Reconquista in 1492"
+   ],
+   "narration": "The Age of Discovery was a period in European history during which overseas exploration expanded dramatically, connecting Europe with the Americas, Africa, and Asia through sustained maritime contact."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:13",
+  "tries": 0
+ }
+}

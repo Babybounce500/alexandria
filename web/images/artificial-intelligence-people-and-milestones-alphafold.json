@@ -1,0 +1,62 @@
+{
+ "id": "artificial-intelligence-people-and-milestones-alphafold",
+ "title": "AlphaFold",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T17:33:13Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/AlphaFold",
+ "wikipediaTitle": "AlphaFold",
+ "file": "File:T1044-alphafold3-layey-by-layer.gif",
+ "w": 960,
+ "h": 697,
+ "license": "CC BY 4.0",
+ "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ee/T1044-alphafold3-layey-by-layer.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/T1044-alphafold3-layey-by-layer.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+ "usageTerms": "Creative Commons Attribution 4.0",
+ "author": "Kathryn Tunyasuvunakool, Jonas Adler, Zachary Wu, Tim Green, Michal Zielinski, Augustin Žídek, Alex Bridgland, Andrew Cowie, Clemens Meyer, Agata Laydon, Sameer Velanka *, Gerard J Kleywegt *, Alex Bateman *, Richard Evans, Alexander Pritzel, Michael Figurnov, Olaf Ronneberger, Russ Bates, Simon A. A. Kohl, Anna Potapenko, Andrew J Ballard, Bernardino Romera-Paredes, Stanislav Nikolov, Rishub Jain, Ellen Clancy, David Reiman, Stig Petersen, Andrew Senior, Koray Kavukcuoglu, Ewan Birney *, Pushmeet Kohli, John Jumper, Demis Hassabis",
+ "credit": "https://deepmind.google/blog/enabling-high-accuracy-protein-structure-prediction-at-the-proteome-scale/",
+ "description": "AlphaFold's predicted structure of T1044 (PDB 6VR4), an RNA polymerase of crAss-like phage phi14:2",
+ "date": "2021-07-22",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: Kathryn Tunyasuvunakool, Jonas Adler, Zachary Wu, Tim Green, Michal Zielinski, Augustin Žídek, Alex Bridgland, Andrew..., CC BY 4.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:T1044-alphafold3-layey-by-layer.gif",
+ "origW": 496,
+ "origH": 360,
+ "mime": "image/gif",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:AlphaFold 2.png",
+   "w": 960,
+   "h": 615,
+   "license": "CC BY 4.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/AlphaFold_2.png/960px-AlphaFold_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/2/23/AlphaFold_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "usageTerms": "Creative Commons Attribution 4.0",
+   "author": "John Jumper et al",
+   "credit": "https://www.nature.com/articles/s41586-021-03819-2/",
+   "description": "a, The performance of AlphaFold on the CASP14 dataset (n = 87 protein domains) relative to the top-15 entries (out of 146 entries), group numbers correspond to the numbers assigned to entrants by CASP. Data are median and the 95% confidence interval of the median, estimated from 10,000 bootstrap samples. b, Our prediction of CASP14 target T1049 (PDB 6Y4F, blue) compared with the true (experimental",
+   "date": "15 July 2021",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: John Jumper et al, CC BY 4.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:AlphaFold_2.png",
+   "origW": 2157,
+   "origH": 1382,
+   "mime": "image/png"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:CASP results 2020.png",
+   "reason": "keine imageinfo",
+   "license": ""
+  },
+  {
+   "file": "File:David Baker, Demis Hassabis, and John Jumper at 2024 Nobel Prize Conference.jpg",
+   "reason": "Restrictions: personality",
+   "license": "CC BY-SA 4.0"
+  }
+ ]
+}

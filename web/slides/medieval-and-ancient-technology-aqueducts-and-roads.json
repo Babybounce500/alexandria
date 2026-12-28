@@ -1,0 +1,150 @@
+{
+ "v": 1,
+ "id": "medieval-and-ancient-technology-aqueducts-and-roads",
+ "title": "Aqueducts and Roads",
+ "hook": "Aqueducts and roads were two of the most extensive engineered networks of the ancient world, moving water and people across long distances.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "312",
+     "label": "BCE, Aqua Appia built"
+    },
+    {
+     "value": "97",
+     "label": "CE, Frontinus describes the aqueducts of Rome"
+    },
+    {
+     "value": "80,000",
+     "label": "kilometers of paved road across the Mediterranean world"
+    }
+   ],
+   "narration": "Roman engineering reached a very large scale. The Aqua Appia was built in 312 BCE. Frontinus described the aqueducts that supplied Rome in about 97 CE. Road networks expanded until they spanned some 80,000 kilometers."
+  },
+  {
+   "type": "bullets",
+   "title": "Roman aqueducts",
+   "bullets": [
+    {
+     "term": "groma",
+     "text": "Surveyors used instruments such as the groma to sight straight lines and right angles."
+    },
+    {
+     "term": "castella",
+     "text": "Inside cities, water reached castella, or distribution tanks."
+    },
+    {
+     "term": "Pont du Gard",
+     "text": "Examples such as the Aqua Claudia and the Pont du Gard demonstrated imperial hydraulic engineering."
+    }
+   ],
+   "src": "Roman aqueducts",
+   "narration": "Roman aqueducts transported water by gravity along channels with a gentle slope. Surveyors used the groma to sight straight lines and right angles. Inside cities, water reached castella, or distribution tanks. The Aqua Claudia and the Pont du Gard demonstrated the scale of imperial hydraulic engineering."
+  },
+  {
+   "type": "process",
+   "title": "Road construction",
+   "steps": [
+    {
+     "head": "foundation",
+     "text": "Roman roads typically featured a foundation trench filled with rubble or stone."
+    },
+    {
+     "head": "surface",
+     "text": "Gravel and broken stone were topped by fitted paving stones where traffic was heavy."
+    },
+    {
+     "head": "milestones",
+     "text": "Milestones marked distances, and curbstones marked the edges."
+    }
+   ],
+   "src": "Road construction",
+   "narration": "Roman roads typically featured a foundation trench filled with rubble. Gravel and broken stone were topped by fitted paving stones where traffic was heavy. Curbstones marked the edges, and the surface was often cambered to shed water. Milestones marked distances along the route."
+  },
+  {
+   "type": "bullets",
+   "title": "Materials and techniques",
+   "bullets": [
+    {
+     "term": "fistulae",
+     "text": "Lead pipes, known as fistulae, were cast for distributing water within cities."
+    },
+    {
+     "term": "Timber formwork",
+     "text": "Timber formwork supported concrete during setting."
+    },
+    {
+     "term": "Labor",
+     "text": "Labor was organized by the state or by contractors under state supervision."
+    }
+   ],
+   "src": "Materials and techniques",
+   "narration": "Stone was the primary material for both aqueducts and roads. Lead pipes, known as fistulae, were cast for distributing water. Timber formwork supported concrete during setting. Labor was organized by the state or by contractors."
+  },
+  {
+   "type": "bullets",
+   "title": "Non-Roman traditions",
+   "bullets": [
+    {
+     "term": "qanats",
+     "text": "In Persia, qanats transported groundwater through gently sloping underground tunnels."
+    },
+    {
+     "term": "Sennacherib",
+     "text": "The Assyrian king Sennacherib built an aqueduct at Jerwan around 690 BCE."
+    },
+    {
+     "term": "Qhapaq Ñan",
+     "text": "In the Andes, the Inca road network Qhapaq Ñan extended for some 30,000 kilometers."
+    }
+   ],
+   "src": "Non-Roman traditions",
+   "narration": "In Persia, qanats transported groundwater through underground tunnels. The Assyrian king Sennacherib built an aqueduct at Jerwan around 690 BCE. In the Andes, the Inca Qhapaq Ñan extended for some 30,000 kilometers. Chinese road systems used standardized axle widths."
+  },
+  {
+   "type": "bullets",
+   "title": "Legacy",
+   "bullets": [
+    {
+     "term": "Roman roads",
+     "text": "Many Roman roads remained in use for centuries."
+    },
+    {
+     "term": "arcades",
+     "text": "Aqueduct arcades influenced later water supply systems."
+    },
+    {
+     "term": "arched masonry",
+     "text": "The engineering principles of gravity flow and arched masonry persisted in later infrastructure."
+    }
+   ],
+   "src": "Legacy",
+   "narration": "Many Roman roads remained in use for centuries. Aqueduct arcades influenced later water supply systems. Surviving milestones provide evidence of ancient surveying standards. The engineering principles of gravity flow persisted in later infrastructure."
+  },
+  {
+   "type": "quiz",
+   "question": "In Roman aqueducts, what carried the channel across valleys?",
+   "answer": "Stone arches formed arcades that carried the channel where valleys intervened.",
+   "src": "Roman aqueducts",
+   "narration": "In Roman aqueducts, the channel ran underground or at ground level. Where valleys intervened, builders constructed arcades of stone arches. Stone arches kept the gradient steady across the valley."
+  },
+  {
+   "type": "summary",
+   "title": "Aqueducts and roads",
+   "points": [
+    "Aqueducts used gravity flow along gently sloping channels.",
+    "Roman roads used layered foundations and milestones to mark distance.",
+    "The arched masonry influenced later infrastructure for centuries."
+   ],
+   "narration": "Aqueducts used gravity flow along gently sloping channels to supply cities with water. Roman roads used layered foundations and milestones to mark distance. The arched masonry influenced later infrastructure for centuries."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:14",
+  "tries": 1
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "v": 1,
+ "id": "animal-behaviour-reciprocal-altruism",
+ "title": "Reciprocal Altruism",
+ "hook": "Animals help each other at a cost now, expecting the favour to be returned later.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1971",
+     "label": "year Robert Trivers introduced the term"
+    },
+    {
+     "value": "two or three nights",
+     "label": "a vampire bat can starve after this without feeding"
+    },
+    {
+     "value": "Central and South America",
+     "label": "where vampire bats feed on blood"
+    },
+    {
+     "value": "weeks or months",
+     "label": "primates can keep track of favours over this span"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "A cost now, a benefit later",
+   "bullets": [
+    {
+     "term": "helper",
+     "text": "The helper pays a short-term cost such as spending energy or taking a risk."
+    },
+    {
+     "term": "recipient",
+     "text": "The recipient gains an immediate benefit and must later return the favour."
+    },
+    {
+     "term": "cheats",
+     "text": "Cheats accept help but never give it back, and the system breaks down if they become too common."
+    }
+   ],
+   "src": "A cost now, a benefit later"
+  },
+  {
+   "type": "bullets",
+   "title": "How Robert Trivers shaped the idea",
+   "bullets": [
+    {
+     "term": "Robert Trivers",
+     "text": "The American biologist introduced the term in a 1971 paper."
+    },
+    {
+     "term": "natural selection",
+     "text": "He argued natural selection could favour altruism between unrelated animals when interactions were repeated."
+    },
+    {
+     "term": "model",
+     "text": "His model required individuals to live long enough to meet again, recognise one another, and remember past behaviour."
+    }
+   ],
+   "src": "How Robert Trivers shaped the idea"
+  },
+  {
+   "type": "process",
+   "title": "Vampire bats share blood",
+   "steps": [
+    {
+     "head": "Fed bat",
+     "text": "A bat that has fed successfully regurgitates blood to share with a hungry roost-mate."
+    },
+    {
+     "head": "Memory",
+     "text": "Bats remember which roost-mates shared before and which refused to help."
+    },
+    {
+     "head": "Stable groups",
+     "text": "Bats meet the same individuals night after night, meeting conditions for repeated exchange."
+    }
+   ],
+   "src": "Vampire bats share blood"
+  },
+  {
+   "type": "process",
+   "title": "Grooming among primates",
+   "steps": [
+    {
+     "head": "Grooming",
+     "text": "Primates such as baboons and macaques pick parasites and dirt from fur, taking time and attention."
+    },
+    {
+     "head": "Return",
+     "text": "Individuals are more likely to groom those who have groomed them recently."
+    },
+    {
+     "head": "Support",
+     "text": "Grooming is often exchanged for support in conflicts over food or infants."
+    }
+   ],
+   "src": "Grooming among primates"
+  },
+  {
+   "type": "bullets",
+   "title": "Cheating, memory and limits",
+   "bullets": [
+    {
+     "term": "recognition",
+     "text": "Animals that cannot tell one another apart cannot sustain reciprocal altruism."
+    },
+    {
+     "term": "cheats",
+     "text": "Cheats who take help without giving it back may be refused help in future if they are recognised."
+    },
+    {
+     "term": "mutualism",
+     "text": "Some researchers argue apparent cases are better explained by mutualism, where both benefit at the same time."
+    }
+   ],
+   "src": "Cheating, memory and limits"
+  },
+  {
+   "type": "quiz",
+   "question": "Why can animals that meet only once not sustain reciprocal altruism?",
+   "choices": [
+    "There is no future in which a favour can be returned",
+    "They cannot recognise one another",
+    "They do not share genes",
+    "They are always cheats"
+   ],
+   "answer": "Because there is no future interaction in which the favour can be returned, so the arrangement cannot work.",
+   "src": "Cheating, memory and limits"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Help is given at a short-term cost with the favour returned later.",
+    "Recognition and memory let animals track who helped and who cheated.",
+    "The idea applies to repeated exchanges in stable groups, not one-off meetings."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:39:18",
+  "tries": 1
+ }
+}

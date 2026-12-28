@@ -1,0 +1,28 @@
+{
+ "id": "livestock-breeds-araucana",
+ "title": "Araucana",
+ "path": [
+  "Livestock Breeds",
+  "Pigs and Poultry",
+  "Araucana"
+ ],
+ "tier": "normal",
+ "markdown": "The Araucana is a domestic chicken breed from Chile, named after the Araucanía region and its Indigenous Mapuche people. Hens lay eggs with shells coloured blue-green throughout, rather than only on the outside. The breed is distinguished by ear tufts, a rumpless body and a pea comb, and it exists in standard and bantam sizes.\n\n## Origins and early records\n\nThe Araucana descends from chickens kept by Mapuche communities in southern Chile before the twentieth century. Spanish colonists recorded blue-shelled eggs from local fowl in the nineteenth century, and poultry breeders in Santiago began selecting for uniform type in the 1910s and 1920s. Professor Salvador Castelló described the birds in scientific publications in the 1910s, linking them to the Araucanía region. The breed reached Britain and the United States in the 1920s and 1930s, where breeders crossed it with other fowl and developed separate standards. British and American poultry associations now recognise different colour varieties, including black, white, blue and golden duckwing.\n\n## Body and egg colour\n\nAraucanas carry a gene that deposits the pigment biliverdin into the shell while it forms in the oviduct, so the blue colour runs through the shell rather than sitting on its surface. Many birds have tufts of feathers near the ears, a trait linked to a dominant gene that can kill embryos when two copies are inherited. Most Araucanas are rumpless, meaning they lack the tail vertebrae and the uropygial gland, and they carry a small pea comb. Hens weigh roughly two kilograms and roosters about two and a half kilograms. Bantams are smaller, often under one kilogram. Eggs weigh about fifty to sixty grams and range from pale sky blue to olive green, depending on the strain and the individual hen.\n\n## Behaviour and keeping\n\nAraucanas forage actively and range well over pasture, scratching for insects, seeds and green shoots. They tolerate cool, damp climates better than intense heat, and they need dry housing to protect their combs and tufts from frost and moisture. Hens begin laying at about five to six months and can produce roughly 150 to 180 eggs a year, though output varies widely with strain, feed and daylight. They are not usually broody, meaning they seldom sit on eggs to hatch them, so keepers use incubators or other breeds to raise chicks. The tufted gene means that mating two tufted birds can produce dead chicks in the shell, so breeders often pair a tufted bird with a clean-faced one.\n\n## Breeding and standards\n\nPoultry associations in Britain, the United States and Australia recognise the Araucana as a separate breed, but their standards differ. The American standard requires rumplessness and ear tufts, while the British standard allows tailed birds and places less emphasis on tufts. Crosses between Araucanas and other breeds are often sold as \"Ameraucanas\" or \"Easter Eggers\" in North America, but these are not pure Araucanas and may lay blue, green or brown eggs. Hatcheries sometimes market any blue-egg layer as an Araucana, so buyers should check parent stock and breed society registration. Conservation groups list the breed as uncommon rather than endangered, with small flocks maintained by hobby breeders in Europe, North America and Australasia.\n\n## People and the blue egg\n\nBlue eggs became a selling point in the mid-twentieth century, when breeders promoted them as novel and visually distinct from white and brown shells. The colour does not change the taste or nutrition of the contents, and blind taste tests show no consistent difference from ordinary eggs. Araucanas appear at poultry shows in Britain and the United States, where judges assess comb shape, ear tufts, body carriage and shell colour. Small-scale keepers value them for their appearance and their steady laying, while commercial farms rarely use them because they lay fewer eggs than specialised hybrids. No evidence supports health claims sometimes attached to blue eggs, and the breed is kept for ornament, eggs and exhibition rather than for meat.",
+ "related": [
+  "Silkie",
+  "Ayam Cemani",
+  "Muscovy Duck",
+  "Indian Runner Duck",
+  "Helmeted Guineafowl",
+  "Bird Egg"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 23:59:00",
+ "gate_problems": []
+}

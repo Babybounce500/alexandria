@@ -133,3 +133,7 @@ Seit 27.12. gibt es nach dem Schreiben einen zweiten, eigenen Modellaufruf für 
 Regeln des Laufs: ein Worker (`--with-slides` erzwingt `--workers 1`), nie parallel; 429/503 mit Pause 20/40/80/160 s; Notbremse `work/STOP`. Je Artikel wird ins `run.log` geschrieben (`run:`, `n/N id: Status`, `slides id: ai|auto`). Fortsetzen: einfach denselben Befehl erneut starten, nur noch `planned`-Themen werden genommen; Folien-Fortschritt steht in `work/slides_progress.json`. **`catalog.json` wird nur von `alex_run.py` selbst fortgeschrieben (Status), nie von Hand. Fehlende oder ungültige Folien stehen in `work/slides_pending.json`, nicht im Katalog.**
 
 Themenauswahl: `--domains-new` (nur Themen der 66 neuen Domänen, `ext`, nur Tier `normal`; Reihenfolge nach Priorität, also zuerst die 40 mit Priorität 1), `--from-list datei.txt` (Id oder Titel je Zeile), `--priority`, `--domain`, `--type`, `--limit`. Vorher immer `--dry-run`.
+
+## Importthemen mit Gliederung (`--imports`)
+
+Seit 27.12. gibt es Themen aus Daniels Sammlungen (Feld `import` im Katalog, Gliederung in `sources/imports/<id>.json`, Details `docs/IMPORT-DANIEL.md`). Sie werden nur mit `alex_run.py run --imports` geschrieben; die Gliederung geht als ungeprüfter Stichwort-Zusatz an Nemotron. Sensible Themen (Finanz, Katholisch) nur mit `--include-sensitive` oder `--from-list`. Immer zuerst `--dry-run`.

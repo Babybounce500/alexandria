@@ -1,0 +1,169 @@
+{
+ "v": 1,
+ "id": "rivers-lakes-and-wetlands-lake-peigneur",
+ "title": "Lake Peigneur",
+ "hook": "In 1980, a drilling accident drained a Louisiana lake into a salt mine, creating a whirlpool and turning freshwater into saltwater.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1,300 acres",
+     "label": "lake size before 1980"
+    },
+    {
+     "value": "ten feet",
+     "label": "average depth before 1980"
+    },
+    {
+     "value": "1,500 feet",
+     "label": "mine depth below surface"
+    },
+    {
+     "value": "fifty-five",
+     "label": "miners evacuated safely"
+    },
+    {
+     "value": "1,300 feet",
+     "label": "lake depth after collapse"
+    },
+    {
+     "value": "20 November 1980",
+     "label": "date of drilling accident"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "The lake before 1980",
+   "items": [
+    {
+     "label": "Lake Peigneur",
+     "text": "shallow freshwater lake in Iberia Parish, Louisiana"
+    },
+    {
+     "label": "Jefferson Island salt dome",
+     "text": "salt dome beneath the lake in southern Louisiana"
+    },
+    {
+     "label": "Jefferson Island Mine",
+     "text": "room-and-pillar salt mine operated by Diamond Crystal Salt Company"
+    },
+    {
+     "label": "Live Oak Gardens",
+     "text": "botanical attraction on the lake's western shore"
+    },
+    {
+     "label": "Delcambre Canal",
+     "text": "nearby canal used to ship rock salt by barge"
+    }
+   ],
+   "src": "The lake before 1980"
+  },
+  {
+   "type": "process",
+   "title": "The drilling accident",
+   "steps": [
+    {
+     "head": "Drilling begins",
+     "text": "Texaco crew drilled exploratory oil well from a barge on the lake"
+    },
+    {
+     "head": "Bit enters mine",
+     "text": "drill bit penetrated rock and entered the salt mine below"
+    },
+    {
+     "head": "Water rushes in",
+     "text": "lake water rushed into the mine through the borehole"
+    },
+    {
+     "head": "Miners escape",
+     "text": "all fifty-five miners reached the surface safely"
+    },
+    {
+     "head": "Barge abandoned",
+     "text": "drilling crew abandoned the barge as the lake began to drain"
+    }
+   ],
+   "src": "The drilling accident"
+  },
+  {
+   "type": "process",
+   "title": "The collapse and whirlpool",
+   "steps": [
+    {
+     "head": "Whirlpool forms",
+     "text": "whirlpool formed over the breach as the lake emptied"
+    },
+    {
+     "head": "Objects swallowed",
+     "text": "whirlpool swallowed the drilling barge, tugboat, barges and floating dock"
+    },
+    {
+     "head": "Canal reverses",
+     "text": "Delcambre Canal reversed direction and sucked Gulf of Mexico saltwater into the lake bed"
+    },
+    {
+     "head": "Roof collapses",
+     "text": "salt dome's roof collapsed over an area that grew to hundreds of acres"
+    },
+    {
+     "head": "Lake changes",
+     "text": "Lake Peigneur became a saltwater lake about 1,300 feet deep in places"
+    }
+   ],
+   "src": "The collapse and whirlpool"
+  },
+  {
+   "type": "bullets",
+   "title": "Investigations and consequences",
+   "bullets": [
+    {
+     "term": "investigators",
+     "text": "State and federal investigators examined the disaster and litigation followed"
+    },
+    {
+     "term": "blame",
+     "text": "Courts assigned most of the blame to Texaco for drilling at the wrong location"
+    },
+    {
+     "term": "maps",
+     "text": "Diamond Crystal was also faulted for inaccurate mine maps"
+    },
+    {
+     "term": "settlements",
+     "text": "companies reached settlements reported as totalling tens of millions of dollars"
+    }
+   ],
+   "src": "Investigations and consequences"
+  },
+  {
+   "type": "quiz",
+   "question": "Why did courts assign most of the blame to Texaco after the Lake Peigneur disaster?",
+   "choices": [
+    "Texaco owned the salt mine",
+    "Texaco drilled at the wrong location",
+    "Texaco operated Live Oak Gardens",
+    "Texaco reversed the Delcambre Canal"
+   ],
+   "answer": "Courts assigned most of the blame to Texaco for drilling at the wrong location.",
+   "src": "Investigations and consequences"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A 1980 drilling accident drained Lake Peigneur into an underground salt mine.",
+    "The lake changed from freshwater to saltwater and became much deeper.",
+    "The Jefferson Island Mine never reopened and the disaster is a case study in engineering risks."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:48:45",
+  "tries": 1
+ }
+}

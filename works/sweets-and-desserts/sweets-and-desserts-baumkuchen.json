@@ -1,0 +1,26 @@
+{
+ "id": "sweets-and-desserts-baumkuchen",
+ "title": "Baumkuchen",
+ "path": [
+  "Sweets and Desserts",
+  "Desserts and Cakes",
+  "Baumkuchen"
+ ],
+ "tier": "normal",
+ "markdown": "Baumkuchen is a German layer cake baked on a rotating spit, its name meaning tree cake because each thin layer forms a ring like a tree trunk. A pastry chef brushes batter onto the spit in successive coats, letting each one brown before adding the next. The finished cake shows concentric rings when sliced, and its texture is dense and moist rather than light and airy.\n\n## Batter and heat\n\nThe batter contains butter, sugar, eggs, flour and salt, with almonds or vanilla often added. The cook whips egg whites separately and folds them in so the mixture holds its shape on the spit. A motor turns the spit slowly in front of an open flame or heating element. As each layer cooks, the surface caramelizes to a golden brown before the next coat is brushed on. Too much batter at once makes the layer slide off, while too little heat leaves it pale and soft. A full cake can take an hour or more to build up thirty or forty layers.\n\n## From spit to slice\n\nWhen the cake is done, the cook removes it from the spit and trims the ends. A knife cuts it into thin rounds, each one showing the same pattern of rings. Some bakers coat the outside with dark chocolate or apricot jam, while others leave it plain. The layers stick together because each warm coat bonds to the one beneath it, so the cake holds its shape without filling between layers. The result tastes of caramelized butter and egg, with a slightly crisp crust and a tender centre.\n\n## German roots and Japanese love\n\nThe cake is recorded in German cookbooks from the nineteenth century, and towns such as Salzwedel claim a long tradition of making it. German confectioners brought Baumkuchen to Japan in the early twentieth century, and the German pastry master Karl Juchheim opened a shop in Yokohama after the First World War. Japanese bakers adopted the cake for weddings and anniversaries because its rings suggest continuity. Today it is sold in Japanese department stores and convenience shops, often in small individual portions wrapped in foil.\n\n## Machines and home ovens\n\nFactories now make Baumkuchen on automated spits that turn and brush the batter without a cook standing by. Home versions use a bundt tin or a special vertical tin, but the heat surrounds the cake from all sides instead of cooking one layer at a time, so the rings are less sharp. Some recipes add rum or lemon zest, and bakers in other countries have copied the shape with ordinary layer cake. The spit-baked version remains the standard in German confectionery shops and at Christmas markets.\n\n## Rings without wood\n\nThe tree-ring comparison is only visual; the cake contains no wood and its rings are not annual growth rings. Each ring marks one cooking cycle, not one year. The name Baumkuchen simply describes the look of the slice. Other spit cakes exist in Europe, such as the Lithuanian šakotis and the Polish sękacz, but Baumkuchen is distinguished by its fine, even layers and its place in both German and Japanese confectionery.",
+ "related": [
+  "Black Forest Gateau",
+  "Sachertorte",
+  "Kremna Rezina and Kremšnita",
+  "Tiramisu"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:34:12",
+ "gate_problems": []
+}

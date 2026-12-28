@@ -1,0 +1,24 @@
+{
+ "id": "vegetables-pulses-and-grains-carrot",
+ "title": "Carrot",
+ "path": [
+  "Vegetables, Pulses and Grains",
+  "Vegetables",
+  "Carrot"
+ ],
+ "tier": "normal",
+ "markdown": "The carrot (*Daucus carota*) is a root vegetable grown for its swollen taproot. Wild carrots are white and slender, while most cultivated carrots today are orange, though purple, yellow and red forms also exist. The plant belongs to the parsley family and grows in temperate regions around the world.\n\n## From purple root to orange field\n\nCarrots were first grown as a food crop in Central Asia more than a thousand years ago, and early cultivated roots were purple or yellow. Orange carrots appear in Dutch paintings and market records from the sixteenth and seventeenth centuries, though no single breeder or date can be named with certainty. The orange colour comes from beta-carotene, a pigment the human body can turn into vitamin A. Purple carrots still grow in parts of Afghanistan, Turkey and North Africa, where farmers keep older landraces alongside newer types.\n\n## How the plant grows\n\nA carrot plant spends its first season building a rosette of finely divided leaves and storing sugars in its taproot. If left in the ground, it flowers in its second year, sending up a stem up to one metre tall with flat clusters of small white flowers. Insects pollinate the blooms, and each fertilised flower forms a small dry fruit that splits into two seeds. Farmers harvest most carrots after three to five months, before the plant can bolt and send up its flower stem.\n\n## Soil, pests and the field\n\nCarrots need loose, stone-free soil so the taproot can grow straight and thick. Heavy clay or compacted ground forks, stunts or splits the root, making it unsaleable. The carrot fly lays eggs near the base of the plant, and its larvae tunnel through the flesh, leaving brown trails. Growers rotate crops, sow thinly and sometimes cover beds with fine mesh to keep the flies away. Fungal diseases such as cavity spot and powdery mildew can also damage roots in storage or in the field.\n\n## Harvest, storage and the kitchen\n\nWorkers lift carrots by hand or with a machine that undercuts the row and pulls the roots upward. After harvest, the green tops are removed because they draw moisture from the root. Carrots keep for months in cool, humid storage, and root cellars have long served this purpose on farms. In the kitchen they are eaten raw, boiled, roasted, grated into cakes or juiced. The leafy tops are edible but are usually fed to livestock or composted.\n\n## People, colour and place\n\nDutch growers bred and traded orange carrots widely from the seventeenth century onward, and the colour became linked with the House of Orange in popular stories, though historians find no proof that the vegetable was bred to honour the dynasty. Carrots have been used as a source of dye and as animal fodder as well as food. Today China, Uzbekistan and Russia grow large areas, while consumers in Europe and North America expect uniform, bright orange roots. Climate change and water shortages are pressing growers to use drip irrigation and drought-tolerant varieties.",
+ "related": [
+  "Beetroot",
+  "Chicory",
+  "Root Cellar",
+  "Wild Cabbage and Its Cultivars"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 23:30:16",
+ "gate_problems": []
+}

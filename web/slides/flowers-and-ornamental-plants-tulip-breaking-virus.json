@@ -1,0 +1,175 @@
+{
+ "v": 1,
+ "id": "flowers-and-ornamental-plants-tulip-breaking-virus",
+ "title": "Tulip Breaking Virus",
+ "hook": "A virus once made tulips so beautiful they sold for the price of a house, then weakened them until they vanished.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "Potyvirus",
+     "label": "genus of the virus"
+    },
+    {
+     "value": "1634",
+     "label": "start of Dutch tulip mania"
+    },
+    {
+     "value": "1637",
+     "label": "market collapsed"
+    },
+    {
+     "value": "Semper Augustus",
+     "label": "famous broken tulip"
+    },
+    {
+     "value": "aphids",
+     "label": "spreads through these insects"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "What the virus does",
+   "bullets": [
+    {
+     "term": "virus",
+     "text": "It infects cells that produce pigment in tulip petals."
+    },
+    {
+     "term": "colour",
+     "text": "Colour is suppressed where the virus is active, leaving pale streaks."
+    },
+    {
+     "term": "pattern",
+     "text": "It can appear as flames, feathers or irregular stripes."
+    },
+    {
+     "term": "bulb",
+     "text": "The virus reduces the bulb's strength over successive years."
+    }
+   ],
+   "src": "What the virus does to a tulip"
+  },
+  {
+   "type": "process",
+   "title": "How it spreads",
+   "steps": [
+    {
+     "head": "Aphid feeds",
+     "text": "An aphid probes an infected bulb or leaf and picks up the virus."
+    },
+    {
+     "head": "Aphid moves",
+     "text": "It carries the virus on its mouthparts to the next tulip."
+    },
+    {
+     "head": "Injection",
+     "text": "The aphid injects the virus into the healthy tulip."
+    },
+    {
+     "head": "Offsets",
+     "text": "Every offset from an infected mother bulb carries the infection."
+    }
+   ],
+   "src": "How it moves from plant to plant"
+  },
+  {
+   "type": "compare",
+   "title": "Tulip mania then and now",
+   "columns": [
+    {
+     "head": "During mania",
+     "points": [
+      "Broken tulips sold for house-like prices",
+      "Buyers did not know a virus caused the beauty",
+      "Market collapsed in February 1637"
+     ]
+    },
+    {
+     "head": "After crash",
+     "points": [
+      "Surviving bulbs were often weaker",
+      "Many celebrated varieties have disappeared"
+     ]
+    }
+   ],
+   "src": "The tulip mania connection"
+  },
+  {
+   "type": "bullets",
+   "title": "Why breeders avoid it",
+   "bullets": [
+    {
+     "term": "infected plants",
+     "text": "Infected plants are discarded as soon as symptoms appear."
+    },
+    {
+     "term": "growers",
+     "text": "Growers inspect fields during flowering and destroy streaked tulips."
+    },
+    {
+     "term": "new stock",
+     "text": "New stock comes from bulbs tested and certified free of the virus."
+    },
+    {
+     "term": "historic tulips",
+     "text": "Some historic broken tulips are kept isolated from healthy collections."
+    }
+   ],
+   "src": "Why breeders now avoid it"
+  },
+  {
+   "type": "bullets",
+   "title": "What the patterns tell us",
+   "bullets": [
+    {
+     "term": "pattern",
+     "text": "The breaking pattern is not a stable inherited trait."
+    },
+    {
+     "term": "virus",
+     "text": "Its exact form depends on which parts of the petal the virus reaches."
+    },
+    {
+     "term": "bulb",
+     "text": "A healthy-looking bulb may produce streaked flowers the next year."
+    },
+    {
+     "term": "paintings",
+     "text": "Old paintings show patterns that no longer exist in commerce."
+    }
+   ],
+   "src": "What the patterns tell us"
+  },
+  {
+   "type": "quiz",
+   "question": "Why do modern breeders discard infected tulip plants?",
+   "choices": [
+    "Because the virus makes the colours too bright",
+    "Because it weakens the bulb and reduces offsets",
+    "Because it kills the tulip outright",
+    "Because it spreads through the soil"
+   ],
+   "answer": "The virus reduces the bulb's strength over successive years and infected plants produce fewer offsets.",
+   "src": "Why breeders now avoid it"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Tulip breaking virus creates streaked petal colours by suppressing pigment.",
+    "Aphids spread the virus and infected bulbs pass it to their offsets.",
+    "Broken tulips sparked a mania but left weaker plants that mostly disappeared."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:25:09",
+  "tries": 1
+ }
+}

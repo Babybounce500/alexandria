@@ -1,0 +1,164 @@
+{
+ "v": 1,
+ "id": "data-visualisation-and-diagrams-nightingales-rose-diagram",
+ "title": "Nightingale's Rose Diagram",
+ "hook": "A circular chart drawn in 1858 argued that disease, not battle wounds, killed most British soldiers in the Crimean War.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "427",
+     "label": "deaths per 1,000 men per year in the first seven months"
+    },
+    {
+     "value": "twelve",
+     "label": "wedges, one for each month of the chart"
+    },
+    {
+     "value": "1858",
+     "label": "year Nightingale published the diagram"
+    }
+   ],
+   "narration": "Nightingale published the diagram in 1858. Its twelve wedges each stand for one month. In the first seven months, the death rate reached 427 per 1,000 men per year."
+  },
+  {
+   "type": "bullets",
+   "title": "The Crimean War hospital",
+   "bullets": [
+    {
+     "term": "Scutari",
+     "text": "Nightingale arrived at Scutari in November 1854 as superintendent of female nurses."
+    },
+    {
+     "term": "sewers",
+     "text": "The Barrack Hospital stood over open sewers, and drains ran beneath the wards."
+    },
+    {
+     "term": "typhus",
+     "text": "Soldiers died in large numbers from typhus, typhoid, cholera and dysentery."
+    }
+   ],
+   "src": "The Crimean War hospital",
+   "narration": "Nightingale arrived at Scutari in November 1854 to supervise female nurses at the British military hospital. The Barrack Hospital stood over open sewers, with drains beneath its wards. Typhus, typhoid, cholera and dysentery killed many soldiers. She believed clean air and drainage would help."
+  },
+  {
+   "type": "process",
+   "title": "Collecting the figures",
+   "steps": [
+    {
+     "head": "Gather",
+     "text": "Monthly death statistics came from the army's Sanitary Commission."
+    },
+    {
+     "head": "Sort",
+     "text": "Deaths were divided into wounds, preventable diseases and all other causes."
+    },
+    {
+     "head": "Compare",
+     "text": "The army's death rate was set against civilian men of the same age in England."
+    },
+    {
+     "head": "Conclude",
+     "text": "The excess deaths came from conditions in camp and hospital."
+    }
+   ],
+   "src": "Collecting the figures",
+   "narration": "Monthly death statistics came from the army's Sanitary Commission. Deaths were sorted into wounds, preventable diseases and other causes. Her figures were then compared with civilian men of the same age in England. The excess deaths pointed to conditions in camp and hospital."
+  },
+  {
+   "type": "list",
+   "title": "The shape of the diagram",
+   "items": [
+    {
+     "label": "Wedges",
+     "text": "Twelve wedges, one for each month from April 1854 to March 1856."
+    },
+    {
+     "label": "Colours",
+     "text": "Blue for wounds, red for preventable disease, black for other causes."
+    },
+    {
+     "label": "Area",
+     "text": "Distance from the centre shows the death rate, so area carries the meaning."
+    },
+    {
+     "label": "Change",
+     "text": "Red sections shrink sharply after sewers were flushed and wards cleaned in early 1855."
+    }
+   ],
+   "src": "The shape of the diagram",
+   "narration": "Twelve wedges mark each month from April 1854 to March 1856. Blue shows wounds, red preventable disease, and black other causes. The distance from the centre shows the death rate, so the area carries the meaning. After cleaning in early 1855, the red sections shrink sharply."
+  },
+  {
+   "type": "bullets",
+   "title": "What the graphic argued",
+   "bullets": [
+    {
+     "term": "claim",
+     "text": "The diagram made a single claim: most soldiers died of diseases that clean hospitals could prevent."
+    },
+    {
+     "term": "shared",
+     "text": "The Sanitary Commission and other officials shared the credit for the fall in deaths."
+    },
+    {
+     "term": "glance",
+     "text": "Her innovation turned a table of numbers into a picture a busy politician could grasp at a glance."
+    }
+   ],
+   "src": "What the graphic argued",
+   "narration": "The diagram made one claim, that most soldiers died of diseases clean hospitals could prevent. Nightingale did not claim sole credit, since the Sanitary Commission shared it. Her innovation turned a table of numbers into a picture that a busy politician could grasp at a glance."
+  },
+  {
+   "type": "bullets",
+   "title": "Later use and debate",
+   "bullets": [
+    {
+     "term": "Netley",
+     "text": "Her work helped lead to the Army Medical School at Netley in 1860."
+    },
+    {
+     "term": "square",
+     "text": "Area grows with the square of the radius, which can exaggerate differences."
+    },
+    {
+     "term": "Wellcome",
+     "text": "Copies are held by the Wellcome Collection in London."
+    }
+   ],
+   "src": "Later use and debate",
+   "narration": "Her work helped lead to the Army Medical School at Netley in 1860. Modern scholars note that area grows with the square of the radius, which exaggerates differences. Copies of the chart are held by the Wellcome Collection in London."
+  },
+  {
+   "type": "quiz",
+   "question": "Why did Nightingale present the figures as a picture rather than a table?",
+   "choices": [
+    "To make the figures easier to grasp at a glance",
+    "To hide the deaths from the army",
+    "Because tables were forbidden in reports",
+    "To show only deaths from enemy fire"
+   ],
+   "answer": "It turned a table of numbers into a picture that a busy politician could grasp at a glance.",
+   "src": "What the graphic argued",
+   "narration": "The chart changed how numbers reached readers. Busy officials could take in the message quickly. The answer concerns what the picture did for a busy politician. The other options contradict the article."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Nightingale used a circular chart to argue that disease killed most soldiers.",
+    "Her wedges split deaths into wounds, preventable disease and other causes.",
+    "The diagram is a landmark of data visualisation, though scholars debate its exaggeration."
+   ],
+   "narration": "Nightingale used a circular chart to argue that disease killed most soldiers. Her wedges split deaths into wounds, preventable disease and other causes. The diagram remains a landmark, though scholars debate how it exaggerates differences."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 01:05:19",
+  "tries": 1
+ }
+}

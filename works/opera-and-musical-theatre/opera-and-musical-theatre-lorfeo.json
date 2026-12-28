@@ -1,0 +1,27 @@
+{
+ "id": "opera-and-musical-theatre-lorfeo",
+ "title": "L'Orfeo",
+ "path": [
+  "Opera and Musical Theatre",
+  "Works",
+  "L'Orfeo"
+ ],
+ "tier": "normal",
+ "markdown": "L'Orfeo is a musical drama in a prologue and five acts by Claudio Monteverdi, first performed in Mantua in February 1607. It sets to music the ancient Greek myth of Orpheus, who journeys to the underworld to bring back his dead wife Eurydice. The libretto is by Alessandro Striggio the Younger. It is one of the earliest operas still performed today.\n\n## First performance in Mantua\n\nThe work was written for the court of Duke Vincenzo I Gonzaga and staged during the carnival season of 1607 at the ducal palace in Mantua. Monteverdi served as the duke's maestro della musica, responsible for instrumental and vocal music at court. The singers were court musicians, and the first Orfeo was Francesco Rasi, a tenor who had already sung in other works by Monteverdi. The printed score of 1609 carries a dedication to Francesco Gonzaga, the duke's eldest son, and names Vincenzo Gonzaga as a patron. The exact size of the orchestra and the names of all performers are not known.\n\n## The story and its music\n\nA shepherd chorus opens the work with a joyful song celebrating Orfeo's marriage to Eurydice. A messenger arrives to report that Eurydice has died after being bitten by a snake. Orfeo descends to the underworld and moves Proserpina with his singing. Pluto agrees to let Eurydice return on condition that Orfeo does not look back at her until they reach the light. Orfeo turns to look, loses her forever, and is finally taken up to heaven by Apollo. Monteverdi gives Orfeo long, expressive solos, while the underworld scenes use darker instruments such as the regal and the trombone.\n\n## Instruments and the printed score\n\nThe 1609 Venetian publication lists about forty instruments, including violins, violas, cornetti, sackbuts, recorders, harpsichords, chitarrone and two small organs. Monteverdi instructs that different groups of instruments accompany different scenes: strings and flutes for the shepherds, brass for the underworld. The continuo players improvise harmonies from a bass line with figures, a common practice in seventeenth-century Italian music. The score does not specify every dynamic or tempo, leaving choices to modern directors. No complete set of performing parts from 1607 survives.\n\n## Revivals and modern stagings\n\nThe opera was performed again in Mantua soon after 1607 and may have been heard in other Italian cities, but it then fell out of the repertory for centuries. Interest revived in the late nineteenth and early twentieth centuries, and a landmark modern staging took place in Paris in 1911 under Vincent d'Indy. Since the mid-twentieth century it has been staged regularly by opera houses and early-music ensembles, often with period instruments. Recordings from the 1970s onward helped establish it as a standard work in the early Baroque repertory.",
+ "related": [
+  "Orfeo ed Euridice",
+  "Dido and Aeneas",
+  "The Magic Flute",
+  "La Traviata",
+  "Carmen"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/work-text",
+ "created": "2026-12-27 23:38:51",
+ "gate_problems": []
+}

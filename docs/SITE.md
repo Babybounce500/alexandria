@@ -12,6 +12,7 @@ Statische Seite ohne Framework, ohne CDN, ohne Server-Code. Alles läuft im Brow
 | `web/style.css` | Layout im KI-Kurs-Stil, Hell/Dunkel, responsiv; `web/fonts/` Orbitron |
 | `web/data/*.json` (+ `*.js`) | `index` (Suchindex), `tree`, `related`, `stats`, `corpus` (Markdown aller Artikel). Die `.js`-Kopien sind der Fallback für `file://`, wo `fetch` blockiert ist. |
 | `web/a/<id>.json` | Artikel einzeln (Text, Badges, Review-Notizen, Quellen, Verwandte, Vor/Zurück), lazy geladen |
+| `web/netz.html`, `netz.js`, `netz.css`, `data/graph.*` | Neuronales Netz zwischen den Artikeln, siehe `docs/NETZ.md` (Daten: `tools/alex_graph.py`) |
 | `tools/alex_site.py` | Generator (nur Python-Standardbibliothek) |
 | `tools/alex_site_test.js` | Tests (Node, ohne Pakete) |
 

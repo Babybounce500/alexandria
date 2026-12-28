@@ -1,0 +1,183 @@
+{
+ "v": 1,
+ "id": "fishes-and-ichthyology-four-eyed-fish",
+ "title": "Four-Eyed Fish",
+ "hook": "This fish sees above and below the water at the same time with eyes split in two.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "thirty centimetres",
+     "label": "adult length"
+    },
+    {
+     "value": "Anableps",
+     "label": "genus"
+    },
+    {
+     "value": "Anablepidae",
+     "label": "family"
+    },
+    {
+     "value": "southern Mexico",
+     "label": "northern range limit"
+    },
+    {
+     "value": "northern South America",
+     "label": "southern range limit"
+    }
+   ]
+  },
+  {
+   "type": "definition",
+   "title": "Split eyes for air and water",
+   "term": "four-eyed fish",
+   "text": "A small surface-dwelling fish whose eyes are split horizontally into an upper half for air and a lower half for water.",
+   "src": "Eyes built for two worlds"
+  },
+  {
+   "type": "bullets",
+   "title": "How the eyes work",
+   "bullets": [
+    {
+     "term": "cornea",
+     "text": "The upper half has a flatter cornea suited to air."
+    },
+    {
+     "term": "lens",
+     "text": "A single lens serves both halves of the eye."
+    },
+    {
+     "term": "retina",
+     "text": "The retina is shaped to match different focal lengths."
+    },
+    {
+     "term": "head",
+     "text": "The fish can focus above and below without moving its head."
+    }
+   ],
+   "src": "Eyes built for two worlds"
+  },
+  {
+   "type": "process",
+   "title": "Feeding and movement",
+   "steps": [
+    {
+     "head": "Find food",
+     "text": "It feeds mainly on insects that fall onto the surface."
+    },
+    {
+     "head": "Catch prey",
+     "text": "It can leap short distances to snatch prey."
+    },
+    {
+     "head": "Hold position",
+     "text": "Broad pectoral fins help it hold position against a gentle current."
+    },
+    {
+     "head": "Survive low tide",
+     "text": "It can survive for a short time in damp mud if the tide recedes."
+    }
+   ],
+   "src": "Feeding and movement"
+  },
+  {
+   "type": "process",
+   "title": "Reproduction and live birth",
+   "steps": [
+    {
+     "head": "Sperm transfer",
+     "text": "Males use a modified anal fin called a gonopodium."
+    },
+    {
+     "head": "Fertilisation",
+     "text": "Fertilisation takes place inside the body."
+    },
+    {
+     "head": "Development",
+     "text": "Embryos develop for several weeks before live young are born."
+    },
+    {
+     "head": "Birth",
+     "text": "Newborn fish are already able to feed at the surface."
+    }
+   ],
+   "src": "Reproduction and live birth"
+  },
+  {
+   "type": "list",
+   "title": "Habitat and neighbours",
+   "items": [
+    {
+     "label": "Habitat",
+     "text": "Mangrove-lined estuaries where fresh and salt water mix."
+    },
+    {
+     "label": "Neighbours",
+     "text": "Mullet, killifish and crabs share these waters."
+    },
+    {
+     "label": "Predators",
+     "text": "Larger fish and wading birds hunt it."
+    },
+    {
+     "label": "Food at low tide",
+     "text": "Worms and small crustaceans live in the muddy bottom."
+    }
+   ],
+   "src": "Habitat and neighbours"
+  },
+  {
+   "type": "bullets",
+   "title": "People and the species",
+   "bullets": [
+    {
+     "term": "textbooks",
+     "text": "The split eye became a standard example in textbooks of adaptation to two media."
+    },
+    {
+     "term": "aquariums",
+     "text": "The fish is occasionally collected for public aquariums."
+    },
+    {
+     "term": "fishery",
+     "text": "No large fishery targets it."
+    },
+    {
+     "term": "pressure",
+     "text": "Habitat loss from coastal development is the main pressure on wild populations."
+    }
+   ],
+   "src": "People and the species"
+  },
+  {
+   "type": "quiz",
+   "question": "Why can the four-eyed fish focus on insects above and predators below at the same time?",
+   "choices": [
+    "It has two separate lenses",
+    "Each eye is split into halves for air and water",
+    "It moves its head quickly",
+    "It sees only underwater"
+   ],
+   "answer": "Each eye is divided by a band of tissue, with an upper half for air and a lower half for water, served by a single lens.",
+   "src": "Eyes built for two worlds"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Its split eyes let it see in air and water at once.",
+    "It gives birth to live young after internal fertilisation.",
+    "Mangrove loss is the main pressure on wild populations."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:04:08",
+  "tries": 1
+ }
+}

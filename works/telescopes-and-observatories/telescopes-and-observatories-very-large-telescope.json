@@ -1,0 +1,25 @@
+{
+ "id": "telescopes-and-observatories-very-large-telescope",
+ "title": "Very Large Telescope",
+ "path": [
+  "Telescopes and Observatories",
+  "Modern Observatories",
+  "Very Large Telescope"
+ ],
+ "tier": "normal",
+ "markdown": "The Very Large Telescope is an optical observatory on Cerro Paranal in Chile’s Atacama Desert, operated by the European Southern Observatory. It consists of four identical telescopes, each with an 8.2-metre primary mirror, which can work alone or combine their light. Its name refers to its size rather than to any single instrument.\n\n## Four mirrors on one mountain\n\nThe four unit telescopes are named Antu, Kueyen, Melipal and Yepun, words for celestial objects in the Mapuche language. Each sits in a separate enclosure and points independently. The primary mirror is a thin meniscus of Zerodur glass-ceramic, 17 centimetres thick, supported by 150 actuators that keep its shape as the telescope turns. A secondary mirror reflects the light down to instruments mounted at the focus. The four telescopes can also feed light through tunnels to a combined focus, where interferometry makes them act as one much larger instrument.\n\n## How the light is gathered\n\nA larger mirror collects more light and resolves finer detail than a smaller one. The 8.2-metre mirror gathers about 53 square metres of starlight, roughly twenty-five times the area of a two-metre telescope. Adaptive optics corrects the blur caused by Earth’s atmosphere: a sensor measures the distortion thousands of times per second, and a deformable mirror changes shape to cancel it. A laser guide star, an artificial point of light created in the upper atmosphere, supplies a reference when no bright natural star is nearby. The result is images approaching the theoretical sharpness of the mirror.\n\n## Planning and construction\n\nThe European Southern Observatory approved the project in 1987, choosing Paranal after site tests showed exceptionally dry and stable air. Construction began in 1991, and the first unit telescope saw first light in May 1998. All four were operating by 2000, and the interferometric mode followed in stages. The observatory is run by an intergovernmental organisation whose member states fund construction and observing time. Astronomers apply for time through competitive proposals, and successful observers travel to Paranal or receive data remotely.\n\n## What the telescopes have observed\n\nThe Very Large Telescope has taken direct images of planets orbiting other stars, including a planet around the star Beta Pictoris. It tracked stars moving around the massive black hole at the centre of the Milky Way, helping to measure the black hole’s mass. Its spectrographs have analysed the atmospheres of exoplanets and the light from galaxies seen as they were billions of years ago. The interferometric mode has measured the diameters of nearby stars and the dust disks around them. These observations required clear nights, stable seeing and instruments cooled to low temperatures to reduce infrared noise.\n\n## Successors and companions\n\nThe Extremely Large Telescope, with a 39-metre mirror, is being built on Cerro Armazones about twenty kilometres away and is expected to begin operations in the early 2030s. The James Webb Space Telescope observes infrared wavelengths from orbit, while the Atacama Large Millimeter Array studies millimetre radiation from the same desert. The Very Large Telescope remains in service, with new instruments added over time, and it continues to observe targets too bright or too crowded for space telescopes.",
+ "related": [
+  "Atacama Large Millimeter Array",
+  "Hubble Space Telescope",
+  "James Webb Space Telescope",
+  "Event Horizon Telescope",
+  "Atacama Desert"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 21:18:10",
+ "gate_problems": []
+}

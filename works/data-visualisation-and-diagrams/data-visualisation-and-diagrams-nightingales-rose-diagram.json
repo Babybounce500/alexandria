@@ -1,0 +1,26 @@
+{
+ "id": "data-visualisation-and-diagrams-nightingales-rose-diagram",
+ "title": "Nightingale's Rose Diagram",
+ "path": [
+  "Data Visualisation and Diagrams",
+  "Famous Graphics",
+  "Nightingale's Rose Diagram"
+ ],
+ "tier": "normal",
+ "markdown": "Nightingale's Rose Diagram is a circular chart that Florence Nightingale used to show deaths among British soldiers during the Crimean War. She published it in 1858 to argue that poor sanitation, not battlefield wounds, caused most deaths. The diagram is one of the earliest examples of graphics used to press for public-health reform.\n\n## The Crimean War hospital\n\nNightingale arrived at Scutari, now Üsküdar in Istanbul, in November 1854 as superintendent of female nurses at the British military hospital. The Barrack Hospital stood over open sewers, and drains ran beneath the wards. Soldiers died in large numbers from typhus, typhoid, cholera and dysentery, diseases spread by contaminated water and overcrowding. Nightingale recorded that mortality in the first seven months reached 427 per 1,000 men per year. She believed that fresh air, clean linen and proper drainage would cut the death rate, but she needed figures to convince the army and the government.\n\n## Collecting the figures\n\nNightingale obtained monthly death statistics from the army's Sanitary Commission, which had investigated conditions at Scutari and in the Crimea. She divided deaths into three groups: wounds, preventable diseases, and all other causes. She then compared the British army's death rate with the death rate among civilian men of the same age in England. The army figure was far higher, even though soldiers were young and supposedly fit. She used this comparison to show that the excess deaths came from conditions in camp and hospital, not from the nature of military service.\n\n## The shape of the diagram\n\nNightingale's chart, which she called a \"coxcomb,\" has twelve wedges, one for each month from April 1854 to March 1856. Each wedge is split into three coloured sections: blue for deaths from wounds, red for deaths from preventable disease, and black for other causes. The distance from the centre shows the size of the death rate, so the area of each section, not just its radius, carries the meaning. In the first months the red sections dominate, forming a large red flower. After the Sanitary Commission flushed sewers, improved ventilation and cleaned wards in early 1855, the red sections shrink sharply. The blue wound sections remain small throughout. Nightingale sent the diagram to Queen Victoria and to members of Parliament as part of her 1858 report, Notes on Matters Affecting the Health, Efficiency and Hospital Administration of the British Army.\n\n## What the graphic argued\n\nThe diagram made a single claim: most soldiers died of diseases that clean hospitals could prevent, not of enemy fire. Nightingale placed the wedges for the two years side by side so that the reader could compare before and after sanitation reforms. She did not claim that she alone caused the fall in deaths; the Sanitary Commission and other officials shared the credit. Her innovation was to turn a table of numbers into a picture that a busy politician could grasp at a glance. The chart is sometimes called a polar area diagram or a rose chart, and it predates the widespread use of pie charts in official reports.\n\n## Later use and debate\n\nNightingale's work helped lead to the creation of the Army Medical School at Netley in 1860 and to new standards for military hospital design. She went on to use statistics in campaigns for civilian hospital reform and for better nursing training. Modern scholars have noted that her diagram exaggerates differences because area grows with the square of the radius, and that she combined months in ways that make the decline look steeper than the monthly figures alone show. Nevertheless, the chart remains a landmark in the history of data visualisation, and copies are held by the Wellcome Collection in London and by the Florence Nightingale Museum at St Thomas' Hospital.",
+ "related": [
+  "Data Visualisation and Diagrams",
+  "Minard's Map of Napoleon's Russian Campaign",
+  "Du Bois's Data Portraits",
+  "Priestley's Chart of Biography",
+  "Descriptive Map of London Poverty",
+  "Nursing and Hospitals"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/work-text",
+ "created": "2026-12-27 23:18:24",
+ "gate_problems": []
+}

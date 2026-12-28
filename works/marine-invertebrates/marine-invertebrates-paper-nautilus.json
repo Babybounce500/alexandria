@@ -1,0 +1,24 @@
+{
+ "id": "marine-invertebrates-paper-nautilus",
+ "title": "Paper Nautilus",
+ "path": [
+  "Marine Invertebrates",
+  "Cephalopods and Molluscs",
+  "Paper Nautilus"
+ ],
+ "tier": "normal",
+ "markdown": "The paper nautilus is an octopus of the genus *Argonauta*, named for the thin, white shell that the female secretes and carries. It lives in open tropical and subtropical oceans around the world. The shell is not a true shell like a snail's; it is a brood case made by the female and used to hold her eggs.\n\n## The shell and its maker\n\nFemales grow to about ten centimetres in body length, while males rarely exceed two centimetres. The female builds the shell from two large webs on her first pair of arms, secreting calcium carbonate in a coiled, papery structure that can reach thirty centimetres across. The shell has ridges and a double keel, and it is so light that it floats if empty. Only females make it; males never do. The animal can withdraw into the shell but is not fixed to it, unlike a snail. It can leave the shell and swim away using its arms and funnel.\n\n## How it lives and moves\n\nPaper nautiluses drift in the upper layers of the open sea, often far from land. They feed on small crustaceans and other plankton, seizing prey with their arms and biting it with a parrot-like beak. They move by drawing water into the mantle and forcing it out through the funnel, a form of jet propulsion. The shell may act as a ballast, helping the animal keep its position in the water column. Females carry their eggs inside the shell until they hatch, after which the young disperse as plankton.\n\n## Mating and the male's arm\n\nMales have one arm, called the hectocotylus, that is modified to carry packets of sperm. During mating this arm detaches from the male and is transferred to the female, where it remains until she uses it to fertilise her eggs. The male is thought to die after mating, while the female lives on to lay eggs and guard them inside the shell. The extreme size difference between the sexes was once so great that early naturalists mistook males for parasites.\n\n## History and misunderstanding\n\nAristotle believed the shell was a boat that the octopus sailed by raising two arms as sails, an image repeated for centuries. In the 1800s the French naturalist Jeanne Villepreux-Power built glass aquariums to watch living argonauts and showed that the female makes the shell herself rather than stealing it from another animal. She also studied how the shell is repaired when damaged. The name argonaut comes from the Greek myth of Jason and the Argonauts, because the shell was imagined as a small vessel.\n\n## People and the animal\n\nEmpty shells wash ashore and have been collected as curiosities since antiquity. Because the shell is fragile, intact specimens are prized by collectors. The animal itself is not fished on a large scale, and little is known about its population trends. It is sometimes confused with the chambered nautilus, a different mollusc with a hard, chambered shell, but the two are not closely related. The paper nautilus belongs to the octopus group, while the chambered nautilus is a separate lineage of cephalopod.",
+ "related": [
+  "Violet Sea Snail",
+  "Nautilus",
+  "Flamboyant Cuttlefish",
+  "Mimic Octopus"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 19:08:23",
+ "gate_problems": []
+}

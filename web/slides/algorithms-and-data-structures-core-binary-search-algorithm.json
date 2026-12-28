@@ -1,0 +1,161 @@
+{
+ "v": 1,
+ "id": "algorithms-and-data-structures-core-binary-search-algorithm",
+ "title": "Binary search algorithm",
+ "hook": "Binary search finds a value in a sorted list by discarding half of the remaining candidates at each step.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1946",
+     "label": "year John Mauchly published the method"
+    },
+    {
+     "value": "twenty",
+     "label": "comparisons at most for a list of one million items"
+    },
+    {
+     "value": "O(log n)",
+     "label": "running time, where steps grow slowly"
+    }
+   ],
+   "narration": "John Mauchly published the method in 1946. A list of one million items needs at most twenty comparisons. The running time is logarithmic, so the number of steps grows slowly as the list grows."
+  },
+  {
+   "type": "process",
+   "title": "How the search narrows",
+   "steps": [
+    {
+     "head": "Sort first",
+     "text": "The list must be sorted before the search starts."
+    },
+    {
+     "head": "Middle",
+     "text": "The algorithm finds the middle position of the search range."
+    },
+    {
+     "head": "Compare",
+     "text": "If the target is smaller, the last position moves just before the middle."
+    },
+    {
+     "head": "Halve",
+     "text": "Each step halves the range, so a list of one million items needs at most twenty comparisons."
+    }
+   ],
+   "src": "How the search narrows",
+   "narration": "The list must be sorted before the search starts. The algorithm finds the middle position of the search range. Each step halves the range, so a list of one million items needs at most twenty comparisons."
+  },
+  {
+   "type": "compare",
+   "title": "Iterative and recursive forms",
+   "columns": [
+    {
+     "head": "Iterative",
+     "points": [
+      "A loop with two changing indices, low and high",
+      "Uses a fixed amount of memory"
+     ]
+    },
+    {
+     "head": "Recursive",
+     "points": [
+      "Calls itself on the left or right half",
+      "Each call adds a frame to the call stack"
+     ]
+    }
+   ],
+   "src": "Iterative and recursive forms",
+   "narration": "A programmer can write the loop with two changing indices, low and high. This iterative version uses a fixed amount of memory. A recursive version calls itself on one half, and each call adds a frame to the call stack."
+  },
+  {
+   "type": "list",
+   "title": "What can go wrong",
+   "items": [
+    {
+     "label": "Overflow",
+     "text": "The sum of low and high can exceed the largest integer the computer can store."
+    },
+    {
+     "label": "Safer middle",
+     "text": "Low plus half the difference between high and low is safer."
+    },
+    {
+     "label": "Unsorted input",
+     "text": "The algorithm fails silently on an unsorted list."
+    }
+   ],
+   "src": "What can go wrong",
+   "narration": "Computing the middle as the sum of low and high can overflow when the indices are large. A safer formula is low plus half the difference between high and low. The algorithm also fails silently on an unsorted list."
+  },
+  {
+   "type": "bullets",
+   "title": "Cost and limits",
+   "bullets": [
+    {
+     "term": "O(log n)",
+     "text": "Binary search runs in O(log n) time, so the number of steps grows slowly."
+    },
+    {
+     "term": "linear search",
+     "text": "It beats linear search, which can take n steps."
+    },
+    {
+     "term": "balanced binary search tree",
+     "text": "A balanced binary search tree keeps order for data that changes often."
+    }
+   ],
+   "src": "Cost and limits",
+   "narration": "Binary search runs in logarithmic time, so the number of steps grows slowly as the list grows. It beats linear search, which checks every item. Its cost is the requirement that the list stay sorted."
+  },
+  {
+   "type": "list",
+   "title": "Where it is used",
+   "items": [
+    {
+     "label": "Compilers",
+     "text": "Compilers use it to find symbols in sorted tables."
+    },
+    {
+     "label": "Databases",
+     "text": "Databases use it inside sorted indexes to locate records."
+    },
+    {
+     "label": "Spell checkers",
+     "text": "Spell checkers scan ordered word lists with it."
+    }
+   ],
+   "src": "Where it is used",
+   "narration": "Compilers use binary search to find symbols in sorted tables. Databases use it inside sorted indexes to locate records. Spell checkers scan ordered word lists, and numerical methods use the same halving idea to narrow an interval."
+  },
+  {
+   "type": "quiz",
+   "question": "Why can binary search give a wrong result on unsorted data?",
+   "choices": [
+    "It relies on the list being sorted",
+    "It needs an index",
+    "It only works on numbers"
+   ],
+   "answer": "It relies on sorting, so on an unsorted list it may miss a present item or return the wrong one.",
+   "src": "What can go wrong",
+   "narration": "Think about the assumption the method makes about the list. Binary search relies on sorting to decide which half to discard. On an unsorted list that assumption fails, so a present item can be missed."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Binary search halves the candidate range at each comparison.",
+    "It requires the list to be sorted before searching.",
+    "Its logarithmic time beats linear search for large lists."
+   ],
+   "narration": "Binary search halves the candidate range at each comparison. It requires the list to be sorted before searching. Its logarithmic time beats linear search for large lists."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 01:18:50",
+  "tries": 1
+ }
+}

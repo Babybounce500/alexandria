@@ -1,0 +1,23 @@
+{
+ "id": "space-technology-of-the-future-breakthrough-starshot",
+ "title": "Breakthrough Starshot",
+ "path": [
+  "Space Technology of the Future",
+  "Breakthrough Starshot"
+ ],
+ "tier": "normal",
+ "markdown": "Breakthrough Starshot is a privately funded research programme that aims to send tiny spacecraft to Alpha Centauri, the nearest star system to the Sun. The probes would weigh only a few grams and be driven by light from powerful lasers based on Earth. The project was announced in 2016 by the entrepreneur Yuri Milner and the physicist Stephen Hawking.\n\n## The plan for the spacecraft\n\nEach probe, called a StarChip, would carry cameras, sensors, communications equipment and a tiny power source on a wafer no larger than a postage stamp. A reflective sail a few metres across would catch the laser beam. The design keeps mass low so that light pressure can accelerate the craft to a substantial fraction of light speed. Engineers expect to build thousands of probes so that some can survive collisions with dust grains during the journey.\n\n## How the laser array would work\n\nA ground-based array of lasers would focus tens of gigawatts of power on each sail for several minutes. The beam would push the probe to roughly twenty percent of the speed of light, allowing it to reach Alpha Centauri in about twenty years after launch. Signals from the probe would then take about four years to return to Earth. The array would need adaptive optics to correct for turbulence in the atmosphere, and the sail would have to reflect almost all the light to avoid melting.\n\n## The target star system\n\nAlpha Centauri lies about four light years away and contains three stars: Alpha Centauri A, Alpha Centauri B and Proxima Centauri. Proxima Centauri is the closest of the three and has at least two known planets, including Proxima Centauri b, a rocky world in the habitable zone where liquid water could exist. A flyby probe would pass the system in hours, collecting images and data before continuing into deep space.\n\n## Technical obstacles\n\nThe sail material must be both extremely light and highly reflective, and it must survive intense heating without tearing. The electronics must endure radiation and impacts with interstellar dust at relativistic speeds. Aiming a laser beam accurately over millions of kilometres requires precision beyond today's standard practice. No full-scale prototype has been built, and the project remains a research concept rather than an approved mission.\n\n## What would follow success\n\nA successful flight would be the first human-made object to travel between stars and would return the first close-up data from another star system. It would not carry people or land on any planet, and it would not settle anything. The knowledge gained could inform later concepts for interstellar travel, but none of those concepts is close to being ready.",
+ "related": [
+  "Proxima Centauri",
+  "Beam-powered propulsion",
+  "Interstellar travel",
+  "Alcubierre drive"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/event",
+ "created": "2026-12-27 22:39:35",
+ "gate_problems": []
+}

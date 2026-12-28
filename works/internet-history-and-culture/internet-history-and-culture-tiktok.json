@@ -1,0 +1,27 @@
+{
+ "id": "internet-history-and-culture-tiktok",
+ "title": "TikTok",
+ "path": [
+  "Internet History and Culture",
+  "TikTok"
+ ],
+ "tier": "normal",
+ "markdown": "TikTok is a short-video platform owned by ByteDance, a Chinese internet company founded in 2012. Users record vertical clips up to three minutes long, add music or effects, and publish them to a feed chosen by an algorithm. The app launched internationally in 2017 after ByteDance acquired Musical.ly, a lip-syncing service popular with teenagers.\n\n## The feed and the algorithm\n\nTikTok’s central screen is called the For You page. It shows one video at a time in a vertical stream that continues as long as the user scrolls. Unlike feeds that mainly display posts from chosen friends, TikTok’s recommendation system guesses what each person will watch from signals such as how long a video is held, whether it is liked, shared or finished, and what hashtags or sounds it carries. New accounts can reach large audiences without followers because the system tests clips with small groups first. The company says the model is adjusted constantly, but it does not publish the full formula. Critics and researchers have asked how the system treats political content, and some governments have demanded access to the code.\n\n## Creation tools and trends\n\nThe app supplies a music library, speed controls, filters, green-screen effects and tools that let users reply to a clip with their own video. A sound or a dance can spread across millions of videos within days, often because the algorithm promotes clips that use the same audio. Hashtags gather these clips into challenges, some started by users and some paid for by brands. Musicians have found that a short excerpt used in a dance can push an older song back onto charts. The platform has also made short-form comedy, cooking demonstrations and book reviews into mass audiences, changing how record labels and publishers think about discovery.\n\n## Growth, purchase and bans\n\nByteDance released Douyin in China in September 2016 and TikTok for markets outside China in September 2017. In November 2017 it bought Musical.ly for about one billion dollars and merged the two apps in August 2018. By 2020 TikTok reported hundreds of millions of monthly users worldwide. India banned the app in June 2020 along with dozens of other Chinese applications, citing data and national-security concerns. The United States has considered forced divestiture or a ban on similar grounds, and in April 2024 President Joe Biden signed a law requiring ByteDance to sell TikTok or face removal from American app stores. ByteDance has challenged the law in court, saying divestment is not technically or legally possible.\n\n## Data, children and moderation\n\nTikTok stores user information such as viewing history, location and device identifiers, and it says data for some markets is kept on servers operated by local partners under projects such as Project Texas in the United States. Regulators in the European Union have fined the company for shortcomings in children’s privacy, and the United States Federal Trade Commission settled a children’s privacy case with Musical.ly in 2019. The platform employs thousands of moderators and uses automated tools to remove videos that break rules on self-harm, misinformation and graphic content. Researchers have criticised the speed at which harmful material can spread before removal, and the company has introduced default time limits and private accounts for users under sixteen.\n\n## Music, politics and the screen\n\nRecord labels now negotiate licences with TikTok because a viral sound can determine whether a song reaches listeners. Politicians and parties use the app to reach younger voters, while some governments prohibit it on official devices over espionage fears. The vertical, full-screen format has pushed competitors such as YouTube and Instagram to launch their own short-video feeds. Whether TikTok remains independent, is sold, or is blocked in major markets, its model of algorithmically fed short video has changed how internet platforms hold attention.",
+ "related": [
+  "YouTube",
+  "Netflix",
+  "Google",
+  "World Wide Web",
+  "Video Generation",
+  "Sora (text-to-video model)"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-28 00:50:55",
+ "gate_problems": []
+}

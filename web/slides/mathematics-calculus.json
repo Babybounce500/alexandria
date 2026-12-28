@@ -1,0 +1,151 @@
+{
+ "v": 1,
+ "id": "mathematics-calculus",
+ "title": "Calculus",
+ "hook": "Calculus is a branch of mathematics concerned with the study of continuous change.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Key facts",
+   "facts": [
+    {
+     "value": "1660s",
+     "label": "Decade when Newton and Leibniz developed calculus independently"
+    },
+    {
+     "value": "1670s",
+     "label": "Decade when Newton and Leibniz developed calculus independently"
+    },
+    {
+     "value": "Third",
+     "label": "Century BCE when Archimedes used the method of exhaustion"
+    }
+   ],
+   "narration": "Calculus has a long history with several key dates. Newton and Leibniz developed modern calculus independently during the 1660s and 1670s. Archimedes, a Greek mathematician, used the method of exhaustion in the third century BCE."
+  },
+  {
+   "type": "timeline",
+   "title": "Historical development",
+   "events": [
+    {
+     "when": "Third century BCE",
+     "what": "Archimedes used the method of exhaustion for areas and volumes"
+    },
+    {
+     "when": "Fourteenth century",
+     "what": "Scholars at Merton College in Oxford studied rates of change in motion"
+    },
+    {
+     "when": "1660s and 1670s",
+     "what": "Newton and Leibniz developed modern calculus independently"
+    }
+   ],
+   "src": "Historical development",
+   "narration": "The origins of calculus can be traced to ancient methods for calculating areas and volumes. Archimedes used the method of exhaustion in the third century BCE. Newton and Leibniz then developed modern calculus independently during the 1660s and 1670s."
+  },
+  {
+   "type": "definition",
+   "title": "Differential calculus",
+   "term": "Derivative",
+   "text": "The derivative of a function measures the slope of its graph at a point, an instantaneous rate of change.",
+   "example": "The derivative of position with respect to time gives velocity.",
+   "src": "Differential calculus",
+   "narration": "Differential calculus studies the rate at which a function changes at a given point. The derivative measures the slope of its graph at that point. For example, the derivative of position with respect to time gives velocity."
+  },
+  {
+   "type": "bullets",
+   "title": "Integral calculus",
+   "bullets": [
+    {
+     "term": "Area",
+     "text": "The definite integral gives the net area between the graph and the horizontal axis."
+    },
+    {
+     "term": "Antiderivative",
+     "text": "The indefinite integral, or antiderivative, reverses the process of differentiation."
+    },
+    {
+     "term": "Theorem",
+     "text": "The fundamental theorem of calculus connects differentiation and integration."
+    }
+   ],
+   "src": "Integral calculus",
+   "narration": "Integral calculus concerns the accumulation of quantities and the calculation of areas under curves. The definite integral gives the net area between the graph and the horizontal axis. The fundamental theorem of calculus connects differentiation and integration."
+  },
+  {
+   "type": "list",
+   "title": "Applications",
+   "items": [
+    {
+     "label": "Mechanics",
+     "text": "Newton's laws of motion are expressed using derivatives and integrals."
+    },
+    {
+     "label": "Electromagnetism",
+     "text": "Maxwell's equations use vector calculus to describe electric and magnetic fields."
+    },
+    {
+     "label": "Economics",
+     "text": "Calculus models marginal cost, marginal revenue, and optimization problems."
+    }
+   ],
+   "src": "Applications",
+   "narration": "Calculus is essential in classical mechanics, where Newton's laws of motion are expressed using derivatives and integrals. In electromagnetism, Maxwell's equations use vector calculus. In economics, calculus models marginal cost and optimization problems."
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "Newton and Leibniz faced a priority dispute between their followers that divided mathematicians for much of the eighteenth century.",
+   "src": "Historical development",
+   "narration": "Modern calculus emerged independently in the work of Isaac Newton and Gottfried Wilhelm Leibniz. A priority dispute between their followers divided British and continental European mathematicians. That division lasted for much of the eighteenth century."
+  },
+  {
+   "type": "process",
+   "title": "From infinitesimals to limits",
+   "steps": [
+    {
+     "head": "Infinitesimals",
+     "text": "The early calculus of Newton and Leibniz relied on infinitesimals."
+    },
+    {
+     "head": "Critique",
+     "text": "George Berkeley found infinitesimals logically suspect."
+    },
+    {
+     "head": "Limits",
+     "text": "In the nineteenth century, Cauchy and Weierstrass developed a rigorous foundation based on limits."
+    }
+   ],
+   "src": "Foundations and formalization",
+   "narration": "The early calculus of Newton and Leibniz relied on infinitesimals. George Berkeley found these quantities logically suspect. In the nineteenth century, Augustin-Louis Cauchy and Karl Weierstrass developed a rigorous foundation based on limits."
+  },
+  {
+   "type": "quiz",
+   "question": "What does the derivative of a function measure?",
+   "answer": "The derivative measures the slope of the graph at a given point, which is an instantaneous rate of change.",
+   "choices": [
+    "The slope of its graph at a point",
+    "The total area under its graph",
+    "The number of its zeros"
+   ],
+   "src": "Differential calculus",
+   "narration": "Differential calculus studies the rate at which a function changes at a given point. The derivative measures the slope of its graph at that point. The result is an instantaneous rate of change."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Calculus studies continuous change through differentiation and integration.",
+    "Newton and Leibniz developed it independently in the seventeenth century.",
+    "Calculus is a foundational tool in physics, engineering, and economics."
+   ],
+   "narration": "Calculus is a branch of mathematics concerned with the study of continuous change. Newton and Leibniz developed it independently in the late seventeenth century. Today it is a foundational tool in physics, engineering, economics, and many other sciences."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:13",
+  "tries": 1
+ }
+}

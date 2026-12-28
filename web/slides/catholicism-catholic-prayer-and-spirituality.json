@@ -1,0 +1,168 @@
+{
+ "v": 1,
+ "id": "catholicism-catholic-prayer-and-spirituality",
+ "title": "Catholic Prayer and Spirituality",
+ "hook": "Catholic prayer is the raising of one’s mind and heart to God, rooted in grace and the life of the Church.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Catholic prayer at a glance",
+   "facts": [
+    {
+     "value": "Benedict",
+     "label": "Rule of Saint Benedict, from the sixth century"
+    },
+    {
+     "value": "Ignatius",
+     "label": "Ignatian spirituality, developed by Ignatius of Loyola"
+    },
+    {
+     "value": "Francis",
+     "label": "Francis of Assisi, associated with the thirteenth century"
+    },
+    {
+     "value": "Teresa",
+     "label": "Teresa of Ávila and John of the Cross, Carmelite spirituality"
+    }
+   ],
+   "narration": "Several figures mark the history of Catholic spirituality. The Rule of Saint Benedict dates from the sixth century and shaped monastic prayer. Ignatius of Loyola developed Ignatian spirituality in the sixteenth century. Francis of Assisi is associated with the thirteenth century, and Teresa of Ávila and John of the Cross shaped Carmelite spirituality."
+  },
+  {
+   "type": "definition",
+   "title": "Theological foundations",
+   "term": "Catholic prayer",
+   "text": "The raising of one’s mind and heart to God, a definition traditionally attributed to John Damascene.",
+   "narration": "Catholic prayer is understood as the raising of one’s mind and heart to God. The definition is traditionally attributed to John Damascene and later incorporated into Catholic catechetical teaching. The Catechism of the Catholic Church identifies prayer as a gift of grace and a covenant relationship. Prayer is possible because God first initiates relationship with humanity.",
+   "src": "Theological foundations"
+  },
+  {
+   "type": "bullets",
+   "title": "Forms of prayer",
+   "bullets": [
+    {
+     "term": "Adoration",
+     "text": "Adoration acknowledges God as Creator and Lord."
+    },
+    {
+     "term": "Contrition",
+     "text": "Contrition expresses sorrow for sin."
+    },
+    {
+     "term": "Supplication",
+     "text": "Supplication presents petitions for oneself or others."
+    }
+   ],
+   "narration": "Catholic tradition classifies prayer into several principal forms. Adoration acknowledges God as Creator and Lord. Contrition expresses sorrow for sin, and thanksgiving gives praise for God’s gifts. Supplication presents petitions for oneself or others, and intercessory prayer rests on the communion of saints.",
+   "src": "Forms of prayer"
+  },
+  {
+   "type": "list",
+   "title": "Liturgical prayer",
+   "items": [
+    {
+     "label": "Mass",
+     "text": "Makes present the sacrifice of Christ, with readings from Scripture."
+    },
+    {
+     "label": "Liturgy of the Hours",
+     "text": "The official prayer of the Church, marking the hours of the day."
+    },
+    {
+     "label": "Liturgical year",
+     "text": "Organizes worship around seasons such as Advent, Christmas, Lent, Easter, and Ordinary Time."
+    }
+   ],
+   "narration": "The public worship of the Church, known as the liturgy, is the most important form of Catholic prayer. The Mass makes present the sacrifice of Christ and includes readings from Scripture. The Liturgy of the Hours is the official prayer of the Church marking the hours of the day. The liturgical year organizes worship around seasons such as Advent, Christmas, Lent, and Easter.",
+   "src": "Liturgical prayer"
+  },
+  {
+   "type": "bullets",
+   "title": "Spiritual traditions and schools",
+   "bullets": [
+    {
+     "term": "Benedictine",
+     "text": "Benedictine spirituality stems from the Rule of Saint Benedict in the sixth century."
+    },
+    {
+     "term": "Franciscan",
+     "text": "Franciscan spirituality emphasizes poverty, humility, and care for creation."
+    },
+    {
+     "term": "Ignatian",
+     "text": "Ignatian spirituality is known for the Spiritual Exercises and the daily examen."
+    }
+   ],
+   "narration": "Catholic spirituality includes several historical schools with distinct emphases. Benedictine spirituality stems from the Rule of Saint Benedict in the sixth century. Franciscan spirituality emphasizes poverty, humility, and care for creation. Ignatian spirituality is known for the Spiritual Exercises, a structured program of meditation and discernment.",
+   "src": "Spiritual traditions and schools"
+  },
+  {
+   "type": "list",
+   "title": "Devotions and sacramentals",
+   "items": [
+    {
+     "label": "Devotions",
+     "text": "Pious practices such as the Stations of the Cross, Eucharistic adoration, and novenas."
+    },
+    {
+     "label": "Sacramentals",
+     "text": "Sacred signs instituted by the Church, including holy water and blessed medals."
+    },
+    {
+     "label": "Marian prayer",
+     "text": "Prayers such as the Angelus and the Rosary are requests for her intercession."
+    }
+   ],
+   "narration": "Beyond the liturgy, Catholic spirituality includes a wide range of devotions and sacramentals. Devotions are pious practices such as the Stations of the Cross, Eucharistic adoration, and novenas. Sacramentals are sacred signs instituted by the Church, including holy water and blessed medals. Prayers to Mary, such as the Angelus and the Rosary, are understood as requests for her intercession.",
+   "src": "Devotions and sacramentals"
+  },
+  {
+   "type": "bullets",
+   "title": "Prayer in daily life",
+   "bullets": [
+    {
+     "term": "offering",
+     "text": "The practice of offering daily work, sufferings, and joys to God is common."
+    },
+    {
+     "term": "Family prayer",
+     "text": "Family prayer, such as grace before meals, has transmitted faith across generations."
+    },
+    {
+     "term": "Pilgrimages",
+     "text": "Pilgrimages to Lourdes, Fatima, or Santiago de Compostela remain important expressions of piety."
+    }
+   ],
+   "narration": "Catholic spirituality teaches that prayer extends beyond formal worship into ordinary life. The practice of offering daily work, sufferings, and joys to God is common in many traditions. Family prayer, such as grace before meals, has transmitted faith across generations. Pilgrimages to Lourdes, Fatima, and Santiago de Compostela remain important expressions of popular piety.",
+   "src": "Prayer in daily life"
+  },
+  {
+   "type": "quiz",
+   "question": "Which four principal forms of prayer does Catholic tradition classify?",
+   "choices": [
+    "Adoration, contrition, thanksgiving, and supplication",
+    "Vocal prayer, meditative prayer, and the Rosary",
+    "Lectio divina and the Stations of the Cross",
+    "Morning Prayer and Evening Prayer"
+   ],
+   "answer": "Catholic tradition classifies prayer into adoration, contrition, thanksgiving, and supplication.",
+   "narration": "Catholic tradition classifies prayer into several principal forms, and this quiz checks that understanding. Adoration acknowledges God as Creator and Lord, while contrition expresses sorrow for sin. Thanksgiving gives praise for God’s gifts. Supplication presents petitions for oneself or others.",
+   "src": "Forms of prayer"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Catholic prayer is the raising of one’s mind and heart to God, rooted in grace.",
+    "Catholic spirituality joins liturgy, personal prayer, and devotions in one communion with God.",
+    "The Mass, the Liturgy of the Hours, and the sacraments form the center of Catholic life."
+   ],
+   "narration": "Catholic prayer is the raising of one’s mind and heart to God, and it is rooted in grace. Catholic spirituality joins liturgy, personal prayer, and devotions in one communion with God. The Mass, the Liturgy of the Hours, and the sacraments form the center of Catholic life."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:11",
+  "tries": 1
+ }
+}

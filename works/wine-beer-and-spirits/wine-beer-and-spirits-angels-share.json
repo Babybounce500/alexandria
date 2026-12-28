@@ -1,0 +1,27 @@
+{
+ "id": "wine-beer-and-spirits-angels-share",
+ "title": "Angels' Share",
+ "path": [
+  "Wine, Beer and Spirits",
+  "Spirits and Other",
+  "Angels' Share"
+ ],
+ "tier": "normal",
+ "markdown": "The angels' share is the portion of distilled spirit that evaporates from a wooden cask during ageing. It is not an ingredient or a ritual but a physical loss through the staves of the barrel, and it changes both the volume and the character of what remains. The term is used mainly for whisky, brandy, rum and cognac, though it can apply to any spirit matured in wood.\n\n## What leaves the cask\n\nAs spirit rests in wood, water and alcohol molecules pass through the staves into the air. Alcohol is more volatile than water, so in many climates the liquid loses strength as well as volume. The rate depends on temperature, humidity, the size of the cask and how porous the wood is. A small cask exposes more wood surface per litre than a large one, so it loses spirit faster. The wood itself also absorbs some liquid, especially in the first months after filling.\n\n## What stays behind\n\nEvaporation concentrates the compounds that do not leave, including substances drawn from the wood such as vanillin, tannins and lignins. Oxygen enters slowly through the staves and reacts with elements in the spirit, softening harsh notes over years. Distillers sometimes top up casks to replace lost volume, but in many traditions they do not, accepting the reduction as part of maturation. The remaining liquid becomes more complex, though there is less of it to bottle.\n\n## Climate and place\n\nIn the cool, damp cellars of the Cognac region of France, annual losses are often put at around two to three percent, and the spirit tends to lose alcohol faster than water. In the warmer, drier climate of Kentucky, where bourbon ages in rickhouses, losses can run higher, sometimes reaching five percent or more in a year, and water may evaporate more readily so the proof can rise. In tropical Jamaica, rum matures quickly and losses can be substantial, which is one reason aged rum from the Caribbean is often produced in smaller quantities than the volume first put into cask.\n\n## Famous cases\n\nScotch whisky matured in the damp warehouses of Speyside or Islay can spend decades in cask, and a cask filled at the start of the twentieth century might yield only a small fraction of its original volume by the time it is bottled. Cognac houses in the Charente have long stored eau-de-vie in old cellars where the dark fungus known as Baudoinia compniacensis grows on walls, feeding on ethanol vapour that escapes from casks and buildings. In Kentucky, bourbon distillers rotate barrels between upper and lower floors of rickhouses because temperature differences change how quickly each cask loses spirit.\n\n## Criticism and misunderstanding\n\nThe phrase suggests a gift taken by heaven, but the loss is simply physics, and no distiller can control exactly which compounds escape. Some consumers assume an older spirit is automatically better because more has evaporated, yet excessive time in wood can overwhelm the spirit with oak, and evaporation cannot be reversed. The term is also sometimes applied to wine, but wine is usually bottled rather than aged for decades in cask, so the losses and the meaning are different.",
+ "related": [
+  "Whisky",
+  "Cognac",
+  "Rum",
+  "Sherry",
+  "Madeira Wine"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 23:34:58",
+ "gate_problems": []
+}

@@ -1,0 +1,26 @@
+{
+ "id": "planetary-science-and-astrobiology-search-for-extraterrestrial-intelligence",
+ "title": "Search for extraterrestrial intelligence",
+ "path": [
+  "Planetary Science and Astrobiology",
+  "Search for extraterrestrial intelligence"
+ ],
+ "tier": "normal",
+ "markdown": "The search for extraterrestrial intelligence is the scientific effort to detect signs of technology from civilisations beyond Earth. Researchers look for radio or optical signals that do not match natural sources, on the assumption that another society might transmit information across interstellar space. No confirmed signal has ever been found, so the field remains a search without a known target.\n\n## Listening to the stars\n\nThe modern search began in 1960 when Frank Drake pointed an 85-foot radio telescope at Green Bank, West Virginia, at two nearby stars and listened near 1.42 gigahertz, the frequency at which neutral hydrogen emits radiation. That frequency lies in a quiet part of the radio spectrum, making it a plausible channel for interstellar communication. Drake's Project Ozma ran for about 150 hours and heard nothing but noise. The same year he wrote the Drake equation, which estimates the number of communicative civilisations by multiplying factors such as the rate of star formation, the fraction of stars with planets, and the length of time a civilisation broadcasts.\n\n## Targeted and sky-wide searches\n\nNASA began a formal programme in 1992, but Congress cancelled it within a year. The SETI Institute then raised private funds for Project Phoenix, which from 1995 to 2004 examined about 800 Sun-like stars within 200 light-years using antennas in Australia and West Virginia. At the same time, the University of California's SERENDIP project rode piggyback on ordinary radio astronomy observations to scan wide swaths of sky. The Allen Telescope Array in northern California, completed in 2007, combined many small dishes so it could survey the sky and observe chosen stars at once. Optical searches look for extremely short laser pulses that could outshine a star for a billionth of a second.\n\n## Signals that were not aliens\n\nIn 1977 a volunteer at Ohio State's Big Ear telescope circled a strong narrowband signal on a printout and wrote \"Wow!\" in the margin. It lasted 72 seconds and matched no known satellite or aircraft, but it never repeated despite decades of listening. In 2015 a Russian telescope detected a spike from the star HD 164595, but follow-up observations showed it came from a military satellite. In 2019 the Breakthrough Listen project found a narrow signal from the direction of Proxima Centauri, later traced to radio interference on Earth. Each case shows how easily human technology can mimic an apparent extraterrestrial transmission.\n\n## What a detection would require\n\nThe International Academy of Astronautics has set detection protocols. A candidate signal must be confirmed by an independent observatory before any announcement, and the discoverer must notify the United Nations and other signatories. No reply should be sent until international consultation has taken place. Critics note that the protocols are not legally binding and say nothing about who speaks for Earth. The Fermi paradox asks why, if civilisations are common, no evidence of them has appeared; possible answers range from rare life to vast distances to civilisations that destroy themselves before they can be heard.\n\n## Listening without an answer\n\nSome scholars warn that transmitting messages could draw attention from hostile beings, while others say any civilisation able to travel between stars would already know we are here. The International Academy of Astronautics advises caution before sending deliberate messages, though no global ban exists. Most projects today only listen, using ever more sensitive receivers and computerised pattern recognition. The absence of a signal after sixty years does not prove that no one is out there; it only means that the small fraction of sky and frequencies examined so far has been silent.",
+ "related": [
+  "Signal processing",
+  "Wow! Signal",
+  "Existential risk from artificial intelligence",
+  "Artificial general intelligence",
+  "Corvid Intelligence"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/science-method",
+ "created": "2026-12-28 00:39:03",
+ "gate_problems": []
+}

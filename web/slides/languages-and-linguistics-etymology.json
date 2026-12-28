@@ -1,0 +1,189 @@
+{
+ "v": 1,
+ "id": "languages-and-linguistics-etymology",
+ "title": "Etymology",
+ "hook": "Etymology is the study of the history of words, their origins, and how their forms and meanings have changed over time",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Etymology",
+   "text": "Etymology is the study of the history of words, their origins, and how their forms and meanings have changed over time",
+   "src": "",
+   "narration": "Etymology is the study of the history of words, their origins, and how their forms and meanings have changed over time. It is a branch of linguistics that examines the development of individual lexical items by comparing them with related words in other languages and by tracing them back through earlier stages of a language."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Etymology",
+     "text": "Etymology is the study of the history of words, their origins, and how their forms and meanings have changed over time"
+    },
+    {
+     "term": "linguistics",
+     "text": "It is a branch of linguistics that examines the development of individual lexical items by comparing them with related words in other…"
+    },
+    {
+     "term": "Etymologists",
+     "text": "Etymologists seek to identify cognates, reconstruct proto-forms, and determine whether a word was inherited from an ancestor language or borrowed from another"
+    }
+   ],
+   "src": "",
+   "narration": "Etymology is the study of the history of words, their origins, and how their forms and meanings have changed over time. It is a branch of linguistics that examines the development of individual lexical items by comparing them with related words in other languages and by tracing them back through earlier stages of a language."
+  },
+  {
+   "type": "bullets",
+   "title": "Methods of etymological research",
+   "bullets": [
+    {
+     "term": "Etymological",
+     "text": "Etymological analysis relies on the comparative method, which involves comparing words across related languages to establish regular sound correspondences"
+    },
+    {
+     "term": "If",
+     "text": "If a word appears in multiple languages of the same family with similar form and meaning…"
+    },
+    {
+     "term": "Latin",
+     "text": "For example, words for “father” in Latin, Greek, Sanskrit, and Old English show systematic correspondences that point to a Proto-Indo-European ancestor"
+    },
+    {
+     "term": "neighboring",
+     "text": "When a word lacks cognates in related languages but appears in a neighboring or contact language, borrowing is often the explanation"
+    }
+   ],
+   "src": "Methods of etymological research",
+   "narration": "Etymological analysis relies on the comparative method, which involves comparing words across related languages to establish regular sound correspondences. If a word appears in multiple languages of the same family with similar form and meaning, it may be inherited from a common proto-language."
+  },
+  {
+   "type": "bullets",
+   "title": "Sound change and semantic change",
+   "bullets": [
+    {
+     "term": "Words",
+     "text": "Words change over time through regular sound laws"
+    },
+    {
+     "term": "Grimm’s Law",
+     "text": "Grimm’s Law, formulated in the nineteenth century, describes systematic shifts of consonants in Proto-Germanic compared with other Indo-European languages…"
+    },
+    {
+     "term": "Verner’s Law",
+     "text": "Verner’s Law later accounted for apparent exceptions by conditioning voicing on the position of the accent"
+    },
+    {
+     "term": "ameliorate",
+     "text": "A word may broaden, narrow, ameliorate, or pejorate"
+    }
+   ],
+   "src": "Sound change and semantic change",
+   "narration": "Words change over time through regular sound laws. Grimm’s Law, formulated in the nineteenth century, describes systematic shifts of consonants in Proto-Germanic compared with other Indo-European languages, such as the change of Proto-Indo-European p to Proto-Germanic f."
+  },
+  {
+   "type": "bullets",
+   "title": "Folk etymology",
+   "bullets": [
+    {
+     "term": "Folk",
+     "text": "Folk etymology occurs when speakers reinterpret an unfamiliar word, especially a loanword or an opaque compound…"
+    },
+    {
+     "term": "pronunciation",
+     "text": "The result is a new form that may alter pronunciation or spelling"
+    },
+    {
+     "term": "Spanish",
+     "text": "The English word “asparagus” was historically reanalyzed as “sparrow grass,” and “cockroach” derives from Spanish “cucaracha” through folk etymological reshaping"
+    },
+    {
+     "term": "historical",
+     "text": "This process is distinct from genuine historical derivation and does not reflect the actual origin of the word"
+    }
+   ],
+   "src": "Folk etymology",
+   "narration": "Folk etymology occurs when speakers reinterpret an unfamiliar word, especially a loanword or an opaque compound, to make it resemble more familiar words. The result is a new form that may alter pronunciation or spelling."
+  },
+  {
+   "type": "bullets",
+   "title": "Major language families and reconstructions",
+   "bullets": [
+    {
+     "term": "Proto-Indo-European",
+     "text": "The Indo-European family has been extensively reconstructed, with Proto-Indo-European roots proposed for much of the basic vocabulary of European, Iranian…"
+    },
+    {
+     "term": "Other",
+     "text": "Other well-studied families include Afroasiatic, Uralic, Austronesian, Sino-Tibetan, and Niger-Congo"
+    },
+    {
+     "term": "etymologists",
+     "text": "In each case, etymologists compare attested languages to reconstruct proto-forms and identify loan layers"
+    },
+    {
+     "term": "etymologies",
+     "text": "Some etymologies remain uncertain because written records are absent or because a word is isolated within its language family"
+    }
+   ],
+   "src": "Major language families and reconstructions",
+   "narration": "The Indo-European family has been extensively reconstructed, with Proto-Indo-European roots proposed for much of the basic vocabulary of European, Iranian, and South Asian languages. Other well-studied families include Afroasiatic, Uralic, Austronesian, Sino-Tibetan, and Niger-Congo."
+  },
+  {
+   "type": "bullets",
+   "title": "Dictionaries and reference works",
+   "bullets": [
+    {
+     "term": "Etymological",
+     "text": "Etymological dictionaries record the proposed history of individual words, including dates of first attestation, cognates, and source languages"
+    },
+    {
+     "term": "Major",
+     "text": "Major examples include the Oxford English Dictionary for English, the Deutsches Wörterbuch begun by the Brothers Grimm for German…"
+    },
+    {
+     "term": "derivations",
+     "text": "These works mark uncertain derivations with qualifiers such as “of unknown origin” or “probably from.”"
+    }
+   ],
+   "src": "Dictionaries and reference works",
+   "narration": "Etymological dictionaries record the proposed history of individual words, including dates of first attestation, cognates, and source languages. Major examples include the Oxford English Dictionary for English, the Deutsches Wörterbuch begun by the Brothers Grimm for German, and the Etymological Dictionary of the Latin Language."
+  },
+  {
+   "type": "bullets",
+   "title": "Limitations",
+   "bullets": [
+    {
+     "term": "Etymology",
+     "text": "Etymology cannot always recover the ultimate origin of a word, particularly in prehistory or in languages with no written attestation"
+    },
+    {
+     "term": "Sound",
+     "text": "Sound change can obscure relationships beyond recognition, and extensive borrowing can create misleading resemblances"
+    },
+    {
+     "term": "Etymological",
+     "text": "Etymological hypotheses are revised as new evidence or comparative data become available, and competing explanations for a word’s origin may coexist"
+    }
+   ],
+   "src": "Limitations",
+   "narration": "Etymology cannot always recover the ultimate origin of a word, particularly in prehistory or in languages with no written attestation. Sound change can obscure relationships beyond recognition, and extensive borrowing can create misleading resemblances."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Etymology is the study of the history of words, their origins, and how their forms and meanings have changed over time",
+    "Etymological analysis relies on the comparative method, which involves comparing words across related languages to establish regular sound correspondences",
+    "Words change over time through regular sound laws"
+   ],
+   "narration": "Etymology is the study of the history of words, their origins, and how their forms and meanings have changed over time. It is a branch of linguistics that examines the development of individual lexical items by comparing them with related words in other languages and by tracing them back through earlier stages of a language."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:41",
+  "tries": 0,
+  "noquiz": true
+ }
+}

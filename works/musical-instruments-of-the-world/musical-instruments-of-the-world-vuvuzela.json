@@ -1,0 +1,28 @@
+{
+ "id": "musical-instruments-of-the-world-vuvuzela",
+ "title": "Vuvuzela",
+ "path": [
+  "Musical Instruments of the World",
+  "Winds",
+  "Vuvuzela"
+ ],
+ "tier": "normal",
+ "markdown": "The vuvuzela is a long plastic horn blown by pressing the lips against a mouthpiece and vibrating them against the column of air inside. It became widely known during the 2010 FIFA World Cup in South Africa, where fans used it to create a continuous drone throughout matches. Its defining feature is the loud, single-note sound it produces.\n\n## How the sound is made\n\nThe instrument is a straight tube, usually about sixty centimetres long, made of moulded plastic with a flared bell at one end and a small mouthpiece at the other. The player presses the lips together and buzzes them while blowing, which sets the air inside the tube into vibration. Because the tube is narrow and relatively short, it favours one low pitch, around B-flat below middle C, and produces little else. The flared bell radiates the sound forward, and the narrow bore concentrates it, so the note carries far and sounds piercing at close range. No valves, finger holes or slides change the pitch; the player can only vary loudness and breath pressure.\n\n## From tin to plastic\n\nHorn-like instruments made from animal horn or metal have existed in southern Africa for generations, used to call people or to mark gatherings. The modern plastic vuvuzela appears to have been mass-produced in South Africa from the 1990s, though claims about a single inventor are not well established. Earlier versions were sometimes made of tin or aluminium and were shorter and quieter. The plastic version is cheap to make, light to carry and loud enough to be heard across a stadium, which is why it spread quickly among football supporters.\n\n## The 2010 World Cup\n\nDuring the 2010 FIFA World Cup, held in South Africa, tens of thousands of spectators blew vuvuzelas inside and outside the stadiums. The sound became so constant that television viewers complained it drowned out commentary, crowd chants and the normal noise of the game. Broadcasters tried audio filters to reduce the drone, with mixed results. FIFA considered banning the instrument but decided against it, describing it as part of South African fan culture. Measurements taken near the horn showed sound levels that could reach well over one hundred decibels at close range, loud enough to risk hearing damage with sustained exposure.\n\n## Use beyond football\n\nAfter 2010 the vuvuzela appeared at sporting events in other countries, sometimes as a novelty and sometimes as a genuine noisemaker. It has also been used in political rallies and celebrations, where its volume serves to draw attention. Because it plays only one note and requires no musical skill, it functions more as a signal or a collective sound than as a melody instrument. Hearing-protection campaigners have warned that prolonged exposure at close range can harm hearing, and some venues have restricted its use.\n\n## What replaced it\n\nThe vuvuzela has not been replaced by another instrument, and it remains on sale in South Africa and online. Its use at major football tournaments has declined since 2010, partly because organisers and broadcasters prefer crowd chanting and recorded music, and partly because some stadiums banned it after complaints about noise. Electric horns and smartphone apps that imitate the sound exist, but they have not displaced the plastic horn where it is still used.",
+ "related": [
+  "Zurna",
+  "Shofar",
+  "Panpipes",
+  "Crumhorn",
+  "Ocarina",
+  "Harmonica"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:37:49",
+ "gate_problems": []
+}

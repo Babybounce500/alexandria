@@ -1,0 +1,31 @@
+{
+ "id": "frontier-physics-experiments-cern",
+ "title": "CERN",
+ "path": [
+  "Frontier Physics Experiments",
+  "CERN"
+ ],
+ "tier": "normal",
+ "markdown": "CERN is the European Organization for Nuclear Research, a particle physics laboratory near Geneva on the border between Switzerland and France. It operates the world's largest particle accelerator and is best known as the place where the Higgs boson was discovered. Member states fund the laboratory, and scientists from more than a hundred countries use its machines.\n\n## The laboratory and its machines\n\nCERN stands on the western outskirts of Geneva, with parts of the site in Meyrin, Switzerland, and Saint-Genis-Pouilly, France. Its main accelerator, the Large Hadron Collider, is a ring of superconducting magnets 27 kilometres in circumference buried up to 175 metres underground. Protons travel around the ring in opposite directions and collide at four points where detectors stand. Smaller machines feed particles into the ring, including the Proton Synchrotron, which began operating in 1959. The laboratory also runs the Antiproton Decelerator, which slows antimatter for study.\n\n## Experiments and discoveries\n\nThe UA1 and UA2 experiments announced the discovery of the W and Z bosons in 1983, particles that carry the weak force behind radioactive decay. In 2012 the ATLAS and CMS collaborations reported a new particle consistent with the Higgs boson, which gives mass to other elementary particles. The LHCb experiment studies differences between matter and antimatter, while ALICE collides lead nuclei to recreate conditions just after the universe began. Each detector records millions of collisions per second, and computers select the rare events worth keeping.\n\n## Computing and the web\n\nPhysicists needed to share data across many countries, so CERN developed the World Wide Web in 1989 to let researchers publish and read documents over the internet. The laboratory now runs the Worldwide LHC Computing Grid, linking computer centres in dozens of countries to store and analyse petabytes of collision data each year. The grid splits jobs among sites so that no single centre has to hold everything. CERN also releases some of its software and data openly so that outside groups can repeat analyses.\n\n## Member states and governance\n\nTwenty-three European states are members, and several non-European countries hold associate or observer status. The CERN Council, with one delegate from each member state, sets policy and approves budgets. The Director-General leads the laboratory for a five-year term. Construction of the Large Hadron Collider cost several billion Swiss francs, paid mainly by member states, and operating the machines uses enough electricity to power a small city. The site employs thousands of staff and hosts even more visiting scientists and students.\n\n## The next machine\n\nCERN is studying a Future Circular Collider, a tunnel about 90 kilometres long that would collide electrons and positrons before later colliding protons at higher energy. The project would cost tens of billions of francs and take decades to build, so member states must approve each stage. Critics ask whether the knowledge gained justifies the expense, while supporters say precision measurements could reveal particles beyond the current theory. No start date has been set.",
+ "related": [
+  "Particle Physics",
+  "Brookhaven National Laboratory",
+  "Fermi National Accelerator Laboratory",
+  "SLAC National Accelerator Laboratory",
+  "European XFEL",
+  "Joint European Torus",
+  "Plasma (physics)",
+  "Nuclear Physics",
+  "History of Physics",
+  "Physics"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/place",
+ "created": "2026-12-28 00:38:19",
+ "gate_problems": []
+}

@@ -1,0 +1,166 @@
+{
+ "v": 1,
+ "id": "crafts-and-trades-carpentry-and-woodworking-timber-framing",
+ "title": "Timber Framing",
+ "hook": "Timber framing builds with heavy timbers joined at the frame, rather than dimensional lumber such as two-by-fours.",
+ "slides": [
+  {
+   "type": "timeline",
+   "title": "History and geographic spread",
+   "src": "History and geographic spread",
+   "events": [
+    {
+     "when": "seventh century",
+     "what": "Horyu-ji temple in Japan built, later rebuilt after a fire"
+    },
+    {
+     "when": "857",
+     "what": "Foguang Temple in China completed"
+    },
+    {
+     "when": "twelfth century",
+     "what": "timber framing became a dominant tradition in medieval Europe"
+    },
+    {
+     "when": "seventeenth century",
+     "what": "European settlers brought timber framing to North America"
+    },
+    {
+     "when": "late eighteenth and nineteenth centuries",
+     "what": "the square rule system became widespread in the United States"
+    }
+   ],
+   "narration": "Timber framing developed independently in several regions where large timber was available. The Horyu-ji temple in Japan and the Foguang Temple in China are among the oldest surviving timber-framed buildings. European settlers then brought the technique to North America in the seventeenth century."
+  },
+  {
+   "type": "bullets",
+   "title": "Structural principles",
+   "src": "Structural principles",
+   "bullets": [
+    {
+     "term": "continuous skeleton",
+     "text": "A timber frame carries weight through a continuous skeleton of vertical posts and horizontal beams."
+    },
+    {
+     "term": "bracing",
+     "text": "The frame resists lateral forces such as wind through diagonal bracing."
+    },
+    {
+     "term": "bents",
+     "text": "The frame is typically raised in bents, which are vertical assemblies of posts, beams, and braces."
+    }
+   ],
+   "narration": "A timber frame carries the weight of the building through a continuous skeleton of vertical posts and horizontal beams. The frame resists lateral forces such as wind through diagonal bracing and the rigidity of its joints. Unlike modern platform framing, timber framing concentrates structural capacity in fewer, larger members."
+  },
+  {
+   "type": "bullets",
+   "title": "Joinery and fasteners",
+   "src": "Joinery and fasteners",
+   "bullets": [
+    {
+     "term": "mortise and tenon",
+     "text": "Common joints include the mortise and tenon, the scarf joint, and the dovetail."
+    },
+    {
+     "term": "pegs",
+     "text": "Traditional frames are fastened with wooden pegs, usually made of hardwood."
+    },
+    {
+     "term": "scribed",
+     "text": "The timbers are often scribed, meaning custom-fitted to one another."
+    }
+   ],
+   "narration": "Timber framing relies on wood-to-wood joinery rather than nails or screws as the primary means of connection. Traditional frames are fastened with wooden pegs, usually made of hardwood such as oak or locust. The timbers are often scribed, meaning custom-fitted to one another, especially in older work."
+  },
+  {
+   "type": "compare",
+   "title": "Materials and tools",
+   "src": "Materials and tools",
+   "columns": [
+    {
+     "head": "Species",
+     "points": [
+      "Oak was traditional in much of Europe and eastern North America",
+      "Douglas fir, pine, and spruce are common in North American modern timber framing"
+     ]
+    },
+    {
+     "head": "Tools",
+     "points": [
+      "Traditional tools include axes, adzes, chisels, and mallets",
+      "Modern framers often combine hand tools with chain mortisers and CNC routers"
+     ]
+    }
+   ],
+   "narration": "The species of timber depends on regional availability and structural requirements. Oak was traditional in much of Europe, while Douglas fir, pine, and spruce are common in North American modern timber framing. Traditional tools include axes, adzes, chisels, and mallets, and modern framers often combine them with power tools."
+  },
+  {
+   "type": "bullets",
+   "title": "Infill and enclosure",
+   "src": "Infill and enclosure",
+   "bullets": [
+    {
+     "term": "wattle and daub",
+     "text": "In historic European buildings, infill includes wattle and daub, brick nogging, stone, or plaster."
+    },
+    {
+     "term": "structural insulated panels",
+     "text": "Modern timber frame buildings often use structural insulated panels for the enclosure."
+    },
+    {
+     "term": "clapboards",
+     "text": "In North America, early frames were sometimes enclosed with vertical planks or horizontal clapboards."
+    }
+   ],
+   "narration": "Because the timber frame carries the structural load, the spaces between timbers can be filled with non-structural materials. In historic European buildings, infill includes wattle and daub, brick nogging, stone, or plaster. Modern timber frame buildings often use structural insulated panels or curtain walls, leaving the frame exposed."
+  },
+  {
+   "type": "timeline",
+   "title": "Modern revival",
+   "src": "Modern revival",
+   "events": [
+    {
+     "when": "1830s",
+     "what": "balloon framing appeared in Chicago"
+    },
+    {
+     "when": "1970s",
+     "what": "A revival movement emerged in North America and Europe"
+    },
+    {
+     "when": "1985",
+     "what": "The Timber Framers Guild was founded"
+    }
+   ],
+   "narration": "Timber framing declined in the nineteenth and early twentieth centuries as other framing methods became dominant. A revival movement emerged in North America and Europe in the 1970s. The Timber Framers Guild was founded in 1985 to preserve traditional joinery and adapt it to contemporary building codes."
+  },
+  {
+   "type": "quiz",
+   "question": "A timber frame carries its loads through a skeleton of which members?",
+   "choices": [
+    "vertical posts and horizontal beams",
+    "closely spaced studs",
+    "panels"
+   ],
+   "answer": "The answer is vertical posts and horizontal beams, which concentrate structural capacity in fewer, larger members.",
+   "src": "Structural principles",
+   "narration": "The question checks the core idea of the frame. A timber frame does not rely on many small studs. It uses a continuous skeleton of vertical posts and horizontal beams that carries the building."
+  },
+  {
+   "type": "summary",
+   "title": "Timber framing",
+   "points": [
+    "The timber frame carries the load, so infill can be non-structural.",
+    "The frame is locked by wood-to-wood joinery and wooden pegs rather than nails.",
+    "In modern practice the technique is used for houses, barns, churches, and public buildings."
+   ],
+   "narration": "Timber framing builds with heavy timbers joined at the frame rather than dimensional lumber. The frame carries the load, so infill can be non-structural. In modern practice, the technique is used for houses, barns, churches, and public buildings."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:40",
+  "tries": 1
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "id": "artificial-intelligence-vision-audio-multimodal-image-segmentation",
+ "title": "Image Segmentation",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T17:07:12Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Image_segmentation",
+ "wikipediaTitle": "Image segmentation",
+ "file": "File:Model of a segmented femur - journal.pone.0079004.g005.png",
+ "w": 960,
+ "h": 1672,
+ "license": "CC BY 3.0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Model_of_a_segmented_femur_-_journal.pone.0079004.g005.png/960px-Model_of_a_segmented_femur_-_journal.pone.0079004.g005.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/2/21/Model_of_a_segmented_femur_-_journal.pone.0079004.g005.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+ "usageTerms": "Creative Commons Attribution 3.0",
+ "author": "Newe A, Ganslandt T",
+ "credit": "Newe A, Ganslandt T (2013) Simplified Generation of Biomedical 3D Surface Model Data for Embedding into 3D Portable Document Format (PDF) Files for Publication and Education. PLoS ONE 8(11): e79004. doi:10.1371/journal.pone.0079004",
+ "description": "Model of a left human femur segmented with MeVisLab. The model shows the outer surface (red), the surface between compact bone and spongy bone (green) and the surface of the bone marrow (blue). doi:10.1371/journal.pone.0079004.g005 - 3D version available via doi:10.1371/journal.pone.0079004.s002.",
+ "date": "2013-12-08 03:35:50",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: Newe A, Ganslandt T, CC BY 3.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Model_of_a_segmented_femur_-_journal.pone.0079004.g005.png",
+ "origW": 1370,
+ "origH": 2386,
+ "mime": "image/png",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:3D CT of thorax.jpg",
+   "w": 960,
+   "h": 959,
+   "license": "CC0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/3D_CT_of_thorax.jpg/960px-3D_CT_of_thorax.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/bd/3D_CT_of_thorax.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "usageTerms": "Creative Commons Zero, Public Domain Dedication",
+   "author": "Mikael Häggström",
+   "credit": "Own work",
+   "description": "edit , Artificially colored 3D rendering of a high resolution computed tomography of a normal thorax of a 37 year old man who presented with unspecific breathing problems, published with written informed consent. The anterior thoracic wall, the airways and the pulmonary vessels anterior to the root of the lung have been digitally removed in order to visualize the different levels of the pulmonary ",
+   "date": "2017-05-20",
+   "attributionRequired": "false",
+   "attributionText": "Foto/Bild: Mikael Häggström, CC0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:3D_CT_of_thorax.jpg",
+   "origW": 1082,
+   "origH": 1081,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:MRF neighborhood.png",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY 3.0"
+  }
+ ]
+}

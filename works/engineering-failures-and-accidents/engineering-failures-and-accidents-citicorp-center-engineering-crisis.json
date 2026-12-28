@@ -1,0 +1,26 @@
+{
+ "id": "engineering-failures-and-accidents-citicorp-center-engineering-crisis",
+ "title": "Citicorp Center Engineering Crisis",
+ "path": [
+  "Engineering Failures and Accidents",
+  "Structures",
+  "Citicorp Center Engineering Crisis"
+ ],
+ "tier": "normal",
+ "markdown": "The Citicorp Center, a fifty-nine-storey skyscraper in New York City, was completed in 1977 with a structural flaw that could have caused it to collapse in a strong wind. Engineer William LeMessurier discovered the problem after the building opened, and crews repaired it at night over several weeks in 1978. The public did not learn of the danger until years later.\n\n## A tower on stilts\n\nThe building stands at 601 Lexington Avenue, on the corner of East 53rd Street. Its architect was Hugh Stubbins, and its structural engineer was William LeMessurier. Because St. Peter's Lutheran Church occupied part of the site and refused to move, the tower rests on four columns set back from its corners, rather than rising straight from the ground. A system of diagonal braces on the outside transfers the building's weight down to those columns. The church kept its place at street level while the skyscraper rose above it.\n\n## The flaw in the joints\n\nLeMessurier's firm had designed the building to resist wind coming straight at its face or straight at its side. A student working on a thesis later asked what would happen if wind struck the building at an angle. LeMessurier checked the calculation and found that the bolts joining the diagonal braces were strong enough for winds straight on, but not for winds at forty-five degrees. A storm strong enough to overstress those joints might strike New York once every sixteen years. If the braces failed, the columns could buckle and the tower could fall.\n\n## The storm that forced action\n\nHurricane Ella was approaching the United States East Coast in late August 1978. LeMessurier told Citicorp's management that the building was unsafe in a high wind. The company evacuated tenants on the upper floors and brought in a team of welders. They worked at night, adding steel plates to strengthen more than two hundred bolted connections. The repairs took about three weeks and were finished before the hurricane season ended. Ella turned out to sea and never hit New York.\n\n## Why the public did not know\n\nCiticorp and LeMessurier kept the repairs quiet, saying only that routine maintenance was under way. The engineer later said he feared panic and lawsuits if the story became public. The first published account appeared in The New Yorker in 1995, written by Joe Morgenstern. By then the building had stood for nearly twenty years without incident, and the episode became a case study in engineering ethics about when professionals must tell clients and the public about danger.\n\n## What followed\n\nThe Citicorp Center, later renamed 601 Lexington Avenue, remains in use as an office tower. Engineers now treat wind from every direction as a design case, and the episode is taught in engineering schools as an example of checking assumptions after construction. The building's tuned mass damper, a large weight near the top that sways against wind motion, was among the first installed in a skyscraper. No collapse ever occurred, and no one was injured because of the flaw.",
+ "related": [
+  "Engineering Failures and Accidents",
+  "John Hancock Tower Windows",
+  "Skyscraper",
+  "Vajont Dam",
+  "Tay Bridge Disaster",
+  "Malpasset Dam"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/event",
+ "created": "2026-12-27 23:20:30",
+ "gate_problems": []
+}

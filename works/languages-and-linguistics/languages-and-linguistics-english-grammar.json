@@ -1,0 +1,29 @@
+{
+ "id": "languages-and-linguistics-english-grammar",
+ "title": "English Grammar",
+ "path": [
+  "Languages and Linguistics",
+  "English Grammar"
+ ],
+ "tier": "normal",
+ "markdown": "English grammar is the system of rules that governs how words combine into sentences in the English language. It covers word forms, sentence patterns, and the arrangement of meaning across speech and writing. Modern English has lost most of the complex endings found in Old English and now relies heavily on word order and helper words.\n\n## Parts of speech\n\nEnglish words fall into classes such as nouns, verbs, adjectives, adverbs, pronouns, prepositions, conjunctions and determiners. A noun names a person, place or thing, while a verb expresses an action or state. Adjectives modify nouns, and adverbs modify verbs, adjectives or other adverbs. Determiners such as the, a, this and some mark whether a noun refers to something specific or general. Pronouns stand in for nouns, as when she replaces Maria. Prepositions link nouns to other words, showing place, time or manner, as in on the table or before noon. Conjunctions join words or clauses, such as and, but and because. These classes are not fixed; a word like round can be a noun, verb, adjective, adverb or preposition depending on how it is used.\n\n## Sentence structure\n\nA basic English sentence usually follows the order subject, verb, object, as in The cat chased the mouse. The subject names who or what acts, the verb names the action, and the object names who or what receives it. Verbs carry tense, showing when an event happens: walks places it in the present, walked in the past. Auxiliary verbs such as be, have and do combine with main verbs to form questions, negatives and aspects, as in She has finished or Did he leave?. Modal verbs such as can, must and should add meaning about ability, necessity or permission. English also allows passive constructions, where the object becomes the subject, as in The mouse was chased by the cat, shifting focus without changing the core event.\n\n## Phrases and clauses\n\nWords group into phrases that act as single units. A noun phrase such as the large dog under the table centres on a noun and includes its modifiers. A verb phrase such as has been sleeping centres on a verb and its auxiliaries. A clause contains at least a subject and a verb. An independent clause can stand alone as a sentence: She arrived late. A dependent clause cannot, because it begins with a subordinating word such as although, because or when: Although she arrived late. Sentences combine clauses in different ways. A simple sentence has one independent clause. A compound sentence joins two independent clauses with a coordinating conjunction such as and or but. A complex sentence joins an independent clause with at least one dependent clause, as in She left because it rained.\n\n## Agreement and case\n\nEnglish agreement is limited but still visible. A verb must match its subject in number: She walks, but They walk. The verb be is more irregular: I am, you are, he is. Personal pronouns keep traces of case, changing form according to their role. I is a subject form, me is an object form, and mine is possessive: I saw her, She saw me, That book is mine. Who and whom follow the same pattern in formal use, though whom is rare in everyday speech. Relative pronouns such as who, which and that introduce dependent clauses that describe a noun: The woman who called left a message. In restrictive clauses, that is common in American English, while British English often allows which.\n\n## Change and variation\n\nEnglish grammar has changed over centuries and continues to change. Old English used many endings to mark case, gender and number, but most disappeared during the Middle English period, roughly from the eleventh to the fifteenth centuries. Word order and prepositions took over their work. Today, standard English is the form taught in schools and used in publishing, but it exists alongside many dialects. African American Vernacular English, for example, uses habitual be, as in He be working, to mark repeated action. British and American English differ in details such as collective nouns: British English often treats a team or the government as plural, while American English usually treats them as singular. Neither dialect is more logical; each follows its own consistent rules.",
+ "related": [
+  "German Grammar",
+  "Latin Grammar",
+  "Grammar",
+  "French Grammar",
+  "English language",
+  "English",
+  "Spanish Grammar",
+  "Oxford English Dictionary"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-28 01:07:40",
+ "gate_problems": []
+}

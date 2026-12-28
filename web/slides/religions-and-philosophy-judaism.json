@@ -1,0 +1,154 @@
+{
+ "v": 1,
+ "id": "religions-and-philosophy-judaism",
+ "title": "Judaism",
+ "hook": "Judaism is a monotheistic Abrahamic religion centered on the covenant between God and the people of Israel.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Judaism at a glance",
+   "facts": [
+    {
+     "value": "1948",
+     "label": "Establishment of the State of Israel"
+    },
+    {
+     "value": "70",
+     "label": "Roman destruction of the Second Temple in CE"
+    },
+    {
+     "value": "Torah",
+     "label": "Five books traditionally attributed to Moses"
+    },
+    {
+     "value": "Mishnah",
+     "label": "Legal teachings compiled around the early third century CE"
+    }
+   ],
+   "narration": "Several dates and texts mark the story of Judaism. The Roman destruction of the Second Temple came in 70 CE. The Torah consists of five books traditionally attributed to Moses. The Mishnah records legal teachings compiled around the early third century CE. The State of Israel was established in 1948."
+  },
+  {
+   "type": "list",
+   "title": "Sacred texts and scripture",
+   "items": [
+    {
+     "label": "Torah",
+     "text": "The five books traditionally attributed to Moses."
+    },
+    {
+     "label": "Oral Torah",
+     "text": "Compiled in works such as the Mishnah and the Talmud."
+    },
+    {
+     "label": "Tanakh",
+     "text": "The Torah, Prophets, and Writings together, known as the Hebrew Bible."
+    }
+   ],
+   "narration": "The foundational scripture of Judaism is the Torah, containing five books traditionally attributed to Moses. Beyond the written scripture, the Oral Torah was later compiled in works such as the Mishnah and the Talmud. Together with the Prophets and the Writings, the Torah forms the Tanakh, the Hebrew Bible.",
+   "src": "Sacred texts and scripture"
+  },
+  {
+   "type": "timeline",
+   "title": "History",
+   "events": [
+    {
+     "when": "sixth century BCE",
+     "what": "The Babylonian destruction of the First Temple led to the Babylonian exile."
+    },
+    {
+     "when": "70 CE",
+     "what": "The Roman destruction of the Second Temple marked a turning point."
+    },
+    {
+     "when": "1948",
+     "what": "The State of Israel was established."
+    }
+   ],
+   "narration": "Judaism emerged in the ancient Near East among the Israelites. The destruction of the First Temple by the Babylonians in the sixth century BCE led to the Babylonian exile. The Roman destruction of the Second Temple in 70 CE marked a turning point. The State of Israel was established in 1948.",
+   "src": "History"
+  },
+  {
+   "type": "bullets",
+   "title": "Beliefs and practice",
+   "bullets": [
+    {
+     "term": "mitzvot",
+     "text": "Core concepts include mitzvot, halakhah, teshuvah, and tikkun olam."
+    },
+    {
+     "term": "Sabbath",
+     "text": "Observance centers on daily prayer, Sabbath keeping, and dietary laws known as kashrut."
+    },
+    {
+     "term": "Hanukkah",
+     "text": "The Jewish calendar marks holidays including Rosh Hashanah, Yom Kippur, Passover, and Hanukkah."
+    }
+   ],
+   "narration": "Judaism affirms the existence of one God who created the world and entered into a covenant with the people of Israel. Core concepts include mitzvot, halakhah, teshuvah, and tikkun olam. Observance centers on daily prayer, Sabbath keeping, and dietary laws known as kashrut. The Jewish calendar marks holidays including Rosh Hashanah and Passover.",
+   "src": "Beliefs and practice"
+  },
+  {
+   "type": "compare",
+   "title": "Denominations and movements",
+   "columns": [
+    {
+     "head": "Orthodox Judaism",
+     "points": [
+      "Maintains traditional observance of halakhah, with Haredi and Modern Orthodox subgroups."
+     ]
+    },
+    {
+     "head": "Conservative Judaism",
+     "points": [
+      "Seeks to preserve traditional practice while allowing historical development."
+     ]
+    },
+    {
+     "head": "Reform Judaism",
+     "points": [
+      "Emphasizes individual autonomy, ethical monotheism, and adaptation to modern life."
+     ]
+    }
+   ],
+   "narration": "Contemporary Judaism includes several major religious movements. Orthodox Judaism maintains traditional observance of halakhah. Conservative Judaism seeks to preserve traditional practice while allowing for change. Reform Judaism emphasizes individual autonomy, ethical monotheism, and adaptation to modern life.",
+   "src": "Denominations and movements"
+  },
+  {
+   "type": "definition",
+   "title": "Jewish peoplehood and identity",
+   "term": "Zionism",
+   "text": "The movement for Jewish self-determination in the ancestral homeland, culminating in the State of Israel.",
+   "narration": "Jewish identity is understood through multiple dimensions, including religious adherence, ethnic descent, and cultural affiliation. Zionism is the movement for Jewish self-determination in the ancestral homeland. The movement culminated in the creation of the State of Israel. Jewish communities outside Israel, known as the diaspora, maintain ties to Israel.",
+   "src": "Jewish peoplehood and identity"
+  },
+  {
+   "type": "quiz",
+   "question": "Which scripture is described as the five books traditionally attributed to Moses?",
+   "choices": [
+    "The Torah",
+    "The Mishnah",
+    "The Talmud",
+    "The Tanakh"
+   ],
+   "answer": "The Torah contains the five books traditionally attributed to Moses.",
+   "narration": "Jewish scripture is organized into several layers, and this quiz checks the foundational one. The Torah comprises five books traditionally attributed to Moses. Genesis, Exodus, Leviticus, Numbers, and Deuteronomy are its books. Together with the Prophets and the Writings, it forms the Tanakh.",
+   "src": "Sacred texts and scripture"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Judaism is a monotheistic religion centered on the covenant between God and Israel.",
+    "The Torah, Mishnah, and Talmud form the core of Jewish sacred texts.",
+    "Jewish identity combines religious adherence, ethnic descent, and cultural affiliation."
+   ],
+   "narration": "Judaism is a monotheistic religion centered on the covenant between God and Israel. The Torah, Mishnah, and Talmud form the core of Jewish sacred texts. Jewish identity combines religious adherence, ethnic descent, and cultural affiliation."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:16",
+  "tries": 1
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "v": 1,
+ "id": "birds-and-ornithology-bearded-vulture",
+ "title": "Bearded Vulture",
+ "hook": "This vulture breaks bones by dropping them from cliffs onto rocks.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "95 to 125 centimetres",
+     "label": "adult length from bill to tail"
+    },
+    {
+     "value": "4.5 to 7 kilograms",
+     "label": "adult weight"
+    },
+    {
+     "value": "2.3 to 2.8 metres",
+     "label": "wingspan"
+    },
+    {
+     "value": "50 to 150 metres",
+     "label": "drop height for bones"
+    },
+    {
+     "value": "53 to 60 days",
+     "label": "incubation period"
+    },
+    {
+     "value": "near threatened",
+     "label": "global classification"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Size and feathers",
+   "bullets": [
+    {
+     "term": "length",
+     "text": "Adults measure about 95 to 125 centimetres from bill to tail."
+    },
+    {
+     "term": "wingspan",
+     "text": "Wings reach around 2.3 to 2.8 metres."
+    },
+    {
+     "term": "plumage",
+     "text": "Juveniles are dark brown all over and take five to seven years to gain adult plumage."
+    },
+    {
+     "term": "bristles",
+     "text": "Stiff black bristles below the bill give the bird its name."
+    }
+   ],
+   "src": "Size and feathers"
+  },
+  {
+   "type": "process",
+   "title": "How it feeds",
+   "steps": [
+    {
+     "head": "Drop",
+     "text": "It drops large bones from heights of 50 to 150 metres onto rocky slopes."
+    },
+    {
+     "head": "Split",
+     "text": "Bones break on ossuaries until they split open."
+    },
+    {
+     "head": "Eat",
+     "text": "It swallows pieces up to 20 centimetres long whole."
+    },
+    {
+     "head": "Digest",
+     "text": "Stomach acid is strong enough to dissolve bone."
+    }
+   ],
+   "src": "How it feeds"
+  },
+  {
+   "type": "bullets",
+   "title": "Life on the cliffs",
+   "bullets": [
+    {
+     "term": "nest",
+     "text": "Pairs nest on inaccessible cliff ledges or in caves."
+    },
+    {
+     "term": "eggs",
+     "text": "A pair lays one or two eggs, usually in winter."
+    },
+    {
+     "term": "incubate",
+     "text": "Both parents incubate for about 53 to 60 days."
+    },
+    {
+     "term": "fledge",
+     "text": "The young bird stays in the nest for roughly 100 to 130 days before its first flight."
+    }
+   ],
+   "src": "Life on the cliffs"
+  },
+  {
+   "type": "list",
+   "title": "Where it lives and who threatens it",
+   "items": [
+    {
+     "label": "Pyrenees",
+     "text": "One of the mountain ranges where the species occurs."
+    },
+    {
+     "label": "Alps",
+     "text": "It disappeared from the Alps by the early 1900s."
+    },
+    {
+     "label": "Corsica",
+     "text": "Part of the species range."
+    },
+    {
+     "label": "Crete",
+     "text": "Part of the species range."
+    },
+    {
+     "label": "Caucasus",
+     "text": "Part of the species range."
+    },
+    {
+     "label": "Himalayas",
+     "text": "Part of the species range."
+    },
+    {
+     "label": "Ethiopian Highlands",
+     "text": "Part of the species range."
+    },
+    {
+     "label": "Central Asia",
+     "text": "Parts of this region are within the range."
+    }
+   ],
+   "src": "Where it lives and who threatens it"
+  },
+  {
+   "type": "bullets",
+   "title": "People and the bird",
+   "bullets": [
+    {
+     "term": "shepherds",
+     "text": "Shepherds once believed the vulture carried off lambs and children."
+    },
+    {
+     "term": "Alps",
+     "text": "The last wild bird in the Alps was killed in 1913."
+    },
+    {
+     "term": "reintroduction",
+     "text": "Since 1986, more than 200 captive-bred birds have been released in the Alps."
+    },
+    {
+     "term": "lead ammunition",
+     "text": "It remains a threat because the vulture swallows fragments while feeding on carcasses."
+    }
+   ],
+   "src": "People and the bird"
+  },
+  {
+   "type": "quiz",
+   "question": "Why is the bearded vulture unique among vultures?",
+   "choices": [
+    "It feeds mainly on bone.",
+    "It builds nests in trees.",
+    "It migrates across oceans.",
+    "It hunts fish."
+   ],
+   "answer": "It is the only vulture that feeds mainly on bone, which it breaks by dropping it onto rocks.",
+   "src": "How it feeds"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The bearded vulture is a large mountain bird that feeds mainly on bone.",
+    "It nests on cliffs and lays one or two eggs in winter.",
+    "Poison, power lines and lead ammunition threaten its survival."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 18:49:13",
+  "tries": 1
+ }
+}

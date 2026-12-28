@@ -1,0 +1,197 @@
+{
+ "v": 1,
+ "id": "literature-and-arts",
+ "title": "Literature and Arts",
+ "hook": "Literature and the arts are forms of human expression that use language, sound, image, movement, and material to represent experience, emotion, and ideas",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Literature and Arts",
+   "text": "Literature and the arts are forms of human expression that use language, sound, image, movement, and material to represent experience, emotion, and ideas",
+   "src": "",
+   "narration": "Literature and the arts are forms of human expression that use language, sound, image, movement, and material to represent experience, emotion, and ideas. Literature comprises written and oral works such as poetry, drama, fiction, and nonfiction, while the arts encompass visual arts, music, dance, theater, and related practices."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Literature",
+     "text": "Literature and the arts are forms of human expression that use language, sound, image, movement, and material to represent experience, emotion…"
+    },
+    {
+     "term": "Literature",
+     "text": "Literature comprises written and oral works such as poetry, drama, fiction, and nonfiction, while the arts encompass visual arts, music, dance, theater…"
+    },
+    {
+     "term": "institutions",
+     "text": "These fields have developed across cultures and historical periods, often influencing one another through shared themes, techniques, and institutions"
+    },
+    {
+     "term": "reception",
+     "text": "Their study involves the analysis of form, content, context, and reception within specific societies"
+    }
+   ],
+   "src": "",
+   "narration": "Literature and the arts are forms of human expression that use language, sound, image, movement, and material to represent experience, emotion, and ideas. Literature comprises written and oral works such as poetry, drama, fiction, and nonfiction, while the arts encompass visual arts, music, dance, theater, and related practices."
+  },
+  {
+   "type": "bullets",
+   "title": "Literature",
+   "bullets": [
+    {
+     "term": "Literature",
+     "text": "Literature refers to works of written or oral language valued for their aesthetic, intellectual, or emotional qualities"
+    },
+    {
+     "term": "Major",
+     "text": "Major genres include poetry, which uses rhythm, meter, and figurative language; drama, written for performance…"
+    },
+    {
+     "term": "Oral",
+     "text": "Oral literature predates writing in many cultures and includes epic poetry, folktales, and ritual recitation preserved through memory and performance"
+    },
+    {
+     "term": "preservation",
+     "text": "The invention of writing systems enabled the preservation of literary texts across generations"
+    }
+   ],
+   "src": "Literature",
+   "narration": "Literature refers to works of written or oral language valued for their aesthetic, intellectual, or emotional qualities. Major genres include poetry, which uses rhythm, meter, and figurative language; drama, written for performance; prose fiction such as novels and short stories; and nonfiction including essays, history, and biography."
+  },
+  {
+   "type": "bullets",
+   "title": "Visual Arts",
+   "bullets": [
+    {
+     "term": "architecture",
+     "text": "The visual arts include painting, drawing, sculpture, printmaking, photography, architecture, and related practices that produce works primarily perceived through sight"
+    },
+    {
+     "term": "Materials",
+     "text": "Materials and techniques vary widely and include oil and tempera painting, fresco, marble and bronze carving, woodblock printing, and digital imaging"
+    },
+    {
+     "term": "Visual",
+     "text": "Visual art may be representational, abstract, or non-objective, and it often serves religious, political, decorative, or personal functions"
+    },
+    {
+     "term": "Prehistoric",
+     "text": "Prehistoric visual art includes cave paintings and rock art found on multiple continents"
+    }
+   ],
+   "src": "Visual Arts",
+   "narration": "The visual arts include painting, drawing, sculpture, printmaking, photography, architecture, and related practices that produce works primarily perceived through sight. Materials and techniques vary widely and include oil and tempera painting, fresco, marble and bronze carving, woodblock printing, and digital imaging."
+  },
+  {
+   "type": "bullets",
+   "title": "Music",
+   "bullets": [
+    {
+     "term": "Music",
+     "text": "Music is the art of organizing sound in time through elements such as pitch, rhythm, timbre, and dynamics"
+    },
+    {
+     "term": "instrumental",
+     "text": "It may be vocal, instrumental, or a combination of both, and it exists in every known human culture"
+    },
+    {
+     "term": "Musical",
+     "text": "Musical traditions are transmitted through oral teaching, notation, recording, and performance"
+    },
+    {
+     "term": "Instruments",
+     "text": "Instruments are classified by how they produce sound, including strings, winds, percussion, and electronic devices"
+    }
+   ],
+   "src": "Music",
+   "narration": "Music is the art of organizing sound in time through elements such as pitch, rhythm, timbre, and dynamics. It may be vocal, instrumental, or a combination of both, and it exists in every known human culture."
+  },
+  {
+   "type": "bullets",
+   "title": "Dance and Theater",
+   "bullets": [
+    {
+     "term": "Dance",
+     "text": "Dance is movement organized in time and space, often in relation to music, and may serve ritual, social, theatrical, or competitive purposes"
+    },
+    {
+     "term": "Theater",
+     "text": "Theater combines acting, speech, gesture, staging, and design to present stories or events before an audience"
+    },
+    {
+     "term": "performance",
+     "text": "The two forms frequently overlap in performance traditions such as musical theater, opera, and dance-drama"
+    },
+    {
+     "term": "Theater",
+     "text": "Theater traditions developed in ancient Greece and Rome, Sanskrit India, Noh and Kabuki Japan, and Peking opera China, among others"
+    }
+   ],
+   "src": "Dance and Theater",
+   "narration": "Dance is movement organized in time and space, often in relation to music, and may serve ritual, social, theatrical, or competitive purposes. Theater combines acting, speech, gesture, staging, and design to present stories or events before an audience."
+  },
+  {
+   "type": "bullets",
+   "title": "Interrelations and Institutions",
+   "bullets": [
+    {
+     "term": "Literature",
+     "text": "Literature and the arts frequently intersect"
+    },
+    {
+     "term": "Narrative",
+     "text": "Narrative literature provides source material for opera, ballet, film, and visual art, while visual illustration accompanies literary texts in manuscripts and printed…"
+    },
+    {
+     "term": "Theater",
+     "text": "Theater combines literary scripts with acting, scenic design, and music"
+    },
+    {
+     "term": "Ekphrasis",
+     "text": "Ekphrasis is the literary description of visual art, and many poems, novels, and essays respond directly to paintings, sculptures, or buildings"
+    }
+   ],
+   "src": "Interrelations and Institutions",
+   "narration": "Literature and the arts frequently intersect. Narrative literature provides source material for opera, ballet, film, and visual art, while visual illustration accompanies literary texts in manuscripts and printed books."
+  },
+  {
+   "type": "bullets",
+   "title": "Reception and Study",
+   "bullets": [
+    {
+     "term": "disciplines",
+     "text": "The study of literature and the arts involves disciplines such as literary studies, art history, musicology, theater studies, and comparative literature"
+    },
+    {
+     "term": "Methods",
+     "text": "Methods include close reading, formal analysis, historical contextualization, and theory concerning meaning, authorship, and audience"
+    },
+    {
+     "term": "Works",
+     "text": "Works are received differently across periods and cultures; a text or artwork may be valued for different reasons at different times…"
+    }
+   ],
+   "src": "Reception and Study",
+   "narration": "The study of literature and the arts involves disciplines such as literary studies, art history, musicology, theater studies, and comparative literature. Methods include close reading, formal analysis, historical contextualization, and theory concerning meaning, authorship, and audience."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Literature and the arts are forms of human expression that use language, sound, image, movement, and material to represent experience, emotion…",
+    "Literature refers to works of written or oral language valued for their aesthetic, intellectual, or emotional qualities",
+    "The visual arts include painting, drawing, sculpture, printmaking, photography, architecture, and related practices that produce works primarily perceived through sight"
+   ],
+   "narration": "Literature and the arts are forms of human expression that use language, sound, image, movement, and material to represent experience, emotion, and ideas. Literature comprises written and oral works such as poetry, drama, fiction, and nonfiction, while the arts encompass visual arts, music, dance, theater, and related practices."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:42",
+  "tries": 0,
+  "noquiz": true
+ }
+}

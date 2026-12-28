@@ -1,0 +1,189 @@
+{
+ "v": 1,
+ "id": "planetary-science-and-astrobiology-europa-clipper",
+ "title": "Europa Clipper",
+ "hook": "Europa Clipper is a NASA spacecraft built to study Europa, an ice-covered moon of Jupiter thought to hold a salty ocean beneath its crust",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2024",
+     "label": "It launched in October and will reach Jupiter in"
+    },
+    {
+     "value": "2025",
+     "label": "past Mars in early and Earth in late 2026"
+    },
+    {
+     "value": "2030",
+     "label": "is set for April , when the spacecraft will"
+    }
+   ],
+   "narration": "Europa Clipper is a NASA spacecraft built to study Europa, an ice-covered moon of Jupiter thought to hold a salty ocean beneath its crust. It launched in October 2024 and will reach Jupiter in 2030 after looping past Mars and Earth to gain speed."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Europa Clipper",
+   "text": "Europa Clipper is a NASA spacecraft built to study Europa, an ice-covered moon of Jupiter thought to hold a salty ocean beneath its crust",
+   "src": "",
+   "narration": "Europa Clipper is a NASA spacecraft built to study Europa, an ice-covered moon of Jupiter thought to hold a salty ocean beneath its crust. It launched in October 2024 and will reach Jupiter in 2030 after looping past Mars and Earth to gain speed."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "2024",
+     "what": "It launched in October 2024 and will reach Jupiter in 2030 after looping past Mars and Earth to…"
+    },
+    {
+     "when": "2025",
+     "what": "It will fly past Mars in early 2025 and Earth in late 2026…"
+    },
+    {
+     "when": "2030",
+     "what": "Arrival at Jupiter is set for April 2030, when the spacecraft will fire its engine to enter orbit…"
+    }
+   ],
+   "narration": "Europa Clipper is a NASA spacecraft built to study Europa, an ice-covered moon of Jupiter thought to hold a salty ocean beneath its crust. It launched in October 2024 and will reach Jupiter in 2030 after looping past Mars and Earth to gain speed."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Europa Clipper",
+     "text": "Europa Clipper is a NASA spacecraft built to study Europa, an ice-covered moon of Jupiter thought to hold a salty ocean beneath…"
+    },
+    {
+     "term": "October",
+     "text": "It launched in October 2024 and will reach Jupiter in 2030 after looping past Mars and Earth to gain speed"
+    },
+    {
+     "term": "Europa",
+     "text": "The mission aims to learn whether Europa could support life"
+    }
+   ],
+   "src": "",
+   "narration": "Europa Clipper is a NASA spacecraft built to study Europa, an ice-covered moon of Jupiter thought to hold a salty ocean beneath its crust. It launched in October 2024 and will reach Jupiter in 2030 after looping past Mars and Earth to gain speed."
+  },
+  {
+   "type": "bullets",
+   "title": "Spacecraft and instruments",
+   "bullets": [
+    {
+     "term": "Earth",
+     "text": "The spacecraft carries nine science instruments and a gravity-science experiment that uses its radio link with Earth"
+    },
+    {
+     "term": "Ice-penetrating",
+     "text": "Ice-penetrating radar will measure how thick the ice shell is and look for pockets of liquid water within it"
+    },
+    {
+     "term": "Europa’s",
+     "text": "A mass spectrometer will sample gases and dust thrown into space from Europa’s surface…"
+    },
+    {
+     "term": "Jupiter’s",
+     "text": "A magnetometer will measure changes in Jupiter’s magnetic field caused by the ocean, helping to confirm its depth and saltiness"
+    }
+   ],
+   "src": "Spacecraft and instruments",
+   "narration": "The spacecraft carries nine science instruments and a gravity-science experiment that uses its radio link with Earth. Ice-penetrating radar will measure how thick the ice shell is and look for pockets of liquid water within it."
+  },
+  {
+   "type": "bullets",
+   "title": "Journey to Jupiter",
+   "bullets": [
+    {
+     "term": "SpaceX Falcon Heavy",
+     "text": "The craft launched aboard a SpaceX Falcon Heavy rocket from Kennedy Space Center in Florida"
+    },
+    {
+     "term": "Mars",
+     "text": "It will fly past Mars in early 2025 and Earth in late 2026, using each planet’s gravity to bend its path and…"
+    },
+    {
+     "term": "Arrival",
+     "text": "Arrival at Jupiter is set for April 2030, when the spacecraft will fire its engine to enter orbit around the planet"
+    },
+    {
+     "term": "Europa",
+     "text": "It will not orbit Europa directly because Jupiter’s intense radiation would damage electronics over time"
+    }
+   ],
+   "src": "Journey to Jupiter",
+   "narration": "The craft launched aboard a SpaceX Falcon Heavy rocket from Kennedy Space Center in Florida. It will fly past Mars in early 2025 and Earth in late 2026, using each planet’s gravity to bend its path and add speed without burning extra fuel."
+  },
+  {
+   "type": "bullets",
+   "title": "Flybys and radiation",
+   "bullets": [
+    {
+     "term": "Europa Clipper",
+     "text": "Europa Clipper will make forty-nine close flybys of Europa, passing as low as twenty-five kilometres above the surface"
+    },
+    {
+     "term": "Each",
+     "text": "Each flyby gathers data during a short pass, after which the spacecraft moves away before radiation can accumulate too much damage"
+    },
+    {
+     "term": "Jupiter’s",
+     "text": "Its vault, a box of titanium and aluminium, shields the computer and electronics from charged particles trapped in Jupiter’s magnetic field"
+    },
+    {
+     "term": "Data",
+     "text": "Data are stored onboard and sent back through NASA’s Deep Space Network during quieter parts of the orbit"
+    }
+   ],
+   "src": "Flybys and radiation",
+   "narration": "Europa Clipper will make forty-nine close flybys of Europa, passing as low as twenty-five kilometres above the surface. Each flyby gathers data during a short pass, after which the spacecraft moves away before radiation can accumulate too much damage."
+  },
+  {
+   "type": "bullets",
+   "title": "What the mission hopes to learn",
+   "bullets": [
+    {
+     "term": "Scientists",
+     "text": "Scientists do not expect to find life directly"
+    },
+    {
+     "term": "Instead",
+     "text": "Instead, they will test whether Europa has the ingredients thought necessary: liquid water, chemistry that can supply energy…"
+    },
+    {
+     "term": "If",
+     "text": "If the radar finds water close to the surface and the spectrometer detects organic compounds…"
+    }
+   ],
+   "src": "What the mission hopes to learn",
+   "narration": "Scientists do not expect to find life directly. Instead, they will test whether Europa has the ingredients thought necessary: liquid water, chemistry that can supply energy, and stability over long periods."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: It will fly past Mars in early ____ and Earth in late 2026, using each planet’s gravity to bend its path and add speed without burning extra fuel.",
+   "answer": "2025 - It will fly past Mars in early 2025 and Earth in late 2026, using each planet’s gravity to bend its path and add speed without burning extra fuel",
+   "src": "Journey to Jupiter",
+   "narration": "The craft launched aboard a SpaceX Falcon Heavy rocket from Kennedy Space Center in Florida. It will fly past Mars in early 2025 and Earth in late 2026, using each planet’s gravity to bend its path and add speed without burning extra fuel."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Europa Clipper is a NASA spacecraft built to study Europa, an ice-covered moon of Jupiter thought to hold a salty ocean beneath…",
+    "The spacecraft carries nine science instruments and a gravity-science experiment that uses its radio link with Earth",
+    "The craft launched aboard a SpaceX Falcon Heavy rocket from Kennedy Space Center in Florida"
+   ],
+   "narration": "Europa Clipper is a NASA spacecraft built to study Europa, an ice-covered moon of Jupiter thought to hold a salty ocean beneath its crust. It launched in October 2024 and will reach Jupiter in 2030 after looping past Mars and Earth to gain speed."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:14",
+  "tries": 0
+ }
+}

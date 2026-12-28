@@ -1,0 +1,25 @@
+{
+ "id": "network-and-application-defence-address-space-layout-randomization",
+ "title": "Address space layout randomization",
+ "path": [
+  "Network and Application Defence",
+  "Address space layout randomization"
+ ],
+ "tier": "normal",
+ "markdown": "Address space layout randomization is a computer security technique that places the parts of a running program at unpredictable addresses in memory. It makes it harder for an attacker to guess where code or data sits, so an exploit that relies on a known location is likely to fail. The method is built into most operating systems used on desktops, servers and mobile devices.\n\n## How the memory is arranged\n\nA program in memory is not one solid block. Its executable code, global variables, heap, stack and shared libraries each occupy separate regions. The operating system's loader assigns these regions when the program starts. Address space layout randomization shifts the base address of each region by a random amount, so the same program runs at different addresses each time. The program itself still works because it refers to its own data through relative positions rather than fixed numbers. The randomness must cover enough possible addresses that an attacker cannot test them all one by one.\n\n## Why attackers need fixed addresses\n\nMany software bugs let an attacker write data past the end of a buffer or redirect a function call. To turn such a bug into control of the machine, the attacker usually needs the address of useful code already in memory, such as a system routine, or the address of data the attacker has placed on the stack. If those addresses change with every start, the guess is likely to be wrong and the program crashes instead of being compromised. The technique does not remove the underlying bug; it raises the cost of exploiting it.\n\n## What the operating system must provide\n\nThe kernel chooses the random offsets when a process is created and records them in the process's page tables. Executable files and libraries must be compiled as position-independent code, meaning they can run correctly no matter where they are loaded. On 32-bit systems the address space is narrow, so there are relatively few possible positions and the protection is weaker. On 64-bit systems the address space is far larger, giving the randomization much more room to work. Some systems also randomize the order in which libraries are loaded and the base of the memory-mapped region.\n\n## Limits and ways around it\n\nAn information leak that reveals even one address in the process can defeat the randomization for that run. Attackers may also spray memory with many copies of the same payload so that one copy is likely to land at a guessed address, or use a return-oriented programming chain that stitches together short pieces of existing code. Defences such as executable-space protection, which marks data regions as non-executable, work alongside address randomization rather than replacing it. The technique adds no visible cost to ordinary users, though it can complicate debugging and crash analysis for developers.\n\n## Adoption and present use\n\nMicrosoft introduced the feature in Windows Vista in 2007, and Apple added it to Mac OS X Leopard in the same year. Linux distributions enabled it for many packages during the late 2000s, and Android and iOS use it on current devices. As of the early 2020s it is a standard part of mainstream operating systems, usually switched on by default, although some older or specialized software may run with it disabled for compatibility.",
+ "related": [
+  "Executable-space protection",
+  "Virtual memory",
+  "Random-access memory",
+  "Memory forensics"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/technique-craft",
+ "created": "2026-12-28 01:00:29",
+ "gate_problems": []
+}

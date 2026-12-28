@@ -47,3 +47,15 @@ Falsches, unpassendes oder rechtlich fragliches Bild: Issue unter https://github
 ## Test 27.12.2026 (17 Artikel)
 
 12 Schaufenster-Artikel + 5 Altartikel, `--extra 1`. Ergebnis siehe Bericht in der Uebergabe: 12/12 Schaufenster und 3/5 Altartikel mit Bild; 15 ok / 2 none; Lizenzen: 6x Public Domain, 4x CC BY-SA 3.0, 2x CC BY 4.0, 1x CC BY-SA 4.0, 1x CC BY 2.5, 1x CC BY 3.0 de.
+
+## Eigenbilder (Daniels Bilder, `own: true`)
+
+Seit 27.12.2026 (siehe `docs/IMPORT-DANIEL.md`). Die Regeln oben (Lizenzprüfung, Wikipedia-Button, Dank-Text, Hotlinking) gelten nur für **Wikimedia-Bilder**.
+
+- **Sensible Artikel:** Die Regel „kein automatisches Bild bei Tier `sensitive` und sensiblen Domänen“ gilt **nur für Wikimedia-Bilder**. Eigenbilder von Daniel sind erlaubt, weil sie seine eigenen sind und nicht automatisch zugeordnet werden. Sie hängen trotzdem nur an Katalog-Einträgen, die Daniel oder das Mapping (`tools/alex_import_daniel.py`) bewusst zugeordnet hat; ein früherer Status (`none`, `skipped-sensitive`) steht als `previousStatus` im Datensatz.
+- **Daten:** `web/images/<id>.json` mit `status: ok`, `own: true`, `thumb`/`file`/`original: images/own/<datei>` (relativ), `license: All rights reserved`, `author: © Domvs Avrea O.P.N GmbH`, `attributionText: Image: © Domvs Avrea O.P.N GmbH`, leere `commonsUrl`, `wikipediaUrl`, `licenseUrl`. Kurzform in `web/data/images.json` und `images.js` mit denselben Feldern (nur `own`, `thumb`, `w`, `h`, `license`, `author`, `attributionText` und leere Links). Dateien: `web/images/own/` (ASCII-Namen, 1200 px Breite).
+- **Renderer (`web/app.js`):** `normImg` akzeptiert `own: true` nur mit einem Pfad, der genau `^images/own/[a-z0-9][a-z0-9._-]*\.(jpg|jpeg|png|webp)$` entspricht (kein Host, kein Schema, kein `..`, keine Query, kein anderer Ordner); der Pfad wird an `BASE` (Ursprung der App) gehängt. Alles andere, auch `own: "true"` oder ein Pfad ohne `own: true`, wird verworfen. Die Whitelist `upload.wikimedia.org` bleibt für Wikimedia-Bilder unverändert streng; die CSP (`img-src 'self' data: https://upload.wikimedia.org`) wurde nicht erweitert.
+- **Darstellung:** Caption `Image: © Domvs Avrea O.P.N GmbH` (Text, ohne Links) unter Artikelbild, in der Lightbox und im Folien-Titelbild; kein Wikipedia-Button, kein Hinweis „Bildzuordnung automatisch“, kein Wikimedia-Dank (Artikel und Schlussfolie). Lazy Loading, `width`/`height` und `onerror` (Bild ausblenden, Layout stabil) wie bei Wikimedia-Bildern.
+- **Pipeline:** `tools/alex_images.py` überspringt Einträge mit Eigenbild und überschreibt sie nie. Ein vorhandenes Wikimedia-Bild (`status: ok`) wird vom Import nicht durch ein Eigenbild ersetzt. Der Import legt Eigenbilder auch für geplante Themen an; sie werden erst sichtbar, wenn der Artikel existiert.
+- **Tests:** `tools/alex_site_test.js` prüft Daten (Pfad, Datei vorhanden, Lizenz/Urheber, keine Commons-/Wikipedia-Links, jede Datei zugeordnet), Rendering (Figure, Caption, gleicher Ursprung, Lightbox, onerror, Folien-Titelbild, sensibler Artikel mit Eigenbild) und 12 feindliche Dateneinträge.
+

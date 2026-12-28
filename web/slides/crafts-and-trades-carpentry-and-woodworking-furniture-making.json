@@ -1,0 +1,156 @@
+{
+ "v": 1,
+ "id": "crafts-and-trades-carpentry-and-woodworking-furniture-making",
+ "title": "Furniture Making",
+ "hook": "Furniture making designs and builds movable objects such as chairs, tables, and cabinets, combining woodworking with finishing.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Materials",
+   "src": "Materials",
+   "bullets": [
+    {
+     "term": "hardwoods",
+     "text": "The hardwoods oak, walnut, mahogany, cherry, and maple suit frames and visible surfaces."
+    },
+    {
+     "term": "plywood",
+     "text": "Engineered wood products including plywood, particleboard, and medium-density fibreboard."
+    },
+    {
+     "term": "glass",
+     "text": "Non-wood materials include glass for tabletops and cabinet doors."
+    }
+   ],
+   "narration": "Wood remains the principal material in furniture making, with hardwoods such as oak, walnut, mahogany, cherry, and maple used for visible surfaces. Engineered wood products, including plywood, particleboard, and medium-density fibreboard, are widely used for stability and cost efficiency. Non-wood materials include metal, glass, leather, and fabric."
+  },
+  {
+   "type": "bullets",
+   "title": "Joinery and construction",
+   "src": "Joinery and construction",
+   "bullets": [
+    {
+     "term": "mortise and tenon",
+     "text": "Traditional joints include the mortise and tenon, dovetail, dowel, lap, and bridle joints."
+    },
+    {
+     "term": "carcass",
+     "text": "Case goods are built around a carcass of panels joined at the corners."
+    },
+    {
+     "term": "frame construction",
+     "text": "The tables and chairs rely on frame construction with legs joined to rails."
+    }
+   ],
+   "narration": "Joinery refers to the methods used to connect pieces of wood without relying solely on mechanical fasteners. Traditional joints include the mortise and tenon, dovetail, dowel, lap, and bridle joints. Case goods are built around a carcass of panels, while tables and chairs rely on frame construction."
+  },
+  {
+   "type": "bullets",
+   "title": "Tools and processes",
+   "src": "Tools and processes",
+   "bullets": [
+    {
+     "term": "Hand tools",
+     "text": "Hand tools historically central to furniture making include saws, chisels, and planes."
+    },
+    {
+     "term": "Power tools",
+     "text": "Power tools such as table saws, routers, and drills accelerated production."
+    },
+    {
+     "term": "Finishing",
+     "text": "Finishing protects the wood and alters its appearance through stains and oils."
+    }
+   ],
+   "narration": "Hand tools historically central to furniture making include saws, chisels, planes, and marking gauges. Power tools such as table saws, routers, and drills accelerated production from the twentieth century onward. Finishing protects the wood and alters its appearance through stains, oils, varnishes, or wax."
+  },
+  {
+   "type": "timeline",
+   "title": "Historical styles and periods",
+   "src": "Historical styles and periods",
+   "events": [
+    {
+     "when": "Renaissance",
+     "what": "classical ornament and walnut and ebony veneers were introduced"
+    },
+    {
+     "when": "1754",
+     "what": "Thomas Chippendale published a pattern book"
+    },
+    {
+     "when": "1850s",
+     "what": "Michael Thonet industrialized steam-bent wood furniture in Vienna"
+    }
+   ],
+   "narration": "The Renaissance introduced classical ornament and walnut and ebony veneers to furniture. Thomas Chippendale published a pattern book in 1754. Michael Thonet industrialized steam-bent wood furniture in Vienna from the 1850s."
+  },
+  {
+   "type": "bullets",
+   "title": "Workshop practice and trade",
+   "src": "Workshop practice and trade",
+   "bullets": [
+    {
+     "term": "bench woodworker",
+     "text": "A bench woodworker typically handles all stages of a project personally."
+    },
+    {
+     "term": "Cabinetmakers",
+     "text": "Cabinetmakers specialize in case goods and built-in joinery."
+    },
+    {
+     "term": "Restoration",
+     "text": "Restoration work involves repairing historic furniture using period-appropriate materials."
+    }
+   ],
+   "narration": "Furniture making is practiced in settings ranging from individual bench workshops to factories. Cabinetmakers specialize in case goods and built-in joinery, while chairmakers focus on bentwood and seat framing. Restoration work involves repairing historic furniture using period-appropriate materials."
+  },
+  {
+   "type": "bullets",
+   "title": "Industrial production",
+   "src": "Industrial production",
+   "bullets": [
+    {
+     "term": "band saws",
+     "text": "Mass production emerged in the nineteenth century with band saws and circular saws."
+    },
+    {
+     "term": "computer numerical control",
+     "text": "Contemporary manufacturing may incorporate computer numerical control machinery."
+    },
+    {
+     "term": "steam bending",
+     "text": "Techniques such as steam bending, laminating, and moulding allow curved forms."
+    }
+   ],
+   "narration": "Mass production of furniture emerged in the nineteenth century with band saws, circular saws, and later assembly lines. Techniques such as steam bending, laminating, and moulding allow curved and repetitive forms to be produced at scale. Bespoke and studio furniture continue to coexist with industrial output."
+  },
+  {
+   "type": "quiz",
+   "question": "The text links Gustav Stickley to which American movement?",
+   "choices": [
+    "Arts and Crafts",
+    "Baroque",
+    "Regency"
+   ],
+   "answer": "The answer is the Arts and Crafts movement, in which Gustav Stickley was a notable designer.",
+   "src": "Historical styles and periods",
+   "narration": "This question checks the named designers and styles. Gustav Stickley is linked to the American Arts and Crafts movement. Baroque and Regency are European styles from earlier centuries."
+  },
+  {
+   "type": "summary",
+   "title": "Furniture making",
+   "points": [
+    "Wood remains the principal material, joined by metal, glass, and fabric.",
+    "The joinery of mortise and tenon, dovetail, and dowel joints depends on the stresses a part will bear.",
+    "Bespoke and industrial furniture coexist in modern production."
+   ],
+   "narration": "Furniture making combines woodworking, joinery, upholstery, and finishing techniques. The joints chosen depend on the stresses a particular part of a piece will bear. Bespoke and industrial furniture continue to coexist, serving markets that value custom dimensions."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:40",
+  "tries": 1
+ }
+}

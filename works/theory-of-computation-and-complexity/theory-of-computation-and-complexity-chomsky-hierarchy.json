@@ -1,0 +1,30 @@
+{
+ "id": "theory-of-computation-and-complexity-chomsky-hierarchy",
+ "title": "Chomsky hierarchy",
+ "path": [
+  "Theory of Computation and Complexity",
+  "Chomsky hierarchy"
+ ],
+ "tier": "normal",
+ "markdown": "The Chomsky hierarchy ranks formal grammars into four classes, each more restrictive than the last. Noam Chomsky introduced the scheme in 1956 to describe how rules generate strings of symbols. It sits at the boundary between linguistics and computer science, showing which machines can recognize which languages.\n\n## Type 0: unrestricted grammars\n\nType 0 grammars allow any rule that replaces one string of symbols with another, including rules that erase symbols or change their order. A Turing machine can generate exactly the languages these grammars produce, and no simpler machine can match them. Deciding whether a given string belongs to such a language is undecidable in general, meaning no algorithm can always give a correct yes-or-no answer. These grammars sit at the top of the hierarchy and impose no structural limits on how symbols may be rewritten.\n\n## Type 1: context-sensitive grammars\n\nType 1 grammars require that the left side of every rule be no longer than the right side, so a derivation never shortens the string. Rules may depend on the symbols surrounding the one being replaced, which is why they are called context-sensitive. A linear bounded automaton, a Turing machine whose tape is limited to the length of the input, recognizes these languages. Membership can be decided, but the worst-case running time grows exponentially with the input length. Natural languages such as English show context-sensitive features, for example agreement between subject and verb across intervening phrases.\n\n## Type 2: context-free grammars\n\nType 2 grammars replace a single nonterminal symbol regardless of its surroundings. They generate context-free languages, which a pushdown automaton can recognize using a stack. Membership can be decided in polynomial time, with standard algorithms taking roughly cubic time in the length of the input. Programming languages use these grammars to define syntax: an expression may appear inside parentheses, inside a function call, or on the right side of an assignment, and the rule for it stays the same in each place. Not every language fits; the language of strings with equal numbers of three different symbols in a fixed order is not context-free.\n\n## Type 3: regular grammars\n\nType 3 grammars restrict each rule to replace one nonterminal with either a single terminal or a terminal followed by one nonterminal. They generate regular languages, recognizable by a finite automaton with no extra memory beyond its current state. Membership can be decided in time linear in the input length. Regular expressions in text editors and search tools describe these languages. They cannot count arbitrarily: the language of strings with equal numbers of two symbols is not regular, because a finite automaton cannot remember an unbounded count.\n\n## What the levels mean\n\nEach class is a proper subset of the one above it, so every regular language is also context-free, every context-free language is context-sensitive, and every context-sensitive language is recursively enumerable. The pumping lemma gives a simple test: if a language is regular or context-free, every sufficiently long string in it contains a section that can be repeated while staying in the language. Languages that fail this test lie outside the corresponding class. The hierarchy does not measure how useful a language is, only how much memory and structure a machine needs to recognize it.",
+ "related": [
+  "Formal language",
+  "Context-free grammar",
+  "Pumping lemma for regular languages",
+  "Alonzo Church",
+  "PSPACE",
+  "Boolean satisfiability problem",
+  "Reduction (complexity)",
+  "Kolmogorov complexity",
+  "Combinatory logic"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/science-method",
+ "created": "2026-12-28 00:57:04",
+ "gate_problems": []
+}

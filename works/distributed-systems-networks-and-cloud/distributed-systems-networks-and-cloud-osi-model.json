@@ -1,0 +1,24 @@
+{
+ "id": "distributed-systems-networks-and-cloud-osi-model",
+ "title": "OSI model",
+ "path": [
+  "Distributed Systems, Networks and Cloud",
+  "OSI model"
+ ],
+ "tier": "normal",
+ "markdown": "The Open Systems Interconnection model is a seven-layer reference framework for how computers exchange data across networks. Published by the International Organization for Standardization in 1984, it divides communication into separate functions, each handled by one layer. It is a conceptual model rather than a complete working system, and real networks often blend its layers.\n\n## The seven layers\n\nThe model counts from the physical medium upward. Layer one is the physical layer, which sends raw bits over cables, fibre or radio. Layer two is the data link layer, which moves frames between directly connected devices and checks for errors. Layer three is the network layer, which routes packets across multiple networks using addresses. Layer four is the transport layer, which controls end-to-end delivery between applications. Layer five is the session layer, which opens, maintains and closes conversations. Layer six is the presentation layer, which translates data formats and handles encryption. Layer seven is the application layer, which provides services directly to software such as email or web browsers.\n\n## How a message travels\n\nWhen a user sends an email, the application layer hands the message to the presentation layer, which may encode or compress it. The session layer manages the connection while the message moves. The transport layer breaks the message into segments and numbers them so the receiver can reassemble them in order. The network layer wraps each segment in a packet with source and destination addresses and chooses a route. The data link layer turns each packet into a frame for the next physical hop, and the physical layer sends the bits as electrical, optical or radio signals. At the receiving computer, the process runs in reverse, layer by layer, until the email appears in the recipient's inbox.\n\n## Where the model came from\n\nInternational computer networking in the 1970s used many incompatible designs, so the International Organization for Standardization began work on a common reference model in 1977 and published it as ISO 7498-1 in 1984. The model drew on earlier work by computer manufacturers and researchers, including the layered structure used in the ARPANET. It never became a complete operating network on its own, but it gave engineers a shared vocabulary and a way to compare products from different vendors.\n\n## Real protocols and the model\n\nThe Internet Protocol Suite does not follow the OSI model exactly. Internet Protocol operates at the network layer, while Transmission Control Protocol and User Datagram Protocol sit at the transport layer, and applications such as HTTP use the application layer directly. The session and presentation layers have no separate protocols in most Internet software; their tasks are handled inside applications or by libraries such as Transport Layer Security. By contrast, the X.400 email system and X.500 directory standard were built to follow the OSI model closely, though they saw limited use outside government and telecoms networks.\n\n## Limits and misunderstandings\n\nThe model is a reference, not a blueprint, so real software does not always map cleanly onto seven layers. Some functions, such as security, appear at several layers at once rather than in one. The model also says nothing about how to build a working network, only how to describe one. Critics note that its strict layering can add overhead, because each layer wraps data in its own header before passing it down.",
+ "related": [
+  "Transport Layer Security",
+  "Software-defined networking",
+  "Delay-tolerant networking"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-28 00:56:33",
+ "gate_problems": []
+}

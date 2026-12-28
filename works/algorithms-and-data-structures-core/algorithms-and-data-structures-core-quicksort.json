@@ -1,0 +1,25 @@
+{
+ "id": "algorithms-and-data-structures-core-quicksort",
+ "title": "Quicksort",
+ "path": [
+  "Algorithms and Data Structures Core",
+  "Quicksort"
+ ],
+ "tier": "normal",
+ "markdown": "Quicksort is a sorting algorithm that orders a list by repeatedly splitting it around a chosen element called a pivot. It was invented by the British computer scientist Tony Hoare in 1959 while he was studying machine translation in Moscow. The method belongs to the divide-and-conquer family, because each step divides the problem into smaller subproblems of the same kind.\n\n## Choosing the pivot\n\nThe algorithm starts by selecting one item from the list as the pivot. Every other item is then compared with it: smaller values go to one side and larger values to the other. Items equal to the pivot can be placed on either side, depending on the implementation. After this partition step, the pivot sits in its final sorted position, with nothing smaller to its right and nothing larger to its left.\n\nHoare's original scheme moved two pointers toward each other from opposite ends and swapped any pair that lay on the wrong side of the pivot. A later scheme by Nico Lomuto scans once from left to right, building a boundary between smaller and larger items. Lomuto's version is easier to write but performs more swaps when many items are equal.\n\n## Recursion on the two halves\n\nOnce the pivot is fixed, the algorithm calls itself on the left part and on the right part. Each recursive call chooses a new pivot for its smaller list and partitions again. The recursion stops when a sublist contains zero or one item, because such a list is already sorted. The sorted whole is then assembled simply by placing the parts back together in order; no separate merge step is needed.\n\nThe depth of this recursion depends on how evenly each pivot splits the list. A perfectly balanced split halves the list every time, so the recursion tree has about log n levels. A very uneven split, where the pivot is the smallest or largest item, removes only one item per level and produces n levels. The choice of pivot therefore determines how much work the algorithm does.\n\n## Running time and behaviour\n\nOn a random list, quicksort uses on the order of n log n comparisons, where n is the number of items. This makes it competitive with merge sort and heapsort, and its inner loop is very compact, so it often runs faster in practice on the same machine. The average case assumes that pivots are reasonably balanced, which is likely when the input is in random order.\n\nThe worst case takes on the order of n squared comparisons. It happens when every partition is maximally unbalanced, for example if the first or last item is always chosen as pivot and the input is already sorted or sorted in reverse. Because real data often arrives nearly sorted, a fixed choice such as the first element can make quicksort perform badly on common inputs.\n\n## Pivot strategies and safety\n\nProgrammers avoid the worst case by choosing the pivot more carefully. Taking the median of the first, middle and last items is a cheap rule that resists sorted input. Choosing a pivot at random makes the worst case astronomically unlikely, though it does not rule it out absolutely. Introspection, used in some standard libraries, switches to heapsort if the recursion becomes too deep.\n\nQuicksort is not stable: equal items may change their relative order during partitioning. It also sorts in place, needing only a small amount of extra memory beyond the list itself. These traits make it attractive when memory is tight, but unsuitable when the original order of equal items must be preserved.\n\n## Use in programming systems\n\nQuicksort became a default sorting routine in many programming languages and operating systems during the 1970s and 1980s. It is especially useful for sorting records in memory, where random access to any item is cheap. Variants exist for lists stored on disk, for parallel processors, and for inputs with many repeated values.",
+ "related": [
+  "Divide-and-conquer algorithm",
+  "Sorting algorithm",
+  "Binary search algorithm",
+  "Randomized algorithm"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/technique-craft",
+ "created": "2026-12-28 00:51:15",
+ "gate_problems": []
+}

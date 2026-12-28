@@ -1,0 +1,27 @@
+{
+ "id": "vernacular-architecture-kula-tower-house",
+ "title": "Kula (Tower House)",
+ "path": [
+  "Vernacular Architecture",
+  "Houses of Europe",
+  "Kula (Tower House)"
+ ],
+ "tier": "normal",
+ "markdown": "A kula is a fortified stone tower house built by families in the Balkans, especially in Kosovo, Montenegro, northern Albania and western North Macedonia. These towers rose between the seventeenth and nineteenth centuries as both homes and strongholds. Thick walls, small windows and an entrance raised above ground level define the type.\n\n## Form and defence\n\nA kula is usually square or rectangular and stands two to four storeys high, built of rough-hewn stone with walls thick enough to resist gunfire. The ground floor often has no door at ground level; instead, a wooden staircase leads to an entrance on the first floor, which could be pulled up in an attack. Windows are narrow slits on the lower levels, wider only on the top storey, where the family watched the approach. A projecting wooden gallery, sometimes called a čardak, runs around the upper floor and gives defenders a clear line of fire along the walls below. The roof is flat or gently sloped and covered with stone slabs, adding weight and fire resistance.\n\n## Inside the tower\n\nThe lower storey served as a stable or store, with animals kept close to the family in winter. Above it, a single large room on each floor handled sleeping, cooking and receiving guests, with a hearth in the corner and shelves built into the wall thickness. The top floor was the guest room and the place of honour, often the best lit and sometimes decorated with painted niches. Families stored grain, flour and cured meat inside, so a household could hold out during a siege. Water came from a cistern or a nearby spring, since the tower had no well of its own.\n\n## Why families built them\n\nKulas spread through the Ottoman Balkans from the seventeenth century onward, as central authority weakened and local clans, blood feuds and banditry made ordinary houses unsafe. A tower protected not only people but also livestock, grain and the family’s honour. In the Dukagjin region of Kosovo and in the mountains of Montenegro, a kula marked a family’s standing and its right to a piece of land. Building one required masons, carpenters and stone cutters, and the cost put it beyond poor households. Some towers were raised by village notables who collected taxes or acted as local judges, while others belonged to clan elders who led armed men.\n\n## Life around the tower\n\nA kula rarely stood alone. It sat at the centre of a small compound with outbuildings, an oven and a walled yard, and several towers often formed the core of a village. Women fetched water and worked the fields while men kept watch, and the tower’s upper gallery served as a sleeping place in hot weather. Guests were received in the top room under strict rules of hospitality, and a visitor’s weapon might be left at the door. Blood feuds could trap a family inside for months, with food passed up through the first-floor entrance.\n\n## Decline and survival\n\nState courts, roads and police reduced the need for private forts in the late nineteenth and early twentieth centuries, and many families moved into larger, less defensive houses. Some kulas were pulled down for their stone, while others became barns or storehouses. A number survive as protected monuments, including the tower of the Jashari family in Prekaz, Kosovo, and several in the Montenegrin highlands. Restoration is uneven, and many towers stand empty or crumbling where villages have emptied out.",
+ "related": [
+  "Shot Tower",
+  "Chalet",
+  "Log Cabin",
+  "Stilt House",
+  "House of Slaves"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:44:19",
+ "gate_problems": []
+}

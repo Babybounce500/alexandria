@@ -1,0 +1,57 @@
+{
+ "id": "middle-ages-the-crusades",
+ "title": "The Crusades",
+ "domain": "Middle Ages",
+ "checkedAt": "2026-12-27T17:43:11Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Crusades",
+ "wikipediaTitle": "Crusades",
+ "file": "File:Bataille de Damas (1148) - Français 22495.jpg",
+ "w": 960,
+ "h": 619,
+ "license": "Public domain",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Bataille_de_Damas_%281148%29_-_Fran%C3%A7ais_22495.jpg/960px-Bataille_de_Damas_%281148%29_-_Fran%C3%A7ais_22495.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Bataille_de_Damas_%281148%29_-_Fran%C3%A7ais_22495.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "",
+ "usageTerms": "Public domain",
+ "author": "Master of the Roman de Fauvel",
+ "credit": "This file comes from Gallica Digital Library and is available under the digital ID btv1b10024631m",
+ "description": "Cette miniature illustre l'un des combats de la deuxième croisade de Louis VII (la bataille de Damas en 1148), venu à l'aide du roi de Jérusalem Baudouin III contre les Sarrasins, au milieu du XIIe siècle. - Guillaume de Tyr, Histoire d'Outremer, XIVe siècle, Paris, BnF, département des Manuscrits, Français 22495 fol. 154v.",
+ "date": "14th centurydate QS:P,+1350-00-00T00:00:00Z/7",
+ "attributionRequired": "false",
+ "attributionText": "Foto/Bild: Master of the Roman de Fauvel, Public domain, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Bataille_de_Damas_(1148)_-_Fran%C3%A7ais_22495.jpg",
+ "origW": 2374,
+ "origH": 1531,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:046CupolaSPietro.jpg",
+   "w": 960,
+   "h": 720,
+   "license": "CC BY-SA 3.0",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5a/046CupolaSPietro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/5/5a/046CupolaSPietro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "usageTerms": "Creative Commons Attribution-Share Alike 3.0",
+   "author": "MarkusMark",
+   "credit": "Own work",
+   "description": "Città del Vaticano - Cupola della Basilica di S. Pietro",
+   "date": "2006-01",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: MarkusMark, CC BY-SA 3.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:046CupolaSPietro.jpg",
+   "origW": 800,
+   "origH": 600,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Akra1291.jpg",
+   "reason": "unter 400 px Breite",
+   "license": "Public domain"
+  }
+ ]
+}

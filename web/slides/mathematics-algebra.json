@@ -1,0 +1,175 @@
+{
+ "v": 1,
+ "id": "mathematics-algebra",
+ "title": "Algebra",
+ "hook": "Algebra uses symbols and rules to represent unknown quantities and to express relationships through equations.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Key facts",
+   "facts": [
+    {
+     "value": "1637",
+     "label": "Year René Descartes published La Géométrie"
+    },
+    {
+     "value": "Seventh",
+     "label": "Century CE when Brahmagupta developed rules for zero and negative numbers"
+    },
+    {
+     "value": "Arabic",
+     "label": "Origin of the word algebra, from al-jabr"
+    }
+   ],
+   "narration": "Algebra has a long history, and the text gives several key facts about it. René Descartes published La Géométrie in 1637. Brahmagupta worked in the seventh century CE, and the word algebra comes from the Arabic al-jabr."
+  },
+  {
+   "type": "timeline",
+   "title": "Early origins",
+   "events": [
+    {
+     "when": "Second millennium BCE",
+     "what": "Babylonian clay tablets show systematic solutions of linear and quadratic equations"
+    },
+    {
+     "when": "Third century CE",
+     "what": "Diophantus of Alexandria treated indeterminate equations in the Arithmetica"
+    },
+    {
+     "when": "Seventh century CE",
+     "what": "Brahmagupta developed rules for arithmetic with zero and negative numbers"
+    }
+   ],
+   "src": "Early origins",
+   "narration": "The earliest algebra appears in several places across history. Babylonian clay tablets from the second millennium BCE show procedural methods for unknown quantities. Diophantus of Alexandria worked in the third century CE, and Brahmagupta followed in the seventh century CE."
+  },
+  {
+   "type": "bullets",
+   "title": "The word algebra",
+   "bullets": [
+    {
+     "term": "al-jabr",
+     "text": "The term algebra derives from the Arabic word al-jabr, meaning reunion of broken parts."
+    },
+    {
+     "term": "al-Khwarizmi",
+     "text": "Muhammad ibn Musa al-Khwarizmi wrote Kitab al-Jabr wa-l-Muqabala in the ninth century."
+    },
+    {
+     "term": "Latin",
+     "text": "His work was translated into Latin in the twelfth century and introduced these methods to European scholars."
+    }
+   ],
+   "src": "The word algebra and medieval transmission",
+   "narration": "The word algebra comes from the Arabic al-jabr, meaning reunion of broken parts. The Persian mathematician Muhammad ibn Musa al-Khwarizmi wrote about it in his ninth-century treatise. His work was translated into Latin in the twelfth century."
+  },
+  {
+   "type": "bullets",
+   "title": "Symbolic algebra",
+   "bullets": [
+    {
+     "term": "Viète",
+     "text": "François Viète introduced letters to represent known and unknown quantities in the late sixteenth century."
+    },
+    {
+     "term": "Descartes",
+     "text": "René Descartes used letters at the end of the alphabet for unknowns in La Géométrie."
+    },
+    {
+     "term": "Geometry",
+     "text": "Descartes linked algebra with geometry through coordinate methods."
+    }
+   ],
+   "src": "Symbolic algebra",
+   "narration": "Symbolic algebra emerged gradually between the sixteenth and seventeenth centuries. François Viète introduced letters for known and unknown quantities, so general formulas could be stated. René Descartes then linked algebra with geometry through coordinate methods."
+  },
+  {
+   "type": "list",
+   "title": "Abstract algebra",
+   "items": [
+    {
+     "label": "Groups",
+     "text": "Algebraic structures studied in the nineteenth and early twentieth centuries."
+    },
+    {
+     "label": "Rings",
+     "text": "Structures whose structural theory Richard Dedekind and Emmy Noether contributed to."
+    },
+    {
+     "label": "Fields",
+     "text": "Structures used by Évariste Galois to determine when polynomial equations are solvable by radicals."
+    }
+   ],
+   "src": "Abstract algebra",
+   "narration": "Abstract algebra studies algebraic structures such as groups, rings, and fields. Évariste Galois used group-theoretic methods to determine when polynomial equations are solvable by radicals. Richard Dedekind and Emmy Noether contributed to the structural theory of rings and ideals."
+  },
+  {
+   "type": "bullets",
+   "title": "Linear algebra",
+   "bullets": [
+    {
+     "term": "Vector",
+     "text": "Linear algebra concerns vector spaces and linear mappings between them."
+    },
+    {
+     "term": "Matrices",
+     "text": "Arthur Cayley developed matrix algebra in the nineteenth century."
+    },
+    {
+     "term": "Data",
+     "text": "Linear algebra is fundamental to computer graphics and data science."
+    }
+   ],
+   "src": "Linear algebra",
+   "narration": "Linear algebra concerns vector spaces and linear mappings between them. Arthur Cayley developed matrix algebra in the nineteenth century. Linear algebra is now fundamental to areas ranging from quantum mechanics to computer graphics and data science."
+  },
+  {
+   "type": "list",
+   "title": "Applications",
+   "items": [
+    {
+     "label": "Digital logic",
+     "text": "Boolean algebra, developed by George Boole, provides its foundation."
+    },
+    {
+     "label": "Cryptography",
+     "text": "Polynomial algebra and field theory are essential in cryptography."
+    },
+    {
+     "label": "Education",
+     "text": "Elementary algebra introduces variables, expressions, equations, functions, and graphs."
+    }
+   ],
+   "src": "Applications",
+   "narration": "Algebraic methods are used across many fields. Boolean algebra, developed by George Boole, provides the foundation for digital logic. Polynomial algebra and field theory are essential in cryptography and coding theory."
+  },
+  {
+   "type": "quiz",
+   "question": "What do variables allow algebra to do?",
+   "answer": "Variables represent unknown quantities, and relationships are expressed through equations and formulas.",
+   "choices": [
+    "Represent unknown quantities",
+    "Measure only physical distances",
+    "Replace all geometry"
+   ],
+   "src": "Applications",
+   "narration": "Algebra generalizes arithmetic by using variables to represent unknown quantities. Relationships are expressed through equations and formulas. This is what makes algebra useful in physics, chemistry, biology, economics, and engineering."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Algebra studies symbols and the rules for manipulating them.",
+    "Its ideas grew from Babylonian tablets, Arabic work, and symbolic notation.",
+    "Algebra underpins modern science, engineering, and digital logic."
+   ],
+   "narration": "Algebra is a branch of mathematics concerned with symbols and the rules for manipulating them. The ideas grew from Babylonian tablets, Arabic work, and symbolic notation. Algebraic methods underpin much of modern mathematics, science, engineering, and economics."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:12",
+  "tries": 1
+ }
+}

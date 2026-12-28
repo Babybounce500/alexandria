@@ -1,0 +1,26 @@
+{
+ "id": "antiquity-cleopatra",
+ "title": "Cleopatra",
+ "path": [
+  "Antiquity",
+  "Cleopatra"
+ ],
+ "tier": "normal",
+ "markdown": "Cleopatra VII Philopator (69-30 BCE) was the last active ruler of Ptolemaic Egypt, a kingdom founded after the death of Alexander the Great by his general Ptolemy. She governed from Alexandria, a Mediterranean port city that housed the famous library and museum. Cleopatra is known for her alliances with Julius Caesar and Mark Antony, and for the Roman conquest that ended her dynasty.\n\n## A Greek dynasty in Egypt\n\nThe Ptolemies were Macedonian Greeks who ruled Egypt for nearly three centuries after Alexander's death. They kept Greek as the language of court and administration while adopting Egyptian titles and religious customs. Cleopatra was unusual in learning Egyptian, and she presented herself as the goddess Isis to her Egyptian subjects. Her father, Ptolemy XII, ruled with Roman support and left the throne to Cleopatra and her younger brother Ptolemy XIII, who were expected to marry and rule together. Sibling rivalry soon turned into civil war, and Cleopatra was driven out of Alexandria.\n\n## Caesar and the civil war\n\nIn 48 BCE Julius Caesar arrived in Alexandria while pursuing his rival Pompey during Rome's civil war. Cleopatra had herself smuggled into the palace, reportedly rolled inside a carpet, to plead her case. Caesar backed her claim, and after a conflict known as the Alexandrian War her brother Ptolemy XIII drowned in the Nile. Cleopatra then ruled with her younger brother Ptolemy XIV as nominal co-ruler. She bore Caesar a son, Caesarion, and visited Rome with him, staying in Caesar's villa across the Tiber until his assassination in 44 BCE.\n\n## Mark Antony and the east\n\nAfter Caesar's death, Rome split between his supporters and his assassins. Cleopatra allied herself with Mark Antony, one of Caesar's leading officers. They met at Tarsus in 41 BCE, where she arrived on a decorated barge dressed as the goddess Venus. Antony recognised Caesarion as Caesar's son and granted Cleopatra territories including Cyprus and parts of Syria. The couple had three children together: Alexander Helios, Cleopatra Selene and Ptolemy Philadelphus. In 34 BCE Antony celebrated a triumph in Alexandria and declared his children rulers of eastern lands, a move that alarmed Rome.\n\n## War with Octavian\n\nOctavian, Caesar's adopted heir, portrayed Antony as under the spell of a foreign queen and preparing to move Rome's capital to Alexandria. The Senate declared war on Cleopatra rather than on Antony directly. The decisive battle came at Actium in 31 BCE, where the fleet of Octavian's admiral Agrippa defeated the combined forces of Antony and Cleopatra. They fled to Egypt, and the following year Octavian's army entered Alexandria. Antony died by suicide, and Cleopatra followed him in August 30 BCE, traditionally said to have been bitten by an asp. Egypt became a province of Rome.\n\n## Memory and myth\n\nAncient Roman writers such as Plutarch and Cassius Dio described Cleopatra as intelligent and politically skilled, though they wrote under a regime that benefited from casting her as a dangerous foreigner. Modern scholars separate the political facts from later stories that emphasise her beauty and seduction. No contemporary portrait certainly survives, and the tale of her death by snakebite cannot be confirmed. She remains one of the best-known figures of antiquity because her life marks the end of independent Egyptian rule and the absorption of the Hellenistic world into Rome.",
+ "related": [
+  "Ancient Egypt",
+  "Eratosthenes",
+  "Library of Alexandria",
+  "Ancient Science and Medicine",
+  "Ancient Warfare"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/person",
+ "created": "2026-12-28 00:47:49",
+ "gate_problems": []
+}

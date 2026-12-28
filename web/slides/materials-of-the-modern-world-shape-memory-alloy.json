@@ -1,0 +1,177 @@
+{
+ "v": 1,
+ "id": "materials-of-the-modern-world-shape-memory-alloy",
+ "title": "Shape-Memory Alloy",
+ "hook": "A shape-memory alloy is a metal mixture that can be bent out of shape and then return to its original form when heated",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Shape-Memory Alloy",
+   "text": "A shape-memory alloy is a metal mixture that can be bent out of shape and then return to its original form when heated",
+   "src": "",
+   "narration": "A shape-memory alloy is a metal mixture that can be bent out of shape and then return to its original form when heated. The effect comes from a solid-state change inside the crystal structure, not from melting."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "shape-memory",
+     "text": "A shape-memory alloy is a metal mixture that can be bent out of shape and then return to its original form when…"
+    },
+    {
+     "term": "solid-state",
+     "text": "The effect comes from a solid-state change inside the crystal structure, not from melting"
+    },
+    {
+     "term": "Nickel-titanium",
+     "text": "Nickel-titanium alloys are the best known example, though copper-based alloys also show the behaviour"
+    },
+    {
+     "term": "material",
+     "text": "The material is used where a small, reliable movement is needed without motors or hinges"
+    }
+   ],
+   "src": "",
+   "narration": "A shape-memory alloy is a metal mixture that can be bent out of shape and then return to its original form when heated. The effect comes from a solid-state change inside the crystal structure, not from melting."
+  },
+  {
+   "type": "bullets",
+   "title": "Two crystal states",
+   "bullets": [
+    {
+     "term": "temperatures",
+     "text": "At lower temperatures the alloy sits in a phase called martensite, whose crystal lattice can be deformed easily by sliding one plane…"
+    },
+    {
+     "term": "temperature",
+     "text": "When heated above a transition temperature, it changes into austenite, a more symmetric lattice that snaps back to the shape it had…"
+    },
+    {
+     "term": "entirely",
+     "text": "The change happens entirely in the solid state; the metal never melts"
+    },
+    {
+     "term": "temperature",
+     "text": "The exact temperature at which the switch occurs depends on the mix of metals and on how the alloy was treated after…"
+    }
+   ],
+   "src": "Two crystal states",
+   "narration": "At lower temperatures the alloy sits in a phase called martensite, whose crystal lattice can be deformed easily by sliding one plane of atoms over another."
+  },
+  {
+   "type": "bullets",
+   "title": "Training the metal",
+   "bullets": [
+    {
+     "term": "remember",
+     "text": "Before an alloy can remember anything, it must be taught its original shape"
+    },
+    {
+     "term": "Celsius",
+     "text": "A manufacturer clamps the metal into the desired form, heats it to roughly 500 degrees Celsius, holds it there…"
+    },
+    {
+     "term": "treatment",
+     "text": "This heat treatment fixes the austenite phase so that the metal will return to that shape later"
+    },
+    {
+     "term": "temperature",
+     "text": "After training, the alloy can be bent, twisted or crushed at room temperature and will recover when warmed…"
+    }
+   ],
+   "src": "Training the metal",
+   "narration": "Before an alloy can remember anything, it must be taught its original shape. A manufacturer clamps the metal into the desired form, heats it to roughly 500 degrees Celsius, holds it there, and then cools it quickly."
+  },
+  {
+   "type": "bullets",
+   "title": "Nitinol in medicine",
+   "bullets": [
+    {
+     "term": "Nickel-titanium",
+     "text": "Nickel-titanium alloy, commonly called nitinol, is used in stents, the small tubes that hold narrowed blood vessels open"
+    },
+    {
+     "term": "catheter",
+     "text": "A stent is cooled and crimped onto a catheter, threaded through an artery to the blockage…"
+    },
+    {
+     "term": "Orthodontic",
+     "text": "Orthodontic arch wires made from the same alloy apply a steady, gentle pressure to teeth as they warm in the mouth"
+    },
+    {
+     "term": "Because",
+     "text": "Because nitinol resists corrosion and is tolerated by body tissue, it has become a standard material for implants"
+    }
+   ],
+   "src": "Nitinol in medicine",
+   "narration": "Nickel-titanium alloy, commonly called nitinol, is used in stents, the small tubes that hold narrowed blood vessels open. A stent is cooled and crimped onto a catheter, threaded through an artery to the blockage, and then warmed by body heat until it expands to its preset diameter."
+  },
+  {
+   "type": "bullets",
+   "title": "Actuators without moving parts",
+   "bullets": [
+    {
+     "term": "Engineers",
+     "text": "Engineers use shape-memory alloys as actuators in devices where ordinary motors would be too heavy or bulky"
+    },
+    {
+     "term": "contracting",
+     "text": "In some aircraft, alloy wires adjust the angle of small airfoils by contracting when an electric current heats them"
+    },
+    {
+     "term": "Robotics",
+     "text": "Robotics researchers have built grippers and prosthetic fingers from alloy wires that shorten by several percent when activated"
+    },
+    {
+     "term": "temperature",
+     "text": "The metal can repeat the cycle many times, though repeated heating and cooling can gradually shift the transition temperature unless the alloy…"
+    }
+   ],
+   "src": "Actuators without moving parts",
+   "narration": "Engineers use shape-memory alloys as actuators in devices where ordinary motors would be too heavy or bulky. In some aircraft, alloy wires adjust the angle of small airfoils by contracting when an electric current heats them."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and misunderstandings",
+   "bullets": [
+    {
+     "term": "treatment",
+     "text": "The alloy does not remember every shape equally well; only the shape set during heat treatment is recovered reliably"
+    },
+    {
+     "term": "compared",
+     "text": "It also works slowly compared with an electric motor, because heating and cooling take time…"
+    },
+    {
+     "term": "shape-memory",
+     "text": "A common mistake is to call any bendable metal a shape-memory alloy; ordinary spring steel returns to shape at once without heating…"
+    },
+    {
+     "term": "solid-state",
+     "text": "The effect is real but bounded by the physics of the solid-state transition"
+    }
+   ],
+   "src": "Limits and misunderstandings",
+   "narration": "The alloy does not remember every shape equally well; only the shape set during heat treatment is recovered reliably. It also works slowly compared with an electric motor, because heating and cooling take time, and it can fatigue after thousands of cycles."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A shape-memory alloy is a metal mixture that can be bent out of shape and then return to its original form when…",
+    "At lower temperatures the alloy sits in a phase called martensite, whose crystal lattice can be deformed easily by sliding one plane…",
+    "Before an alloy can remember anything, it must be taught its original shape"
+   ],
+   "narration": "A shape-memory alloy is a metal mixture that can be bent out of shape and then return to its original form when heated. The effect comes from a solid-state change inside the crystal structure, not from melting."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:44",
+  "tries": 0,
+  "noquiz": true
+ }
+}

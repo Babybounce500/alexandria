@@ -1,0 +1,150 @@
+{
+ "v": 1,
+ "id": "medieval-and-ancient-technology-the-printing-press",
+ "title": "The Printing Press",
+ "hook": "The printing press transformed book production in mid-fifteenth-century Europe, shifting texts from hand-copying to mechanical reproduction.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1455",
+     "label": "Gutenberg Bible completed around that time in Mainz"
+    },
+    {
+     "value": "180",
+     "label": "copies thought to have been printed"
+    },
+    {
+     "value": "1500",
+     "label": "Aldus Manutius introduced italic type in Venice"
+    }
+   ],
+   "narration": "The press transformed book production in mid-fifteenth-century Europe. About 180 copies of the Gutenberg Bible are thought to have been printed. The Gutenberg Bible was completed around 1455 in Mainz. Aldus Manutius introduced italic type in Venice around 1500."
+  },
+  {
+   "type": "bullets",
+   "title": "Early precedents",
+   "bullets": [
+    {
+     "term": "Woodblock printing",
+     "text": "Woodblock printing had been used in East Asia for centuries."
+    },
+    {
+     "term": "Movable type",
+     "text": "Movable type was developed in China during the eleventh century."
+    },
+    {
+     "term": "screw-press",
+     "text": "These earlier systems did not employ the screw-press mechanism or oil-based ink."
+    }
+   ],
+   "src": "Early precedents",
+   "narration": "Before the European press, texts were reproduced primarily by hand. Woodblock printing had been used in East Asia for centuries. Movable type was developed in China during the eleventh century. These earlier systems lacked the screw-press mechanism of the European invention."
+  },
+  {
+   "type": "process",
+   "title": "Gutenberg’s invention",
+   "steps": [
+    {
+     "head": "Goldsmith",
+     "text": "Johannes Gutenberg, a goldsmith from Mainz, developed a printing system."
+    },
+    {
+     "head": "Press",
+     "text": "A screw press adapted from wine and olive presses formed part of the system."
+    },
+    {
+     "head": "Bible",
+     "text": "The Gutenberg Bible, a Latin Bible printed in Mainz, was completed around 1455."
+    }
+   ],
+   "src": "Gutenberg’s invention",
+   "narration": "Johannes Gutenberg, a goldsmith from Mainz, developed a printing system around the middle of the fifteenth century. A screw press adapted from wine and olive presses formed part of it, along with oil-based ink. The Gutenberg Bible was completed around 1455."
+  },
+  {
+   "type": "timeline",
+   "title": "Spread across Europe",
+   "events": [
+    {
+     "when": "After the breakthrough",
+     "what": "Printing workshops appear in German cities, then in Italy and France"
+    },
+    {
+     "when": "By the end of the fifteenth century",
+     "what": "Printing presses operate in most major European cities"
+    },
+    {
+     "when": "around 1500",
+     "what": "Aldus Manutius introduces italic type in Venice"
+    }
+   ],
+   "src": "Spread across Europe",
+   "narration": "After the breakthrough, printing workshops appeared in German cities and then in Italy and France. Printers often traveled as itinerant craftsmen. By the end of the fifteenth century, printing presses operated in most major European cities. Aldus Manutius introduced italic type in Venice around 1500."
+  },
+  {
+   "type": "process",
+   "title": "Technical operation",
+   "steps": [
+    {
+     "head": "Setting",
+     "text": "Compositors set type by hand, selecting individual sorts from a type case."
+    },
+    {
+     "head": "Inking",
+     "text": "Once a page was composed, it was inked using leather ink balls."
+    },
+    {
+     "head": "Pressing",
+     "text": "A screw mechanism lowered a platen onto the paper to create an impression."
+    }
+   ],
+   "src": "Technical operation",
+   "narration": "A traditional hand press had a sturdy wooden frame and a screw mechanism. Compositors set type by hand, selecting sorts from a type case. Once a page was composed, it was inked using leather ink balls. The press was operated to create an impression."
+  },
+  {
+   "type": "bullets",
+   "title": "Impact",
+   "bullets": [
+    {
+     "term": "standardization",
+     "text": "It contributed to the standardization of texts, since identical copies could be produced."
+    },
+    {
+     "term": "humanist learning",
+     "text": "The technology played a role in the dissemination of humanist learning and religious reform."
+    },
+    {
+     "term": "privileges",
+     "text": "The rise of printing led to new forms of regulation, including privileges and early copyright."
+    }
+   ],
+   "src": "Impact",
+   "narration": "The printing press reduced the cost and increased the speed of producing texts. It contributed to the standardization of texts. The technology played a role in the dissemination of humanist learning. The rise of printing led to new forms of regulation."
+  },
+  {
+   "type": "quiz",
+   "question": "In printing history, what made the European press different?",
+   "answer": "It used a screw press and oil-based ink, which earlier systems in East Asia did not.",
+   "src": "Early precedents",
+   "narration": "In printing history, the European press stood apart. It used a screw press and oil-based ink. Earlier systems in East Asia did not employ this mechanism. Movable type had been developed in China during the eleventh century."
+  },
+  {
+   "type": "summary",
+   "title": "The printing press",
+   "points": [
+    "The printing press made texts cheaper and faster to produce.",
+    "Gutenberg combined a screw press, oil-based ink, and metal type.",
+    "Printing spread quickly and became a foundation of modern publishing and education."
+   ],
+   "narration": "The printing press made texts cheaper and faster to produce. Gutenberg combined a screw press, oil-based ink, and metal type. Printing spread quickly and became a foundation of modern publishing and education."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:15",
+  "tries": 1
+ }
+}

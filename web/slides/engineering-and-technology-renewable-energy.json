@@ -1,0 +1,145 @@
+{
+ "v": 1,
+ "id": "engineering-and-technology-renewable-energy",
+ "title": "Renewable Energy",
+ "hook": "Renewable energy converts flows such as sunlight, wind, and water into electricity without the finite fuels of fossil energy.",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "Solar energy",
+   "term": "Photovoltaic technology",
+   "text": "Converts sunlight directly into electricity using semiconductor materials, most commonly silicon, arranged in cells and modules.",
+   "example": "Concentrated solar power uses mirrors or lenses to focus sunlight onto a receiver.",
+   "src": "Solar Energy",
+   "narration": "Solar energy is captured from electromagnetic radiation emitted by the sun. Photovoltaic technology converts sunlight directly into electricity using semiconductor materials, most commonly silicon. Concentrated solar power systems use mirrors or lenses to focus sunlight onto a receiver."
+  },
+  {
+   "type": "bullets",
+   "title": "Wind energy",
+   "bullets": [
+    {
+     "term": "Rotor blades",
+     "text": "Modern wind turbines consist of rotor blades, a nacelle, and a tower."
+    },
+    {
+     "term": "Offshore",
+     "text": "Offshore installations typically access stronger and more consistent wind resources."
+    },
+    {
+     "term": "Site selection",
+     "text": "Power output varies with wind speed, air density, and turbine swept area."
+    }
+   ],
+   "src": "Wind Energy",
+   "narration": "Wind energy converts the kinetic energy of moving air into mechanical power and then into electricity. Modern wind turbines consist of rotor blades, a nacelle, and a tower. Power output varies with wind speed, air density, and turbine swept area."
+  },
+  {
+   "type": "list",
+   "title": "Hydropower",
+   "items": [
+    {
+     "label": "Impoundment facilities",
+     "text": "Dams store water in reservoirs and release it through turbines."
+    },
+    {
+     "label": "Run-of-river projects",
+     "text": "Channel a portion of a river’s flow through turbines without significant storage."
+    },
+    {
+     "label": "Pumped-storage hydropower",
+     "text": "Pumps water to an elevated reservoir when demand is low."
+    }
+   ],
+   "src": "Hydropower",
+   "narration": "Hydropower generates electricity by harnessing the potential or kinetic energy of water. Conventional impoundment facilities use dams to store water in reservoirs. Pumped-storage hydropower stores energy by pumping water to an elevated reservoir during periods of low demand."
+  },
+  {
+   "type": "bullets",
+   "title": "Bioenergy",
+   "bullets": [
+    {
+     "term": "Biomass",
+     "text": "Direct combustion of organic matter produces heat or steam for power generation."
+    },
+    {
+     "term": "Anaerobic digestion",
+     "text": "Breaks down organic material without oxygen to produce biogas."
+    },
+    {
+     "term": "Biofuels",
+     "text": "Ethanol and biodiesel are produced through fermentation or transesterification."
+    }
+   ],
+   "src": "Bioenergy",
+   "narration": "Bioenergy is derived from organic matter, or biomass, including wood and agricultural residues. Direct combustion of biomass produces heat or steam for power generation. Anaerobic digestion breaks down organic material in the absence of oxygen to produce biogas."
+  },
+  {
+   "type": "list",
+   "title": "Geothermal energy",
+   "items": [
+    {
+     "label": "Hydrothermal resources",
+     "text": "Bring naturally occurring hot water or steam to the surface through production wells."
+    },
+    {
+     "label": "Enhanced geothermal systems",
+     "text": "Create artificial reservoirs by injecting fluid into hot, dry rock formations."
+    },
+    {
+     "label": "Direct use",
+     "text": "Includes district heating, greenhouse warming, and industrial process heat."
+    }
+   ],
+   "src": "Geothermal Energy",
+   "narration": "Geothermal energy exploits heat stored beneath the Earth’s surface. Hydrothermal resources bring naturally occurring hot water or steam to the surface. Enhanced geothermal systems create artificial reservoirs by injecting fluid into hot, dry rock formations."
+  },
+  {
+   "type": "bullets",
+   "title": "Integration and storage",
+   "bullets": [
+    {
+     "term": "Energy storage",
+     "text": "Lithium-ion batteries, pumped hydro, and thermal storage absorb excess generation."
+    },
+    {
+     "term": "Demand response",
+     "text": "Grid operators use it with interconnections and flexible generation to maintain stability."
+    },
+    {
+     "term": "Power electronics",
+     "text": "Inverters and converters condition renewable electricity for alternating current networks."
+    }
+   ],
+   "src": "Integration and Storage",
+   "narration": "Solar and wind generation vary with weather and time of day, so integration requires balancing supply and demand. Energy storage technologies such as lithium-ion batteries absorb excess generation and discharge it during shortfalls. Grid operators also use demand response and interconnections between regions."
+  },
+  {
+   "type": "quiz",
+   "question": "What distinguishes renewable sources from fossil fuels?",
+   "choices": [
+    "They are replenished at a rate equal to or faster than consumption",
+    "They are finite and release greenhouse gases",
+    "They always require battery storage"
+   ],
+   "answer": "Renewable sources are replenished at a rate equal to or faster than their rate of consumption.",
+   "src": "Solar Energy",
+   "narration": "Renewable energy is derived from natural sources that are replenished at a rate equal to or faster than their rate of consumption. Unlike fossil fuels, renewable sources produce little to no direct emissions during operation. Sunlight, wind, rain, tides, and waves are major examples."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Renewable energy relies on natural flows that are replenished over time.",
+    "Solar, wind, hydropower, bioenergy, and geothermal each use different conversion technologies.",
+    "Storage and power electronics help integrate variable renewable electricity into grids."
+   ],
+   "narration": "Renewable energy is derived from natural sources that are replenished over time. Solar, wind, hydropower, bioenergy, and geothermal each use different conversion technologies. Storage and power electronics help integrate variable renewable electricity into grids."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:48:08",
+  "tries": 1
+ }
+}

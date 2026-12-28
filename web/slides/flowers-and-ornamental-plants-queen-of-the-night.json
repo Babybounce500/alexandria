@@ -1,0 +1,180 @@
+{
+ "v": 1,
+ "id": "flowers-and-ornamental-plants-queen-of-the-night",
+ "title": "Queen of the Night",
+ "hook": "A cactus flower opens after dark and withers before morning, lasting only a single night.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "thirty centimetres",
+     "label": "flower width at full bloom"
+    },
+    {
+     "value": "several metres",
+     "label": "maximum stem length"
+    },
+    {
+     "value": "Jamaica",
+     "label": "wild location"
+    },
+    {
+     "value": "Cuba",
+     "label": "wild location"
+    },
+    {
+     "value": "eighteenth century",
+     "label": "greenhouse growing began"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "What the plant looks like",
+   "bullets": [
+    {
+     "term": "stems",
+     "text": "Long slender stems with ribs and small spines climb using aerial roots."
+    },
+    {
+     "term": "flower bud",
+     "text": "A long green tube swells for weeks before opening."
+    },
+    {
+     "term": "flower",
+     "text": "White funnel-shaped bloom up to thirty centimetres across with a strong sweet scent."
+    },
+    {
+     "term": "epiphyte",
+     "text": "It grows on another plant without taking nourishment from it."
+    }
+   ],
+   "src": "What the plant looks like"
+  },
+  {
+   "type": "process",
+   "title": "Why it opens at night",
+   "steps": [
+    {
+     "head": "Evening",
+     "text": "The flower opens in the evening and closes by the next morning."
+    },
+    {
+     "head": "Pollination",
+     "text": "White colour and heavy fragrance attract moths that carry pollen."
+    },
+    {
+     "head": "After",
+     "text": "The flower collapses and may form a red oval fruit with black pulp."
+    },
+    {
+     "head": "Spread",
+     "text": "Birds eat the fruit and drop the seeds elsewhere."
+    }
+   ],
+   "src": "Why it opens at night"
+  },
+  {
+   "type": "list",
+   "title": "Where it grows and how it spreads",
+   "items": [
+    {
+     "label": "Jamaica",
+     "text": "Wild location where it clings to trees in warm humid forest."
+    },
+    {
+     "label": "Cuba",
+     "text": "Wild location where it clings to trees in warm humid forest."
+    },
+    {
+     "label": "Central America",
+     "text": "Wild region where it grows in warm humid forest."
+    },
+    {
+     "label": "stem cuttings",
+     "text": "Usual propagation method, rooting easily in warm moist sand."
+    },
+    {
+     "label": "seed-grown plants",
+     "text": "May take several years before they flower for the first time."
+    }
+   ],
+   "src": "Where it grows and how it spreads"
+  },
+  {
+   "type": "bullets",
+   "title": "Names and stories",
+   "bullets": [
+    {
+     "term": "Queen of the Night",
+     "text": "Refers to the brief regal opening after dark and also to other night-blooming species."
+    },
+    {
+     "term": "scientific name",
+     "text": "Matters when buying or identifying because the common name applies to several plants."
+    },
+    {
+     "term": "eighteenth century",
+     "text": "It has been grown in greenhouses since at least this time."
+    },
+    {
+     "term": "fleeting beauty",
+     "text": "The plant appears in poetry and garden writing as a symbol of this."
+    }
+   ],
+   "src": "Names and stories"
+  },
+  {
+   "type": "bullets",
+   "title": "Care and problems",
+   "bullets": [
+    {
+     "term": "frost",
+     "text": "Kills the stems, so pots are moved under cover in cold weather."
+    },
+    {
+     "term": "Mealybugs",
+     "text": "And scale insects sometimes cluster on the stems."
+    },
+    {
+     "term": "fungal spots",
+     "text": "Appear if air does not move around the plant."
+    },
+    {
+     "term": "threatened",
+     "text": "It is not listed as threatened because it is widely cultivated."
+    }
+   ],
+   "src": "Care and problems"
+  },
+  {
+   "type": "quiz",
+   "question": "Why does the Queen of the Night open at night and have a strong scent?",
+   "choices": [
+    "To attract moths for pollination",
+    "To scare away birds",
+    "To store water in the dark",
+    "To signal frost is coming"
+   ],
+   "answer": "Its white colour and heavy fragrance attract moths, which visit in the dark and carry pollen from one flower to another.",
+   "src": "Why it opens at night"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The flower blooms for only one night and attracts moths with scent and colour.",
+    "It climbs trees and rocks as an epiphyte in warm humid forests of Jamaica, Cuba and Central America.",
+    "Growers protect it from frost, water sparingly in late autumn, and propagate it by stem cuttings."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:23:05",
+  "tries": 1
+ }
+}

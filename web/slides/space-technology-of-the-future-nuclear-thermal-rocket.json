@@ -1,0 +1,225 @@
+{
+ "v": 1,
+ "id": "space-technology-of-the-future-nuclear-thermal-rocket",
+ "title": "Nuclear thermal rocket",
+ "hook": "A nuclear thermal rocket heats a propellant, usually liquid hydrogen, by passing it through a nuclear reactor core and expelling the hot gas through a nozzle",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2,500",
+     "label": "before reaching temperatures above degrees Celsius"
+    },
+    {
+     "value": "450",
+     "label": "rockets typically reach about seconds, while solid-core nuclear thermal"
+    },
+    {
+     "value": "4,000",
+     "label": "Phoebus 2A producing about megawatts of thermal power in"
+    },
+    {
+     "value": "1969",
+     "label": "full start-and-shutdown cycle in"
+    },
+    {
+     "value": "1973",
+     "label": "and funding ended in after plans for a crewed"
+    }
+   ],
+   "narration": "A nuclear thermal rocket heats a propellant, usually liquid hydrogen, by passing it through a nuclear reactor core and expelling the hot gas through a nozzle."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Nuclear thermal rocket",
+   "text": "A nuclear thermal rocket heats a propellant, usually liquid hydrogen, by passing it through a nuclear reactor core and expelling the hot gas through a nozzle",
+   "src": "",
+   "narration": "A nuclear thermal rocket heats a propellant, usually liquid hydrogen, by passing it through a nuclear reactor core and expelling the hot gas through a nozzle."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1969",
+     "what": "The NERVA XE engine completed a full start-and-shutdown cycle in 1969"
+    },
+    {
+     "when": "1973",
+     "what": "No nuclear thermal rocket ever flew, and funding ended in 1973 after plans for a crewed Mars mission…"
+    },
+    {
+     "when": "2023",
+     "what": "NASA and the Defense Advanced Research Projects Agency announced the Demonstration Rocket for Agile Cislunar Operations programme in…"
+    }
+   ],
+   "narration": "A nuclear thermal rocket heats a propellant, usually liquid hydrogen, by passing it through a nuclear reactor core and expelling the hot gas through a nozzle."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "propellant",
+     "text": "A nuclear thermal rocket heats a propellant, usually liquid hydrogen, by passing it through a nuclear reactor core and expelling the hot…"
+    },
+    {
+     "term": "chemical",
+     "text": "Unlike chemical rockets, which burn fuel and oxidiser, it draws its energy from fission, giving roughly twice the exhaust velocity"
+    },
+    {
+     "term": "Mars",
+     "text": "The concept dates to the mid-twentieth century and remains a candidate for faster trips to Mars"
+    }
+   ],
+   "src": "",
+   "narration": "A nuclear thermal rocket heats a propellant, usually liquid hydrogen, by passing it through a nuclear reactor core and expelling the hot gas through a nozzle."
+  },
+  {
+   "type": "bullets",
+   "title": "Reactor core and propellant flow",
+   "bullets": [
+    {
+     "term": "contains",
+     "text": "The reactor contains uranium fuel elements arranged so that neutrons sustain a chain reaction"
+    },
+    {
+     "term": "Liquid",
+     "text": "Liquid hydrogen enters through a turbopump, flows through channels in the fuel elements, and absorbs heat before reaching temperatures above 2…"
+    },
+    {
+     "term": "Laval",
+     "text": "The expanding gas leaves through a de Laval nozzle, producing thrust"
+    },
+    {
+     "term": "Because",
+     "text": "Because hydrogen is the lightest element, its atoms move fastest at a given temperature…"
+    }
+   ],
+   "src": "Reactor core and propellant flow",
+   "narration": "The reactor contains uranium fuel elements arranged so that neutrons sustain a chain reaction. Liquid hydrogen enters through a turbopump, flows through channels in the fuel elements, and absorbs heat before reaching temperatures above 2,500 degrees Celsius."
+  },
+  {
+   "type": "bullets",
+   "title": "Specific impulse and mission speed",
+   "bullets": [
+    {
+     "term": "Specific",
+     "text": "Specific impulse measures how much thrust a rocket produces per unit of propellant over time"
+    },
+    {
+     "term": "Chemical",
+     "text": "Chemical rockets typically reach about 450 seconds, while solid-core nuclear thermal designs aim for 850 to 1,000 seconds"
+    },
+    {
+     "term": "Higher",
+     "text": "Higher specific impulse means less propellant for the same change in velocity, which can shorten a Mars journey and reduce launch mass"
+    },
+    {
+     "term": "chemical",
+     "text": "The thrust level is lower than that of a large chemical booster, so the engine is suited to in-space travel rather than…"
+    }
+   ],
+   "src": "Specific impulse and mission speed",
+   "narration": "Specific impulse measures how much thrust a rocket produces per unit of propellant over time. Chemical rockets typically reach about 450 seconds, while solid-core nuclear thermal designs aim for 850 to 1,000 seconds."
+  },
+  {
+   "type": "bullets",
+   "title": "Rover and NERVA in the United States",
+   "bullets": [
+    {
+     "term": "Rover",
+     "text": "The United States pursued nuclear thermal propulsion through the Rover programme, begun at Los Alamos National Laboratory in the 1950s…"
+    },
+    {
+     "term": "Ground",
+     "text": "Ground tests at the Nuclear Rocket Development Station in Nevada ran engines such as Kiwi and Phoebus…"
+    },
+    {
+     "term": "1969",
+     "text": "The NERVA XE engine completed a full start-and-shutdown cycle in 1969"
+    },
+    {
+     "term": "No",
+     "text": "No nuclear thermal rocket ever flew, and funding ended in 1973 after plans for a crewed Mars mission were cancelled"
+    }
+   ],
+   "src": "Rover and NERVA in the United States",
+   "narration": "The United States pursued nuclear thermal propulsion through the Rover programme, begun at Los Alamos National Laboratory in the 1950s, and the joint NASA–Atomic Energy Commission NERVA project."
+  },
+  {
+   "type": "bullets",
+   "title": "Soviet RD-0410 and later concepts",
+   "bullets": [
+    {
+     "term": "RD-0410",
+     "text": "The Soviet Union developed the RD-0410 engine, which used a solid-core reactor and hydrogen propellant"
+    },
+    {
+     "term": "Ground",
+     "text": "Ground tests took place at the Semipalatinsk test site in Kazakhstan during the 1960s and 1970s…"
+    },
+    {
+     "term": "Like the American",
+     "text": "Like the American effort, it never flew"
+    },
+    {
+     "term": "concepts",
+     "text": "Later concepts include the nuclear light bulb, which confines a gaseous uranium plasma inside a quartz vessel to heat hydrogen without direct…"
+    }
+   ],
+   "src": "Soviet RD-0410 and later concepts",
+   "narration": "The Soviet Union developed the RD-0410 engine, which used a solid-core reactor and hydrogen propellant. Ground tests took place at the Semipalatinsk test site in Kazakhstan during the 1960s and 1970s, and the engine accumulated nearly an hour of run time across multiple tests."
+  },
+  {
+   "type": "bullets",
+   "title": "Current work and obstacles",
+   "bullets": [
+    {
+     "term": "NASA",
+     "text": "NASA and the Defense Advanced Research Projects Agency announced the Demonstration Rocket for Agile Cislunar Operations programme in 2023…"
+    },
+    {
+     "term": "Key",
+     "text": "Key challenges include storing liquid hydrogen for long missions, preventing fuel-element corrosion, and meeting launch safety rules for radioactive material"
+    },
+    {
+     "term": "Ground",
+     "text": "Ground testing also requires facilities that can capture exhaust, since open-air testing like that of the 1960s would not meet modern environmental…"
+    },
+    {
+     "term": "If",
+     "text": "If these problems are solved, the engine could support crewed missions to Mars and cargo transport between Earth and the Moon"
+    }
+   ],
+   "src": "Current work and obstacles",
+   "narration": "NASA and the Defense Advanced Research Projects Agency announced the Demonstration Rocket for Agile Cislunar Operations programme in 2023, aiming to fly a nuclear thermal engine in Earth orbit."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Ground tests at the Nuclear Rocket Development Station in Nevada ran engines such as Kiwi and Phoebus, with Phoebus 2A producing about 4,000 megawatts of thermal power in ____.",
+   "answer": "1968 - Ground tests at the Nuclear Rocket Development Station in Nevada ran engines such as Kiwi and Phoebus, with Phoebus 2A producing about 4,000 megawatts of thermal power in 1968",
+   "src": "Rover and NERVA in the United States",
+   "narration": "The United States pursued nuclear thermal propulsion through the Rover programme, begun at Los Alamos National Laboratory in the 1950s, and the joint NASA–Atomic Energy Commission NERVA project."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A nuclear thermal rocket heats a propellant, usually liquid hydrogen, by passing it through a nuclear reactor core and expelling the hot…",
+    "The reactor contains uranium fuel elements arranged so that neutrons sustain a chain reaction",
+    "Specific impulse measures how much thrust a rocket produces per unit of propellant over time"
+   ],
+   "narration": "A nuclear thermal rocket heats a propellant, usually liquid hydrogen, by passing it through a nuclear reactor core and expelling the hot gas through a nozzle."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:21",
+  "tries": 0
+ }
+}

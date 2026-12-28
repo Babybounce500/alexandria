@@ -1,0 +1,26 @@
+{
+ "id": "theory-of-computation-and-complexity-busy-beaver",
+ "title": "Busy beaver",
+ "path": [
+  "Theory of Computation and Complexity",
+  "Busy beaver"
+ ],
+ "tier": "normal",
+ "markdown": "The busy beaver function asks how many steps the longest-running small computer program can take before stopping. It is named after a thought experiment by Tibor Radó in 1962, in which a simple machine writes symbols on a tape. For any fixed number of states, only finitely many programs exist, so a maximum running time exists, but no general algorithm can compute it.\n\n## The machine and the score\n\nA Turing machine reads and writes symbols on an endless tape divided into squares. It follows a fixed table that tells it, for each state and symbol, what to write, which way to move, and which state to enter next. A special halt state ends the run. The busy beaver score for n states is the largest number of steps any such machine with n states takes before halting, among machines that do halt. Machines that never halt score nothing. Radó defined two related functions: one counts steps, the other counts the marks left on the tape when the machine stops.\n\n## Small numbers, huge scores\n\nFor one state the busy beaver number is 1. For two states it is 6 steps, reached by a machine that writes four marks before halting. For three states the best known machine runs for 21 steps and leaves six marks. For four states the champion runs for 107 steps. At five states the best known machine runs for more than 47 million steps, and at six states the known lower bound runs into tens of billions of steps. These values grow faster than any computable function, so adding one state can explode the running time beyond any predictable pattern.\n\n## Why it cannot be computed\n\nIf a general algorithm could calculate the busy beaver number for any number of states, it would solve the halting problem: run a candidate machine for that many steps, and declare it non-halting if it has not stopped by then. Alan Turing proved in 1936 that no algorithm can decide the halting problem for all programs, so the busy beaver function is uncomputable. This does not mean individual values are unknowable; mathematicians have found exact values for small cases by checking every machine of that size. It means no single method works for every size.\n\n## The search and its limits\n\nResearchers have enumerated all Turing machines with up to four states and confirmed the exact busy beaver values. For five states, dozens of machines run for extremely long times before halting, and the exact maximum remains unproved despite decades of work. For six states, the leading machines run for billions of steps, and proving which is longest is far beyond current methods. Each new state multiplies the number of possible machines, so exhaustive search quickly becomes impossible. Static program analysis can rule out some endless loops, but no analysis catches them all.",
+ "related": [
+  "Entscheidungsproblem",
+  "Stephen Cole Kleene",
+  "Static program analysis",
+  "Boolean satisfiability problem",
+  "Regular language"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/science-method",
+ "created": "2026-12-28 00:57:15",
+ "gate_problems": []
+}

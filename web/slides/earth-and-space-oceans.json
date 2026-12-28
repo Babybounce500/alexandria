@@ -1,0 +1,151 @@
+{
+ "v": 1,
+ "id": "earth-and-space-oceans",
+ "title": "Oceans",
+ "hook": "Oceans cover approximately 71 percent of the surface of the planet and form one interconnected global system.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Oceans",
+   "facts": [
+    {
+     "value": "71",
+     "label": "percent of the surface covered by oceans"
+    },
+    {
+     "value": "35",
+     "label": "grams of dissolved salts per kilogram of seawater"
+    },
+    {
+     "value": "3,700",
+     "label": "meters average depth of the global ocean"
+    }
+   ],
+   "narration": "Oceans cover 71 percent of the surface of the planet. Ocean water averages 35 grams of dissolved salts per kilogram of seawater. The average depth of the global ocean is roughly 3,700 meters, and its deepest known point lies in the Mariana Trench."
+  },
+  {
+   "type": "bullets",
+   "title": "Physical characteristics",
+   "bullets": [
+    {
+     "term": "salinity",
+     "text": "Ocean water is distinguished from freshwater by its salinity."
+    },
+    {
+     "term": "thermohaline circulation",
+     "text": "Density differences drive thermohaline circulation, a global conveyor belt of deep-water currents."
+    },
+    {
+     "term": "gyres",
+     "text": "Surface currents form major gyres in each ocean basin."
+    }
+   ],
+   "src": "Physical characteristics",
+   "narration": "Ocean water is distinguished from freshwater by its salinity. Density differences drive thermohaline circulation, a global conveyor belt of deep-water currents. Surface currents form major gyres in each ocean basin, shaped by prevailing winds and the Coriolis effect."
+  },
+  {
+   "type": "list",
+   "title": "Ocean basins",
+   "items": [
+    {
+     "label": "Pacific Ocean",
+     "text": "The largest and deepest basin, with numerous island arcs and deep trenches."
+    },
+    {
+     "label": "Atlantic Ocean",
+     "text": "The basin lies between the Americas and Europe and Africa, with the Mid-Atlantic Ridge down its center."
+    },
+    {
+     "label": "Indian Ocean",
+     "text": "The basin is strongly influenced by seasonal monsoon winds."
+    },
+    {
+     "label": "Southern Ocean",
+     "text": "The Antarctic Circumpolar Current is the strongest current system in the world."
+    },
+    {
+     "label": "Arctic Ocean",
+     "text": "The North Pole sits at its center and is largely covered by sea ice for much of the year."
+    }
+   ],
+   "src": "Ocean basins",
+   "narration": "The Pacific Ocean is the largest and deepest basin. The Atlantic basin lies between the Americas and Europe and Africa, with the Mid-Atlantic Ridge down its center. The Indian Ocean is strongly influenced by seasonal monsoon winds. The Southern Ocean encircles Antarctica, and the Arctic Ocean is centered on the North Pole."
+  },
+  {
+   "type": "bullets",
+   "title": "Marine life",
+   "bullets": [
+    {
+     "term": "phytoplankton",
+     "text": "Phytoplankton, microscopic photosynthetic organisms, form the base of most marine food webs."
+    },
+    {
+     "term": "coral reefs",
+     "text": "Coral reefs, found primarily in tropical shallow waters, are among the most biodiverse ecosystems."
+    },
+    {
+     "term": "chemosynthesis",
+     "text": "In the deep sea, some communities rely on chemosynthesis around hydrothermal vents."
+    }
+   ],
+   "src": "Marine life",
+   "narration": "Oceans support life from the sunlit surface to the abyssal plain. Phytoplankton form the base of most marine food webs. Coral reefs, found primarily in tropical shallow waters, are among the most biodiverse ecosystems. In the deep sea, some communities rely on chemosynthesis around hydrothermal vents."
+  },
+  {
+   "type": "bullets",
+   "title": "Human interaction",
+   "bullets": [
+    {
+     "term": "fisheries",
+     "text": "Marine fisheries provide a significant portion of animal protein consumed worldwide."
+    },
+    {
+     "term": "acidification",
+     "text": "Ocean acidification affects organisms with calcium carbonate shells or skeletons."
+    },
+    {
+     "term": "pollution",
+     "text": "Pollution from plastics, agricultural runoff, and industrial discharge also poses challenges to marine ecosystems."
+    }
+   ],
+   "src": "Human interaction",
+   "narration": "Humans have used oceans for transportation, food, and recreation for millennia. Marine fisheries provide a significant portion of animal protein consumed worldwide. Ocean acidification affects organisms with calcium carbonate shells or skeletons. Pollution from plastics poses challenges to marine ecosystems."
+  },
+  {
+   "type": "definition",
+   "title": "Exploration and science",
+   "term": "Oceanography",
+   "text": "The scientific study of the oceans, encompassing physical, chemical, biological, and geological disciplines.",
+   "src": "Exploration and science",
+   "narration": "Oceanography is the scientific study of the oceans. The field covers physical, chemical, biological, and geological disciplines. Early ocean exploration relied on sounding lines and dredges, while modern research uses research vessels, satellites, and crewed submersibles."
+  },
+  {
+   "type": "quiz",
+   "question": "Ocean water is distinguished from freshwater by which property?",
+   "choices": [
+    "temperature",
+    "salinity",
+    "color"
+   ],
+   "answer": "The property is salinity, which averages about 35 grams of dissolved salts per kilogram of seawater.",
+   "src": "Physical characteristics",
+   "narration": "Ocean water is distinguished from freshwater by one property. The dissolved salts that the sea contains give the answer. The property is salinity, which averages about 35 grams of dissolved salts per kilogram of seawater. Temperature is not the answer here."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Pacific, Atlantic, Indian, Southern, and Arctic Oceans form one interconnected global system.",
+    "Ocean water is saline, and deep ocean waters remain near freezing in most regions.",
+    "Mapping the seafloor remains an ongoing effort."
+   ],
+   "narration": "The Pacific, Atlantic, Indian, Southern, and Arctic Oceans form one interconnected global system. Ocean water is saline, and deep ocean waters remain near freezing in most regions. Mapping the seafloor remains an ongoing effort, with large portions of the deep ocean still poorly charted."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:42",
+  "tries": 1
+ }
+}

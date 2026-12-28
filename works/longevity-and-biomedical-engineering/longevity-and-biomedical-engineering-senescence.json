@@ -1,0 +1,29 @@
+{
+ "id": "longevity-and-biomedical-engineering-senescence",
+ "title": "Senescence",
+ "path": [
+  "Longevity and Biomedical Engineering",
+  "Senescence"
+ ],
+ "tier": "normal",
+ "markdown": "Senescence is the biological process of ageing at the level of cells, tissues and whole organisms. Cells stop dividing but remain alive, while organs lose function and the risk of disease rises. It is studied in gerontology and molecular biology to understand why bodies deteriorate over time.\n\n## What happens inside a cell\n\nA senescent cell stops dividing but stays metabolically active. It often enlarges and flattens, and it releases a mixture of signalling proteins called the senescence-associated secretory phenotype, which can summon immune cells and inflame nearby tissue. DNA damage, shortened telomeres and activated tumour-suppressor pathways such as p53 and p16 can all push a cell into this state. Senescence acts as a barrier against cancer by halting damaged cells before they multiply, but the same cells can harm their neighbours when they accumulate.\n\n## From cells to bodies\n\nIn young animals the immune system clears most senescent cells quickly. With age that clearance slows, and senescent cells build up in skin, fat, arteries and joints. Experiments in mice show that removing these cells with drugs called senolytics can improve physical function and delay some age-related conditions. In humans, senescent cells are found in atherosclerotic plaques, arthritic cartilage and fibrotic lungs. Their secretions can encourage neighbouring cells to stop dividing too, spreading the state through a tissue like a slow signal.\n\n## Hayflick and the division limit\n\nLeonard Hayflick showed in the early 1960s that normal human cells grown in laboratory dishes divide only a finite number of times before stopping. Human fetal fibroblasts typically divide around 40 to 60 times, depending on the donor and conditions, after which they enter senescence. This limit is now linked to telomeres, the protective repeats at chromosome ends that shorten with each division. When telomeres become too short, the cell senses DNA damage and arrests. Cells that bypass this limit, such as many cancer cells, often activate telomerase to rebuild their telomeres.\n\n## Ageing without division\n\nNot all ageing comes from senescent cells. Post-mitotic tissues such as neurons and heart muscle rarely divide, yet they still decline through protein misfolding, mitochondrial damage and loss of cellular waste clearance. Some organisms show negligible senescence, meaning their mortality rate does not rise measurably with age; examples include certain turtles, clams and hydra. Researchers studying these species hope to find mechanisms that could one day inform therapies, though no treatment has yet halted human ageing.\n\n## What researchers target now\n\nLaboratory work focuses on senolytics that kill senescent cells and senomorphics that calm their secretions without removing them. Clinical trials have tested these compounds in conditions such as idiopathic pulmonary fibrosis and diabetic kidney disease, with mixed early results. Clearing senescent cells carries risks, because they also help wound healing and embryonic development. Scientists therefore aim to remove only harmful cells at the right time, rather than suppress senescence entirely.",
+ "related": [
+  "Cellular senescence",
+  "Ageing",
+  "Hayflick limit",
+  "Strategies for engineered negligible senescence",
+  "Biological Clock",
+  "Cell Biology",
+  "Induced pluripotent stem cell",
+  "Blue zone"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/science-method",
+ "created": "2026-12-28 00:29:50",
+ "gate_problems": []
+}

@@ -1,0 +1,25 @@
+{
+ "id": "fruits-and-nuts-ackee",
+ "title": "Ackee",
+ "path": [
+  "Fruits and Nuts",
+  "Fruits",
+  "Ackee"
+ ],
+ "tier": "normal",
+ "markdown": "Ackee (*Blighia sapida*) is a tropical evergreen tree whose fruit is eaten as a vegetable when ripe and is poisonous when unripe. Native to West Africa, it was carried across the Atlantic and became the national fruit of Jamaica, where saltfish and ackee is the national dish. The edible flesh surrounds large black seeds that must never be eaten.\n\n## What the tree looks like\n\nAckee grows to about 10 to 15 metres tall, with a short trunk and a dense, rounded crown. Its leaves are pinnate, meaning each leaf is made of several leaflets arranged along a central stalk, and they are glossy green on top and paler underneath. The tree bears small, fragrant white flowers in clusters. The fruit is a capsule that starts green and turns bright red when mature. At full ripeness it splits open along three seams to reveal three large, glossy black seeds, each partly wrapped in a fleshy, cream-coloured aril. Only this aril is eaten, and only after the pod has opened on its own.\n\n## How the fruit ripens and why it is dangerous\n\nUnripe ackee contains hypoglycin A, a toxin that blocks the body's ability to make glucose from fat. Eating it can cause Jamaican vomiting sickness, with repeated vomiting, low blood sugar, seizures and, in severe cases, death. Children are especially at risk. As the fruit matures on the tree, the level of hypoglycin falls sharply. When the red pod splits open naturally, the aril is generally safe to eat, though the seeds and the reddish membrane around them remain toxic and are discarded. Cooking does not destroy the poison in unripe fruit, so colour and the split of the pod are the only reliable guides.\n\n## From West Africa to Jamaica\n\nThe tree is native to the coastal forests of West Africa, where it grows from Guinea to Cameroon. Enslaved people carried it across the Atlantic on slave ships, and it was established in Jamaica by the eighteenth century. The scientific name honours Captain William Bligh, who sent plants from Jamaica to the Royal Botanic Gardens at Kew in England in 1793. Ackee also took root in other Caribbean islands, in Central America and in parts of Florida, but nowhere else did it become so central to a national cuisine. In Jamaica it grows in gardens, along roadsides and in the wild, and the fruit is harvested by hand when the pods open.\n\n## How it is prepared and eaten\n\nCooks parboil the arils in water, drain them, and then sauté them with salted cod, onions, sweet peppers, Scotch bonnet chilli and black pepper. The dish, saltfish and ackee, is served for breakfast with boiled green bananas, dumplings, fried plantain or breadfruit. The cooked aril is pale yellow and soft, with a mild flavour sometimes compared to scrambled egg. Canned ackee is exported to countries with large Jamaican communities, including the United States, Canada and Britain. Import rules in some countries restrict canned ackee because of the risk that unripe fruit or seed fragments may be included.\n\n## People, trade and protection\n\nJamaica declared ackee and saltfish the national dish, and the fruit appears on coins and in folk songs. The ackee industry supports farmers, processors and exporters, and the Bureau of Standards Jamaica sets rules for canned fruit. The tree is not listed as threatened, and it spreads easily from seed and from discarded fruit. The main danger to consumers is eating fruit that has been forced open before it is ripe, or eating the seeds. Public health campaigns in Jamaica warn people to harvest only pods that have split naturally and to keep children away from unripe fruit.",
+ "related": [
+  "National Dish",
+  "Pear",
+  "Fig",
+  "Mango",
+  "Jackfruit"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 23:29:53",
+ "gate_problems": []
+}

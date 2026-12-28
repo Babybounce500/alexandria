@@ -1,0 +1,229 @@
+{
+ "v": 1,
+ "id": "space-missions-and-spacecraft-hayabusa",
+ "title": "Hayabusa",
+ "hook": "Hayabusa is a Japanese robotic spacecraft that travelled to the near-Earth asteroid Itokawa, collected dust from its surface, and returned the samples to Earth in 2010",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2010",
+     "label": "samples to Earth in"
+    },
+    {
+     "value": "2003",
+     "label": "Aerospace Exploration Agency in , it became the first"
+    },
+    {
+     "value": "535 metres",
+     "label": "a stony asteroid about long that crosses Earth's orbit"
+    },
+    {
+     "value": "2005",
+     "label": "reached Itokawa in September and spent several months mapping"
+    },
+    {
+     "value": "13",
+     "label": "up over Australia on June 2010 as planned, while"
+    }
+   ],
+   "narration": "Hayabusa is a Japanese robotic spacecraft that travelled to the near-Earth asteroid Itokawa, collected dust from its surface, and returned the samples to Earth in 2010."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Hayabusa",
+   "text": "Hayabusa is a Japanese robotic spacecraft that travelled to the near-Earth asteroid Itokawa, collected dust from its surface, and returned the samples to Earth in 2010",
+   "src": "",
+   "narration": "Hayabusa is a Japanese robotic spacecraft that travelled to the near-Earth asteroid Itokawa, collected dust from its surface, and returned the samples to Earth in 2010."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "2010",
+     "what": "Hayabusa is a Japanese robotic spacecraft that travelled to the near-Earth asteroid Itokawa, collected dust from its surface…"
+    },
+    {
+     "when": "2003",
+     "what": "Launched by the Japan Aerospace Exploration Agency in 2003, it became the first mission to bring asteroid material…"
+    },
+    {
+     "when": "2005",
+     "what": "Hayabusa reached Itokawa in September 2005 and spent several months mapping its surface with cameras and a near-infrared…"
+    },
+    {
+     "when": "2014",
+     "what": "Its successor, Hayabusa2, launched in 2014 and returned samples from the carbon-rich asteroid Ryugu in 2020"
+    }
+   ],
+   "narration": "Hayabusa is a Japanese robotic spacecraft that travelled to the near-Earth asteroid Itokawa, collected dust from its surface, and returned the samples to Earth in 2010."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Hayabusa",
+     "text": "Hayabusa is a Japanese robotic spacecraft that travelled to the near-Earth asteroid Itokawa, collected dust from its surface…"
+    },
+    {
+     "term": "Launched",
+     "text": "Launched by the Japan Aerospace Exploration Agency in 2003, it became the first mission to bring asteroid material back to our planet"
+    },
+    {
+     "term": "repeated",
+     "text": "Its flight was marked by repeated failures that nearly ended the mission before it reached home"
+    }
+   ],
+   "src": "",
+   "narration": "Hayabusa is a Japanese robotic spacecraft that travelled to the near-Earth asteroid Itokawa, collected dust from its surface, and returned the samples to Earth in 2010."
+  },
+  {
+   "type": "bullets",
+   "title": "Launch and journey to Itokawa",
+   "bullets": [
+    {
+     "term": "Hayabusa",
+     "text": "Hayabusa lifted off on 9 May 2003 from the Uchinoura Space Centre aboard an M-V rocket"
+    },
+    {
+     "term": "Itokawa",
+     "text": "Its target was Itokawa, a stony asteroid about 535 metres long that crosses Earth's orbit"
+    },
+    {
+     "term": "spacecraft",
+     "text": "The spacecraft used four ion engines, which accelerate charged xenon gas to produce thrust"
+    },
+    {
+     "term": "Ion",
+     "text": "Ion propulsion gives very little force at any moment but can run for months…"
+    }
+   ],
+   "src": "Launch and journey to Itokawa",
+   "narration": "Hayabusa lifted off on 9 May 2003 from the Uchinoura Space Centre aboard an M-V rocket. Its target was Itokawa, a stony asteroid about 535 metres long that crosses Earth's orbit."
+  },
+  {
+   "type": "bullets",
+   "title": "Arrival and trouble at the asteroid",
+   "bullets": [
+    {
+     "term": "Hayabusa",
+     "text": "Hayabusa reached Itokawa in September 2005 and spent several months mapping its surface with cameras and a near-infrared spectrometer"
+    },
+    {
+     "term": "collection",
+     "text": "The asteroid proved to be a rubble pile, a loose collection of boulders and dust rather than solid rock"
+    },
+    {
+     "term": "spacecraft",
+     "text": "In November the spacecraft made two attempts to touch down and fire a small metal pellet into the surface…"
+    },
+    {
+     "term": "Telemetry",
+     "text": "Telemetry was unclear, and controllers could not confirm that the pellet fired or that any sample entered the container"
+    }
+   ],
+   "src": "Arrival and trouble at the asteroid",
+   "narration": "Hayabusa reached Itokawa in September 2005 and spent several months mapping its surface with cameras and a near-infrared spectrometer. The asteroid proved to be a rubble pile, a loose collection of boulders and dust rather than solid rock."
+  },
+  {
+   "type": "bullets",
+   "title": "Failures on the way home",
+   "bullets": [
+    {
+     "term": "Itokawa",
+     "text": "After leaving Itokawa, Hayabusa suffered a cascade of faults"
+    },
+    {
+     "term": "direction",
+     "text": "Its reaction wheels, which keep the craft pointed in the right direction, failed one by one, leaving it to rely on thrusters"
+    },
+    {
+     "term": "Earth",
+     "text": "A fuel leak then depleted much of its propellant, and communication with Earth was lost for about seven weeks in late 2005…"
+    },
+    {
+     "term": "Engineers",
+     "text": "Engineers regained contact and steered the craft using differential thrust from its ion engines, a method not originally intended for navigation"
+    }
+   ],
+   "src": "Failures on the way home",
+   "narration": "After leaving Itokawa, Hayabusa suffered a cascade of faults. Its reaction wheels, which keep the craft pointed in the right direction, failed one by one, leaving it to rely on thrusters."
+  },
+  {
+   "type": "bullets",
+   "title": "Re-entry and the sample capsule",
+   "bullets": [
+    {
+     "term": "Australia",
+     "text": "The main spacecraft burned up over Australia on 13 June 2010 as planned, while a small sample-return capsule separated and parachuted down…"
+    },
+    {
+     "term": "Inside",
+     "text": "Inside, scientists found about 1,500 grains of asteroid dust, each smaller than a millimetre"
+    },
+    {
+     "term": "Laboratory",
+     "text": "Laboratory analysis showed the material matched ordinary chondrite meteorites, confirming a long-suspected link between these common meteorites and S-type asteroids"
+    },
+    {
+     "term": "Itokawa",
+     "text": "The success came despite the craft never being certain it had collected anything at Itokawa"
+    }
+   ],
+   "src": "Re-entry and the sample capsule",
+   "narration": "The main spacecraft burned up over Australia on 13 June 2010 as planned, while a small sample-return capsule separated and parachuted down near Woomera in South Australia."
+  },
+  {
+   "type": "bullets",
+   "title": "What came after",
+   "bullets": [
+    {
+     "term": "Hayabusa",
+     "text": "Hayabusa proved that a spacecraft could rendezvous with a small body, touch down, and return material to Earth"
+    },
+    {
+     "term": "Hayabusa2",
+     "text": "Its successor, Hayabusa2, launched in 2014 and returned samples from the carbon-rich asteroid Ryugu in 2020"
+    },
+    {
+     "term": "demonstrated",
+     "text": "The original mission also demonstrated that ion engines and autonomous navigation could keep a crippled craft alive for years"
+    },
+    {
+     "term": "asteroids",
+     "text": "The returned grains are still studied to learn how asteroids formed and how they have been changed by impacts and radiation"
+    }
+   ],
+   "src": "What came after",
+   "narration": "Hayabusa proved that a spacecraft could rendezvous with a small body, touch down, and return material to Earth. Its successor, Hayabusa2, launched in 2014 and returned samples from the carbon-rich asteroid Ryugu in 2020."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Hayabusa lifted off on 9 May ____ from the Uchinoura Space Centre aboard an M-V rocket.",
+   "answer": "2003 - Hayabusa lifted off on 9 May 2003 from the Uchinoura Space Centre aboard an M-V rocket",
+   "src": "Launch and journey to Itokawa",
+   "narration": "Hayabusa lifted off on 9 May 2003 from the Uchinoura Space Centre aboard an M-V rocket. Its target was Itokawa, a stony asteroid about 535 metres long that crosses Earth's orbit."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Hayabusa is a Japanese robotic spacecraft that travelled to the near-Earth asteroid Itokawa, collected dust from its surface…",
+    "Hayabusa lifted off on 9 May 2003 from the Uchinoura Space Centre aboard an M-V rocket",
+    "Hayabusa reached Itokawa in September 2005 and spent several months mapping its surface with cameras and a near-infrared spectrometer"
+   ],
+   "narration": "Hayabusa is a Japanese robotic spacecraft that travelled to the near-Earth asteroid Itokawa, collected dust from its surface, and returned the samples to Earth in 2010."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-27 20:56:17",
+  "tries": 3
+ }
+}

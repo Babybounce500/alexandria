@@ -1,0 +1,26 @@
+{
+ "id": "headwear-and-footwear-areni-1-shoe",
+ "title": "Areni-1 Shoe",
+ "path": [
+  "Headwear and Footwear",
+  "Shoes",
+  "Areni-1 Shoe"
+ ],
+ "tier": "normal",
+ "markdown": "The Areni-1 shoe is a leather shoe found in a cave in southern Armenia and dated to about 3500 BC. It is one of the oldest known examples of footwear made to fit a foot. Its survival shows how dry cave conditions can preserve organic material for thousands of years.\n\n## Discovery in the cave\n\nArchaeologists found the shoe in 2008 in Areni-1 cave, a limestone site in the Vayots Dzor region of Armenia. It lay in a pit near other plant remains and was preserved by the cave’s cool, dry conditions and a layer of sheep dung that sealed it from air and moisture. Radiocarbon dating of the leather and of grass stuffed inside it placed the object around 3500 BC, making it older than the leather sandals found with Ötzi the Iceman in the Alps. The cave had been used for burial and ritual activity, and the shoe was not simply discarded but placed deliberately in the deposit.\n\n## What the shoe is made of\n\nThe shoe is made from a single piece of cowhide cut into a shape that wraps around the foot. Leather laces pass through eyelets cut along the front opening, allowing the wearer to tighten the fit across the instep. Grass was packed inside, either to keep the shape while the leather dried or to cushion the foot. The sole is not a separate layer stitched on; the same piece of hide forms both the upper and the bottom, folded up at the heel and toe. This one-piece construction is similar to later Balkan footwear known as opanak, though no direct link can be proved from such distant finds.\n\n## How it was worn\n\nThe shoe fits a small adult foot, roughly equivalent to a modern European size 37, and it was shaped for the right foot. The lacing system would have held it snugly without a separate sole, making it suitable for walking on rough ground but offering little protection from sharp stones or wet ground. The grass stuffing may have served as an insole, adding warmth and comfort. Because leather decays quickly in most soils, almost no shoes from this period survive elsewhere, so the Areni-1 shoe offers rare evidence of what ordinary people wore on their feet in the Copper Age.\n\n## Why it matters\n\nBefore this find, the oldest directly dated footwear came from much later periods or from exceptionally dry deserts. The Areni-1 shoe shows that people in the Armenian highlands were already cutting, shaping and lacing leather into fitted shoes more than five thousand years ago. It also demonstrates that cave archaeology can preserve objects that vanish from open-air sites. The shoe is now kept at the History Museum of Armenia in Yerevan, where it is studied alongside other finds from the cave, including evidence of early winemaking.",
+ "related": [
+  "Opanak",
+  "Sandal",
+  "Shoelaces",
+  "Shoe Size"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:52:37",
+ "gate_problems": []
+}

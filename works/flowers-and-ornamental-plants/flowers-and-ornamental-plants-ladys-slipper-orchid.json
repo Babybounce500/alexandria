@@ -1,0 +1,25 @@
+{
+ "id": "flowers-and-ornamental-plants-ladys-slipper-orchid",
+ "title": "Lady's Slipper Orchid",
+ "path": [
+  "Flowers and Ornamental Plants",
+  "Species and Groups",
+  "Lady's Slipper Orchid"
+ ],
+ "tier": "normal",
+ "markdown": "Lady's slipper orchids are perennial herbs whose pouch-shaped lower petal traps insects until they brush past the flower's reproductive parts. The group includes about fifty species across the Northern Hemisphere, from Europe and North America to parts of Asia. In Britain, the yellow lady's slipper (*Cypripedium calceolus*) once grew at only a single wild site by the late twentieth century. Its rarity made it one of the most closely watched wildflowers in Europe.\n\n## The trap flower\n\nThe pouch is not a nectar store but a one-way passage. An insect enters through a slit at the front, drawn by colour and scent, and finds no reward inside. The only exit is a narrow route at the back of the pouch, past the stigma and then the anthers. Pollen sticks to the visitor's back on the way out, and if the insect already carries pollen from another flower, it is deposited on the stigma first. This mechanism prevents self-fertilisation in most species. The trap works only because the insect is strong enough to push through the exit; smaller insects often die inside.\n\n## Leaves, roots and slow growth\n\nMost lady's slippers grow from fleshy rhizomes rather than bulbs, sending up one or two stems each spring. The leaves are broad, pleated and hairy, and they die back in autumn in temperate species. A seed is almost dust-like and contains no food store, so it can germinate only if a suitable fungus invades it and supplies nutrients. This partnership, called mycorrhiza, continues for years before the plant flowers. Some species take more than a decade from seed to first bloom, and individual clumps can live for many decades if undisturbed.\n\n## Species and where they grow\n\nThe yellow lady's slipper grows across Europe and northern Asia in chalky woodland and open scrub. The pink lady's slipper (*Cypripedium acaule*) is common in acidic pine forests of eastern North America, while the showy lady's slipper (*Cypripedium reginae*) prefers wet, calcareous meadows farther north. Tropical Asian species in the related genus *Paphiopedilum* grow on limestone cliffs or as epiphytes on trees, and their brightly coloured pouches have made them popular in cultivation. Habitat loss and collecting have reduced wild populations across much of the range.\n\n## Nearly lost in Britain\n\nBy the 1970s, the British yellow lady's slipper survived at just one site in northern England, a single clump that had dwindled to one flowering stem. Collectors in the nineteenth and early twentieth centuries had dug up plants for gardens, and changes in woodland management closed the light gaps the species needs. Botanists began hand-pollinating the remaining flower and protecting the site from visitors. Seedlings raised at the Royal Botanic Gardens, Kew, were replanted at the original site and at a few carefully chosen reserves from the 1990s onward. The species remains critically endangered in Britain, though the wild population now numbers several hundred plants.\n\n## People and protection\n\nThe genus name *Cypripedium* comes from Greek words meaning \"Venus's slipper\", and the flowers have appeared in herbals since the sixteenth century. Victorian gardeners prized them, and wild plants were collected in large numbers. In North America, several states list the pink and showy lady's slippers as protected, and digging them on public land is illegal. International trade in wild-collected plants is controlled under CITES, the convention that regulates trade in endangered species. Climate change, deer browsing and the loss of open woodland still threaten many populations, and reintroduction succeeds only where the right soil fungi are present.",
+ "related": [
+  "Darwin's Orchid",
+  "Carrion Flower",
+  "Flowers and Ornamental Plants",
+  "Common Snowdrop",
+  "Foxglove"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 19:23:20",
+ "gate_problems": []
+}

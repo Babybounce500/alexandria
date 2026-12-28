@@ -1,0 +1,173 @@
+{
+ "v": 1,
+ "id": "languages-and-linguistics-grammatical-case",
+ "title": "Grammatical Case",
+ "hook": "Grammatical case is the system by which nouns, pronouns and adjectives change form to show their role in a sentence, such as subject, object or possessor",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Grammatical Case",
+   "text": "Grammatical case is the system by which nouns, pronouns and adjectives change form to show their role in a sentence, such as subject, object or possessor",
+   "src": "",
+   "narration": "Grammatical case is the system by which nouns, pronouns and adjectives change form to show their role in a sentence, such as subject, object or possessor."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Grammatical",
+     "text": "Grammatical case is the system by which nouns, pronouns and adjectives change form to show their role in a sentence…"
+    },
+    {
+     "term": "English",
+     "text": "English keeps only faint traces of it, mainly in pronouns like he and him, while languages such as Latin…"
+    },
+    {
+     "term": "English",
+     "text": "It is distinct from word order, which English relies on instead"
+    }
+   ],
+   "src": "",
+   "narration": "Grammatical case is the system by which nouns, pronouns and adjectives change form to show their role in a sentence, such as subject, object or possessor."
+  },
+  {
+   "type": "bullets",
+   "title": "How case marks roles",
+   "bullets": [
+    {
+     "term": "",
+     "text": "In Latin the word puella means girl"
+    },
+    {
+     "term": "Puella",
+     "text": "In the sentence Puella amat puerum, puella carries the nominative ending -a and marks the girl as the subject who loves…"
+    },
+    {
+     "term": "Swap",
+     "text": "Swap the endings and the meaning reverses: Puer amat puellam means the boy loves the girl"
+    },
+    {
+     "term": "English",
+     "text": "English cannot do this with nouns; it must keep the order subject-verb-object…"
+    }
+   ],
+   "src": "How case marks roles",
+   "narration": "In Latin the word puella means girl. In the sentence Puella amat puerum, puella carries the nominative ending -a and marks the girl as the subject who loves, while puerum carries the accusative ending -um and marks the boy as the object being loved."
+  },
+  {
+   "type": "bullets",
+   "title": "Case in English pronouns",
+   "bullets": [
+    {
+     "term": "Modern English",
+     "text": "Modern English has largely lost noun case, but personal pronouns still show three forms"
+    },
+    {
+     "term": "subject",
+     "text": "The subject form I appears in I saw her, while the object form me appears in She saw me"
+    },
+    {
+     "term": "That",
+     "text": "The possessive form mine appears in That book is mine, and my appears before a noun, as in My book"
+    },
+    {
+     "term": "Who",
+     "text": "Who and whom follow the same split: Who called?"
+    }
+   ],
+   "src": "Case in English pronouns",
+   "narration": "Modern English has largely lost noun case, but personal pronouns still show three forms. The subject form I appears in I saw her, while the object form me appears in She saw me."
+  },
+  {
+   "type": "bullets",
+   "title": "Rich case systems",
+   "bullets": [
+    {
+     "term": "Finnish",
+     "text": "Finnish has fifteen cases, including the nominative, genitive, partitive and six locative cases"
+    },
+    {
+     "term": "nominative",
+     "text": "The word talo means house in the nominative, talon means of the house in the genitive…"
+    },
+    {
+     "term": "Russian",
+     "text": "Russian uses six cases, and the word stol, table, becomes stola in the genitive and stole in the prepositional case after the…"
+    },
+    {
+     "term": "German",
+     "text": "German marks four cases on articles and adjectives, so der Mann is the subject in Der Mann beißt den Hund…"
+    }
+   ],
+   "src": "Rich case systems",
+   "narration": "Finnish has fifteen cases, including the nominative, genitive, partitive and six locative cases. The word talo means house in the nominative, talon means of the house in the genitive, and talossa means in the house in the inessive case."
+  },
+  {
+   "type": "bullets",
+   "title": "Where case came from",
+   "bullets": [
+    {
+     "term": "Case",
+     "text": "Case systems developed gradually as languages changed, rather than being invented by a single person"
+    },
+    {
+     "term": "Ancient",
+     "text": "Ancient grammarians such as Panini, working in India around the fourth century BCE, described the Sanskrit case system in detail…"
+    },
+    {
+     "term": "Greek and Latin",
+     "text": "Greek and Latin grammarians later described their own languages in similar terms"
+    },
+    {
+     "term": "French",
+     "text": "As Vulgar Latin evolved into French, Spanish and Italian, most noun case endings wore away…"
+    }
+   ],
+   "src": "Where case came from",
+   "narration": "Case systems developed gradually as languages changed, rather than being invented by a single person. Ancient grammarians such as Panini, working in India around the fourth century BCE, described the Sanskrit case system in detail, naming eight cases including the nominative, accusative, instrumental and locative."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and misunderstandings",
+   "bullets": [
+    {
+     "term": "Case",
+     "text": "Case is not the same as grammatical gender, which sorts nouns into classes such as masculine, feminine and neuter…"
+    },
+    {
+     "term": "Latin",
+     "text": "Latin puella is feminine and nominative, so one form carries two kinds of information"
+    },
+    {
+     "term": "Case",
+     "text": "Case is also not the same as thematic role, such as agent or patient, because one case can express several roles: the…"
+    },
+    {
+     "term": "Basque and Georgian",
+     "text": "Some languages, such as Basque and Georgian, use ergative case, marking the subject of a transitive verb differently from the subject of…"
+    }
+   ],
+   "src": "Limits and misunderstandings",
+   "narration": "Case is not the same as grammatical gender, which sorts nouns into classes such as masculine, feminine and neuter, although a single word ending often encodes both at once."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Grammatical case is the system by which nouns, pronouns and adjectives change form to show their role in a sentence…",
+    "In Latin the word puella means girl",
+    "Modern English has largely lost noun case, but personal pronouns still show three forms"
+   ],
+   "narration": "Grammatical case is the system by which nouns, pronouns and adjectives change form to show their role in a sentence, such as subject, object or possessor."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 01:13:24",
+  "tries": 0,
+  "noquiz": true
+ }
+}

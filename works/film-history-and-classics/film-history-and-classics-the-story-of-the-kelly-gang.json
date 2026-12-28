@@ -1,0 +1,27 @@
+{
+ "id": "film-history-and-classics-the-story-of-the-kelly-gang",
+ "title": "The Story of the Kelly Gang",
+ "path": [
+  "Film History and Classics",
+  "Silent Era",
+  "The Story of the Kelly Gang"
+ ],
+ "tier": "normal",
+ "markdown": "The Story of the Kelly Gang is an Australian silent film released in Melbourne in December 1906. It follows the bushranger Ned Kelly and his gang as they rob banks, evade police and make a last stand at Glenrowan. Running about an hour, it is one of the earliest multi-reel narrative films ever made.\n\n## Making the film\n\nThe film was produced by the Tait brothers—John, Nevin, Frank and Dan—who ran a concert and exhibition business in Melbourne. They hired Charles Tait, a brother in the family, to direct. Shooting took place around Heidelberg and other outer suburbs of Melbourne during 1906. The budget was roughly £1,000, a large sum for a film at that time. The cast included Frank Mills as Ned Kelly. The film ran about six reels, or roughly sixty minutes at the projection speed of the day. It premiered at the Athenaeum Hall in Melbourne on 26 December 1906 and was shown in Sydney the following month. Contemporary advertisements described it as the longest film ever made.\n\n## What happens on screen\n\nThe story opens with the Kelly family at their selection and moves through the shooting of a policeman at Stringybark Creek, the hold-ups at Euroa and Jerilderie, and the siege at Glenrowan, where the gang wore home-made armour. Scenes include the train being derailed, the burning of the Glenrowan hotel and the capture of Ned Kelly. Intertitles explained the action, and live music accompanied the screenings. The film ended with Kelly being led away to trial. It drew on press reports and on memories still fresh in Victoria, where Kelly had been hanged in 1880.\n\n## Success, bans and loss\n\nThe film played to full houses in Melbourne and toured regional Victoria and New South Wales. It was also shown in England. Some authorities objected to its content. Benalla banned it in 1907, and the New South Wales government prohibited bushranger films in 1912, partly because they were thought to glorify outlaws. Most of the footage was lost over the following decades. A fragment was found in the 1970s, and more material surfaced in the United Kingdom in 2006. The National Film and Sound Archive in Canberra has restored the surviving footage, which runs about seventeen minutes.\n\n## Why it matters\n\nThe Story of the Kelly Gang is one of the earliest feature-length fiction films, made before D. W. Griffith's longer works and before the Italian epics of 1914. It showed that an audience would pay for a long, continuous story rather than a short novelty. Its success encouraged Australian producers to make more bushranger films in the years before the First World War. UNESCO added it to the Memory of the World Register in 2007.",
+ "related": [
+  "The Great Train Robbery (1903 Film)",
+  "Lost Film",
+  "The Cabinet of Dr. Caligari",
+  "Nosferatu",
+  "Battleship Potemkin"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/work-text",
+ "created": "2026-12-27 23:49:54",
+ "gate_problems": []
+}

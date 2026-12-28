@@ -1,0 +1,20 @@
+{
+ "id": "algorithms-and-data-structures-core-binary-search-algorithm",
+ "title": "Binary search algorithm",
+ "path": [
+  "Algorithms and Data Structures Core",
+  "Binary search algorithm"
+ ],
+ "tier": "normal",
+ "markdown": "Binary search is an algorithm that finds a target value inside a sorted list by repeatedly discarding half of the remaining candidates. It compares the target with the middle item and keeps only the half where the value could lie. The method was published by John Mauchly in 1946 as part of early work on electronic computing.\n\n## How the search narrows\n\nThe list must be sorted in ascending or descending order before the search starts. The algorithm marks the first and last positions of the search range, then finds the middle position. If the middle item equals the target, the search ends. If the target is smaller, the last position moves to just before the middle; if larger, the first position moves to just after it. Each step halves the range, so a list of one million items needs at most twenty comparisons. A search for 7 in the list 2, 4, 6, 8, 10 first checks 6, then moves right to 8, then left to 7.\n\n## Iterative and recursive forms\n\nA programmer can write the loop with two changing indices, low and high, repeating until low passes high. This iterative version uses a fixed amount of memory. A recursive version calls itself on the left or right half and returns the result upward. Each call adds a frame to the call stack, so deep searches use more memory. Both forms give the same answer on the same input, and neither changes the original list. The recursive form often reads more naturally, while the iterative form avoids the overhead of repeated function calls.\n\n## What can go wrong\n\nComputing the middle as the sum of low and high divided by two can overflow when the indices are large, because the sum may exceed the largest integer the computer can store. A safer formula is low plus the difference between high and low, divided by two. An off-by-one error in moving the bounds can leave the target outside the final range or make the loop run forever. The algorithm also fails silently on an unsorted list: it may report that a present item is missing, or find an item that is not the one requested.\n\n## Cost and limits\n\nBinary search runs in logarithmic time, written as O(log n), meaning the number of steps grows slowly as the list grows. It beats linear search, which checks every item and can take n steps. The cost is the requirement that the list stay sorted. Inserting a new item into a sorted array means shifting later items, which takes linear time. For data that changes often, structures such as a balanced binary search tree or a skip list keep order while allowing fast insertion and lookup. Binary search works best on arrays where any position can be reached directly.\n\n## Where it is used\n\nCompilers use it to find symbols in sorted tables, and databases use it inside sorted indexes to locate records. It appears in spell checkers that scan ordered word lists and in numerical methods that narrow an interval containing a root. The same halving idea underlies divide-and-conquer algorithms such as merge sort and quicksort, which split a problem into smaller parts. Related: Binary search tree | Divide-and-conquer algorithm | Skip list | Sorting algorithm",
+ "related": [],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/technique-craft",
+ "created": "2026-12-28 00:51:26",
+ "gate_problems": []
+}

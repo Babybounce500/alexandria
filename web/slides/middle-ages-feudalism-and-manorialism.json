@@ -1,0 +1,155 @@
+{
+ "v": 1,
+ "id": "middle-ages-feudalism-and-manorialism",
+ "title": "Feudalism and Manorialism",
+ "hook": "Feudal oaths and manorial labor structured medieval life, though the terms were coined long after the period.",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "Feudalism and manorialism",
+   "term": "Feudalism",
+   "text": "A system that governed relationships among the military elite through the exchange of land for service.",
+   "src": "Origins and development",
+   "narration": "Feudalism governed relationships among the military elite through the exchange of land for service. Manorialism organized the production of agricultural goods on estates worked by dependent peasants. The two systems operated at different social levels and did not always coincide."
+  },
+  {
+   "type": "timeline",
+   "title": "Origins of feudal bonds",
+   "events": [
+    {
+     "when": "eighth and ninth centuries",
+     "what": "Frankish kings granted benefices to vassals for military support"
+    },
+    {
+     "when": "ninth century",
+     "what": "Collapse of Carolingian authority let local lords assume functions"
+    },
+    {
+     "when": "eleventh century",
+     "what": "Personal bonds of homage and fealty became widespread"
+    }
+   ],
+   "src": "Origins and development",
+   "narration": "Elements of feudal relationships can be traced to the Frankish kingdoms of the eighth and ninth centuries. The practice expanded after the collapse of Carolingian authority in the ninth century. By the eleventh century, these personal bonds of homage and fealty had become widespread across Western Europe."
+  },
+  {
+   "type": "process",
+   "title": "Homage and fief",
+   "steps": [
+    {
+     "head": "Oath",
+     "text": "A vassal swore an oath of fealty to a lord."
+    },
+    {
+     "head": "Fief",
+     "text": "The vassal received land or its revenue in exchange for service."
+    },
+    {
+     "head": "Homage",
+     "text": "The vassal placed his hands between those of the lord, symbolizing submission."
+    }
+   ],
+   "src": "Feudal bonds and vassalage",
+   "narration": "Feudalism centered on the personal relationship between lord and vassal. A vassal swore an oath of fealty and received a fief, typically land. The ceremony of homage involved the vassal placing his hands between those of the lord, symbolizing submission and protection."
+  },
+  {
+   "type": "compare",
+   "title": "Peasant status",
+   "columns": [
+    {
+     "head": "Free tenants",
+     "points": [
+      "Held land for rent",
+      "Were not bound to the manor",
+      "Paid rent for their holdings"
+     ]
+    },
+    {
+     "head": "Unfree peasants",
+     "points": [
+      "Described as villeins or serfs",
+      "Could not leave without permission",
+      "Held customary rights to cultivate strips"
+     ]
+    }
+   ],
+   "src": "The manor and peasant labor",
+   "narration": "Manorialism organized everyday agricultural production. The status of peasants varied. Some were free tenants who held land for rent, while unfree peasants, often described as villeins or serfs, were bound to the manor and subject to the lord's jurisdiction."
+  },
+  {
+   "type": "list",
+   "title": "Church, towns, and regions",
+   "items": [
+    {
+     "label": "Church",
+     "text": "Bishops and abbots held fiefs and managed manors worked by peasant labor."
+    },
+    {
+     "label": "Towns",
+     "text": "Towns in northern Italy and Flanders operated outside the manorial economy."
+    },
+    {
+     "label": "Eastern Europe",
+     "text": "Manorialism expanded between the fourteenth and sixteenth centuries as nobles built large estates."
+    }
+   ],
+   "src": "Church, towns, and regional variation",
+   "narration": "The Church was both a landowner and a participant in feudal and manorial structures. Feudalism was weakest in regions with strong urban traditions or centralized monarchies. In eastern Europe, manorialism expanded later, as nobles established large estates dependent on coerced peasant labor."
+  },
+  {
+   "type": "bullets",
+   "title": "Decline and transformation",
+   "bullets": [
+    {
+     "term": "Money",
+     "text": "Rising money economies weakened both systems from the twelfth century onward."
+    },
+    {
+     "term": "Scutage",
+     "text": "Vassals substituted monetary payments for military service, known as scutage in England."
+    },
+    {
+     "term": "Serfdom",
+     "text": "Serfdom had largely disappeared in western Europe by the fifteenth century."
+    }
+   ],
+   "src": "Transformation and decline",
+   "narration": "From the twelfth century onward, the rise of money economies weakened both systems. Vassals substituted monetary payments for military service, a practice known as scutage in England. Serfdom had largely disappeared in western Europe by the fifteenth century."
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "The term feudalism was coined by early modern lawyers and historians, not by medieval people.",
+   "src": "Origins and development",
+   "narration": "The term feudalism was coined by early modern lawyers and historians rather than used by medieval people. Many historians now argue that the label presents a neater picture than the sources support. Some prefer to avoid it."
+  },
+  {
+   "type": "quiz",
+   "question": "What did a vassal receive in exchange for service?",
+   "choices": [
+    "A fief of land or its revenue",
+    "A tax-free estate",
+    "Papal forgiveness"
+   ],
+   "answer": "A vassal received a fief, typically land or the revenue from land, in exchange for military service.",
+   "src": "Feudal bonds and vassalage",
+   "narration": "This quiz tests the core exchange of feudal bonds. A vassal received a fief, typically land or the revenue from land. In return, the vassal provided armed service and attendance at the lord's court."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Feudal bonds linked lords and vassals through land granted for military service.",
+    "Manorial labor organized rural production on estates worked by dependent peasants.",
+    "Money economies and royal courts slowly transformed both systems over several centuries."
+   ],
+   "narration": "Feudal bonds linked lords and vassals through land granted for military service. Manorial labor organized rural production on estates worked by dependent peasants. Money economies and royal courts slowly transformed both systems over several centuries."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:44",
+  "tries": 1
+ }
+}

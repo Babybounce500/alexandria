@@ -1,0 +1,36 @@
+{
+ "id": "artificial-intelligence-mathematics-for-ai-probability-theory",
+ "title": "Probability Theory",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T17:14:09Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Probability_theory",
+ "wikipediaTitle": "Probability theory",
+ "file": "File:Standard deviation diagram micro.svg",
+ "w": 960,
+ "h": 480,
+ "license": "CC BY-SA 3.0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Standard_deviation_diagram_micro.svg/960px-Standard_deviation_diagram_micro.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Standard_deviation_diagram_micro.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+ "usageTerms": "Creative Commons Attribution-Share Alike 3.0",
+ "author": "Ainali",
+ "credit": "Own work",
+ "description": "Standard deviation",
+ "date": "2007-11-25",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: Ainali, CC BY-SA 3.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Standard_deviation_diagram_micro.svg",
+ "origW": 400,
+ "origH": 200,
+ "mime": "image/svg+xml",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [],
+ "rejected": [
+  {
+   "file": "File:Gaussian distribution 2.jpg",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY-SA 3.0"
+  }
+ ]
+}

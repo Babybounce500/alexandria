@@ -1,0 +1,183 @@
+{
+ "v": 1,
+ "id": "biology-and-nature-botany",
+ "title": "Botany",
+ "hook": "Botany studies plants, fungi, algae, and related organisms, from microscopic algae to giant trees.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "BCE",
+     "label": "Theophrastus wrote treatises on plants in the fourth century BCE"
+    },
+    {
+     "value": "Linnaeus",
+     "label": "Carl Linnaeus introduced a binomial system of nomenclature"
+    },
+    {
+     "value": "DNA",
+     "label": "The discovery of DNA structure transformed botany"
+    }
+   ],
+   "narration": "The facts below anchor this overview of botany. Theophrastus wrote treatises on plants in the fourth century BCE. Carl Linnaeus introduced a binomial system of nomenclature. The discovery of DNA structure transformed botany into a discipline that studies plants at genetic levels."
+  },
+  {
+   "type": "bullets",
+   "title": "Early botanical knowledge",
+   "bullets": [
+    {
+     "term": "Theophrastus",
+     "text": "Theophrastus, a Greek philosopher and pupil of Aristotle, wrote treatises on plants."
+    },
+    {
+     "term": "compound microscope",
+     "text": "The invention of the compound microscope allowed scientists to observe plant cells."
+    },
+    {
+     "term": "Linnaeus",
+     "text": "Carl Linnaeus introduced a binomial system of nomenclature in the eighteenth century."
+    }
+   ],
+   "src": "History",
+   "narration": "Early botanical knowledge emerged in ancient civilizations where plants were classified for medicinal and agricultural use. Theophrastus, a Greek philosopher and pupil of Aristotle, wrote treatises on plants. The invention of the compound microscope allowed scientists to observe plant cells. Carl Linnaeus introduced a binomial system of nomenclature."
+  },
+  {
+   "type": "bullets",
+   "title": "Plant anatomy and morphology",
+   "bullets": [
+    {
+     "term": "xylem",
+     "text": "Vascular plants possess xylem, which transports water and dissolved minerals from roots to shoots."
+    },
+    {
+     "term": "phloem",
+     "text": "Vascular plants possess phloem, which distributes sugars produced during photosynthesis."
+    },
+    {
+     "term": "Leaves",
+     "text": "Leaves are the primary photosynthetic organs in most plants."
+    },
+    {
+     "term": "Flowers",
+     "text": "Flowers are reproductive structures in angiosperms."
+    }
+   ],
+   "src": "Plant Anatomy and Morphology",
+   "narration": "Vascular plants possess xylem, which transports water and dissolved minerals from roots to shoots. Vascular plants possess phloem, which distributes sugars produced during photosynthesis. Leaves are the primary photosynthetic organs in most plants. Flowers are reproductive structures in angiosperms."
+  },
+  {
+   "type": "bullets",
+   "title": "Plant physiology",
+   "bullets": [
+    {
+     "term": "Photosynthesis",
+     "text": "Photosynthesis occurs in chloroplasts, where light energy converts carbon dioxide and water into glucose and oxygen."
+    },
+    {
+     "term": "Respiration",
+     "text": "Respiration takes place in mitochondria, breaking down sugars to release energy."
+    },
+    {
+     "term": "Transpiration",
+     "text": "Transpiration, the loss of water vapor through stomata, helps drive the upward movement of water."
+    }
+   ],
+   "src": "Plant Physiology",
+   "narration": "Photosynthesis occurs in chloroplasts, where light energy converts carbon dioxide and water into glucose and oxygen. Respiration takes place in mitochondria, breaking down sugars to release energy. Transpiration, the loss of water vapor through stomata, helps drive the upward movement of water. Plants also respond to light, gravity, and touch."
+  },
+  {
+   "type": "list",
+   "title": "Major plant groups",
+   "items": [
+    {
+     "label": "Bryophytes",
+     "text": "Bryophytes, such as mosses, hornworts, and liverworts, are non-vascular and reproduce via spores."
+    },
+    {
+     "label": "Pteridophytes",
+     "text": "Pteridophytes, including ferns and horsetails, have vascular tissues."
+    },
+    {
+     "label": "Gymnosperms",
+     "text": "Gymnosperms, such as conifers, cycads, and ginkgo, produce seeds that are not enclosed in an ovary."
+    },
+    {
+     "label": "Angiosperms",
+     "text": "Angiosperms, or flowering plants, are the most diverse group."
+    }
+   ],
+   "src": "Plant Taxonomy and Systematics",
+   "narration": "Bryophytes, such as mosses, hornworts, and liverworts, are non-vascular and reproduce via spores. Pteridophytes, including ferns and horsetails, have vascular tissues. Gymnosperms, such as conifers, cycads, and ginkgo, produce seeds that are not enclosed in an ovary. Angiosperms, or flowering plants, are the most diverse group."
+  },
+  {
+   "type": "bullets",
+   "title": "Economic and Applied Botany",
+   "bullets": [
+    {
+     "term": "Staple crops",
+     "text": "Staple crops such as wheat, rice, maize, and potatoes provide the foundation of human nutrition."
+    },
+    {
+     "term": "Medicinal plants",
+     "text": "Medicinal plants yield compounds used in pharmaceuticals, including alkaloids, glycosides, and essential oils."
+    },
+    {
+     "term": "Forestry",
+     "text": "Forestry manages tree populations for timber and conservation."
+    }
+   ],
+   "src": "Economic and Applied Botany",
+   "narration": "Economic botany studies plants used by humans for food, medicine, fiber, timber, fuel, and other purposes. Staple crops such as wheat, rice, maize, and potatoes provide the foundation of human nutrition. Medicinal plants yield compounds used in pharmaceuticals. Forestry manages tree populations for timber and conservation."
+  },
+  {
+   "type": "bullets",
+   "title": "Ecology and Conservation",
+   "bullets": [
+    {
+     "term": "Conservation botany",
+     "text": "Conservation botany addresses threats to plant diversity, including habitat destruction and overharvesting."
+    },
+    {
+     "term": "Botanical gardens",
+     "text": "Botanical gardens, seed banks, and protected areas preserve rare and endangered species."
+    },
+    {
+     "term": "Restoration ecology",
+     "text": "Restoration ecology uses native plants to rehabilitate degraded ecosystems."
+    }
+   ],
+   "src": "Ecology and Conservation",
+   "narration": "Plant ecology examines how plants interact with each other and with their physical environment. Conservation botany addresses threats to plant diversity, including habitat destruction and overharvesting. Botanical gardens, seed banks, and protected areas preserve rare and endangered species. Restoration ecology uses native plants to rehabilitate degraded ecosystems."
+  },
+  {
+   "type": "quiz",
+   "question": "Transpiration describes which process in plants?",
+   "choices": [
+    "loss of water vapor through stomata",
+    "conversion of light into glucose",
+    "transport of sugars by phloem"
+   ],
+   "answer": "Transpiration is the loss of water vapor through stomata, which helps drive the upward movement of water.",
+   "src": "Plant Physiology",
+   "narration": "Transpiration, the loss of water vapor through stomata, helps drive the upward movement of water. Photosynthesis occurs in chloroplasts, where light energy converts carbon dioxide and water into glucose and oxygen. Respiration takes place in mitochondria, breaking down sugars to release energy."
+  },
+  {
+   "type": "summary",
+   "title": "Key takeaways",
+   "points": [
+    "Botany studies plant structure, growth, reproduction, metabolism, and evolutionary relationships.",
+    "Plants form the base of most terrestrial food webs.",
+    "Because many plant species remain undescribed, fieldwork and taxonomic research are essential."
+   ],
+   "narration": "Botany studies plant structure, growth, reproduction, metabolism, and evolutionary relationships. Plants form the base of most terrestrial food webs. Because many plant species remain undescribed, fieldwork and taxonomic research are essential. These insights support agriculture, medicine, and conservation."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:39",
+  "tries": 1
+ }
+}

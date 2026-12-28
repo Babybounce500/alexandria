@@ -1,0 +1,28 @@
+{
+ "id": "fairy-tales-and-folktales-vasilisa-the-beautiful",
+ "title": "Vasilisa the Beautiful",
+ "path": [
+  "Fairy Tales and Folktales",
+  "Tales",
+  "Vasilisa the Beautiful"
+ ],
+ "tier": "normal",
+ "markdown": "Vasilisa the Beautiful is a Russian fairy tale about a girl who survives a visit to the forest witch Baba Yaga with the help of a magical doll given to her by her dying mother. The story was first printed in the 1860s from a tale told by a peasant storyteller in Arkhangelsk province. It mixes household cruelty, forest danger and a test of courage into one of the best-known Russian wonder tales.\n\n## A mother's gift and a stepmother's house\n\nVasilisa lives with her merchant father until her mother dies. On her deathbed the mother gives her a small wooden doll and tells her to feed it and ask its advice in secret. After the father remarries, Vasilisa's new stepmother and two daughters treat her as a servant, giving her the hardest chores and locking her away at night. The doll comes alive when Vasilisa feeds it a crumb and pours a drop of drink, and it performs the tasks for her while she rests. When the stepmother sends Vasilisa into the dark forest at night to fetch light from Baba Yaga, the doll again guides her through the woods and warns her what to say.\n\n## The hut on chicken legs\n\nBaba Yaga lives in a hut that stands on chicken legs and is surrounded by a fence made of human bones topped with skulls. She agrees to give Vasilisa fire only if the girl completes impossible tasks by morning: sorting a measure of poppy seeds from dust, separating rotten corn from good, and cleaning the hut and yard. The doll does the work while Vasilisa sleeps. At dawn Baba Yaga returns in her mortar, driving with a pestle and sweeping away her tracks with a broom. She is angry that the tasks are done, but she cannot punish Vasilisa because the girl has not broken any rule. She gives her a skull with burning eyes that lights the way home.\n\n## The skull lantern and what follows\n\nThe skull lantern burns the stepmother and her daughters to ashes when Vasilisa brings it into the house. Vasilisa then moves to the city and finds work spinning flax for an old woman. She spins such fine thread that no weaver can handle it, so she weaves the linen herself and the old woman sells it at market. The tsar sees the linen, asks who made it, and summons Vasilisa. He marries her, and she brings the old woman and her father to live with her in the palace. The doll is put away, no longer needed.\n\n## How the tale was recorded\n\nThe folklorist Alexander Afanasyev published the story in the 1860s as part of his eight-volume collection of Russian folk tales. He heard it from a storyteller in the northern province of Arkhangelsk, where many old tales were still told aloud in peasant homes. Afanasyev printed it in Russian, and later translators rendered it into English and other languages. Scholars compare it with other tales in which a heroine visits a dangerous helper and receives a magical object, but they do not agree on how old the story is or where it first took shape.\n\n## Doll, skull and forest witch\n\nThe doll stands for a mother's protection after death, speaking only when fed and trusted. The skull lantern is light that kills cruelty, turning the stepmother's house into ash. Baba Yaga is not simply evil: she tests Vasilisa, rewards obedience and refuses to harm someone who has done no wrong. Readers have read the tale as a lesson in patience, as a story of female cleverness, and as a survival story in which a child outlasts adults who mean her harm.",
+ "related": [
+  "Tatterhood",
+  "Cinderella",
+  "Doll",
+  "The Fisherman and His Wife",
+  "Puss in Boots",
+  "Jack and the Beanstalk"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/work-text",
+ "created": "2026-12-27 23:45:56",
+ "gate_problems": []
+}

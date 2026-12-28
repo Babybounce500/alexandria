@@ -1,0 +1,28 @@
+{
+ "id": "dogs-cats-and-companion-animals-crickets-as-pets",
+ "title": "Crickets as Pets",
+ "path": [
+  "Dogs, Cats and Companion Animals",
+  "Other Companions",
+  "Crickets as Pets"
+ ],
+ "tier": "normal",
+ "markdown": "Crickets kept as pets are small singing insects housed in cages or gourds and valued for their chirping. The practice is strongest in China and Japan, where people have kept crickets indoors for centuries, often listening to them in autumn. Owners provide food, water and shelter, and some also train males to fight. The hobby blends quiet companionship with seasonal ritual.\n\n## The singing insect\n\nMale crickets produce sound by rubbing the ridged edge of one forewing against the other, a process called stridulation. The common field cricket sings most actively at night, and its call attracts females and warns off rivals. In captivity, a male may sing for hours if the temperature stays warm enough. The pitch and rhythm vary by species, and experienced listeners can tell one kind from another by ear alone.\n\n## Housing and daily care\n\nIn China, crickets are often kept in small gourds or ceramic jars with a narrow opening, while Japanese keepers traditionally use wooden or bamboo cages. The inside is lined with soil or sand so a female can lay eggs, and a piece of carrot, apple or fish flakes provides food and moisture. Owners cover the container at night to encourage singing and uncover it in the morning. A cricket lives only a few months as an adult, so keepers often raise new ones from eggs each year.\n\n## Cricket fighting\n\nIn parts of China, especially Shanghai and nearby provinces, owners pit male crickets against each other in short bouts. Before a match, the insects are weighed and matched by size, and their antennae are tickled with a straw to rouse them. The fight ends when one cricket retreats or is overturned, and owners may bet small sums on the outcome. The practice dates back at least to the Tang dynasty and reached a peak under the Qing dynasty, when emperors kept their own champions. Animal welfare groups have criticised the handling and confinement of the insects, though defenders say the bouts are brief and the crickets are otherwise well fed.\n\n## History and seasonal meaning\n\nKeeping crickets indoors became widespread in China during the Tang dynasty, when the insects were admired as symbols of autumn and of the passing of time. Poets wrote about the sound of crickets in the evening, and the custom spread to Japan, where it became linked with the appreciation of insect voices in autumn. In both countries, the season ends when cold weather kills the adults, and keepers release any surviving eggs into the soil or discard the container.\n\n## The hobby today\n\nIn modern cities, the hobby survives mainly among older enthusiasts and in specialist markets that sell cages, food and champion crickets. In Shanghai, an annual cricket-fighting festival draws owners and spectators each autumn, while in Tokyo, insect shops still offer singing crickets in small wooden boxes. Younger people more often keep the insects as a brief childhood project or not at all, and the number of full-time keepers has fallen. Some conservationists warn that wild crickets are collected in large numbers for the trade, though most common species are not endangered.",
+ "related": [
+  "Cricket",
+  "Cricket Fighting",
+  "Insects and Arachnids",
+  "Stick Insect",
+  "Goldfish",
+  "Canary"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/culture-practice",
+ "created": "2026-12-27 23:57:55",
+ "gate_problems": []
+}

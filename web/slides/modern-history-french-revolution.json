@@ -1,0 +1,261 @@
+{
+ "v": 1,
+ "id": "modern-history-french-revolution",
+ "title": "French Revolution",
+ "hook": "The French Revolution was a period of radical social and political upheaval in France that began in 1789 and lasted until the rise of Napoleon Bonaparte in 1799",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1789",
+     "label": "France that began in and lasted until the rise"
+    },
+    {
+     "value": "1614",
+     "label": "had not met since"
+    },
+    {
+     "value": "14",
+     "label": "On July , a crowd seized the"
+    },
+    {
+     "value": "26",
+     "label": "Shortly afterward, on August , the Assembly adopted the"
+    },
+    {
+     "value": "1791",
+     "label": "completed a constitution in , establishing a constitutional monarchy"
+    }
+   ],
+   "narration": "The French Revolution was a period of radical social and political upheaval in France that began in 1789 and lasted until the rise of Napoleon Bonaparte in 1799."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "French Revolution",
+   "text": "The French Revolution was a period of radical social and political upheaval in France that began in 1789 and lasted until the rise of Napoleon Bonaparte in 1799",
+   "src": "",
+   "narration": "The French Revolution was a period of radical social and political upheaval in France that began in 1789 and lasted until the rise of Napoleon Bonaparte in 1799."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1789",
+     "what": "The French Revolution was a period of radical social and political upheaval in France that began in 1789…"
+    },
+    {
+     "when": "1614",
+     "what": "The assembly had not met since 1614"
+    },
+    {
+     "when": "1791",
+     "what": "The National Assembly completed a constitution in 1791, establishing a constitutional monarchy with a Legislative Assembly"
+    },
+    {
+     "when": "1792",
+     "what": "War with Austria and Prussia began in 1792"
+    },
+    {
+     "when": "1793",
+     "what": "Louis XVI was tried for treason and executed by guillotine in January 1793"
+    },
+    {
+     "when": "1794",
+     "what": "Robespierre’s influence peaked in mid-1794"
+    }
+   ],
+   "narration": "The French Revolution was a period of radical social and political upheaval in France that began in 1789 and lasted until the rise of Napoleon Bonaparte in 1799."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "France",
+     "text": "The French Revolution was a period of radical social and political upheaval in France that began in 1789 and lasted until the…"
+    },
+    {
+     "term": "King Louis XVI",
+     "text": "It resulted in the abolition of the monarchy, the establishment of a republic, and the eventual execution of King Louis XVI"
+    },
+    {
+     "term": "French",
+     "text": "The revolution fundamentally altered the structure of French society by dismantling the feudal system and replacing the Ancien Régime with principles based…"
+    }
+   ],
+   "src": "",
+   "narration": "The French Revolution was a period of radical social and political upheaval in France that began in 1789 and lasted until the rise of Napoleon Bonaparte in 1799."
+  },
+  {
+   "type": "bullets",
+   "title": "Causes and the Estates-General",
+   "bullets": [
+    {
+     "term": "France",
+     "text": "France in the late eighteenth century was governed by the Ancien Régime, a system divided into three estates: the clergy, the nobility…"
+    },
+    {
+     "term": "significant",
+     "text": "The First and Second Estates enjoyed significant privileges, including exemptions from many taxes…"
+    },
+    {
+     "term": "American Revolution",
+     "text": "The state faced severe financial strain due to costly wars, including support for the American Revolution…"
+    },
+    {
+     "term": "Louis XVI",
+     "text": "In 1789, Louis XVI convened the Estates-General at Versailles to address the fiscal crisis"
+    }
+   ],
+   "src": "Causes and the Estates-General",
+   "narration": "France in the late eighteenth century was governed by the Ancien Régime, a system divided into three estates: the clergy, the nobility, and the commoners."
+  },
+  {
+   "type": "bullets",
+   "title": "The Fall of the Bastille and the Declaration of Rights",
+   "bullets": [
+    {
+     "term": "Popular",
+     "text": "Popular unrest in Paris intensified during the summer of 1789"
+    },
+    {
+     "term": "Bastille",
+     "text": "On July 14, a crowd seized the Bastille, a fortress-prison symbolizing royal authority, marking a turning point in the revolution"
+    },
+    {
+     "term": "Great Fear",
+     "text": "In rural areas, the Great Fear spread as peasants attacked manorial records and noble estates in response to rumors of aristocratic plots"
+    },
+    {
+     "term": "National Assembly",
+     "text": "On August 4, the National Assembly abolished feudal privileges in a series of decrees known as the August Decrees"
+    }
+   ],
+   "src": "The Fall of the Bastille and the Declaration of Rights",
+   "narration": "Popular unrest in Paris intensified during the summer of 1789. On July 14, a crowd seized the Bastille, a fortress-prison symbolizing royal authority, marking a turning point in the revolution."
+  },
+  {
+   "type": "bullets",
+   "title": "The Constitutional Monarchy and the Republic",
+   "bullets": [
+    {
+     "term": "Legislative Assembly",
+     "text": "The National Assembly completed a constitution in 1791, establishing a constitutional monarchy with a Legislative Assembly"
+    },
+    {
+     "term": "Louis XVI",
+     "text": "Louis XVI remained head of state but with limited powers"
+    },
+    {
+     "term": "Tensions",
+     "text": "Tensions grew after the king’s attempted flight to Varennes in June 1791, which damaged his credibility and fueled suspicions of counter-revolutionary conspiracy"
+    },
+    {
+     "term": "War",
+     "text": "War with Austria and Prussia began in 1792"
+    }
+   ],
+   "src": "The Constitutional Monarchy and the Republic",
+   "narration": "The National Assembly completed a constitution in 1791, establishing a constitutional monarchy with a Legislative Assembly. Louis XVI remained head of state but with limited powers."
+  },
+  {
+   "type": "bullets",
+   "title": "The Reign of Terror",
+   "bullets": [
+    {
+     "term": "Maximilien Robespierre",
+     "text": "The Committee of Public Safety, led by figures including Maximilien Robespierre, assumed broad executive powers during a period known as the Reign…"
+    },
+    {
+     "term": "Revolutionary Tribunal",
+     "text": "The revolutionary government mobilized the nation for war through the levée en masse and suppressed internal opposition through the Revolutionary Tribunal"
+    },
+    {
+     "term": "Thousands",
+     "text": "Thousands of people were executed, including Queen Marie Antoinette, political rivals such as Georges Danton, and many former revolutionaries"
+    },
+    {
+     "term": "Robespierre’s",
+     "text": "Robespierre’s influence peaked in mid-1794"
+    }
+   ],
+   "src": "The Reign of Terror",
+   "narration": "The Committee of Public Safety, led by figures including Maximilien Robespierre, assumed broad executive powers during a period known as the Reign of Terror, roughly from 1793 to 1794."
+  },
+  {
+   "type": "bullets",
+   "title": "The Directory and the Rise of Napoleon",
+   "bullets": [
+    {
+     "term": "Robespierre",
+     "text": "After the fall of Robespierre, the Convention drafted the Constitution of the Year III, creating the Directory…"
+    },
+    {
+     "term": "Jacobins",
+     "text": "The Directory governed from 1795 to 1799 but faced persistent economic instability, political opposition from both royalists and Jacobins, and military challenges"
+    },
+    {
+     "term": "General Napoleon Bonaparte",
+     "text": "General Napoleon Bonaparte gained prominence through military campaigns in Italy and Egypt"
+    },
+    {
+     "term": "Brumaire Year VIII",
+     "text": "On 18 Brumaire Year VIII (November 9, 1799), he staged a coup that overthrew the Directory and established the Consulate…"
+    }
+   ],
+   "src": "The Directory and the Rise of Napoleon",
+   "narration": "After the fall of Robespierre, the Convention drafted the Constitution of the Year III, creating the Directory, a five-member executive supported by a bicameral legislature."
+  },
+  {
+   "type": "bullets",
+   "title": "Legacy",
+   "bullets": [
+    {
+     "term": "citizenship",
+     "text": "The French Revolution introduced enduring concepts such as the rights of man, secular citizenship, and national sovereignty"
+    },
+    {
+     "term": "administrative",
+     "text": "It abolished feudal dues and privileges, reorganized administrative divisions into departments, and promoted the metric system"
+    },
+    {
+     "term": "Revolutionary",
+     "text": "Revolutionary ideals spread across Europe through conquest and inspiration, influencing later liberal and nationalist movements"
+    },
+    {
+     "term": "relationship",
+     "text": "The revolution also left a legacy of political violence and debate over the relationship between liberty and authority that continued to shape…"
+    }
+   ],
+   "src": "Legacy",
+   "narration": "The French Revolution introduced enduring concepts such as the rights of man, secular citizenship, and national sovereignty. It abolished feudal dues and privileges, reorganized administrative divisions into departments, and promoted the metric system."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: In ____, Louis XVI convened the Estates-General at Versailles to address the fiscal crisis.",
+   "answer": "1789 - In 1789, Louis XVI convened the Estates-General at Versailles to address the fiscal crisis",
+   "src": "Causes and the Estates-General",
+   "narration": "France in the late eighteenth century was governed by the Ancien Régime, a system divided into three estates: the clergy, the nobility, and the commoners."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The French Revolution was a period of radical social and political upheaval in France that began in 1789 and lasted until the…",
+    "France in the late eighteenth century was governed by the Ancien Régime, a system divided into three estates: the clergy, the nobility…",
+    "Popular unrest in Paris intensified during the summer of 1789"
+   ],
+   "narration": "The French Revolution was a period of radical social and political upheaval in France that began in 1789 and lasted until the rise of Napoleon Bonaparte in 1799."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:13",
+  "tries": 0
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "v": 1,
+ "id": "water-and-food-technology-precision-fermentation",
+ "title": "Precision fermentation",
+ "hook": "Precision fermentation uses engineered microbes to produce specific food ingredients such as proteins, fats or enzymes",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Precision fermentation",
+   "text": "Precision fermentation uses engineered microbes to produce specific food ingredients such as proteins, fats or enzymes",
+   "src": "",
+   "narration": "Precision fermentation uses engineered microbes to produce specific food ingredients such as proteins, fats or enzymes. The microbes are grown in large tanks and then separated from the product they make."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Precision",
+     "text": "Precision fermentation uses engineered microbes to produce specific food ingredients such as proteins, fats or enzymes"
+    },
+    {
+     "term": "separated",
+     "text": "The microbes are grown in large tanks and then separated from the product they make"
+    },
+    {
+     "term": "alternatives",
+     "text": "The technique dates to the 1990s and now supplies ingredients found in some dairy alternatives and food additives"
+    }
+   ],
+   "src": "",
+   "narration": "Precision fermentation uses engineered microbes to produce specific food ingredients such as proteins, fats or enzymes. The microbes are grown in large tanks and then separated from the product they make."
+  },
+  {
+   "type": "bullets",
+   "title": "How the microbes are changed",
+   "bullets": [
+    {
+     "term": "Scientists",
+     "text": "Scientists insert a gene that carries the instructions for a target protein into a microbe such as yeast or fungus"
+    },
+    {
+     "term": "another",
+     "text": "The gene may come from an animal, a plant or another microbe, and it tells the cell how to build that protein"
+    },
+    {
+     "term": "altered",
+     "text": "The altered cell is then grown in a sterile tank where it divides and makes copies of itself"
+    },
+    {
+     "term": "Each",
+     "text": "Each new cell carries the same instruction and produces the same ingredient"
+    }
+   ],
+   "src": "How the microbes are changed",
+   "narration": "Scientists insert a gene that carries the instructions for a target protein into a microbe such as yeast or fungus. The gene may come from an animal, a plant or another microbe, and it tells the cell how to build that protein."
+  },
+  {
+   "type": "bullets",
+   "title": "Growing and harvesting the ingredient",
+   "bullets": [
+    {
+     "term": "fermentation",
+     "text": "The culture starts in a small flask and moves through larger vessels until it fills a fermentation tank holding thousands of litres"
+    },
+    {
+     "term": "temperature",
+     "text": "The tank is kept at a steady temperature and stirred so the cells receive oxygen and nutrients"
+    },
+    {
+     "term": "secrete",
+     "text": "As the cells grow, they secrete the target protein into the liquid or keep it inside"
+    },
+    {
+     "term": "centrifugation",
+     "text": "When the culture reaches the right density, the tank is cooled and the cells are removed by filtration or centrifugation"
+    }
+   ],
+   "src": "Growing and harvesting the ingredient",
+   "narration": "The culture starts in a small flask and moves through larger vessels until it fills a fermentation tank holding thousands of litres. The tank is kept at a steady temperature and stirred so the cells receive oxygen and nutrients."
+  },
+  {
+   "type": "bullets",
+   "title": "Ingredients already on the market",
+   "bullets": [
+    {
+     "term": "chymosin",
+     "text": "One early example is chymosin, the enzyme that curdles milk in cheese making"
+    },
+    {
+     "term": "fermentation",
+     "text": "It was once taken from calf stomachs, but since the 1990s much of the chymosin used worldwide has come from fermentation microbes…"
+    },
+    {
+     "term": "Another",
+     "text": "Another example is whey protein made without animals: microbes produce the same proteins found in cow's milk…"
+    },
+    {
+     "term": "companies",
+     "text": "Some companies also make milk fats and egg proteins this way"
+    }
+   ],
+   "src": "Ingredients already on the market",
+   "narration": "One early example is chymosin, the enzyme that curdles milk in cheese making. It was once taken from calf stomachs, but since the 1990s much of the chymosin used worldwide has come from fermentation microbes carrying the calf gene."
+  },
+  {
+   "type": "bullets",
+   "title": "Safety and oversight",
+   "bullets": [
+    {
+     "term": "Because",
+     "text": "Because the final ingredient is purified away from the microbes and their DNA, regulators treat it as a food ingredient rather than…"
+    },
+    {
+     "term": "production",
+     "text": "The production strain itself is kept inside closed equipment and destroyed after use"
+    },
+    {
+     "term": "Allergens",
+     "text": "Allergens remain a concern: a milk protein made by yeast is still a milk protein and can trigger the same allergy"
+    },
+    {
+     "term": "Facilities",
+     "text": "Facilities must also prevent contamination of the culture, since a stray microbe can spoil a whole tank"
+    }
+   ],
+   "src": "Safety and oversight",
+   "narration": "Because the final ingredient is purified away from the microbes and their DNA, regulators treat it as a food ingredient rather than as a genetically modified organism in many jurisdictions."
+  },
+  {
+   "type": "bullets",
+   "title": "What it costs and where it goes",
+   "bullets": [
+    {
+     "term": "Building",
+     "text": "Building fermentation tanks and purifying the output require large capital, so the method suits high-value ingredients more than bulk foods"
+    },
+    {
+     "term": "electricity",
+     "text": "It needs far less land and water than raising animals, but it depends on steady electricity and sterile supplies"
+    },
+    {
+     "term": "United States and Europe",
+     "text": "As of the early 2020s, several plants operate at commercial scale, mainly in the United States and Europe…"
+    },
+    {
+     "term": "colourings",
+     "text": "The technique is used for specialty dairy proteins, enzymes and some food colourings rather than for everyday staples"
+    }
+   ],
+   "src": "What it costs and where it goes",
+   "narration": "Building fermentation tanks and purifying the output require large capital, so the method suits high-value ingredients more than bulk foods. It needs far less land and water than raising animals, but it depends on steady electricity and sterile supplies."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Precision fermentation uses engineered microbes to produce specific food ingredients such as proteins, fats or enzymes",
+    "Scientists insert a gene that carries the instructions for a target protein into a microbe such as yeast or fungus",
+    "The culture starts in a small flask and moves through larger vessels until it fills a fermentation tank holding thousands of litres"
+   ],
+   "narration": "Precision fermentation uses engineered microbes to produce specific food ingredients such as proteins, fats or enzymes. The microbes are grown in large tanks and then separated from the product they make."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:55",
+  "tries": 0,
+  "noquiz": true
+ }
+}

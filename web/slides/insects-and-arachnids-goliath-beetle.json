@@ -1,0 +1,168 @@
+{
+ "v": 1,
+ "id": "insects-and-arachnids-goliath-beetle",
+ "title": "Goliath Beetle",
+ "hook": "Meet one of Earth's heaviest insects, a beetle whose grubs can weigh more than one hundred grams.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "eleven centimetres",
+     "label": "adult length from head to wing tip"
+    },
+    {
+     "value": "eighty grams",
+     "label": "some adults weigh more than this"
+    },
+    {
+     "value": "one hundred grams",
+     "label": "larva can reach more than this"
+    },
+    {
+     "value": "five",
+     "label": "species recognised in genus Goliathus"
+    },
+    {
+     "value": "central and western Africa",
+     "label": "tropical forests where it lives"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Size and body",
+   "bullets": [
+    {
+     "term": "elytra",
+     "text": "The front pair of wings forms hard sheaths called elytra."
+    },
+    {
+     "term": "horn",
+     "text": "Males bear a Y-shaped horn on the head, while females lack this structure."
+    },
+    {
+     "term": "body",
+     "text": "The body is divided into head, thorax and abdomen, with six legs and two pairs of wings."
+    }
+   ],
+   "src": "Size and body"
+  },
+  {
+   "type": "process",
+   "title": "Life from grub to adult",
+   "steps": [
+    {
+     "head": "Egg",
+     "text": "Females lay eggs in rotting wood or leaf litter on the forest floor."
+    },
+    {
+     "head": "Grub",
+     "text": "The larva hatches as a thick, C-shaped grub and feeds on decaying plant matter."
+    },
+    {
+     "head": "Pupa",
+     "text": "The grub builds a chamber of soil and chewed wood and changes into a pupa."
+    },
+    {
+     "head": "Adult",
+     "text": "The adult emerges after a period that depends on temperature and humidity."
+    }
+   ],
+   "src": "Life from grub to adult"
+  },
+  {
+   "type": "bullets",
+   "title": "How it lives in the forest",
+   "bullets": [
+    {
+     "term": "sap",
+     "text": "Adults feed on sap that oozes from wounds in bark and on fallen, overripe fruit."
+    },
+    {
+     "term": "grubs",
+     "text": "The grubs recycle dead wood and leaves, returning nutrients to the soil."
+    },
+    {
+     "term": "horn",
+     "text": "The horn on the male is used in contests with other males over food or mates."
+    }
+   ],
+   "src": "How it lives in the forest"
+  },
+  {
+   "type": "bullets",
+   "title": "People and the beetle",
+   "bullets": [
+    {
+     "term": "collectors",
+     "text": "Live specimens are sold for terrariums in Europe, North America and Asia."
+    },
+    {
+     "term": "Habitat loss",
+     "text": "Habitat loss from logging and forest clearing reduces the rotting wood that grubs need."
+    },
+    {
+     "term": "trade",
+     "text": "International trade in some species is regulated under wildlife agreements."
+    }
+   ],
+   "src": "People and the beetle"
+  },
+  {
+   "type": "list",
+   "title": "The five species",
+   "items": [
+    {
+     "label": "Goliathus goliatus",
+     "text": "occurs in West Africa"
+    },
+    {
+     "label": "Goliathus regius",
+     "text": "found in Central Africa and known for its large size"
+    },
+    {
+     "label": "Goliathus cacicus",
+     "text": "lives in parts of West Africa"
+    },
+    {
+     "label": "Goliathus albosignatus",
+     "text": "in East Africa"
+    },
+    {
+     "label": "Goliathus orientalis",
+     "text": "in parts of Central and East Africa"
+    }
+   ],
+   "src": "The five species"
+  },
+  {
+   "type": "quiz",
+   "question": "What do adult Goliath beetles eat?",
+   "choices": [
+    "Tree sap and fallen, overripe fruit",
+    "Live leaves and fresh bark",
+    "Other insects and small animals",
+    "Decaying wood only"
+   ],
+   "answer": "Adults feed on sap that oozes from wounds in bark and on fallen, overripe fruit.",
+   "src": "How it lives in the forest"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Goliath beetles are among the heaviest insects and live in African tropical forests.",
+    "They grow from egg to grub to pupa to adult, with adults living only a few months.",
+    "Logging and trade threaten them, and five species differ mainly in pattern, horn and range."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 18:52:38",
+  "tries": 1
+ }
+}

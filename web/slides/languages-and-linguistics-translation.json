@@ -1,0 +1,201 @@
+{
+ "v": 1,
+ "id": "languages-and-linguistics-translation",
+ "title": "Translation",
+ "hook": "Translation is the communication of meaning from a source language text to a target language text",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Translation",
+   "text": "Translation is the communication of meaning from a source language text to a target language text",
+   "src": "",
+   "narration": "Translation is the communication of meaning from a source language text to a target language text. It differs from interpretation, which concerns spoken or signed communication, though both require transferring meaning between languages."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Translation",
+     "text": "Translation is the communication of meaning from a source language text to a target language text"
+    },
+    {
+     "term": "interpretation",
+     "text": "It differs from interpretation, which concerns spoken or signed communication, though both require transferring meaning between languages"
+    },
+    {
+     "term": "Translation",
+     "text": "Translation has existed wherever distinct linguistic communities have interacted, serving diplomacy, religion, commerce, literature, and science"
+    },
+    {
+     "term": "word-for-word",
+     "text": "The practice ranges from word-for-word rendering to free adaptation, depending on the purpose of the text and the conventions of the receiving…"
+    }
+   ],
+   "src": "",
+   "narration": "Translation is the communication of meaning from a source language text to a target language text. It differs from interpretation, which concerns spoken or signed communication, though both require transferring meaning between languages."
+  },
+  {
+   "type": "bullets",
+   "title": "History",
+   "bullets": [
+    {
+     "term": "Early",
+     "text": "Early translation was closely tied to religion and administration"
+    },
+    {
+     "term": "Near East",
+     "text": "In the ancient Near East, scribes rendered royal inscriptions and treaties between languages such as Sumerian, Akkadian, and Hittite"
+    },
+    {
+     "term": "Greek",
+     "text": "The Septuagint, a Greek translation of the Hebrew Bible produced in Alexandria beginning in the third century BCE…"
+    },
+    {
+     "term": "Islamic",
+     "text": "In the medieval Islamic world, scholars at centers such as the House of Wisdom in Baghdad translated Greek philosophical and scientific works…"
+    }
+   ],
+   "src": "History",
+   "narration": "Early translation was closely tied to religion and administration. In the ancient Near East, scribes rendered royal inscriptions and treaties between languages such as Sumerian, Akkadian, and Hittite."
+  },
+  {
+   "type": "bullets",
+   "title": "Types of translation",
+   "bullets": [
+    {
+     "term": "Translation",
+     "text": "Translation is commonly categorized by subject matter and method"
+    },
+    {
+     "term": "Literary",
+     "text": "Literary translation covers novels, poetry, drama, and other creative works, where style and aesthetic effect are as important as factual content"
+    },
+    {
+     "term": "Technical",
+     "text": "Technical translation deals with manuals, patents, engineering documents, and scientific papers, prioritizing terminological precision"
+    },
+    {
+     "term": "Legal",
+     "text": "Legal translation involves contracts, statutes, and court documents, requiring exact correspondence between legal systems that may differ fundamentally in concept"
+    }
+   ],
+   "src": "Types of translation",
+   "narration": "Translation is commonly categorized by subject matter and method. Literary translation covers novels, poetry, drama, and other creative works, where style and aesthetic effect are as important as factual content."
+  },
+  {
+   "type": "bullets",
+   "title": "The translation process",
+   "bullets": [
+    {
+     "term": "professional",
+     "text": "A professional translation typically proceeds through several stages"
+    },
+    {
+     "term": "researching",
+     "text": "The translator first reads the source text to understand its purpose, audience, and subject matter, often researching specialized terminology"
+    },
+    {
+     "term": "translation",
+     "text": "A draft translation is then produced, followed by revision and editing to check accuracy, fluency, and consistency"
+    },
+    {
+     "term": "subject-matter",
+     "text": "In many workflows, a second linguist proofreads the text, and a subject-matter expert verifies technical content"
+    }
+   ],
+   "src": "The translation process",
+   "narration": "A professional translation typically proceeds through several stages. The translator first reads the source text to understand its purpose, audience, and subject matter, often researching specialized terminology."
+  },
+  {
+   "type": "bullets",
+   "title": "Machine translation",
+   "bullets": [
+    {
+     "term": "Machine",
+     "text": "Machine translation uses computational systems to translate text without direct human involvement in the drafting stage"
+    },
+    {
+     "term": "Early",
+     "text": "Early systems from the mid-twentieth century relied on rule-based approaches, encoding grammatical patterns and bilingual dictionaries manually"
+    },
+    {
+     "term": "translations",
+     "text": "Later statistical machine translation analyzed large corpora of aligned bilingual texts to calculate probable translations"
+    },
+    {
+     "term": "Since",
+     "text": "Since the 2010s, neural machine translation, based on artificial neural networks, has become dominant…"
+    }
+   ],
+   "src": "Machine translation",
+   "narration": "Machine translation uses computational systems to translate text without direct human involvement in the drafting stage. Early systems from the mid-twentieth century relied on rule-based approaches, encoding grammatical patterns and bilingual dictionaries manually."
+  },
+  {
+   "type": "bullets",
+   "title": "Theory and practice",
+   "bullets": [
+    {
+     "term": "Translation",
+     "text": "Translation theory addresses questions of fidelity, equivalence, and the translator’s role"
+    },
+    {
+     "term": "Early Western",
+     "text": "Early Western debates, visible in writings by Cicero and Horace, contrasted word-for-word with sense-for-sense approaches"
+    },
+    {
+     "term": "Friedrich Schleiermacher",
+     "text": "In the nineteenth century, Friedrich Schleiermacher proposed that a translator either bring the reader to the author or bring the author to…"
+    },
+    {
+     "term": "Twentieth-century",
+     "text": "Twentieth-century theorists such as Eugene Nida developed models of dynamic equivalence, while others emphasized the skopos, or purpose…"
+    }
+   ],
+   "src": "Theory and practice",
+   "narration": "Translation theory addresses questions of fidelity, equivalence, and the translator’s role. Early Western debates, visible in writings by Cicero and Horace, contrasted word-for-word with sense-for-sense approaches."
+  },
+  {
+   "type": "bullets",
+   "title": "Profession and training",
+   "bullets": [
+    {
+     "term": "Translators",
+     "text": "Translators work as freelancers, in-house staff for organizations, or employees of translation agencies"
+    },
+    {
+     "term": "translation",
+     "text": "Many specialize in particular language pairs and fields such as legal, medical, or technical translation"
+    },
+    {
+     "term": "Professional",
+     "text": "Professional associations, including the International Federation of Translators and national bodies such as the American Translators Association and the Institute of Translation…"
+    },
+    {
+     "term": "Certification",
+     "text": "Certification requirements vary by country and context; court and immigration translations often require sworn or certified translators authorized by a government body"
+    }
+   ],
+   "src": "Profession and training",
+   "narration": "Translators work as freelancers, in-house staff for organizations, or employees of translation agencies. Many specialize in particular language pairs and fields such as legal, medical, or technical translation."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Translation is the communication of meaning from a source language text to a target language text",
+    "Early translation was closely tied to religion and administration",
+    "Translation is commonly categorized by subject matter and method"
+   ],
+   "narration": "Translation is the communication of meaning from a source language text to a target language text. It differs from interpretation, which concerns spoken or signed communication, though both require transferring meaning between languages."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:42",
+  "tries": 0,
+  "noquiz": true
+ }
+}

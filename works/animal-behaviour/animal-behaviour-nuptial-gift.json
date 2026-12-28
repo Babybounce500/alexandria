@@ -1,0 +1,25 @@
+{
+ "id": "animal-behaviour-nuptial-gift",
+ "title": "Nuptial Gift",
+ "path": [
+  "Animal Behaviour",
+  "Social and Reproductive Life",
+  "Nuptial Gift"
+ ],
+ "tier": "normal",
+ "markdown": "A nuptial gift is a material offered by one animal to another during courtship or mating. The gift may be prey, a secretion, a body part or a nutrient-rich capsule, and the recipient may eat it before, during or after copulation. It is found mainly in invertebrates, especially insects and spiders, and it differs from courtship feeding in birds or mammals because the transferred item is often produced or captured specifically for mating.\n\n## What counts as a gift\n\nA nuptial gift must be transferred from one sex to the other in a reproductive context and must cost the donor something to obtain or produce. A male hangingfly that offers a captured insect qualifies, while a male bird that feeds its mate at the nest during incubation does not, because that act is parental care rather than courtship. The gift may be whole prey, regurgitated fluid, a spermatophore that contains nutrients alongside sperm, or even a piece of the male's own body. Researchers distinguish gifts from simple sperm packages by asking whether the material provides nutrition beyond the gametes themselves.\n\n## A worked example\n\nIn the dance fly Empis borealis, the male captures a small insect, wraps it in silk, and carries it to a mating swarm. A female approaches, inspects the package, and accepts or rejects it. If she accepts, mating begins while she feeds on the prey. The larger the gift, the longer copulation lasts, and the more sperm the male transfers. After mating, the female uses the nutrients to produce eggs. In some populations males offer worthless items such as plant debris or empty husks wrapped in silk, deceiving females that cannot tell the difference until they open the package.\n\n## Where the idea came from\n\nEntomologists began describing nuptial gifts in insects during the nineteenth century, but the idea became a formal topic in behavioural ecology in the 1970s and 1980s. Researchers working on crickets, katydids and spiders framed the gift as an investment by the male that could increase his paternity by delaying the female's next mating or by nourishing her eggs. The concept replaced older views that treated courtship feeding as mere pair bonding, and it drew on the emerging theory of sexual selection and parental investment.\n\n## Real cases compared\n\nIn the Mediterranean fruit fly, males transfer a spermatophore rich in proteins, and females that receive larger gifts produce more offspring. In the nursery web spider Pisaura mirabilis, the male wraps a fly in silk and presents it; while the female eats, he inserts his palps to transfer sperm, and males that offer no gift are often attacked or eaten. In the Mormon cricket, the male produces a large spermatophore that the female consumes after mating, which reduces her willingness to mate again. These cases differ in what is given, who controls the encounter, and whether the gift protects the donor from sexual cannibalism.\n\n## Costs, cheating and open questions\n\nGifts are not always honest. Some dance fly males wrap inedible debris, and some spiders offer empty silk packages, gaining mating time without the cost of real prey. Females may evolve resistance by assessing gift size before mating or by mating multiply so that no single gift monopolises fertilisation. Biologists still debate how often gifts manipulate female behaviour rather than simply nourish her, and whether the nutrients in a spermatophore measurably improve offspring survival in the wild. The evolutionary stability of gift-giving remains an active area of study.",
+ "related": [
+  "Sexual Cannibalism",
+  "Lek Mating",
+  "Kin Selection",
+  "Reciprocal Altruism",
+  "Allogrooming"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 19:39:44",
+ "gate_problems": []
+}

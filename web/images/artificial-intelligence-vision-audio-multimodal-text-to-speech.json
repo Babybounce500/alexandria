@@ -1,0 +1,46 @@
+{
+ "id": "artificial-intelligence-vision-audio-multimodal-text-to-speech",
+ "title": "Text-to-Speech",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T17:08:08Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Speech_synthesis",
+ "wikipediaTitle": "Speech synthesis",
+ "file": "File:Computer and speech synthesiser housing, 19 (9663804888).jpg",
+ "w": 960,
+ "h": 1154,
+ "license": "CC BY-SA 2.0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Computer_and_speech_synthesiser_housing%2C_19_%289663804888%29.jpg/960px-Computer_and_speech_synthesiser_housing%2C_19_%289663804888%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Computer_and_speech_synthesiser_housing%2C_19_%289663804888%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+ "usageTerms": "Creative Commons Attribution-Share Alike 2.0",
+ "author": "Science Museum London / Science and Society Picture Library",
+ "credit": "Computer and speech synthesiser housing, 19 Uploaded by Mrjohncummings",
+ "description": "Computer and speech synthesiser housing, 1999. Speech synthesiser used by English theoretical physicist Stephen Hawking (b 1942). Although current computers are very capable of pronoucing words, they find word emphasis (through which meaning is often conveyed) difficult. However, Hawking's computer-generated voice has become recognised world-wide as uniquely his own.",
+ "date": "2013-08-28 15:11",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: Science Museum London / Science and Society Picture Library, CC BY-SA 2.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Computer_and_speech_synthesiser_housing,_19_(9663804888).jpg",
+ "origW": 1040,
+ "origH": 1250,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": null,
+ "more": [],
+ "rejected": [
+  {
+   "file": "File:Amiga speech synthesis.flac",
+   "reason": "Format audio/x-flac",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "file": "File:Atari ST speech synthesis demo.flac",
+   "reason": "Format audio/flac",
+   "license": "CC0"
+  },
+  {
+   "file": "File:C64 Software Automatic Mouth demo.flac",
+   "reason": "Format audio/x-flac",
+   "license": "CC BY-SA 4.0"
+  }
+ ]
+}

@@ -14,7 +14,8 @@ def check(topics, cat):
     base = [{k: v for k, v in w.items() if k != "ext"} for w in cat if w.get("ext") != 2]; ids = {w["id"] for w in base}
     base += [dict(id=e["id"], title=e["title"]) for e in json.loads(X.EXT.read_text(encoding="utf-8"))["topics"] if e["id"] not in ids]
     err, near, _ = X.validate(topics, base); C = collections.Counter
-    old = {w["domain"] for w in base if w.get("domain")}; per = C(e["domain"] for e in topics)
+    # Import-Themen (alex_import_daniel.py) legen keine neuen "alten" Domaenen fest
+    old = {w["domain"] for w in base if w.get("domain") and not (w.get("import") and not w["import"].get("extra"))}; per = C(e["domain"] for e in topics)
     err += [f"Domaene gibt es schon: {d}" for d in per if d in old]
     err += [f"{d}: {n} Themen (erlaubt 6 bis 12)" for d, n in per.items() if not 6 <= n <= 12]
     for d in per:

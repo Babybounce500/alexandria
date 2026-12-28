@@ -1,0 +1,57 @@
+{
+ "id": "artificial-intelligence-deep-learning-artificial-neural-network",
+ "title": "Artificial Neural Network",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T16:54:13Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Neural_network_%28machine_learning%29",
+ "wikipediaTitle": "Neural network (machine learning)",
+ "file": "File:Cmac.jpg",
+ "w": 960,
+ "h": 650,
+ "license": "CC BY-SA 4.0",
+ "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Cmac.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Cmac.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+ "usageTerms": "Creative Commons Attribution-Share Alike 4.0",
+ "author": "Breezeway77",
+ "credit": "Own work",
+ "description": "parallel pipeline structure of CMAC",
+ "date": "2017-12-04",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: Breezeway77, CC BY-SA 4.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Cmac.jpg",
+ "origW": 899,
+ "origH": 609,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Gray739.png",
+   "w": 960,
+   "h": 728,
+   "license": "Public domain",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/96/Gray739.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/9/96/Gray739.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "",
+   "usageTerms": "Public domain",
+   "author": "Henry Vandyke Carter",
+   "credit": "Henry Gray (1918) Anatomy of the Human Body (See \"Book\" section below) Bartleby.com: Gray's Anatomy, Plate 739",
+   "description": "Posterior and inferior cornua of left lateral ventricle exposed from the side.",
+   "date": "before 1858date QS:P,+1858-00-00T00:00:00Z/7,P1326,+1858-00-00T00:00:00Z/9",
+   "attributionRequired": "false",
+   "attributionText": "Foto/Bild: Henry Vandyke Carter, Public domain, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Gray739.png",
+   "origW": 500,
+   "origH": 379,
+   "mime": "image/png"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Colored neural network.svg",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY-SA 3.0"
+  }
+ ]
+}

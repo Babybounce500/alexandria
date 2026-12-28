@@ -1,0 +1,26 @@
+{
+ "id": "semiconductors-and-chip-manufacturing-mosfet",
+ "title": "MOSFET",
+ "path": [
+  "Semiconductors and Chip Manufacturing",
+  "MOSFET"
+ ],
+ "tier": "normal",
+ "markdown": "The metal–oxide–semiconductor field-effect transistor is a voltage-controlled switch at the heart of modern electronics. A voltage on its gate changes the conductivity of a channel between source and drain, allowing current to flow or blocking it. Because it consumes almost no power while idle and can be made extremely small, it is the basic building block of microprocessors, memory chips and power converters.\n\n## Structure and working principle\n\nA MOSFET is built on a semiconductor substrate, usually silicon, with two heavily doped regions called source and drain. Between them lies the channel, whose conductivity depends on the charge carriers present. A thin layer of oxide, typically silicon dioxide, sits above the channel, and a metal or polysilicon gate rests on top of that oxide. Applying a positive voltage to the gate of an n-channel device draws electrons into the channel beneath the oxide, creating a path for current between source and drain. Removing the voltage collapses the channel and switches the current off. Because the oxide insulates the gate, almost no current flows into it, so the device is controlled by electric field rather than by current.\n\n## From field-effect theory to silicon\n\nThe field-effect transistor was first proposed in patents by Julius Lilienfeld in the 1920s, but no practical device could be built at the time. The breakthrough came at Bell Labs in 1959, when Dawon Kahng and Mohamed Atalla demonstrated a working MOSFET with a silicon dioxide layer grown thermally on silicon. Their device proved that the oxide could serve as a stable insulator and that the channel could be formed reliably at the silicon surface. Earlier bipolar transistors required current at their input and were harder to pack tightly together. The MOSFET’s voltage control and planar structure made it suitable for mass production on silicon wafers, thin circular slices of crystalline silicon on which many identical devices are fabricated at once.\n\n## Scaling and manufacturing\n\nMOSFETs are made by repeating steps of oxidation, photolithography, etching, doping and metal deposition on a wafer. Each generation shrinks the gate length, the distance between source and drain, so more transistors fit on the same area and each one switches faster with less energy. Intel’s 4004 microprocessor, introduced in 1971, contained about 2,300 MOSFETs. Modern logic chips contain tens of billions, with features measured in nanometres. As devices shrank, the planar structure became difficult to control because current leaked through the channel even when the transistor was off. The fin field-effect transistor, or FinFET, raised the channel into a vertical fin surrounded by the gate on three sides, restoring control. FinFETs entered high-volume production in the early 2010s and remain common in processors and memory.\n\n## Power and logic uses\n\nIn digital circuits, MOSFETs act as switches that represent ones and zeros. Complementary metal–oxide–semiconductor, or CMOS, pairs an n-channel and a p-channel MOSFET so that only one conducts at a time, sharply reducing power draw. This arrangement dominates microprocessors and memory. In power electronics, MOSFETs switch large currents in devices such as motor drives, switched-mode power supplies and electric-vehicle inverters. Power MOSFETs are built with vertical structures so current flows through the thickness of the chip, allowing them to handle higher voltages than the small lateral devices used in logic circuits.\n\n## Limits and successors\n\nContinued shrinking faces physical limits. As the channel approaches a few nanometres, electrons can tunnel through the barrier even when the transistor is off, causing leakage current that wastes power and generates heat. Gate oxides only a few atomic layers thick also leak. Researchers have explored materials with higher permittivity than silicon dioxide and channels made from compounds such as indium gallium arsenide. Gate-all-around transistors, in which the gate surrounds the channel on all sides, are intended to follow FinFETs in advanced production. None of these changes the basic principle: a voltage on an insulated gate still controls current through a semiconductor channel.",
+ "related": [
+  "Bipolar junction transistor",
+  "Wafer (electronics)",
+  "Fin field-effect transistor",
+  "Transistor",
+  "Electronics"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-28 00:44:44",
+ "gate_problems": []
+}

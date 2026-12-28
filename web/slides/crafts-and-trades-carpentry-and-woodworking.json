@@ -1,0 +1,177 @@
+{
+ "v": 1,
+ "id": "crafts-and-trades-carpentry-and-woodworking",
+ "title": "Carpentry and Woodworking",
+ "hook": "Carpentry and woodworking shape wood into buildings and furniture, guided by knowledge of grain and joinery.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "300,000",
+     "label": "approximate age in years of wooden spears found in Germany"
+    },
+    {
+     "value": "1769",
+     "label": "first year of Roubo's L'Art du menuisier"
+    },
+    {
+     "value": "1775",
+     "label": "last year of Roubo's L'Art du menuisier"
+    }
+   ],
+   "narration": "A few dates give historical depth. Wooden spears found in Germany are about 300,000 years old. Roubo's L'Art du menuisier, published from 1769 to 1775, gives a detailed picture of the eighteenth-century French trade."
+  },
+  {
+   "type": "timeline",
+   "title": "History",
+   "events": [
+    {
+     "when": "sixth millennium BCE",
+     "what": "Early farmers built timber houses and wells in Europe"
+    },
+    {
+     "when": "medieval Europe",
+     "what": "Medieval carpentry formed the basis for houses, churches, and barns"
+    },
+    {
+     "when": "Industrial Revolution",
+     "what": "introduced steam-powered sawmills and later electric tools"
+    }
+   ],
+   "src": "History",
+   "narration": "Woodworking goes back to prehistoric times, and early farmers built timber houses in Europe from the sixth millennium BCE. Medieval carpentry formed the basis for houses, churches, and barns. The Industrial Revolution introduced steam-powered sawmills and later electric tools."
+  },
+  {
+   "type": "compare",
+   "title": "Materials",
+   "columns": [
+    {
+     "head": "softwoods",
+     "points": [
+      "pine, spruce, and fir come from coniferous trees",
+      "commonly used in structural framing"
+     ]
+    },
+    {
+     "head": "hardwoods",
+     "points": [
+      "oak, maple, walnut, and cherry come from deciduous trees",
+      "frequently chosen for furniture and cabinetry"
+     ]
+    }
+   ],
+   "src": "Materials",
+   "narration": "Wood is generally classified by botanical origin rather than hardness. Softwoods such as pine, spruce, and fir are commonly used in structural framing. Hardwoods such as oak, maple, walnut, and cherry are frequently chosen for furniture and cabinetry."
+  },
+  {
+   "type": "process",
+   "title": "Tools and processes",
+   "steps": [
+    {
+     "head": "marking",
+     "text": "Work is laid out with squares, rules, and marking knives before cutting."
+    },
+    {
+     "head": "joinery",
+     "text": "Joinery connects pieces using dovetail, mortise and tenon, lap, and dowel joints."
+    },
+    {
+     "head": "finishing",
+     "text": "Finishing includes sanding, staining, and applying oils, varnishes, lacquers, or waxes."
+    }
+   ],
+   "src": "Tools and processes",
+   "narration": "Woodworking follows a sequence of steps. Work is laid out with squares, rules, and marking knives before cutting. Joinery connects pieces using dovetail, mortise and tenon, lap, and dowel joints, and finishing protects the surface."
+  },
+  {
+   "type": "bullets",
+   "title": "Carpentry in construction",
+   "bullets": [
+    {
+     "term": "Rough carpentry",
+     "text": "Rough carpentry involves erecting wall frames, roof trusses, and floor joists."
+    },
+    {
+     "term": "Finish carpentry",
+     "text": "Finish carpentry includes installing baseboards, door and window casings, and stair treads."
+    },
+    {
+     "term": "Formwork carpentry",
+     "text": "Formwork carpentry creates temporary molds for poured concrete."
+    }
+   ],
+   "src": "Carpentry in construction",
+   "narration": "Carpenters work on structural and finish elements of buildings. Rough carpentry involves erecting wall frames, roof trusses, and floor joists. Finish carpentry includes installing baseboards, door and window casings, and stair treads."
+  },
+  {
+   "type": "list",
+   "title": "Woodworking disciplines",
+   "items": [
+    {
+     "label": "Cabinetmaking",
+     "text": "Cabinetmaking focuses on storage furniture such as cupboards, drawers, and built-in units."
+    },
+    {
+     "label": "Woodturning",
+     "text": "Woodturning uses a lathe to shape rotating stock into bowls and spindles."
+    },
+    {
+     "label": "Marquetry",
+     "text": "Marquetry and inlay fit thin pieces of wood or other materials into a surface."
+    }
+   ],
+   "src": "Woodworking disciplines",
+   "narration": "Woodworking includes several distinct disciplines. Cabinetmaking focuses on storage furniture such as cupboards, drawers, and built-in units. Woodturning uses a lathe to shape rotating stock into bowls, spindles, and other symmetrical forms."
+  },
+  {
+   "type": "bullets",
+   "title": "Safety and practice",
+   "bullets": [
+    {
+     "term": "guards",
+     "text": "Workshops use guards on machinery and push sticks to keep hands away from cutting edges."
+    },
+    {
+     "term": "Hearing protection",
+     "text": "Hearing protection and eye protection are standard when operating power tools."
+    },
+    {
+     "term": "Dust",
+     "text": "Dust collection or ventilation reduces inhalation of fine particles."
+    }
+   ],
+   "src": "Safety and practice",
+   "narration": "Woodworking presents hazards from sharp blades, rotating cutters, and airborne dust. Workshops use guards on machinery and push sticks. Hearing protection and eye protection are standard when operating power tools."
+  },
+  {
+   "type": "quiz",
+   "question": "What is the main difference between carpentry and woodworking?",
+   "choices": [
+    "carpentry is structural work, woodworking often produces furniture",
+    "carpentry uses only hand tools",
+    "woodworking only builds walls"
+   ],
+   "answer": "Carpentry traditionally refers to structural work, while woodworking often denotes furniture, cabinetry, and ornamental objects.",
+   "src": "Carpentry in construction",
+   "narration": "The question checks the basic distinction in the article. Carpentry traditionally refers to structural work such as framing buildings. Woodworking often denotes the production of furniture, cabinetry, and ornamental objects."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Carpentry and woodworking shape wood through cutting, joining, and finishing.",
+    "Knowledge of grain, moisture, and joinery makes results durable and functional.",
+    "Workshops rely on guards, dust control, and hearing protection."
+   ],
+   "narration": "Carpentry and woodworking involve cutting, shaping, joining, and finishing wood. Knowledge of grain, moisture content, and joinery produces durable results. Workshops rely on guards, dust control, and hearing protection in every project."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:41",
+  "tries": 1
+ }
+}

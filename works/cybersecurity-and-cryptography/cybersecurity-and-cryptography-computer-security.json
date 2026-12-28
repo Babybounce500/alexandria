@@ -1,0 +1,26 @@
+{
+ "id": "cybersecurity-and-cryptography-computer-security",
+ "title": "Computer security",
+ "path": [
+  "Cybersecurity and Cryptography",
+  "Computer security"
+ ],
+ "tier": "normal",
+ "markdown": "Computer security is the protection of computer systems, networks and data from theft, damage and unauthorised access. It covers hardware, software and the people who operate them. The field grew from early mainframe access controls into a discipline that now underpins banking, health care and government.\n\n## Keeping information secret, intact and available\n\nSecurity work is usually described through three goals. Confidentiality means that only authorised people can read data, such as a patient's medical record. Integrity means that data cannot be altered without permission, such as a bank balance. Availability means that systems work when needed, such as an emergency call line. These goals conflict: tighter access controls can slow a system down, while open access raises the risk of theft or change.\n\n## How an attack unfolds\n\nAn attacker first finds a weakness, such as an unpatched program or a reused password. They then deliver malicious code through an email attachment or a compromised website. Once inside, they may copy files, lock them with encryption and demand payment, or use the computer to attack others. A known example is the WannaCry ransomware outbreak in 2017, which locked computers in hospitals and businesses across more than 150 countries by exploiting a flaw in Windows file sharing. Defenders respond by fixing the flaw, restoring files from backups and isolating infected machines.\n\n## Defences built into systems\n\nOperating systems separate programs so that one damaged program cannot read another's memory. Encryption scrambles data so that anyone who steals it cannot read it without a key. Multi-factor authentication asks for a password and a second proof, such as a code from a phone. Firewalls block network traffic that does not match fixed rules. These controls work together, but none removes all risk, because users can still be tricked into giving away access.\n\n## Real cases compared\n\nThe 2013 breach of Target exposed payment card details of about 40 million customers after attackers entered through a heating and air-conditioning vendor with remote access to the network. The 2017 Equifax breach exposed personal data of about 147 million people because a known flaw in web software was not fixed for months. Target shows how a trusted partner can become an entry point; Equifax shows how delayed maintenance can expose an entire company. Both led to large settlements and new rules for handling payment and personal data.\n\n## What remains uncertain\n\nAttackers keep finding new ways into systems, including flaws in processor design such as Spectre and Meltdown, which let programs read memory they should not touch. Defenders disagree about how much security should cost and how much inconvenience users will accept. Some breaches are discovered only years later, so the true scale of many incidents is unknown. Security also depends on human behaviour, which is harder to measure than software.",
+ "related": [
+  "Intrusion detection system",
+  "Information security",
+  "Transport Layer Security",
+  "Security token",
+  "Computer security incident management"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-28 01:04:35",
+ "gate_problems": []
+}

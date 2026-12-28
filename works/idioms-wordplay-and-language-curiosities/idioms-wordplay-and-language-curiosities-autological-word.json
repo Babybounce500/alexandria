@@ -1,0 +1,27 @@
+{
+ "id": "idioms-wordplay-and-language-curiosities-autological-word",
+ "title": "Autological Word",
+ "path": [
+  "Idioms, Wordplay and Language Curiosities",
+  "Wordplay",
+  "Autological Word"
+ ],
+ "tier": "normal",
+ "markdown": "An autological word is a word that describes itself, such as \"short\" or \"English\". Its opposite is heterological, a word that does not describe itself, such as \"long\" or \"French\". The distinction belongs to logic and linguistics rather than to ordinary grammar, and it turns on whether a word possesses the property it names.\n\n## How self-description works\n\nA word is autological when its meaning applies to its own form. \"Polysyllabic\" has four syllables, so it names itself. \"English\" is an English word, and \"noun\" is a noun. \"Short\" has five letters, which is short for an English word, though the claim rests on convention rather than measurement. \"Readable\" can be read, and \"pronounceable\" can be pronounced. These examples are easy because the property is visible in spelling, sound or part of speech.\n\nThe test fails for words whose meaning lies outside language. \"Table\" is not a table, and \"red\" is not red ink on the page. Such words are heterological. Some cases sit between the two. \"Long\" has four letters, which is not long, so it is heterological even though it names length. \"Misspelled\" is often printed correctly, so it does not describe itself unless it is deliberately misspelled.\n\n## The paradox of heterological\n\nThe philosopher Kurt Grelling used this pair to build a puzzle now called Grelling's paradox, published with Leonard Nelson in 1908. Ask whether \"heterological\" is heterological. If it is, then it does not describe itself, which means it is autological. If it is not heterological, then it does describe itself, which makes it heterological. Either answer flips into its opposite.\n\nThe paradox shows that a language cannot freely let every predicate apply to itself without contradiction. Grelling and Nelson were working in Göttingen, and their paper appeared in a volume edited by the mathematician David Hilbert. The example rests on the assumption that every word is either autological or heterological, with no middle case. Later logicians treated it as a relative of the liar paradox, in which a sentence denies its own truth.\n\n## Cases that divide dictionaries\n\n\"Monosyllabic\" is autological in sound but heterological in spelling, since it has five syllables when spoken. \"Tetrasyllabic\" has five syllables, so it fails its own claim by one. \"Sesquipedalian\" means long and is itself long, though dictionaries disagree on whether it has five or six syllables. \"Adjectival\" is an adjective, and \"nominal\" is a noun in form but an adjective in use, so its status depends on which part of speech is being tested.\n\n\"Compound\" is a compound word made of \"com\" and \"pound\", though the parts no longer carry separate meanings for most speakers. \"Hyphenated\" is not hyphenated, so it is heterological. \"Misspelled\" becomes autological only if printed with an error, which makes its status depend on a particular copy rather than on the word itself. These borderline cases show that self-description can hinge on spelling, pronunciation, edition or context.\n\n## What the distinction is used for\n\nAutology appears in logic textbooks as a simple way to introduce self-reference, metalanguage and the limits of definition. A metalanguage is a language used to talk about another language, and autological words sit inside that discussion because they talk about themselves. Puzzle writers use the pair for wordplay, asking readers to sort a list into self-describing and non-self-describing words.\n\nThe category is not part of standard grammar, and dictionaries rarely mark a word as autological. It is a property of the word in use, not a fixed lexical feature. A word can shift between the two classes across editions, accents or fonts. \"Short\" might look long in a large typeface, and \"English\" is autological only in English. Because the judgment depends on the form under discussion, the same word can be autological in one sentence and heterological in another.\n\n## Misunderstandings and limits\n\nAutological does not mean self-referential in every sense. \"I\" refers to the speaker, but it does not describe itself as a pronoun, so it is not autological in the strict sense. A palindrome reads the same backwards, but that is a formal trick, not self-description. The word \"autological\" is itself autological, since it names a property it possesses.\n\nThe paradox does not prove that language is broken; it shows that unrestricted self-application leads to contradiction. Most ordinary words never face the test, and speakers use \"long\", \"short\" and \"English\" without difficulty. The category remains a niche topic in logic and recreational linguistics rather than a principle of everyday meaning.",
+ "related": [
+  "Heterological",
+  "Grelling's paradox",
+  "Metalanguage",
+  "Self-reference",
+  "Liar paradox"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-28 00:00:23",
+ "gate_problems": []
+}

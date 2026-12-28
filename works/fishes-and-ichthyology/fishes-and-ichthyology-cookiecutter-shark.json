@@ -1,0 +1,26 @@
+{
+ "id": "fishes-and-ichthyology-cookiecutter-shark",
+ "title": "Cookiecutter Shark",
+ "path": [
+  "Fishes and Ichthyology",
+  "Sharks and Rays",
+  "Cookiecutter Shark"
+ ],
+ "tier": "normal",
+ "markdown": "The cookiecutter shark (*Isistius brasiliensis*) is a small deep-sea shark that removes circular plugs of flesh from much larger animals. It reaches about 42 to 56 centimetres in length and lives in warm ocean waters around the world. Its name comes from the neat, cookie-shaped wounds it leaves behind.\n\n## A small shark with a big mouth\n\nThe cookiecutter shark has a dark brown body that fades to black on the underside, except for a pale band around the gills. Its head is short and blunt, and its mouth is wide for its size. The upper teeth are small and narrow, while the lower teeth are large, triangular and interlock like a saw. The lower jaw can swing forward independently of the upper jaw, letting the shark grip its target before cutting. Bioluminescent organs cover the belly and glow a steady greenish light, except for a dark patch near the throat that does not shine. The shark reaches sexual maturity at roughly 36 to 40 centimetres and gives birth to live young.\n\n## How it cuts its prey\n\nThe shark latches onto its victim with its lips and upper teeth, then twists its body while the saw-like lower teeth carve out a plug of flesh. The wound is usually about five centimetres across and several centimetres deep. It attacks animals far larger than itself, including tuna, swordfish, dolphins, whales and other sharks. It has also bitten the rubber sonar domes and electrical cables of submarines, mistaking them for prey. Most attacks are not fatal, but the wounds can weaken the animal or become infected. The shark feeds at night, rising from deep water toward the surface to hunt.\n\n## Life in the deep ocean\n\nCookiecutter sharks spend the day below one thousand metres and rise toward the surface at night, a daily vertical migration shared by many deep-sea animals. They are found in tropical and subtropical waters of the Atlantic, Pacific and Indian Oceans. Females give birth to litters of six to twelve pups, each about 14 to 17 centimetres long at birth. The glowing belly may help hide the shark’s silhouette from predators below by matching the faint light from above, while the dark throat patch may mimic a small fish to draw larger animals close. These ideas are inferred from the shark’s anatomy and behaviour, not from direct observation of every hunt.\n\n## Encounters with people\n\nThe first scientific description of the species appeared in 1837, based on a specimen from Brazil. Cookiecutter sharks are rarely seen because they live far offshore and at great depth. They have bitten neoprene wetsuits and the bodies of long-distance swimmers in open water, leaving round wounds that require stitches. They are not targeted by fisheries and have no commercial value. The International Union for Conservation of Nature lists the species as least concern, meaning it is not considered at immediate risk of extinction. Because it lives beyond the reach of most fishing gear, its population is thought to be stable, though few direct counts exist.",
+ "related": [
+  "Whale Shark",
+  "Megamouth Shark",
+  "Goblin Shark",
+  "Greenland Shark",
+  "European Eel",
+  "Barreleye"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 19:02:13",
+ "gate_problems": []
+}

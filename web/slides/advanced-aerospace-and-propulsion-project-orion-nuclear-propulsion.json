@@ -1,0 +1,225 @@
+{
+ "v": 1,
+ "id": "advanced-aerospace-and-propulsion-project-orion-nuclear-propulsion",
+ "title": "Project Orion (nuclear propulsion)",
+ "hook": "Project Orion was a 1950s American plan to propel a spacecraft by exploding small nuclear bombs behind it and riding the shock waves",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1958",
+     "label": "The project began in at General Atomics in San"
+    },
+    {
+     "value": "1959",
+     "label": "and flew it in using chemical explosives instead of"
+    },
+    {
+     "value": "1963",
+     "label": "Test Ban Treaty of prohibited nuclear explosions in the"
+    },
+    {
+     "value": "1965",
+     "label": "Orion was cancelled in after about seven years and"
+    }
+   ],
+   "narration": "Project Orion was a 1950s American plan to propel a spacecraft by exploding small nuclear bombs behind it and riding the shock waves. The idea was to launch a vessel of thousands of tons from Earth and send it to Mars or Saturn without carrying chemical fuel for the whole trip."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Project Orion (nuclear propulsion)",
+   "text": "Project Orion was a 1950s American plan to propel a spacecraft by exploding small nuclear bombs behind it and riding the shock waves",
+   "src": "",
+   "narration": "Project Orion was a 1950s American plan to propel a spacecraft by exploding small nuclear bombs behind it and riding the shock waves. The idea was to launch a vessel of thousands of tons from Earth and send it to Mars or Saturn without carrying chemical fuel for the whole trip."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1958",
+     "what": "The project began in 1958 at General Atomics in San Diego…"
+    },
+    {
+     "when": "1959",
+     "what": "The team built a one-metre model called Hot Rod and flew it in 1959 using chemical explosives instead…"
+    },
+    {
+     "when": "1963",
+     "what": "The Partial Test Ban Treaty of 1963 prohibited nuclear explosions in the atmosphere and in space…"
+    },
+    {
+     "when": "1965",
+     "what": "Orion was cancelled in 1965 after about seven years and roughly ten million dollars in spending"
+    }
+   ],
+   "narration": "Project Orion was a 1950s American plan to propel a spacecraft by exploding small nuclear bombs behind it and riding the shock waves. The idea was to launch a vessel of thousands of tons from Earth and send it to Mars or Saturn without carrying chemical fuel for the whole trip."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Project Orion",
+     "text": "Project Orion was a 1950s American plan to propel a spacecraft by exploding small nuclear bombs behind it and riding the shock…"
+    },
+    {
+     "term": "Earth",
+     "text": "The idea was to launch a vessel of thousands of tons from Earth and send it to Mars or Saturn without carrying…"
+    },
+    {
+     "term": "conventional",
+     "text": "It never flew beyond small conventional tests"
+    }
+   ],
+   "src": "",
+   "narration": "Project Orion was a 1950s American plan to propel a spacecraft by exploding small nuclear bombs behind it and riding the shock waves. The idea was to launch a vessel of thousands of tons from Earth and send it to Mars or Saturn without carrying chemical fuel for the whole trip."
+  },
+  {
+   "type": "bullets",
+   "title": "The pulse principle",
+   "bullets": [
+    {
+     "term": "detonated",
+     "text": "A nuclear charge would be ejected from the rear of the craft and detonated a short distance away"
+    },
+    {
+     "term": "expanding",
+     "text": "A thick steel pusher plate at the back would catch the expanding plasma and be driven forward"
+    },
+    {
+     "term": "Shock",
+     "text": "Shock absorbers between the plate and the crew compartment would turn each sharp kick into a steady push"
+    },
+    {
+     "term": "Each",
+     "text": "Each explosion would add velocity, so a long series of small blasts could accelerate a heavy ship to speeds far beyond chemical…"
+    }
+   ],
+   "src": "The pulse principle",
+   "narration": "A nuclear charge would be ejected from the rear of the craft and detonated a short distance away. A thick steel pusher plate at the back would catch the expanding plasma and be driven forward."
+  },
+  {
+   "type": "bullets",
+   "title": "Origins at General Atomics",
+   "bullets": [
+    {
+     "term": "General Atomics",
+     "text": "The project began in 1958 at General Atomics in San Diego, led by the physicist Ted Taylor and the mathematician Freeman Dyson"
+    },
+    {
+     "term": "Taylor",
+     "text": "Taylor had designed small nuclear weapons at Los Alamos, and he believed compact bombs could be made clean enough for repeated use"
+    },
+    {
+     "term": "Dyson",
+     "text": "Dyson calculated trajectories and argued that a ship could reach Saturn and return within a few years"
+    },
+    {
+     "term": "Air Force",
+     "text": "The Advanced Research Projects Agency provided early funding, and the Air Force later took interest"
+    }
+   ],
+   "src": "Origins at General Atomics",
+   "narration": "The project began in 1958 at General Atomics in San Diego, led by the physicist Ted Taylor and the mathematician Freeman Dyson. Taylor had designed small nuclear weapons at Los Alamos, and he believed compact bombs could be made clean enough for repeated use."
+  },
+  {
+   "type": "bullets",
+   "title": "Conventional tests and design",
+   "bullets": [
+    {
+     "term": "Hot Rod",
+     "text": "The team built a one-metre model called Hot Rod and flew it in 1959 using chemical explosives instead of nuclear charges"
+    },
+    {
+     "term": "demonstrated",
+     "text": "It lifted about thirty metres and demonstrated that a pusher plate could survive repeated blasts"
+    },
+    {
+     "term": "Designs",
+     "text": "Designs ranged from a small satellite version to an interplanetary craft weighing several thousand tons"
+    },
+    {
+     "term": "vaporisation",
+     "text": "The pusher plate would be coated with oil to ablate, or burn away slowly, protecting the steel from vaporisation"
+    }
+   ],
+   "src": "Conventional tests and design",
+   "narration": "The team built a one-metre model called Hot Rod and flew it in 1959 using chemical explosives instead of nuclear charges. It lifted about thirty metres and demonstrated that a pusher plate could survive repeated blasts."
+  },
+  {
+   "type": "bullets",
+   "title": "Political and technical barriers",
+   "bullets": [
+    {
+     "term": "1963",
+     "text": "The Partial Test Ban Treaty of 1963 prohibited nuclear explosions in the atmosphere and in space…"
+    },
+    {
+     "term": "Critics",
+     "text": "Critics also pointed to the fallout from each launch, which could spread radioactive material over a wide area"
+    },
+    {
+     "term": "Orion",
+     "text": "The bomb designs needed for Orion were small, but producing and storing hundreds of them raised safety and proliferation questions"
+    },
+    {
+     "term": "NASA",
+     "text": "NASA shifted to chemical rockets and later to nuclear thermal rockets, which heat propellant with a reactor rather than detonating bombs"
+    }
+   ],
+   "src": "Political and technical barriers",
+   "narration": "The Partial Test Ban Treaty of 1963 prohibited nuclear explosions in the atmosphere and in space, removing the legal path to testing or flight. Critics also pointed to the fallout from each launch, which could spread radioactive material over a wide area."
+  },
+  {
+   "type": "bullets",
+   "title": "What survived",
+   "bullets": [
+    {
+     "term": "Orion",
+     "text": "Orion was cancelled in 1965 after about seven years and roughly ten million dollars in spending"
+    },
+    {
+     "term": "No",
+     "text": "No nuclear pulse craft was ever built"
+    },
+    {
+     "term": "Project Daedalus",
+     "text": "The idea survives in studies of external pulsed plasma propulsion and in concepts such as Project Daedalus…"
+    },
+    {
+     "term": "engineering",
+     "text": "The original reports remain a case study in how ambitious engineering can be stopped by treaty politics and public fear of radiation"
+    }
+   ],
+   "src": "What survived",
+   "narration": "Orion was cancelled in 1965 after about seven years and roughly ten million dollars in spending. No nuclear pulse craft was ever built. The idea survives in studies of external pulsed plasma propulsion and in concepts such as Project Daedalus, which would use fusion pellets instead of fission bombs."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The project began in ____ at General Atomics in San Diego, led by the physicist Ted Taylor and the mathematician Freeman Dyson.",
+   "answer": "1958 - The project began in 1958 at General Atomics in San Diego, led by the physicist Ted Taylor and the mathematician Freeman Dyson",
+   "src": "Origins at General Atomics",
+   "narration": "The project began in 1958 at General Atomics in San Diego, led by the physicist Ted Taylor and the mathematician Freeman Dyson. Taylor had designed small nuclear weapons at Los Alamos, and he believed compact bombs could be made clean enough for repeated use."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Project Orion was a 1950s American plan to propel a spacecraft by exploding small nuclear bombs behind it and riding the shock…",
+    "A nuclear charge would be ejected from the rear of the craft and detonated a short distance away",
+    "The project began in 1958 at General Atomics in San Diego, led by the physicist Ted Taylor and the mathematician Freeman Dyson"
+   ],
+   "narration": "Project Orion was a 1950s American plan to propel a spacecraft by exploding small nuclear bombs behind it and riding the shock waves. The idea was to launch a vessel of thousands of tons from Earth and send it to Mars or Saturn without carrying chemical fuel for the whole trip."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:56",
+  "tries": 0
+ }
+}

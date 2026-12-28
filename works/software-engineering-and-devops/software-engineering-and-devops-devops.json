@@ -1,0 +1,26 @@
+{
+ "id": "software-engineering-and-devops-devops",
+ "title": "DevOps",
+ "path": [
+  "Software Engineering and DevOps",
+  "DevOps"
+ ],
+ "tier": "normal",
+ "markdown": "DevOps is a set of practices and a workplace culture that joins software development with IT operations, the teams that run and maintain software once it is released. It aims to shorten the time between writing a change and putting it into live use, while keeping systems stable. The term combines development and operations, two roles that were once separate and often worked in different buildings with different goals.\n\n## From separate teams to shared work\n\nIn older software shops, developers wrote code and handed it to operations staff, who installed it on servers and fixed outages. Developers were measured by how many new features they shipped, while operations staff were judged by how rarely the system broke, so the two groups had reasons to distrust each other. A change that worked on a developer's laptop could fail on a live server because the two environments differed. DevOps removes that wall by making both groups responsible for the whole path from code to running service, and by having them use the same tools and the same automated tests.\n\n## How a change moves through the system\n\nA programmer writes a fix and stores it in a shared code repository. An automated server, called a continuous integration server, builds the program and runs tests every time new code arrives. If the tests pass, the change moves to a staging area that copies the live setup, and then to the live servers through continuous deployment. Monitoring tools watch the running service and send alerts if response times climb or errors appear. The same team that wrote the code often receives those alerts, so the people who understand the change also fix the problem. This loop repeats many times a day in organisations that use DevOps fully.\n\n## Tools that make it possible\n\nVersion control systems such as Git keep every change to code and configuration files, so teams can see who changed what and roll back mistakes. Container software packages a program with its libraries and settings so it behaves the same on a laptop and in a data centre. Orchestration tools start, stop and replace containers across many machines. Infrastructure as code treats server setup as text files that can be tested and stored like program code. These tools let a small operations group support hundreds of releases each week instead of a few each year.\n\n## Real cases\n\nAmazon moved from quarterly releases to thousands of deployments per day after reorganising its engineering teams around small services and shared responsibility for running them. Netflix built its own automated tools to shut down parts of its streaming service on purpose, so engineers learn how the system behaves under failure before customers notice. Etsy cut its deployment time from hours to minutes by making developers and operations staff use the same dashboards and the same release process. These cases show that DevOps works at very different scales, from online retail to video streaming.\n\n## Criticism and misunderstandings\n\nDevOps is not a product, a job title or a single piece of software, though vendors often sell DevOps toolkits as if it were. Critics say the pressure to release constantly can lead to burnout, and that automation can hide problems until they affect many users at once. Some organisations adopt the tools without changing how teams are managed, which produces little improvement. Security reviews can also lag behind rapid releases if they are not built into the same automated pipeline. DevOps works best when it changes incentives, not just tooling.",
+ "related": [
+  "Agile software development",
+  "Scrum (software development)",
+  "Software development process",
+  "Test-driven development",
+  "Security operations center"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-28 00:58:24",
+ "gate_problems": []
+}

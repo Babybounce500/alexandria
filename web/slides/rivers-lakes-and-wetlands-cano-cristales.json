@@ -1,0 +1,180 @@
+{
+ "v": 1,
+ "id": "rivers-lakes-and-wetlands-cano-cristales",
+ "title": "Caño Cristales",
+ "hook": "Caño Cristales is a river in the Serranía de la Macarena, a mountain range in central Colombia, where the Andes meet the eastern plains and the Amazon basin",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "100 kilometres",
+     "label": "It runs for about through Meta Department, near the"
+    },
+    {
+     "value": "1971",
+     "label": "a national park in , and Caño Cristales lies"
+    },
+    {
+     "value": "Caño Cristales",
+     "label": "Key term in the text"
+    }
+   ]
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Caño Cristales",
+   "text": "Caño Cristales is a river in the Serranía de la Macarena, a mountain range in central Colombia, where the Andes meet the eastern plains and the Amazon basin",
+   "src": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Caño Cristales",
+     "text": "Caño Cristales is a river in the Serranía de la Macarena, a mountain range in central Colombia…"
+    },
+    {
+     "term": "Meta Department",
+     "text": "It runs for about 100 kilometres through Meta Department, near the town of La Macarena"
+    },
+    {
+     "term": "June and November",
+     "text": "For much of the year its water looks ordinary, but between roughly June and November it turns red, yellow, green…"
+    }
+   ],
+   "src": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Where the river runs",
+   "bullets": [
+    {
+     "term": "Caño Cristales",
+     "text": "Caño Cristales rises in the Serranía de la Macarena and flows eastward toward the Guayabero River, a tributary of the Orinoco system"
+    },
+    {
+     "term": "waterfalls",
+     "text": "The riverbed is made of quartzite sandstone, worn into smooth pools, small waterfalls and shallow rapids"
+    },
+    {
+     "term": "exceptionally",
+     "text": "The water is exceptionally clear because it carries little sediment and few nutrients, so sunlight reaches the bottom even in deeper pools"
+    },
+    {
+     "term": "surrounding",
+     "text": "The surrounding range forms an isolated massif covered in forest, savanna and tepui-like tabletop hills"
+    }
+   ],
+   "src": "Where the river runs"
+  },
+  {
+   "type": "bullets",
+   "title": "The plant that colours the water",
+   "bullets": [
+    {
+     "term": "Macarenia",
+     "text": "The red colour comes from Macarenia clavigera, an aquatic plant that anchors itself to rocks in fast-flowing stretches"
+    },
+    {
+     "term": "sunlight",
+     "text": "During the wet season, when water level and sunlight are right, the plant turns bright red…"
+    },
+    {
+     "term": "Yellow",
+     "text": "Yellow and green tints come from algae and mosses on the same rocks, while dark pools reflect the forest canopy and deep…"
+    },
+    {
+     "term": "No",
+     "text": "No dyes or minerals stain the water; the colours are biological and seasonal"
+    }
+   ],
+   "src": "The plant that colours the water"
+  },
+  {
+   "type": "bullets",
+   "title": "People and protection",
+   "bullets": [
+    {
+     "term": "Indigenous",
+     "text": "Indigenous peoples, including groups of the Guayabero region, knew the river long before outsiders visited it"
+    },
+    {
+     "term": "Cattle",
+     "text": "Cattle ranching and small farms spread around La Macarena in the twentieth century…"
+    },
+    {
+     "term": "Colombia",
+     "text": "Colombia declared the Serranía de la Macarena a national park in 1971, and Caño Cristales lies inside it"
+    },
+    {
+     "term": "Since",
+     "text": "Since the early 2000s, improved security has allowed visitors to fly to La Macarena and walk to the river with local guides"
+    }
+   ],
+   "src": "People and protection"
+  },
+  {
+   "type": "bullets",
+   "title": "Rules for visitors",
+   "bullets": [
+    {
+     "term": "Tourists",
+     "text": "Tourists may swim only in certain pools and must wear biodegradable sunscreen, if any…"
+    },
+    {
+     "term": "Boats",
+     "text": "Boats are banned on the upper river, and walking off marked paths is prohibited to avoid crushing the riverbed vegetation"
+    },
+    {
+     "term": "authority",
+     "text": "The park authority limits daily entries and closes the river during the hardest months of the dry season…"
+    }
+   ],
+   "src": "Rules for visitors"
+  },
+  {
+   "type": "bullets",
+   "title": "What the colours mean",
+   "bullets": [
+    {
+     "term": "conditions",
+     "text": "The river shows how a narrow band of conditions—clear water, steady flow, strong sun and rocky ground—can support a plant found in…"
+    },
+    {
+     "term": "Scientists",
+     "text": "Scientists study Macarenia clavigera to understand how aquatic plants respond to light and seasonal flooding"
+    },
+    {
+     "term": "permanent",
+     "text": "The colours are not permanent; they appear for a few months each year and fade when the rains ease…"
+    }
+   ],
+   "src": "What the colours mean"
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Colombia declared the Serranía de la Macarena a national park in ____, and Caño Cristales lies inside it.",
+   "answer": "1971 - Colombia declared the Serranía de la Macarena a national park in 1971, and Caño Cristales lies inside it",
+   "src": "People and protection"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Caño Cristales is a river in the Serranía de la Macarena, a mountain range in central Colombia…",
+    "Caño Cristales rises in the Serranía de la Macarena and flows eastward toward the Guayabero River, a tributary of the Orinoco system",
+    "The red colour comes from Macarenia clavigera, an aquatic plant that anchors itself to rocks in fast-flowing stretches"
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-27 19:45:45",
+  "tries": 3
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "v": 1,
+ "id": "musical-instruments-of-the-world-pyrophone",
+ "title": "Pyrophone",
+ "hook": "The pyrophone is a musical instrument in which flames inside glass tubes make columns of air sound",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1873",
+     "label": "pyrophone in Paris around"
+    },
+    {
+     "value": "1878",
+     "label": "exhibited it at the Exposition Universelle, where visitors could"
+    },
+    {
+     "value": "France",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "The pyrophone is a musical instrument in which flames inside glass tubes make columns of air sound. It was invented in France in the 1870s by Frédéric Kastner, who called it the organ of fire."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Pyrophone",
+   "text": "The pyrophone is a musical instrument in which flames inside glass tubes make columns of air sound",
+   "src": "",
+   "narration": "The pyrophone is a musical instrument in which flames inside glass tubes make columns of air sound. It was invented in France in the 1870s by Frédéric Kastner, who called it the organ of fire."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "instrument",
+     "text": "The pyrophone is a musical instrument in which flames inside glass tubes make columns of air sound"
+    },
+    {
+     "term": "France",
+     "text": "It was invented in France in the 1870s by Frédéric Kastner, who called it the organ of fire"
+    },
+    {
+     "term": "keyboard",
+     "text": "A keyboard opens gas valves, and each note burns at a pitch set by the length of its tube"
+    }
+   ],
+   "src": "",
+   "narration": "The pyrophone is a musical instrument in which flames inside glass tubes make columns of air sound. It was invented in France in the 1870s by Frédéric Kastner, who called it the organ of fire."
+  },
+  {
+   "type": "bullets",
+   "title": "How the flame sings",
+   "bullets": [
+    {
+     "term": "",
+     "text": "A burner at the base of each tube sends a steady jet of gas upward"
+    },
+    {
+     "term": "",
+     "text": "The flame heats the air at the bottom of the tube, and the warm air rises in pulses"
+    },
+    {
+     "term": "Each",
+     "text": "Each pulse sets the air column inside the tube vibrating at its natural pitch…"
+    },
+    {
+     "term": "strengthening",
+     "text": "The glass tube acts as a resonator, strengthening one frequency while damping others"
+    }
+   ],
+   "src": "How the flame sings",
+   "narration": "A burner at the base of each tube sends a steady jet of gas upward. The flame heats the air at the bottom of the tube, and the warm air rises in pulses."
+  },
+  {
+   "type": "bullets",
+   "title": "Kastner's instrument",
+   "bullets": [
+    {
+     "term": "Frédéric Kastner",
+     "text": "Frédéric Kastner, son of the composer and music theorist Georges Kastner, built his first pyrophone in Paris around 1873"
+    },
+    {
+     "term": "France",
+     "text": "He patented it in France and exhibited it at the 1878 Exposition Universelle, where visitors could hear an instrument whose pipes burned…"
+    },
+    {
+     "term": "orchestras",
+     "text": "He wrote music for it and hoped orchestras would adopt it, but the instrument remained rare"
+    },
+    {
+     "term": "Contemporary",
+     "text": "Contemporary reports describe the tone as soft and flute-like, though the hiss of gas and the flicker of flame made it as…"
+    }
+   ],
+   "src": "Kastner's instrument",
+   "narration": "Frédéric Kastner, son of the composer and music theorist Georges Kastner, built his first pyrophone in Paris around 1873. He patented it in France and exhibited it at the 1878 Exposition Universelle, where visitors could hear an instrument whose pipes burned with visible flames."
+  },
+  {
+   "type": "bullets",
+   "title": "Building and playing it",
+   "bullets": [
+    {
+     "term": "Each",
+     "text": "Each pyrophone consists of a bank of glass tubes mounted over a gas manifold, with a keyboard connected to individual valves"
+    },
+    {
+     "term": "",
+     "text": "The tubes are open at both ends, and the burner sits just inside the lower mouth"
+    },
+    {
+     "term": "controls",
+     "text": "The player presses keys to admit gas, lights the burners, and controls the flow so each tube speaks cleanly"
+    },
+    {
+     "term": "If",
+     "text": "If the gas pressure is too low the tube stays silent; if it is too high the flame blows out or roars…"
+    }
+   ],
+   "src": "Building and playing it",
+   "narration": "Each pyrophone consists of a bank of glass tubes mounted over a gas manifold, with a keyboard connected to individual valves. The tubes are open at both ends, and the burner sits just inside the lower mouth."
+  },
+  {
+   "type": "bullets",
+   "title": "What it could not do",
+   "bullets": [
+    {
+     "term": "pyrophone",
+     "text": "The pyrophone never found a place in the orchestra or the home"
+    },
+    {
+     "term": "compared",
+     "text": "Its tone was quiet compared with brass and strings, and it could not shape a note after ignition the way a singer…"
+    },
+    {
+     "term": "continuously",
+     "text": "The open flames raised safety fears in halls filled with gaslight, and the instrument consumed gas continuously while it played"
+    },
+    {
+     "term": "Few",
+     "text": "Few composers wrote for it, and few builders copied Kastner's design"
+    }
+   ],
+   "src": "What it could not do",
+   "narration": "The pyrophone never found a place in the orchestra or the home. Its tone was quiet compared with brass and strings, and it could not shape a note after ignition the way a singer or a violinist can."
+  },
+  {
+   "type": "bullets",
+   "title": "Flame instruments after Kastner",
+   "bullets": [
+    {
+     "term": "exhibitions",
+     "text": "Later builders have made pyrophones for exhibitions and sound art, sometimes using propane instead of coal gas and adding electronic ignition"
+    },
+    {
+     "term": "Rijke",
+     "text": "The principle also appears in the Rijke tube, a simple vertical tube with a heated gauze inside that sounds a loud tone…"
+    },
+    {
+     "term": "Neither",
+     "text": "Neither the historical pyrophone nor its modern descendants became standard instruments, but they show how combustion can produce a controlled musical pitch"
+    }
+   ],
+   "src": "Flame instruments after Kastner",
+   "narration": "Later builders have made pyrophones for exhibitions and sound art, sometimes using propane instead of coal gas and adding electronic ignition. The principle also appears in the Rijke tube, a simple vertical tube with a heated gauze inside that sounds a loud tone when the heat is in the right place."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Frédéric Kastner, son of the composer and music theorist Georges Kastner, built his first pyrophone in Paris around ____.",
+   "answer": "1873 - Frédéric Kastner, son of the composer and music theorist Georges Kastner, built his first pyrophone in Paris around 1873",
+   "src": "Kastner's instrument",
+   "narration": "Frédéric Kastner, son of the composer and music theorist Georges Kastner, built his first pyrophone in Paris around 1873. He patented it in France and exhibited it at the 1878 Exposition Universelle, where visitors could hear an instrument whose pipes burned with visible flames."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The pyrophone is a musical instrument in which flames inside glass tubes make columns of air sound",
+    "A burner at the base of each tube sends a steady jet of gas upward",
+    "Frédéric Kastner, son of the composer and music theorist Georges Kastner, built his first pyrophone in Paris around 1873"
+   ],
+   "narration": "The pyrophone is a musical instrument in which flames inside glass tubes make columns of air sound. It was invented in France in the 1870s by Frédéric Kastner, who called it the organ of fire."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:12",
+  "tries": 0
+ }
+}

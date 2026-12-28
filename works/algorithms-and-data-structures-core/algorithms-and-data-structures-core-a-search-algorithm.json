@@ -1,0 +1,25 @@
+{
+ "id": "algorithms-and-data-structures-core-a-search-algorithm",
+ "title": "A* search algorithm",
+ "path": [
+  "Algorithms and Data Structures Core",
+  "A* search algorithm"
+ ],
+ "tier": "normal",
+ "markdown": "A* search algorithm is a path-finding method that finds the cheapest route between two points in a graph, where a graph is a set of locations connected by links. It combines the actual cost of reaching a location with an estimate of the remaining cost, called a heuristic. Peter Hart, Nils Nilsson and Bertram Raphael introduced it at the Stanford Research Institute in 1968, and it remains widely used in routing and game artificial intelligence.\n\n## How the search chooses its next step\n\nA* keeps two lists of locations. The open list holds places reached but not yet expanded, while the closed list holds places already fully examined. Each location receives a score equal to the cost of the path from the start plus an estimated cost to the goal. The algorithm repeatedly removes the location with the lowest score from the open list, examines its neighbours, and adds any new ones to the open list. If a neighbour already appears on either list with a worse score, its score is updated and its parent pointer is changed to the current location. The search ends when the goal is removed from the open list, at which point the parent pointers trace back the best path.\n\n## What makes the estimate trustworthy\n\nThe heuristic must never overestimate the true remaining cost; such a function is called admissible. On a flat map where movement cost equals distance, the straight-line distance to the goal is admissible because no route can be shorter than a direct line. If movement is restricted to north, south, east and west steps, the Manhattan distance, which adds the horizontal and vertical gaps, is admissible instead. When the heuristic is admissible and the costs are non-negative, A* is guaranteed to return a cheapest path if one exists. A tighter estimate, meaning one closer to the true cost without exceeding it, usually makes the search examine fewer locations.\n\n## Why it examines fewer places than simpler searches\n\nDijkstra's algorithm explores locations in order of cost from the start in every direction, like ripples on a pond. A* biases the exploration toward the goal using the heuristic, so it often ignores large regions that cannot lie on a good route. Breadth-first search examines every location at one step distance before moving to two steps, regardless of cost, and can waste effort on expensive detours. Greedy best-first search follows only the heuristic and can find a route quickly, but it has no guarantee that the route is cheapest. A* sits between these extremes: it uses the heuristic to prune the search while still retaining the guarantee of optimality.\n\n## Where it is used\n\nNavigation systems apply A* to road networks, where intersections are locations and road segments are links weighted by travel time or distance. Video games use it for unit movement across tile maps, often with a grid of square cells and diagonal movement allowed at a higher cost than straight moves. Robotics planners use variants for motion planning in continuous spaces, and network routing uses related methods for packet paths. In games, developers sometimes limit the number of locations expanded per frame so that many units can move at once without freezing the game, accepting paths that are nearly optimal rather than perfect.\n\n## Limits and practical adjustments\n\nA* stores one score and one parent pointer for every location it reaches, so its memory use grows with the size of the search space. On very large maps this can exceed available memory. Variants such as IDA* repeat the search with increasing cost limits to use less memory, while jump point search skips over long straight stretches on uniform grids. If the heuristic overestimates, A* may return a path that is not cheapest, so choosing an admissible estimate matters. Dynamic obstacles, such as other moving units, require the search to be repeated or repaired as the world changes, which is why games often combine A* with local steering rules.",
+ "related": [
+  "Breadth-first search",
+  "Dijkstra's algorithm",
+  "Greedy algorithm",
+  "Prim's algorithm"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/technique-craft",
+ "created": "2026-12-28 00:51:50",
+ "gate_problems": []
+}

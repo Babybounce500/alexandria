@@ -1,0 +1,24 @@
+{
+ "id": "shapes-curves-and-tilings-boys-surface",
+ "title": "Boy's Surface",
+ "path": [
+  "Shapes, Curves and Tilings",
+  "Solids and Surfaces",
+  "Boy's Surface"
+ ],
+ "tier": "normal",
+ "markdown": "Boy's Surface is a closed surface in three-dimensional space with only one side. It was discovered by Werner Boy in 1901 while he was studying under David Hilbert at the University of Göttingen. The surface cannot be turned inside out without tearing, yet it has no boundary and no inside or outside.\n\n## A one-sided closed surface\n\nA surface is one-sided if a path drawn on it can return to its starting point with left and right reversed. Boy's Surface is closed, meaning it has no edges or boundary, and it is compact, meaning it fits inside a finite region of space. It is an immersion of the real projective plane, which means every point of the abstract plane has a corresponding point on the surface, though some points of the surface overlap. Unlike a sphere, which has two sides, Boy's Surface allows an ant to walk over the entire area and come back mirrored. It is not embeddable in three-dimensional space without self-intersection, so any physical model must pass through itself.\n\n## How it is built\n\nThe surface can be described by three polynomial equations in x, y and z, each of degree three. These equations map points from a disk to points in space, with opposite points on the edge of the disk sent to the same location. The surface has threefold rotational symmetry, so it looks the same after a turn of one third of a full circle. It contains three double curves, where two sheets of the surface cross, and these curves meet at a triple point where three sheets pass through one another. There is also a single pinch point, where the surface folds back on itself. A common model starts from three mutually perpendicular disks joined along their edges and then smoothed at the crossings.\n\n## Where it came from\n\nDavid Hilbert had asked whether the real projective plane could be immersed in three-dimensional space. His student Werner Boy answered yes in 1901, constructing the surface now named after him. Boy published the result in his doctoral dissertation at the University of Göttingen, a centre of geometry at the time. The construction settled the question in the affirmative, though the surface is difficult to visualise because of its self-intersections. Later mathematicians found simpler equations and symmetric versions, but Boy's original work remains the first explicit example.\n\n## Real models and comparisons\n\nA plaster model of Boy's Surface was made in Göttingen shortly after its discovery and is still kept in the university's mathematical collection. The mathematician Tony Robkin later built a large metal sculpture based on the surface, displayed at the Stony Brook University campus. Compared with the Möbius strip, Boy's Surface is closed and has no boundary, while the Möbius strip has one edge. Compared with the Klein bottle, Boy's Surface is an immersion rather than an embedding, and it has a triple point where the Klein bottle model has only double curves. Both are one-sided, but Boy's Surface has threefold symmetry where the standard Klein bottle picture does not.\n\n## Misunderstandings and open points\n\nBoy's Surface is sometimes confused with the Roman surface, another immersion of the projective plane with pinch points, but the Roman surface has six pinch points and different symmetry. It is also not a minimal surface, despite its smooth appearance, because it does not locally minimise area. The surface cannot be made from a single sheet of paper without stretching or passing material through itself. Questions about the simplest possible equations and the fewest self-intersections continue to be studied in differential geometry.",
+ "related": [
+  "Minimal Surface",
+  "Tesseract",
+  "Gabriel's Horn",
+  "Menger Sponge"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 22:05:45",
+ "gate_problems": []
+}

@@ -1,0 +1,173 @@
+{
+ "v": 1,
+ "id": "languages-and-linguistics-english-grammar",
+ "title": "English Grammar",
+ "hook": "English grammar is the system of rules that governs how words combine into sentences in the English language",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "English Grammar",
+   "text": "English grammar is the system of rules that governs how words combine into sentences in the English language",
+   "src": "",
+   "narration": "English grammar is the system of rules that governs how words combine into sentences in the English language. It covers word forms, sentence patterns, and the arrangement of meaning across speech and writing."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "English",
+     "text": "English grammar is the system of rules that governs how words combine into sentences in the English language"
+    },
+    {
+     "term": "arrangement",
+     "text": "It covers word forms, sentence patterns, and the arrangement of meaning across speech and writing"
+    },
+    {
+     "term": "Modern English",
+     "text": "Modern English has lost most of the complex endings found in Old English and now relies heavily on word order and helper…"
+    }
+   ],
+   "src": "",
+   "narration": "English grammar is the system of rules that governs how words combine into sentences in the English language. It covers word forms, sentence patterns, and the arrangement of meaning across speech and writing."
+  },
+  {
+   "type": "bullets",
+   "title": "Parts of speech",
+   "bullets": [
+    {
+     "term": "English",
+     "text": "English words fall into classes such as nouns, verbs, adjectives, adverbs, pronouns, prepositions, conjunctions and determiners"
+    },
+    {
+     "term": "expresses",
+     "text": "A noun names a person, place or thing, while a verb expresses an action or state"
+    },
+    {
+     "term": "Adjectives",
+     "text": "Adjectives modify nouns, and adverbs modify verbs, adjectives or other adverbs"
+    },
+    {
+     "term": "Determiners",
+     "text": "Determiners such as the, a, this and some mark whether a noun refers to something specific or general"
+    }
+   ],
+   "src": "Parts of speech",
+   "narration": "English words fall into classes such as nouns, verbs, adjectives, adverbs, pronouns, prepositions, conjunctions and determiners. A noun names a person, place or thing, while a verb expresses an action or state."
+  },
+  {
+   "type": "bullets",
+   "title": "Sentence structure",
+   "bullets": [
+    {
+     "term": "English",
+     "text": "A basic English sentence usually follows the order subject, verb, object, as in The cat chased the mouse"
+    },
+    {
+     "term": "receives",
+     "text": "The subject names who or what acts, the verb names the action, and the object names who or what receives it"
+    },
+    {
+     "term": "Verbs",
+     "text": "Verbs carry tense, showing when an event happens: walks places it in the present, walked in the past"
+    },
+    {
+     "term": "Auxiliary",
+     "text": "Auxiliary verbs such as be, have and do combine with main verbs to form questions, negatives and aspects…"
+    }
+   ],
+   "src": "Sentence structure",
+   "narration": "A basic English sentence usually follows the order subject, verb, object, as in The cat chased the mouse. The subject names who or what acts, the verb names the action, and the object names who or what receives it."
+  },
+  {
+   "type": "bullets",
+   "title": "Phrases and clauses",
+   "bullets": [
+    {
+     "term": "Words",
+     "text": "Words group into phrases that act as single units"
+    },
+    {
+     "term": "modifiers",
+     "text": "A noun phrase such as the large dog under the table centres on a noun and includes its modifiers"
+    },
+    {
+     "term": "auxiliaries",
+     "text": "A verb phrase such as has been sleeping centres on a verb and its auxiliaries"
+    },
+    {
+     "term": "contains",
+     "text": "A clause contains at least a subject and a verb"
+    }
+   ],
+   "src": "Phrases and clauses",
+   "narration": "Words group into phrases that act as single units. A noun phrase such as the large dog under the table centres on a noun and includes its modifiers."
+  },
+  {
+   "type": "bullets",
+   "title": "Agreement and case",
+   "bullets": [
+    {
+     "term": "English",
+     "text": "English agreement is limited but still visible"
+    },
+    {
+     "term": "subject",
+     "text": "A verb must match its subject in number: She walks, but They walk"
+    },
+    {
+     "term": "irregular",
+     "text": "The verb be is more irregular: I am, you are, he is"
+    },
+    {
+     "term": "Personal",
+     "text": "Personal pronouns keep traces of case, changing form according to their role"
+    }
+   ],
+   "src": "Agreement and case",
+   "narration": "English agreement is limited but still visible. A verb must match its subject in number: She walks, but They walk. The verb be is more irregular: I am, you are, he is."
+  },
+  {
+   "type": "bullets",
+   "title": "Change and variation",
+   "bullets": [
+    {
+     "term": "English",
+     "text": "English grammar has changed over centuries and continues to change"
+    },
+    {
+     "term": "Old English",
+     "text": "Old English used many endings to mark case, gender and number, but most disappeared during the Middle English period…"
+    },
+    {
+     "term": "Word",
+     "text": "Word order and prepositions took over their work"
+    },
+    {
+     "term": "English",
+     "text": "Today, standard English is the form taught in schools and used in publishing, but it exists alongside many dialects"
+    }
+   ],
+   "src": "Change and variation",
+   "narration": "English grammar has changed over centuries and continues to change. Old English used many endings to mark case, gender and number, but most disappeared during the Middle English period, roughly from the eleventh to the fifteenth centuries."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "English grammar is the system of rules that governs how words combine into sentences in the English language",
+    "English words fall into classes such as nouns, verbs, adjectives, adverbs, pronouns, prepositions, conjunctions and determiners",
+    "A basic English sentence usually follows the order subject, verb, object, as in The cat chased the mouse"
+   ],
+   "narration": "English grammar is the system of rules that governs how words combine into sentences in the English language. It covers word forms, sentence patterns, and the arrangement of meaning across speech and writing."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 01:13:23",
+  "tries": 0,
+  "noquiz": true
+ }
+}

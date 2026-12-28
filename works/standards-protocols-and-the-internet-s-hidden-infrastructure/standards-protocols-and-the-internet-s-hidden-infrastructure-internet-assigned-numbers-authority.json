@@ -1,0 +1,25 @@
+{
+ "id": "standards-protocols-and-the-internet-s-hidden-infrastructure-internet-assigned-numbers-authority",
+ "title": "Internet Assigned Numbers Authority",
+ "path": [
+  "Standards, Protocols and the Internet's Hidden Infrastructure",
+  "Internet Assigned Numbers Authority"
+ ],
+ "tier": "normal",
+ "markdown": "The Internet Assigned Numbers Authority is the function that maintains the Internet's central registries of identifiers, including Internet Protocol addresses, domain names and protocol parameters. It does not own the Internet, but it keeps the unique numbers and names that allow computers to find one another. The role is carried out under contract by a public corporation and overseen by a community of network operators.\n\n## What the registries hold\n\nEvery device connected to the Internet needs an address, and every service needs a port number. The Internet Assigned Numbers Authority keeps the master lists for Internet Protocol version 4 and version 6 addresses, for autonomous system numbers used to route traffic between networks, and for the parameters that define how protocols such as the Hypertext Transfer Protocol operate. It also manages the root zone of the domain name system, which lists the servers responsible for top-level domains such as .com, .uk and .museum. These registries are not suggestions; without agreement on them, packets would have no reliable destination.\n\n## How addresses are handed out\n\nThe authority does not sell addresses directly to most users. It allocates large blocks to five regional Internet registries, which cover Africa, the Asia-Pacific region, Europe and parts of Central Asia and the Middle East, Latin America and the Caribbean, and North America. Those regional bodies then distribute smaller blocks to national providers, universities and companies. The pool of unallocated version 4 addresses was exhausted in 2011, so new assignments now rely heavily on version 6 addresses, which offer a vastly larger address space. The transition has taken more than a decade because older equipment and software often cannot handle the longer addresses.\n\n## From government contract to community oversight\n\nThe function began in the early 1970s as an informal role held by Jon Postel at the University of California, Los Angeles, while he maintained protocol documentation for the ARPANET. For decades it operated under a contract with the United States Department of Commerce. In 2016, that oversight moved to a multistakeholder community of technical experts, civil society groups, businesses and governments. The day-to-day work is performed by the Public Technical Identifiers, an affiliate of the Internet Corporation for Assigned Names and Numbers, under a contract with that corporation. The change meant no single government now holds a veto over the registries.\n\n## A real case: the root zone\n\nWhen a new top-level domain is proposed, such as .paris or .bank, the applicant must demonstrate technical and financial capacity. The Internet Corporation for Assigned Names and Numbers reviews the application, and if approved, the change is entered into the root zone file maintained under the authority's function. That file tells resolvers worldwide which name servers answer for the new suffix. In 2014, hundreds of new generic top-level domains were added in a single expansion, the largest change to the root zone since its creation. Errors in the file can make entire domains unreachable, so changes are tested and signed using DNS Security Extensions before publication.\n\n## Criticism and open questions\n\nSome governments argue that critical Internet resources should be governed by intergovernmental treaty rather than by a California-based corporation under contract. Others say the multistakeholder model gives too much influence to large companies and not enough to users in smaller economies. The exhaustion of version 4 addresses has created a secondary market in which address blocks are bought and sold, raising questions about whether a resource meant for open routing should be treated as property. The authority itself has no enforcement power beyond its contracts; it depends on network operators voluntarily following the same lists.",
+ "related": [
+  "Internet Engineering Task Force",
+  "Internet",
+  "History of the Internet",
+  "Certificate authority"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-28 00:42:53",
+ "gate_problems": []
+}

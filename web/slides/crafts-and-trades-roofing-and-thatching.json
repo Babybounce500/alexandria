@@ -1,0 +1,131 @@
+{
+ "v": 1,
+ "id": "crafts-and-trades-roofing-and-thatching",
+ "title": "Roofing and Thatching",
+ "hook": "Roofing and thatching protect buildings from weather using materials that have been used for centuries.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Materials",
+   "bullets": [
+    {
+     "term": "Clay tiles",
+     "text": "Clay tiles are formed and fired in kilns, producing curved or interlocking units."
+    },
+    {
+     "term": "corrugated iron",
+     "text": "Metal roofing includes lead, copper, zinc, and corrugated iron, patented in Britain by Henry Palmer in 1829."
+    },
+    {
+     "term": "water reed",
+     "text": "Wheat straw and water reed are among the most common materials in Europe."
+    }
+   ],
+   "src": "Materials",
+   "narration": "Roofing materials vary by climate, availability, and architectural tradition. Clay tiles are formed and fired in kilns, and slate is split along natural cleavage planes. Metal roofing includes corrugated iron, patented in Britain by Henry Palmer in 1829. Thatch uses wheat straw and water reed in Europe."
+  },
+  {
+   "type": "process",
+   "title": "Roofing techniques",
+   "steps": [
+    {
+     "head": "Structure",
+     "text": "Carpenters prepare rafters, purlins, and ceiling joists to support the dead load."
+    },
+    {
+     "head": "Covering",
+     "text": "Tiles and slates are hung on wooden battens or fixed to sarking boards."
+    },
+    {
+     "head": "Seal",
+     "text": "Mortar or metal flashings are used at valleys, ridges, and chimneys."
+    }
+   ],
+   "src": "Roofing techniques",
+   "narration": "Pitched roofs use gravity to shed rainwater, with coverings laid in overlapping courses from the eaves upward. Carpenters prepare the roof structure first. Tiles and slates are hung on wooden battens. Mortar or metal flashings seal valleys, ridges, and chimneys."
+  },
+  {
+   "type": "process",
+   "title": "Thatching techniques",
+   "steps": [
+    {
+     "head": "Courses",
+     "text": "Thatchers lay the vegetation in courses, starting at the eaves and working upward."
+    },
+    {
+     "head": "Spars",
+     "text": "Every layer is secured with spars, which are pointed wooden pegs twisted through the thatch."
+    },
+    {
+     "head": "Beating",
+     "text": "The surface is beaten with a legget to compact the material and shed water."
+    }
+   ],
+   "src": "Thatching techniques",
+   "narration": "Thatchers lay the vegetation in courses, starting at the eaves. Thatchers secure every layer with spars, which are pointed wooden pegs twisted through the thatch. The surface is beaten with a legget to compact the material. Properly laid thatch sheds rain through its steep pitch and overlapping layers."
+  },
+  {
+   "type": "bullets",
+   "title": "Tools and processes",
+   "bullets": [
+    {
+     "term": "hammers",
+     "text": "Roofers use hammers, slate rippers, tile cutters, and nail guns."
+    },
+    {
+     "term": "eave knives",
+     "text": "Thatchers employ eave knives, shears, and long needles for threading spars."
+    },
+    {
+     "term": "roofing felt",
+     "text": "Roofing felt or underlay may be laid beneath rigid coverings as a secondary barrier."
+    }
+   ],
+   "src": "Tools and processes",
+   "narration": "Roofers use hammers, slate rippers, tile cutters, and nail guns. Leadwork requires soldering irons and bossing mallets. Thatchers employ eave knives, shears, and long needles for threading spars. Both crafts measure and set out the roof carefully."
+  },
+  {
+   "type": "bullets",
+   "title": "Maintenance and repair",
+   "bullets": [
+    {
+     "term": "Slipped",
+     "text": "Slipped or broken tiles and slates are replaced individually."
+    },
+    {
+     "term": "re-ridging",
+     "text": "Thatch requires periodic re-ridging, often every ten to fifteen years."
+    },
+    {
+     "term": "brushing",
+     "text": "Regular brushing removes moss and debris that can trap moisture against the material."
+    }
+   ],
+   "src": "Maintenance and repair",
+   "narration": "Roof coverings deteriorate through exposure to frost, ultraviolet radiation, and biological growth. Slipped or broken tiles are replaced individually. Thatch requires periodic re-ridging, often every ten to fifteen years. Regular brushing removes moss and debris that can trap moisture."
+  },
+  {
+   "type": "quiz",
+   "question": "In thatching, which part of the roof is the most exposed?",
+   "answer": "The ridges are the most exposed part of the roof, finished with a cap of thatch.",
+   "src": "Thatching techniques",
+   "narration": "In thatching, the ridges are the most exposed part of the roof. Ridges are finished with a decorative or plain cap of thatch. Thatchers must pay close attention to this section during repairs and maintenance."
+  },
+  {
+   "type": "summary",
+   "title": "Roofing and thatching",
+   "points": [
+    "Roofing and thatching shield buildings from weather using layered materials.",
+    "Pitched roofs shed rain through gravity and overlapping courses.",
+    "Regular maintenance keeps roofs and thatch dry and sound."
+   ],
+   "narration": "Roofing and thatching protect buildings from weather with layered coverings. Pitched roofs use gravity and overlapping courses to shed rainwater. Regular maintenance keeps roofs and thatch dry and sound over many years."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:42",
+  "tries": 1
+ }
+}

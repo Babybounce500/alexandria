@@ -1,0 +1,153 @@
+{
+ "v": 1,
+ "id": "engineering-and-technology-materials-and-manufacturing",
+ "title": "Materials and Manufacturing",
+ "hook": "Materials and manufacturing are interdependent fields that select, process, and fabricate substances into useful products.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Materials classification",
+   "bullets": [
+    {
+     "term": "Metals and alloys",
+     "text": "Metals such as steel, aluminum, titanium, and copper offer conductivity and strength."
+    },
+    {
+     "term": "Polymers",
+     "text": "Polymers, including thermoplastics and thermosets, offer lightweight alternatives with corrosion resistance."
+    },
+    {
+     "term": "Ceramics",
+     "text": "Ceramics such as alumina and zirconia are valued for hardness and wear resistance."
+    },
+    {
+     "term": "Composites",
+     "text": "Composites combine constituent materials, such as carbon fibers in an epoxy matrix."
+    }
+   ],
+   "src": "Materials Classification",
+   "narration": "Engineering materials are commonly grouped into metals and alloys, polymers, ceramics, and composites. Metals such as steel, aluminum, titanium, and copper offer electrical conductivity and strength. Polymers provide lightweight alternatives with corrosion resistance and insulating properties."
+  },
+  {
+   "type": "list",
+   "title": "Material properties for selection",
+   "items": [
+    {
+     "label": "Mechanical properties",
+     "text": "Tensile strength, yield strength, hardness, toughness, fatigue resistance, and creep behavior."
+    },
+    {
+     "label": "Physical properties",
+     "text": "Density, melting point, thermal expansion, electrical resistivity, and magnetic permeability."
+    },
+    {
+     "label": "Chemical properties",
+     "text": "Corrosion resistance, oxidation resistance, and compatibility with fluids or gases."
+    }
+   ],
+   "src": "Material Properties and Selection",
+   "narration": "Material selection depends on mechanical, physical, and chemical properties relevant to the intended service environment. Mechanical properties include tensile strength, yield strength, hardness, and toughness. Physical properties encompass density, melting point, and thermal expansion. Chemical properties determine corrosion resistance."
+  },
+  {
+   "type": "list",
+   "title": "Primary manufacturing processes",
+   "items": [
+    {
+     "label": "Casting",
+     "text": "Pouring molten material into a mold cavity where it solidifies."
+    },
+    {
+     "label": "Forming",
+     "text": "Plastically deforming solid material without removing mass."
+    },
+    {
+     "label": "Machining",
+     "text": "Removing material with cutting tools to achieve precise dimensions."
+    },
+    {
+     "label": "Joining",
+     "text": "Assembling components through welding, brazing, soldering, or bonding."
+    }
+   ],
+   "src": "Primary Manufacturing Processes",
+   "narration": "Casting involves pouring molten material into a mold cavity where it solidifies. Forming processes plastically deform solid material without removing mass. Machining removes material using cutting tools to achieve precise dimensions. Joining assembles separate components through welding or brazing."
+  },
+  {
+   "type": "definition",
+   "title": "Additive manufacturing",
+   "term": "Additive manufacturing",
+   "text": "Also known as 3D printing, it builds parts layer by layer from digital models.",
+   "example": "Enables complex geometries, internal channels, and customized parts.",
+   "src": "Additive Manufacturing",
+   "narration": "Additive manufacturing, also known as 3D printing, builds parts layer by layer from digital models. It enables complex geometries, internal channels, and customized parts. Build rates, surface finish, and material anisotropy remain active areas of development."
+  },
+  {
+   "type": "bullets",
+   "title": "Surface engineering and finishing",
+   "bullets": [
+    {
+     "term": "Surface engineering",
+     "text": "Modifies the outer layer to improve wear resistance, corrosion resistance, or appearance."
+    },
+    {
+     "term": "Finishing",
+     "text": "Polishing, lapping, honing, and superfinishing refine surface texture and dimensional accuracy."
+    },
+    {
+     "term": "Surface treatments",
+     "text": "Surface treatments are often critical in applications involving friction or fatigue."
+    }
+   ],
+   "src": "Surface Engineering and Finishing",
+   "narration": "Surface engineering modifies the outer layer of a component to improve wear resistance and corrosion resistance. Techniques include electroplating, anodizing, and painting. Finishing operations such as polishing and lapping refine surface texture and dimensional accuracy."
+  },
+  {
+   "type": "bullets",
+   "title": "Quality control and sustainability",
+   "bullets": [
+    {
+     "term": "Non-destructive testing",
+     "text": "Includes ultrasonic, radiographic, penetrant, and eddy current inspection."
+    },
+    {
+     "term": "Statistical process control",
+     "text": "Monitors production variability to maintain tolerances."
+    },
+    {
+     "term": "Sustainable manufacturing",
+     "text": "Emphasizes material efficiency, energy reduction, and recycling of scrap."
+    }
+   ],
+   "src": "Quality Control and Sustainability",
+   "narration": "Manufacturing quality is managed through inspection, testing, and process control. Non-destructive testing includes ultrasonic, radiographic, penetrant, and eddy current inspection. Statistical process control monitors production variability to maintain tolerances."
+  },
+  {
+   "type": "quiz",
+   "question": "What does material selection depend on?",
+   "choices": [
+    "Mechanical, physical, and chemical properties",
+    "Color alone",
+    "Price alone"
+   ],
+   "answer": "Material selection depends on mechanical, physical, and chemical properties relevant to the intended service environment.",
+   "src": "Material Properties and Selection",
+   "narration": "Material selection depends on mechanical, physical, and chemical properties relevant to the intended service environment. Mechanical properties include tensile strength and hardness. Engineers often consult property databases and standards to match candidate materials to design requirements."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Materials science links composition, structure, properties, and performance.",
+    "Casting, forming, machining, and joining transform raw materials into finished goods.",
+    "Sustainable manufacturing emphasizes material efficiency and recycling of scrap."
+   ],
+   "narration": "Materials science studies the relationships between composition, structure, properties, and performance. Manufacturing transforms raw materials into finished goods through mechanical, thermal, chemical, or electrical processes. Sustainable manufacturing emphasizes material efficiency and recycling of scrap."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:48:08",
+  "tries": 1
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "v": 1,
+ "id": "catholicism",
+ "title": "Catholicism",
+ "hook": "Catholicism is the largest branch of Christianity, centered on the authority of the Bishop of Rome.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Catholicism in brief",
+   "facts": [
+    {
+     "value": "313",
+     "label": "Edict of Milan legalized Christianity"
+    },
+    {
+     "value": "325",
+     "label": "Councils began with Nicaea in 325"
+    },
+    {
+     "value": "1054",
+     "label": "East-West Schism divided Christianity in 1054"
+    }
+   ],
+   "narration": "Catholicism traces its origins to Jesus of Nazareth in first-century Judea. Christianity became legal after the Edict of Milan in 313. Ecumenical councils began with Nicaea in 325, and the East-West Schism of 1054 divided Christianity."
+  },
+  {
+   "type": "timeline",
+   "title": "History",
+   "events": [
+    {
+     "when": "313",
+     "what": "Christianity became legal in the Roman Empire after the Edict of Milan"
+    },
+    {
+     "when": "380",
+     "what": "Christianity became the state religion under Theodosius I"
+    },
+    {
+     "when": "1054",
+     "what": "The East-West Schism divided Christianity into Catholic and Eastern Orthodox churches"
+    }
+   ],
+   "src": "History",
+   "narration": "Christianity became legal in the Roman Empire after the Edict of Milan in 313. The state religion followed in 380 under Theodosius I. In 1054, the East-West Schism divided Christianity into the Catholic Church in the West and the Eastern Orthodox Church in the East."
+  },
+  {
+   "type": "bullets",
+   "title": "Doctrine and theology",
+   "bullets": [
+    {
+     "term": "Trinity",
+     "text": "Catholic theology holds that God is a Trinity of three persons."
+    },
+    {
+     "term": "transubstantiation",
+     "text": "The doctrine of transubstantiation holds that bread and wine become the body and blood of Christ."
+    },
+    {
+     "term": "Immaculate Conception",
+     "text": "The church also teaches the Immaculate Conception of Mary."
+    }
+   ],
+   "src": "Doctrine and theology",
+   "narration": "Catholic theology holds that God is a Trinity of three persons. The doctrine of transubstantiation holds that bread and wine become the body and blood of Christ. The church also teaches the Immaculate Conception of Mary and her bodily Assumption into heaven."
+  },
+  {
+   "type": "list",
+   "title": "Sacraments and liturgy",
+   "items": [
+    {
+     "label": "Seven sacraments",
+     "text": "are recognized as instituted by Christ."
+    },
+    {
+     "label": "Baptism",
+     "text": "is normally administered by pouring water and invoking the Trinity."
+    },
+    {
+     "label": "Eucharist",
+     "text": "celebrated at Mass is the source and summit of Catholic life."
+    }
+   ],
+   "src": "Sacraments and liturgy",
+   "narration": "The Catholic Church recognizes seven sacraments instituted by Christ. Baptism is normally administered by pouring water and invoking the Trinity. The Eucharist, celebrated at Mass, is regarded as the source and summit of Catholic life."
+  },
+  {
+   "type": "bullets",
+   "title": "Church organization",
+   "bullets": [
+    {
+     "term": "Roman Curia",
+     "text": "The Roman Curia is the central administrative body of the Holy See."
+    },
+    {
+     "term": "College of Cardinals",
+     "text": "Cardinals form the College of Cardinals and elect a new pope when the office becomes vacant."
+    },
+    {
+     "term": "dioceses",
+     "text": "Below the pope, the church is divided into dioceses, each led by a bishop."
+    }
+   ],
+   "src": "Church organization",
+   "narration": "The pope, as Bishop of Rome and successor of Peter, serves as the supreme pastor of the Catholic Church. He is assisted by the Roman Curia, the central administrative body of the Holy See. Cardinals form the College of Cardinals and elect a new pope when the office becomes vacant."
+  },
+  {
+   "type": "compare",
+   "title": "Mary and the saints",
+   "columns": [
+    {
+     "head": "Mary",
+     "points": [
+      "Mother of God and the greatest of the saints",
+      "the church teaches that Mary remained a virgin throughout her life"
+     ]
+    },
+    {
+     "head": "Saints",
+     "points": [
+      "recognized for heroic virtue and faithfulness",
+      "Catholics pray to saints as intercessors"
+     ]
+    }
+   ],
+   "src": "Mary and the saints",
+   "narration": "Catholics venerate Mary, the mother of Jesus, as the Mother of God and the greatest of the saints. The saints are men and women recognized for their heroic virtue and faithfulness. Catholics pray to saints as intercessors, not as objects of worship."
+  },
+  {
+   "type": "bullets",
+   "title": "Social teaching and contemporary issues",
+   "bullets": [
+    {
+     "term": "subsidiarity",
+     "text": "Catholic social teaching emphasizes the dignity of the human person, the common good, subsidiarity, and solidarity."
+    },
+    {
+     "term": "Vatican II",
+     "text": "The Second Vatican Council, held from 1962 to 1965, introduced significant liturgical reforms."
+    },
+    {
+     "term": "secularization",
+     "text": "Contemporary Catholicism faces challenges related to secularization and declining vocations."
+    }
+   ],
+   "src": "Social teaching and contemporary issues",
+   "narration": "Catholic social teaching emphasizes the dignity of the human person, the common good, subsidiarity, and solidarity. The Second Vatican Council, held from 1962 to 1965, introduced significant liturgical and ecumenical reforms. Contemporary Catholicism faces challenges related to secularization and declining vocations."
+  },
+  {
+   "type": "quiz",
+   "question": "Which council introduced the use of vernacular languages in the Mass?",
+   "choices": [
+    "The Second Vatican Council",
+    "The Council of Nicaea",
+    "The Council of Trent"
+   ],
+   "answer": "The Second Vatican Council, held from 1962 to 1965, introduced vernacular languages in the Mass.",
+   "src": "Social teaching and contemporary issues",
+   "narration": "The question asks which council introduced vernacular languages in the Mass. The Second Vatican Council introduced significant liturgical and ecumenical reforms. The reforms included vernacular languages in the Mass and engagement with other denominations."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Catholicism is the largest branch of Christianity, centered on the pope.",
+    "The seven sacraments structure Catholic life and worship.",
+    "Catholic social teaching emphasizes the common good and solidarity."
+   ],
+   "narration": "Catholicism is the largest branch of Christianity, centered on the pope. The seven sacraments structure Catholic life and worship. Catholic social teaching emphasizes the common good and solidarity."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:12",
+  "tries": 1
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "constellations-and-deep-sky-objects-hoags-object",
+ "title": "Hoag's Object",
+ "path": [
+  "Constellations and Deep-Sky Objects",
+  "Nebulae, Clusters and Galaxies",
+  "Hoag's Object"
+ ],
+ "tier": "normal",
+ "markdown": "Hoag's Object is a ring galaxy about 600 million light-years from Earth, seen in the constellation Serpens. It consists of a bright ring of young blue stars surrounding an older yellow core, with almost no visible material between them. The galaxy was discovered in 1950 by American astronomer Arthur Hoag, who first thought it might be a planetary nebula or a gravitational lens before recognising it as a galaxy.\n\n## What the galaxy looks like\n\nThe outer ring spans roughly 120,000 light-years across, while the central core measures about 17,000 light-years across. The ring glows blue because it contains many young, massive stars, whereas the core shines yellow from older, cooler stars. Between the ring and the core lies a gap that appears almost empty in visible light. A second, much fainter ring galaxy can be seen through this gap in some images, lying far behind Hoag's Object. The whole system is tilted slightly toward Earth, so the ring appears as an ellipse rather than a perfect circle.\n\n## How it may have formed\n\nAstronomers do not agree on how Hoag's Object formed. One idea is that a smaller galaxy passed through the centre of a larger disc galaxy, sending a wave of gas outward that formed the ring. Another possibility is that the galaxy swallowed a smaller companion, whose gas settled into a ring around the core. A third view is that the ring grew from material already present in the original galaxy. Because no clear companion galaxy lies nearby today, none of these explanations has been confirmed. Computer models suggest that such rings can survive for several hundred million years before fading or dispersing.\n\n## Discovery and observation\n\nArthur Hoag found the object while examining photographic plates from the Palomar Observatory Sky Survey in 1950. He noted its unusual symmetry and at first suspected it might be a planetary nebula within the Milky Way or an Einstein ring produced by gravitational lensing. Spectra showed that the ring and core lay at the same distance, proving they formed one system. The Hubble Space Telescope imaged Hoag's Object in 2001 with its Wide Field and Planetary Camera 2, revealing the gap between ring and core in greater detail than ground-based telescopes could achieve. The galaxy lies at about right ascension 15 hours 17 minutes and declination plus 21 degrees 35 minutes.\n\n## Place in the sky\n\nHoag's Object sits in Serpens Caput, the western half of the constellation Serpens, near the border with Virgo. It is far too faint to see with the naked eye or small amateur telescopes, and appears only as a faint smudge in long-exposure photographs. Professional observatories have studied it in visible light, infrared and radio wavelengths. Its distance of about 600 million light-years places it well beyond the Local Group of galaxies that includes the Milky Way. The object is not listed in the Messier catalogue or the New General Catalogue, but appears in later catalogues of galaxies and ring systems.\n\n## Why it matters\n\nRing galaxies are rare, and Hoag's Object is one of the clearest examples because its ring and core are so sharply separated. It helps astronomers test theories about how galaxies grow, collide and rearrange their stars. The object also shows that galaxies can take forms far from the familiar spiral or elliptical shapes. Its near-perfect symmetry makes it a useful case for studying how star formation proceeds in a ring where gas has been compressed into a narrow band.",
+ "related": [
+  "Andromeda Galaxy",
+  "Magellanic Clouds",
+  "Omega Centauri",
+  "Pleiades",
+  "Pillars of Creation"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/place",
+ "created": "2026-12-27 20:37:44",
+ "gate_problems": []
+}

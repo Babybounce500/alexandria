@@ -1,0 +1,25 @@
+{
+ "id": "space-missions-and-spacecraft-lunokhod-programme",
+ "title": "Lunokhod Programme",
+ "path": [
+  "Space Missions and Spacecraft",
+  "Early Spaceflight",
+  "Lunokhod Programme"
+ ],
+ "tier": "normal",
+ "markdown": "The Lunokhod programme sent two remote-controlled rovers to the Moon between 1970 and 1973. They were the first wheeled vehicles to operate on another celestial body. Lunokhod 1 landed in November 1970 and Lunokhod 2 in January 1973.\n\n## From Moon base to rover\n\nSoviet engineers began studying lunar rovers in the early 1960s, initially imagining a vehicle that would carry cosmonauts across the surface. After the United States won the race to land people on the Moon, the project was redesigned as an unmanned rover controlled from Earth. The work was led by Alexander Kemurdzhian at the Lavochkin design bureau, which also built the Luna landers. The rover had eight independently driven wheels, each with a wire-mesh tyre suited to loose lunar dust. Its top speed was about two kilometres per hour.\n\n## How it was driven\n\nA dish-shaped antenna on the rover sent television pictures back to Earth and received commands from a control centre near Yevpatoria in Crimea. A team of drivers steered the vehicle in real time, though a radio delay of roughly three seconds meant they had to anticipate movement. Solar panels on the lid generated power during the two-week lunar day, while a polonium-210 radioisotope heater kept the electronics warm through the freezing lunar night. The rover carried cameras, a cone-shaped penetrometer to test soil strength, an X-ray spectrometer to measure chemical composition, and a laser reflector.\n\n## Lunokhod 1\n\nLuna 17 carried Lunokhod 1 to the Mare Imbrium and set it down on 17 November 1970. The rover travelled 10.5 kilometres over eleven lunar days, returning more than 20,000 television pictures and about 200 panoramas. It analysed the soil at twenty-five locations and performed penetration tests at more than five hundred points. Engineers lost contact on 4 October 1971, well past its planned three-month life. Its reflector was later used by French and American observatories to measure the Earth-Moon distance by laser ranging.\n\n## Lunokhod 2\n\nLuna 21 landed Lunokhod 2 in Le Monnier crater on 15 January 1973. It covered about 37 kilometres in roughly four months, more than three times the distance of its predecessor. It sent back more than 80,000 television pictures and hundreds of panoramas, and it analysed soil at dozens of sites. The mission ended when the rover drove into a small crater and dust covered its solar panels and radiator, causing it to overheat during the next lunar day. A third rover was built but never flown.\n\n## What the programme showed\n\nThe Lunokhod missions proved that a vehicle could be driven across another world from a control centre on Earth, and they returned detailed data on lunar soil chemistry, mechanical properties and surface radiation. The rovers also demonstrated that long-lived robotic exploration of the Moon was possible in the 1970s. The programme ended with Lunokhod 2, and no Soviet rover flew again. Lunokhod technology influenced later planetary rovers, including designs studied for Mars.",
+ "related": [
+  "Luna 3",
+  "Apollo 11",
+  "Konstantin Tsiolkovsky",
+  "Venera Programme",
+  "Moon"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 20:43:53",
+ "gate_problems": []
+}

@@ -1,0 +1,157 @@
+{
+ "v": 1,
+ "id": "moons-asteroids-and-comets-peekskill-meteorite",
+ "title": "Peekskill Meteorite",
+ "hook": "A bright greenish fireball streaked across twelve states on 9 October 1992 and punched through a parked red Chevrolet Malibu in Peekskill, New York.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "9 October 1992",
+     "label": "date the meteorite struck Peekskill, New York"
+    },
+    {
+     "value": "12.4 kilograms",
+     "label": "weight of the main mass"
+    },
+    {
+     "value": "700 kilometres",
+     "label": "distance travelled across the atmosphere"
+    },
+    {
+     "value": "1980",
+     "label": "model year of the Chevrolet Malibu"
+    },
+    {
+     "value": "400 dollars",
+     "label": "price Michelle Knapp paid for the car"
+    },
+    {
+     "value": "sixteen",
+     "label": "independent video recordings of the fireball"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "The fall",
+   "events": [
+    {
+     "when": "7:50 p.m. Eastern Time",
+     "what": "meteorite entered Earth’s atmosphere over Kentucky"
+    },
+    {
+     "when": "9 October 1992",
+     "what": "greenish fireball travelled northeast roughly 700 kilometres"
+    },
+    {
+     "when": "same evening",
+     "what": "main mass landed in Peekskill, New York"
+    },
+    {
+     "when": "within minutes",
+     "what": "police and firefighters arrived and found the rock still warm"
+    }
+   ],
+   "src": "The fall"
+  },
+  {
+   "type": "bullets",
+   "title": "The car and its owner",
+   "bullets": [
+    {
+     "term": "Michelle Knapp",
+     "text": "Michelle Knapp bought the Chevrolet Malibu for 400 dollars and parked it in her driveway in Peekskill."
+    },
+    {
+     "term": "impact",
+     "text": "The meteorite punched through the trunk and bent the metal around the hole but did not set the vehicle on fire."
+    },
+    {
+     "term": "Langen, Germany",
+     "text": "Knapp later sold the car to a language school in Langen, Germany, where it went on display."
+    }
+   ],
+   "src": "The car and its owner"
+  },
+  {
+   "type": "definition",
+   "title": "What the rock is",
+   "term": "H6 monomict breccia",
+   "text": "A stony meteorite made of fragments cemented together, classed as an ordinary chondrite.",
+   "example": "ordinary chondrules",
+   "src": "What the rock is"
+  },
+  {
+   "type": "compare",
+   "title": "Why so many cameras",
+   "columns": [
+    {
+     "head": "Spectators",
+     "points": [
+      "Friday evening high-school football game",
+      "already outdoors with camcorders",
+      "pointed cameras at the sky"
+     ]
+    },
+    {
+     "head": "Result",
+     "points": [
+      "at least sixteen independent recordings",
+      "one of the most widely documented meteorite falls",
+      "footage traced flight from Kentucky to New York"
+     ]
+    }
+   ],
+   "src": "Why so many cameras"
+  },
+  {
+   "type": "bullets",
+   "title": "After the fall",
+   "bullets": [
+    {
+     "term": "Fragments",
+     "text": "Fragments were sold at auction and pieces remain in several public collections."
+    },
+    {
+     "term": "Car",
+     "text": "The damaged car was exhibited in Germany before returning to the United States for occasional displays."
+    },
+    {
+     "term": "Scientists",
+     "text": "Scientists continue to study slices of the rock to learn about conditions in the early solar system."
+    }
+   ],
+   "src": "After the fall"
+  },
+  {
+   "type": "quiz",
+   "question": "Why did so many people record the Peekskill fireball on video?",
+   "choices": [
+    "It happened during a Friday evening high-school football game with spectators outdoors",
+    "Scientists had predicted the fall and warned camera crews",
+    "A television network broadcast a live alert to viewers",
+    "Police asked witnesses to film the sky"
+   ],
+   "answer": "The fireball occurred on a Friday evening during a high-school football game, so spectators with camcorders were already outdoors and pointing their cameras at the sky.",
+   "src": "Why so many cameras"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A stony meteorite struck a red Chevrolet Malibu in Peekskill, New York, on 9 October 1992.",
+    "At least sixteen camcorder recordings made it one of the most widely documented meteorite falls.",
+    "The rock is an H6 monomict breccia and ordinary chondrite studied for clues about the early solar system."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 20:12:39",
+  "tries": 1
+ }
+}

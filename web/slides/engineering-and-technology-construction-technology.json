@@ -1,0 +1,148 @@
+{
+ "v": 1,
+ "id": "engineering-and-technology-construction-technology",
+ "title": "Construction Technology",
+ "hook": "Construction technology plans, designs, builds, and maintains structures using machinery, materials, and digital systems.",
+ "slides": [
+  {
+   "type": "list",
+   "title": "Historical development",
+   "items": [
+    {
+     "label": "Mesopotamia",
+     "text": "Ancient builders used sun-dried mud brick."
+    },
+    {
+     "label": "Roman engineers",
+     "text": "Advanced the use of concrete, arches, and vaults."
+    },
+    {
+     "label": "Reinforced concrete",
+     "text": "Emerged in the nineteenth century, combining steel reinforcement with concrete."
+    },
+    {
+     "label": "Mechanization",
+     "text": "Widespread in the twentieth century, including tower cranes and concrete pumps."
+    }
+   ],
+   "src": "Historical development",
+   "narration": "Construction technology spans from ancient techniques such as stone masonry and timber framing to modern practices. Ancient builders in Mesopotamia used sun-dried mud brick. Roman engineers advanced the use of concrete, arches, and vaults."
+  },
+  {
+   "type": "bullets",
+   "title": "Materials and structural systems",
+   "bullets": [
+    {
+     "term": "Structural steel",
+     "text": "Fabricated off-site into beams and columns, then bolted or welded on-site."
+    },
+    {
+     "term": "Reinforced and prestressed concrete",
+     "text": "Remain dominant for buildings, bridges, and tunnels."
+    },
+    {
+     "term": "Timber construction",
+     "text": "Ranges from sawn lumber to engineered products such as glulam."
+    }
+   ],
+   "src": "Materials and structural systems",
+   "narration": "Modern construction technology depends on engineered materials selected for strength, durability, and fire resistance. Structural steel is fabricated off-site into beams and columns. Reinforced and prestressed concrete remain dominant for buildings, bridges, and tunnels."
+  },
+  {
+   "type": "process",
+   "title": "Construction process",
+   "steps": [
+    {
+     "head": "Site preparation",
+     "text": "Earthmoving equipment such as excavators and bulldozers prepares sites."
+    },
+    {
+     "head": "Foundation work",
+     "text": "Piling rigs install deep foundations where surface soils cannot support loads."
+    },
+    {
+     "head": "Structural erection",
+     "text": "Cranes lift and place heavy components."
+    },
+    {
+     "head": "Finishing",
+     "text": "Finishing trades apply drywall, flooring, glazing, and coatings."
+    }
+   ],
+   "src": "Construction processes and equipment",
+   "narration": "The construction process generally proceeds through site preparation, foundation work, structural erection, and finishing. Earthmoving equipment such as excavators and bulldozers prepares sites. Piling rigs install deep foundations where surface soils cannot support structural loads."
+  },
+  {
+   "type": "bullets",
+   "title": "Digital technology and prefabrication",
+   "bullets": [
+    {
+     "term": "Building information modeling",
+     "text": "Creates digital three-dimensional models that integrate architectural, structural, and building services information."
+    },
+    {
+     "term": "Prefabrication",
+     "text": "Manufactures building components or modules in factories before transport to the site."
+    },
+    {
+     "term": "Robotics and automation",
+     "text": "Increasingly applied to bricklaying, rebar tying, and 3D printing of concrete elements."
+    }
+   ],
+   "src": "Digital technology and prefabrication",
+   "narration": "Building information modeling represents a major shift in construction technology. It creates digital three-dimensional models that integrate architectural, structural, and building services information. Prefabrication manufactures building components in factories before transport to the site."
+  },
+  {
+   "type": "list",
+   "title": "Safety, regulation, and sustainability",
+   "items": [
+    {
+     "label": "Safety technology",
+     "text": "Personal protective equipment, fall arrest systems, trench shoring, and site monitoring."
+    },
+    {
+     "label": "Building codes",
+     "text": "Govern structural design, fire protection, accessibility, and energy performance."
+    },
+    {
+     "label": "Sustainability",
+     "text": "Low-carbon concrete, mass timber construction, and building-integrated photovoltaics."
+    },
+    {
+     "label": "Life-cycle assessment",
+     "text": "Evaluates environmental impacts from raw material extraction through demolition or reuse."
+    }
+   ],
+   "src": "Safety, regulation, and sustainability",
+   "narration": "Construction is among the higher-risk industries, with hazards including falls and equipment strikes. Safety technology includes personal protective equipment, fall arrest systems, and trench shoring. Building codes govern structural design, fire protection, accessibility, and energy performance."
+  },
+  {
+   "type": "quiz",
+   "question": "What does prefabrication do?",
+   "choices": [
+    "Manufactures components in factories before transport to the site",
+    "Replaces all on-site labor",
+    "Eliminates building codes"
+   ],
+   "answer": "Prefabrication manufactures building components or entire volumetric modules in factories before transport to the site.",
+   "src": "Digital technology and prefabrication",
+   "narration": "Prefabrication manufactures building components or entire volumetric modules in factories. This approach can reduce on-site labor and shorten schedules. It can also improve quality control in the building process."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Construction technology plans, designs, builds, and maintains structures and infrastructure.",
+    "Digital models and prefabrication are reshaping how buildings are made.",
+    "Sustainability and safety increasingly guide materials, equipment, and regulation."
+   ],
+   "narration": "Construction technology encompasses tools, machinery, materials, methods, and digital systems. Digital models and prefabrication are reshaping how buildings are made. Sustainability and safety increasingly guide materials, equipment, and regulation."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:48:08",
+  "tries": 1
+ }
+}

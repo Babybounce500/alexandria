@@ -1,0 +1,179 @@
+{
+ "v": 1,
+ "id": "languages-and-linguistics-spanish",
+ "title": "Spanish",
+ "hook": "Spanish is a Romance language that originated in the Iberian Peninsula and is now spoken by hundreds of millions of people worldwide",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Spanish",
+   "text": "Spanish is a Romance language that originated in the Iberian Peninsula and is now spoken by hundreds of millions of people worldwide",
+   "src": "",
+   "narration": "Spanish is a Romance language that originated in the Iberian Peninsula and is now spoken by hundreds of millions of people worldwide. It is the official language of Spain and most countries in Latin America, and it is one of the most widely spoken native languages globally."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Spanish",
+     "text": "Spanish is a Romance language that originated in the Iberian Peninsula and is now spoken by hundreds of millions of people worldwide"
+    },
+    {
+     "term": "Spain",
+     "text": "It is the official language of Spain and most countries in Latin America…"
+    },
+    {
+     "term": "Spanish",
+     "text": "Spanish evolved from Vulgar Latin and retains significant lexical and structural influences from Arabic and other languages spoken in medieval Iberia"
+    }
+   ],
+   "src": "",
+   "narration": "Spanish is a Romance language that originated in the Iberian Peninsula and is now spoken by hundreds of millions of people worldwide. It is the official language of Spain and most countries in Latin America, and it is one of the most widely spoken native languages globally."
+  },
+  {
+   "type": "bullets",
+   "title": "Origins and development",
+   "bullets": [
+    {
+     "term": "Spanish",
+     "text": "Spanish developed from the Vulgar Latin spoken in the Roman province of Hispania after the collapse of Roman administration in the fifth…"
+    },
+    {
+     "term": "centuries",
+     "text": "The earliest written evidence of the language appears in glosses and short texts from the ninth and tenth centuries…"
+    },
+    {
+     "term": "Spanish",
+     "text": "The dialect that became standard Spanish emerged in the Kingdom of Castile, centered in the northern Meseta…"
+    },
+    {
+     "term": "Medieval Spanish",
+     "text": "Medieval Spanish absorbed a substantial number of Arabic words, particularly in domains such as agriculture, architecture, administration, and daily life…"
+    }
+   ],
+   "src": "Origins and development",
+   "narration": "Spanish developed from the Vulgar Latin spoken in the Roman province of Hispania after the collapse of Roman administration in the fifth century. The earliest written evidence of the language appears in glosses and short texts from the ninth and tenth centuries, such as the Glosas Emilianenses."
+  },
+  {
+   "type": "bullets",
+   "title": "Standardization and expansion",
+   "bullets": [
+    {
+     "term": "Antonio de Nebrija’s Gramática",
+     "text": "The publication of Antonio de Nebrija’s Gramática de la lengua castellana in 1492 marked the first grammar of a modern European language…"
+    },
+    {
+     "term": "Garcilaso",
+     "text": "In the sixteenth and seventeenth centuries, writers such as Garcilaso de la Vega, Lope de Vega…"
+    },
+    {
+     "term": "Spanish",
+     "text": "Spanish spread to the Americas beginning in the late fifteenth century through colonization, administration, and missionary activity"
+    },
+    {
+     "term": "Mexico",
+     "text": "It became the dominant language in present-day Mexico, Central America, most of South America, and parts of the Caribbean"
+    }
+   ],
+   "src": "Standardization and expansion",
+   "narration": "The publication of Antonio de Nebrija’s Gramática de la lengua castellana in 1492 marked the first grammar of a modern European language written in its own vernacular."
+  },
+  {
+   "type": "bullets",
+   "title": "Phonology and orthography",
+   "bullets": [
+    {
+     "term": "Spanish",
+     "text": "Spanish is notable for its relatively transparent orthography, in which pronunciation closely follows spelling"
+    },
+    {
+     "term": "Latin",
+     "text": "The language uses the Latin alphabet with the addition of the letter ñ"
+    },
+    {
+     "term": "distinguishes",
+     "text": "It distinguishes five vowel sounds and features a range of consonants, including the alveolar trill represented by rr and the palatal nasal…"
+    },
+    {
+     "term": "Stress",
+     "text": "Stress in Spanish is generally predictable and is marked by an acute accent when it falls on an unexpected syllable or to…"
+    }
+   ],
+   "src": "Phonology and orthography",
+   "narration": "Spanish is notable for its relatively transparent orthography, in which pronunciation closely follows spelling. The language uses the Latin alphabet with the addition of the letter ñ."
+  },
+  {
+   "type": "bullets",
+   "title": "Grammar",
+   "bullets": [
+    {
+     "term": "Spanish",
+     "text": "Spanish is a fusional language with a subject-verb-object word order in neutral clauses, though word order is flexible for emphasis"
+    },
+    {
+     "term": "Nouns",
+     "text": "Nouns are marked for masculine or feminine gender and for singular or plural number"
+    },
+    {
+     "term": "Definite",
+     "text": "Definite and indefinite articles agree with the noun in gender and number"
+    },
+    {
+     "term": "Verbs",
+     "text": "Verbs are conjugated for tense, mood, aspect, person, and number"
+    }
+   ],
+   "src": "Grammar",
+   "narration": "Spanish is a fusional language with a subject-verb-object word order in neutral clauses, though word order is flexible for emphasis. Nouns are marked for masculine or feminine gender and for singular or plural number."
+  },
+  {
+   "type": "bullets",
+   "title": "Geographic distribution and varieties",
+   "bullets": [
+    {
+     "term": "Spanish",
+     "text": "Spanish is the official language of Spain and of most sovereign states in Latin America, including Mexico, Colombia, Argentina, and Peru…"
+    },
+    {
+     "term": "Equatorial Guinea",
+     "text": "It is also official in Equatorial Guinea and is widely spoken in the United States…"
+    },
+    {
+     "term": "Major",
+     "text": "Major regional varieties include Peninsular Spanish, Mexican Spanish, Rioplatense Spanish, Caribbean Spanish, and Andean Spanish"
+    },
+    {
+     "term": "pronunciation",
+     "text": "These varieties differ in pronunciation, vocabulary, and certain grammatical features…"
+    }
+   ],
+   "src": "Geographic distribution and varieties",
+   "narration": "Spanish is the official language of Spain and of most sovereign states in Latin America, including Mexico, Colombia, Argentina, and Peru, among others. It is also official in Equatorial Guinea and is widely spoken in the United States, where it is the most common language other than English."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The publication of Antonio de Nebrija’s Gramática de la lengua castellana in ____ marked the first grammar of a modern European language written in its own vernacular.",
+   "answer": "1492 - The publication of Antonio de Nebrija’s Gramática de la lengua castellana in 1492 marked the first grammar of a modern European language written in its own vernacular",
+   "src": "Standardization and expansion",
+   "narration": "The publication of Antonio de Nebrija’s Gramática de la lengua castellana in 1492 marked the first grammar of a modern European language written in its own vernacular."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Spanish is a Romance language that originated in the Iberian Peninsula and is now spoken by hundreds of millions of people worldwide",
+    "Spanish developed from the Vulgar Latin spoken in the Roman province of Hispania after the collapse of Roman administration in the fifth…",
+    "The publication of Antonio de Nebrija’s Gramática de la lengua castellana in 1492 marked the first grammar of a modern European language…"
+   ],
+   "narration": "Spanish is a Romance language that originated in the Iberian Peninsula and is now spoken by hundreds of millions of people worldwide. It is the official language of Spain and most countries in Latin America, and it is one of the most widely spoken native languages globally."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:11",
+  "tries": 0
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "id": "coffee-tea-and-hot-drinks-gongfu-tea",
+ "title": "Gongfu Tea",
+ "path": [
+  "Coffee, Tea and Hot Drinks",
+  "Tea",
+  "Gongfu Tea"
+ ],
+ "tier": "normal",
+ "markdown": "Gongfu tea is a method of brewing tea in small clay or porcelain pots through many short infusions, using a high ratio of leaves to water. The practice is strongest in Fujian and Guangdong provinces in southern China and among overseas Chinese communities in Taiwan and Southeast Asia. It treats tea preparation as a skilled activity rather than a quick drink, and the word gongfu refers to effort and skill acquired through practice.\n\n## Preparing the leaves and water\n\nA session begins with warming the pot and cups by rinsing them with hot water. The brewer measures dry leaves, often oolong, pu'er, or black tea, into a small unglazed clay pot that may hold only 100 to 150 millilitres. Water temperature depends on the tea: lighter oolongs are brewed near 90 degrees Celsius, while dark pu'er can take water close to boiling. The first infusion is poured out almost at once, a step called rinsing the tea, which wakes the leaves and washes away dust. The brewer then pours each following infusion into a small pitcher before serving, so that every cup has the same strength.\n\n## The course of a session\n\nThe host adds hot water and lets the leaves steep for only a few seconds to a minute, then pours the liquor out. The same leaves are infused many times, sometimes eight to twelve rounds, and the flavour changes with each round. A tea tray with a drain catches spilled water, and aroma cups let drinkers smell the wet leaves before tasting. Movements are repeated in the same order, and the session can last an hour or more. In a tea house in Chaozhou, a group might sit around a raised wooden tray while the brewer works standing, using a cloth to wipe the pot between pours.\n\n## What the practice means\n\nFor many practitioners, gongfu tea is a way to slow down and pay attention to scent, colour, and taste. Tea scholars describe it as a technique for bringing out the full character of a leaf, especially oolongs from the Wuyi Mountains or Anxi county in Fujian. In Chaozhou, serving gongfu tea to guests marks respect, and refusing a cup can be read as a slight. Some families keep a set of pots and cups for visitors, while others drink alone as a daily habit. The practice is not a religious rite, though it appears at weddings and festivals.\n\n## History and present state\n\nWritten descriptions of small-pot brewing appear from the Ming dynasty, when loose-leaf tea replaced powdered tea in much of China. Yixing in Jiangsu province became known for its zisha clay, whose porous walls absorb traces of tea over time. In the twentieth century, the habit declined in cities as tea bags and quick brewing spread, but it revived from the 1980s onward in Taiwan and in mainland tea houses. Today, shops sell gongfu sets to tourists, and competitions judge brewers on speed, aroma, and the evenness of the pour. The method remains most alive in Fujian, Guangdong, and Taiwan, while in northern China a large teacup with a lid is more common.",
+ "related": [
+  "Yixing Clay Teapot",
+  "Oolong",
+  "Pu'er Tea",
+  "Tea Ceremony",
+  "Lu Yu and the Classic of Tea",
+  "Tea Horse Road"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/culture-practice",
+ "created": "2026-12-27 23:29:06",
+ "gate_problems": []
+}

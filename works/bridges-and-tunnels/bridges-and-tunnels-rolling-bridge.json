@@ -1,0 +1,23 @@
+{
+ "id": "bridges-and-tunnels-rolling-bridge",
+ "title": "Rolling Bridge",
+ "path": [
+  "Bridges and Tunnels",
+  "Modern Bridges",
+  "Rolling Bridge"
+ ],
+ "tier": "normal",
+ "markdown": "The Rolling Bridge is a movable footbridge across an inlet of Grand Union Canal Dock in London. Completed in 2004, it curls into an octagon to let small boats pass and uncurls to form a flat walkway. It was designed by Thomas Heatherwick’s studio as part of a waterside redevelopment.\n\n## How the bridge moves\n\nThe bridge consists of eight triangular steel sections joined end to end. Each section carries a handrail and a deck plate, and the whole assembly rests on a fixed concrete abutment at one end. Hydraulic rams pull the sections around their joints, so the bridge rolls up like a caterpillar until it forms a compact octagon on one side of the water. When it uncurls, the sections lock into a straight line and the deck becomes level enough to walk across. The motion takes several minutes and is controlled from a small machine room beside the water.\n\n## Why it was built\n\nThe Paddington Basin development needed a crossing over a narrow inlet without blocking the waterway. A conventional swing or bascule bridge would have required wide pivots and machinery that would crowd the quayside. Heatherwick’s studio won the commission because the rolling form could open fully while occupying only a small footprint. The bridge opened to the public in 2004 and won the British Structural Steel Award the same year.\n\n## Materials and structure\n\nThe sections are made of structural steel, chosen for strength and for the ability to bend repeatedly at the joints without fatigue. Each joint contains bearings that let the sections rotate smoothly under the pull of the hydraulic rams. The deck surface is laid with a material that gives grip when wet, and the handrails follow the curve of each section as it rolls. The fixed abutment carries the weight when the bridge is open, while the curled shape rests on supports at the side of the basin.\n\n## Use and limits\n\nThe bridge carries pedestrians only, and it opens on a schedule rather than on demand, so it does not interrupt canal traffic constantly. Because it curls onto dry land, it does not need a high clearance when open, which suits the low bridges and narrow locks of the canal system. Its narrow width and slow opening time make it unsuitable for cyclists in large numbers or for emergency vehicles. It remains a footbridge for office workers and visitors around Paddington Basin.\n\n## What it changed\n\nThe Rolling Bridge showed that a movable bridge could be a piece of public sculpture as well as a crossing. Its success led to similar kinetic designs elsewhere, including the Fan Bridge, also in London, which opens by folding its deck into segments. Unlike older movable bridges that lift or swing a heavy span, the rolling bridge distributes its weight across many small joints, reducing the size of the machinery needed.",
+ "related": [
+  "Tower Bridge",
+  "Bridges and Tunnels",
+  "Pontoon Bridge"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 22:08:07",
+ "gate_problems": []
+}

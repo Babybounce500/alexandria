@@ -1,0 +1,26 @@
+{
+ "id": "frontier-physics-experiments-proton-radius-puzzle",
+ "title": "Proton radius puzzle",
+ "path": [
+  "Frontier Physics Experiments",
+  "Proton radius puzzle"
+ ],
+ "tier": "normal",
+ "markdown": "The proton radius puzzle is a disagreement between different measurements of the proton’s charge radius, the distance over which its positive electric charge is spread. Ordinary hydrogen spectroscopy and electron scattering gave one value, while spectroscopy of muonic hydrogen gave a smaller one. The discrepancy became one of the most discussed problems in precision atomic and particle physics.\n\n## What the proton radius means\n\nThe proton is not a point particle. Its positive charge is spread over a region about a femtometre across, one millionth of a billionth of a metre. The charge radius is defined from how the electric charge is distributed inside that region. It matters because the proton’s size shifts the energy levels of electrons orbiting it. The larger the proton, the more the electron cloud overlaps with the charge distribution, and the more the spectral lines move from the positions predicted for a point charge. Measuring those shifts therefore measures the proton’s size.\n\n## The two ways to measure it\n\nOne method studies ordinary hydrogen, whose electron orbits far from the proton. Laser spectroscopy of transitions such as the Lamb shift, combined with electron scattering experiments, gave a radius of about 0.877 femtometres for decades. The other method uses muonic hydrogen, in which a muon, about 200 times heavier than an electron, replaces the electron. Because the muon orbits much closer to the proton, it is far more sensitive to the proton’s size. In 2010 a team at the Paul Scherrer Institute in Switzerland measured the Lamb shift in muonic hydrogen and found a radius of about 0.841 femtometres, roughly four percent smaller. The difference was far larger than the stated uncertainties of either measurement.\n\n## Why the difference matters\n\nQuantum electrodynamics predicts the energy levels of hydrogen-like atoms with extraordinary precision. If the proton radius were truly different in muonic hydrogen than in ordinary hydrogen, something beyond the standard theory would be needed. Candidates included unknown forces between muons and protons, or errors in the Rydberg constant, which fixes the scale of atomic energy levels. Because both experiments claimed uncertainties below one percent, the disagreement could not be dismissed as statistical fluctuation. It suggested either a subtle experimental bias or new physics.\n\n## How the puzzle was resolved\n\nNew measurements of ordinary hydrogen, using improved spectroscopy and a different transition, moved the value downward toward the muonic result. A 2017 measurement at the University of Toronto found about 0.833 femtometres, and later electron scattering work supported a smaller radius. By the early 2020s the CODATA recommended value stood near 0.841 femtometres, close to the muonic hydrogen result. The earlier discrepancy now appears to have come from systematic effects in the ordinary hydrogen measurements rather than new physics. The case remains an example of how two precise methods can disagree because each hides a different assumption.",
+ "related": [
+  "Eratosthenes' Measurement of the Earth",
+  "Fizeau's Measurement of the Speed of Light",
+  "Units and Measurement",
+  "Quark–gluon plasma",
+  "European XFEL"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/science-method",
+ "created": "2026-12-28 00:39:25",
+ "gate_problems": []
+}

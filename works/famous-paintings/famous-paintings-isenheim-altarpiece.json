@@ -1,0 +1,29 @@
+{
+ "id": "famous-paintings-isenheim-altarpiece",
+ "title": "Isenheim Altarpiece",
+ "path": [
+  "Famous Paintings",
+  "Before 1700",
+  "Isenheim Altarpiece"
+ ],
+ "tier": "normal",
+ "markdown": "The Isenheim Altarpiece is a multi-panel altarpiece painted by Matthias Grünewald between about 1512 and 1516 for the hospital chapel of the Monastery of Saint Anthony in Isenheim, Alsace. It was made for patients suffering from ergotism, a painful disease caused by contaminated rye, whose monks treated sufferers there. The work shows Christ's crucifixion and resurrection in images meant to comfort the sick.\n\n## Commission and setting\n\nThe Antonine order ran a hospital at Isenheim that specialised in treating ergotism, known then as Saint Anthony's fire, which caused burning limbs, gangrene and hallucinations. The monks cared for patients in the chapel where the altarpiece stood. Grünewald, also called Mathis Gothart Nithart, received the commission around 1512 and finished the painted panels by about 1516. The carved shrine was made by Nikolaus of Haguenau, whose contract and payment are recorded. The painter's own biography is thin, and the exact dates rest on stylistic evidence rather than documents.\n\n## The closed and open states\n\nThe altarpiece has several configurations. When closed, the outer panels show the Crucifixion at the centre, flanked by Saint Sebastian and Saint Anthony, with a predella beneath depicting the Lamentation. On Sundays and feast days the wings opened to reveal the Annunciation, the Nativity and the Resurrection. A second opening unfolded a carved and gilded shrine with Saint Anthony flanked by Saint Augustine and Saint Jerome, topped by a carved Christ figure. The movable panels meant the image changed with the church calendar.\n\n## Images of suffering and healing\n\nGrünewald's Crucifixion shows Christ's body covered in sores that resemble the symptoms of ergotism, so patients could see their own affliction reflected in the Saviour. Saint Sebastian, martyred by arrows, was invoked against plague, while Saint Anthony was the patron of the monastic order and of those with skin disease. The Resurrection panel shows Christ bursting from the tomb in a blaze of light, his body whole and radiant, offering a promise of bodily restoration. The colours are harsh and the drawing angular, unlike the balanced style of Italian painters of the same period.\n\n## Survival and later history\n\nAfter the monastery was dissolved during the French Revolution, the altarpiece was removed to the town library of Colmar in 1792. It entered the collection of the Unterlinden Museum in Colmar, where it remains on display. The carved shrine by Nikolaus of Haguenau survives with it, though some elements have been lost or restored. The work became widely known in the nineteenth century through reproductions and influenced German expressionist painters, who admired its emotional intensity and distorted forms.\n\n## Readings over time\n\nFor the hospital patients, the images served as objects of prayer and identification with Christ's suffering. Art historians have read the altarpiece as a meditation on illness, redemption and the body, and as a contrast between the closed state of pain and the open state of salvation. Some scholars argue that the panels were arranged so that the sick could view them from their beds, though the chapel's exact layout is uncertain. The work is now studied as one of the most powerful religious images of the early sixteenth century.",
+ "related": [
+  "Ghent Altarpiece",
+  "The Tower of Babel (Bruegel)",
+  "The Garden of Earthly Delights",
+  "The Last Supper (Leonardo)",
+  "Catholic Art and Music",
+  "Nursing and Hospitals",
+  "Art History Periods"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/work-text",
+ "created": "2026-12-27 23:40:07",
+ "gate_problems": []
+}

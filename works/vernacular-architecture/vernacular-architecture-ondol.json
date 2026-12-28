@@ -1,0 +1,26 @@
+{
+ "id": "vernacular-architecture-ondol",
+ "title": "Ondol",
+ "path": [
+  "Vernacular Architecture",
+  "Houses of Asia and Oceania",
+  "Ondol"
+ ],
+ "tier": "normal",
+ "markdown": "Ondol is a Korean floor-heating system in which smoke from a wood fire travels through flues beneath the floor before leaving through a chimney. The heated stone floor radiates warmth into the room, and people traditionally sit and sleep directly on it. It is the defining heating feature of the Korean house, known as hanok.\n\n## Fire, flue and floor\n\nA fire burns in an agungi, a low fireplace set into the outer wall of the house. Hot smoke and gases pass from there into a network of horizontal flues called gudeul, laid beneath the stone floor. The stones absorb the heat and release it slowly into the room. At the far end, a chimney draws the smoke outside. Because the floor itself is the radiator, the warmest place is nearest the fire, and the heat lingers after the fire has died down.\n\n## The room above the flue\n\nThe floor is built in layers. A firebox opens into the flue chamber, above which flat stones are laid close together. A layer of clay or earth covers the stones, and finished paper or oiled matting lies on top. Rooms are low, so the rising warm air stays where people sit. The kitchen fireplace often shares the same flue system, so cooking and heating happen at once. In cold weather a family gathers on the floor, and bedding is laid directly on the warm surface at night.\n\n## From ancient halls to city apartments\n\nFloor heating appears in Korean tomb murals and palace sites from the Three Kingdoms period, roughly the fourth to seventh centuries. Early ondol heated large halls, while later versions served smaller living rooms. During the Joseon dynasty, which lasted from 1392 to 1897, the system spread through ordinary houses across the peninsula. Regional differences appeared: northern homes needed longer flues and thicker floors, while southern houses used shorter runs suited to milder winters.\n\n## Life on the heated floor\n\nBecause the floor is warm, Koreans traditionally removed their shoes at the door and sat on cushions rather than on chairs. Meals were eaten at low tables, and bedding was folded away each morning so the same room served for eating, receiving guests and sleeping. The system required daily tending of the fire and a supply of wood, so it suited households that could gather fuel. In cities, coal and later gas replaced wood, but the principle of heating from below remained.\n\n## Ondol today\n\nModern Korean apartments usually replace the wood fire with hot-water pipes embedded in a concrete slab, a system still called ondol. The pipes connect to a gas boiler, and the floor stays warm through the winter. New hanok are also built with ondol, sometimes using electric mats instead of flues. The old wood-fired version survives in folk villages and historic houses, where it shows how a house was once warmed by a single fire under the floor.",
+ "related": [
+  "Hanok",
+  "Siheyuan",
+  "Yaodong",
+  "Izba"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:44:20",
+ "gate_problems": []
+}

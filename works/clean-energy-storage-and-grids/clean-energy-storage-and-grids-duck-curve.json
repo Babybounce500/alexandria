@@ -1,0 +1,25 @@
+{
+ "id": "clean-energy-storage-and-grids-duck-curve",
+ "title": "Duck curve",
+ "path": [
+  "Clean Energy Storage and Grids",
+  "Duck curve"
+ ],
+ "tier": "normal",
+ "markdown": "The duck curve is a graph of net electricity demand over one day, showing a deep dip around midday and a steep rise in the evening. It appears where rooftop and utility-scale solar panels feed large amounts of power into the grid while the sun is high. The shape is named for its resemblance to a duck, with a low belly in daylight and a long neck rising after sunset.\n\n## What the curve measures\n\nNet demand is the electricity that consumers draw from the grid minus the electricity that solar generators send into it at the same moment. During the middle of a sunny day, solar output can push net demand to its lowest point, often around noon or early afternoon. As the sun sets, solar generation falls while households switch on lights, heating and appliances, so net demand climbs sharply. Grid operators must then bring other power stations online quickly to fill the gap. The curve does not show total electricity use, which may keep rising through the afternoon; it shows what remains for dispatchable generators after solar is subtracted.\n\n## Why the neck is steep\n\nThe evening ramp is difficult because many power stations cannot start or increase output within minutes. Coal and nuclear plants run best at steady output and take hours to change, while natural gas turbines can respond faster but cost more to run and emit carbon when they do. Batteries can absorb midday surplus and discharge it in the evening, but their capacity is still limited in most systems. Hydroelectric dams can ramp quickly where water is available, but drought constrains them. The steeper the neck, the more flexible generation or storage the grid needs at short notice.\n\n## California as the clearest case\n\nThe California Independent System Operator first published the duck curve in 2013, based on data from the state’s grid. By 2020, solar supplied so much power on some spring days that net demand fell to near zero around midday, and prices in wholesale markets sometimes dropped below zero. Operators then had to pay generators to reduce output or export excess power to neighbouring states. In the evening, net demand in California can rise by more than ten gigawatts within three hours, roughly the output of several large nuclear reactors. The state has since added thousands of megawatts of battery storage to shift solar energy from midday to the evening peak.\n\n## Other places and different shapes\n\nSpain and Australia also show pronounced duck curves because both have high solar capacity and sunny climates. In Germany, where solar is spread across a less sunny country and wind output often runs at the same time, the midday dip is shallower and the evening rise less abrupt. Places that rely mainly on wind power see a different pattern altogether, because wind can blow at night and does not create a daily solar dip. The exact shape depends on the mix of generation, the climate, and when people use electricity.\n\n## What operators do about it\n\nGrid managers respond by encouraging consumers to shift electric vehicle charging, water heating and industrial processes to the middle of the day, when solar is abundant. Time-of-use prices make power cheaper in those hours and more expensive in the evening. Large battery installations charge from solar surplus and discharge during the ramp. Interconnectors let one region export midday excess to a neighbour where the sun is still shining or demand is higher. None of these measures removes the curve entirely; they make the neck less steep and the belly less deep.",
+ "related": [
+  "Concentrated solar power",
+  "Perovskite solar cell",
+  "Space-based solar power",
+  "Solar Sail"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-28 00:30:44",
+ "gate_problems": []
+}

@@ -1,0 +1,131 @@
+{
+ "v": 1,
+ "id": "medieval-and-ancient-technology-water-mills-and-wind-mills",
+ "title": "Water Mills and Wind Mills",
+ "hook": "Water mills and wind mills turned flowing water and moving air into rotational power for grinding grain and draining land.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Water mills",
+   "bullets": [
+    {
+     "term": "Vitruvius",
+     "text": "The Roman architect Vitruvius described a geared undershot wheel in the first century BCE."
+    },
+    {
+     "term": "Barbegal",
+     "text": "The large mill complex at Barbegal in southern France probably ground flour on an industrial scale."
+    },
+    {
+     "term": "overshot wheel",
+     "text": "The overshot wheel, where water is delivered over the top, offers greater efficiency."
+    }
+   ],
+   "src": "Water mills",
+   "narration": "The earliest water mills appear in the Hellenistic world. The Roman architect Vitruvius described a geared undershot wheel. The mill complex at Barbegal in southern France probably ground flour on an industrial scale. Three principal wheel arrangements developed over time."
+  },
+  {
+   "type": "bullets",
+   "title": "Wind mills",
+   "bullets": [
+    {
+     "term": "post mill",
+     "text": "The post mill, in which the entire body rotates on a central post, was an early form."
+    },
+    {
+     "term": "Horizontal-axis",
+     "text": "Horizontal-axis wind mills became established in northwestern Europe by the twelfth or thirteenth century."
+    },
+    {
+     "term": "Sistan",
+     "text": "Early Persian mills, known from the region of Sistan, had sails around a vertical shaft."
+    }
+   ],
+   "src": "Wind mills",
+   "narration": "The earliest reliable references to wind mills appear in Persia during the early medieval period. The post mill, in which the entire body rotates on a central post, was an early form. Horizontal-axis wind mills became established in northwestern Europe by the twelfth or thirteenth century."
+  },
+  {
+   "type": "bullets",
+   "title": "Mechanical components",
+   "bullets": [
+    {
+     "term": "Millstones",
+     "text": "Millstones were typically made from hard, durable stone such as French burr."
+    },
+    {
+     "term": "brake wheel",
+     "text": "Wind mills transfer power from the wind shaft via a brake wheel and wallower."
+    },
+    {
+     "term": "sluice gates",
+     "text": "Water control involved sluice gates, weirs, and mill ponds."
+    }
+   ],
+   "src": "Mechanical components",
+   "narration": "Both mill types transmit rotational force through wooden gears, cogs, and shafts. Millstones were typically made from hard stone such as French burr. The miller adjusts the gap between the runner and bedstone. Water control involved sluice gates, weirs, and mill ponds."
+  },
+  {
+   "type": "bullets",
+   "title": "Siting and operation",
+   "bullets": [
+    {
+     "term": "mill races",
+     "text": "Water mills required a reliable stream, leading millers to construct mill races and dams."
+    },
+    {
+     "term": "exposed sites",
+     "text": "Wind mills needed exposed sites such as hilltops or coastal plains."
+    },
+    {
+     "term": "feudal or manorial obligation",
+     "text": "The miller often operated under a feudal or manorial obligation."
+    }
+   ],
+   "src": "Siting and operation",
+   "narration": "Water mills required a reliable stream with sufficient gradient and flow. Wind mills needed exposed sites such as hilltops or coastal plains. Conflicts over water rights were common where multiple mills competed on one river. The miller often operated under a feudal or manorial obligation."
+  },
+  {
+   "type": "bullets",
+   "title": "Historical impact",
+   "bullets": [
+    {
+     "term": "steam engine",
+     "text": "Water and wind mills were the most important sources of mechanical power before the steam engine."
+    },
+    {
+     "term": "polders",
+     "text": "In the Netherlands, wind mills played a crucial role in draining polders."
+    },
+    {
+     "term": "gear trains",
+     "text": "The principles of gear trains and power transmission directly influenced later machinery."
+    }
+   ],
+   "src": "Historical impact",
+   "narration": "Water and wind mills were the most important sources of mechanical power before the steam engine. In the Netherlands, wind mills helped drain polders from the fifteenth century. The principles of gear trains directly influenced later machinery."
+  },
+  {
+   "type": "quiz",
+   "question": "In water mills, what does the miller adjust?",
+   "answer": "The miller adjusts the gap between the runner and bedstone to control flour fineness.",
+   "src": "Mechanical components",
+   "narration": "In water mills, the miller controls the grinding. The miller adjusts the gap between the runner and bedstone. The fineness of flour depends on that gap, and water flow regulates speed."
+  },
+  {
+   "type": "summary",
+   "title": "Water mills and wind mills",
+   "points": [
+    "Water mills turn river flow into rotational power for grinding grain.",
+    "Wind mills use sails on a rotating cap to capture wind.",
+    "Both mills laid the groundwork for later industrial machinery."
+   ],
+   "narration": "Water mills turn river flow into rotational power for grinding grain. Wind mills use sails on a rotating cap to capture wind. Both mills laid the groundwork for later industrial machinery."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:43",
+  "tries": 1
+ }
+}

@@ -1,0 +1,245 @@
+{
+ "v": 1,
+ "id": "food-farming-and-home-sustainable-living",
+ "title": "Sustainable Living",
+ "hook": "Sustainable living is a lifestyle that seeks to reduce an individual's or society's use of Earth's natural resources and personal resources",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1962",
+     "label": "by Rachel Carson in drew widespread attention to the"
+    },
+    {
+     "value": "1972",
+     "label": "In , the Club of Rome"
+    },
+    {
+     "value": "1987",
+     "label": "common usage following the Brundtland Report, Our Common Future"
+    },
+    {
+     "value": "15",
+     "label": "walking distance—sometimes called the -minute city—reduces dependence on motorized"
+    }
+   ],
+   "narration": "Sustainable living is a lifestyle that seeks to reduce an individual's or society's use of Earth's natural resources and personal resources. Practitioners often attempt to modify their methods of transportation, energy consumption, and diet to lower their ecological footprint."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Sustainable Living",
+   "text": "Sustainable living is a lifestyle that seeks to reduce an individual's or society's use of Earth's natural resources and personal resources",
+   "src": "",
+   "narration": "Sustainable living is a lifestyle that seeks to reduce an individual's or society's use of Earth's natural resources and personal resources. Practitioners often attempt to modify their methods of transportation, energy consumption, and diet to lower their ecological footprint."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1962",
+     "what": "The publication of Silent Spring by Rachel Carson in 1962 drew widespread attention to the effects of synthetic…"
+    },
+    {
+     "when": "1972",
+     "what": "In 1972, the Club of Rome commissioned The Limits to Growth, which used computer modeling to examine the…"
+    },
+    {
+     "when": "1987",
+     "what": "The term sustainable development entered common usage following the 1987 Brundtland Report, Our Common Future…"
+    }
+   ],
+   "narration": "Sustainable living is a lifestyle that seeks to reduce an individual's or society's use of Earth's natural resources and personal resources. Practitioners often attempt to modify their methods of transportation, energy consumption, and diet to lower their ecological footprint."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Sustainable",
+     "text": "Sustainable living is a lifestyle that seeks to reduce an individual's or society's use of Earth's natural resources and personal resources"
+    },
+    {
+     "term": "Practitioners",
+     "text": "Practitioners often attempt to modify their methods of transportation, energy consumption, and diet to lower their ecological footprint"
+    },
+    {
+     "term": "environmental",
+     "text": "The concept draws on principles of environmental science, ecology, and resource management, and is applied at scales ranging from individual households to…"
+    }
+   ],
+   "src": "",
+   "narration": "Sustainable living is a lifestyle that seeks to reduce an individual's or society's use of Earth's natural resources and personal resources. Practitioners often attempt to modify their methods of transportation, energy consumption, and diet to lower their ecological footprint."
+  },
+  {
+   "type": "bullets",
+   "title": "Historical development",
+   "bullets": [
+    {
+     "term": "Concerns",
+     "text": "Concerns about the relationship between human consumption and environmental limits emerged in the mid-twentieth century"
+    },
+    {
+     "term": "Silent Spring",
+     "text": "The publication of Silent Spring by Rachel Carson in 1962 drew widespread attention to the effects of synthetic pesticides on ecosystems"
+    },
+    {
+     "term": "Club of Rome",
+     "text": "In 1972, the Club of Rome commissioned The Limits to Growth, which used computer modeling to examine the consequences of exponential economic…"
+    },
+    {
+     "term": "Human Environment",
+     "text": "The United Nations Conference on the Human Environment in Stockholm in 1972 established environmental protection as an international policy issue"
+    }
+   ],
+   "src": "Historical development",
+   "narration": "Concerns about the relationship between human consumption and environmental limits emerged in the mid-twentieth century. The publication of Silent Spring by Rachel Carson in 1962 drew widespread attention to the effects of synthetic pesticides on ecosystems."
+  },
+  {
+   "type": "bullets",
+   "title": "Energy and housing",
+   "bullets": [
+    {
+     "term": "Reducing",
+     "text": "Reducing household energy demand is a central element of sustainable living"
+    },
+    {
+     "term": "Common",
+     "text": "Common measures include improving building insulation, installing double- or triple-glazed windows, and using energy-efficient appliances"
+    },
+    {
+     "term": "Passive",
+     "text": "Passive solar design orients buildings and selects materials to capture and retain heat from sunlight, reducing reliance on mechanical heating"
+    },
+    {
+     "term": "Active",
+     "text": "Active solar systems, such as photovoltaic panels and solar thermal collectors, convert sunlight into electricity or heat water directly"
+    }
+   ],
+   "src": "Energy and housing",
+   "narration": "Reducing household energy demand is a central element of sustainable living. Common measures include improving building insulation, installing double- or triple-glazed windows, and using energy-efficient appliances."
+  },
+  {
+   "type": "bullets",
+   "title": "Food and agriculture",
+   "bullets": [
+    {
+     "term": "Sustainable",
+     "text": "Sustainable food choices aim to lower the environmental impact of diets"
+    },
+    {
+     "term": "Plant-based",
+     "text": "Plant-based diets generally require less land, water, and energy than diets high in meat and dairy, particularly ruminant meat"
+    },
+    {
+     "term": "Purchasing",
+     "text": "Purchasing food produced locally can reduce emissions associated with long-distance transport, though the production method often has a larger effect than distance…"
+    },
+    {
+     "term": "Home",
+     "text": "Home food production includes vegetable gardens, fruit trees, and small-scale poultry keeping"
+    }
+   ],
+   "src": "Food and agriculture",
+   "narration": "Sustainable food choices aim to lower the environmental impact of diets. Plant-based diets generally require less land, water, and energy than diets high in meat and dairy, particularly ruminant meat."
+  },
+  {
+   "type": "bullets",
+   "title": "Water and waste",
+   "bullets": [
+    {
+     "term": "Water",
+     "text": "Water conservation in households includes low-flow showerheads and faucets, dual-flush toilets, and water-efficient washing machines and dishwashers"
+    },
+    {
+     "term": "Greywater",
+     "text": "Greywater systems reuse water from baths, sinks, and laundry for landscape irrigation where local regulations permit"
+    },
+    {
+     "term": "Blackwater",
+     "text": "Blackwater from toilets requires treatment through septic systems, municipal sewage treatment, or composting toilets that decompose human waste into humus-like material"
+    },
+    {
+     "term": "Waste",
+     "text": "Waste reduction follows a hierarchy of prevention, reuse, recycling, and recovery"
+    }
+   ],
+   "src": "Water and waste",
+   "narration": "Water conservation in households includes low-flow showerheads and faucets, dual-flush toilets, and water-efficient washing machines and dishwashers. Greywater systems reuse water from baths, sinks, and laundry for landscape irrigation where local regulations permit."
+  },
+  {
+   "type": "bullets",
+   "title": "Transportation and mobility",
+   "bullets": [
+    {
+     "term": "Transportation",
+     "text": "Transportation choices affect personal energy consumption and emissions"
+    },
+    {
+     "term": "Walking",
+     "text": "Walking and cycling require no fuel and produce no direct emissions"
+    },
+    {
+     "term": "Public",
+     "text": "Public transit, including buses, trams, and trains, moves more people per unit of energy than private cars"
+    },
+    {
+     "term": "Electric",
+     "text": "Electric vehicles use electricity stored in batteries rather than internal combustion engines burning gasoline or diesel…"
+    }
+   ],
+   "src": "Transportation and mobility",
+   "narration": "Transportation choices affect personal energy consumption and emissions. Walking and cycling require no fuel and produce no direct emissions. Public transit, including buses, trams, and trains, moves more people per unit of energy than private cars."
+  },
+  {
+   "type": "bullets",
+   "title": "Community and policy",
+   "bullets": [
+    {
+     "term": "Sustainable",
+     "text": "Sustainable living extends beyond individual behavior to community organization and governance"
+    },
+    {
+     "term": "Cohousing",
+     "text": "Cohousing communities combine private dwellings with shared facilities such as kitchens, gardens, and workshops, reducing per-household resource use"
+    },
+    {
+     "term": "Transition Towns",
+     "text": "Transition Towns are grassroots initiatives that aim to increase local resilience in response to climate change and resource depletion"
+    },
+    {
+     "term": "Government",
+     "text": "Government policies influence sustainable living through building codes, appliance efficiency standards, zoning regulations, subsidies for renewable energy, carbon pricing…"
+    }
+   ],
+   "src": "Community and policy",
+   "narration": "Sustainable living extends beyond individual behavior to community organization and governance. Cohousing communities combine private dwellings with shared facilities such as kitchens, gardens, and workshops, reducing per-household resource use."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The publication of Silent Spring by Rachel Carson in ____ drew widespread attention to the effects of synthetic pesticides on ecosystems.",
+   "answer": "1962 - The publication of Silent Spring by Rachel Carson in 1962 drew widespread attention to the effects of synthetic pesticides on ecosystems",
+   "src": "Historical development",
+   "narration": "Concerns about the relationship between human consumption and environmental limits emerged in the mid-twentieth century. The publication of Silent Spring by Rachel Carson in 1962 drew widespread attention to the effects of synthetic pesticides on ecosystems."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Sustainable living is a lifestyle that seeks to reduce an individual's or society's use of Earth's natural resources and personal resources",
+    "Concerns about the relationship between human consumption and environmental limits emerged in the mid-twentieth century",
+    "Reducing household energy demand is a central element of sustainable living"
+   ],
+   "narration": "Sustainable living is a lifestyle that seeks to reduce an individual's or society's use of Earth's natural resources and personal resources. Practitioners often attempt to modify their methods of transportation, energy consumption, and diet to lower their ecological footprint."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:12",
+  "tries": 0
+ }
+}

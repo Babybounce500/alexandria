@@ -1,0 +1,149 @@
+{
+ "v": 1,
+ "id": "engineering-and-technology-energy-and-power-generation",
+ "title": "Energy and Power Generation",
+ "hook": "Energy and power generation converts primary energy sources into electricity for transmission and end-use.",
+ "slides": [
+  {
+   "type": "list",
+   "title": "Primary energy sources",
+   "items": [
+    {
+     "label": "Fossil fuels",
+     "text": "Coal, natural gas, and petroleum store chemical energy released through combustion."
+    },
+    {
+     "label": "Nuclear fuel",
+     "text": "Typically uranium or plutonium, releasing energy through fission in a reactor core."
+    },
+    {
+     "label": "Renewable sources",
+     "text": "Solar radiation, wind, flowing water, geothermal heat, and biomass."
+    }
+   ],
+   "src": "Primary energy sources",
+   "narration": "Power generation draws on a range of primary energy sources. Fossil fuels such as coal, natural gas, and petroleum store chemical energy released through combustion. Nuclear fuel, typically uranium or plutonium, releases energy through fission in a reactor core."
+  },
+  {
+   "type": "compare",
+   "title": "Conversion technologies",
+   "columns": [
+    {
+     "head": "Thermal plants",
+     "points": [
+      "Heat turns water into high-pressure steam",
+      "Steam drives a turbine connected to a generator"
+     ]
+    },
+    {
+     "head": "Gas turbines",
+     "points": [
+      "Burn fuel to produce expanding combustion gases",
+      "Combined-cycle plants reuse exhaust heat"
+     ]
+    },
+    {
+     "head": "Wind and solar",
+     "points": [
+      "Wind turbines convert airflow into rotational energy",
+      "Photovoltaic panels convert sunlight into direct current"
+     ]
+    }
+   ],
+   "src": "Conversion technologies",
+   "narration": "Thermal power plants convert heat into mechanical energy and then into electricity. In a steam cycle, heated water expands through a turbine connected to a generator. Gas turbines burn fuel directly to produce expanding combustion gases that drive turbine blades."
+  },
+  {
+   "type": "process",
+   "title": "From generator to consumer",
+   "steps": [
+    {
+     "head": "Generation",
+     "text": "Synchronous generators induce alternating current in stationary windings."
+    },
+    {
+     "head": "Step-up",
+     "text": "Transformers raise voltage for efficient transmission over power lines."
+    },
+    {
+     "head": "Step-down",
+     "text": "Substations lower voltage for distribution to consumers."
+    }
+   ],
+   "src": "Electrical generators and grid integration",
+   "narration": "Most large-scale generation relies on synchronous generators, in which a rotating magnetic field induces alternating current in stationary windings. Generated electricity is stepped up to high voltage by transformers for efficient transmission. Substations then step it down for distribution to consumers."
+  },
+  {
+   "type": "bullets",
+   "title": "Environmental and operational considerations",
+   "bullets": [
+    {
+     "term": "Combustion",
+     "text": "Combustion of fossil fuels releases carbon dioxide and other emissions."
+    },
+    {
+     "term": "Radioactive waste",
+     "text": "Nuclear generation produces radioactive waste requiring long-term management."
+    },
+    {
+     "term": "Cooling water",
+     "text": "Power plants consume water for cooling, which can compete for resources in arid regions."
+    }
+   ],
+   "src": "Environmental and operational considerations",
+   "narration": "Combustion of fossil fuels releases carbon dioxide and other emissions, contributing to climate change. Nuclear generation produces radioactive waste requiring long-term management. Power plants also consume water for cooling, particularly thermal and nuclear stations."
+  },
+  {
+   "type": "list",
+   "title": "Emerging developments",
+   "items": [
+    {
+     "label": "Small modular reactors",
+     "text": "Factory-built nuclear units with enhanced safety features."
+    },
+    {
+     "label": "Hydrogen",
+     "text": "Produced via electrolysis as a storage medium and fuel for power generation."
+    },
+    {
+     "label": "Advanced materials",
+     "text": "High-temperature superconductors and improved turbine alloys aim to raise efficiency."
+    },
+    {
+     "label": "Digital monitoring",
+     "text": "Predictive maintenance improves reliability and extends operational life."
+    }
+   ],
+   "src": "Emerging developments",
+   "narration": "The sector is shifting toward lower-carbon generation. Small modular reactors are being developed as factory-built nuclear units with enhanced safety features. Hydrogen produced via electrolysis is being explored as a storage medium and fuel for power generation."
+  },
+  {
+   "type": "quiz",
+   "question": "Why must generation be matched to load?",
+   "choices": [
+    "To keep frequency and voltage within narrow limits",
+    "To eliminate all emissions",
+    "To avoid transformers"
+   ],
+   "answer": "Grid operators must continuously match generation to load, maintaining frequency and voltage within narrow limits.",
+   "src": "Electrical generators and grid integration",
+   "narration": "Grid operators must continuously match generation to load. Frequency and voltage must stay within narrow limits. Variable renewable sources such as wind and solar add intermittency, which is managed through forecasting and storage."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Power generation converts primary energy sources into electricity for transmission and end-use.",
+    "Synchronous generators and transformers link large plants to the grid.",
+    "The sector is moving toward lower-carbon generation with wind, solar, and battery storage."
+   ],
+   "narration": "Power generation converts primary energy sources into usable forms of power, most commonly electricity. Synchronous generators and transformers link large plants to the grid. The sector is moving toward lower-carbon generation with wind, solar, and battery storage."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:48:08",
+  "tries": 1
+ }
+}

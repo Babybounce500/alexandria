@@ -1,0 +1,198 @@
+{
+ "v": 1,
+ "id": "shipwrecks-and-underwater-archaeology-preserving-waterlogged-wood",
+ "title": "Preserving Waterlogged Wood",
+ "hook": "Preserving waterlogged wood means stopping wooden objects from shrinking, cracking or crumbling once they are removed from wet ground or seabed",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "80 percent",
+     "label": "water, sometimes up to of the wood's weight"
+    },
+    {
+     "value": "1545",
+     "label": "in the Solent in and was raised in 1982"
+    },
+    {
+     "value": "1628",
+     "label": "in Stockholm harbour in and was raised in 1961"
+    }
+   ],
+   "narration": "Preserving waterlogged wood means stopping wooden objects from shrinking, cracking or crumbling once they are removed from wet ground or seabed. Water inside the wood supports its cell walls; when that water evaporates, the walls collapse and the object loses its shape."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Preserving Waterlogged Wood",
+   "text": "Preserving waterlogged wood means stopping wooden objects from shrinking, cracking or crumbling once they are removed from wet ground or seabed",
+   "src": "",
+   "narration": "Preserving waterlogged wood means stopping wooden objects from shrinking, cracking or crumbling once they are removed from wet ground or seabed. Water inside the wood supports its cell walls; when that water evaporates, the walls collapse and the object loses its shape."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Preserving",
+     "text": "Preserving waterlogged wood means stopping wooden objects from shrinking, cracking or crumbling once they are removed from wet ground or seabed"
+    },
+    {
+     "term": "Water",
+     "text": "Water inside the wood supports its cell walls; when that water evaporates, the walls collapse and the object loses its shape"
+    },
+    {
+     "term": "Conservators",
+     "text": "Conservators replace the water with a stable substance before drying, a task central to shipwreck archaeology"
+    }
+   ],
+   "src": "",
+   "narration": "Preserving waterlogged wood means stopping wooden objects from shrinking, cracking or crumbling once they are removed from wet ground or seabed. Water inside the wood supports its cell walls; when that water evaporates, the walls collapse and the object loses its shape."
+  },
+  {
+   "type": "bullets",
+   "title": "Why wood collapses when it dries",
+   "bullets": [
+    {
+     "term": "Wood",
+     "text": "Wood cells are like tiny tubes held open by water"
+    },
+    {
+     "term": "waterlogged",
+     "text": "In waterlogged timber, much of the cell wall material has decayed and been replaced by water…"
+    },
+    {
+     "term": "If",
+     "text": "If the wood is dried in air, surface tension pulls the cell walls inward as the water leaves…"
+    },
+    {
+     "term": "Soft",
+     "text": "Soft, spongy wood may turn to powder"
+    }
+   ],
+   "src": "Why wood collapses when it dries",
+   "narration": "Wood cells are like tiny tubes held open by water. In waterlogged timber, much of the cell wall material has decayed and been replaced by water, sometimes up to 80 percent of the wood's weight."
+  },
+  {
+   "type": "bullets",
+   "title": "Replacing water with polyethylene glycol",
+   "bullets": [
+    {
+     "term": "Polyethylene",
+     "text": "Polyethylene glycol, a waxy polymer dissolved in water, is the standard replacement"
+    },
+    {
+     "term": "PEG",
+     "text": "The object soaks in successive baths of rising concentration while the PEG molecules move into the cell spaces left by decay"
+    },
+    {
+     "term": "Once",
+     "text": "Once the wood is saturated, it can be dried without the cell walls collapsing…"
+    },
+    {
+     "term": "Treatment",
+     "text": "Treatment time depends on size and condition: a small object may need weeks, while a large ship's timber can require several years…"
+    }
+   ],
+   "src": "Replacing water with polyethylene glycol",
+   "narration": "Polyethylene glycol, a waxy polymer dissolved in water, is the standard replacement. The object soaks in successive baths of rising concentration while the PEG molecules move into the cell spaces left by decay."
+  },
+  {
+   "type": "bullets",
+   "title": "Freeze-drying as an alternative",
+   "bullets": [
+    {
+     "term": "Freeze-drying",
+     "text": "Freeze-drying skips the long PEG soak for some finds"
+    },
+    {
+     "term": "directly",
+     "text": "The wood is frozen solid, then placed in a vacuum chamber where ice turns directly into vapour without passing through the liquid…"
+    },
+    {
+     "term": "Because",
+     "text": "Because there is no liquid water to create surface tension, the cell walls do not collapse in the same way"
+    },
+    {
+     "term": "PEG",
+     "text": "The method suits smaller objects and some composite finds, but very degraded wood may still need PEG first or may not survive…"
+    }
+   ],
+   "src": "Freeze-drying as an alternative",
+   "narration": "Freeze-drying skips the long PEG soak for some finds. The wood is frozen solid, then placed in a vacuum chamber where ice turns directly into vapour without passing through the liquid stage."
+  },
+  {
+   "type": "bullets",
+   "title": "Cases from shipwrecks",
+   "bullets": [
+    {
+     "term": "Henry VIII's",
+     "text": "The Mary Rose, Henry VIII's flagship that sank in the Solent in 1545 and was raised in 1982…"
+    },
+    {
+     "term": "Swedish",
+     "text": "The Vasa, a Swedish warship that sank in Stockholm harbour in 1628 and was raised in 1961…"
+    },
+    {
+     "term": "treatment",
+     "text": "Both ships show that large timber can survive recovery, but only with treatment planned before the wreck is lifted"
+    },
+    {
+     "term": "conservation",
+     "text": "The Mary Rose also illustrates the cost: its conservation required a dedicated facility and millions of pounds over decades"
+    }
+   ],
+   "src": "Cases from shipwrecks",
+   "narration": "The Mary Rose, Henry VIII's flagship that sank in the Solent in 1545 and was raised in 1982, had its hull sprayed continuously with PEG for nearly two decades before controlled drying began."
+  },
+  {
+   "type": "bullets",
+   "title": "What can still go wrong",
+   "bullets": [
+    {
+     "term": "Iron",
+     "text": "Iron fastenings in waterlogged wood can react with PEG or with oxygen after drying…"
+    },
+    {
+     "term": "Salt",
+     "text": "Salt left in the wood can crystallise and force the surface apart as humidity changes"
+    },
+    {
+     "term": "If PEG",
+     "text": "If PEG does not reach the centre of a thick timber, the outside dries while the inside stays wet, causing cracks"
+    },
+    {
+     "term": "permanently",
+     "text": "Some objects are too fragile for any treatment and are kept permanently in water tanks or reburied in wet sediment"
+    }
+   ],
+   "src": "What can still go wrong",
+   "narration": "Iron fastenings in waterlogged wood can react with PEG or with oxygen after drying, producing acidic compounds that eat the timber from within. Salt left in the wood can crystallise and force the surface apart as humidity changes."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The Mary Rose, Henry VIII's flagship that sank in the Solent in ____ and was raised in 1982, had its hull sprayed continuously with PEG for nearly two decades before controlled drying began.",
+   "answer": "1545 - The Mary Rose, Henry VIII's flagship that sank in the Solent in 1545 and was raised in 1982, had its hull sprayed continuously with PEG for nearly two decades before…",
+   "src": "Cases from shipwrecks",
+   "narration": "The Mary Rose, Henry VIII's flagship that sank in the Solent in 1545 and was raised in 1982, had its hull sprayed continuously with PEG for nearly two decades before controlled drying began."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Preserving waterlogged wood means stopping wooden objects from shrinking, cracking or crumbling once they are removed from wet ground or seabed",
+    "Wood cells are like tiny tubes held open by water",
+    "Polyethylene glycol, a waxy polymer dissolved in water, is the standard replacement"
+   ],
+   "narration": "Preserving waterlogged wood means stopping wooden objects from shrinking, cracking or crumbling once they are removed from wet ground or seabed. Water inside the wood supports its cell walls; when that water evaporates, the walls collapse and the object loses its shape."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:20",
+  "tries": 0
+ }
+}

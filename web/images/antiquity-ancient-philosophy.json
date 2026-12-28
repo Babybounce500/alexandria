@@ -1,0 +1,57 @@
+{
+ "id": "antiquity-ancient-philosophy",
+ "title": "Ancient Philosophy",
+ "domain": "Antiquity",
+ "checkedAt": "2026-12-27T17:38:12Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Ancient_philosophy",
+ "wikipediaTitle": "Ancient philosophy",
+ "file": "File:\"The School of Athens\" by Raffaello Sanzio da Urbino.jpg",
+ "w": 960,
+ "h": 745,
+ "license": "Public domain",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg/960px-%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "",
+ "usageTerms": "Public domain",
+ "author": "Raphael",
+ "credit": "Stitched together from vatican.va",
+ "description": "Italian: Scuola di Atene, The School of Athenstitle QS:P1476,it:\"Scuola di Atene\"label QS:Lit,\"Scuola di Atene\"label QS:Les,\"La escuela de Atenas\"label QS:Lfr,\"L'École d'Athènes\"label QS:Lar,\"مدرسة أثينا\"label QS:Len,\"The School of Athens\"label QS:Lel,\"Η Σχολή των Αθηνών\"",
+ "date": "1511date QS:P571,+1511-00-00T00:00:00Z/9",
+ "attributionRequired": "false",
+ "attributionText": "Foto/Bild: Raphael, Public domain, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+ "origW": 3820,
+ "origH": 2964,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": null,
+ "more": [
+  {
+   "file": "File:Plotinos.jpg",
+   "w": 960,
+   "h": 1149,
+   "license": "Public domain",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Plotinos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Plotinos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "",
+   "usageTerms": "Public domain",
+   "author": "AnonymousUnknown author",
+   "credit": "Ostiense Museum, Ostia Antica - ROME, Italy",
+   "description": "Head in white marble. Ostia Antica, Museo, inv. 436. Neck broken through diagonally, head broken into two halves and reconstructed. Lower half of nose is missing. One of four replicas which were all discovered in Ostia. The identification as Plotinus is plausible but not proven.",
+   "date": "2007-02-10",
+   "attributionRequired": "false",
+   "attributionText": "Foto/Bild: AnonymousUnknown author, Public domain, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Plotinos.jpg",
+   "origW": 569,
+   "origH": 681,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Sermon in the Deer Park depicted at Wat Chedi Liem-KayEss-1.jpeg",
+   "reason": "keine Namensnennung moeglich (Urheber fehlt)",
+   "license": "CC BY-SA 3.0"
+  }
+ ]
+}

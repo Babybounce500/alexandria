@@ -1,0 +1,194 @@
+{
+ "v": 1,
+ "id": "biotechnology-and-synthetic-biology-mycoplasma-laboratorium",
+ "title": "Mycoplasma laboratorium",
+ "hook": "Mycoplasma laboratorium is a bacterium whose genome was designed on a computer and assembled from chemical building blocks",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2010",
+     "label": "It was announced in by researchers at the J"
+    },
+    {
+     "value": "473",
+     "label": "a minimal cell with genes in 2016"
+    },
+    {
+     "value": "Mycoplasma",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "Mycoplasma laboratorium is a bacterium whose genome was designed on a computer and assembled from chemical building blocks. It was announced in 2010 by researchers at the J. Craig Venter Institute in Rockville, Maryland."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Mycoplasma laboratorium",
+   "text": "Mycoplasma laboratorium is a bacterium whose genome was designed on a computer and assembled from chemical building blocks",
+   "src": "",
+   "narration": "Mycoplasma laboratorium is a bacterium whose genome was designed on a computer and assembled from chemical building blocks. It was announced in 2010 by researchers at the J. Craig Venter Institute in Rockville, Maryland."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Mycoplasma",
+     "text": "Mycoplasma laboratorium is a bacterium whose genome was designed on a computer and assembled from chemical building blocks"
+    },
+    {
+     "term": "Craig Venter Institute",
+     "text": "It was announced in 2010 by researchers at the J. Craig Venter Institute in Rockville, Maryland"
+    },
+    {
+     "term": "engineering",
+     "text": "The work produced one of the first living cells controlled by a largely synthetic genome and opened a route to engineering cells…"
+    }
+   ],
+   "src": "",
+   "narration": "Mycoplasma laboratorium is a bacterium whose genome was designed on a computer and assembled from chemical building blocks. It was announced in 2010 by researchers at the J. Craig Venter Institute in Rockville, Maryland."
+  },
+  {
+   "type": "bullets",
+   "title": "From natural genome to synthetic copy",
+   "bullets": [
+    {
+     "term": "Mycoplasma",
+     "text": "The team began with Mycoplasma mycoides, a small bacterium that lives in cattle and goats and causes lung disease in herds"
+    },
+    {
+     "term": "DNA",
+     "text": "Its genome contains about one million DNA base pairs, making it one of the smallest genomes of any free-living organism"
+    },
+    {
+     "term": "Scientists",
+     "text": "Scientists read the sequence of the natural genome and then used that information as a blueprint for building a new DNA molecule"
+    },
+    {
+     "term": "technology",
+     "text": "They chose this species because its small size made the chemical assembly of a complete genome possible with the technology available at…"
+    }
+   ],
+   "src": "From natural genome to synthetic copy",
+   "narration": "The team began with Mycoplasma mycoides, a small bacterium that lives in cattle and goats and causes lung disease in herds. Its genome contains about one million DNA base pairs, making it one of the smallest genomes of any free-living organism."
+  },
+  {
+   "type": "bullets",
+   "title": "Building the DNA molecule",
+   "bullets": [
+    {
+     "term": "Researchers",
+     "text": "Researchers ordered short pieces of DNA from commercial suppliers and joined them into larger fragments using enzymes in yeast cells"
+    },
+    {
+     "term": "Yeast",
+     "text": "Yeast acted as a living workshop, stitching the fragments together into a complete chromosome"
+    },
+    {
+     "term": "Mycoplasma",
+     "text": "The finished synthetic genome was then transplanted into a different Mycoplasma species whose own DNA had been removed"
+    },
+    {
+     "term": "Once",
+     "text": "Once inside the cell, the synthetic DNA directed the production of proteins and the cell began to grow and divide"
+    }
+   ],
+   "src": "Building the DNA molecule",
+   "narration": "Researchers ordered short pieces of DNA from commercial suppliers and joined them into larger fragments using enzymes in yeast cells. Yeast acted as a living workshop, stitching the fragments together into a complete chromosome."
+  },
+  {
+   "type": "bullets",
+   "title": "What the cell could do",
+   "bullets": [
+    {
+     "term": "Mycoplasma",
+     "text": "The resulting cell, named Mycoplasma mycoides JCVI-syn1.0, reproduced under laboratory conditions and behaved much like the natural bacterium from which its genome…"
+    },
+    {
+     "term": "significance",
+     "text": "It did not perform a new function such as making fuel or medicine; its significance lay in showing that a chemically synthesized…"
+    },
+    {
+     "term": "producing",
+     "text": "Later work reduced the genome further, producing a cell with only the genes judged necessary for life…"
+    }
+   ],
+   "src": "What the cell could do",
+   "narration": "The resulting cell, named Mycoplasma mycoides JCVI-syn1.0, reproduced under laboratory conditions and behaved much like the natural bacterium from which its genome was copied. It did not perform a new function such as making fuel or medicine; its significance lay in showing that a chemically synthesized genome could take over a living cell."
+  },
+  {
+   "type": "bullets",
+   "title": "Why the work mattered",
+   "bullets": [
+    {
+     "term": "May",
+     "text": "The announcement in May 2010 drew attention because it blurred the line between making DNA and creating life"
+    },
+    {
+     "term": "Supporters",
+     "text": "Supporters said synthetic cells could one day manufacture vaccines, break down pollution or capture carbon dioxide"
+    },
+    {
+     "term": "Critics",
+     "text": "Critics warned that engineered organisms might escape laboratories or be misused, and some ethicists questioned whether scientists should construct genomes from scratch"
+    },
+    {
+     "term": "Craig Venter Institute",
+     "text": "The J. Craig Venter Institute said the experiments followed biosafety rules and used organisms that survive poorly outside controlled conditions"
+    }
+   ],
+   "src": "Why the work mattered",
+   "narration": "The announcement in May 2010 drew attention because it blurred the line between making DNA and creating life. Supporters said synthetic cells could one day manufacture vaccines, break down pollution or capture carbon dioxide."
+  },
+  {
+   "type": "bullets",
+   "title": "What followed",
+   "bullets": [
+    {
+     "term": "473",
+     "text": "The institute continued to simplify the genome, publishing a minimal cell with 473 genes in 2016"
+    },
+    {
+     "term": "Other",
+     "text": "Other laboratories have since built larger synthetic genomes and rewritten genetic code"
+    },
+    {
+     "term": "Mycoplasma",
+     "text": "Mycoplasma laboratorium remains a reference point in synthetic biology, the field that applies engineering principles to living systems"
+    },
+    {
+     "term": "demonstrated",
+     "text": "It demonstrated that a genome can be designed, manufactured and installed in a cell…"
+    }
+   ],
+   "src": "What followed",
+   "narration": "The institute continued to simplify the genome, publishing a minimal cell with 473 genes in 2016. Other laboratories have since built larger synthetic genomes and rewritten genetic code."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The announcement in May ____ drew attention because it blurred the line between making DNA and creating life.",
+   "answer": "2010 - The announcement in May 2010 drew attention because it blurred the line between making DNA and creating life",
+   "src": "Why the work mattered",
+   "narration": "The announcement in May 2010 drew attention because it blurred the line between making DNA and creating life. Supporters said synthetic cells could one day manufacture vaccines, break down pollution or capture carbon dioxide."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Mycoplasma laboratorium is a bacterium whose genome was designed on a computer and assembled from chemical building blocks",
+    "The team began with Mycoplasma mycoides, a small bacterium that lives in cattle and goats and causes lung disease in herds",
+    "Researchers ordered short pieces of DNA from commercial suppliers and joined them into larger fragments using enzymes in yeast cells"
+   ],
+   "narration": "Mycoplasma laboratorium is a bacterium whose genome was designed on a computer and assembled from chemical building blocks. It was announced in 2010 by researchers at the J. Craig Venter Institute in Rockville, Maryland."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:58",
+  "tries": 0
+ }
+}

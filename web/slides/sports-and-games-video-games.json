@@ -1,0 +1,265 @@
+{
+ "v": 1,
+ "id": "sports-and-games-video-games",
+ "title": "Video Games",
+ "hook": "Video games are electronic games that involve interaction with a user interface to generate visual feedback on a display device",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1958",
+     "label": "In , physicist William Higinbotham created"
+    },
+    {
+     "value": "1971",
+     "label": "by Nutting Associates in , based on the mechanics"
+    },
+    {
+     "value": "1972",
+     "label": "Atari and released in , which achieved widespread popularity"
+    },
+    {
+     "value": "1975",
+     "label": "version of Pong in , followed by the Atari"
+    },
+    {
+     "value": "1983",
+     "label": "a severe contraction in , often called the video"
+    }
+   ],
+   "narration": "Video games are electronic games that involve interaction with a user interface to generate visual feedback on a display device. They are played on dedicated consoles, personal computers, handheld devices, and mobile phones, and range from simple two-dimensional puzzles to complex three-dimensional simulations."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Video Games",
+   "text": "Video games are electronic games that involve interaction with a user interface to generate visual feedback on a display device",
+   "src": "",
+   "narration": "Video games are electronic games that involve interaction with a user interface to generate visual feedback on a display device. They are played on dedicated consoles, personal computers, handheld devices, and mobile phones, and range from simple two-dimensional puzzles to complex three-dimensional simulations."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1958",
+     "what": "In 1958, physicist William Higinbotham created Tennis for Two, an analog computer game displayed on an oscilloscope at…"
+    },
+    {
+     "when": "1971",
+     "what": "The first commercially sold video game was Computer Space, released by Nutting Associates in 1971…"
+    },
+    {
+     "when": "1972",
+     "what": "It was followed by Pong, an arcade game developed by Atari and released in 1972…"
+    },
+    {
+     "when": "1975",
+     "what": "Atari brought arcade success into the home with a home version of Pong in 1975…"
+    },
+    {
+     "when": "1983",
+     "what": "The industry experienced a severe contraction in 1983, often called the video game crash, caused by market saturation…"
+    },
+    {
+     "when": "1989",
+     "what": "Handheld devices, beginning with the Nintendo Game Boy in 1989, combined screens and controls in battery-powered form factors"
+    }
+   ],
+   "narration": "Video games are electronic games that involve interaction with a user interface to generate visual feedback on a display device. They are played on dedicated consoles, personal computers, handheld devices, and mobile phones, and range from simple two-dimensional puzzles to complex three-dimensional simulations."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Video",
+     "text": "Video games are electronic games that involve interaction with a user interface to generate visual feedback on a display device"
+    },
+    {
+     "term": "three-dimensional",
+     "text": "They are played on dedicated consoles, personal computers, handheld devices, and mobile phones, and range from simple two-dimensional puzzles to complex three-dimensional…"
+    },
+    {
+     "term": "entertainment",
+     "text": "The medium combines software programming, graphic design, sound engineering, and narrative writing into an interactive entertainment form"
+    },
+    {
+     "term": "Since",
+     "text": "Since their emergence in the mid-twentieth century, video games have become a major global industry and cultural phenomenon"
+    }
+   ],
+   "src": "",
+   "narration": "Video games are electronic games that involve interaction with a user interface to generate visual feedback on a display device. They are played on dedicated consoles, personal computers, handheld devices, and mobile phones, and range from simple two-dimensional puzzles to complex three-dimensional simulations."
+  },
+  {
+   "type": "bullets",
+   "title": "Origins and Early Development",
+   "bullets": [
+    {
+     "term": "laboratories",
+     "text": "The earliest known interactive electronic games appeared in research laboratories during the 1950s"
+    },
+    {
+     "term": "William Higinbotham",
+     "text": "In 1958, physicist William Higinbotham created Tennis for Two, an analog computer game displayed on an oscilloscope at Brookhaven National Laboratory"
+    },
+    {
+     "term": "Massachusetts Institute of Technology",
+     "text": "A decade later, students at the Massachusetts Institute of Technology developed Spacewar!, a digital game for the PDP-1 minicomputer that circulated among…"
+    },
+    {
+     "term": "demonstrations",
+     "text": "These early experiments were not commercial products but demonstrations of computing capability"
+    }
+   ],
+   "src": "Origins and Early Development",
+   "narration": "The earliest known interactive electronic games appeared in research laboratories during the 1950s. In 1958, physicist William Higinbotham created Tennis for Two, an analog computer game displayed on an oscilloscope at Brookhaven National Laboratory."
+  },
+  {
+   "type": "bullets",
+   "title": "Home Consoles and the Rise of the Industry",
+   "bullets": [
+    {
+     "term": "Magnavox Odyssey",
+     "text": "The home video game market began with the Magnavox Odyssey, released in 1972, which connected to a television set and used removable…"
+    },
+    {
+     "term": "Atari",
+     "text": "Atari brought arcade success into the home with a home version of Pong in 1975, followed by the Atari 2600 in 1977…"
+    },
+    {
+     "term": "1983",
+     "text": "The industry experienced a severe contraction in 1983, often called the video game crash, caused by market saturation, poor-quality titles…"
+    },
+    {
+     "term": "Recovery",
+     "text": "Recovery began with the release of the Nintendo Entertainment System in Japan in 1983 and in North America in 1985"
+    }
+   ],
+   "src": "Home Consoles and the Rise of the Industry",
+   "narration": "The home video game market began with the Magnavox Odyssey, released in 1972, which connected to a television set and used removable circuit cards to select different games."
+  },
+  {
+   "type": "bullets",
+   "title": "Personal Computers and Genres",
+   "bullets": [
+    {
+     "term": "Personal",
+     "text": "Personal computers became a significant platform for video games in the 1980s, with systems such as the Commodore 64, Apple II…"
+    },
+    {
+     "term": "PC",
+     "text": "PC gaming fostered genres less common on consoles, including point-and-click adventures, real-time strategy games, and first-person shooters"
+    },
+    {
+     "term": "Notable",
+     "text": "Notable early examples include Ultima, Wizardry, Doom, and Myst"
+    },
+    {
+     "term": "Game",
+     "text": "Game genres diversified rapidly during this period"
+    }
+   ],
+   "src": "Personal Computers and Genres",
+   "narration": "Personal computers became a significant platform for video games in the 1980s, with systems such as the Commodore 64, Apple II, and IBM PC compatibles supporting titles distributed on floppy disks and cassette tapes."
+  },
+  {
+   "type": "bullets",
+   "title": "Online and Mobile Gaming",
+   "bullets": [
+    {
+     "term": "Networked",
+     "text": "Networked play emerged in the 1990s through dial-up bulletin board services and early internet connections"
+    },
+    {
+     "term": "Games",
+     "text": "Games such as Doom supported multiplayer matches over local area networks, while Ultima Online and EverQuest pioneered the massively multiplayer online role-playing…"
+    },
+    {
+     "term": "Broadband",
+     "text": "Broadband internet in the 2000s enabled console-based online services such as Xbox Live and PlayStation Network"
+    },
+    {
+     "term": "Mobile",
+     "text": "Mobile gaming expanded the audience further with the release of smartphones and app stores in the late 2000s"
+    }
+   ],
+   "src": "Online and Mobile Gaming",
+   "narration": "Networked play emerged in the 1990s through dial-up bulletin board services and early internet connections. Games such as Doom supported multiplayer matches over local area networks, while Ultima Online and EverQuest pioneered the massively multiplayer online role-playing game genre, allowing thousands of players to inhabit persistent virtual worlds simultaneously."
+  },
+  {
+   "type": "bullets",
+   "title": "Game Development and Culture",
+   "bullets": [
+    {
+     "term": "Modern",
+     "text": "Modern video game development typically involves large teams of programmers, artists, designers, writers…"
+    },
+    {
+     "term": "Independent",
+     "text": "Independent developers also create games with smaller teams, often distributing them digitally through platforms such as Steam, itch.io, and console storefronts"
+    },
+    {
+     "term": "Video",
+     "text": "Video games have influenced music, film, fashion, and competitive sports"
+    },
+    {
+     "term": "Esports",
+     "text": "Esports, organized competitions around games such as League of Legends, Counter-Strike, and Dota 2, attract professional players and large audiences"
+    }
+   ],
+   "src": "Game Development and Culture",
+   "narration": "Modern video game development typically involves large teams of programmers, artists, designers, writers, and sound engineers working with game engines such as Unity or Unreal Engine."
+  },
+  {
+   "type": "bullets",
+   "title": "Hardware and Technology",
+   "bullets": [
+    {
+     "term": "Video",
+     "text": "Video game hardware has evolved from discrete transistor circuits to specialized microprocessors and graphics processing units"
+    },
+    {
+     "term": "Consoles",
+     "text": "Consoles such as the Nintendo Entertainment System used custom chips for sprite handling and sound generation…"
+    },
+    {
+     "term": "Handheld",
+     "text": "Handheld devices, beginning with the Nintendo Game Boy in 1989, combined screens and controls in battery-powered form factors"
+    },
+    {
+     "term": "Virtual",
+     "text": "Virtual reality headsets and motion controllers represent more recent attempts to expand the ways players interact with digital environments"
+    }
+   ],
+   "src": "Hardware and Technology",
+   "narration": "Video game hardware has evolved from discrete transistor circuits to specialized microprocessors and graphics processing units. Consoles such as the Nintendo Entertainment System used custom chips for sprite handling and sound generation, while later systems such as the PlayStation and Xbox introduced optical media, hard drives, and online connectivity."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: In ____, physicist William Higinbotham created Tennis for Two, an analog computer game displayed on an oscilloscope at Brookhaven National Laboratory.",
+   "answer": "1958 - In 1958, physicist William Higinbotham created Tennis for Two, an analog computer game displayed on an oscilloscope at Brookhaven National Laboratory",
+   "src": "Origins and Early Development",
+   "narration": "The earliest known interactive electronic games appeared in research laboratories during the 1950s. In 1958, physicist William Higinbotham created Tennis for Two, an analog computer game displayed on an oscilloscope at Brookhaven National Laboratory."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Video games are electronic games that involve interaction with a user interface to generate visual feedback on a display device",
+    "The earliest known interactive electronic games appeared in research laboratories during the 1950s",
+    "The home video game market began with the Magnavox Odyssey, released in 1972, which connected to a television set and used removable…"
+   ],
+   "narration": "Video games are electronic games that involve interaction with a user interface to generate visual feedback on a display device. They are played on dedicated consoles, personal computers, handheld devices, and mobile phones, and range from simple two-dimensional puzzles to complex three-dimensional simulations."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:15",
+  "tries": 0
+ }
+}

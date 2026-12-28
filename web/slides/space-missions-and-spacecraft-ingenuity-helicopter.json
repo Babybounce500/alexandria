@@ -1,0 +1,221 @@
+{
+ "v": 1,
+ "id": "space-missions-and-spacecraft-ingenuity-helicopter",
+ "title": "Ingenuity (Helicopter)",
+ "hook": "Ingenuity is a small robotic helicopter that flew on Mars, the first powered, controlled flight by an aircraft on another planet",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2021",
+     "label": "Jezero Crater in February attached to NASA’s Perseverance rover"
+    },
+    {
+     "value": "38",
+     "label": "Gravity is about per cent of Earth’s, which"
+    },
+    {
+     "value": "2,400",
+     "label": "blades turn at roughly revolutions per minute, about five"
+    },
+    {
+     "value": "39",
+     "label": "Its first flight lasted .1 seconds: it rose to"
+    },
+    {
+     "value": "625 metres",
+     "label": "with Flight 9 covering in about 166 seconds"
+    }
+   ],
+   "narration": "Ingenuity is a small robotic helicopter that flew on Mars, the first powered, controlled flight by an aircraft on another planet. It landed in Jezero Crater in February 2021 attached to NASA’s Perseverance rover and made its first flight on 19 April 2021."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Ingenuity (Helicopter)",
+   "text": "Ingenuity is a small robotic helicopter that flew on Mars, the first powered, controlled flight by an aircraft on another planet",
+   "src": "",
+   "narration": "Ingenuity is a small robotic helicopter that flew on Mars, the first powered, controlled flight by an aircraft on another planet. It landed in Jezero Crater in February 2021 attached to NASA’s Perseverance rover and made its first flight on 19 April 2021."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "2021",
+     "what": "It landed in Jezero Crater in February 2021 attached to NASA’s Perseverance rover and made its first flight…"
+    },
+    {
+     "when": "2024",
+     "what": "It operated for nearly three years and completed 72 flights before a rotor blade was damaged during landing…"
+    },
+    {
+     "when": "2022",
+     "what": "The navigation software, designed for flat ground, struggled over featureless sand…"
+    }
+   ],
+   "narration": "Ingenuity is a small robotic helicopter that flew on Mars, the first powered, controlled flight by an aircraft on another planet. It landed in Jezero Crater in February 2021 attached to NASA’s Perseverance rover and made its first flight on 19 April 2021."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Ingenuity",
+     "text": "Ingenuity is a small robotic helicopter that flew on Mars, the first powered, controlled flight by an aircraft on another planet"
+    },
+    {
+     "term": "Jezero Crater",
+     "text": "It landed in Jezero Crater in February 2021 attached to NASA’s Perseverance rover and made its first flight on 19 April 2021"
+    },
+    {
+     "term": "Earth",
+     "text": "The craft weighs about 1.8 kilograms on Earth and carries solar panels, cameras and two counter-rotating rotors"
+    }
+   ],
+   "src": "",
+   "narration": "Ingenuity is a small robotic helicopter that flew on Mars, the first powered, controlled flight by an aircraft on another planet. It landed in Jezero Crater in February 2021 attached to NASA’s Perseverance rover and made its first flight on 19 April 2021."
+  },
+  {
+   "type": "bullets",
+   "title": "Why flight on Mars is difficult",
+   "bullets": [
+    {
+     "term": "Mars’s",
+     "text": "Mars’s atmosphere is only about one per cent as dense as Earth’s at sea level…"
+    },
+    {
+     "term": "Gravity",
+     "text": "Gravity is about 38 per cent of Earth’s, which helps, but the thin air means a rotor must spin much faster to…"
+    },
+    {
+     "term": "Ingenuity’s",
+     "text": "Ingenuity’s carbon-fibre blades turn at roughly 2,400 revolutions per minute, about five times faster than a typical helicopter on Earth"
+    },
+    {
+     "term": "Earth and Mars",
+     "text": "The craft is autonomous because radio signals take between five and twenty minutes to travel between Earth and Mars…"
+    }
+   ],
+   "src": "Why flight on Mars is difficult",
+   "narration": "Mars’s atmosphere is only about one per cent as dense as Earth’s at sea level, so there is very little air for rotor blades to push against."
+  },
+  {
+   "type": "bullets",
+   "title": "Parts and how they work",
+   "bullets": [
+    {
+     "term": "downward-facing",
+     "text": "The body is about the size of a tissue box and holds batteries, a radio, a downward-facing navigation camera and a colour…"
+    },
+    {
+     "term": "Solar",
+     "text": "Solar cells on top charge six lithium-ion batteries, which power the motors and heaters"
+    },
+    {
+     "term": "directions",
+     "text": "Two rotors, one above the other, spin in opposite directions so the craft does not spin around its own axis"
+    },
+    {
+     "term": "direction",
+     "text": "A small vertical tail fin keeps it pointed in the right direction"
+    }
+   ],
+   "src": "Parts and how they work",
+   "narration": "The body is about the size of a tissue box and holds batteries, a radio, a downward-facing navigation camera and a colour camera. Solar cells on top charge six lithium-ion batteries, which power the motors and heaters."
+  },
+  {
+   "type": "bullets",
+   "title": "From technology demonstration to scout",
+   "bullets": [
+    {
+     "term": "Ingenuity",
+     "text": "Ingenuity was originally planned as a technology demonstration of up to five flights within thirty Martian days"
+    },
+    {
+     "term": "39",
+     "text": "Its first flight lasted 39.1 seconds: it rose to three metres, hovered, turned and landed"
+    },
+    {
+     "term": "Flight",
+     "text": "Later flights went farther, higher and faster, with Flight 9 covering 625 metres in about 166 seconds"
+    },
+    {
+     "term": "Once NASA",
+     "text": "Once NASA confirmed the technology worked, the helicopter began scouting ahead of Perseverance…"
+    }
+   ],
+   "src": "From technology demonstration to scout",
+   "narration": "Ingenuity was originally planned as a technology demonstration of up to five flights within thirty Martian days. Its first flight lasted 39.1 seconds: it rose to three metres, hovered, turned and landed."
+  },
+  {
+   "type": "bullets",
+   "title": "What the flights showed",
+   "bullets": [
+    {
+     "term": "Mars’s",
+     "text": "The flights proved that controlled flight is possible in an atmosphere as thin as Mars’s and that off-the-shelf parts…"
+    },
+    {
+     "term": "Engineers",
+     "text": "Engineers learned that dust can accumulate on the solar panels and reduce power, and that seasonal changes in air density affect how…"
+    },
+    {
+     "term": "2022",
+     "text": "The navigation software, designed for flat ground, struggled over featureless sand, and one flight in 2022 ended in an emergency landing after…"
+    },
+    {
+     "term": "rotorcraft",
+     "text": "These lessons are shaping designs for larger rotorcraft that could one day cross canyons or descend into craters that rovers cannot reach"
+    }
+   ],
+   "src": "What the flights showed",
+   "narration": "The flights proved that controlled flight is possible in an atmosphere as thin as Mars’s and that off-the-shelf parts, including a smartphone-grade processor, can survive launch, landing and Martian radiation."
+  },
+  {
+   "type": "bullets",
+   "title": "Successors and what comes next",
+   "bullets": [
+    {
+     "term": "NASA",
+     "text": "NASA is studying larger Mars helicopters, including concepts that could carry several kilograms of science instruments and fly for kilometres at a…"
+    },
+    {
+     "term": "Titan",
+     "text": "The Dragonfly mission, planned for launch in the 2030s, will send a much larger rotorcraft to Titan, Saturn’s largest moon…"
+    },
+    {
+     "term": "Ingenuity",
+     "text": "Ingenuity itself remains on the surface of Jezero Crater, its mission complete after flying farther and longer than its designers originally expected"
+    }
+   ],
+   "src": "Successors and what comes next",
+   "narration": "NASA is studying larger Mars helicopters, including concepts that could carry several kilograms of science instruments and fly for kilometres at a time. The Dragonfly mission, planned for launch in the 2030s, will send a much larger rotorcraft to Titan, Saturn’s largest moon, where the thick atmosphere and low gravity make flight easier than on Mars."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: It operated for nearly three years and completed 72 flights before a rotor blade was damaged during landing in January ____.",
+   "answer": "2024 - It operated for nearly three years and completed 72 flights before a rotor blade was damaged during landing in January 2024",
+   "src": "From technology demonstration to scout",
+   "narration": "Ingenuity was originally planned as a technology demonstration of up to five flights within thirty Martian days. Its first flight lasted 39.1 seconds: it rose to three metres, hovered, turned and landed."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Ingenuity is a small robotic helicopter that flew on Mars, the first powered, controlled flight by an aircraft on another planet",
+    "Mars’s atmosphere is only about one per cent as dense as Earth’s at sea level…",
+    "The body is about the size of a tissue box and holds batteries, a radio, a downward-facing navigation camera and a colour…"
+   ],
+   "narration": "Ingenuity is a small robotic helicopter that flew on Mars, the first powered, controlled flight by an aircraft on another planet. It landed in Jezero Crater in February 2021 attached to NASA’s Perseverance rover and made its first flight on 19 April 2021."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-27 20:58:53",
+  "tries": 3
+ }
+}

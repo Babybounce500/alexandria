@@ -1,0 +1,176 @@
+{
+ "v": 1,
+ "id": "microorganisms-and-plankton-deinococcus-radiodurans",
+ "title": "Deinococcus Radiodurans",
+ "hook": "A bacterium found in 1956 in irradiated meat survives radiation doses that shatter its genome into hundreds of pieces.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1956",
+     "label": "year first found in irradiated meat"
+    },
+    {
+     "value": "five thousand grays",
+     "label": "radiation dose that shatters chromosome"
+    },
+    {
+     "value": "hundreds",
+     "label": "DNA fragments after radiation"
+    },
+    {
+     "value": "thirty degrees Celsius",
+     "label": "best growth temperature"
+    },
+    {
+     "value": "tetrads",
+     "label": "groups of four cells"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "Genome shattered and rebuilt",
+   "src": "A genome shattered and rebuilt",
+   "steps": [
+    {
+     "head": "Radiation hits",
+     "text": "A dose of five thousand grays shatters the chromosome into hundreds of fragments."
+    },
+    {
+     "head": "Templates remain",
+     "text": "The cell carries several chromosome copies, and intact copies act as templates."
+    },
+    {
+     "head": "Repair begins",
+     "text": "Enzymes cut out broken ends and copy missing sequence from an undamaged copy."
+    },
+    {
+     "head": "Strands rejoin",
+     "text": "Enzymes join the strands back together, reassembling the genome within hours."
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "Protection against oxygen damage",
+   "src": "Protection against oxygen damage",
+   "steps": [
+    {
+     "head": "Oxygen molecules form",
+     "text": "Radiation and drying create reactive oxygen molecules that attack proteins and DNA."
+    },
+    {
+     "head": "Manganese neutralises",
+     "text": "The bacterium accumulates manganese complexes that neutralise these molecules."
+    },
+    {
+     "head": "Enzymes keep working",
+     "text": "Repair enzymes therefore keep working while the genome is being rebuilt."
+    },
+    {
+     "head": "DNA packs tight",
+     "text": "Cells pack DNA into a tight ring, keeping broken ends close for correct rejoining."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Growth, division and colonies",
+   "src": "Growth, division and colonies",
+   "items": [
+    {
+     "label": "Division",
+     "text": "Cells split across the middle and often stay attached in groups of four called tetrads."
+    },
+    {
+     "label": "Colonies",
+     "text": "Colonies on agar are smooth, convex and deep red."
+    },
+    {
+     "label": "Conditions",
+     "text": "Grows best at around thirty degrees Celsius and uses many sugars and amino acids."
+    },
+    {
+     "label": "Survival",
+     "text": "Withstands drying, cold, acid and some toxic metals but does not form spores."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Uses in research and cleanup",
+   "src": "Uses in research and cleanup",
+   "items": [
+    {
+     "label": "Cleanup",
+     "text": "Engineered strains digest toxic solvents and heavy metals in radioactive waste."
+    },
+    {
+     "label": "Tested targets",
+     "text": "Strains have been tested for cleaning mercury and toluene from contaminated sites."
+    },
+    {
+     "label": "Research model",
+     "text": "Radiation resistance makes it a model for studying genome protection."
+    },
+    {
+     "label": "Space and data",
+     "text": "Dried cells survived outside the International Space Station; digital data stored in its DNA."
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "What remains uncertain",
+   "src": "What remains uncertain",
+   "bullets": [
+    {
+     "term": "evolution",
+     "text": "It is unclear whether resistance evolved for radiation or as a side effect of surviving desiccation."
+    },
+    {
+     "term": "genes",
+     "text": "Some repair genes resemble those of other bacteria, while others have no close relatives."
+    },
+    {
+     "term": "order",
+     "text": "The exact order in which fragments are rejoined is still being worked out."
+    },
+    {
+     "term": "habitat",
+     "text": "No natural habitat has been identified where the cell regularly faces such high radiation doses."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Why does the bacterium's DNA repair keep working during radiation damage?",
+   "choices": [
+    "Because manganese complexes neutralise reactive oxygen molecules",
+    "Because it forms spores",
+    "Because it lives only in soil",
+    "Because it divides into tetrads"
+   ],
+   "answer": "Manganese complexes neutralise reactive oxygen molecules before they harm proteins, so repair enzymes keep working while the genome is rebuilt.",
+   "src": "Protection against oxygen damage"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "It survives radiation by rebuilding its shattered genome from intact chromosome copies.",
+    "Manganese complexes and a tight DNA ring protect proteins and broken ends during repair.",
+    "Its toughness likely evolved for surviving dryness, not radiation, and its ecological purpose remains unknown."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:28:33",
+  "tries": 2
+ }
+}

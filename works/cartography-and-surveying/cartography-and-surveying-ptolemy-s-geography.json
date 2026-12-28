@@ -1,0 +1,25 @@
+{
+ "id": "cartography-and-surveying-ptolemy-s-geography",
+ "title": "Ptolemy's Geography",
+ "path": [
+  "Cartography and Surveying",
+  "Ptolemy's Geography"
+ ],
+ "tier": "normal",
+ "markdown": "Ptolemy's Geography is a second-century gazetteer and atlas written by the Alexandrian scholar Claudius Ptolemy. It lists more than six thousand places with latitude and longitude and explains how to draw maps from those coordinates. The work shaped mapmaking in Europe and the Islamic world for over a thousand years.\n\n## Author and date\n\nClaudius Ptolemy worked in Alexandria, Egypt, during the reigns of the Roman emperors Hadrian and Antoninus Pius. He wrote the Geography around 150 CE, after his astronomical treatise the Almagest. He was not a traveller who measured distances himself; he compiled reports from merchants, soldiers and earlier geographers such as Marinus of Tyre. No copy made in Ptolemy's lifetime survives, so every detail rests on later manuscripts and on the accuracy of the sources Ptolemy chose.\n\n## What the work contains\n\nThe Geography runs to eight books. Book I sets out the principles of map projection and criticises Marinus for errors in the length of the Mediterranean. Books II to VII give coordinates for more than six thousand locations, grouped by province from the Atlantic to China and from Scandinavia to East Africa. Book VIII contains instructions for drawing regional and world maps, including twenty-six regional maps and one world map. Ptolemy divides the equator into 360 degrees and measures longitude eastward from the Fortunate Isles, now identified as the Canary Islands.\n\n## Coordinates and projection\n\nPtolemy expresses position in degrees and minutes, with latitude measured from the equator and longitude from his prime meridian. He knew the earth was a sphere and offered two projections: one that keeps meridians straight and parallels curved, and another that curves both. His coordinates contain systematic errors, partly because he underestimated the earth's circumference by about one sixth and partly because many reported distances were guesses. As a result, his map stretches Asia too far east and places China within reach of a western voyage from Spain, an error later explorers repeated.\n\n## Manuscripts and translations\n\nGreek manuscripts circulated in Byzantium, and the earliest surviving copies date from the thirteenth century. Maximus Planudes rediscovered the text around 1300 and drew maps from it. A Latin translation by Jacobus Angelus appeared in Florence around 1406, and printed editions followed in Bologna in 1477 and Rome in 1478, the first with engraved maps. Arabic scholars translated the work in the ninth century, and al-Idrisi used its methods for his own world map made for King Roger II of Sicily in 1154.\n\n## Influence and limits\n\nChristopher Columbus owned a printed copy and used Ptolemy's shrunken globe to argue that Asia lay a short distance west of Europe. Cartographers such as Martin Waldseemüller continued to print Ptolemaic outlines into the sixteenth century, even as new voyages exposed their faults. The work's lasting contribution was not its accuracy but its method: fixing places by numbered coordinates and building maps from a table. Modern scholars treat the Geography as a record of what Romans believed about the world, not as a reliable guide to where places actually lay.",
+ "related": [
+  "Al-Idrisi",
+  "Map Projection",
+  "Tissot's Indicatrix",
+  "Cartography and Surveying"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/work-text",
+ "created": "2026-12-28 01:08:37",
+ "gate_problems": []
+}

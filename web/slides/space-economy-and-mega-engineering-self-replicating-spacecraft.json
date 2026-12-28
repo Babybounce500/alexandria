@@ -1,0 +1,198 @@
+{
+ "v": 1,
+ "id": "space-economy-and-mega-engineering-self-replicating-spacecraft",
+ "title": "Self-replicating spacecraft",
+ "hook": "A self-replicating spacecraft is a machine designed to travel to another star system, gather raw material from asteroids or moons, and build copies of itself",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1948",
+     "label": "University of Illinois in and 1949 that a machine"
+    },
+    {
+     "value": "1970",
+     "label": "Freeman Dyson wrote in about self-reproducing machines for industrial"
+    },
+    {
+     "value": "John",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "A self-replicating spacecraft is a machine designed to travel to another star system, gather raw material from asteroids or moons, and build copies of itself."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Self-replicating spacecraft",
+   "text": "A self-replicating spacecraft is a machine designed to travel to another star system, gather raw material from asteroids or moons, and build copies of itself",
+   "src": "",
+   "narration": "A self-replicating spacecraft is a machine designed to travel to another star system, gather raw material from asteroids or moons, and build copies of itself."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "self-replicating",
+     "text": "A self-replicating spacecraft is a machine designed to travel to another star system, gather raw material from asteroids or moons…"
+    },
+    {
+     "term": "John",
+     "text": "The idea comes from the mathematician John von Neumann, who described self-reproducing automata in the late 1940s"
+    },
+    {
+     "term": "No",
+     "text": "No such craft has ever been built, and it remains a theoretical concept in space studies"
+    }
+   ],
+   "src": "",
+   "narration": "A self-replicating spacecraft is a machine designed to travel to another star system, gather raw material from asteroids or moons, and build copies of itself."
+  },
+  {
+   "type": "bullets",
+   "title": "Von Neumann's machine",
+   "bullets": [
+    {
+     "term": "John",
+     "text": "John von Neumann showed in lectures at the University of Illinois in 1948 and 1949 that a machine could contain both instructions…"
+    },
+    {
+     "term": "self-reproducing",
+     "text": "He called the result a self-reproducing automaton"
+    },
+    {
+     "term": "constructor",
+     "text": "His design used a universal constructor that read a tape describing the machine and then assembled a copy from parts in its…"
+    },
+    {
+     "term": "receive",
+     "text": "The copy would receive the same tape and repeat the process"
+    }
+   ],
+   "src": "Von Neumann's machine",
+   "narration": "John von Neumann showed in lectures at the University of Illinois in 1948 and 1949 that a machine could contain both instructions for its own construction and a mechanism to carry them out."
+  },
+  {
+   "type": "bullets",
+   "title": "How a copy would be made",
+   "bullets": [
+    {
+     "term": "spacecraft",
+     "text": "A spacecraft reaching a barren moon or asteroid would first need power, most likely from large solar arrays or a nuclear reactor"
+    },
+    {
+     "term": "Robotic",
+     "text": "Robotic arms or drills would collect regolith, and chemical or electrical processes would separate metals such as iron, aluminium and silicon"
+    },
+    {
+     "term": "structural",
+     "text": "A factory on board would turn those metals into structural parts, wiring and solar cells…"
+    },
+    {
+     "term": "navigation",
+     "text": "The finished copy would carry its own factory, sensors and navigation system, and would depart for another target"
+    }
+   ],
+   "src": "How a copy would be made",
+   "narration": "A spacecraft reaching a barren moon or asteroid would first need power, most likely from large solar arrays or a nuclear reactor. Robotic arms or drills would collect regolith, and chemical or electrical processes would separate metals such as iron, aluminium and silicon."
+  },
+  {
+   "type": "bullets",
+   "title": "Growth and limits",
+   "bullets": [
+    {
+     "term": "If",
+     "text": "If each craft built two copies before moving on, the number of machines would double each generation"
+    },
+    {
+     "term": "generations",
+     "text": "After ten generations one craft would become more than a thousand; after thirty, more than a billion"
+    },
+    {
+     "term": "That",
+     "text": "That growth could survey a large part of the galaxy within a few million years…"
+    },
+    {
+     "term": "arithmetic",
+     "text": "The limit is not arithmetic but material: each generation needs accessible rock, energy and time…"
+    }
+   ],
+   "src": "Growth and limits",
+   "narration": "If each craft built two copies before moving on, the number of machines would double each generation. After ten generations one craft would become more than a thousand; after thirty, more than a billion."
+  },
+  {
+   "type": "bullets",
+   "title": "Ideas after von Neumann",
+   "bullets": [
+    {
+     "term": "Freeman Dyson",
+     "text": "The physicist Freeman Dyson wrote in 1970 about self-reproducing machines for industrial use in space…"
+    },
+    {
+     "term": "Freitas",
+     "text": "Freitas estimated the mass, energy and computing needs of a replicating factory and concluded that the main barriers were engineering rather than…"
+    },
+    {
+     "term": "information",
+     "text": "Later writers suggested using the probes to build large structures, mine resources or carry information between stars"
+    },
+    {
+     "term": "None",
+     "text": "None of these studies produced hardware, and no space agency has approved a programme to develop one"
+    }
+   ],
+   "src": "Ideas after von Neumann",
+   "narration": "The physicist Freeman Dyson wrote in 1970 about self-reproducing machines for industrial use in space, and the NASA engineer Robert Freitas studied the concept in the 1980s as part of advanced space manufacturing studies."
+  },
+  {
+   "type": "bullets",
+   "title": "Why it remains theoretical",
+   "bullets": [
+    {
+     "term": "Building",
+     "text": "Building a self-replicating spacecraft would require advances in robotics, materials processing and autonomous decision-making far beyond anything flown to date"
+    },
+    {
+     "term": "unintentionally",
+     "text": "A failure in one generation could spread to all descendants, and a craft that replicated without control could consume material unintentionally"
+    },
+    {
+     "term": "Because",
+     "text": "Because the concept has never moved beyond paper studies and computer models, claims about its performance, cost or timeline are speculative"
+    },
+    {
+     "term": "Earth",
+     "text": "It remains a way of thinking about how machines might spread through space without a launch from Earth for every copy"
+    }
+   ],
+   "src": "Why it remains theoretical",
+   "narration": "Building a self-replicating spacecraft would require advances in robotics, materials processing and autonomous decision-making far beyond anything flown to date. A failure in one generation could spread to all descendants, and a craft that replicated without control could consume material unintentionally."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: John von Neumann showed in lectures at the University of Illinois in ____ and 1949 that a machine could contain both instructions for its own construction and a mechanism to carry them out.",
+   "answer": "1948 - John von Neumann showed in lectures at the University of Illinois in 1948 and 1949 that a machine could contain both instructions for its own construction and a mechanism to…",
+   "src": "Von Neumann's machine",
+   "narration": "John von Neumann showed in lectures at the University of Illinois in 1948 and 1949 that a machine could contain both instructions for its own construction and a mechanism to carry them out."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A self-replicating spacecraft is a machine designed to travel to another star system, gather raw material from asteroids or moons…",
+    "John von Neumann showed in lectures at the University of Illinois in 1948 and 1949 that a machine could contain both instructions…",
+    "A spacecraft reaching a barren moon or asteroid would first need power, most likely from large solar arrays or a nuclear reactor"
+   ],
+   "narration": "A self-replicating spacecraft is a machine designed to travel to another star system, gather raw material from asteroids or moons, and build copies of itself."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:20",
+  "tries": 0
+ }
+}

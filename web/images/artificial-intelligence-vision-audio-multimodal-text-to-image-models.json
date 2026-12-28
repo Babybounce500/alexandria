@@ -1,0 +1,67 @@
+{
+ "id": "artificial-intelligence-vision-audio-multimodal-text-to-image-models",
+ "title": "Text-to-Image Models",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T17:09:12Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Text-to-image_model",
+ "wikipediaTitle": "Text-to-image model",
+ "file": "File:Captioned image dataset examples.jpg",
+ "w": 960,
+ "h": 1198,
+ "license": "CC BY 4.0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Captioned_image_dataset_examples.jpg/960px-Captioned_image_dataset_examples.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Captioned_image_dataset_examples.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+ "usageTerms": "Creative Commons Attribution 4.0",
+ "author": "Stanislav Frolov, Tobias Hinz, Federico Raue, Jörn Hees, Andreas Dengel",
+ "credit": "https://www.sciencedirect.com/science/article/pii/S0893608021002823",
+ "description": "Examples of images and captions from three commonly used captioned-image datasets.",
+ "date": "2021",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: Stanislav Frolov, Tobias Hinz, Federico Raue, Jörn Hees, Andreas Dengel, CC BY 4.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Captioned_image_dataset_examples.jpg",
+ "origW": 1770,
+ "origH": 2209,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Image generator-A stop sign is flying in blue skies-Dall-e2-03.png",
+   "w": 960,
+   "h": 960,
+   "license": "CC BY-SA 4.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Image_generator-A_stop_sign_is_flying_in_blue_skies-Dall-e2-03.png/960px-Image_generator-A_stop_sign_is_flying_in_blue_skies-Dall-e2-03.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/9/91/Image_generator-A_stop_sign_is_flying_in_blue_skies-Dall-e2-03.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usageTerms": "Creative Commons Attribution-Share Alike 4.0",
+   "author": "Yug",
+   "credit": "Own work",
+   "description": "\"A stop sign is flying in blue skies\" according to Dall-e2",
+   "date": "2023-11-13",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: Yug, CC BY-SA 4.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Image_generator-A_stop_sign_is_flying_in_blue_skies-Dall-e2-03.png",
+   "origW": 1024,
+   "origH": 1024,
+   "mime": "image/png"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Astronaut Riding a Horse Hiroshige (SD3.5).webp",
+   "reason": "Restrictions: ai",
+   "license": "Public domain"
+  },
+  {
+   "file": "File:A stop sign is flying in blue skies (GPT Image 1).png",
+   "reason": "Restrictions: ai",
+   "license": "Public domain"
+  },
+  {
+   "file": "File:AlignDRAW - Flying stop sign.png",
+   "reason": "Restrictions: ai",
+   "license": "Public domain"
+  }
+ ]
+}

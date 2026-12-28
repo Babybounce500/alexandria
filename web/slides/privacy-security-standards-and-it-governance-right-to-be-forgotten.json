@@ -1,0 +1,234 @@
+{
+ "v": 1,
+ "id": "privacy-security-standards-and-it-governance-right-to-be-forgotten",
+ "title": "Right to be forgotten",
+ "hook": "The right to be forgotten is a legal principle allowing individuals to ask that personal data about them be removed from online services and databases",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2014",
+     "label": "modern form from a judgment of the Court of"
+    },
+    {
+     "value": "1998",
+     "label": "two newspaper notices from about the forced sale of"
+    },
+    {
+     "value": "17",
+     "label": "Article of the General Data Protection"
+    },
+    {
+     "value": "1995",
+     "label": "The regulation replaced the Data Protection Directive and applies"
+    },
+    {
+     "value": "2019",
+     "label": "is also disputed: in the Court of Justice of"
+    }
+   ],
+   "narration": "The right to be forgotten is a legal principle allowing individuals to ask that personal data about them be removed from online services and databases."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Right to be forgotten",
+   "text": "The right to be forgotten is a legal principle allowing individuals to ask that personal data about them be removed from online services and databases",
+   "src": "",
+   "narration": "The right to be forgotten is a legal principle allowing individuals to ask that personal data about them be removed from online services and databases."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "2014",
+     "what": "The right gained its modern form from a 2014 judgment of the Court of Justice of the European…"
+    },
+    {
+     "when": "1998",
+     "what": "González argued that links to two newspaper notices from 1998 about the forced sale of his property no…"
+    },
+    {
+     "when": "2018",
+     "what": "Article 17 of the General Data Protection Regulation, which took effect across the European Union on 25 May…"
+    },
+    {
+     "when": "1995",
+     "what": "The regulation replaced the 1995 Data Protection Directive and applies to any organisation processing the data of people…"
+    },
+    {
+     "when": "2019",
+     "what": "Jurisdiction is also disputed: in 2019 the Court of Justice of the European Union ruled that de-listing obligations…"
+    }
+   ],
+   "narration": "The right to be forgotten is a legal principle allowing individuals to ask that personal data about them be removed from online services and databases."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "individuals",
+     "text": "The right to be forgotten is a legal principle allowing individuals to ask that personal data about them be removed from online…"
+    },
+    {
+     "term": "information",
+     "text": "It applies mainly where the information is outdated, irrelevant or no longer needed for the purpose for which it was collected"
+    },
+    {
+     "term": "European Union",
+     "text": "The right is strongest in European Union law, where it sits alongside other data-protection rules"
+    }
+   ],
+   "src": "",
+   "narration": "The right to be forgotten is a legal principle allowing individuals to ask that personal data about them be removed from online services and databases."
+  },
+  {
+   "type": "bullets",
+   "title": "What the right covers",
+   "bullets": [
+    {
+     "term": "organisation",
+     "text": "The right to erasure lets a person request deletion of their personal data from an organisation’s records"
+    },
+    {
+     "term": "Personal",
+     "text": "Personal data means any information relating to an identified or identifiable person, such as a name, an email address…"
+    },
+    {
+     "term": "organisation",
+     "text": "The right is not absolute: an organisation may refuse if the data is needed to comply with a legal obligation…"
+    },
+    {
+     "term": "Public",
+     "text": "Public interest, such as archiving for historical or statistical purposes, can also override the request"
+    }
+   ],
+   "src": "What the right covers",
+   "narration": "The right to erasure lets a person request deletion of their personal data from an organisation’s records. Personal data means any information relating to an identified or identifiable person, such as a name, an email address, an identification number or an online identifier."
+  },
+  {
+   "type": "bullets",
+   "title": "The European Court ruling",
+   "bullets": [
+    {
+     "term": "Court of Justice",
+     "text": "The right gained its modern form from a 2014 judgment of the Court of Justice of the European Union in the case…"
+    },
+    {
+     "term": "González",
+     "text": "González argued that links to two newspaper notices from 1998 about the forced sale of his property no longer reflected his current…"
+    },
+    {
+     "term": "controllers",
+     "text": "The court ruled that search engine operators are data controllers and must remove links to inadequate…"
+    },
+    {
+     "term": "European Union",
+     "text": "The decision applied to the European Union and led to the creation of online removal request forms by major search engines"
+    }
+   ],
+   "src": "The European Court ruling",
+   "narration": "The right gained its modern form from a 2014 judgment of the Court of Justice of the European Union in the case brought by Mario Costeja González against Google Spain."
+  },
+  {
+   "type": "bullets",
+   "title": "The General Data Protection Regulation",
+   "bullets": [
+    {
+     "term": "Article",
+     "text": "Article 17 of the General Data Protection Regulation, which took effect across the European Union on 25 May 2018…"
+    },
+    {
+     "term": "necessary",
+     "text": "A person may ask for deletion when the data is no longer necessary for its original purpose, when consent is withdrawn…"
+    },
+    {
+     "term": "Organisations",
+     "text": "Organisations must respond to a request within one month and must tell other recipients of the data about the erasure where possible"
+    },
+    {
+     "term": "Data Protection Directive",
+     "text": "The regulation replaced the 1995 Data Protection Directive and applies to any organisation processing the data of people in the European Union…"
+    }
+   ],
+   "src": "The General Data Protection Regulation",
+   "narration": "Article 17 of the General Data Protection Regulation, which took effect across the European Union on 25 May 2018, sets out the right to erasure in detail."
+  },
+  {
+   "type": "bullets",
+   "title": "How the right works in practice",
+   "bullets": [
+    {
+     "term": "submits",
+     "text": "A person submits a request to a search engine or website, usually through a web form…"
+    },
+    {
+     "term": "organisation",
+     "text": "The organisation assesses whether the request meets the legal conditions, weighing the individual’s privacy against the public’s right to information"
+    },
+    {
+     "term": "If",
+     "text": "If approved, the links are removed from search results for searches involving the person’s name…"
+    },
+    {
+     "term": "Search",
+     "text": "Search engines publish transparency reports showing how many requests they receive and what proportion they grant"
+    }
+   ],
+   "src": "How the right works in practice",
+   "narration": "A person submits a request to a search engine or website, usually through a web form, identifying the links or data they want removed and explaining why the information is no longer relevant."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and criticism",
+   "bullets": [
+    {
+     "term": "Critics",
+     "text": "Critics say the right can be used to suppress accurate information about public figures, criminal convictions or matters of public debate…"
+    },
+    {
+     "term": "Others",
+     "text": "Others point out that deletion from a search index does not delete the data from the internet…"
+    },
+    {
+     "term": "Jurisdiction",
+     "text": "Jurisdiction is also disputed: in 2019 the Court of Justice of the European Union ruled that de-listing obligations under the right do…"
+    },
+    {
+     "term": "Balancing",
+     "text": "Balancing privacy with freedom of expression remains an open question in many legal systems"
+    }
+   ],
+   "src": "Limits and criticism",
+   "narration": "Critics say the right can be used to suppress accurate information about public figures, criminal convictions or matters of public debate, raising concerns about censorship and the rewriting of history."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The right gained its modern form from a ____ judgment of the Court of Justice of the European Union in the case brought by Mario Costeja González against Google Spain.",
+   "answer": "2014 - The right gained its modern form from a 2014 judgment of the Court of Justice of the European Union in the case brought by Mario Costeja González against Google Spain",
+   "src": "The European Court ruling",
+   "narration": "The right gained its modern form from a 2014 judgment of the Court of Justice of the European Union in the case brought by Mario Costeja González against Google Spain."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The right to be forgotten is a legal principle allowing individuals to ask that personal data about them be removed from online…",
+    "The right to erasure lets a person request deletion of their personal data from an organisation’s records",
+    "The right gained its modern form from a 2014 judgment of the Court of Justice of the European Union in the case…"
+   ],
+   "narration": "The right to be forgotten is a legal principle allowing individuals to ask that personal data about them be removed from online services and databases."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 01:13:27",
+  "tries": 0,
+  "noquiz": false
+ }
+}

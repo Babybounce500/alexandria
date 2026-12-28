@@ -1,0 +1,25 @@
+{
+ "id": "microorganisms-and-plankton-deinococcus-radiodurans",
+ "title": "Deinococcus Radiodurans",
+ "path": [
+  "Microorganisms and Plankton",
+  "Bacteria, Archaea and Viruses",
+  "Deinococcus Radiodurans"
+ ],
+ "tier": "normal",
+ "markdown": "Deinococcus radiodurans is a bacterium famous for surviving radiation doses that kill most other living things. It was first found in 1956 in a can of meat thought to have been sterilised by radiation. The cells form red colonies and grow in groups of four. They live in soil, animal faeces and other harsh places, and they repair DNA broken into hundreds of pieces.\n\n## A genome shattered and rebuilt\n\nA dose of five thousand grays shatters the chromosome into hundreds of fragments, yet the cell survives. Within hours it reassembles the genome with remarkable accuracy. It carries several copies of its chromosome, and intact copies act as templates for repairing damaged ones. Enzymes cut out broken ends, copy the missing sequence from an undamaged copy, and join the strands back together. Most bacteria die after a few hundred grays because their DNA repair systems cannot cope with so many breaks at once.\n\n## Protection against oxygen damage\n\nRadiation and drying both create reactive oxygen molecules that attack proteins and DNA. This bacterium accumulates manganese complexes that neutralise these molecules before they can harm proteins. Its repair enzymes therefore keep working while the genome is being rebuilt. Cells also pack their DNA into a tight ring, which may keep broken ends close to each other so they can be rejoined correctly. These features probably evolved for surviving long periods without water, since radiation is rare in ordinary soil.\n\n## Growth, division and colonies\n\nThe cells divide by splitting across the middle, and because the new cells often stay attached they form groups of four called tetrads. Colonies on agar are smooth, convex and deep red. The bacterium grows best at around thirty degrees Celsius and can use many sugars and amino acids. It does not form spores, yet it withstands drying, cold, acid and some toxic metals. It is not known to cause disease in healthy people, and it is classified as a low-risk organism for laboratory work.\n\n## Uses in research and cleanup\n\nScientists have inserted genes into this bacterium so it can digest toxic solvents and heavy metals in radioactive waste. Engineered strains have been tested for cleaning mercury and toluene from contaminated sites. Its radiation resistance also makes it a model for studying how cells protect their genomes, and dried cells have survived exposure outside the International Space Station. Researchers have even stored digital data in its DNA, though this remains experimental rather than practical.\n\n## What remains uncertain\n\nIt is not clear whether its extreme resistance evolved specifically for radiation or as a side effect of surviving desiccation in dry soil. Some genes involved in repair resemble those of other bacteria, while others have no close relatives. The exact order in which fragments are rejoined is still being worked out. No natural habitat has been identified where the cell regularly faces radiation doses this high, so the ecological reason for its toughness remains an open question.",
+ "related": [
+  "Genetics and DNA",
+  "Escherichia Coli as a Model Organism",
+  "Biofilm",
+  "Archaea",
+  "Thiomargarita Namibiensis"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 19:27:58",
+ "gate_problems": []
+}

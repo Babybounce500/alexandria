@@ -1,0 +1,174 @@
+{
+ "v": 1,
+ "id": "toys-and-playthings-tippe-top",
+ "title": "Tippe Top",
+ "hook": "The Tippe Top is a small spinning toy that flips over while rotating and continues to spin on its stem",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1891",
+     "label": "patented in Germany in by Helene Sperl, a toy"
+    },
+    {
+     "value": "58,155",
+     "label": "received German patent number in 1891 for a \"round"
+    },
+    {
+     "value": "Germany",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "The Tippe Top is a small spinning toy that flips over while rotating and continues to spin on its stem. It was patented in Germany in 1891 by Helene Sperl, a toy designer from Berlin."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Tippe Top",
+   "text": "The Tippe Top is a small spinning toy that flips over while rotating and continues to spin on its stem",
+   "src": "",
+   "narration": "The Tippe Top is a small spinning toy that flips over while rotating and continues to spin on its stem. It was patented in Germany in 1891 by Helene Sperl, a toy designer from Berlin."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "continues",
+     "text": "The Tippe Top is a small spinning toy that flips over while rotating and continues to spin on its stem"
+    },
+    {
+     "term": "Germany",
+     "text": "It was patented in Germany in 1891 by Helene Sperl, a toy designer from Berlin"
+    },
+    {
+     "term": "Tippe Top",
+     "text": "Unlike an ordinary top, which stays upright until friction slows it, the Tippe Top turns itself upside down through the way its…"
+    }
+   ],
+   "src": "",
+   "narration": "The Tippe Top is a small spinning toy that flips over while rotating and continues to spin on its stem. It was patented in Germany in 1891 by Helene Sperl, a toy designer from Berlin."
+  },
+  {
+   "type": "bullets",
+   "title": "Shape and motion",
+   "bullets": [
+    {
+     "term": "rounded",
+     "text": "The toy is a short, rounded body with a thin stem rising from its top"
+    },
+    {
+     "term": "centimetres",
+     "text": "It is usually made of wood or plastic and measures only a few centimetres across"
+    },
+    {
+     "term": "friction",
+     "text": "When spun on its rounded side, friction at the contact point creates a torque that lifts the centre of mass and tilts…"
+    },
+    {
+     "term": "rounded",
+     "text": "The stem rises, the rounded part moves upward, and the top settles on the stem, now upside down"
+    }
+   ],
+   "src": "Shape and motion",
+   "narration": "The toy is a short, rounded body with a thin stem rising from its top. It is usually made of wood or plastic and measures only a few centimetres across."
+  },
+  {
+   "type": "bullets",
+   "title": "A patent and a rediscovery",
+   "bullets": [
+    {
+     "term": "Helene Sperl",
+     "text": "Helene Sperl received German patent number 58,155 in 1891 for a \"round top\" that turned over while spinning"
+    },
+    {
+     "term": "Berlin",
+     "text": "She assigned the rights to a Berlin toy firm, and the toy was sold under names such as the \"top that turns…"
+    },
+    {
+     "term": "University of Cambridge",
+     "text": "In the 1950s scientists at the University of Cambridge encountered a similar top and began to study it…"
+    },
+    {
+     "term": "Tippe Top",
+     "text": "Their papers made the Tippe Top known to physicists around the world, while the original German patent remained obscure outside specialist histories…"
+    }
+   ],
+   "src": "A patent and a rediscovery",
+   "narration": "Helene Sperl received German patent number 58,155 in 1891 for a \"round top\" that turned over while spinning. She assigned the rights to a Berlin toy firm, and the toy was sold under names such as the \"top that turns itself.\" The design then vanished from common use for decades."
+  },
+  {
+   "type": "bullets",
+   "title": "Why it flips",
+   "bullets": [
+    {
+     "term": "resistance",
+     "text": "A normal top spins about a nearly vertical axis and slows because air resistance and friction at the tip drain its energy"
+    },
+    {
+     "term": "differently",
+     "text": "The Tippe Top behaves differently because its centre of mass does not lie on its geometric axis"
+    },
+    {
+     "term": "friction",
+     "text": "As it spins, the contact point with the table traces a small circle, and sliding friction at that point exerts a sideways…"
+    },
+    {
+     "term": "That",
+     "text": "That force creates a torque about the centre of mass, which tilts the spin axis"
+    }
+   ],
+   "src": "Why it flips",
+   "narration": "A normal top spins about a nearly vertical axis and slows because air resistance and friction at the tip drain its energy. The Tippe Top behaves differently because its centre of mass does not lie on its geometric axis."
+  },
+  {
+   "type": "bullets",
+   "title": "Study and later versions",
+   "bullets": [
+    {
+     "term": "Scientists",
+     "text": "Scientists have analysed the Tippe Top with equations for rigid-body motion, and it remains a standard example in mechanics courses because a…"
+    },
+    {
+     "term": "Modern",
+     "text": "Modern versions are sold in wood and coloured plastic, sometimes with a hollow stem or a weighted rim to make the flip…"
+    },
+    {
+     "term": "Cheap",
+     "text": "Cheap copies with a poorly shaped stem may wobble and stop instead of turning over"
+    },
+    {
+     "term": "illustrates",
+     "text": "The toy has no practical use beyond amusement and teaching, but it illustrates how sliding friction can change the orientation of a…"
+    }
+   ],
+   "src": "Study and later versions",
+   "narration": "Scientists have analysed the Tippe Top with equations for rigid-body motion, and it remains a standard example in mechanics courses because a simple toy can show chaotic-looking behaviour."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Helene Sperl received German patent number 58,155 in ____ for a \"round top\" that turned over while spinning.",
+   "answer": "1891 - Helene Sperl received German patent number 58,155 in 1891 for a \"round top\" that turned over while spinning",
+   "src": "A patent and a rediscovery",
+   "narration": "Helene Sperl received German patent number 58,155 in 1891 for a \"round top\" that turned over while spinning. She assigned the rights to a Berlin toy firm, and the toy was sold under names such as the \"top that turns itself.\" The design then vanished from common use for decades."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Tippe Top is a small spinning toy that flips over while rotating and continues to spin on its stem",
+    "The toy is a short, rounded body with a thin stem rising from its top",
+    "Helene Sperl received German patent number 58,155 in 1891 for a \"round top\" that turned over while spinning"
+   ],
+   "narration": "The Tippe Top is a small spinning toy that flips over while rotating and continues to spin on its stem. It was patented in Germany in 1891 by Helene Sperl, a toy designer from Berlin."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:23",
+  "tries": 0
+ }
+}

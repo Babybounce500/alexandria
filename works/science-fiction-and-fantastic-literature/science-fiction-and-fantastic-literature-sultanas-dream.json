@@ -1,0 +1,26 @@
+{
+ "id": "science-fiction-and-fantastic-literature-sultanas-dream",
+ "title": "Sultana's Dream",
+ "path": [
+  "Science Fiction and Fantastic Literature",
+  "Works",
+  "Sultana's Dream"
+ ],
+ "tier": "normal",
+ "markdown": "Sultana's Dream is a Bengali feminist utopia written by Rokeya Sakhawat Hossain in 1905. It first appeared in The Indian Ladies' Magazine in English and was later translated into Bengali as Sultana's Dream. The story follows a woman who dreams of Ladyland, a country where women govern and men live in seclusion. It is one of the earliest science-fiction works by a woman from South Asia.\n\n## A writer and reformer\n\nRokeya Sakhawat Hossain was born in 1880 in what is now Bangladesh, into a Muslim family that valued learning but restricted women's public life. She married the deputy magistrate of Bhagalpur, who encouraged her to write and to educate girls. After his death in 1909 she founded the Sakhawat Memorial Girls' School in Calcutta. She wrote in Bengali and English, arguing that women's seclusion weakened society. Her essays and fiction circulated in journals such as The Indian Ladies' Magazine and Nabanoor.\n\n## The dream country\n\nThe narrator, Sultana, falls asleep and finds herself in Ladyland, where women rule through science and men remain in purdah. The queen explains that men once fought wars while women invented ways to use solar energy and to control the weather. Ladyland has no prisons, no crime and no need for armies. Its streets are clean, its people are educated, and its technology runs on power drawn from the sun. Sultana walks through gardens and laboratories, amazed that a society can order itself without male authority.\n\n## Science and gender\n\nThe story makes its point through concrete inventions. Women have harnessed solar heat to cook food and to run machines, and they can draw water from the air. They have also developed flying machines and weapons that can disable an enemy without bloodshed. When the men of neighbouring countries invade, Ladyland's female scientists repel them with a gas that makes soldiers helpless. The tale reverses the usual assumption that invention and command belong to men, while women are fit only for the home.\n\n## Publication and language\n\nThe English version appeared in 1905 in The Indian Ladies' Magazine, an English-language journal based in Madras. A Bengali translation followed, though the exact date and translator are not certain. Rokeya wrote the original in English, which was unusual for a Bengali Muslim woman of her time. The text is short, running only a few pages, and it circulated mainly among reform-minded readers. No manuscript from 1905 is known to survive, so later editions rest on the magazine printing and on the Bengali version.\n\n## Later readings\n\nScholars now place Sultana's Dream among early feminist utopias, alongside works such as Herland, though Rokeya could not have known them. The story has been read as a critique of purdah, of colonial rule and of the idea that scientific progress is a male domain. Some readers treat Ladyland as a serious proposal for women's education and technical training; others see it as a satire that exposes the absurdity of gendered seclusion. It is taught in courses on South Asian literature and on the history of science fiction.",
+ "related": [
+  "Utopia (Book)",
+  "The Blazing World",
+  "The Time Machine",
+  "Herland"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/work-text",
+ "created": "2026-12-27 23:49:05",
+ "gate_problems": []
+}

@@ -1,0 +1,156 @@
+{
+ "v": 1,
+ "id": "economics-finance-business-taxes",
+ "title": "Taxes",
+ "hook": "Taxes are compulsory charges that fund public expenditure, and they have existed since early agrarian states.",
+ "slides": [
+  {
+   "type": "list",
+   "title": "Major types of taxes",
+   "items": [
+    {
+     "label": "Income taxes",
+     "text": "Levied on earnings from wages, salaries, business profits, and capital gains."
+    },
+    {
+     "label": "Consumption taxes",
+     "text": "Imposed on the sale or use of goods and services, such as value-added tax."
+    },
+    {
+     "label": "Property taxes",
+     "text": "Assessed on the ownership of real estate and some movable assets."
+    },
+    {
+     "label": "Payroll taxes",
+     "text": "Fund social insurance programs such as pensions and health care."
+    }
+   ],
+   "src": "Major types of taxes",
+   "narration": "Taxes are commonly classified by the economic activity or asset they target. Income taxes are levied on earnings from wages, salaries, and business profits. Consumption taxes are imposed on the sale or use of goods and services. Payroll taxes fund social insurance programs such as pensions."
+  },
+  {
+   "type": "definition",
+   "title": "Tax bases and rates",
+   "term": "Tax base",
+   "text": "The amount of value, income, or transaction subject to taxation.",
+   "src": "Tax bases and rates",
+   "narration": "The tax base is the amount of value, income, or transaction subject to taxation. The tax rate is the percentage or fixed amount applied to that base. Rates may be proportional, progressive, or regressive. Income tax systems can use brackets, so different portions of income face different rates."
+  },
+  {
+   "type": "process",
+   "title": "Administration and compliance",
+   "steps": [
+    {
+     "head": "Assessment",
+     "text": "Tax administration assesses what is owed on income, transactions, or assets."
+    },
+    {
+     "head": "Filing",
+     "text": "Periodic returns declare income, transactions, or assets."
+    },
+    {
+     "head": "Audit",
+     "text": "Authorities verify compliance through audits and investigations."
+    },
+    {
+     "head": "Penalties",
+     "text": "Penalties may apply for late filing, underpayment, or evasion."
+    }
+   ],
+   "src": "Administration and compliance",
+   "narration": "Tax administration involves registration, assessment, collection, enforcement, and dispute resolution. Authorities verify compliance through audits and investigations. Penalties may apply for late filing, underpayment, or evasion."
+  },
+  {
+   "type": "bullets",
+   "title": "International dimensions",
+   "bullets": [
+    {
+     "term": "Double taxation",
+     "text": "Bilateral tax treaties allocate taxing rights and provide relief."
+    },
+    {
+     "term": "Transfer pricing",
+     "text": "Transactions between affiliated companies must be priced as between independent parties."
+    },
+    {
+     "term": "Base erosion",
+     "text": "International organizations coordinate efforts to address base erosion and profit shifting."
+    }
+   ],
+   "src": "International dimensions",
+   "narration": "Income earned across borders raises questions about which jurisdiction may tax it. To prevent double taxation, many countries negotiate bilateral tax treaties. Multinational enterprises face transfer pricing rules. International organizations coordinate efforts against profit shifting."
+  },
+  {
+   "type": "bullets",
+   "title": "Economic and social effects",
+   "bullets": [
+    {
+     "term": "Labor supply",
+     "text": "High marginal tax rates on labor income may affect labor supply decisions."
+    },
+    {
+     "term": "Incidence",
+     "text": "Statutory incidence differs from economic incidence, which depends on elasticities."
+    },
+    {
+     "term": "Redistribution",
+     "text": "Tax policy is used for redistribution, stabilization, and encouraging activities."
+    }
+   ],
+   "src": "Economic and social effects",
+   "narration": "Taxes influence the behavior of consumers, workers, and businesses. High marginal tax rates on labor income may affect labor supply decisions. Economists distinguish statutory incidence from economic incidence. Tax policy is also used for redistribution and stabilization."
+  },
+  {
+   "type": "process",
+   "title": "History",
+   "steps": [
+    {
+     "head": "Early states",
+     "text": "Rulers collected grain, livestock, or labor from subjects."
+    },
+    {
+     "head": "Ancient systems",
+     "text": "Egypt, Mesopotamia, and Rome developed tribute, customs duties, and direct levies."
+    },
+    {
+     "head": "Modern nation-states",
+     "text": "Brought more systematic income, consumption, and property taxation."
+    },
+    {
+     "head": "Expansion",
+     "text": "Income and payroll taxes expanded in many industrialized countries."
+    }
+   ],
+   "src": "History",
+   "narration": "Taxation predates coinage and appears in early agrarian states. Ancient Egypt, Mesopotamia, and Rome developed tribute and customs duties. The rise of modern nation-states brought more systematic taxation. Income and payroll taxes expanded in the nineteenth and twentieth centuries."
+  },
+  {
+   "type": "quiz",
+   "question": "What is the difference between tax evasion and tax avoidance?",
+   "choices": [
+    "Evasion is illegal, while avoidance uses legal arrangements",
+    "Both are legal ways to reduce liability",
+    "Avoidance is always illegal"
+   ],
+   "answer": "Evasion is illegal concealment or misrepresentation, while avoidance uses legal arrangements to reduce liability.",
+   "src": "Administration and compliance",
+   "narration": "Tax evasion refers to illegal concealment or misrepresentation. Tax avoidance describes the use of legal arrangements to reduce liability. The distinction matters because penalties may apply to evasion."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Taxes are compulsory charges that fund public expenditure and services.",
+    "Tax bases, rates, and treaties shape how the burden falls and where taxes apply.",
+    "Tax policy also affects behavior, redistribution, and economic stability."
+   ],
+   "narration": "Taxes are compulsory financial charges imposed by governments to fund public expenditure. Tax bases and rates determine how the burden falls. Tax policy also influences behavior, redistribution, and stabilization."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:51:43",
+  "tries": 1
+ }
+}

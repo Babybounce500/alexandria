@@ -1,0 +1,180 @@
+{
+ "v": 1,
+ "id": "birds-and-ornithology-kea",
+ "title": "Kea",
+ "hook": "The kea is the world's only alpine parrot, famous for its bold curiosity and skill at solving mechanical puzzles.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "forty-six centimetres",
+     "label": "adult kea length from beak to tail"
+    },
+    {
+     "value": "eight hundred grams to one kilogram",
+     "label": "adult kea weight range"
+    },
+    {
+     "value": "two to four",
+     "label": "white eggs laid by the female"
+    },
+    {
+     "value": "thirteen weeks",
+     "label": "time chicks stay in the nest"
+    },
+    {
+     "value": "1986",
+     "label": "year the species has been protected"
+    },
+    {
+     "value": "1970",
+     "label": "year the government bounty ended"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Appearance and body",
+   "bullets": [
+    {
+     "term": "plumage",
+     "text": "Its plumage is mostly olive green, with bright orange feathers under the wings."
+    },
+    {
+     "term": "upper beak",
+     "text": "The upper beak is long, sharply curved and pointed, suited to prising apart bark, soil and rubbish."
+    },
+    {
+     "term": "feet",
+     "text": "The feet have two toes forward and two back, giving a strong grip on branches and rock faces."
+    },
+    {
+     "term": "Juveniles",
+     "text": "Juveniles have a pale yellow ring around the eye and a yellow cere at the base of the beak."
+    }
+   ],
+   "src": "Appearance and body"
+  },
+  {
+   "type": "bullets",
+   "title": "Food and foraging",
+   "bullets": [
+    {
+     "term": "omnivores",
+     "text": "Kea are omnivores and eat almost anything they can reach."
+    },
+    {
+     "term": "grubs",
+     "text": "They dig for grubs and roots, strip bark to find insects, eat berries and leaves, and scavenge dead animals."
+    },
+    {
+     "term": "sheep",
+     "text": "There are documented cases of kea pecking at sheep to reach fat around the kidneys."
+    },
+    {
+     "term": "containers",
+     "text": "Their strong beak lets them open containers that defeat many other birds."
+    }
+   ],
+   "src": "Food and foraging"
+  },
+  {
+   "type": "process",
+   "title": "Curiosity and problem solving",
+   "steps": [
+    {
+     "head": "Investigate",
+     "text": "Kea investigate unfamiliar objects by pulling, biting and pushing them, often in groups."
+    },
+    {
+     "head": "Solve",
+     "text": "In controlled tests they have opened boxes with multiple steps and chosen the correct tool to reach food."
+    },
+    {
+     "head": "Cooperate",
+     "text": "They work together so that one bird holds a tray while another pulls a string."
+    },
+    {
+     "head": "Remember",
+     "text": "They appear to learn from watching other kea succeed, and they remember solutions for weeks."
+    }
+   ],
+   "src": "Curiosity and problem solving"
+  },
+  {
+   "type": "bullets",
+   "title": "Breeding and nesting",
+   "bullets": [
+    {
+     "term": "crevices",
+     "text": "Kea nest in crevices among boulders or in hollows under fallen logs, lining the site with moss and lichen."
+    },
+    {
+     "term": "incubates",
+     "text": "The female lays two to four white eggs and incubates them for about three weeks while the male brings food."
+    },
+    {
+     "term": "Chicks",
+     "text": "Chicks stay in the nest for roughly thirteen weeks and are fed by both parents."
+    },
+    {
+     "term": "flocks",
+     "text": "Young birds join loose flocks that roam the mountains."
+    }
+   ],
+   "src": "Breeding and nesting"
+  },
+  {
+   "type": "bullets",
+   "title": "People and threats",
+   "bullets": [
+    {
+     "term": "bounty",
+     "text": "A government bounty ran from the nineteenth century until 1970."
+    },
+    {
+     "term": "Nationally Endangered",
+     "text": "The Department of Conservation lists it as Nationally Endangered."
+    },
+    {
+     "term": "Lead poisoning",
+     "text": "Lead poisoning from old building nails and flashings is a major cause of death."
+    },
+    {
+     "term": "Tourists",
+     "text": "Tourists often feed them, which teaches the birds to approach vehicles and damages their health."
+    }
+   ],
+   "src": "People and threats"
+  },
+  {
+   "type": "quiz",
+   "question": "Why do kea remember solutions for weeks?",
+   "choices": [
+    "Because they live in a harsh habitat with scattered food and a long period of dependence on parents",
+    "Because they have bright orange feathers under their wings",
+    "Because they nest in crevices among boulders",
+    "Because tourists feed them"
+   ],
+   "answer": "This behaviour is linked to their harsh habitat, where food is scattered and hard to reach, and to their long period of dependence on parents, which gives juveniles time to explore.",
+   "src": "Curiosity and problem solving"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The kea is the world's only alpine parrot and lives only in the South Island of New Zealand.",
+    "Kea are famous for their bold curiosity and skill at solving mechanical puzzles.",
+    "The species is Nationally Endangered and faces threats such as lead poisoning, cars and predators."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 18:47:58",
+  "tries": 1
+ }
+}

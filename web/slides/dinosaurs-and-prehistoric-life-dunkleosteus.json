@@ -1,0 +1,164 @@
+{
+ "v": 1,
+ "id": "dinosaurs-and-prehistoric-life-dunkleosteus",
+ "title": "Dunkleosteus",
+ "hook": "This armoured fish had no teeth, yet its jaws could slice through bone and crush shells.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "380 million years ago",
+     "label": "Late Devonian period when it lived"
+    },
+    {
+     "value": "six metres",
+     "label": "estimated length of largest species"
+    },
+    {
+     "value": "North America and Europe",
+     "label": "regions where fossils were found"
+    },
+    {
+     "value": "360 million years ago",
+     "label": "time of mass extinction that ended it"
+    },
+    {
+     "value": "1873",
+     "label": "year the genus was named"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "A head built like a helmet",
+   "bullets": [
+    {
+     "term": "head shield",
+     "text": "Thick plates of bone and dentine formed a fixed shield that could not bend."
+    },
+    {
+     "term": "body",
+     "text": "Behind the shield the rest of the body was probably naked or covered only in small scales."
+    },
+    {
+     "term": "Dunkleosteus terrelli",
+     "text": "The largest species is estimated to have reached about six metres in length."
+    },
+    {
+     "term": "plates",
+     "text": "The plates were made of several layers, with a hard outer surface and spongy bone beneath."
+    }
+   ],
+   "src": "A head built like a helmet"
+  },
+  {
+   "type": "process",
+   "title": "Jaws that worked like shears",
+   "steps": [
+    {
+     "head": "No teeth",
+     "text": "Jaw bones extended into long, dagger-like blades instead of true teeth."
+    },
+    {
+     "head": "Self-sharpening",
+     "text": "Blades grew continuously and wore against each other to stay sharp."
+    },
+    {
+     "head": "Suction",
+     "text": "The mouth opened and closed with enormous speed, creating suction that pulled prey inside."
+    },
+    {
+     "head": "Snap shut",
+     "text": "The blades snapped shut with a bite force powerful enough to crush shells and cut through bone."
+    }
+   ],
+   "src": "Jaws that worked like shears"
+  },
+  {
+   "type": "bullets",
+   "title": "What it ate and how it lived",
+   "bullets": [
+    {
+     "term": "regurgitated masses",
+     "text": "Fossilised lumps contain fragments of fish scales, bones and the armour of other placoderms."
+    },
+    {
+     "term": "prey",
+     "text": "It hunted other fish, ammonites and early sharks in shallow seas."
+    },
+    {
+     "term": "eyes",
+     "text": "Large eyes placed high on the head suggest it hunted by sight in well-lit water near the surface."
+    }
+   ],
+   "src": "What it ate and how it lived"
+  },
+  {
+   "type": "timeline",
+   "title": "The end of the placoderms",
+   "events": [
+    {
+     "when": "Late Devonian",
+     "what": "Reefs expanded and many kinds of fish flourished."
+    },
+    {
+     "when": "about 360 million years ago",
+     "what": "Mass extinction struck as ocean oxygen levels fell and reef ecosystems collapsed."
+    },
+    {
+     "when": "after the extinction",
+     "what": "Placoderms as a group did not survive, and sharks and bony fish took over their niches."
+    }
+   ],
+   "src": "The end of the placoderms"
+  },
+  {
+   "type": "bullets",
+   "title": "Fossils and what they tell us",
+   "bullets": [
+    {
+     "term": "Cleveland Shale",
+     "text": "Most fossils come from the Cleveland Shale in Ohio and similar layers in Belgium, Morocco and Poland."
+    },
+    {
+     "term": "head shield",
+     "text": "The bony head shield fossilises easily, so scientists know the front half far better than the tail."
+    },
+    {
+     "term": "genus",
+     "text": "The genus was named in 1873 after David Dunkle, a curator at the Cleveland Museum of Natural History."
+    }
+   ],
+   "src": "Fossils and what they tell us"
+  },
+  {
+   "type": "quiz",
+   "question": "Why do scientists know the front half of Dunkleosteus better than the tail?",
+   "choices": [
+    "The bony head shield fossilises easily while the rest of the body decays",
+    "Fossils were only found in the front half of rock layers",
+    "Scientists deliberately ignored the tail",
+    "The tail was made of soft material that never existed"
+   ],
+   "answer": "The bony head shield fossilises easily while the rest of the body decays, so the front half is preserved far better than the tail.",
+   "src": "Fossils and what they tell us"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Dunkleosteus was a Late Devonian armoured fish with self-sharpening bony blades instead of teeth.",
+    "It hunted fish, ammonites and early sharks by sight in shallow seas of North America and Europe.",
+    "It vanished in the end-Devonian mass extinction about 360 million years ago, leaving no known descendants."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:15:33",
+  "tries": 1
+ }
+}

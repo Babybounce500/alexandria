@@ -1,0 +1,168 @@
+{
+ "v": 1,
+ "id": "engineering-and-technology-civil-engineering",
+ "title": "Civil Engineering",
+ "hook": "Civil engineering designs and builds infrastructure such as roads, bridges, dams, and water supply systems.",
+ "slides": [
+  {
+   "type": "timeline",
+   "title": "History",
+   "events": [
+    {
+     "when": "ancient civilizations",
+     "what": "The Romans developed extensive road networks, aqueducts, bridges, and sewer systems."
+    },
+    {
+     "when": "eighteenth century",
+     "what": "The term civil engineering came into use to distinguish civilian works from military engineering."
+    },
+    {
+     "when": "1818",
+     "what": "The Institution of Civil Engineers was founded in London, marking the formal establishment of the profession."
+    },
+    {
+     "when": "Industrial Revolution",
+     "what": "Civil engineering expanded rapidly with canals, railways, and iron bridges."
+    }
+   ],
+   "src": "History",
+   "narration": "Early civil engineering emerged with the construction of monumental structures in ancient civilizations. The term civil engineering came into use in the eighteenth century. The Institution of Civil Engineers was founded in London in 1818. During the Industrial Revolution, civil engineering expanded rapidly."
+  },
+  {
+   "type": "list",
+   "title": "Core Disciplines",
+   "items": [
+    {
+     "label": "Structural engineering",
+     "text": "Structural engineering focuses on buildings, bridges, towers, and other load-bearing structures."
+    },
+    {
+     "label": "Geotechnical engineering",
+     "text": "Geotechnical engineering studies soil and rock mechanics to design foundations and tunnels."
+    },
+    {
+     "label": "Transportation engineering",
+     "text": "Transportation engineering deals with the planning and operation of roads, highways, and railways."
+    },
+    {
+     "label": "Water resources engineering",
+     "text": "Water resources engineering addresses the collection, storage, and distribution of water."
+    }
+   ],
+   "src": "Core Disciplines",
+   "narration": "Civil engineering comprises several specialized branches. Structural engineering focuses on buildings, bridges, and towers. Geotechnical engineering studies soil and rock mechanics. Transportation engineering deals with roads, highways, and railways."
+  },
+  {
+   "type": "bullets",
+   "title": "Materials and Methods",
+   "bullets": [
+    {
+     "term": "concrete",
+     "text": "Concrete, a composite of cement, aggregates, and water, is widely used for its compressive strength."
+    },
+    {
+     "term": "structural steel",
+     "text": "Structural steel is used in frames, bridges, and high-rise buildings for its strength-to-weight ratio."
+    },
+    {
+     "term": "building information modeling",
+     "text": "Modern civil engineering uses building information modeling and finite element analysis."
+    }
+   ],
+   "src": "Materials and Methods",
+   "narration": "Civil engineering relies on a range of construction materials. Concrete, a composite of cement, aggregates, and water, is widely used for its compressive strength. Structural steel is used in frames, bridges, and high-rise buildings. Modern civil engineering uses computer-aided design and building information modeling."
+  },
+  {
+   "type": "process",
+   "title": "Education and Licensure",
+   "steps": [
+    {
+     "head": "University degree",
+     "text": "Civil engineers typically complete a university degree covering mathematics, physics, and mechanics."
+    },
+    {
+     "head": "Licensure",
+     "text": "Professional practice requires licensure, which involves an accredited degree and supervised work experience."
+    },
+    {
+     "head": "Examination",
+     "text": "Licensure involves passing a professional examination."
+    },
+    {
+     "head": "Continuing education",
+     "text": "Continuing education is common due to evolving codes, materials, and technologies."
+    }
+   ],
+   "src": "Education and Licensure",
+   "narration": "Civil engineers typically complete a university degree in civil engineering or a related field. In many jurisdictions, professional practice requires licensure. The process generally involves an accredited degree, supervised work experience, and a professional examination. Continuing education is common due to evolving codes."
+  },
+  {
+   "type": "bullets",
+   "title": "Practice and Projects",
+   "bullets": [
+    {
+     "term": "government agencies",
+     "text": "Civil engineers work in government agencies, consulting firms, construction companies, and research institutions."
+    },
+    {
+     "term": "major infrastructure",
+     "text": "Projects range from small local drainage improvements to long-span bridges, high dams, and subway systems."
+    },
+    {
+     "term": "building codes",
+     "text": "Civil engineering projects must comply with building codes, zoning regulations, and safety requirements."
+    }
+   ],
+   "src": "Practice and Projects",
+   "narration": "Civil engineers work in government agencies, consulting firms, and construction companies. Projects range from small local drainage improvements to major infrastructure. Civil engineering projects must comply with building codes and zoning regulations. Collaboration with architects and urban planners is standard practice."
+  },
+  {
+   "type": "bullets",
+   "title": "Challenges and Contemporary Issues",
+   "bullets": [
+    {
+     "term": "aging infrastructure",
+     "text": "Contemporary civil engineering faces challenges related to aging infrastructure, climate change, and urbanization."
+    },
+    {
+     "term": "retrofitting",
+     "text": "Engineers are increasingly involved in retrofitting existing structures for resilience against floods and earthquakes."
+    },
+    {
+     "term": "smart infrastructure",
+     "text": "Smart infrastructure integrates sensors and data monitoring into bridges, roads, and water networks."
+    }
+   ],
+   "src": "Challenges and Contemporary Issues",
+   "narration": "Contemporary civil engineering faces challenges related to aging infrastructure, climate change, and urbanization. Engineers are increasingly involved in retrofitting existing structures. Sustainable design emphasizes recycled materials and green infrastructure. Smart infrastructure integrates sensors into bridges, roads, and water networks."
+  },
+  {
+   "type": "quiz",
+   "question": "Geotechnical engineering studies what?",
+   "choices": [
+    "soil and rock mechanics",
+    "airline schedules",
+    "digital advertising"
+   ],
+   "answer": "Soil and rock mechanics.",
+   "src": "Core Disciplines",
+   "narration": "Geotechnical engineering studies soil and rock mechanics. The field designs foundations, retaining walls, tunnels, and earthworks. Structural engineering focuses on load-bearing frameworks. The answer is soil and rock mechanics."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Civil engineering builds infrastructure that supports transportation, water supply, and energy distribution.",
+    "The discipline is one of the oldest branches of engineering.",
+    "Sustainable design emphasizes recycled materials and life-cycle assessment."
+   ],
+   "narration": "Civil engineering builds infrastructure that supports transportation, water supply, and energy distribution. The discipline is one of the oldest branches of engineering. Sustainable design emphasizes recycled materials and life-cycle assessment."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:48:08",
+  "tries": 1
+ }
+}

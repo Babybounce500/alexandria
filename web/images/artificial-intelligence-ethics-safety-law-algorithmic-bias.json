@@ -1,0 +1,57 @@
+{
+ "id": "artificial-intelligence-ethics-safety-law-algorithmic-bias",
+ "title": "Algorithmic Bias",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T17:23:11Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Algorithmic_bias",
+ "wikipediaTitle": "Algorithmic bias",
+ "file": "File:02-Sandvig-Seeing-the-Sort-2014-WEB.png",
+ "w": 960,
+ "h": 1640,
+ "license": "CC0",
+ "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f7/02-Sandvig-Seeing-the-Sort-2014-WEB.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/f/f7/02-Sandvig-Seeing-the-Sort-2014-WEB.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+ "usageTerms": "Creative Commons Zero, Public Domain Dedication",
+ "author": "Jennifer A. Jacobi, Eric A. Benson, and Gregory D. Linden",
+ "credit": "Jennifer A. Jacobi, Eric A. Benson, and Gregory D. Linden. From: “Personalized recommendations of items represented within a database.” US Patent #US7113917 B2. Public Domain.",
+ "description": "A flow chart displaying the algorithm behind a recommendation engine.",
+ "date": "2001",
+ "attributionRequired": "false",
+ "attributionText": "Foto/Bild: Jennifer A. Jacobi, Eric A. Benson, and Gregory D. Linden, CC0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:02-Sandvig-Seeing-the-Sort-2014-WEB.png",
+ "origW": 640,
+ "origH": 1093,
+ "mime": "image/png",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Three Surveillance cameras.jpg",
+   "w": 960,
+   "h": 780,
+   "license": "CC BY-SA 3.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Three_Surveillance_cameras.jpg/960px-Three_Surveillance_cameras.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Three_Surveillance_cameras.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "usageTerms": "Creative Commons Attribution-Share Alike 3.0",
+   "author": "Hustvedt",
+   "credit": "Own work",
+   "description": "Three surveillance cameras on the corner of a building",
+   "date": "2008-01-27 14:47",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: Hustvedt, CC BY-SA 3.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Three_Surveillance_cameras.jpg",
+   "origW": 1815,
+   "origH": 1475,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:A computer program for evaluating forestry opportunities under three investment criteria (1969) (20385500690).jpg",
+   "reason": "Lizenz nicht in Whitelist",
+   "license": "No restrictions"
+  }
+ ]
+}

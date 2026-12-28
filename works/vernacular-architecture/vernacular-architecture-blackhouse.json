@@ -1,0 +1,27 @@
+{
+ "id": "vernacular-architecture-blackhouse",
+ "title": "Blackhouse",
+ "path": [
+  "Vernacular Architecture",
+  "Houses of Europe",
+  "Blackhouse"
+ ],
+ "tier": "normal",
+ "markdown": "A blackhouse is a traditional dwelling of the Scottish Highlands and Hebrides, built with thick double walls of stone and earth and roofed with thatch. Its name comes from the blackened interior walls, stained by smoke from a central hearth that had no chimney. These houses were common from the eighteenth century until the early twentieth century.\n\n## Walls of stone and earth\n\nThe defining feature is a double wall, with an outer and an inner face of rough stone and a cavity between them packed with earth and turf. The walls could be more than a metre thick at the base and tapered slightly toward the roof. Stone came from nearby fields or the shore, while turf cut from the moor filled the gap and kept out the wind. The roof rested directly on the wall tops, so there was no eaves overhang to carry rainwater clear of the stonework.\n\n## Roof and hearth\n\nA frame of timber or whalebone supported rafters covered with turf and then with a thick layer of thatch, usually oat straw or reeds. The thatch was held down by ropes weighted with stones, because gales sweep across the islands. Inside, an open fire burned on the floor in the middle of the room, with smoke drifting up through the roof. The soot blackened the roof timbers and the inner wall, and the smoke helped preserve the thatch from rot. Families cooked, ate and slept around the same fire, while cattle often occupied one end of the building through the winter.\n\n## Daily life inside\n\nA blackhouse was usually one long room, sometimes divided by a low partition or a curtain. Beds were box-like recesses built into the thick walls, lined with wood and filled with straw or heather. The earth between the wall faces absorbed moisture, but the houses were dark, damp and smoky, and the air was hard to keep fresh. Families kept their few possessions on shelves or in chests, and light came from the fire and from a simple oil lamp. Rent was often paid in kind, and the houses belonged to the land on which they stood rather than to the people who lived in them.\n\n## Clearance and replacement\n\nFrom the late eighteenth century, landlords in the Highlands and Islands reorganised estates for sheep farming, and whole townships were cleared. Many families moved into blackhouses on poor coastal crofts, while others left for the Lowlands or emigrated. In the nineteenth century, reformers and landlords promoted the whitehouse, a single-walled stone cottage with a chimney, windows and a separate byre. The whitehouse was drier and healthier, but it cost more to build and heat. Some blackhouses survived into the twentieth century as outbuildings or as homes for the elderly, and a few were restored as museums.\n\n## Survivals\n\nBlackhouses can still be seen at sites such as the township of Gearrannan on the Isle of Lewis and the museum at Arnol, where one house has been kept as it was in the early twentieth century. The building tradition is related to other longhouses of Atlantic Europe, where people and livestock shared one roof under a thick wall. No blackhouse was ever designed by an architect; each one grew from local materials, the weather and the needs of a crofting family.",
+ "related": [
+  "Turf House",
+  "Izba",
+  "Log Cabin",
+  "Gulf House",
+  "Kažun"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:43:40",
+ "gate_problems": []
+}

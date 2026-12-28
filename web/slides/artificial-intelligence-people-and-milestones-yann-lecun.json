@@ -1,0 +1,162 @@
+{
+ "v": 1,
+ "id": "artificial-intelligence-people-and-milestones-yann-lecun",
+ "title": "Yann LeCun",
+ "hook": "Yann LeCun's convolutional neural networks helped establish deep learning as a dominant approach in artificial intelligence.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1960",
+     "label": "Year Yann LeCun was born in France"
+    },
+    {
+     "value": "1989",
+     "label": "Convolutional networks first applied to handwritten zip codes"
+    },
+    {
+     "value": "2003",
+     "label": "Year LeCun joined the faculty of New York University"
+    }
+   ],
+   "narration": "These dates mark key moments in LeCun's career. Yann LeCun was born in France in 1960. In 1989 he and his colleagues first applied convolutional networks to handwritten zip codes. In 2003 he joined the faculty of New York University."
+  },
+  {
+   "type": "timeline",
+   "title": "Early life and education",
+   "events": [
+    {
+     "when": "1960",
+     "what": "Yann LeCun was born in France."
+    },
+    {
+     "when": "1983",
+     "what": "He earned an engineering diploma from the ESIEE school in Paris."
+    },
+    {
+     "when": "1987",
+     "what": "He completed a PhD in computer science with a thesis on neural network learning algorithms."
+    }
+   ],
+   "narration": "Yann LeCun was born in France in 1960. He earned an engineering diploma from the ESIEE school in Paris in 1983. He completed a PhD in computer science in 1987. His thesis included an early form of the backpropagation method.",
+   "src": "Early life and education"
+  },
+  {
+   "type": "bullets",
+   "title": "Convolutional neural networks",
+   "bullets": [
+    {
+     "term": "LeNet",
+     "text": "His architecture, called LeNet and refined as LeNet-5 in 1998, used alternating convolutional layers."
+    },
+    {
+     "term": "neocognitron",
+     "text": "The work built on Kunihiko Fukushima's neocognitron, an early design for grid-like data."
+    },
+    {
+     "term": "handwritten digits",
+     "text": "Networks were trained end-to-end with backpropagation to recognize handwritten digits."
+    }
+   ],
+   "narration": "In the late 1980s and 1990s, LeCun developed convolutional neural networks at AT&T Bell Laboratories. The work built on Kunihiko Fukushima's neocognitron. His architecture, called LeNet and refined as LeNet-5 in 1998, extracted hierarchical features. This work demonstrated that networks could recognize handwritten digits.",
+   "src": "Convolutional neural networks"
+  },
+  {
+   "type": "bullets",
+   "title": "Academic career",
+   "bullets": [
+    {
+     "term": "New York University",
+     "text": "LeCun joined the faculty of New York University in 2003."
+    },
+    {
+     "term": "Courant Institute",
+     "text": "He became a professor at the Courant Institute of Mathematical Sciences."
+    },
+    {
+     "term": "computational neuroscience",
+     "text": "His research covers deep learning, computer vision, mobile robotics and computational neuroscience."
+    }
+   ],
+   "narration": "LeCun joined the faculty of New York University in 2003. He became a professor at the Courant Institute of Mathematical Sciences and the Center for Data Science. His research has focused on deep learning, computer vision and mobile robotics. He has supervised numerous doctoral students.",
+   "src": "Academic career"
+  },
+  {
+   "type": "list",
+   "title": "Meta and AI research",
+   "items": [
+    {
+     "label": "Founding director",
+     "text": "In 2013 LeCun became the founding director of Facebook AI Research, later known as Meta AI."
+    },
+    {
+     "label": "Chief AI Scientist",
+     "text": "He became Meta's Chief AI Scientist in 2018."
+    },
+    {
+     "label": "Open publication",
+     "text": "The laboratory advanced AI through open publication and collaboration."
+    }
+   ],
+   "narration": "In 2013 LeCun became the founding director of Facebook AI Research, later known as Meta AI. The laboratory advanced AI through open publication and collaboration with the academic community. He became Meta's Chief AI Scientist in 2018. The same year he shared the Turing Award.",
+   "src": "Meta and AI research"
+  },
+  {
+   "type": "callout",
+   "variant": "remember",
+   "text": "In 2018, LeCun shared the Turing Award with Geoffrey Hinton and Yoshua Bengio for their work on deep learning.",
+   "src": "Recognition",
+   "narration": "The recognition section highlights one major honor. In 2018 LeCun shared the Turing Award with Geoffrey Hinton and Yoshua Bengio. The award recognized their work on deep learning, a field that became central to AI."
+  },
+  {
+   "type": "bullets",
+   "title": "Views on artificial intelligence",
+   "bullets": [
+    {
+     "term": "self-supervised learning",
+     "text": "LeCun has been a public advocate for self-supervised learning."
+    },
+    {
+     "term": "world models",
+     "text": "He has argued that future systems should learn world models through observation and interaction."
+    },
+    {
+     "term": "large language models",
+     "text": "He has been a prominent critic of the view that large language models alone will lead to human-level intelligence."
+    }
+   ],
+   "narration": "LeCun has been a public advocate for self-supervised learning. The approach lets machines learn representations from unlabeled data rather than relying solely on annotated examples. He has argued that future systems should learn world models through observation and interaction. He has also criticized the view that large language models alone will reach human-level intelligence.",
+   "src": "Views on artificial intelligence"
+  },
+  {
+   "type": "quiz",
+   "question": "What does the article describe self-supervised learning as?",
+   "choices": [
+    "Learning representations from unlabeled data",
+    "Learning only from human-annotated examples",
+    "Storing every fact from a database"
+   ],
+   "answer": "The approach in which models learn representations from unlabeled data, instead of relying solely on human-annotated examples.",
+   "src": "Views on artificial intelligence",
+   "narration": "The quiz checks the section on views of artificial intelligence. The approach lets models learn representations from unlabeled data. Human-annotated examples are not the only source of learning. LeCun promoted architectures such as the Joint Embedding Predictive Architecture."
+  },
+  {
+   "type": "summary",
+   "title": "Key points",
+   "points": [
+    "LeCun's convolutional networks helped establish deep learning as a dominant approach.",
+    "He advocates self-supervised learning and world models as paths beyond large language models.",
+    "He shared the 2018 Turing Award with Hinton and Bengio."
+   ],
+   "narration": "Yann LeCun is a French-American computer scientist. His research on convolutional neural networks helped establish deep learning as a dominant approach. He has advocated self-supervised learning and world models. In 2018 he shared the Turing Award with Geoffrey Hinton and Yoshua Bengio."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:36",
+  "tries": 1
+ }
+}

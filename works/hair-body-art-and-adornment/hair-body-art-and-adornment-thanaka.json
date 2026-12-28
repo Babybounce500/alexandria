@@ -1,0 +1,27 @@
+{
+ "id": "hair-body-art-and-adornment-thanaka",
+ "title": "Thanaka",
+ "path": [
+  "Hair, Body Art and Adornment",
+  "Cosmetics and Ornament",
+  "Thanaka"
+ ],
+ "tier": "normal",
+ "markdown": "Thanaka is a pale yellow cosmetic paste made from ground bark, worn on the face and arms by people in Myanmar. It has been used for centuries as both decoration and protection from sun and heat. The paste comes from several tree species and is sold as small logs, powder or ready-made blocks.\n\n## What thanaka is and how it is made\n\nThanaka paste comes from the bark of trees such as Murraya paniculata and Limonia acidissima, which grow across central and upper Myanmar. Sellers cut the bark into small logs or grind it into powder. A user rubs the log on a circular stone slab called a kyauk pyin, adding a little water until a smooth, pale yellow paste forms. The paste dries on the skin within minutes and can stay in place for several hours. It is not a dye and does not stain the skin permanently. Cosmetic face powders made from minerals or rice serve a similar decorative role elsewhere, but thanaka is distinct because it is prepared from bark and applied wet.\n\n## How it is worn\n\nPeople apply thanaka in circles, stripes or leaf-shaped patterns on the cheeks, nose, forehead and neck. Children often wear it to school, and women wear it at markets, offices and religious festivals. Men wear it less often, though some apply it before outdoor work. The paste is thought to cool the skin, reduce oiliness and protect against strong sunlight. In Mandalay and Bagan, where daytime heat is intense, street vendors sell thanaka logs wrapped in plastic alongside betel nut and cigarettes. The practice crosses ethnic and religious lines in Myanmar and is not tied to any single ceremony.\n\n## History and early records\n\nThe earliest clear references to thanaka appear in Burmese poetry and court records from the fifteenth century, when it was already a familiar part of daily grooming. Old Burmese texts mention thanaka wood being presented as a gift at royal courts. By the nineteenth century, European travellers to Burma noted women with yellow markings on their faces, describing the paste as a local cosmetic. Thanaka replaced or supplemented older face treatments in many regions, though the exact timing is unclear because few cosmetic recipes survive from before the colonial period. British administrators in the late nineteenth century recorded thanaka stalls in Rangoon markets, showing that it was already a commercial product rather than only a home-made preparation.\n\n## Thanaka today\n\nIn Yangon and Mandalay, thanaka is sold in supermarkets, cosmetic shops and roadside stalls. Factory-made thanaka cream in tubes now competes with the traditional stone-slab method, and some brands mix it with sunscreen or fragrance. During the Thingyan water festival in April, revellers often wear thanaka before being doused with water. Schools do not ban it, and many parents apply it to children before class. The trade supports small farmers in the dry zone, where thanaka trees are grown in plantations and harvested after several years. Export remains limited, partly because fresh bark and paste are perishable and partly because few regulatory approvals exist for thanaka as a cosmetic outside Myanmar.\n\n## Questions and misunderstandings\n\nThanaka is sometimes called sunscreen, but laboratory studies of its sun protection factor are limited and inconsistent, so it should not be assumed to block ultraviolet rays reliably. It is also not unique to the Bamar majority; Shan, Rakhine, Chin and other communities use it too. Claims that ancient queens invented thanaka cannot be verified from surviving texts. Some users believe it treats acne or smooths skin, but clinical evidence is thin. Researchers have not fully identified which compounds in the bark give the paste its scent and cooling feel, and studies on possible irritation or allergy are scarce. Thanaka is therefore best understood as a cultural cosmetic with possible mild benefits, not as a proven medicine.",
+ "related": [
+  "Bark (Botany)",
+  "Face Powder",
+  "Kohl (Cosmetics)",
+  "Mehndi",
+  "Nail Polish"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 23:54:00",
+ "gate_problems": []
+}

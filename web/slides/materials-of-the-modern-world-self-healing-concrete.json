@@ -1,0 +1,169 @@
+{
+ "v": 1,
+ "id": "materials-of-the-modern-world-self-healing-concrete",
+ "title": "Self-Healing Concrete",
+ "hook": "Self-healing concrete is concrete that repairs its own cracks without human action",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Self-Healing Concrete",
+   "text": "Self-healing concrete is concrete that repairs its own cracks without human action",
+   "src": "",
+   "narration": "Self-healing concrete is concrete that repairs its own cracks without human action. It belongs to building materials and structural engineering, where cracks in concrete can let water reach steel reinforcement and weaken a structure."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Self-healing",
+     "text": "Self-healing concrete is concrete that repairs its own cracks without human action"
+    },
+    {
+     "term": "reinforcement",
+     "text": "It belongs to building materials and structural engineering, where cracks in concrete can let water reach steel reinforcement and weaken a structure"
+    },
+    {
+     "term": "Repair",
+     "text": "Repair happens either when minerals crystallise in the gap or when microbes grow and produce limestone"
+    }
+   ],
+   "src": "",
+   "narration": "Self-healing concrete is concrete that repairs its own cracks without human action. It belongs to building materials and structural engineering, where cracks in concrete can let water reach steel reinforcement and weaken a structure."
+  },
+  {
+   "type": "bullets",
+   "title": "How cracks close",
+   "bullets": [
+    {
+     "term": "Concrete",
+     "text": "Concrete cracks when tension pulls the material apart"
+    },
+    {
+     "term": "self-healing",
+     "text": "In self-healing concrete, a crack exposes a healing agent to air and water"
+    },
+    {
+     "term": "Mineral-based",
+     "text": "Mineral-based systems use crystalline additives that grow needle-like crystals into the opening, blocking the path of water"
+    },
+    {
+     "term": "Microbial",
+     "text": "Microbial systems embed bacteria and their food inside the mix; when moisture enters, the bacteria become active and precipitate calcium carbonate…"
+    }
+   ],
+   "src": "How cracks close",
+   "narration": "Concrete cracks when tension pulls the material apart. In self-healing concrete, a crack exposes a healing agent to air and water. Mineral-based systems use crystalline additives that grow needle-like crystals into the opening, blocking the path of water."
+  },
+  {
+   "type": "bullets",
+   "title": "One repair in a bridge deck",
+   "bullets": [
+    {
+     "term": "bacterial",
+     "text": "A bridge deck poured with bacterial concrete carries traffic day after day"
+    },
+    {
+     "term": "hairline",
+     "text": "A hairline crack appears under the weight of lorries"
+    },
+    {
+     "term": "Rainwater",
+     "text": "Rainwater seeps into the opening and wakes dormant bacteria that were mixed into the concrete during casting"
+    },
+    {
+     "term": "carbonate",
+     "text": "The bacteria consume calcium lactate, their stored food, and release carbonate ions"
+    }
+   ],
+   "src": "One repair in a bridge deck",
+   "narration": "A bridge deck poured with bacterial concrete carries traffic day after day. A hairline crack appears under the weight of lorries. Rainwater seeps into the opening and wakes dormant bacteria that were mixed into the concrete during casting."
+  },
+  {
+   "type": "bullets",
+   "title": "Where the idea came from",
+   "bullets": [
+    {
+     "term": "Researchers",
+     "text": "Researchers at Delft University of Technology in the Netherlands began testing bacterial concrete in the early 2000s…"
+    },
+    {
+     "term": "crystalline",
+     "text": "The work built on older studies of crystalline admixtures, which had been added to concrete since the late twentieth century to reduce…"
+    },
+    {
+     "term": "Neither",
+     "text": "Neither approach replaces ordinary Portland cement concrete; both are mixed into the same sand, gravel and cement base before pouring"
+    }
+   ],
+   "src": "Where the idea came from",
+   "narration": "Researchers at Delft University of Technology in the Netherlands began testing bacterial concrete in the early 2000s, drawing on the observation that some bacteria naturally precipitate minerals in soil."
+  },
+  {
+   "type": "bullets",
+   "title": "Real structures",
+   "bullets": [
+    {
+     "term": "Netherlands",
+     "text": "A test section in the Netherlands used bacterial concrete in a water basin, and later sections appeared in a parking garage and…"
+    },
+    {
+     "term": "self-healing",
+     "text": "In the United States, researchers have placed crystalline self-healing concrete in bridge columns and marine structures where salt water attacks the surface"
+    },
+    {
+     "term": "American",
+     "text": "The Dutch cases show healing in freshwater settings, while the American cases test resistance to chlorides and repeated wetting"
+    },
+    {
+     "term": "Results",
+     "text": "Results vary with crack width, temperature and how long the bacteria stay alive inside the dry, alkaline concrete"
+    }
+   ],
+   "src": "Real structures",
+   "narration": "A test section in the Netherlands used bacterial concrete in a water basin, and later sections appeared in a parking garage and a road element."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and open questions",
+   "bullets": [
+    {
+     "term": "Self-healing",
+     "text": "Self-healing concrete costs more than ordinary concrete, and the bacteria may not survive for decades inside a structure"
+    },
+    {
+     "term": "Crystalline",
+     "text": "Crystalline systems work best when water is present, so a dry crack may stay open"
+    },
+    {
+     "term": "Engineers",
+     "text": "Engineers also disagree on how to measure healing: some judge it by the end of water leakage…"
+    },
+    {
+     "term": "No",
+     "text": "No long-term study yet proves that a bridge or building will last significantly longer because of the material"
+    }
+   ],
+   "src": "Limits and open questions",
+   "narration": "Self-healing concrete costs more than ordinary concrete, and the bacteria may not survive for decades inside a structure. Crystalline systems work best when water is present, so a dry crack may stay open."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Self-healing concrete is concrete that repairs its own cracks without human action",
+    "Concrete cracks when tension pulls the material apart",
+    "A bridge deck poured with bacterial concrete carries traffic day after day"
+   ],
+   "narration": "Self-healing concrete is concrete that repairs its own cracks without human action. It belongs to building materials and structural engineering, where cracks in concrete can let water reach steel reinforcement and weaken a structure."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:44",
+  "tries": 0,
+  "noquiz": true
+ }
+}

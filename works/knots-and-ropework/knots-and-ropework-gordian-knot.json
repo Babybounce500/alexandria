@@ -1,0 +1,26 @@
+{
+ "id": "knots-and-ropework-gordian-knot",
+ "title": "Gordian Knot",
+ "path": [
+  "Knots and Ropework",
+  "Culture and Science",
+  "Gordian Knot"
+ ],
+ "tier": "normal",
+ "markdown": "The Gordian knot is a knot tied by Gordius, a peasant who became king of Phrygia in central Anatolia, and later cut by Alexander the Great in 333 BCE. Ancient writers said an oracle promised the kingdom to whoever untied it, and Alexander solved the puzzle by slicing it with his sword. The phrase now means a difficult problem solved by force rather than patience.\n\n## The knot and the prophecy\n\nGordius was a Phrygian farmer who drove an ox-cart into the town of Gordion and was hailed as king after an eagle landed on his yoke, according to the tradition preserved by later writers. He dedicated the cart to Zeus in the city's acropolis, and its yoke was tied with a knot so complex that no end could be found. An oracle declared that whoever untied the knot would rule Asia. The cart and its knot remained on display at Gordion for centuries, and visitors could see the yoke and its fastenings long after Gordius's death.\n\n## Alexander at Gordion\n\nAlexander reached Gordion in the winter of 333 BCE during his campaign against the Persian Empire. The city lay on the Sangarius River in Phrygia, in what is now central Turkey. Ancient sources disagree on what he did next. Arrian, writing in the second century CE, says Alexander cut the knot with his sword after failing to find its ends. Plutarch, a generation later, reports that Alexander pulled out the linchpin of the cart's yoke, which loosened the knot, though he also records the sword version. Quintus Curtius Rufus describes Alexander drawing his sword and declaring that it made no difference how the knot was undone.\n\n## What the act meant\n\nAlexander needed the support of the Phrygians, who had once resisted Persian rule and now watched his army closely. Untying the knot publicly would have claimed the Asian throne promised by the oracle. Cutting it sent a different message: that he would take what he wanted by his own method. That night a thunderstorm broke over the city, which his soldiers read as a sign that the gods approved. Within two years Alexander had defeated Darius III at Issus and was moving through Syria and Egypt toward the heart of Persia.\n\n## The phrase in later speech\n\nBy the sixteenth century English writers were using \"Gordian knot\" for any intricate problem. Shakespeare has a character in Henry V speak of cutting a Gordian knot, and the image appears in sermons, political essays and scientific debates across the following centuries. A ruler who imposed a single law on many conflicting customs, or a scientist who replaced a tangled theory with a simple law, could be said to have cut the knot. The expression survives because it names a familiar choice: patient unravelling or a bold break with the rules.\n\n## The knot as an object\n\nNo physical knot from Gordion survives, and archaeologists have not identified one among the finds at the site. Excavations begun by the University of Pennsylvania in 1950 uncovered a large burial mound, now called the Midas Mound, with timber chambers and bronze vessels from the eighth century BCE, along with the remains of the city walls. The early Phrygian settlement at Gordion dates to the twelfth century BCE, and the citadel where the cart supposedly stood was rebuilt several times. Because the story was written down three centuries or more after Alexander's visit, historians treat the knot itself as legend, while accepting that Alexander visited Gordion and that the tale shaped how his contemporaries understood his conquest.",
+ "related": [
+  "Trefoil Knot",
+  "Molecular Knot",
+  "The Ashley Book of Knots",
+  "Knot Theory",
+  "Borromean Rings",
+  "Ulfberht Swords"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/curiosity-legend",
+ "created": "2026-12-27 23:26:52",
+ "gate_problems": []
+}

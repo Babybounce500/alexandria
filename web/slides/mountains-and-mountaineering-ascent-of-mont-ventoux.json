@@ -1,0 +1,153 @@
+{
+ "v": 1,
+ "id": "mountains-and-mountaineering-ascent-of-mont-ventoux",
+ "title": "Ascent of Mont Ventoux",
+ "hook": "Petrarch climbed Mont Ventoux in 1336 for pleasure, not war, trade or pilgrimage.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1336",
+     "label": "year Petrarch climbed Mont Ventoux"
+    },
+    {
+     "value": "1,909",
+     "label": "metres Mont Ventoux rises above the plain"
+    },
+    {
+     "value": "26 April",
+     "label": "date of the climb"
+    },
+    {
+     "value": "Malaucène",
+     "label": "place the party left early"
+    },
+    {
+     "value": "Dionigi",
+     "label": "confessor who received the letter"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "The climb and its setting",
+   "bullets": [
+    {
+     "term": "Mont Ventoux",
+     "text": "Mont Ventoux rises to 1,909 metres above the plain of the Comtat Venaissin in Provence."
+    },
+    {
+     "term": "party",
+     "text": "Petrarch and his party left Malaucène early on 26 April 1336 and followed a path through woods and scrub."
+    },
+    {
+     "term": "summit",
+     "text": "He wrote that the summit was bare of trees and covered with loose stone."
+    },
+    {
+     "term": "views",
+     "text": "From there he claimed to see the Alps, the Rhône valley, the Mediterranean and the Pyrenees."
+    }
+   ],
+   "src": "The climb and its setting"
+  },
+  {
+   "type": "bullets",
+   "title": "The letter to Dionigi",
+   "bullets": [
+    {
+     "term": "letter",
+     "text": "Petrarch wrote the letter soon after the climb, probably in 1336 or 1337."
+    },
+    {
+     "term": "Dionigi",
+     "text": "He addressed it to Dionigi, an Augustinian monk who had heard his confession."
+    },
+    {
+     "term": "moral exercise",
+     "text": "He framed the expedition as a moral exercise rather than a sporting feat."
+    },
+    {
+     "term": "Augustine",
+     "text": "He told how he read Augustine's Confessions at the summit."
+    }
+   ],
+   "src": "The letter to Dionigi"
+  },
+  {
+   "type": "bullets",
+   "title": "The inner meaning",
+   "bullets": [
+    {
+     "term": "mountain",
+     "text": "Petrarch compares the mountain to the effort of living well."
+    },
+    {
+     "term": "brother",
+     "text": "He criticises his brother for caring only about the view while he himself turns to Scripture."
+    },
+    {
+     "term": "choice",
+     "text": "He describes the ascent as a choice he made freely, not as a duty imposed by anyone."
+    },
+    {
+     "term": "manuscript",
+     "text": "The letter circulated in manuscript among humanist readers and was printed in the sixteenth century."
+    }
+   ],
+   "src": "The inner meaning"
+  },
+  {
+   "type": "bullets",
+   "title": "Why it matters",
+   "bullets": [
+    {
+     "term": "pleasure",
+     "text": "Climbing historians treat the letter as a landmark because Petrarch names pleasure as his reason for going upward."
+    },
+    {
+     "term": "earlier journeys",
+     "text": "Earlier mountain journeys in European writing served war, trade, pilgrimage or the collection of plants and minerals."
+    },
+    {
+     "term": "importance",
+     "text": "His importance lies in writing about the climb as an act of self-direction and reflection."
+    },
+    {
+     "term": "text",
+     "text": "The text helped shape later ideas of travel and the solitary encounter with nature."
+    }
+   ],
+   "src": "Why it matters"
+  },
+  {
+   "type": "quiz",
+   "question": "Why do climbing historians treat Petrarch's letter as a landmark?",
+   "choices": [
+    "Because he was the first person on the summit",
+    "Because he names pleasure as his reason for climbing",
+    "Because he collected plants and minerals",
+    "Because he climbed for war"
+   ],
+   "answer": "Climbing historians treat the letter as a landmark because Petrarch names pleasure as his reason for going upward.",
+   "src": "Why it matters"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Petrarch climbed Mont Ventoux in 1336 for pleasure rather than work, war or pilgrimage.",
+    "His letter to Dionigi turns the physical climb into a moral and inner reflection.",
+    "The text helped shape later ideas of travel and the solitary encounter with nature."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:52:10",
+  "tries": 1
+ }
+}

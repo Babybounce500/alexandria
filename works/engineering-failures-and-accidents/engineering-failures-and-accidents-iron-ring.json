@@ -1,0 +1,27 @@
+{
+ "id": "engineering-failures-and-accidents-iron-ring",
+ "title": "Iron Ring",
+ "path": [
+  "Engineering Failures and Accidents",
+  "Industry, Software and Lessons",
+  "Iron Ring"
+ ],
+ "tier": "normal",
+ "markdown": "The Iron Ring is a stainless-steel ring worn on the little finger of the working hand by Canadian engineers who have taken the Obligation of the Iron Ring. The ceremony began in Montreal in 1922 and now takes place at universities across Canada. It is a private pledge of professional responsibility, not a licence to practise engineering.\n\n## The ceremony\n\nThe Ritual of the Calling of an Engineer was written by the poet Rudyard Kipling at the request of seven past presidents of the Engineering Institute of Canada. The first ceremony was held in Montreal on 25 April 1922. Candidates receive an iron ring, now made of stainless steel, worn on the little finger of the hand they use for writing or drawing. The ceremony is closed to the public and is run by local bodies called camps of the Corporation of the Seven Wardens. Each camp administers the ritual in its own city or region.\n\n## The Quebec Bridge collapse\n\nThe ceremony grew directly out of the collapse of the Quebec Bridge during construction on 29 August 1907. The cantilever bridge over the St. Lawrence River fell while being built, killing seventy-five workers. A royal commission found that the design had underestimated the weight of the structure and that the engineers in charge had failed to check each other's calculations. A second attempt also ended in disaster when the centre span fell into the river on 11 September 1916, killing thirteen more men. The completed bridge finally opened in 1917. The disaster convinced senior Canadian engineers that the profession needed a public statement of duty and humility.\n\n## What the obligation says\n\nThose who take the obligation promise to practise their work with integrity and to guard the public interest. The text is not a technical code and does not list engineering rules. It is a personal vow made before other engineers. The Corporation of the Seven Wardens, incorporated in 1938, keeps custody of the ritual and the rings. Membership in the corporation is separate from a provincial engineering licence, which is the legal requirement to sign off on engineering work in Canada.\n\n## Rings and public debate\n\nThe ring is not a symbol of graduation and is not given to every engineering student. Only those who choose to take the obligation receive one. Some engineers wear it for the whole of their careers; others stop wearing it after leaving the profession. The Corporation of the Seven Wardens has sometimes objected to copies of the ring being sold or worn by people who have not taken the obligation. The ritual text remains private, which has led to occasional criticism that a public profession keeps its central ceremony secret.\n\n## Engineering failures that followed\n\nThe Quebec Bridge was not the last Canadian engineering failure. The 1994 death of a worker at the Giant Mine in the Northwest Territories and later inquiries into structural collapses have kept the question of professional responsibility alive. Engineering schools now teach ethics alongside mathematics and materials, but the Iron Ring remains the most visible reminder that a calculation error can kill people. The ring is worn quietly, and most Canadians never see it, though it is recognised wherever Canadian engineers work abroad.",
+ "related": [
+  "Therac-25",
+  "Factor of Safety",
+  "Swiss Cheese Model",
+  "Metal Fatigue",
+  "Bhopal Disaster",
+  "Process Safety",
+  "Northeast Blackout of 2003"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/culture-practice",
+ "created": "2026-12-27 23:21:55",
+ "gate_problems": []
+}

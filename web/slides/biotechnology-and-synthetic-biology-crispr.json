@@ -1,0 +1,198 @@
+{
+ "v": 1,
+ "id": "biotechnology-and-synthetic-biology-crispr",
+ "title": "CRISPR",
+ "hook": "CRISPR is a family of DNA sequences found in bacteria and archaea that scientists have turned into a programmable tool for cutting and editing genes",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2023",
+     "label": "United States in late"
+    },
+    {
+     "value": "2018",
+     "label": "In a researcher in China announced"
+    },
+    {
+     "value": "CRISPR",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "CRISPR is a family of DNA sequences found in bacteria and archaea that scientists have turned into a programmable tool for cutting and editing genes."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "CRISPR",
+   "text": "CRISPR is a family of DNA sequences found in bacteria and archaea that scientists have turned into a programmable tool for cutting and editing genes",
+   "src": "",
+   "narration": "CRISPR is a family of DNA sequences found in bacteria and archaea that scientists have turned into a programmable tool for cutting and editing genes."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "CRISPR",
+     "text": "CRISPR is a family of DNA sequences found in bacteria and archaea that scientists have turned into a programmable tool for cutting…"
+    },
+    {
+     "term": "RNA",
+     "text": "It works by pairing a short piece of guide RNA with a matching stretch of DNA…"
+    },
+    {
+     "term": "biotechnology",
+     "text": "The method belongs to biotechnology and synthetic biology"
+    }
+   ],
+   "src": "",
+   "narration": "CRISPR is a family of DNA sequences found in bacteria and archaea that scientists have turned into a programmable tool for cutting and editing genes."
+  },
+  {
+   "type": "bullets",
+   "title": "How bacterial immunity became a tool",
+   "bullets": [
+    {
+     "term": "CRISPR",
+     "text": "CRISPR stands for clustered regularly interspaced short palindromic repeats, short DNA repeats separated by unique spacer sequences"
+    },
+    {
+     "term": "Bacteria",
+     "text": "Bacteria and archaea use these spacers as a memory of viruses they have survived"
+    },
+    {
+     "term": "RNA",
+     "text": "When the same virus returns, the cell transcribes the spacer into guide RNA…"
+    },
+    {
+     "term": "Scientists",
+     "text": "Scientists adapted this system by designing their own guide RNA to match any chosen gene in a plant, animal or human cell"
+    }
+   ],
+   "src": "How bacterial immunity became a tool",
+   "narration": "CRISPR stands for clustered regularly interspaced short palindromic repeats, short DNA repeats separated by unique spacer sequences. Bacteria and archaea use these spacers as a memory of viruses they have survived."
+  },
+  {
+   "type": "bullets",
+   "title": "The key steps",
+   "bullets": [
+    {
+     "term": "DNA",
+     "text": "A researcher first chooses the DNA sequence to target and orders a short synthetic guide RNA that matches it"
+    },
+    {
+     "term": "RNA",
+     "text": "The guide RNA is delivered into cells together with the Cas9 enzyme, often as DNA instructions carried by a harmless virus or…"
+    },
+    {
+     "term": "Inside",
+     "text": "Inside the cell, the guide RNA binds to its matching DNA sequence only when a short DNA motif called a protospacer adjacent…"
+    },
+    {
+     "term": "Cas9",
+     "text": "Cas9 then cuts both strands of the DNA"
+    }
+   ],
+   "src": "The key steps",
+   "narration": "A researcher first chooses the DNA sequence to target and orders a short synthetic guide RNA that matches it. The guide RNA is delivered into cells together with the Cas9 enzyme, often as DNA instructions carried by a harmless virus or as a circular piece of DNA called a plasmid."
+  },
+  {
+   "type": "bullets",
+   "title": "What it has been used for",
+   "bullets": [
+    {
+     "term": "CRISPR",
+     "text": "CRISPR has edited crops to resist disease and to remove compounds that cause browning"
+    },
+    {
+     "term": "researchers",
+     "text": "In medicine, researchers have used it to correct the mutation behind sickle-cell disease in blood cells taken from patients…"
+    },
+    {
+     "term": "Britain",
+     "text": "A treatment based on this approach received regulatory approval in Britain and the United States in late 2023"
+    },
+    {
+     "term": "Other",
+     "text": "Other work has targeted the gene that produces transthyretin protein in the liver to treat a hereditary disease…"
+    }
+   ],
+   "src": "What it has been used for",
+   "narration": "CRISPR has edited crops to resist disease and to remove compounds that cause browning. In medicine, researchers have used it to correct the mutation behind sickle-cell disease in blood cells taken from patients, then returned those cells after chemotherapy cleared the bone marrow."
+  },
+  {
+   "type": "bullets",
+   "title": "Accuracy and limits",
+   "bullets": [
+    {
+     "term": "RNA",
+     "text": "The guide RNA can match more than one place in the genome, so Cas9 may cut at unintended sites…"
+    },
+    {
+     "term": "Cells",
+     "text": "Cells may also repair the cut with large deletions or rearrangements rather than the intended change"
+    },
+    {
+     "term": "Editing",
+     "text": "Editing an embryo changes every cell, including eggs or sperm, so the alteration could be passed to future children"
+    },
+    {
+     "term": "China",
+     "text": "In 2018 a researcher in China announced the birth of gene-edited twins, a step widely condemned as premature and unsafe"
+    }
+   ],
+   "src": "Accuracy and limits",
+   "narration": "The guide RNA can match more than one place in the genome, so Cas9 may cut at unintended sites, a problem called off-target editing. Cells may also repair the cut with large deletions or rearrangements rather than the intended change."
+  },
+  {
+   "type": "bullets",
+   "title": "What came before and after",
+   "bullets": [
+    {
+     "term": "Earlier",
+     "text": "Earlier tools such as zinc-finger nucleases and transcription activator-like effector nucleases also cut DNA at chosen sites…"
+    },
+    {
+     "term": "CRISPR",
+     "text": "CRISPR needs only a new piece of RNA, which is cheaper and faster to make"
+    },
+    {
+     "term": "Newer",
+     "text": "Newer variants, called base editors, change one DNA letter without cutting both strands…"
+    },
+    {
+     "term": "efficiency",
+     "text": "These methods aim to reduce unwanted changes, but they are still being tested for safety and efficiency"
+    }
+   ],
+   "src": "What came before and after",
+   "narration": "Earlier tools such as zinc-finger nucleases and transcription activator-like effector nucleases also cut DNA at chosen sites, but each new target required designing a new protein, a slow and costly process."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: A treatment based on this approach received regulatory approval in Britain and the United States in late ____.",
+   "answer": "2023 - A treatment based on this approach received regulatory approval in Britain and the United States in late 2023",
+   "src": "What it has been used for",
+   "narration": "CRISPR has edited crops to resist disease and to remove compounds that cause browning. In medicine, researchers have used it to correct the mutation behind sickle-cell disease in blood cells taken from patients, then returned those cells after chemotherapy cleared the bone marrow."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "CRISPR is a family of DNA sequences found in bacteria and archaea that scientists have turned into a programmable tool for cutting…",
+    "CRISPR stands for clustered regularly interspaced short palindromic repeats, short DNA repeats separated by unique spacer sequences",
+    "A researcher first chooses the DNA sequence to target and orders a short synthetic guide RNA that matches it"
+   ],
+   "narration": "CRISPR is a family of DNA sequences found in bacteria and archaea that scientists have turned into a programmable tool for cutting and editing genes."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:57",
+  "tries": 0
+ }
+}

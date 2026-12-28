@@ -1,0 +1,145 @@
+{
+ "v": 1,
+ "id": "clean-energy-storage-and-grids-direct-air-capture",
+ "title": "Direct air capture",
+ "hook": "Direct air capture removes carbon dioxide directly from ambient air rather than from a concentrated industrial exhaust stream",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Direct air capture",
+   "text": "Direct air capture removes carbon dioxide directly from ambient air rather than from a concentrated industrial exhaust stream",
+   "src": "",
+   "narration": "Direct air capture removes carbon dioxide directly from ambient air rather than from a concentrated industrial exhaust stream. Fans pull air through a material that binds the gas, which is then released by heat or pressure so it can be stored underground or used in products."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Direct",
+     "text": "Direct air capture removes carbon dioxide directly from ambient air rather than from a concentrated industrial exhaust stream"
+    },
+    {
+     "term": "Fans",
+     "text": "Fans pull air through a material that binds the gas, which is then released by heat or pressure so it can be…"
+    },
+    {
+     "term": "Because",
+     "text": "Because the gas in ordinary air is dilute, the process needs more energy than capturing emissions at a smokestack"
+    }
+   ],
+   "src": "",
+   "narration": "Direct air capture removes carbon dioxide directly from ambient air rather than from a concentrated industrial exhaust stream. Fans pull air through a material that binds the gas, which is then released by heat or pressure so it can be stored underground or used in products."
+  },
+  {
+   "type": "bullets",
+   "title": "How the gas is trapped",
+   "bullets": [
+    {
+     "term": "Solid",
+     "text": "Solid sorbent systems pass air over filters coated with chemicals called amines, which bind carbon dioxide at room temperature and release it…"
+    },
+    {
+     "term": "Liquid",
+     "text": "Liquid solvent systems bubble air through a strongly alkaline solution, usually potassium hydroxide…"
+    },
+    {
+     "term": "Neither",
+     "text": "Neither method needs the air to be pre-concentrated, but both must move enormous volumes of it because carbon dioxide makes up only…"
+    }
+   ],
+   "src": "How the gas is trapped",
+   "narration": "Two main approaches dominate. Solid sorbent systems pass air over filters coated with chemicals called amines, which bind carbon dioxide at room temperature and release it when heated to roughly one hundred degrees Celsius."
+  },
+  {
+   "type": "bullets",
+   "title": "What the plant looks like",
+   "bullets": [
+    {
+     "term": "contactors",
+     "text": "A direct air capture facility consists of banks of contactors containing the sorbent or solvent, fans to push air through them…"
+    },
+    {
+     "term": "Carbon Engineering",
+     "text": "The Canadian company Carbon Engineering operated a pilot plant in Squamish, British Columbia, using a liquid potassium hydroxide system"
+    },
+    {
+     "term": "Climeworks",
+     "text": "The Swiss company Climeworks runs solid-sorbent plants in Iceland, including one at Hellisheidi where the captured gas is mixed with water and…"
+    },
+    {
+     "term": "Permian Basin of Texas",
+     "text": "A plant in the Permian Basin of Texas, planned by Occidental Petroleum and Carbon Engineering…"
+    }
+   ],
+   "src": "What the plant looks like",
+   "narration": "A direct air capture facility consists of banks of contactors containing the sorbent or solvent, fans to push air through them, a regeneration unit that applies heat or steam, compressors to turn the released gas into a dense fluid, and pipes to carry it away."
+  },
+  {
+   "type": "bullets",
+   "title": "Energy and cost",
+   "bullets": [
+    {
+     "term": "Because",
+     "text": "Because the gas is so dilute, moving and treating the air takes substantial energy, most of it as heat for regeneration"
+    },
+    {
+     "term": "Estimates",
+     "text": "Estimates for removing one tonne of carbon dioxide commonly range from five to ten gigajoules of thermal energy plus additional electricity for…"
+    },
+    {
+     "term": "If",
+     "text": "If that heat comes from burning fossil fuel, the plant can release nearly as much carbon as it captures…"
+    },
+    {
+     "term": "Costs",
+     "text": "Costs remain high, often put at several hundred dollars per tonne, though developers say larger plants and cheaper low-carbon heat could bring…"
+    }
+   ],
+   "src": "Energy and cost",
+   "narration": "Because the gas is so dilute, moving and treating the air takes substantial energy, most of it as heat for regeneration. Estimates for removing one tonne of carbon dioxide commonly range from five to ten gigajoules of thermal energy plus additional electricity for fans and compressors."
+  },
+  {
+   "type": "bullets",
+   "title": "Uses and limits",
+   "bullets": [
+    {
+     "term": "Captured",
+     "text": "Captured carbon dioxide can be injected into deep saline formations or basalt formations for permanent storage, or used to make synthetic fuels…"
+    },
+    {
+     "term": "returns",
+     "text": "When the gas is used in fuel that is later burned, the carbon returns to the air…"
+    },
+    {
+     "term": "projects",
+     "text": "Some projects also sell the gas for enhanced oil recovery, pushing it into old wells to extract more crude…"
+    },
+    {
+     "term": "Direct",
+     "text": "Direct air capture does not replace cutting emissions at their source, because it cannot match the volume of gases released by power…"
+    }
+   ],
+   "src": "Uses and limits",
+   "narration": "Captured carbon dioxide can be injected into deep saline formations or basalt formations for permanent storage, or used to make synthetic fuels, concrete or chemicals."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Direct air capture removes carbon dioxide directly from ambient air rather than from a concentrated industrial exhaust stream",
+    "A direct air capture facility consists of banks of contactors containing the sorbent or solvent, fans to push air through them…",
+    "Because the gas is so dilute, moving and treating the air takes substantial energy, most of it as heat for regeneration"
+   ],
+   "narration": "Direct air capture removes carbon dioxide directly from ambient air rather than from a concentrated industrial exhaust stream. Fans pull air through a material that binds the gas, which is then released by heat or pressure so it can be stored underground or used in products."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:32",
+  "tries": 0,
+  "noquiz": true
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "id": "winter-sports-and-snow-culture-elfstedentocht",
+ "title": "Elfstedentocht",
+ "path": [
+  "Winter Sports and Snow Culture",
+  "Places and Events",
+  "Elfstedentocht"
+ ],
+ "tier": "normal",
+ "markdown": "The Elfstedentocht is a long-distance ice-skating tour of nearly two hundred kilometres through eleven towns in Friesland, a province of the northern Netherlands. It follows frozen canals, lakes and rivers, and is held only when the ice is thick enough along the whole route. The event is organised by the Royal Association of the Eleven Frisian Towns and starts and finishes in Leeuwarden.\n\n## Eleven towns on ice\n\nThe route passes through Leeuwarden, Sneek, IJlst, Sloten, Stavoren, Hindeloopen, Workum, Bolsward, Harlingen, Franeker and Dokkum before returning to Leeuwarden. Skaters cover about 200 kilometres, collecting stamps at control points in each town. The course follows natural waterways rather than purpose-built tracks, so the surface changes from narrow canals to wide lakes. The organising association, founded in 1909, sets the rules and decides whether conditions permit the race. The first official tour took place in 1909, and the event has since become one of the best-known winter traditions in the Netherlands.\n\n## When the ice holds\n\nThe association requires the ice to be at least fifteen centimetres thick across the entire route before it allows skaters to start. Inspectors measure the ice at many points, and thawing weather can cancel the event at the last moment. Because Dutch winters are mild, the tour has been held only fifteen times since 1909, with editions in 1909, 1912, 1917, 1929, 1933, 1940, 1941, 1942, 1947, 1954, 1956, 1963, 1985, 1986 and 1997. The 1963 edition was one of the coldest, with temperatures well below freezing and a strong headwind. The 1997 tour was the most recent, and thousands of skaters took part after a sustained freeze.\n\n## The race and the tour\n\nTwo kinds of skater take part: competitors racing for a time and tourists skating for a medal. The fastest men have finished in under seven hours, while many participants take ten hours or more. Men and women start separately, and the women's race has its own winners and records. Skaters wear numbered bibs and must pass each control point within set times. In 1985, the Dutch skater Evert van Benthem won the men's race, and in 1986 Alie te Rietel won the women's edition. The tour attracts both elite speed skaters and ordinary people who train for months beforehand.\n\n## Crowds and national meaning\n\nWhen the tour is held, hundreds of thousands of people line the banks and bridges, and many more watch on television. The event is often described as the most important day in Dutch winter sport, though it depends entirely on weather that cannot be promised. The royal family has attended on several occasions, and Dutch politicians have used the race as a symbol of national endurance. Because the tour happens so rarely, each edition receives intense news coverage, and the names of the winners are recorded in the annals of the sport.\n\n## Memory and the future\n\nThe association keeps a museum in Leeuwarden with skates, medals and photographs from past tours. Climate change has made the necessary freezes less frequent, and no tour has been held since 1997. The organisation continues to monitor the ice each winter, and skaters still train in the hope that the tour will return. The Elfstedentocht remains a fixture of Dutch sporting life even in years when the canals stay open.",
+ "related": [
+  "Speed Skating",
+  "Vasaloppet",
+  "Iditarod Trail Sled Dog Race",
+  "Tour de France",
+  "Holmenkollen",
+  "Four Hills Tournament"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/event",
+ "created": "2026-12-27 23:55:12",
+ "gate_problems": []
+}

@@ -1,0 +1,24 @@
+{
+ "id": "vegetables-pulses-and-grains-wild-rice",
+ "title": "Wild Rice",
+ "path": [
+  "Vegetables, Pulses and Grains",
+  "Pulses and Grains",
+  "Wild Rice"
+ ],
+ "tier": "normal",
+ "markdown": "Wild rice is the grain of several aquatic grasses that grow in shallow lakes and slow rivers across North America. Its long black kernels are harvested from standing plants, traditionally from a canoe. Although called rice, it belongs to a different genus from Asian rice and has never been domesticated on a large scale.\n\n## What the plant looks like\n\nWild rice is an annual grass that grows from seed each spring in water up to about one metre deep. Its stems rise above the surface and can reach more than two metres in height. Long, flat leaves emerge from the base, and a branching head forms at the top. Each head carries many small flowers that develop into slender, dark grains. The plant anchors itself in soft mud with fine roots, and its seeds fall into the water or sink into the sediment to grow the following year.\n\n## Where it grows\n\nThe northern species, Zizania palustris, is common across the Great Lakes region, especially in Minnesota, Wisconsin and the boreal lakes of Canada. A southern species grows along the Gulf Coast from Texas to Florida, and a third species is found in the Saint Lawrence River valley. The plants need clear, still or slow-moving water and a soft bottom. They do not tolerate deep, fast currents or water that is clouded by silt. Beds can cover hundreds of hectares where conditions suit them, and they provide shelter for fish, frogs and nesting waterfowl.\n\n## Harvest by canoe\n\nHarvest takes place in late summer, when the grains ripen but before they fall. Two people work from a canoe: one poles the boat gently through the stand while the other uses two wooden sticks, called knockers, to bend the ripe heads over the boat and tap the kernels loose. Only grains ready to fall are taken, so unripe seeds remain standing and drop into the water to seed next year's crop. The harvested grain is spread to dry, then parched over a fire to loosen the husk. It is threshed by treading or shaking, and winnowed to remove chaff. A good stand can yield several hundred kilograms of finished grain per hectare.\n\n## Food and tradition\n\nWild rice has a firm texture and a nutty, smoky flavour after parching. It is boiled like other grains and served with game, fish, berries or maple syrup. For the Ojibwe, the plant is known as manoomin and figures in migration stories that describe finding “the food that grows on water.” Harvest camps have long brought families together in late summer, and the grain has been traded between communities for generations. Today it is sold in grocery stores, often blended with cultivated rice, and it appears in soups, stuffings and salads. Because it is gathered from wild stands rather than planted fields, supply varies from year to year.\n\n## Protection and change\n\nDams that raise water levels can drown wild rice beds, and shoreline development disturbs the soft bottom where seeds lie. Motorboats uproot plants, and pollution clouds the water. Some tribes and state agencies reseed lakes and manage water levels to protect stands. The grain is not listed as endangered, but many historic beds have been lost. Research into growing it as a field crop has met limited success, because the plant shatters its seeds easily and depends on seasonal flooding. Most wild rice still comes from natural stands or from managed waters that imitate them.",
+ "related": [
+  "Rice",
+  "Rice-Fish Culture",
+  "Outrigger Canoe",
+  "Vegetables, Pulses and Grains"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 23:31:17",
+ "gate_problems": []
+}

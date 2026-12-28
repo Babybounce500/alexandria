@@ -1,0 +1,226 @@
+{
+ "v": 1,
+ "id": "psychology-society-education-social-psychology",
+ "title": "Social Psychology",
+ "hook": "Social psychology is the scientific study of how individuals’ thoughts, feelings, and behaviors are influenced by the actual, imagined, or implied presence of other people",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1898",
+     "label": "in the field in , examining how the presence"
+    },
+    {
+     "value": "1924",
+     "label": "Floyd Allport’s textbook emphasized experimental methods and"
+    },
+    {
+     "value": "Social",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "Social psychology is the scientific study of how individuals’ thoughts, feelings, and behaviors are influenced by the actual, imagined, or implied presence of other people."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Social Psychology",
+   "text": "Social psychology is the scientific study of how individuals’ thoughts, feelings, and behaviors are influenced by the actual, imagined, or implied presence of other people",
+   "src": "",
+   "narration": "Social psychology is the scientific study of how individuals’ thoughts, feelings, and behaviors are influenced by the actual, imagined, or implied presence of other people."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Social",
+     "text": "Social psychology is the scientific study of how individuals’ thoughts, feelings, and behaviors are influenced by the actual, imagined…"
+    },
+    {
+     "term": "dispositions",
+     "text": "It examines the interplay between personal dispositions and social situations, drawing on theories and methods from psychology and sociology"
+    },
+    {
+     "term": "Research",
+     "text": "Research in the field addresses topics such as social perception, attitudes, group dynamics, conformity, aggression, prosocial behavior, and interpersonal attraction"
+    },
+    {
+     "term": "Social",
+     "text": "Social psychology emerged as a distinct discipline in the early twentieth century and has since developed through experimental, correlational, and observational approaches"
+    }
+   ],
+   "src": "",
+   "narration": "Social psychology is the scientific study of how individuals’ thoughts, feelings, and behaviors are influenced by the actual, imagined, or implied presence of other people."
+  },
+  {
+   "type": "bullets",
+   "title": "Historical development",
+   "bullets": [
+    {
+     "term": "Early",
+     "text": "Early work in social psychology can be traced to the late nineteenth century, when researchers began investigating phenomena such as social facilitation…"
+    },
+    {
+     "term": "Norman Triplett",
+     "text": "Norman Triplett conducted one of the first experimental studies in the field in 1898, examining how the presence of others affected performance…"
+    },
+    {
+     "term": "foundational",
+     "text": "The discipline became more formally established in the 1920s and 1930s with the publication of foundational textbooks and the growth of laboratory…"
+    },
+    {
+     "term": "Floyd Allport’s",
+     "text": "Floyd Allport’s 1924 textbook emphasized experimental methods and the study of individual behavior in social contexts"
+    }
+   ],
+   "src": "Historical development",
+   "narration": "Early work in social psychology can be traced to the late nineteenth century, when researchers began investigating phenomena such as social facilitation and crowd behavior."
+  },
+  {
+   "type": "bullets",
+   "title": "Core theories and concepts",
+   "bullets": [
+    {
+     "term": "Social",
+     "text": "Social psychologists use several major theoretical frameworks to explain social behavior"
+    },
+    {
+     "term": "Social",
+     "text": "Social identity theory, developed by Henri Tajfel and John Turner in the 1970s, proposes that people derive part of their self-concept from…"
+    },
+    {
+     "term": "Cognitive",
+     "text": "Cognitive dissonance theory, introduced by Leon Festinger in the 1950s, describes the discomfort people experience when holding conflicting beliefs or attitudes…"
+    },
+    {
+     "term": "Attribution",
+     "text": "Attribution theory examines how individuals explain the causes of behavior, distinguishing between internal dispositions and external situational factors"
+    }
+   ],
+   "src": "Core theories and concepts",
+   "narration": "Social psychologists use several major theoretical frameworks to explain social behavior. Social identity theory, developed by Henri Tajfel and John Turner in the 1970s, proposes that people derive part of their self-concept from membership in social groups and tend to favor their own group over others."
+  },
+  {
+   "type": "bullets",
+   "title": "Research methods",
+   "bullets": [
+    {
+     "term": "Social",
+     "text": "Social psychology relies heavily on controlled experiments, often conducted in laboratory settings, to isolate causal variables"
+    },
+    {
+     "term": "Researchers",
+     "text": "Researchers manipulate independent variables such as group size, anonymity, or the behavior of confederates while measuring dependent variables like helping behavior, conformity…"
+    },
+    {
+     "term": "Field",
+     "text": "Field experiments take place in natural environments such as schools, workplaces, or public spaces"
+    },
+    {
+     "term": "Surveys",
+     "text": "Surveys and correlational studies assess relationships between variables without manipulation, while observational methods record behavior in real-world contexts"
+    }
+   ],
+   "src": "Research methods",
+   "narration": "Social psychology relies heavily on controlled experiments, often conducted in laboratory settings, to isolate causal variables. Researchers manipulate independent variables such as group size, anonymity, or the behavior of confederates while measuring dependent variables like helping behavior, conformity, or aggression."
+  },
+  {
+   "type": "bullets",
+   "title": "Major research areas",
+   "bullets": [
+    {
+     "term": "Attitude",
+     "text": "Attitude formation and change is a central area, investigating how beliefs are acquired, how they predict behavior…"
+    },
+    {
+     "term": "Social",
+     "text": "Social cognition explores how people perceive, remember, and interpret information about themselves and others, including stereotypes, heuristics, and implicit biases"
+    },
+    {
+     "term": "Group",
+     "text": "Group processes cover leadership, decision-making, polarization, and intergroup conflict"
+    },
+    {
+     "term": "Prosocial",
+     "text": "Prosocial behavior examines helping, cooperation, and altruism, while research on aggression investigates its causes, triggers, and prevention"
+    }
+   ],
+   "src": "Major research areas",
+   "narration": "Attitude formation and change is a central area, investigating how beliefs are acquired, how they predict behavior, and how persuasion works through routes such as credibility, emotion, and message framing."
+  },
+  {
+   "type": "bullets",
+   "title": "Applications",
+   "bullets": [
+    {
+     "term": "Findings",
+     "text": "Findings from social psychology are applied in education, health, law, business, and public policy"
+    },
+    {
+     "term": "stereotype",
+     "text": "In education, research on stereotype threat and classroom dynamics informs teaching practices and student support"
+    },
+    {
+     "term": "Health",
+     "text": "Health applications include campaigns to promote vaccination, smoking cessation, and safe sex, often using principles of social norms and persuasion"
+    },
+    {
+     "term": "Legal",
+     "text": "Legal systems use social psychological research on eyewitness testimony, jury decision-making, and interrogation techniques"
+    }
+   ],
+   "src": "Applications",
+   "narration": "Findings from social psychology are applied in education, health, law, business, and public policy. In education, research on stereotype threat and classroom dynamics informs teaching practices and student support."
+  },
+  {
+   "type": "bullets",
+   "title": "Contemporary issues",
+   "bullets": [
+    {
+     "term": "Current",
+     "text": "Current debates in social psychology concern replication, statistical practices, and the generalizability of findings across cultures"
+    },
+    {
+     "term": "mid-twentieth",
+     "text": "Many classic studies from the mid-twentieth century have been re-examined, leading to discussions about effect sizes, publication bias, and research transparency"
+    },
+    {
+     "term": "Western",
+     "text": "There is also growing attention to cultural diversity, with researchers examining whether theories developed primarily in Western, educated, industrialized, rich…"
+    },
+    {
+     "term": "Technological",
+     "text": "Technological change has introduced new domains, including online social interaction, social media influence, and virtual group behavior"
+    }
+   ],
+   "src": "Contemporary issues",
+   "narration": "Current debates in social psychology concern replication, statistical practices, and the generalizability of findings across cultures. Many classic studies from the mid-twentieth century have been re-examined, leading to discussions about effect sizes, publication bias, and research transparency."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Norman Triplett conducted one of the first experimental studies in the field in ____, examining how the presence of others affected performance on a cycling task.",
+   "answer": "1898 - Norman Triplett conducted one of the first experimental studies in the field in 1898, examining how the presence of others affected performance on a cycling task",
+   "src": "Historical development",
+   "narration": "Early work in social psychology can be traced to the late nineteenth century, when researchers began investigating phenomena such as social facilitation and crowd behavior."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Social psychology is the scientific study of how individuals’ thoughts, feelings, and behaviors are influenced by the actual, imagined…",
+    "Early work in social psychology can be traced to the late nineteenth century, when researchers began investigating phenomena such as social facilitation…",
+    "Social psychologists use several major theoretical frameworks to explain social behavior"
+   ],
+   "narration": "Social psychology is the scientific study of how individuals’ thoughts, feelings, and behaviors are influenced by the actual, imagined, or implied presence of other people."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:14",
+  "tries": 0
+ }
+}

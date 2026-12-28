@@ -1,0 +1,179 @@
+{
+ "v": 1,
+ "id": "art-movements-and-styles-mail-art",
+ "title": "Mail Art",
+ "hook": "Mail art is a networked practice in which artists send small works through the postal system instead of showing them in galleries",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Mail Art",
+   "text": "Mail art is a networked practice in which artists send small works through the postal system instead of showing them in galleries",
+   "src": "",
+   "narration": "Mail art is a networked practice in which artists send small works through the postal system instead of showing them in galleries. It treats the envelope, stamp and postmark as part of the artwork, and it relies on exchange rather than sale."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Mail",
+     "text": "Mail art is a networked practice in which artists send small works through the postal system instead of showing them in galleries"
+    },
+    {
+     "term": "envelope",
+     "text": "It treats the envelope, stamp and postmark as part of the artwork, and it relies on exchange rather than sale"
+    },
+    {
+     "term": "movement",
+     "text": "The movement took shape in the 1960s and 1970s, when artists used the post to bypass museums and dealers"
+    }
+   ],
+   "src": "",
+   "narration": "Mail art is a networked practice in which artists send small works through the postal system instead of showing them in galleries. It treats the envelope, stamp and postmark as part of the artwork, and it relies on exchange rather than sale."
+  },
+  {
+   "type": "bullets",
+   "title": "Exchange by post",
+   "bullets": [
+    {
+     "term": "Participants",
+     "text": "Participants send postcards, decorated envelopes, stamps, collages or small objects through ordinary mail"
+    },
+    {
+     "term": "recipient",
+     "text": "The recipient often adds something and forwards the piece to someone else, so one work can travel through several hands and countries"
+    },
+    {
+     "term": "Because",
+     "text": "Because the postal service carries the art, the journey itself becomes part of the piece…"
+    },
+    {
+     "term": "organiser",
+     "text": "There is usually no entry fee, no jury and no central organiser"
+    }
+   ],
+   "src": "Exchange by post",
+   "narration": "Participants send postcards, decorated envelopes, stamps, collages or small objects through ordinary mail. The recipient often adds something and forwards the piece to someone else, so one work can travel through several hands and countries."
+  },
+  {
+   "type": "bullets",
+   "title": "Ray Johnson and the New York Correspondence School",
+   "bullets": [
+    {
+     "term": "Ray Johnson",
+     "text": "Ray Johnson began mailing small collages, drawings and printed pieces to friends, artists and strangers in the 1950s"
+    },
+    {
+     "term": "New York Correspondence School",
+     "text": "He called his loose network the New York Correspondence School, a playful name that suggested a school without classrooms or teachers"
+    },
+    {
+     "term": "Johnson",
+     "text": "Johnson often asked recipients to add to his work and send it on, creating chains of additions that moved through the post"
+    },
+    {
+     "term": "sometimes",
+     "text": "He kept careful lists of who received what, and he sometimes mailed the same piece to dozens of people at once"
+    }
+   ],
+   "src": "Ray Johnson and the New York Correspondence School",
+   "narration": "Ray Johnson began mailing small collages, drawings and printed pieces to friends, artists and strangers in the 1950s. He called his loose network the New York Correspondence School, a playful name that suggested a school without classrooms or teachers."
+  },
+  {
+   "type": "bullets",
+   "title": "Fluxus and the artistamp",
+   "bullets": [
+    {
+     "term": "Fluxus",
+     "text": "Fluxus artists shared mail art’s belief that art could happen anywhere and need not look like traditional art"
+    },
+    {
+     "term": "instructions",
+     "text": "They sent event scores, instructions and small objects through the post, often with jokes or absurd demands attached"
+    },
+    {
+     "term": "artistamps",
+     "text": "Some mail artists also made artistamps, which are stamp-like images that imitate postage but are not valid for sending letters"
+    },
+    {
+     "term": "artistamp",
+     "text": "An artistamp might show a fictional country, a private joke or a political comment…"
+    }
+   ],
+   "src": "Fluxus and the artistamp",
+   "narration": "Fluxus artists shared mail art’s belief that art could happen anywhere and need not look like traditional art. They sent event scores, instructions and small objects through the post, often with jokes or absurd demands attached."
+  },
+  {
+   "type": "bullets",
+   "title": "Censorship and control",
+   "bullets": [
+    {
+     "term": "Governments",
+     "text": "Governments have sometimes treated mail art as suspicious because it moves across borders without a gallery or a censor checking it first"
+    },
+    {
+     "term": "unofficial",
+     "text": "In Eastern Europe during the 1970s and 1980s, artists who sent unofficial works through the post risked having their mail opened or…"
+    },
+    {
+     "term": "precisely",
+     "text": "Some artists used the post precisely because it reached people outside official galleries, and some networks continued even when meetings were banned"
+    },
+    {
+     "term": "inspected",
+     "text": "The postal service itself is not neutral: it decides what counts as a letter, what may be sealed and what gets inspected"
+    }
+   ],
+   "src": "Censorship and control",
+   "narration": "Governments have sometimes treated mail art as suspicious because it moves across borders without a gallery or a censor checking it first. In Eastern Europe during the 1970s and 1980s, artists who sent unofficial works through the post risked having their mail opened or their names recorded by the police."
+  },
+  {
+   "type": "bullets",
+   "title": "From paper to the internet",
+   "bullets": [
+    {
+     "term": "artists",
+     "text": "By the 1990s, some mail artists began sending digital files by email instead of paper by post"
+    },
+    {
+     "term": "Others",
+     "text": "Others kept to the postal system because they valued the physical envelope, the stamp and the delay of delivery"
+    },
+    {
+     "term": "addresses",
+     "text": "The internet made it easier to find addresses and document exchanges, but it also removed the tactile element that many mail artists…"
+    },
+    {
+     "term": "continues",
+     "text": "Today the practice continues in small circles around the world, often through calls for entries printed in zines or shared online"
+    }
+   ],
+   "src": "From paper to the internet",
+   "narration": "By the 1990s, some mail artists began sending digital files by email instead of paper by post. Others kept to the postal system because they valued the physical envelope, the stamp and the delay of delivery."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: When he died in ____, the network he helped start was already active in many countries.",
+   "answer": "1995 - When he died in 1995, the network he helped start was already active in many countries",
+   "src": "Ray Johnson and the New York Correspondence School",
+   "narration": "Ray Johnson began mailing small collages, drawings and printed pieces to friends, artists and strangers in the 1950s. He called his loose network the New York Correspondence School, a playful name that suggested a school without classrooms or teachers."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Mail art is a networked practice in which artists send small works through the postal system instead of showing them in galleries",
+    "Participants send postcards, decorated envelopes, stamps, collages or small objects through ordinary mail",
+    "Ray Johnson began mailing small collages, drawings and printed pieces to friends, artists and strangers in the 1950s"
+   ],
+   "narration": "Mail art is a networked practice in which artists send small works through the postal system instead of showing them in galleries. It treats the envelope, stamp and postmark as part of the artwork, and it relies on exchange rather than sale."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:57",
+  "tries": 0
+ }
+}

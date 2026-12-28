@@ -1,0 +1,156 @@
+{
+ "v": 1,
+ "id": "digital-infrastructure-tat-8",
+ "title": "TAT-8",
+ "hook": "TAT-8 carried transatlantic calls as pulses of light through glass fibre instead of electricity through copper.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1983",
+     "label": "Year TAT-7 was completed, using copper conductors"
+    },
+    {
+     "value": "1988",
+     "label": "Year TAT-8 entered service, linking the United States, Britain and France"
+    },
+    {
+     "value": "67",
+     "label": "Kilometres between TAT-8 repeaters"
+    },
+    {
+     "value": "40,000",
+     "label": "Simultaneous voice conversations TAT-8 could carry, about this many"
+    }
+   ],
+   "narration": "TAT-7, completed in 1983, used copper conductors. TAT-8 entered service in 1988, linking the United States, Britain and France. Its repeaters were placed every 67 kilometres. TAT-8 could carry about 40,000 simultaneous voice conversations."
+  },
+  {
+   "type": "process",
+   "title": "From copper pairs to glass strands",
+   "steps": [
+    {
+     "head": "Convert",
+     "text": "A laser turns an electrical voice signal into light flashes at one end."
+    },
+    {
+     "head": "Return",
+     "text": "A photodiode turns the flashes back into electricity at the other."
+    },
+    {
+     "head": "Travel",
+     "text": "Glass absorbs far less energy than copper, so the signal travels much farther."
+    }
+   ],
+   "src": "From copper pairs to glass strands",
+   "narration": "Earlier transatlantic cables sent voice as electrical currents along copper conductors. A laser turns an electrical voice signal into light flashes at one end. A photodiode turns the flashes back into electricity at the other. Glass absorbs far less energy than copper, so the signal travels farther."
+  },
+  {
+   "type": "process",
+   "title": "Repeaters under the ocean",
+   "steps": [
+    {
+     "head": "Spacing",
+     "text": "TAT-8 carried repeaters every 67 kilometres, sealed in pressure-resistant housings."
+    },
+    {
+     "head": "Boost",
+     "text": "Each repeater converted the weakened light, boosted it and sent it on as light."
+    },
+    {
+     "head": "Repair",
+     "text": "A failure meant sending a repair ship to grapple, cut and splice the cable."
+    }
+   ],
+   "src": "Repeaters under the ocean",
+   "narration": "Light fades as it travels, so the cable carried repeaters every 67 kilometres. Each repeater received the weakened light, converted it, boosted it, and sent it on as light again. The repeaters were powered through the cable itself. A failure deep in the Atlantic meant sending a repair ship."
+  },
+  {
+   "type": "list",
+   "title": "Landing stations and capacity",
+   "items": [
+    {
+     "label": "Landings",
+     "text": "The cable came ashore at Tuckerton in New Jersey, Widemouth Bay in Cornwall and Penmarch in Brittany."
+    },
+    {
+     "label": "Capacity",
+     "text": "TAT-8 could carry about 40,000 simultaneous voice conversations."
+    },
+    {
+     "label": "Operators",
+     "text": "AT&T, British Telecom and France Télécom built and operated the system together."
+    }
+   ],
+   "src": "Landing stations and capacity",
+   "narration": "The cable came ashore at Tuckerton in New Jersey, at Widemouth Bay in Cornwall, and at Penmarch in Brittany. TAT-8 could carry about 40,000 simultaneous voice conversations. That was roughly ten times the capacity of TAT-7. AT&T, British Telecom and France Télécom built and operated the system together."
+  },
+  {
+   "type": "bullets",
+   "title": "Laying the route",
+   "bullets": [
+    {
+     "term": "abyssal plain",
+     "text": "The route ran across flatter abyssal plain where possible."
+    },
+    {
+     "term": "buried",
+     "text": "In shallow water near the landings, the cable was buried beneath the seabed."
+    },
+    {
+     "term": "cost",
+     "text": "The project cost several hundred million dollars and took several years to plan."
+    }
+   ],
+   "src": "Laying the route",
+   "narration": "The route ran across flatter abyssal plain where possible. In shallow water near the landings, the cable was buried beneath the seabed. The project cost several hundred million dollars. It opened in December 1988 and became the backbone of transatlantic traffic."
+  },
+  {
+   "type": "compare",
+   "title": "Successors and what changed",
+   "columns": [
+    {
+     "head": "TAT-9 and TAT-12",
+     "points": [
+      "Used denser wavelength division multiplexing",
+      "Used optical amplifiers that boosted light directly"
+     ]
+    },
+    {
+     "head": "TAT-8",
+     "points": [
+      "Was retired after about a decade of service",
+      "Proved that fibre could survive on the ocean floor"
+     ]
+    }
+   ],
+   "src": "Successors and what changed",
+   "narration": "Later cables such as TAT-9 and TAT-12 used denser wavelength division multiplexing. Their optical amplifiers boosted light without converting it to electricity first. TAT-8 was retired after about a decade of service. It proved that fibre could survive and perform on the ocean floor."
+  },
+  {
+   "type": "quiz",
+   "question": "Why did TAT-8 need repeaters along its route?",
+   "answer": "Light fades as it travels, so the signal needed amplifying at regular intervals.",
+   "src": "Repeaters under the ocean",
+   "narration": "Think about what happens to light as it moves through glass. Light fades over distance. The cable therefore needed amplifiers at regular intervals along the seabed."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "TAT-8 was the first transatlantic submarine telephone cable to use glass fibre.",
+    "It entered service in 1988, linking the United States, Britain and France.",
+    "Nearly all intercontinental traffic now travels through similar glass cables."
+   ],
+   "narration": "TAT-8 was the first transatlantic submarine telephone cable to use glass fibre. It entered service in 1988, linking the United States, Britain and France. Nearly all intercontinental traffic now travels through similar glass cables."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 01:18:53",
+  "tries": 1
+ }
+}

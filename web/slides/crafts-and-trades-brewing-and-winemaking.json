@@ -1,0 +1,140 @@
+{
+ "v": 1,
+ "id": "crafts-and-trades-brewing-and-winemaking",
+ "title": "Brewing and Winemaking",
+ "hook": "Brewing and winemaking turn plant sugars into alcohol through controlled fermentation, one of the oldest crafts.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Brewing process",
+   "src": "Brewing process",
+   "bullets": [
+    {
+     "term": "malting",
+     "text": "Brewing begins with malting, in which grain is soaked and allowed to germinate."
+    },
+    {
+     "term": "wort",
+     "text": "The wort is separated from the spent grain, boiled, and flavored."
+    },
+    {
+     "term": "hops",
+     "text": "The wort is typically flavored with hops, which contribute bitterness."
+    }
+   ],
+   "narration": "Brewing begins with malting, in which grain is soaked, allowed to germinate, and dried in a kiln. The malted grain is mixed with hot water in a process called mashing, producing wort. The wort is boiled and typically flavored with hops, which contribute bitterness, aroma, and preservative properties."
+  },
+  {
+   "type": "bullets",
+   "title": "Winemaking process",
+   "src": "Winemaking process",
+   "bullets": [
+    {
+     "term": "red wine",
+     "text": "For red wine, the juice ferments in contact with grape skins, seeds, and sometimes stems."
+    },
+    {
+     "term": "white wine",
+     "text": "For white wine, the juice is usually separated from the skins before fermentation."
+    },
+    {
+     "term": "malolactic fermentation",
+     "text": "Some wines undergo malolactic fermentation, which converts malic acid into lactic acid."
+    }
+   ],
+   "narration": "Winemaking starts with the harvest of ripe fruit, most commonly grapes, which are crushed to release juice. For red wine, the juice ferments in contact with grape skins. For white wine, the juice is usually separated from the skins before fermentation."
+  },
+  {
+   "type": "bullets",
+   "title": "Equipment and facilities",
+   "src": "Equipment and facilities",
+   "bullets": [
+    {
+     "term": "Traditional breweries",
+     "text": "Traditional breweries used copper or iron brewing kettles and wooden mash tuns."
+    },
+    {
+     "term": "Modern breweries",
+     "text": "Modern breweries employ stainless steel brewing vessels and automated bottling lines."
+    },
+    {
+     "term": "crusher-destemmers",
+     "text": "Contemporary wineries use crusher-destemmers and pneumatic presses."
+    }
+   ],
+   "narration": "Traditional breweries used copper or iron brewing kettles, wooden mash tuns, and cellars for cool, stable conditions. Modern breweries employ stainless steel brewing vessels, temperature-controlled fermentation tanks, and automated bottling lines. Contemporary wineries use crusher-destemmers, pneumatic presses, and oak barrels."
+  },
+  {
+   "type": "timeline",
+   "title": "Historical development",
+   "src": "Historical development",
+   "events": [
+    {
+     "when": "about 6000 BCE",
+     "what": "wine production is documented in the South Caucasus, with residues from Georgia"
+    },
+    {
+     "when": "1516",
+     "what": "a Bavarian ordinance limited beer to barley, hops, and water"
+    },
+    {
+     "when": "around 1857",
+     "what": "Louis Pasteur identified microorganisms as agents of alcoholic fermentation"
+    },
+    {
+     "when": "1883",
+     "what": "Emil Christian Hansen introduced pure yeast cultures at Carlsberg"
+    }
+   ],
+   "narration": "Wine production is documented in the South Caucasus, where residues in pottery from Georgia date to about 6000 BCE. A Bavarian ordinance of 1516 limited the ingredients of beer to barley, hops, and water. Louis Pasteur identified microorganisms as agents of fermentation around 1857."
+  },
+  {
+   "type": "bullets",
+   "title": "Science and regulation",
+   "src": "Science and regulation",
+   "bullets": [
+    {
+     "term": "Pasteurization",
+     "text": "Pasteurization and pure yeast cultures allowed brewers to control spoilage."
+    },
+    {
+     "term": "Appellation systems",
+     "text": "Appellation systems in some wine regions define permitted grape varieties."
+    },
+    {
+     "term": "excise taxation",
+     "text": "Modern production is subject to excise taxation in most countries."
+    }
+   ],
+   "narration": "The role of yeast was not understood until the nineteenth century. Pasteurization and pure yeast cultures later allowed brewers and winemakers to control consistency and spoilage. Appellation systems in some wine regions define permitted grape varieties, yields, and production methods."
+  },
+  {
+   "type": "quiz",
+   "question": "The text says the Reinheitsgebot limited beer ingredients to barley, hops, and what?",
+   "choices": [
+    "water",
+    "malt extract",
+    "fruit juice"
+   ],
+   "answer": "The answer is water, as set by a Bavarian ordinance of 1516.",
+   "src": "Historical development",
+   "narration": "This question checks the beer ingredient rule. The Bavarian ordinance of 1516, later called the Reinheitsgebot, limited beer to barley, hops, and water. The rule is a famous example of regulating beer."
+  },
+  {
+   "type": "summary",
+   "title": "Brewing and winemaking",
+   "points": [
+    "Yeast converts plant sugars into ethanol and carbon dioxide.",
+    "The malting process converts grain starch into sugar.",
+    "Louis Pasteur showed that microorganisms drive alcoholic fermentation."
+   ],
+   "narration": "Brewing and winemaking are ancient crafts involving the controlled fermentation of plant-derived sugars into alcohol. Yeast converts sugars into ethanol and carbon dioxide. Louis Pasteur identified microorganisms as the agents of alcoholic fermentation in the nineteenth century."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:12",
+  "tries": 1
+ }
+}

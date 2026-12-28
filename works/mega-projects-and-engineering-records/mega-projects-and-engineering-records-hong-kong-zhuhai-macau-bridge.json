@@ -1,0 +1,26 @@
+{
+ "id": "mega-projects-and-engineering-records-hong-kong-zhuhai-macau-bridge",
+ "title": "Hong Kong–Zhuhai–Macau Bridge",
+ "path": [
+  "Mega-Projects and Engineering Records",
+  "Hong Kong–Zhuhai–Macau Bridge"
+ ],
+ "tier": "normal",
+ "markdown": "The Hong Kong–Zhuhai–Macau Bridge is a bridge-and-tunnel system across the Pearl River estuary in southern China. It links Hong Kong with Zhuhai in Guangdong province and Macau on the western side of the delta. Opened to traffic in October 2018, it is one of the longest sea-crossing structures in the world.\n\n## Route and structure\n\nThe system runs about 55 kilometres from the artificial island near Hong Kong International Airport to the Zhuhai–Macau border island. It includes a 22.9-kilometre main bridge, a 6.7-kilometre undersea tunnel, and two artificial islands that carry the tunnel portals. The bridge section uses cable-stayed spans with towers shaped like sails, while the tunnel passes beneath a busy shipping channel so that large vessels can continue to reach ports upstream. Three border-crossing facilities handle customs and immigration at each end.\n\n## Construction and materials\n\nWork began in December 2009 and took nine years. Builders used about 420,000 tonnes of steel, enough for about 60 Eiffel Towers, and poured concrete into caissons weighing up to 80,000 tonnes each. The two artificial islands were formed by dredging and rock fill, then topped with concrete structures. Engineers designed the structure to withstand typhoons and earthquakes, and to last at least 120 years. The project cost about 127 billion yuan, funded jointly by the governments of Hong Kong, Zhuhai and Macau.\n\n## Traffic and border rules\n\nVehicles drive on the left in Hong Kong and Macau but on the right in mainland China, so the bridge includes special merge lanes where drivers change sides. Only vehicles with cross-border permits may use the bridge, and most private cars are not eligible. A shuttle bus service runs for passengers without permits. The system carries cars, buses and freight trucks, but not pedestrians or cyclists. Traffic volumes have remained below early forecasts, partly because of permit restrictions and the COVID-19 pandemic.\n\n## Environmental and social effects\n\nConstruction raised concern for the Chinese white dolphin, a local population whose numbers had already fallen because of port development and vessel noise. Builders installed acoustic deterrents and paused some work during sensitive periods, though conservation groups said the measures were insufficient. The bridge shortened road travel between Hong Kong and Zhuhai from about three hours to roughly forty-five minutes, though border formalities still add time. Critics have described the cost as excessive for the traffic it carries.\n\n## Maintenance and status\n\nThe bridge opened to traffic on 24 October 2018, after a ceremony attended by China's top leaders. Since then, authorities have reported routine inspections of the cable stays, tunnel ventilation and artificial island slopes. It remains one of the longest sea-crossing bridge-and-tunnel systems ever completed, and it is managed jointly by the three governments that funded it.",
+ "related": [
+  "Bridges and Tunnels",
+  "Fehmarnbelt tunnel",
+  "Cable-Stayed Bridge",
+  "Thames Tunnel",
+  "Anji Bridge"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/place",
+ "created": "2026-12-28 00:41:07",
+ "gate_problems": []
+}

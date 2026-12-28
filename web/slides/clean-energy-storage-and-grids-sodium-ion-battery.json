@@ -1,0 +1,198 @@
+{
+ "v": 1,
+ "id": "clean-energy-storage-and-grids-sodium-ion-battery",
+ "title": "Sodium-ion battery",
+ "hook": "A sodium-ion battery is a rechargeable cell that stores and releases electrical energy by moving sodium ions between two electrodes",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2021",
+     "label": "sodium-ion battery in July and JAC Group unveiling a"
+    },
+    {
+     "value": "2011",
+     "label": "British company founded in , demonstrated sodium-ion cells in"
+    },
+    {
+     "value": "Sodium",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "A sodium-ion battery is a rechargeable cell that stores and releases electrical energy by moving sodium ions between two electrodes. Sodium is far more abundant and cheaper than lithium, making the technology attractive for stationary energy storage."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Sodium-ion battery",
+   "text": "A sodium-ion battery is a rechargeable cell that stores and releases electrical energy by moving sodium ions between two electrodes",
+   "src": "",
+   "narration": "A sodium-ion battery is a rechargeable cell that stores and releases electrical energy by moving sodium ions between two electrodes. Sodium is far more abundant and cheaper than lithium, making the technology attractive for stationary energy storage."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "rechargeable",
+     "text": "A sodium-ion battery is a rechargeable cell that stores and releases electrical energy by moving sodium ions between two electrodes"
+    },
+    {
+     "term": "Sodium",
+     "text": "Sodium is far more abundant and cheaper than lithium, making the technology attractive for stationary energy storage"
+    },
+    {
+     "term": "rocking-chair",
+     "text": "It works on the same rocking-chair principle as lithium-ion cells, but uses different electrode materials and electrolytes"
+    }
+   ],
+   "src": "",
+   "narration": "A sodium-ion battery is a rechargeable cell that stores and releases electrical energy by moving sodium ions between two electrodes. Sodium is far more abundant and cheaper than lithium, making the technology attractive for stationary energy storage."
+  },
+  {
+   "type": "bullets",
+   "title": "Chemistry and working principle",
+   "bullets": [
+    {
+     "term": "electrolyte",
+     "text": "During charging, sodium ions leave the positive electrode, travel through the liquid electrolyte, and insert themselves into the negative electrode…"
+    },
+    {
+     "term": "Prussian-blue",
+     "text": "The positive electrode is commonly a layered transition-metal oxide or a Prussian-blue analogue, while the negative electrode is usually hard carbon…"
+    },
+    {
+     "term": "Sodium",
+     "text": "Sodium ions are larger than lithium ions, so the electrode structures must have wider openings to accept them without cracking"
+    },
+    {
+     "term": "hexafluorophosphate",
+     "text": "The electrolyte contains a sodium salt such as sodium hexafluorophosphate dissolved in organic solvents"
+    }
+   ],
+   "src": "Chemistry and working principle",
+   "narration": "During charging, sodium ions leave the positive electrode, travel through the liquid electrolyte, and insert themselves into the negative electrode; electrons travel the same way through the external circuit."
+  },
+  {
+   "type": "bullets",
+   "title": "Materials and cost advantage",
+   "bullets": [
+    {
+     "term": "Sodium",
+     "text": "Sodium is the sixth most abundant element in the Earth's crust and is present in seawater as sodium chloride"
+    },
+    {
+     "term": "concentration",
+     "text": "It can be mined from salt deposits or extracted from brine without the geographic concentration seen in lithium…"
+    },
+    {
+     "term": "sodium-ion",
+     "text": "Many sodium-ion designs avoid cobalt and copper entirely, using aluminium current collectors on both electrodes because aluminium does not alloy with sodium…"
+    },
+    {
+     "term": "raw-material",
+     "text": "These material choices lower the raw-material cost and reduce exposure to price spikes in critical minerals"
+    }
+   ],
+   "src": "Materials and cost advantage",
+   "narration": "Sodium is the sixth most abundant element in the Earth's crust and is present in seawater as sodium chloride. It can be mined from salt deposits or extracted from brine without the geographic concentration seen in lithium, cobalt and nickel supply chains."
+  },
+  {
+   "type": "bullets",
+   "title": "Development and early commercial use",
+   "bullets": [
+    {
+     "term": "Research",
+     "text": "Research into sodium-ion cells dates back to the 1970s and 1980s, when interest rose during oil crises and lithium supplies looked uncertain"
+    },
+    {
+     "term": "Work",
+     "text": "Work slowed as lithium-ion technology became dominant in portable electronics"
+    },
+    {
+     "term": "Development",
+     "text": "Development revived in the 2010s as battery demand for electric vehicles and renewable-energy storage grew"
+    },
+    {
+     "term": "Chinese",
+     "text": "Chinese manufacturers led the move toward commercial production, with Contemporary Amperex Technology Co"
+    }
+   ],
+   "src": "Development and early commercial use",
+   "narration": "Research into sodium-ion cells dates back to the 1970s and 1980s, when interest rose during oil crises and lithium supplies looked uncertain. Work slowed as lithium-ion technology became dominant in portable electronics."
+  },
+  {
+   "type": "bullets",
+   "title": "Use in energy storage and transport",
+   "bullets": [
+    {
+     "term": "stationary",
+     "text": "The main near-term market is stationary storage connected to solar or wind farms, where the battery can charge when generation is high…"
+    },
+    {
+     "term": "Lower",
+     "text": "Lower energy density matters less in a container-sized installation than in a vehicle…"
+    },
+    {
+     "term": "China",
+     "text": "In transport, sodium-ion cells appear in some small electric vehicles and two-wheelers in China…"
+    },
+    {
+     "term": "battery-swapping",
+     "text": "They can also serve as a buffer in battery-swapping stations or alongside lithium-ion packs in hybrid storage systems"
+    }
+   ],
+   "src": "Use in energy storage and transport",
+   "narration": "The main near-term market is stationary storage connected to solar or wind farms, where the battery can charge when generation is high and discharge when demand rises."
+  },
+  {
+   "type": "bullets",
+   "title": "Manufacturing and limits",
+   "bullets": [
+    {
+     "term": "Sodium-ion",
+     "text": "Sodium-ion cells can be made on many of the same production lines used for lithium-ion batteries, using similar coating, winding…"
+    },
+    {
+     "term": "manufacturers",
+     "text": "This lets existing manufacturers switch without building entirely new factories"
+    },
+    {
+     "term": "Limits",
+     "text": "Limits remain: cycle life is generally shorter than that of leading lithium iron phosphate cells…"
+    },
+    {
+     "term": "Supply",
+     "text": "Supply chains for hard-cathode materials and sodium electrolytes are still smaller than those for lithium-ion components…"
+    }
+   ],
+   "src": "Manufacturing and limits",
+   "narration": "Sodium-ion cells can be made on many of the same production lines used for lithium-ion batteries, using similar coating, winding, sealing and formation equipment. This lets existing manufacturers switch without building entirely new factories."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Limited announcing a sodium-ion battery in July ____ and JAC Group unveiling a passenger car equipped with such cells in late 2023.",
+   "answer": "2021 - Limited announcing a sodium-ion battery in July 2021 and JAC Group unveiling a passenger car equipped with such cells in late 2023",
+   "src": "Development and early commercial use",
+   "narration": "Research into sodium-ion cells dates back to the 1970s and 1980s, when interest rose during oil crises and lithium supplies looked uncertain. Work slowed as lithium-ion technology became dominant in portable electronics."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A sodium-ion battery is a rechargeable cell that stores and releases electrical energy by moving sodium ions between two electrodes",
+    "During charging, sodium ions leave the positive electrode, travel through the liquid electrolyte, and insert themselves into the negative electrode…",
+    "Sodium is the sixth most abundant element in the Earth's crust and is present in seawater as sodium chloride"
+   ],
+   "narration": "A sodium-ion battery is a rechargeable cell that stores and releases electrical energy by moving sodium ions between two electrodes. Sodium is far more abundant and cheaper than lithium, making the technology attractive for stationary energy storage."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:00",
+  "tries": 0
+ }
+}

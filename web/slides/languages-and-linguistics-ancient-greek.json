@@ -1,0 +1,177 @@
+{
+ "v": 1,
+ "id": "languages-and-linguistics-ancient-greek",
+ "title": "Ancient Greek",
+ "hook": "Ancient Greek is an Indo-European language that was spoken in the Greek world from approximately the ninth century BCE until the sixth century CE",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Ancient Greek",
+   "text": "Ancient Greek is an Indo-European language that was spoken in the Greek world from approximately the ninth century BCE until the sixth century CE",
+   "src": "",
+   "narration": "Ancient Greek is an Indo-European language that was spoken in the Greek world from approximately the ninth century BCE until the sixth century CE. It developed from earlier forms of Greek attested in the Linear B script and became the medium of a major literary, philosophical, and scientific tradition."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Ancient Greek",
+     "text": "Ancient Greek is an Indo-European language that was spoken in the Greek world from approximately the ninth century BCE until the sixth…"
+    },
+    {
+     "term": "Greek",
+     "text": "It developed from earlier forms of Greek attested in the Linear B script and became the medium of a major literary, philosophical…"
+    },
+    {
+     "term": "Ancient Greek",
+     "text": "Ancient Greek was written in several regional alphabets before the adoption of a standardized twenty-four-letter alphabet derived from the Phoenician script"
+    },
+    {
+     "term": "Ionic",
+     "text": "The language is traditionally divided into major dialect groups, including Ionic, Attic, Doric, and Aeolic…"
+    }
+   ],
+   "src": "",
+   "narration": "Ancient Greek is an Indo-European language that was spoken in the Greek world from approximately the ninth century BCE until the sixth century CE. It developed from earlier forms of Greek attested in the Linear B script and became the medium of a major literary, philosophical, and scientific tradition."
+  },
+  {
+   "type": "bullets",
+   "title": "Dialects",
+   "bullets": [
+    {
+     "term": "Ancient Greek",
+     "text": "Ancient Greek was not a single uniform language but a collection of regional dialects"
+    },
+    {
+     "term": "Ionic",
+     "text": "Ionic was spoken in Ionia on the western coast of Anatolia and in the Aegean islands…"
+    },
+    {
+     "term": "Attic",
+     "text": "Attic, the dialect of Athens, became the dominant literary dialect in the classical period and was used for tragedy, comedy, history…"
+    },
+    {
+     "term": "Doric",
+     "text": "Doric was spoken in the Peloponnese, Crete, and parts of Sicily and southern Italy, and it featured prominently in choral lyric poetry"
+    }
+   ],
+   "src": "Dialects",
+   "narration": "Ancient Greek was not a single uniform language but a collection of regional dialects. Ionic was spoken in Ionia on the western coast of Anatolia and in the Aegean islands, and it formed the basis of early epic poetry."
+  },
+  {
+   "type": "bullets",
+   "title": "Writing system",
+   "bullets": [
+    {
+     "term": "Greek",
+     "text": "The earliest surviving Greek writing appears in the Linear B script, used for Mycenaean Greek in the Late Bronze Age"
+    },
+    {
+     "term": "Mycenaean",
+     "text": "After the collapse of the Mycenaean palaces, writing disappeared for several centuries before reappearing in the eighth century BCE in an alphabetic…"
+    },
+    {
+     "term": "alphabets",
+     "text": "The Greeks added signs for vowels, creating one of the first true alphabets"
+    },
+    {
+     "term": "Local",
+     "text": "Local variants of the alphabet differed in letter shapes and in the inclusion or exclusion of certain letters…"
+    }
+   ],
+   "src": "Writing system",
+   "narration": "The earliest surviving Greek writing appears in the Linear B script, used for Mycenaean Greek in the Late Bronze Age. After the collapse of the Mycenaean palaces, writing disappeared for several centuries before reappearing in the eighth century BCE in an alphabetic system adapted from Phoenician."
+  },
+  {
+   "type": "bullets",
+   "title": "Phonology and grammar",
+   "bullets": [
+    {
+     "term": "Ancient Greek",
+     "text": "Ancient Greek phonology included a distinction between short and long vowels, several diphthongs…"
+    },
+    {
+     "term": "pitch-accent",
+     "text": "The language featured a pitch-accent system, in which the position of the accent could change the meaning of a word"
+    },
+    {
+     "term": "Morphologically",
+     "text": "Morphologically, Ancient Greek was highly inflected"
+    },
+    {
+     "term": "Nouns",
+     "text": "Nouns, adjectives, and pronouns were declined for case, number, and gender, with five cases—nominative, genitive, dative, accusative, and vocative—and three numbers—singular, dual…"
+    }
+   ],
+   "src": "Phonology and grammar",
+   "narration": "Ancient Greek phonology included a distinction between short and long vowels, several diphthongs, and a set of stop consonants distinguished by voicing and aspiration. The language featured a pitch-accent system, in which the position of the accent could change the meaning of a word."
+  },
+  {
+   "type": "bullets",
+   "title": "Literature and major authors",
+   "bullets": [
+    {
+     "term": "Ancient Greek",
+     "text": "Ancient Greek literature begins with the epic poems attributed to Homer, composed in a literary dialect that blends Ionic and Aeolic features"
+    },
+    {
+     "term": "philosophy",
+     "text": "The archaic and classical periods produced lyric poetry, iambic poetry, tragedy, comedy, history, oratory, and philosophy"
+    },
+    {
+     "term": "Major",
+     "text": "Major authors include the historians Herodotus and Thucydides, the tragedians Aeschylus, Sophocles, and Euripides, the comedian Aristophanes…"
+    },
+    {
+     "term": "Attic",
+     "text": "Attic prose became the model for later Greek writing, while the Koine of the Hellenistic period carried Greek literature into the Roman…"
+    }
+   ],
+   "src": "Literature and major authors",
+   "narration": "Ancient Greek literature begins with the epic poems attributed to Homer, composed in a literary dialect that blends Ionic and Aeolic features. The archaic and classical periods produced lyric poetry, iambic poetry, tragedy, comedy, history, oratory, and philosophy."
+  },
+  {
+   "type": "bullets",
+   "title": "Influence on other languages",
+   "bullets": [
+    {
+     "term": "Ancient Greek",
+     "text": "Ancient Greek vocabulary entered Latin through contact in southern Italy and Sicily and later through scholarly borrowing"
+    },
+    {
+     "term": "European",
+     "text": "Many scientific, medical, and philosophical terms in European languages are derived from Ancient Greek roots…"
+    },
+    {
+     "term": "Gothic",
+     "text": "The Greek alphabet served as the model for the Gothic, Cyrillic, and Armenian scripts"
+    },
+    {
+     "term": "Modern Greek",
+     "text": "Modern Greek is the direct descendant of Ancient Greek, developing through Koine, Medieval Greek, and early Modern Greek stages…"
+    }
+   ],
+   "src": "Influence on other languages",
+   "narration": "Ancient Greek vocabulary entered Latin through contact in southern Italy and Sicily and later through scholarly borrowing. Many scientific, medical, and philosophical terms in European languages are derived from Ancient Greek roots, often transmitted through Latin or directly in the modern period."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Ancient Greek is an Indo-European language that was spoken in the Greek world from approximately the ninth century BCE until the sixth…",
+    "Ancient Greek was not a single uniform language but a collection of regional dialects",
+    "The earliest surviving Greek writing appears in the Linear B script, used for Mycenaean Greek in the Late Bronze Age"
+   ],
+   "narration": "Ancient Greek is an Indo-European language that was spoken in the Greek world from approximately the ninth century BCE until the sixth century CE. It developed from earlier forms of Greek attested in the Linear B script and became the medium of a major literary, philosophical, and scientific tradition."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:41",
+  "tries": 0,
+  "noquiz": true
+ }
+}

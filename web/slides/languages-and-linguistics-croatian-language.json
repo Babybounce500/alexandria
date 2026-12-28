@@ -1,0 +1,226 @@
+{
+ "v": 1,
+ "id": "languages-and-linguistics-croatian-language",
+ "title": "Croatian Language",
+ "hook": "Croatian is a South Slavic language spoken mainly in Croatia, where it is the official language, and by Croatian communities in Bosnia and Herzegovina, Serbia and abroad",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1100",
+     "label": "script around the year"
+    },
+    {
+     "value": "1991",
+     "label": "and after independence in it became the sole official"
+    },
+    {
+     "value": "2017",
+     "label": "writers and linguists in , states that Croatian, Serbian"
+    },
+    {
+     "value": "2013",
+     "label": "the European Union in , making Croatian one of"
+    }
+   ],
+   "narration": "Croatian is a South Slavic language spoken mainly in Croatia, where it is the official language, and by Croatian communities in Bosnia and Herzegovina, Serbia and abroad."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Croatian Language",
+   "text": "Croatian is a South Slavic language spoken mainly in Croatia, where it is the official language, and by Croatian communities in Bosnia and Herzegovina, Serbia and abroad",
+   "src": "",
+   "narration": "Croatian is a South Slavic language spoken mainly in Croatia, where it is the official language, and by Croatian communities in Bosnia and Herzegovina, Serbia and abroad."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1100",
+     "what": "The earliest surviving Croatian texts date from the eleventh and twelfth centuries, including the Baška tablet…"
+    },
+    {
+     "when": "1991",
+     "what": "In the twentieth century, Croatian was one of the official languages of Yugoslavia…"
+    },
+    {
+     "when": "2017",
+     "what": "The Declaration on the Common Language, signed by writers and linguists in 2017, states that Croatian, Serbian…"
+    },
+    {
+     "when": "2013",
+     "what": "Croatia joined the European Union in 2013, making Croatian one of its official languages…"
+    }
+   ],
+   "narration": "Croatian is a South Slavic language spoken mainly in Croatia, where it is the official language, and by Croatian communities in Bosnia and Herzegovina, Serbia and abroad."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Croatian",
+     "text": "Croatian is a South Slavic language spoken mainly in Croatia, where it is the official language…"
+    },
+    {
+     "term": "Indo-European",
+     "text": "It belongs to the Indo-European family and uses the Latin alphabet with diacritics such as č, ž and š"
+    },
+    {
+     "term": "Shtokavian",
+     "text": "Its standard form is based on the Shtokavian dialect, one of three traditional dialect groups named for their word for “what.” Croatian…"
+    }
+   ],
+   "src": "",
+   "narration": "Croatian is a South Slavic language spoken mainly in Croatia, where it is the official language, and by Croatian communities in Bosnia and Herzegovina, Serbia and abroad."
+  },
+  {
+   "type": "bullets",
+   "title": "Dialects and the standard language",
+   "bullets": [
+    {
+     "term": "Croatian",
+     "text": "Croatian traditionally divides into three dialect groups: Shtokavian, Chakavian and Kajkavian, named for their words for “what” — što…"
+    },
+    {
+     "term": "Shtokavian",
+     "text": "Shtokavian covers most of Croatia and forms the basis of the standard language taught in schools and used in the media"
+    },
+    {
+     "term": "Chakavian",
+     "text": "Chakavian is spoken along the Adriatic coast and islands, while Kajkavian is found in the north and northwest, including around Zagreb"
+    },
+    {
+     "term": "pronunciation",
+     "text": "These dialects differ not only in vocabulary but in pronunciation and some grammatical forms"
+    }
+   ],
+   "src": "Dialects and the standard language",
+   "narration": "Croatian traditionally divides into three dialect groups: Shtokavian, Chakavian and Kajkavian, named for their words for “what” — što, ča and kaj respectively. Shtokavian covers most of Croatia and forms the basis of the standard language taught in schools and used in the media."
+  },
+  {
+   "type": "bullets",
+   "title": "Alphabet and spelling",
+   "bullets": [
+    {
+     "term": "Croatian",
+     "text": "Croatian uses the Latin alphabet with thirty letters, including č, ć, dž, đ, lj, nj, š and ž"
+    },
+    {
+     "term": "Each",
+     "text": "Each letter generally represents one sound, so spelling closely follows pronunciation"
+    },
+    {
+     "term": "alphabetical",
+     "text": "The letter đ, for example, represents a voiced palatal affricate, while lj and nj are treated as single letters in alphabetical order"
+    },
+    {
+     "term": "Croatian",
+     "text": "Before the nineteenth century, Croatian texts also appeared in Glagolitic and Cyrillic scripts, especially in coastal and religious contexts"
+    }
+   ],
+   "src": "Alphabet and spelling",
+   "narration": "Croatian uses the Latin alphabet with thirty letters, including č, ć, dž, đ, lj, nj, š and ž. Each letter generally represents one sound, so spelling closely follows pronunciation."
+  },
+  {
+   "type": "bullets",
+   "title": "Grammar and vocabulary",
+   "bullets": [
+    {
+     "term": "Croatian",
+     "text": "Croatian nouns have three genders — masculine, feminine and neuter — and seven cases…"
+    },
+    {
+     "term": "Verbs",
+     "text": "Verbs conjugate for person, number, tense, mood and aspect, with most verbs existing in perfective and imperfective pairs that show whether an…"
+    },
+    {
+     "term": "Slavic",
+     "text": "The vocabulary is largely Slavic, with layers of loanwords from German, Hungarian, Italian and Turkish reflecting centuries of contact"
+    },
+    {
+     "term": "Coastal",
+     "text": "Coastal vocabulary shows strong Italian influence, while Slavonia and the east retain more Hungarian and Turkish words"
+    }
+   ],
+   "src": "Grammar and vocabulary",
+   "narration": "Croatian nouns have three genders — masculine, feminine and neuter — and seven cases, which mark the role of a word in a sentence through endings rather than word order alone."
+  },
+  {
+   "type": "bullets",
+   "title": "History and codification",
+   "bullets": [
+    {
+     "term": "Croatian",
+     "text": "The earliest surviving Croatian texts date from the eleventh and twelfth centuries, including the Baška tablet…"
+    },
+    {
+     "term": "Croatian",
+     "text": "During the Austro-Hungarian period, Croatian competed with German and Hungarian in administration and education"
+    },
+    {
+     "term": "Shtokavian",
+     "text": "The Illyrian movement of the 1830s to 1860s promoted a unified literary language based on Shtokavian and encouraged the use of Croatian…"
+    },
+    {
+     "term": "Croatian",
+     "text": "In the twentieth century, Croatian was one of the official languages of Yugoslavia…"
+    }
+   ],
+   "src": "History and codification",
+   "narration": "The earliest surviving Croatian texts date from the eleventh and twelfth centuries, including the Baška tablet, a stone inscription from the island of Krk written in Glagolitic script around the year 1100."
+  },
+  {
+   "type": "bullets",
+   "title": "Croatian today",
+   "bullets": [
+    {
+     "term": "Croatian",
+     "text": "Croatian is the language of instruction in Croatian schools and universities and the working language of the national parliament, courts and media"
+    },
+    {
+     "term": "Croatia",
+     "text": "Croatia joined the European Union in 2013, making Croatian one of its official languages, with EU legislation translated into it"
+    },
+    {
+     "term": "Emigrant",
+     "text": "Emigrant communities in Germany, Canada, Australia and elsewhere maintain Croatian through Saturday schools, churches and cultural associations"
+    },
+    {
+     "term": "Croatian",
+     "text": "In Bosnia and Herzegovina, Croatian is one of three official languages alongside Bosnian and Serbian…"
+    }
+   ],
+   "src": "Croatian today",
+   "narration": "Croatian is the language of instruction in Croatian schools and universities and the working language of the national parliament, courts and media. Croatia joined the European Union in 2013, making Croatian one of its official languages, with EU legislation translated into it."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The earliest surviving Croatian texts date from the eleventh and twelfth centuries, including the Baška tablet, a stone inscription from the island of Krk written in Glagolitic script around the year ____.",
+   "answer": "1100 - The earliest surviving Croatian texts date from the eleventh and twelfth centuries, including the Baška tablet, a stone inscription from the island of Krk written in Glagolitic script around the…",
+   "src": "History and codification",
+   "narration": "The earliest surviving Croatian texts date from the eleventh and twelfth centuries, including the Baška tablet, a stone inscription from the island of Krk written in Glagolitic script around the year 1100."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Croatian is a South Slavic language spoken mainly in Croatia, where it is the official language…",
+    "Croatian traditionally divides into three dialect groups: Shtokavian, Chakavian and Kajkavian, named for their words for “what” — što…",
+    "Croatian uses the Latin alphabet with thirty letters, including č, ć, dž, đ, lj, nj, š and ž"
+   ],
+   "narration": "Croatian is a South Slavic language spoken mainly in Croatia, where it is the official language, and by Croatian communities in Bosnia and Herzegovina, Serbia and abroad."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 01:13:23",
+  "tries": 0,
+  "noquiz": false
+ }
+}

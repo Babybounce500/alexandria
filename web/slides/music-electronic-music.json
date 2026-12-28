@@ -1,0 +1,253 @@
+{
+ "v": 1,
+ "id": "music-electronic-music",
+ "title": "Electronic Music",
+ "hook": "Electronic music is music created using electronic musical instruments, digital devices, or circuitry-based technology",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1928",
+     "label": "Martenot in France in , and the trautonium, developed"
+    },
+    {
+     "value": "1951",
+     "label": "German Radio, established in , where they synthesized sounds"
+    },
+    {
+     "value": "1968",
+     "label": "Switched-On Bach, released in , demonstrated the synthesizer’s ability"
+    },
+    {
+     "value": "1983",
+     "label": "DX7 synthesizer, released in"
+    },
+    {
+     "value": "808",
+     "label": "as the Roland TR- and TR-909 and the TB-303"
+    }
+   ],
+   "narration": "Electronic music is music created using electronic musical instruments, digital devices, or circuitry-based technology. It encompasses a broad range of styles, from experimental art music to popular dance genres, and is distinguished by the use of sound synthesis, signal processing, and electronic reproduction rather than solely acoustic sound production."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Electronic Music",
+   "text": "Electronic music is music created using electronic musical instruments, digital devices, or circuitry-based technology",
+   "src": "",
+   "narration": "Electronic music is music created using electronic musical instruments, digital devices, or circuitry-based technology. It encompasses a broad range of styles, from experimental art music to popular dance genres, and is distinguished by the use of sound synthesis, signal processing, and electronic reproduction rather than solely acoustic sound production."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1928",
+     "what": "Other early electronic instruments included the ondes Martenot, invented by Maurice Martenot in France in 1928…"
+    },
+    {
+     "when": "1951",
+     "what": "At the same time, composers in Cologne, Germany, including Karlheinz Stockhausen…"
+    },
+    {
+     "when": "1968",
+     "what": "Wendy Carlos’s album Switched-On Bach, released in 1968, demonstrated the synthesizer’s ability to perform classical repertoire and brought…"
+    },
+    {
+     "when": "1983",
+     "what": "Frequency modulation synthesis, developed by John Chowning at Stanford University…"
+    }
+   ],
+   "narration": "Electronic music is music created using electronic musical instruments, digital devices, or circuitry-based technology. It encompasses a broad range of styles, from experimental art music to popular dance genres, and is distinguished by the use of sound synthesis, signal processing, and electronic reproduction rather than solely acoustic sound production."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Electronic",
+     "text": "Electronic music is music created using electronic musical instruments, digital devices, or circuitry-based technology"
+    },
+    {
+     "term": "experimental",
+     "text": "It encompasses a broad range of styles, from experimental art music to popular dance genres…"
+    },
+    {
+     "term": "Europe",
+     "text": "The field developed through the work of composers, engineers, and producers across Europe, North America, and Japan during the twentieth century"
+    }
+   ],
+   "src": "",
+   "narration": "Electronic music is music created using electronic musical instruments, digital devices, or circuitry-based technology. It encompasses a broad range of styles, from experimental art music to popular dance genres, and is distinguished by the use of sound synthesis, signal processing, and electronic reproduction rather than solely acoustic sound production."
+  },
+  {
+   "type": "bullets",
+   "title": "Early electronic instruments",
+   "bullets": [
+    {
+     "term": "amplification",
+     "text": "Before the widespread availability of electronic amplification, inventors experimented with devices that generated sound electrically"
+    },
+    {
+     "term": "Thaddeus Cahill",
+     "text": "The telharmonium, developed by Thaddeus Cahill in the United States in the late nineteenth century…"
+    },
+    {
+     "term": "Léon Theremin",
+     "text": "In the 1920s, Léon Theremin in the Soviet Union created the theremin, an instrument played without physical contact by moving the hands…"
+    },
+    {
+     "term": "Other",
+     "text": "Other early electronic instruments included the ondes Martenot, invented by Maurice Martenot in France in 1928, and the trautonium…"
+    }
+   ],
+   "src": "Early electronic instruments",
+   "narration": "Before the widespread availability of electronic amplification, inventors experimented with devices that generated sound electrically. The telharmonium, developed by Thaddeus Cahill in the United States in the late nineteenth century, produced tones using dynamos and transmitted them over telephone lines."
+  },
+  {
+   "type": "bullets",
+   "title": "Tape music and musique concrète",
+   "bullets": [
+    {
+     "term": "World War II",
+     "text": "The introduction of magnetic tape recording after World War II enabled composers to record, edit, and manipulate sound directly"
+    },
+    {
+     "term": "Pierre Schaeffer",
+     "text": "In Paris, Pierre Schaeffer developed musique concrète beginning in the late 1940s, using recorded sounds from everyday sources, musical instruments…"
+    },
+    {
+     "term": "Cologne",
+     "text": "At the same time, composers in Cologne, Germany, including Karlheinz Stockhausen, worked at the Studio for Electronic Music of the West German…"
+    },
+    {
+     "term": "Luciano Berio and Bruno Maderna",
+     "text": "In Milan, Luciano Berio and Bruno Maderna founded the Studio di Fonologia in the 1950s, contributing to the development of electronic composition…"
+    }
+   ],
+   "src": "Tape music and musique concrète",
+   "narration": "The introduction of magnetic tape recording after World War II enabled composers to record, edit, and manipulate sound directly. In Paris, Pierre Schaeffer developed musique concrète beginning in the late 1940s, using recorded sounds from everyday sources, musical instruments, and the human body, which were then transformed through techniques such as reversal, speed variation, and splicing."
+  },
+  {
+   "type": "bullets",
+   "title": "Voltage-controlled synthesizers",
+   "bullets": [
+    {
+     "term": "voltage-controlled",
+     "text": "The 1960s saw the emergence of voltage-controlled analog synthesizers, which allowed musicians to shape sound using modules such as oscillators, amplifiers…"
+    },
+    {
+     "term": "Robert Moog",
+     "text": "Robert Moog in the United States and Don Buchla in California developed influential modular synthesizer systems during this period"
+    },
+    {
+     "term": "Wendy Carlos’s",
+     "text": "Wendy Carlos’s album Switched-On Bach, released in 1968, demonstrated the synthesizer’s ability to perform classical repertoire and brought electronic instruments to a…"
+    },
+    {
+     "term": "Electronic Music Studios",
+     "text": "In the United Kingdom, the Electronic Music Studios (EMS), founded by Peter Zinovieff and others, produced the VCS 3…"
+    }
+   ],
+   "src": "Voltage-controlled synthesizers",
+   "narration": "The 1960s saw the emergence of voltage-controlled analog synthesizers, which allowed musicians to shape sound using modules such as oscillators, amplifiers, and filters connected by patch cables."
+  },
+  {
+   "type": "bullets",
+   "title": "Digital synthesis and computer music",
+   "bullets": [
+    {
+     "term": "Advances",
+     "text": "Advances in computing during the 1970s and 1980s introduced digital synthesis methods"
+    },
+    {
+     "term": "Frequency",
+     "text": "Frequency modulation synthesis, developed by John Chowning at Stanford University, was licensed to Yamaha and became the basis for the DX7 synthesizer…"
+    },
+    {
+     "term": "MIDI",
+     "text": "The Musical Instrument Digital Interface (MIDI), introduced in the early 1980s, established a standard protocol for electronic instruments and computers to communicate…"
+    },
+    {
+     "term": "Personal",
+     "text": "Personal computers and digital audio workstations later made recording, editing, and mixing accessible outside professional studios"
+    }
+   ],
+   "src": "Digital synthesis and computer music",
+   "narration": "Advances in computing during the 1970s and 1980s introduced digital synthesis methods. Frequency modulation synthesis, developed by John Chowning at Stanford University, was licensed to Yamaha and became the basis for the DX7 synthesizer, released in 1983."
+  },
+  {
+   "type": "bullets",
+   "title": "Popular electronic genres",
+   "bullets": [
+    {
+     "term": "Electronic",
+     "text": "Electronic instruments entered popular music through progressive rock, disco, and synth-pop in the 1970s and 1980s"
+    },
+    {
+     "term": "Kraftwerk",
+     "text": "Kraftwerk in Germany used drum machines and synthesizers to create rhythmically precise electronic pop…"
+    },
+    {
+     "term": "Juan Atkins",
+     "text": "In Detroit, Juan Atkins, Derrick May, and Kevin Saunderson developed techno in the mid-to-late 1980s…"
+    },
+    {
+     "term": "House",
+     "text": "House music emerged in Chicago around the same period, built around drum machines such as the Roland TR-808 and TR-909 and the…"
+    }
+   ],
+   "src": "Popular electronic genres",
+   "narration": "Electronic instruments entered popular music through progressive rock, disco, and synth-pop in the 1970s and 1980s. Kraftwerk in Germany used drum machines and synthesizers to create rhythmically precise electronic pop, while artists such as Giorgio Moroder in Italy pioneered electronic disco production."
+  },
+  {
+   "type": "bullets",
+   "title": "Production and performance",
+   "bullets": [
+    {
+     "term": "Contemporary",
+     "text": "Contemporary electronic music production typically involves digital audio workstations, software synthesizers, samplers, and effects processors"
+    },
+    {
+     "term": "Artists",
+     "text": "Artists may compose entirely in the studio or perform live using laptops, MIDI controllers, and modular systems"
+    },
+    {
+     "term": "Live",
+     "text": "Live electronic music ranges from DJ sets using turntables and mixers to improvisational performances with custom-built electronic instruments"
+    },
+    {
+     "term": "continues",
+     "text": "The field continues to intersect with sound art, film scoring, video game music, and academic research in computer music"
+    }
+   ],
+   "src": "Production and performance",
+   "narration": "Contemporary electronic music production typically involves digital audio workstations, software synthesizers, samplers, and effects processors. Artists may compose entirely in the studio or perform live using laptops, MIDI controllers, and modular systems."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Other early electronic instruments included the ondes Martenot, invented by Maurice Martenot in France in ____, and the trautonium, developed by Friedrich Trautwein in Germany around 1930.",
+   "answer": "1928 - Other early electronic instruments included the ondes Martenot, invented by Maurice Martenot in France in 1928, and the trautonium, developed by Friedrich Trautwein in Germany around 1930",
+   "src": "Early electronic instruments",
+   "narration": "Before the widespread availability of electronic amplification, inventors experimented with devices that generated sound electrically. The telharmonium, developed by Thaddeus Cahill in the United States in the late nineteenth century, produced tones using dynamos and transmitted them over telephone lines."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Electronic music is music created using electronic musical instruments, digital devices, or circuitry-based technology",
+    "Before the widespread availability of electronic amplification, inventors experimented with devices that generated sound electrically",
+    "The introduction of magnetic tape recording after World War II enabled composers to record, edit, and manipulate sound directly"
+   ],
+   "narration": "Electronic music is music created using electronic musical instruments, digital devices, or circuitry-based technology. It encompasses a broad range of styles, from experimental art music to popular dance genres, and is distinguished by the use of sound synthesis, signal processing, and electronic reproduction rather than solely acoustic sound production."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:12",
+  "tries": 0
+ }
+}

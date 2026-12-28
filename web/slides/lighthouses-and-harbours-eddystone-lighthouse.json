@@ -1,0 +1,237 @@
+{
+ "v": 1,
+ "id": "lighthouses-and-harbours-eddystone-lighthouse",
+ "title": "Eddystone Lighthouse",
+ "hook": "The Eddystone Lighthouse stands on the Eddystone Rocks, a reef about fourteen miles south of Plymouth in Devon, England",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1698",
+     "label": "occupied the site since , each destroyed or replaced"
+    },
+    {
+     "value": "1882",
+     "label": "present tower dates from and remains in service"
+    },
+    {
+     "value": "1696",
+     "label": "on the reef between and 1698"
+    },
+    {
+     "value": "1703",
+     "label": "the Great Storm of swept the tower away on"
+    },
+    {
+     "value": "1706",
+     "label": "the second tower between and 1709"
+    }
+   ],
+   "narration": "The Eddystone Lighthouse stands on the Eddystone Rocks, a reef about fourteen miles south of Plymouth in Devon, England. Four separate towers have occupied the site since 1698, each destroyed or replaced because of fire, storm, or structural failure."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Eddystone Lighthouse",
+   "text": "The Eddystone Lighthouse stands on the Eddystone Rocks, a reef about fourteen miles south of Plymouth in Devon, England",
+   "src": "",
+   "narration": "The Eddystone Lighthouse stands on the Eddystone Rocks, a reef about fourteen miles south of Plymouth in Devon, England. Four separate towers have occupied the site since 1698, each destroyed or replaced because of fire, storm, or structural failure."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1698",
+     "what": "Four separate towers have occupied the site since 1698, each destroyed or replaced because of fire, storm…"
+    },
+    {
+     "when": "1882",
+     "what": "The present tower dates from 1882 and remains in service"
+    },
+    {
+     "when": "1696",
+     "what": "Henry Winstanley, a painter and engineer from Essex, built the first lighthouse on the reef between 1696 and…"
+    },
+    {
+     "when": "1703",
+     "what": "Winstanley claimed he would shelter in it during the greatest storm…"
+    },
+    {
+     "when": "1706",
+     "what": "John Rudyerd, a silk mercer from London, built the second tower between 1706 and 1709"
+    },
+    {
+     "when": "1755",
+     "what": "On 2 December 1755 a fire broke out in the lantern, probably from a spark, and the keeper…"
+    }
+   ],
+   "narration": "The Eddystone Lighthouse stands on the Eddystone Rocks, a reef about fourteen miles south of Plymouth in Devon, England. Four separate towers have occupied the site since 1698, each destroyed or replaced because of fire, storm, or structural failure."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Eddystone Rocks",
+     "text": "The Eddystone Lighthouse stands on the Eddystone Rocks, a reef about fourteen miles south of Plymouth in Devon, England"
+    },
+    {
+     "term": "Four",
+     "text": "Four separate towers have occupied the site since 1698, each destroyed or replaced because of fire, storm, or structural failure"
+    },
+    {
+     "term": "1882",
+     "text": "The present tower dates from 1882 and remains in service"
+    }
+   ],
+   "src": "",
+   "narration": "The Eddystone Lighthouse stands on the Eddystone Rocks, a reef about fourteen miles south of Plymouth in Devon, England. Four separate towers have occupied the site since 1698, each destroyed or replaced because of fire, storm, or structural failure."
+  },
+  {
+   "type": "bullets",
+   "title": "Winstanley's wooden tower",
+   "bullets": [
+    {
+     "term": "Henry Winstanley",
+     "text": "Henry Winstanley, a painter and engineer from Essex, built the first lighthouse on the reef between 1696 and 1698"
+    },
+    {
+     "term": "octagonal",
+     "text": "It was an octagonal wooden structure, about eighty feet high, decorated with carvings and lit by candles and oil lamps"
+    },
+    {
+     "term": "Winstanley",
+     "text": "Winstanley claimed he would shelter in it during the greatest storm, but the Great Storm of 1703 swept the tower away on…"
+    },
+    {
+     "term": "No",
+     "text": "No trace of the building was ever found"
+    }
+   ],
+   "src": "Winstanley's wooden tower",
+   "narration": "Henry Winstanley, a painter and engineer from Essex, built the first lighthouse on the reef between 1696 and 1698. It was an octagonal wooden structure, about eighty feet high, decorated with carvings and lit by candles and oil lamps."
+  },
+  {
+   "type": "bullets",
+   "title": "Rudyerd's timber replacement",
+   "bullets": [
+    {
+     "term": "John Rudyerd",
+     "text": "John Rudyerd, a silk mercer from London, built the second tower between 1706 and 1709"
+    },
+    {
+     "term": "projections",
+     "text": "He used wood again, but covered the exterior with iron plates and removed the ornate projections that had caught the wind"
+    },
+    {
+     "term": "twenty-four",
+     "text": "The light came from twenty-four candles, and the tower survived for more than forty years"
+    },
+    {
+     "term": "December",
+     "text": "On 2 December 1755 a fire broke out in the lantern, probably from a spark, and the keeper, Henry Hall…"
+    }
+   ],
+   "src": "Rudyerd's timber replacement",
+   "narration": "John Rudyerd, a silk mercer from London, built the second tower between 1706 and 1709. He used wood again, but covered the exterior with iron plates and removed the ornate projections that had caught the wind."
+  },
+  {
+   "type": "bullets",
+   "title": "Smeaton's stone revolution",
+   "bullets": [
+    {
+     "term": "John Smeaton",
+     "text": "John Smeaton, a civil engineer from Leeds, began work on the third tower in 1756 and completed it in 1759"
+    },
+    {
+     "term": "Portland",
+     "text": "He rejected timber and built from Portland stone, using dovetail joints and quick-setting hydraulic lime so that each block locked into the…"
+    },
+    {
+     "term": "thousand",
+     "text": "The tower was about seventy feet high, curved inward as it rose, and weighed roughly two thousand tons"
+    },
+    {
+     "term": "Bell Rock",
+     "text": "It stood for 120 years and became the model for most later rock lighthouses, including Bell Rock"
+    }
+   ],
+   "src": "Smeaton's stone revolution",
+   "narration": "John Smeaton, a civil engineer from Leeds, began work on the third tower in 1756 and completed it in 1759. He rejected timber and built from Portland stone, using dovetail joints and quick-setting hydraulic lime so that each block locked into the reef and into its neighbours."
+  },
+  {
+   "type": "bullets",
+   "title": "Stevenson's successor",
+   "bullets": [
+    {
+     "term": "Smeaton's",
+     "text": "By the 1870s the reef beneath Smeaton's tower had eroded, and cracks appeared in the stonework"
+    },
+    {
+     "term": "James Douglass",
+     "text": "James Douglass, engineer to Trinity House, designed the fourth tower, built from 1879 to 1882 on an adjacent part of the reef"
+    },
+    {
+     "term": "Cornish",
+     "text": "It used Cornish granite, again dovetailed, and rose to about 133 feet"
+    },
+    {
+     "term": "Smeaton's",
+     "text": "Smeaton's tower was left standing as a ruin, and its upper section was later re-erected on Plymouth Hoe as a memorial"
+    }
+   ],
+   "src": "Stevenson's successor",
+   "narration": "By the 1870s the reef beneath Smeaton's tower had eroded, and cracks appeared in the stonework. James Douglass, engineer to Trinity House, designed the fourth tower, built from 1879 to 1882 on an adjacent part of the reef."
+  },
+  {
+   "type": "bullets",
+   "title": "Light and keepers",
+   "bullets": [
+    {
+     "term": "first-order",
+     "text": "The fourth tower originally burned oil in a large first-order fixed optic, later replaced by a rotating apparatus and then by electric…"
+    },
+    {
+     "term": "1982",
+     "text": "It was automated in 1982, ending more than two centuries of resident keepers"
+    },
+    {
+     "term": "Trinity House",
+     "text": "Trinity House still maintains it, and its white flash can be seen about seventeen nautical miles away"
+    },
+    {
+     "term": "interlocking",
+     "text": "The Eddystone site shows how lighthouse design moved from decorated timber to interlocking stone, and finally to unmanned electric operation"
+    }
+   ],
+   "src": "Light and keepers",
+   "narration": "The fourth tower originally burned oil in a large first-order fixed optic, later replaced by a rotating apparatus and then by electric light in 1959."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Henry Winstanley, a painter and engineer from Essex, built the first lighthouse on the reef between ____ and 1698.",
+   "answer": "1696 - Henry Winstanley, a painter and engineer from Essex, built the first lighthouse on the reef between 1696 and 1698",
+   "src": "Winstanley's wooden tower",
+   "narration": "Henry Winstanley, a painter and engineer from Essex, built the first lighthouse on the reef between 1696 and 1698. It was an octagonal wooden structure, about eighty feet high, decorated with carvings and lit by candles and oil lamps."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Eddystone Lighthouse stands on the Eddystone Rocks, a reef about fourteen miles south of Plymouth in Devon, England",
+    "Henry Winstanley, a painter and engineer from Essex, built the first lighthouse on the reef between 1696 and 1698",
+    "John Rudyerd, a silk mercer from London, built the second tower between 1706 and 1709"
+   ],
+   "narration": "The Eddystone Lighthouse stands on the Eddystone Rocks, a reef about fourteen miles south of Plymouth in Devon, England. Four separate towers have occupied the site since 1698, each destroyed or replaced because of fire, storm, or structural failure."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:20",
+  "tries": 0
+ }
+}

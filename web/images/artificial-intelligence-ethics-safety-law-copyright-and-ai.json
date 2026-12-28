@@ -1,0 +1,62 @@
+{
+ "id": "artificial-intelligence-ethics-safety-law-copyright-and-ai",
+ "title": "Copyright and AI",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T17:25:05Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Artificial_intelligence_and_copyright",
+ "wikipediaTitle": "Artificial intelligence and copyright",
+ "file": "File:Anne Graham Lotz (October 2008).jpg",
+ "w": 960,
+ "h": 1433,
+ "license": "CC BY-SA 3.0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Anne_Graham_Lotz_%28October_2008%29.jpg/960px-Anne_Graham_Lotz_%28October_2008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Anne_Graham_Lotz_%28October_2008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+ "usageTerms": "Creative Commons Attribution-Share Alike 3.0",
+ "author": "AnGeL Ministries",
+ "credit": "Transferred from en.wikipedia to Commons by Innotata. using CommonsHelper., (Original text: AnGeL Ministries)",
+ "description": "Anne Graham Lotz",
+ "date": "2008-10",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: AnGeL Ministries, CC BY-SA 3.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Anne_Graham_Lotz_(October_2008).jpg",
+ "origW": 1627,
+ "origH": 2428,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": null,
+ "more": [
+  {
+   "file": "File:Macaca nigra self-portrait large.jpg",
+   "w": 960,
+   "h": 1329,
+   "license": "Public domain",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Macaca_nigra_self-portrait_large.jpg/960px-Macaca_nigra_self-portrait_large.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Macaca_nigra_self-portrait_large.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "",
+   "usageTerms": "Public domain",
+   "author": "Self-portrait by the depicted Macaca nigra female. See article.",
+   "credit": "Wtop.com (archive; cropped and denoised by uploader)",
+   "description": "Portrait of a female Macaca nigra (Celebes crested macaque) in North Sulawesi, Indonesia, who triggered photographer David Slater's camera.",
+   "date": "Taken in 2011, 4 July 2011 (according to Exif data)",
+   "attributionRequired": "false",
+   "attributionText": "Foto/Bild: Self-portrait by the depicted Macaca nigra female. See article., Public domain, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Macaca_nigra_self-portrait_large.jpg",
+   "origW": 2912,
+   "origH": 4030,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Ann graham lotz stable diffusion.webp",
+   "reason": "Restrictions: ai",
+   "license": "Public domain"
+  },
+  {
+   "file": "File:Astronaut Riding a Horse Picasso and Juan Gris (FLUX 1.1 Pro).webp",
+   "reason": "Restrictions: ai",
+   "license": "Public domain"
+  }
+ ]
+}

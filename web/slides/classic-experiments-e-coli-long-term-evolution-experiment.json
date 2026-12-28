@@ -1,0 +1,198 @@
+{
+ "v": 1,
+ "id": "classic-experiments-e-coli-long-term-evolution-experiment",
+ "title": "E. coli Long-Term Evolution Experiment",
+ "hook": "The E. coli Long-Term Evolution Experiment watches bacteria change over thousands of generations",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1988",
+     "label": "Begun in by Richard Lenski at Michigan"
+    },
+    {
+     "value": "2016",
+     "label": "By the lines had passed 65,000"
+    },
+    {
+     "value": "500",
+     "label": "populations are frozen every generations, scientists can thaw an"
+    },
+    {
+     "value": "31,500",
+     "label": "Around generation , one population, Ara-3, evolved"
+    }
+   ],
+   "narration": "The E. coli Long-Term Evolution Experiment watches bacteria change over thousands of generations. Begun in 1988 by Richard Lenski at Michigan State University, it follows twelve populations descended from a single strain of Escherichia coli, a common gut bacterium."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "E. coli Long-Term Evolution Experiment",
+   "text": "The E. coli Long-Term Evolution Experiment watches bacteria change over thousands of generations",
+   "src": "",
+   "narration": "The E. coli Long-Term Evolution Experiment watches bacteria change over thousands of generations. Begun in 1988 by Richard Lenski at Michigan State University, it follows twelve populations descended from a single strain of Escherichia coli, a common gut bacterium."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Long-Term Evolution Experiment",
+     "text": "The E. coli Long-Term Evolution Experiment watches bacteria change over thousands of generations"
+    },
+    {
+     "term": "Begun",
+     "text": "Begun in 1988 by Richard Lenski at Michigan State University, it follows twelve populations descended from a single strain of Escherichia coli…"
+    },
+    {
+     "term": "Each",
+     "text": "Each population grows in a flask of sugar broth and is transferred daily to fresh medium"
+    },
+    {
+     "term": "observations",
+     "text": "It is one of the longest direct observations of evolution in action"
+    }
+   ],
+   "src": "",
+   "narration": "The E. coli Long-Term Evolution Experiment watches bacteria change over thousands of generations. Begun in 1988 by Richard Lenski at Michigan State University, it follows twelve populations descended from a single strain of Escherichia coli, a common gut bacterium."
+  },
+  {
+   "type": "bullets",
+   "title": "Twelve flasks, one ancestor",
+   "bullets": [
+    {
+     "term": "Lenski",
+     "text": "Lenski started all twelve populations from one clone of Escherichia coli, so every bacterium shared the same genome at the outset"
+    },
+    {
+     "term": "Each",
+     "text": "Each day about one percent of each culture is moved into a flask with fresh glucose-limited medium…"
+    },
+    {
+     "term": "2016",
+     "text": "By 2016 the lines had passed 65,000 generations"
+    },
+    {
+     "term": "Because",
+     "text": "Because the populations are frozen every 500 generations, scientists can thaw an ancestor and compete it directly against its descendants"
+    }
+   ],
+   "src": "Twelve flasks, one ancestor",
+   "narration": "Lenski started all twelve populations from one clone of Escherichia coli, so every bacterium shared the same genome at the outset. Each day about one percent of each culture is moved into a flask with fresh glucose-limited medium, producing roughly six to seven generations per day."
+  },
+  {
+   "type": "bullets",
+   "title": "Fitness rises and slows",
+   "bullets": [
+    {
+     "term": "All",
+     "text": "All twelve populations grew faster over time, but the rate of improvement slowed as generations accumulated"
+    },
+    {
+     "term": "power-law",
+     "text": "The pattern fits a power-law model, meaning gains were large early on and smaller later"
+    },
+    {
+     "term": "2016",
+     "text": "By 2016 some populations had roughly doubled their growth rate compared with the ancestor"
+    },
+    {
+     "term": "Whole-genome",
+     "text": "Whole-genome sequencing showed that most beneficial mutations hit the same genes across populations, yet the exact DNA changes differed"
+    }
+   ],
+   "src": "Fitness rises and slows",
+   "narration": "All twelve populations grew faster over time, but the rate of improvement slowed as generations accumulated. The pattern fits a power-law model, meaning gains were large early on and smaller later."
+  },
+  {
+   "type": "bullets",
+   "title": "The citrate surprise",
+   "bullets": [
+    {
+     "term": "Around",
+     "text": "Around generation 31,500, one population, Ara-3, evolved the ability to use citrate…"
+    },
+    {
+     "term": "citrate-using",
+     "text": "The change required more than one mutation: an early potentiating mutation made the later citrate-using mutation possible"
+    },
+    {
+     "term": "researchers",
+     "text": "When researchers replayed evolution from frozen ancestors, only some replays produced citrate users, showing that history and chance matter"
+    },
+    {
+     "term": "population",
+     "text": "The new trait opened a new food source and caused the population to grow much larger"
+    }
+   ],
+   "src": "The citrate surprise",
+   "narration": "Around generation 31,500, one population, Ara-3, evolved the ability to use citrate, a chemical in the broth that E. coli normally cannot consume in oxygen-rich conditions."
+  },
+  {
+   "type": "bullets",
+   "title": "What the experiment shows and what it does not",
+   "bullets": [
+    {
+     "term": "spontaneously",
+     "text": "The work demonstrates that adaptation can be observed directly, that beneficial mutations arise spontaneously…"
+    },
+    {
+     "term": "Escherichia",
+     "text": "It does not show the origin of a new species, since all lines remain Escherichia coli, nor does it mimic natural conditions…"
+    },
+    {
+     "term": "Critics",
+     "text": "Critics have asked whether the citrate trait is truly new, but genetic evidence confirms a novel regulatory change that switched on an…"
+    }
+   ],
+   "src": "What the experiment shows and what it does not",
+   "narration": "The work demonstrates that adaptation can be observed directly, that beneficial mutations arise spontaneously, and that complex traits can evolve through multiple steps. It does not show the origin of a new species, since all lines remain Escherichia coli, nor does it mimic natural conditions, because the flasks are uniform and predators are absent."
+  },
+  {
+   "type": "bullets",
+   "title": "Still running",
+   "bullets": [
+    {
+     "term": "Michigan State University",
+     "text": "The experiment continues at Michigan State University, now under Lenski and colleagues, and remains one of the longest-running evolution studies"
+    },
+    {
+     "term": "frozen-sample",
+     "text": "It has inspired similar microbial evolution experiments elsewhere, though few match its length or its frozen-sample archive"
+    },
+    {
+     "term": "repeatability",
+     "text": "The results are used to test theories about repeatability, contingency and the limits of adaptation"
+    }
+   ],
+   "src": "Still running",
+   "narration": "The experiment continues at Michigan State University, now under Lenski and colleagues, and remains one of the longest-running evolution studies. It has inspired similar microbial evolution experiments elsewhere, though few match its length or its frozen-sample archive."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: By ____ the lines had passed 65,000 generations.",
+   "answer": "2016 - By 2016 the lines had passed 65,000 generations",
+   "src": "Twelve flasks, one ancestor",
+   "narration": "Lenski started all twelve populations from one clone of Escherichia coli, so every bacterium shared the same genome at the outset. Each day about one percent of each culture is moved into a flask with fresh glucose-limited medium, producing roughly six to seven generations per day."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The E. coli Long-Term Evolution Experiment watches bacteria change over thousands of generations",
+    "Lenski started all twelve populations from one clone of Escherichia coli, so every bacterium shared the same genome at the outset",
+    "All twelve populations grew faster over time, but the rate of improvement slowed as generations accumulated"
+   ],
+   "narration": "The E. coli Long-Term Evolution Experiment watches bacteria change over thousands of generations. Begun in 1988 by Richard Lenski at Michigan State University, it follows twelve populations descended from a single strain of Escherichia coli, a common gut bacterium."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:17",
+  "tries": 0
+ }
+}

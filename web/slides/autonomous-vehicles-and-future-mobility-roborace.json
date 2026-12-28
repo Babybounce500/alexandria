@@ -1,0 +1,134 @@
+{
+ "v": 1,
+ "id": "autonomous-vehicles-and-future-mobility-roborace",
+ "title": "Roborace",
+ "hook": "Roborace raced driverless electric cars with no human aboard, but the series never held a full championship season.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2015",
+     "label": "Year Roborace was founded by Denis Sverdlov and Alejandro Agag"
+    },
+    {
+     "value": "2017",
+     "label": "Year DevBot cars first ran in Paris during a Formula E event"
+    },
+    {
+     "value": "1,350",
+     "label": "Kilograms that Robocar weighed, approximately"
+    },
+    {
+     "value": "2020",
+     "label": "Year a planned Season Alpha was announced"
+    }
+   ],
+   "narration": "Roborace was founded in 2015 by Denis Sverdlov and Alejandro Agag. Its DevBot cars first ran in Paris in 2017. Robocar weighed about 1,350 kilograms. A planned Season Alpha was announced for 2020."
+  },
+  {
+   "type": "bullets",
+   "title": "The car and its software",
+   "bullets": [
+    {
+     "term": "DevBot",
+     "text": "The first race car, DevBot, was built by the British firm Kinetik."
+    },
+    {
+     "term": "Robocar",
+     "text": "Robocar had no cockpit, no seat and no steering wheel."
+    },
+    {
+     "term": "Nvidia Drive PX 2",
+     "text": "Each car carried an Nvidia Drive PX 2 computer capable of 24 trillion operations per second."
+    }
+   ],
+   "src": "The car and its software",
+   "narration": "The first race car, DevBot, was built by the British firm Kinetik. Robocar had no cockpit, no seat and no steering wheel. Each car carried an Nvidia Drive PX 2 computer. All teams used identical hardware, so the competition tested programming rather than engine power."
+  },
+  {
+   "type": "timeline",
+   "title": "Demonstration races",
+   "events": [
+    {
+     "when": "2017",
+     "what": "DevBot cars drove laps on the streets of Paris during a Formula E event."
+    },
+    {
+     "when": "2018",
+     "what": "At the Goodwood Festival of Speed, a Robocar climbed the hill course without a driver."
+    },
+    {
+     "when": "2019",
+     "what": "Two DevBot 2.0 cars raced side by side at the Monteblanco circuit in Spain."
+    }
+   ],
+   "src": "Demonstration races",
+   "narration": "Roborace first ran DevBot cars on the streets of Paris during a Formula E event in 2017. In 2018 a Robocar climbed the hill course at Goodwood without a driver. In 2019 two DevBot 2.0 cars raced side by side at Monteblanco in Spain. A planned Season Alpha was announced for 2020."
+  },
+  {
+   "type": "process",
+   "title": "How the races worked",
+   "steps": [
+    {
+     "head": "Model",
+     "text": "Each race used a digital twin of the circuit, updated in real time from sensor data."
+    },
+    {
+     "head": "Plan",
+     "text": "Teams wrote algorithms to plan routes and predict the motion of other cars."
+    },
+    {
+     "head": "Control",
+     "text": "Collision avoidance relied on constant radio exchange with a central race-control system."
+    }
+   ],
+   "src": "How the races worked",
+   "narration": "Each race used a digital twin of the circuit, a computer model updated in real time. Teams wrote algorithms to plan routes and predict the motion of other cars. Collision avoidance relied on constant radio exchange with race control. Because no driver could react inside the car, software faults could send a vehicle into a wall."
+  },
+  {
+   "type": "bullets",
+   "title": "Why it faded",
+   "bullets": [
+    {
+     "term": "audience",
+     "text": "Roborace struggled to attract a broadcast audience."
+    },
+    {
+     "term": "Formula E",
+     "text": "Formula E, its original partner, focused on its own championship with human drivers."
+    },
+    {
+     "term": "postponed",
+     "text": "Planned seasons were postponed repeatedly."
+    }
+   ],
+   "src": "Why it faded",
+   "narration": "Roborace struggled to attract a broadcast audience, since races without drivers offered little human drama. Formula E, its original partner, focused on its own championship with human drivers. Planned seasons were postponed repeatedly. By the early 2020s, public demonstrations had stopped."
+  },
+  {
+   "type": "quiz",
+   "question": "Why did races without drivers struggle to hold viewers?",
+   "answer": "They offered little human drama, and software errors were hard for viewers to understand.",
+   "src": "Why it faded",
+   "narration": "Think about what keeps spectators watching a race. Races without drivers offered little human drama. Software errors were also hard for viewers to understand. The lack of human drama and hard-to-follow errors weakened the audience."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Roborace raced driverless electric cars without any human aboard.",
+    "Its demonstration events ran between 2017 and 2020.",
+    "The series never held a full championship season."
+   ],
+   "narration": "Roborace raced driverless electric cars without any human aboard. Its demonstration events ran between 2017 and 2020. The series never held a full championship season."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 01:09:44",
+  "tries": 1
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "v": 1,
+ "id": "identity-access-and-security-architecture-bell-lapadula-model",
+ "title": "Bell–LaPadula model",
+ "hook": "The Bell–LaPadula model is a formal security model for controlling access to classified information",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Bell–LaPadula model",
+   "text": "The Bell–LaPadula model is a formal security model for controlling access to classified information",
+   "src": "",
+   "narration": "The Bell–LaPadula model is a formal security model for controlling access to classified information. It was developed in the early 1970s for the United States Department of Defense to keep secrets confidential by restricting how subjects such as users or processes may read and write objects such as files."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "LaPadula",
+     "text": "The Bell–LaPadula model is a formal security model for controlling access to classified information"
+    },
+    {
+     "term": "United States Department of Defense",
+     "text": "It was developed in the early 1970s for the United States Department of Defense to keep secrets confidential by restricting how subjects…"
+    },
+    {
+     "term": "unclassified",
+     "text": "The model organises information into levels such as unclassified, confidential, secret and top secret"
+    }
+   ],
+   "src": "",
+   "narration": "The Bell–LaPadula model is a formal security model for controlling access to classified information. It was developed in the early 1970s for the United States Department of Defense to keep secrets confidential by restricting how subjects such as users or processes may read and write objects such as files."
+  },
+  {
+   "type": "bullets",
+   "title": "The two rules",
+   "bullets": [
+    {
+     "term": "confidentiality",
+     "text": "The model enforces confidentiality with two rules"
+    },
+    {
+     "term": "subject's",
+     "text": "The simple security rule says a subject may read an object only if the subject's security level dominates the object's level…"
+    },
+    {
+     "term": "dominates",
+     "text": "The star property says a subject may write to an object only if the object's level dominates the subject's level"
+    },
+    {
+     "term": "Together",
+     "text": "Together these rules prevent information from flowing downward from a high level to a lower one…"
+    }
+   ],
+   "src": "The two rules",
+   "narration": "The model enforces confidentiality with two rules. The simple security rule says a subject may read an object only if the subject's security level dominates the object's level, meaning it is equal to or higher than the object's level."
+  },
+  {
+   "type": "bullets",
+   "title": "Security levels and compartments",
+   "bullets": [
+    {
+     "term": "Each",
+     "text": "Each subject and object carries a security level drawn from a hierarchy, often unclassified, confidential, secret and top secret"
+    },
+    {
+     "term": "compartments",
+     "text": "A subject may also belong to compartments, which are categories such as a specific project or country code"
+    },
+    {
+     "term": "Access",
+     "text": "Access requires both that the subject's level dominates the object's level and that the subject holds every compartment attached to the object"
+    },
+    {
+     "term": "compartment",
+     "text": "A user cleared for secret material in the nuclear compartment cannot read a top secret file in the diplomatic compartment…"
+    }
+   ],
+   "src": "Security levels and compartments",
+   "narration": "Each subject and object carries a security level drawn from a hierarchy, often unclassified, confidential, secret and top secret. A subject may also belong to compartments, which are categories such as a specific project or country code."
+  },
+  {
+   "type": "bullets",
+   "title": "Trusted subjects",
+   "bullets": [
+    {
+     "term": "property",
+     "text": "The star property blocks a subject at a high level from writing down to a low level…"
+    },
+    {
+     "term": "downgrading",
+     "text": "The model therefore allows trusted subjects, which are programs or users exempt from the star property so they can perform controlled downgrading"
+    },
+    {
+     "term": "Because",
+     "text": "Because trusted subjects bypass a core rule, their code must be reviewed carefully and their actions logged…"
+    }
+   ],
+   "src": "Trusted subjects",
+   "narration": "The star property blocks a subject at a high level from writing down to a low level, but real systems sometimes need to declassify information or move it downward deliberately."
+  },
+  {
+   "type": "bullets",
+   "title": "History",
+   "bullets": [
+    {
+     "term": "David Elliott Bell and Leonard",
+     "text": "David Elliott Bell and Leonard J. LaPadula published the model in 1973 and 1974 in reports for the Mitre Corporation under contract…"
+    },
+    {
+     "term": "time-sharing",
+     "text": "The work grew from a study of secure operating systems for military time-sharing computers…"
+    },
+    {
+     "term": "influential",
+     "text": "The model became influential in the design of secure kernels and in the evaluation criteria that later formed the basis of the…"
+    }
+   ],
+   "src": "History",
+   "narration": "David Elliott Bell and Leonard J. LaPadula published the model in 1973 and 1974 in reports for the Mitre Corporation under contract to the United States Air Force Electronic Systems Division."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and successors",
+   "bullets": [
+    {
+     "term": "confidentiality",
+     "text": "The model protects confidentiality but says nothing about integrity, so it cannot stop a low-level subject from corrupting a high-level object"
+    },
+    {
+     "term": "security",
+     "text": "It also assumes that security levels are fixed and that users do not collude across levels"
+    },
+    {
+     "term": "Clark",
+     "text": "The Biba model reverses the rules to protect integrity, while Clark–Wilson adds transaction and separation-of-duty controls for commercial data"
+    },
+    {
+     "term": "Modern",
+     "text": "Modern systems often combine confidentiality and integrity policies rather than relying on Bell–LaPadula alone"
+    }
+   ],
+   "src": "Limits and successors",
+   "narration": "The model protects confidentiality but says nothing about integrity, so it cannot stop a low-level subject from corrupting a high-level object. It also assumes that security levels are fixed and that users do not collude across levels."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: David Elliott Bell and Leonard J. LaPadula published the model in ____ and 1974 in reports for the Mitre Corporation under contract to the United States Air Force Electronic Systems Division.",
+   "answer": "1973 - David Elliott Bell and Leonard J. LaPadula published the model in 1973 and 1974 in reports for the Mitre Corporation under contract to the United States Air Force Electronic Systems…",
+   "src": "History",
+   "narration": "David Elliott Bell and Leonard J. LaPadula published the model in 1973 and 1974 in reports for the Mitre Corporation under contract to the United States Air Force Electronic Systems Division."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Bell–LaPadula model is a formal security model for controlling access to classified information",
+    "The model enforces confidentiality with two rules",
+    "Each subject and object carries a security level drawn from a hierarchy, often unclassified, confidential, secret and top secret"
+   ],
+   "narration": "The Bell–LaPadula model is a formal security model for controlling access to classified information. It was developed in the early 1970s for the United States Department of Defense to keep secrets confidential by restricting how subjects such as users or processes may read and write objects such as files."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 01:13:22",
+  "tries": 0,
+  "noquiz": false
+ }
+}

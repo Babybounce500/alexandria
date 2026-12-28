@@ -1,0 +1,138 @@
+{
+ "v": 1,
+ "id": "artificial-intelligence-hardware-and-systems-energy-use-of-ai",
+ "title": "Energy Use of AI",
+ "hook": "Energy use of AI covers the electricity consumed across hardware manufacturing, model training, and inference.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Hardware and computational demand",
+   "bullets": [
+    {
+     "term": "Graphics processing units",
+     "text": "Graphics processing units and tensor processing units perform the matrix multiplications central to neural networks."
+    },
+    {
+     "term": "Inference",
+     "text": "Inference typically consumes less energy per request than training but occurs at much higher frequency."
+    }
+   ],
+   "narration": "AI workloads rely heavily on specialized processors such as graphics processing units and tensor processing units. These chips consume more power per unit than general-purpose central processing units. Inference typically consumes less energy per request than training but occurs at much higher frequency.",
+   "src": "Hardware and computational demand"
+  },
+  {
+   "type": "bullets",
+   "title": "Data center infrastructure",
+   "bullets": [
+    {
+     "term": "Cooling",
+     "text": "Cooling can account for a significant share of total facility energy use."
+    },
+    {
+     "term": "Regional grids",
+     "text": "The physical location of a data center affects its energy profile because regional electricity grids vary."
+    }
+   ],
+   "narration": "Data centers housing AI servers use electricity for power distribution, lighting, and thermal management. Cooling can account for a significant share of total facility energy use. The physical location of a data center affects its energy profile.",
+   "src": "Data center infrastructure"
+  },
+  {
+   "type": "compare",
+   "title": "Model training and inference",
+   "columns": [
+    {
+     "head": "Training",
+     "points": [
+      "Depends on model size measured in parameters",
+      "Depends on the volume of training data and training iterations"
+     ]
+    },
+    {
+     "head": "Inference",
+     "points": [
+      "Scales with the number of requests",
+      "Edge inference can reduce data transmission energy"
+     ]
+    }
+   ],
+   "narration": "The energy required to train a model depends on factors including model size measured in parameters, the volume of training data, and the number of training iterations. Inference energy use scales with the number of requests. Edge inference can reduce data transmission energy but may be limited by local hardware.",
+   "src": "Model training and inference"
+  },
+  {
+   "type": "bullets",
+   "title": "Estimates",
+   "bullets": [
+    {
+     "term": "Estimates",
+     "text": "Published estimates vary widely, and such figures depend heavily on assumptions about hardware and utilization."
+    },
+    {
+     "term": "per-model data",
+     "text": "Companies rarely publish per-model data."
+    }
+   ],
+   "narration": "Published estimates vary widely. Such figures depend heavily on assumptions about hardware, utilization and accounting boundaries, and companies rarely publish per-model data, so most figures remain estimates.",
+   "src": "Estimates"
+  },
+  {
+   "type": "bullets",
+   "title": "Measurement and reporting",
+   "bullets": [
+    {
+     "term": "Performance per watt",
+     "text": "Metrics such as performance per watt are used to compare hardware efficiency."
+    },
+    {
+     "term": "Carbon intensity",
+     "text": "Carbon emissions depend on the carbon intensity of the electricity grid where the computation occurs."
+    }
+   ],
+   "narration": "There is no universally mandated standard for reporting the energy consumption of AI systems. Metrics such as performance per watt are used to compare hardware efficiency. Carbon emissions depend on the carbon intensity of the electricity grid.",
+   "src": "Measurement and reporting"
+  },
+  {
+   "type": "bullets",
+   "title": "Mitigation and efficiency efforts",
+   "bullets": [
+    {
+     "term": "Quantization",
+     "text": "Quantization lowers the numerical precision of calculations to save energy."
+    },
+    {
+     "term": "Power usage effectiveness",
+     "text": "Improving data center cooling and power usage effectiveness reduces energy use."
+    }
+   ],
+   "narration": "Approaches to reducing AI energy use include designing more efficient model architectures and using quantization to lower the numerical precision of calculations. Improving data center cooling is another approach. Some organizations report energy data voluntarily.",
+   "src": "Mitigation and efficiency efforts"
+  },
+  {
+   "type": "quiz",
+   "question": "Why can identical AI workloads have different carbon emissions?",
+   "choices": [
+    "Emissions depend on the carbon intensity of the local grid",
+    "Emissions are the same everywhere",
+    "Emissions depend only on the model name"
+   ],
+   "answer": "Carbon emissions depend on the carbon intensity of the electricity grid where the computation occurs, and on time of day.",
+   "narration": "This question checks how location affects emissions. Carbon emissions depend on the carbon intensity of the electricity grid where the computation occurs. Identical workloads can therefore have different emissions profiles.",
+   "src": "Measurement and reporting"
+  },
+  {
+   "type": "summary",
+   "title": "Energy use of AI: main points",
+   "points": [
+    "Training and inference both consume electricity, in different ways.",
+    "Data center cooling and location strongly affect the energy profile.",
+    "Quantization and efficient architectures are key ways to reduce energy use."
+   ],
+   "narration": "Training and inference both consume electricity, in different ways. Data center cooling and location strongly affect the energy profile. Quantization and efficient architectures are key ways to reduce energy use."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:10:20",
+  "tries": 1
+ }
+}

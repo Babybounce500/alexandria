@@ -1,0 +1,28 @@
+{
+ "id": "autonomous-vehicles-and-future-mobility-tesla-autopilot",
+ "title": "Tesla Autopilot",
+ "path": [
+  "Autonomous Vehicles and Future Mobility",
+  "Tesla Autopilot"
+ ],
+ "tier": "normal",
+ "markdown": "Tesla Autopilot is a driver-assistance system fitted to Tesla electric cars. Introduced in October 2015, it combines cameras, radar and ultrasonic sensors with software that steers, accelerates and brakes within a lane. The driver remains responsible for the vehicle at all times.\n\n## Sensors and software\n\nAutopilot relies on eight external cameras, twelve ultrasonic sensors and, on earlier models, a forward-facing radar. The cameras feed images to a neural network running on a custom chip designed by Tesla, which identifies lane markings, vehicles, traffic lights and pedestrians. Radar measures distance and speed, while ultrasonic sensors detect objects close to the car during parking. The software fuses these inputs into a model of the road and decides whether to change speed or steering angle. Tesla removed radar from new Model 3 and Model Y vehicles in 2021 and switched to camera-only operation, which it calls Tesla Vision.\n\n## What the system does\n\nBasic Autopilot includes traffic-aware cruise control, which maintains a set speed and a chosen distance from the car ahead, and autosteer, which keeps the car centred in its lane. The system can also change lanes when the driver activates the indicator, park itself and summon the car from a parking space. Enhanced Autopilot adds automatic lane changes on highways and navigation on autopilot, which guides the car from an on-ramp to an off-ramp, including interchanges. Full Self-Driving Capability, sold as a separate option, adds traffic-light and stop-sign recognition and city-street driving. None of these features makes the car fully autonomous, and Tesla requires the driver to keep hands on the wheel and eyes on the road.\n\n## How drivers use it\n\nDrivers engage Autopilot by pulling the gear stalk twice on most models. The car then controls speed and steering, while the driver monitors the road. A steering-wheel nag warns the driver if no torque is detected for a period that varies by road type and speed. On highways the system can handle long stretches without intervention, but it can fail on faded lane markings, in heavy rain or when a vehicle cuts in abruptly. Tesla collects anonymised driving data from its fleet to retrain its neural networks, a practice it calls fleet learning. Owners can buy Autopilot as a one-time purchase or a monthly subscription, with prices changing over time.\n\n## Crashes and regulation\n\nAutopilot has been involved in fatal crashes, including a 2016 collision in Florida in which a Model S struck a tractor-trailer crossing its path, and a 2018 crash in Mountain View, California, in which a Model X hit a highway barrier. The National Highway Traffic Safety Administration has opened multiple investigations into Tesla's driver-assistance features, examining cases in which vehicles collided with parked emergency vehicles. Critics say the name Autopilot encourages over-reliance, while Tesla says its data show fewer crashes per mile driven when the system is engaged. Courts and regulators in several countries have also examined Tesla's marketing language.\n\n## Rivals and successors\n\nGeneral Motors offers Super Cruise, which allows hands-free driving on mapped highways using a driver-monitoring camera. Ford's BlueCruise provides similar capability on selected roads. Mercedes-Benz received approval in Germany and Nevada for Drive Pilot, a system certified for conditional automation at certain speeds. Tesla has described Full Self-Driving as a step toward robotaxis, but as of the early 2020s no regulator has approved Tesla vehicles for driverless operation on public roads. The technology remains at level two on the scale of driving automation, meaning the human driver must supervise.",
+ "related": [
+  "Advanced driver-assistance system",
+  "Collision avoidance system",
+  "Tesla Supercharger",
+  "Connected car",
+  "Tesla, Inc.",
+  "Galileo (satellite navigation system)",
+  "Systems engineering"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-28 00:27:58",
+ "gate_problems": []
+}

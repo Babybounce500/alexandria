@@ -1,0 +1,162 @@
+{
+ "v": 1,
+ "id": "data-visualisation-and-diagrams-sankey-diagram",
+ "title": "Sankey Diagram",
+ "hook": "A Sankey diagram draws each flow as a band whose width matches the amount it carries, so the largest movements stand out.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "600",
+     "label": "gigawatt-hours carried by the coal band"
+    },
+    {
+     "value": "1,000",
+     "label": "gigawatt-hours of electricity in the worked example"
+    },
+    {
+     "value": "1898",
+     "label": "year Sankey used one to show steam engine losses"
+    }
+   ],
+   "narration": "The coal band in the worked example carries 600 gigawatt-hours. The grid delivers a total of 1,000 gigawatt-hours. Sankey used a diagram of this kind in 1898 to show the energy losses of a steam engine."
+  },
+  {
+   "type": "bullets",
+   "title": "What the bands represent",
+   "bullets": [
+    {
+     "term": "node",
+     "text": "A node is a point where a quantity begins, ends or passes through."
+    },
+    {
+     "term": "link",
+     "text": "A link is the band between two nodes, and its thickness encodes the flow."
+    },
+    {
+     "term": "total",
+     "text": "Bands leaving a node add up to the total entering it."
+    }
+   ],
+   "src": "What the bands represent",
+   "narration": "A Sankey diagram is built from nodes and links. A node is a point where a quantity begins, ends or passes through. A link is the band between two nodes, and its thickness encodes the size of the flow. Bands leaving a node add up to the total entering it."
+  },
+  {
+   "type": "process",
+   "title": "A worked example",
+   "steps": [
+    {
+     "head": "Sources",
+     "text": "Coal, gas and wind feed a central city grid, carrying 600, 300 and 100 gigawatt-hours."
+    },
+    {
+     "head": "Grid",
+     "text": "From the grid, homes take 450 gigawatt-hours and offices take 350."
+    },
+    {
+     "head": "Losses",
+     "text": "Street lighting takes 50 and transmission losses take 150 gigawatt-hours."
+    },
+    {
+     "head": "Reading",
+     "text": "Losses consume fifteen percent of the supply, and coal provides more than half."
+    }
+   ],
+   "src": "A worked example",
+   "narration": "Coal, gas and wind feed a central city grid, carrying 600, 300 and 100 gigawatt-hours. From the grid, homes take 450 gigawatt-hours and offices take 350. Street lighting takes 50 and transmission losses take 150. Transmission losses therefore consume fifteen percent of the supply."
+  },
+  {
+   "type": "timeline",
+   "title": "Where the diagram came from",
+   "events": [
+    {
+     "when": "1898",
+     "what": "Sankey published his diagram in a paper on the thermal efficiency of a steam engine."
+    },
+    {
+     "when": "early twentieth century",
+     "what": "The method spread slowly through engineering journals and textbooks."
+    },
+    {
+     "when": "later",
+     "what": "It was adapted to material balances in chemical plants."
+    }
+   ],
+   "src": "Where the diagram came from",
+   "narration": "Sankey published his diagram in 1898, in a paper on the thermal efficiency of a steam engine. The method spread slowly through engineering journals and textbooks in the early twentieth century. It was later adapted to material balances in chemical plants."
+  },
+  {
+   "type": "compare",
+   "title": "Real cases compared",
+   "columns": [
+    {
+     "head": "Steel industry",
+     "points": [
+      "Coke, iron ore and limestone entered blast furnaces",
+      "Heat escaping up the chimney was the dominant loss"
+     ]
+    },
+    {
+     "head": "Trade",
+     "points": [
+      "Countries are nodes, with the value of goods as band width",
+      "Totals need not balance, since payments are recorded"
+     ]
+    }
+   ],
+   "src": "Real cases compared",
+   "narration": "One early study traced coke, iron ore and limestone into blast furnaces in the steel industry. In that case, heat escaping up the chimney was the widest loss. A modern trade diagram uses countries as nodes. Its totals need not balance, because it records payments rather than a physical substance."
+  },
+  {
+   "type": "bullets",
+   "title": "Criticism and common misunderstandings",
+   "bullets": [
+    {
+     "term": "clutter",
+     "text": "When dozens of thin bands cross, the eye cannot compare widths reliably."
+    },
+    {
+     "term": "conservation",
+     "text": "The diagram can imply conservation even when none exists."
+    },
+    {
+     "term": "order",
+     "text": "The vertical order of nodes is often chosen only to reduce crossings."
+    }
+   ],
+   "src": "Criticism and common misunderstandings",
+   "narration": "Sankey diagrams work best with a small number of nodes and flows. When dozens of thin bands cross, the eye cannot compare widths reliably. The diagram can also imply conservation even when none exists, which may mislead viewers."
+  },
+  {
+   "type": "quiz",
+   "question": "Why can the reader see that transmission losses take fifteen percent of the worked example?",
+   "choices": [
+    "The bands leaving the grid add up to the total that entered it",
+    "The nodes are placed in alphabetical order",
+    "The colours encode the price of electricity",
+    "The bands are all drawn with equal widths"
+   ],
+   "answer": "Every band leaving the grid adds up to the 1,000 gigawatt-hours that entered it.",
+   "src": "A worked example",
+   "narration": "The answer depends on how the bands are related. Each band's width is proportional to the amount it carries. The bands leaving the grid add up to the same total that entered it. The right choice names that balance of bands."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A Sankey diagram shows quantities moving between categories, with band width as the amount.",
+    "Sankey first used the form in 1898 to show steam engine energy losses.",
+    "Too many bands hinder reading, and the diagram can imply conservation that does not exist."
+   ],
+   "narration": "A Sankey diagram shows quantities moving between categories, with band width carrying the amount. Its form was first used in 1898 for steam engine energy losses. Many bands make it hard to read, and the picture can hint at conservation that does not exist."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 01:05:19",
+  "tries": 1
+ }
+}

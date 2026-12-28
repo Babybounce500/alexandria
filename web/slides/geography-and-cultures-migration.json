@@ -1,0 +1,222 @@
+{
+ "v": 1,
+ "id": "geography-and-cultures-migration",
+ "title": "Migration",
+ "hook": "Migration is the movement of people from one place to another with the intention of settling temporarily or permanently in a new location",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1947",
+     "label": "of British India in produced one of the largest"
+    },
+    {
+     "value": "1951",
+     "label": "The Convention Relating to the Status"
+    },
+    {
+     "value": "Migration",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "Migration is the movement of people from one place to another with the intention of settling temporarily or permanently in a new location. It may occur within a single country or across international borders and is shaped by economic, political, environmental, and social factors."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Migration",
+   "text": "Migration is the movement of people from one place to another with the intention of settling temporarily or permanently in a new location",
+   "src": "",
+   "narration": "Migration is the movement of people from one place to another with the intention of settling temporarily or permanently in a new location. It may occur within a single country or across international borders and is shaped by economic, political, environmental, and social factors."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Migration",
+     "text": "Migration is the movement of people from one place to another with the intention of settling temporarily or permanently in a new…"
+    },
+    {
+     "term": "international",
+     "text": "It may occur within a single country or across international borders and is shaped by economic, political, environmental, and social factors"
+    },
+    {
+     "term": "Human",
+     "text": "Human migration has influenced the distribution of populations, languages, and cultures throughout history"
+    }
+   ],
+   "src": "",
+   "narration": "Migration is the movement of people from one place to another with the intention of settling temporarily or permanently in a new location. It may occur within a single country or across international borders and is shaped by economic, political, environmental, and social factors."
+  },
+  {
+   "type": "bullets",
+   "title": "Types of migration",
+   "bullets": [
+    {
+     "term": "Migration",
+     "text": "Migration is commonly classified by distance, duration, and the nature of the move"
+    },
+    {
+     "term": "Internal",
+     "text": "Internal migration takes place within the boundaries of one state, such as movement from rural areas to cities"
+    },
+    {
+     "term": "International",
+     "text": "International migration involves crossing a national border"
+    },
+    {
+     "term": "Voluntary",
+     "text": "Voluntary migration occurs when individuals choose to relocate, often for work or family reasons, while forced migration results from conflict, persecution…"
+    }
+   ],
+   "src": "Types of migration",
+   "narration": "Migration is commonly classified by distance, duration, and the nature of the move. Internal migration takes place within the boundaries of one state, such as movement from rural areas to cities."
+  },
+  {
+   "type": "bullets",
+   "title": "Causes and drivers",
+   "bullets": [
+    {
+     "term": "People",
+     "text": "People migrate in response to push factors that make a place of origin difficult to remain in and pull factors that attract…"
+    },
+    {
+     "term": "Economic",
+     "text": "Economic drivers include the search for employment, higher wages, or access to markets"
+    },
+    {
+     "term": "Political",
+     "text": "Political drivers include war, civil unrest, and lack of civil liberties"
+    },
+    {
+     "term": "Environmental",
+     "text": "Environmental drivers include drought, flooding, and other hazards that undermine livelihoods"
+    }
+   ],
+   "src": "Causes and drivers",
+   "narration": "People migrate in response to push factors that make a place of origin difficult to remain in and pull factors that attract them to a destination."
+  },
+  {
+   "type": "bullets",
+   "title": "Historical movements",
+   "bullets": [
+    {
+     "term": "Large-scale",
+     "text": "Large-scale population movements have occurred in many periods"
+    },
+    {
+     "term": "Early",
+     "text": "Early human dispersal saw populations spread across continents over tens of thousands of years"
+    },
+    {
+     "term": "industrialization",
+     "text": "In the nineteenth and twentieth centuries, industrialization and colonial administration generated major flows of laborers, administrators, and settlers between continents"
+    },
+    {
+     "term": "British India",
+     "text": "The partition of British India in 1947 produced one of the largest mass migrations in modern history…"
+    }
+   ],
+   "src": "Historical movements",
+   "narration": "Large-scale population movements have occurred in many periods. Early human dispersal saw populations spread across continents over tens of thousands of years. In the nineteenth and twentieth centuries, industrialization and colonial administration generated major flows of laborers, administrators, and settlers between continents."
+  },
+  {
+   "type": "bullets",
+   "title": "Legal frameworks",
+   "bullets": [
+    {
+     "term": "International",
+     "text": "International migration is governed by a combination of national laws and multilateral agreements"
+    },
+    {
+     "term": "Convention Relating",
+     "text": "The 1951 Convention Relating to the Status of Refugees and its 1967 Protocol define who qualifies as a refugee and outline protections…"
+    },
+    {
+     "term": "Migration",
+     "text": "The International Organization for Migration, established in 1951, assists governments with migration management"
+    },
+    {
+     "term": "National",
+     "text": "National systems regulate visas, residence permits, asylum claims, and citizenship, with rules varying widely between states"
+    }
+   ],
+   "src": "Legal frameworks",
+   "narration": "International migration is governed by a combination of national laws and multilateral agreements. The 1951 Convention Relating to the Status of Refugees and its 1967 Protocol define who qualifies as a refugee and outline protections against return to a country where life or freedom may be threatened."
+  },
+  {
+   "type": "bullets",
+   "title": "Impacts",
+   "bullets": [
+    {
+     "term": "Migration",
+     "text": "Migration affects both places of origin and destinations"
+    },
+    {
+     "term": "Receiving",
+     "text": "Receiving areas may experience labor-force growth, cultural diversification, and fiscal pressures on public services"
+    },
+    {
+     "term": "Sending",
+     "text": "Sending areas may benefit from remittances sent by migrants but can also face population loss and changes in local demographics"
+    },
+    {
+     "term": "Migrants",
+     "text": "Migrants themselves often encounter challenges related to legal status, language, housing, and discrimination…"
+    }
+   ],
+   "src": "Impacts",
+   "narration": "Migration affects both places of origin and destinations. Receiving areas may experience labor-force growth, cultural diversification, and fiscal pressures on public services. Sending areas may benefit from remittances sent by migrants but can also face population loss and changes in local demographics."
+  },
+  {
+   "type": "bullets",
+   "title": "Contemporary patterns",
+   "bullets": [
+    {
+     "term": "climate-related",
+     "text": "In the early twenty-first century, migration continues to be driven by conflict, economic inequality, and climate-related displacement"
+    },
+    {
+     "term": "Urbanization",
+     "text": "Urbanization remains a dominant form of internal migration in many parts of Asia and Africa"
+    },
+    {
+     "term": "International",
+     "text": "International movement is increasingly managed through points-based systems, temporary worker programs, and regional agreements on free movement"
+    },
+    {
+     "term": "Data",
+     "text": "Data on migration is collected through national censuses, border registers, and household surveys, though irregular migration is difficult to measure precisely"
+    }
+   ],
+   "src": "Contemporary patterns",
+   "narration": "In the early twenty-first century, migration continues to be driven by conflict, economic inequality, and climate-related displacement. Urbanization remains a dominant form of internal migration in many parts of Asia and Africa."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The partition of British India in ____ produced one of the largest mass migrations in modern history, with millions crossing new national borders.",
+   "answer": "1947 - The partition of British India in 1947 produced one of the largest mass migrations in modern history, with millions crossing new national borders",
+   "src": "Historical movements",
+   "narration": "Large-scale population movements have occurred in many periods. Early human dispersal saw populations spread across continents over tens of thousands of years. In the nineteenth and twentieth centuries, industrialization and colonial administration generated major flows of laborers, administrators, and settlers between continents."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Migration is the movement of people from one place to another with the intention of settling temporarily or permanently in a new…",
+    "Migration is commonly classified by distance, duration, and the nature of the move",
+    "People migrate in response to push factors that make a place of origin difficult to remain in and pull factors that attract…"
+   ],
+   "narration": "Migration is the movement of people from one place to another with the intention of settling temporarily or permanently in a new location. It may occur within a single country or across international borders and is shaped by economic, political, environmental, and social factors."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:13",
+  "tries": 0
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "applied-cryptography-and-secure-protocols-data-encryption-standard",
+ "title": "Data Encryption Standard",
+ "path": [
+  "Applied Cryptography and Secure Protocols",
+  "Data Encryption Standard"
+ ],
+ "tier": "normal",
+ "markdown": "The Data Encryption Standard is a symmetric-key block cipher that was adopted as a United States federal standard in 1977. It encrypts data in 64-bit blocks using a 56-bit key. It was the first publicly available encryption standard issued by the federal government, and its short key eventually made it vulnerable to exhaustive search.\n\n## From civilian need to federal rule\n\nIn the early 1970s, banks and other businesses needed a common encryption method that could be bought from different vendors and still work together. The National Bureau of Standards, now the National Institute of Standards and Technology, invited proposals in 1972 and 1974. IBM submitted an algorithm derived from its Lucifer cipher, and after changes made with the National Security Agency, the agency published it as Federal Information Processing Standard 46 in 1977. The standard took effect the following year. Its publication meant that strong encryption was no longer confined to military and intelligence use.\n\n## How the cipher works\n\nDES treats a 64-bit block of plaintext as sixteen rounds of substitution and permutation. Each round expands half the block from 32 to 48 bits, mixes it with a round key derived from the 56-bit key, passes the result through eight substitution boxes called S-boxes, and permutes the output before swapping the halves. The S-boxes are the only non-linear part of the cipher and were designed to resist a technique called differential cryptanalysis, which was not published openly until the 1990s. Eight bits of the nominal 64-bit key are used for parity checking, leaving 56 bits for actual encryption.\n\n## The attack that broke it\n\nA 56-bit key allows roughly 72 quadrillion possible keys, which seemed unsearchable in the 1970s. By the late 1990s, specialized hardware could test them all in a practical time. In 1998 the Electronic Frontier Foundation built a machine called Deep Crack for about $250,000 and recovered a DES key in 56 hours. A few months later, working with distributed computers across the internet, it found a key in 22 hours. These demonstrations showed that DES no longer protected data against determined attackers, and the National Institute of Standards and Technology withdrew FIPS 46 in 2005.\n\n## Triple DES and the successor\n\nBefore replacement arrived, users strengthened DES by running it three times with two or three keys, a scheme called Triple DES or 3DES. This raised the effective security but made encryption three times slower and left a 64-bit block size, which can leak information when very large amounts of data are encrypted under one key. In 2001 the National Institute of Standards and Technology selected the Rijndael algorithm as the Advanced Encryption Standard, published as FIPS 197. AES uses 128-bit blocks and keys of 128, 192 or 256 bits. The institute deprecated 3DES for new applications in 2017 and plans to disallow it after 2030.",
+ "related": [
+  "Advanced Encryption Standard",
+  "Federal Information Processing Standards",
+  "Payment Card Industry Data Security Standard",
+  "Data breach"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-28 00:58:48",
+ "gate_problems": []
+}

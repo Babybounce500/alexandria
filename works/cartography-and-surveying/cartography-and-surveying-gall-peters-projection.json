@@ -1,0 +1,26 @@
+{
+ "id": "cartography-and-surveying-gall-peters-projection",
+ "title": "Gall-Peters Projection",
+ "path": [
+  "Cartography and Surveying",
+  "Gall-Peters Projection"
+ ],
+ "tier": "normal",
+ "markdown": "The Gall-Peters projection is an equal-area map projection of the Earth, meaning every region keeps its true size relative to every other region. It was introduced by Arno Peters in 1973, though James Gall had published an equivalent projection in 1855. The projection became famous for a political argument about how maps represent the world rather than for its geometry alone.\n\n## What equal area means\n\nOn a sphere, areas cannot be preserved exactly when they are transferred to a flat sheet. A projection that keeps area correct distorts shape instead. The Gall-Peters projection stretches regions near the equator vertically and compresses them horizontally, while doing the opposite near the poles. A square degree of land near the equator appears tall and narrow; near the poles it appears short and wide. The result is that Greenland and Africa keep their true size ratio: Africa is about fourteen times larger than Greenland, though many familiar maps make them look similar.\n\n## How the projection is built\n\nThe Gall-Peters projection uses a standard parallel at 45 degrees north and south. Along those two lines, shapes are not distorted. Away from them, the vertical scale increases toward the equator and decreases toward the poles, while the horizontal scale does the reverse. The mathematics keep the product of the two scales constant, so area stays correct. James Gall described this construction in 1855 in the Scottish Geographical Magazine. Arno Peters republished it in 1973 as a new projection, without acknowledging Gall's earlier work at first.\n\n## The political argument\n\nPeters argued that the Mercator projection, made for sailors in 1569, exaggerates the size of Europe and North America because it stretches high latitudes. He said this made wealthy countries look dominant and poorer tropical countries look small. His version was adopted by some aid agencies, schools and churches in the 1970s and 1980s. Cartographers replied that no flat map can show both area and shape accurately, and that Peters had not invented his projection. The debate turned into a dispute over whether a map choice could be politically neutral.\n\n## Real cases and comparisons\n\nThe Mercator projection remains standard for online navigation because it preserves angles, so a straight line shows a constant compass bearing. The Gall-Peters projection was used by Oxfam and some German school systems to show the developing world at true size. The United Nations uses the Robinson projection for general reference, which compromises between area and shape rather than choosing either. These choices show that mapmakers select a projection according to purpose, not because one is simply more truthful.\n\n## Criticism and misunderstanding\n\nCritics say Peters exaggerated both the novelty of his projection and the political innocence of Mercator's. Sailors needed angle preservation, not area accuracy, so Mercator was not trying to promote a worldview. Peters's own projection distorts shapes severely near the equator and poles, which undermines its claim to show countries as they really look. Scholars also note that every projection involves a choice, so replacing one with another does not remove bias; it only moves it.",
+ "related": [
+  "Map Projection",
+  "Mercator Projection",
+  "Choropleth Map",
+  "Halley's Wind Map",
+  "Piri Reis Map"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-28 01:08:23",
+ "gate_problems": []
+}

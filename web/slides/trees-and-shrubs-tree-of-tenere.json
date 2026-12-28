@@ -1,0 +1,141 @@
+{
+ "v": 1,
+ "id": "trees-and-shrubs-tree-of-tenere",
+ "title": "Tree of Ténéré",
+ "hook": "A single acacia stood alone in the Ténéré desert, the nearest tree more than four hundred kilometres away.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1973",
+     "label": "year a truck driver knocked the tree down"
+    },
+    {
+     "value": "Niamey",
+     "label": "city where the National Museum of Niger keeps its remains"
+    },
+    {
+     "value": "four hundred kilometres",
+     "label": "distance to the nearest other tree"
+    },
+    {
+     "value": "thirty to thirty-six metres",
+     "label": "depth of the tree's roots to groundwater"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "A tree alone in the desert",
+   "bullets": [
+    {
+     "term": "acacia",
+     "text": "The tree was an acacia, probably Acacia raddiana."
+    },
+    {
+     "term": "Ténéré",
+     "text": "It stood in the Ténéré, a vast sand and gravel plain in northeastern Niger."
+    },
+    {
+     "term": "landmark",
+     "text": "Caravans between Agadez and the Bilma salt pits used it as a landmark."
+    },
+    {
+     "term": "Arbre du Ténéré",
+     "text": "By the 1930s it appeared on maps as Arbre du Ténéré."
+    }
+   ],
+   "src": "A tree alone in the desert"
+  },
+  {
+   "type": "process",
+   "title": "Roots and water",
+   "steps": [
+    {
+     "head": "Ancient water",
+     "text": "Groundwater collected during wetter periods thousands of years earlier."
+    },
+    {
+     "head": "Deep roots",
+     "text": "Roots reached down roughly thirty to thirty-six metres to that store."
+    },
+    {
+     "head": "Survival",
+     "text": "The tree drew on this ancient reserve while leaves caught dew and storm moisture."
+    }
+   ],
+   "src": "Roots and water"
+  },
+  {
+   "type": "bullets",
+   "title": "Visitors and protection",
+   "bullets": [
+    {
+     "term": "offerings",
+     "text": "Travellers left small offerings or carved initials into its trunk."
+    },
+    {
+     "term": "fence",
+     "text": "In the 1960s Nigerien authorities surrounded it with a low fence."
+    },
+    {
+     "term": "1973",
+     "text": "A lorry driver struck it in 1973 and broke off much of the trunk."
+    },
+    {
+     "term": "Niamey",
+     "text": "The pieces were taken to Niamey and remain in the National Museum of Niger."
+    }
+   ],
+   "src": "Visitors and protection"
+  },
+  {
+   "type": "bullets",
+   "title": "Meaning after its loss",
+   "bullets": [
+    {
+     "term": "emblem",
+     "text": "It became an emblem of solitude and of the fragility of desert life."
+    },
+    {
+     "term": "sculpture",
+     "text": "The sculpture at the site keeps its memory visible to passing traffic."
+    },
+    {
+     "term": "Niamey",
+     "text": "The preserved trunk in Niamey lets visitors see the actual wood."
+    }
+   ],
+   "src": "Meaning after its loss"
+  },
+  {
+   "type": "quiz",
+   "question": "Why could the acacia survive in the Ténéré despite almost no rain?",
+   "choices": [
+    "Its roots reached ancient groundwater tens of metres below the surface",
+    "Travellers watered it regularly",
+    "It stored rainwater in its short trunk",
+    "Dew alone provided all the water it needed"
+   ],
+   "answer": "Its roots reached groundwater roughly thirty to thirty-six metres below the surface, an ancient reserve from wetter periods thousands of years earlier.",
+   "src": "Roots and water"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A lone acacia stood in the Ténéré with the nearest tree hundreds of kilometres away.",
+    "Its deep roots reached ancient groundwater tens of metres below the desert floor.",
+    "A lorry driver knocked it down in 1973, but its memory lives on in Niamey and at the site."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:20:26",
+  "tries": 2
+ }
+}

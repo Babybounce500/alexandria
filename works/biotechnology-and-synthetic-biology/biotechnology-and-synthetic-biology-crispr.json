@@ -1,0 +1,24 @@
+{
+ "id": "biotechnology-and-synthetic-biology-crispr",
+ "title": "CRISPR",
+ "path": [
+  "Biotechnology and Synthetic Biology",
+  "CRISPR"
+ ],
+ "tier": "normal",
+ "markdown": "CRISPR is a family of DNA sequences found in bacteria and archaea that scientists have turned into a programmable tool for cutting and editing genes. It works by pairing a short piece of guide RNA with a matching stretch of DNA, then using an enzyme to snip the DNA at that spot. The method belongs to biotechnology and synthetic biology.\n\n## How bacterial immunity became a tool\n\nCRISPR stands for clustered regularly interspaced short palindromic repeats, short DNA repeats separated by unique spacer sequences. Bacteria and archaea use these spacers as a memory of viruses they have survived. When the same virus returns, the cell transcribes the spacer into guide RNA, which binds to the viral DNA and directs an enzyme called Cas9 to cut it. Scientists adapted this system by designing their own guide RNA to match any chosen gene in a plant, animal or human cell. The cell then repairs the cut, either disrupting the gene or inserting a new sequence supplied by the researcher.\n\n## The key steps\n\nA researcher first chooses the DNA sequence to target and orders a short synthetic guide RNA that matches it. The guide RNA is delivered into cells together with the Cas9 enzyme, often as DNA instructions carried by a harmless virus or as a circular piece of DNA called a plasmid. Inside the cell, the guide RNA binds to its matching DNA sequence only when a short DNA motif called a protospacer adjacent motif sits next to it. Cas9 then cuts both strands of the DNA. The cell repairs the break by joining the ends, which often disables the gene, or by copying a supplied repair template, which can insert a specific change. The edited cells are then grown and checked to confirm the change and to look for cuts at unintended sites.\n\n## What it has been used for\n\nCRISPR has edited crops to resist disease and to remove compounds that cause browning. In medicine, researchers have used it to correct the mutation behind sickle-cell disease in blood cells taken from patients, then returned those cells after chemotherapy cleared the bone marrow. A treatment based on this approach received regulatory approval in Britain and the United States in late 2023. Other work has targeted the gene that produces transthyretin protein in the liver to treat a hereditary disease, and early studies have edited genes inside the eye to treat an inherited form of blindness. In research, scientists use it to switch genes off in mice, zebrafish and fruit flies to learn what those genes do.\n\n## Accuracy and limits\n\nThe guide RNA can match more than one place in the genome, so Cas9 may cut at unintended sites, a problem called off-target editing. Cells may also repair the cut with large deletions or rearrangements rather than the intended change. Editing an embryo changes every cell, including eggs or sperm, so the alteration could be passed to future children. In 2018 a researcher in China announced the birth of gene-edited twins, a step widely condemned as premature and unsafe. Because of these risks, many countries restrict or ban heritable human genome editing, while allowing research on non-reproductive cells under strict oversight.\n\n## What came before and after\n\nEarlier tools such as zinc-finger nucleases and transcription activator-like effector nucleases also cut DNA at chosen sites, but each new target required designing a new protein, a slow and costly process. CRISPR needs only a new piece of RNA, which is cheaper and faster to make. Newer variants, called base editors, change one DNA letter without cutting both strands, and prime editing can insert or delete short sequences with fewer breaks. These methods aim to reduce unwanted changes, but they are still being tested for safety and efficiency.",
+ "related": [
+  "Prime editing",
+  "Genetics and DNA",
+  "Gene therapy",
+  "Zinc-finger nuclease",
+  "Gene drive"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/science-method",
+ "created": "2026-12-27 22:26:34",
+ "gate_problems": []
+}

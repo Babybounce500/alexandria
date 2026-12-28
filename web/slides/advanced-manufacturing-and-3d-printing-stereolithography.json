@@ -1,0 +1,169 @@
+{
+ "v": 1,
+ "id": "advanced-manufacturing-and-3d-printing-stereolithography",
+ "title": "Stereolithography",
+ "hook": "Stereolithography is an additive manufacturing process that builds solid objects by curing liquid photopolymer resin with light, usually an ultraviolet laser",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Stereolithography",
+   "text": "Stereolithography is an additive manufacturing process that builds solid objects by curing liquid photopolymer resin with light, usually an ultraviolet laser",
+   "src": "",
+   "narration": "Stereolithography is an additive manufacturing process that builds solid objects by curing liquid photopolymer resin with light, usually an ultraviolet laser. The machine draws each cross-section of a computer model onto the surface of a resin vat, hardening one thin layer at a time."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Stereolithography",
+     "text": "Stereolithography is an additive manufacturing process that builds solid objects by curing liquid photopolymer resin with light, usually an ultraviolet laser"
+    },
+    {
+     "term": "cross-section",
+     "text": "The machine draws each cross-section of a computer model onto the surface of a resin vat…"
+    },
+    {
+     "term": "Charles Hull",
+     "text": "Charles Hull patented the process in 1986 and founded 3D Systems to sell it"
+    }
+   ],
+   "src": "",
+   "narration": "Stereolithography is an additive manufacturing process that builds solid objects by curing liquid photopolymer resin with light, usually an ultraviolet laser. The machine draws each cross-section of a computer model onto the surface of a resin vat, hardening one thin layer at a time."
+  },
+  {
+   "type": "bullets",
+   "title": "How the light hardens the resin",
+   "bullets": [
+    {
+     "term": "photopolymer",
+     "text": "The liquid in the vat is a photopolymer, a resin whose molecules link into long chains when struck by ultraviolet light"
+    },
+    {
+     "term": "computer-controlled",
+     "text": "A computer-controlled mirror steers a laser beam across the surface, tracing the shape of one slice of the object"
+    },
+    {
+     "term": "Where",
+     "text": "Where the beam passes, the resin solidifies into a thin plastic skin"
+    },
+    {
+     "term": "untouched",
+     "text": "The rest of the liquid stays untouched until the next layer is drawn"
+    }
+   ],
+   "src": "How the light hardens the resin",
+   "narration": "The liquid in the vat is a photopolymer, a resin whose molecules link into long chains when struck by ultraviolet light. A computer-controlled mirror steers a laser beam across the surface, tracing the shape of one slice of the object."
+  },
+  {
+   "type": "bullets",
+   "title": "Building the object layer by layer",
+   "bullets": [
+    {
+     "term": "platform",
+     "text": "A build platform sits just below the surface of the resin"
+    },
+    {
+     "term": "millimetre",
+     "text": "After each layer cures, the platform lowers by a fraction of a millimetre, fresh resin flows over the cured skin…"
+    },
+    {
+     "term": "beneath",
+     "text": "The new layer bonds to the one beneath it"
+    },
+    {
+     "term": "finishes",
+     "text": "When the build finishes, the object hangs from the platform, still partly coated in liquid resin"
+    }
+   ],
+   "src": "Building the object layer by layer",
+   "narration": "A build platform sits just below the surface of the resin. After each layer cures, the platform lowers by a fraction of a millimetre, fresh resin flows over the cured skin, and the laser draws the next slice."
+  },
+  {
+   "type": "bullets",
+   "title": "Finishing and post-curing",
+   "bullets": [
+    {
+     "term": "slightly",
+     "text": "The washed object is soft and slightly tacky"
+    },
+    {
+     "term": "ultraviolet",
+     "text": "It goes into an ultraviolet oven, where lamps finish the curing throughout the part and bring it to full hardness"
+    },
+    {
+     "term": "Supports",
+     "text": "Supports, thin columns of resin printed under overhangs, are clipped off by hand and the stubs are sanded smooth"
+    },
+    {
+     "term": "cross-section",
+     "text": "Some machines cure each layer with a projector instead of a laser, flashing an entire cross-section at once…"
+    }
+   ],
+   "src": "Finishing and post-curing",
+   "narration": "The washed object is soft and slightly tacky. It goes into an ultraviolet oven, where lamps finish the curing throughout the part and bring it to full hardness."
+  },
+  {
+   "type": "bullets",
+   "title": "What the process is used for",
+   "bullets": [
+    {
+     "term": "Engineers",
+     "text": "Engineers use stereolithography to make prototypes that match the shape of a final injection-moulded part…"
+    },
+    {
+     "term": "Dental",
+     "text": "Dental labs print crowns, bridges and surgical guides from biocompatible resins"
+    },
+    {
+     "term": "Jewellers",
+     "text": "Jewellers cast resin patterns in plaster and burn them out before pouring metal"
+    },
+    {
+     "term": "mechanisms",
+     "text": "The process captures fine detail but the parts are brittle compared with moulded plastic, so they are rarely used for working mechanisms"
+    }
+   ],
+   "src": "What the process is used for",
+   "narration": "Engineers use stereolithography to make prototypes that match the shape of a final injection-moulded part, checking fit and feel before committing to a metal mould."
+  },
+  {
+   "type": "bullets",
+   "title": "Hazards and the present state",
+   "bullets": [
+    {
+     "term": "Uncured",
+     "text": "Uncured resin can irritate skin and eyes, and its vapours require ventilation"
+    },
+    {
+     "term": "Waste",
+     "text": "Waste resin and used solvent count as hazardous waste in many jurisdictions"
+    },
+    {
+     "term": "stereolithography",
+     "text": "As of the early 2020s, stereolithography remains common in product development, dentistry and jewellery…"
+    }
+   ],
+   "src": "Hazards and the present state",
+   "narration": "Uncured resin can irritate skin and eyes, and its vapours require ventilation. Waste resin and used solvent count as hazardous waste in many jurisdictions. As of the early 2020s, stereolithography remains common in product development, dentistry and jewellery, while faster methods have taken over some high-volume production."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Stereolithography is an additive manufacturing process that builds solid objects by curing liquid photopolymer resin with light, usually an ultraviolet laser",
+    "The liquid in the vat is a photopolymer, a resin whose molecules link into long chains when struck by ultraviolet light",
+    "A build platform sits just below the surface of the resin"
+   ],
+   "narration": "Stereolithography is an additive manufacturing process that builds solid objects by curing liquid photopolymer resin with light, usually an ultraviolet laser. The machine draws each cross-section of a computer model onto the surface of a resin vat, hardening one thin layer at a time."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:31",
+  "tries": 0,
+  "noquiz": true
+ }
+}

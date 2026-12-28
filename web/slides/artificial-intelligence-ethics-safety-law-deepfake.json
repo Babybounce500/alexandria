@@ -1,0 +1,143 @@
+{
+ "v": 1,
+ "id": "artificial-intelligence-ethics-safety-law-deepfake",
+ "title": "Deepfake",
+ "hook": "A deepfake is synthetic media in which AI generates or alters images, audio, or video so a person appears to say or do something they did not.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Deepfake at a glance",
+   "facts": [
+    {
+     "value": "2014",
+     "label": "Ian Goodfellow and colleagues introduced generative adversarial networks"
+    },
+    {
+     "value": "2018",
+     "label": "FakeApp and DeepFaceLab simplified deepfake creation"
+    },
+    {
+     "value": "2025",
+     "label": "The TAKE IT DOWN Act criminalizes non-consensual intimate imagery"
+    }
+   ],
+   "narration": "Deepfake technology has a short but notable history. Ian Goodfellow and colleagues introduced generative adversarial networks in 2014. Tools such as FakeApp and DeepFaceLab, released in 2018, simplified creation. The TAKE IT DOWN Act of 2025 criminalizes non-consensual intimate imagery."
+  },
+  {
+   "type": "bullets",
+   "title": "Technical foundations",
+   "bullets": [
+    {
+     "term": "generative adversarial networks",
+     "text": "A generative adversarial network consists of a generator and a discriminator trained in opposition."
+    },
+    {
+     "term": "autoencoder",
+     "text": "Autoencoder-based methods use an encoder and a decoder to reconstruct a source face in another person's appearance."
+    }
+   ],
+   "narration": "Deepfakes rely primarily on deep learning, particularly generative adversarial networks and autoencoder architectures. A generative adversarial network consists of two neural networks trained in opposition. Autoencoder-based methods map the expressions of one individual onto another.",
+   "src": "Technical foundations"
+  },
+  {
+   "type": "process",
+   "title": "Creation and distribution",
+   "steps": [
+    {
+     "head": "Data",
+     "text": "Producing a deepfake typically requires a dataset of images or video of the target person."
+    },
+    {
+     "head": "Hardware",
+     "text": "Creation requires computing hardware such as graphics processing units and specialized software."
+    },
+    {
+     "head": "Sharing",
+     "text": "Synthetic media may be shared through social media platforms, messaging services, and forums."
+    }
+   ],
+   "narration": "Producing a deepfake typically requires a dataset of images or video of the target person. It also requires computing hardware such as graphics processing units. Distribution occurs through social media platforms, messaging services, and video-sharing websites.",
+   "src": "Creation and distribution"
+  },
+  {
+   "type": "bullets",
+   "title": "Documented uses and incidents",
+   "bullets": [
+    {
+     "term": "financial fraud",
+     "text": "Deepfake audio has been used in financial fraud, including a case reported in 2019."
+    },
+    {
+     "term": "Non-consensual",
+     "text": "Non-consensual sexual deepfakes represent a significant category of misuse."
+    }
+   ],
+   "narration": "Deepfakes have appeared in political contexts, including fabricated videos of politicians. Deepfake audio has been used in financial fraud, as a case reported in 2019 showed. Non-consensual sexual deepfakes represent a significant category of misuse.",
+   "src": "Documented uses and incidents"
+  },
+  {
+   "type": "list",
+   "title": "Detection and countermeasures",
+   "items": [
+    {
+     "label": "Artifact detectors",
+     "text": "Look for irregular lighting, inconsistent blinking, and mismatched lip movements."
+    },
+    {
+     "label": "Provenance systems",
+     "text": "Attach cryptographic metadata to media at the moment of creation."
+    },
+    {
+     "label": "Watermarking",
+     "text": "Embeds invisible signals into synthetic content to identify its origin."
+    }
+   ],
+   "narration": "Researchers and technology companies have developed detection tools that look for artifacts. Provenance systems attach cryptographic metadata to media at the moment of creation. Watermarking embeds invisible signals into synthetic content.",
+   "src": "Detection and countermeasures"
+  },
+  {
+   "type": "bullets",
+   "title": "Legal and policy responses",
+   "bullets": [
+    {
+     "term": "TAKE IT DOWN Act",
+     "text": "The TAKE IT DOWN Act of 2025 criminalizes publication of non-consensual intimate imagery."
+    },
+    {
+     "term": "labeled",
+     "text": "The European Union's AI Act requires deepfakes to be labeled."
+    }
+   ],
+   "narration": "Several jurisdictions have enacted or proposed laws targeting deepfakes. The TAKE IT DOWN Act of 2025 criminalizes publication of non-consensual intimate imagery. The European Union's AI Act requires deepfakes to be labeled.",
+   "src": "Legal and policy responses"
+  },
+  {
+   "type": "quiz",
+   "question": "What do detection tools look for in deepfakes?",
+   "choices": [
+    "Artifacts inconsistent with genuine camera footage",
+    "The exact date a video was uploaded",
+    "The length of the video only"
+   ],
+   "answer": "Detection tools look for artifacts inconsistent with genuine camera footage, such as irregular lighting or mismatched lip movements.",
+   "narration": "This question checks how detection works. Detection tools look for artifacts inconsistent with genuine camera footage. The artifacts include irregular lighting on the face and mismatched lip movements.",
+   "src": "Detection and countermeasures"
+  },
+  {
+   "type": "summary",
+   "title": "Deepfake: main points",
+   "points": [
+    "Deepfakes use deep learning to generate or alter synthetic media.",
+    "Documented misuse includes fraud and non-consensual imagery.",
+    "Detection is an arms race, and laws and provenance tools respond to it."
+   ],
+   "narration": "Deepfakes use deep learning to generate or alter synthetic media. Documented misuse includes fraud and non-consensual imagery. Detection is an arms race, and laws and provenance tools respond to it."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:10:19",
+  "tries": 1
+ }
+}

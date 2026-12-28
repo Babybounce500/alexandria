@@ -1,0 +1,140 @@
+{
+ "v": 1,
+ "id": "economics-finance-business-entrepreneurship",
+ "title": "Entrepreneurship",
+ "hook": "Entrepreneurs take on risk to introduce new goods, services, or methods of production into a market.",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "Historical development",
+   "term": "Entrepreneur",
+   "text": "A person who buys at a certain price and sells at an uncertain price, bearing risk.",
+   "src": "Historical development",
+   "narration": "The term entrepreneur comes from the French verb entreprendre, meaning to undertake. Richard Cantillon used the term for someone who buys at a certain price and sells at an uncertain price. Joseph Schumpeter later described the process of creative destruction. These ideas made entrepreneurship a distinct subject."
+  },
+  {
+   "type": "list",
+   "title": "Types of entrepreneurship",
+   "items": [
+    {
+     "label": "Small business",
+     "text": "Locally owned enterprises such as retail shops and restaurants."
+    },
+    {
+     "label": "Scalable startups",
+     "text": "Ventures designed to expand quickly, often through external investment."
+    },
+    {
+     "label": "Social entrepreneurship",
+     "text": "Business models that address social or environmental problems."
+    },
+    {
+     "label": "Intrapreneurship",
+     "text": "Employees develop new products inside an established company."
+    }
+   ],
+   "src": "Types of entrepreneurship",
+   "narration": "Entrepreneurship takes several forms. Small business entrepreneurship involves locally owned enterprises such as shops. Scalable startups aim to expand quickly through external investment. Social entrepreneurship applies business models to social or environmental problems."
+  },
+  {
+   "type": "bullets",
+   "title": "Economic role",
+   "bullets": [
+    {
+     "term": "New combinations",
+     "text": "Entrepreneurs introduce new combinations of labor, capital, and materials."
+    },
+    {
+     "term": "Competition",
+     "text": "New offerings increase competition and may push incumbents to improve."
+    },
+    {
+     "term": "Job creation",
+     "text": "Associated with job creation, especially in early stages of firm formation."
+    }
+   ],
+   "src": "Economic role",
+   "narration": "Entrepreneurs introduce new combinations of labor, capital, and materials. By entering markets with new offerings, they increase competition. Entrepreneurial activity is associated with job creation, particularly in early stages. The survival of new ventures varies, so sustained employment is not guaranteed."
+  },
+  {
+   "type": "process",
+   "title": "Financing and support",
+   "steps": [
+    {
+     "head": "Personal funding",
+     "text": "Personal savings, loans from family and friends, or credit from institutions."
+    },
+    {
+     "head": "External equity",
+     "text": "Angel investors and venture capital firms take ownership stakes in startups."
+    },
+    {
+     "head": "Public support",
+     "text": "Grants, loan guarantees, and incubators reduce barriers to entry."
+    },
+    {
+     "head": "Crowdfunding",
+     "text": "Raises small amounts from many individuals."
+    }
+   ],
+   "src": "Financing and support",
+   "narration": "Entrepreneurs commonly fund initial operations through personal savings or loans. External equity investors, including angel investors and venture capital firms, provide capital to high-growth startups. Governments and nonprofit organizations may offer grants and incubators. Crowdfunding platforms raise small amounts from many individuals."
+  },
+  {
+   "type": "bullets",
+   "title": "Characteristics and challenges",
+   "bullets": [
+    {
+     "term": "Traits",
+     "text": "Tolerance for uncertainty, calculated risk, and persistence in setbacks."
+    },
+    {
+     "term": "Challenges",
+     "text": "Common challenges include cash flow management and customer acquisition."
+    },
+    {
+     "term": "Failure rates",
+     "text": "Failure rates among new businesses are high."
+    }
+   ],
+   "src": "Characteristics and challenges",
+   "narration": "Research has examined traits commonly associated with entrepreneurs. These include tolerance for uncertainty and persistence in the face of setbacks. Common challenges include cash flow management and customer acquisition. Failure rates among new businesses are high."
+  },
+  {
+   "type": "definition",
+   "title": "Education and policy",
+   "term": "Entrepreneurship education",
+   "text": "Universities and business schools offer courses on business planning, venture finance, and marketing.",
+   "src": "Education and policy",
+   "narration": "Universities and business schools offer courses and degree programs in entrepreneurship. Policymakers treat entrepreneurship as part of economic development strategy. Tax policies, bankruptcy laws, and intellectual property regimes aim to encourage new ventures. The debate continues over which institutional conditions help most."
+  },
+  {
+   "type": "quiz",
+   "question": "What did Joseph Schumpeter call the process of new products displacing established ones?",
+   "choices": [
+    "Creative destruction",
+    "Mercantilism",
+    "Intrapreneurship"
+   ],
+   "answer": "Creative destruction.",
+   "src": "Historical development",
+   "narration": "Joseph Schumpeter defined entrepreneurship as the process of creative destruction. In that process, new products and methods displace established ones. These ideas made entrepreneurship a distinct subject within economic thought."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Entrepreneurs take on risk to introduce new goods, services, or production methods.",
+    "Financing ranges from personal savings to venture capital and crowdfunding.",
+    "Failure rates among new businesses are high, so support and policy matter."
+   ],
+   "narration": "Entrepreneurs take on risk to introduce new goods, services, or methods of production. Financing ranges from personal savings to venture capital. Failure rates among new businesses are high, so support and policy matter."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:51:43",
+  "tries": 1
+ }
+}

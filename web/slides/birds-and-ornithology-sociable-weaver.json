@@ -1,0 +1,176 @@
+{
+ "v": 1,
+ "id": "birds-and-ornithology-sociable-weaver",
+ "title": "Sociable Weaver",
+ "hook": "Sociable weavers build communal nests that can weigh more than a tonne and shelter several hundred birds.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "Botswana",
+     "label": "main country where the species is found"
+    },
+    {
+     "value": "Namibia",
+     "label": "main country where the species is found"
+    },
+    {
+     "value": "South Africa",
+     "label": "main country where the species is found"
+    },
+    {
+     "value": "tonne",
+     "label": "nest weight can be more than a tonne"
+    },
+    {
+     "value": "hundred",
+     "label": "one structure can hold more than a hundred chambers"
+    },
+    {
+     "value": "two to four",
+     "label": "eggs the female lays"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "The nest as a shared house",
+   "bullets": [
+    {
+     "term": "nest",
+     "text": "A thick mass of grass and sticks fixed to a tree, telephone pole or windmill."
+    },
+    {
+     "term": "chambers",
+     "text": "Individual chambers hang from the underside with narrow entrance tunnels."
+    },
+    {
+     "term": "roof",
+     "text": "The roof is thatched and slopes so rain runs off."
+    }
+   ],
+   "src": "The nest as a shared house"
+  },
+  {
+   "type": "process",
+   "title": "How the birds build and live together",
+   "steps": [
+    {
+     "head": "Build",
+     "text": "Both sexes collect dry grass and weave it into the structure."
+    },
+    {
+     "head": "Defend",
+     "text": "The colony defends the nest against predators such as snakes and genets."
+    },
+    {
+     "head": "Shelter",
+     "text": "Chambers stay cooler by day and warmer at night than outside air."
+    },
+    {
+     "head": "Raise",
+     "text": "Several pairs may raise young at the same time."
+    }
+   ],
+   "src": "How the birds build and live together"
+  },
+  {
+   "type": "process",
+   "title": "Breeding and feeding",
+   "steps": [
+    {
+     "head": "Eggs",
+     "text": "The female lays two to four speckled eggs and incubates them for about two weeks."
+    },
+    {
+     "head": "Feed",
+     "text": "Both parents feed the chicks insects caught on the ground or in low shrubs."
+    },
+    {
+     "head": "Forage",
+     "text": "The birds forage in flocks for seeds, termites, grasshoppers and beetles."
+    },
+    {
+     "head": "Share",
+     "text": "When one bird finds food, others often join it."
+    }
+   ],
+   "src": "Breeding and feeding"
+  },
+  {
+   "type": "list",
+   "title": "Neighbours and enemies",
+   "items": [
+    {
+     "label": "Pygmy falcons",
+     "text": "Use the same nests, taking over empty chambers and sometimes preying on weaver chicks."
+    },
+    {
+     "label": "Cobras",
+     "text": "Climb the supporting tree to reach the chambers."
+    },
+    {
+     "label": "Monitor lizards",
+     "text": "Raid nests that hang low."
+    },
+    {
+     "label": "Alarm calls",
+     "text": "The birds give sharp alarm calls when a predator appears."
+    }
+   ],
+   "src": "Neighbours and enemies"
+  },
+  {
+   "type": "bullets",
+   "title": "People and the birds",
+   "bullets": [
+    {
+     "term": "Farmers",
+     "text": "Farmers in Namibia and South Africa have long known the nests on windmills and fence posts."
+    },
+    {
+     "term": "Pests",
+     "text": "Some leave them standing because the birds eat insect pests."
+    },
+    {
+     "term": "Power lines",
+     "text": "The structures can break branches or bring down power lines, so they are sometimes removed."
+    },
+    {
+     "term": "Threatened",
+     "text": "The species is not listed as threatened, and its numbers appear stable across its range."
+    }
+   ],
+   "src": "People and the birds"
+  },
+  {
+   "type": "quiz",
+   "question": "Why do sociable weaver chambers have narrow entrance tunnels?",
+   "choices": [
+    "To keep out larger birds",
+    "To make the nest heavier",
+    "To attract pygmy falcons",
+    "To let rain run off"
+   ],
+   "answer": "The narrow entrance tunnels keep out larger birds.",
+   "src": "The nest as a shared house"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Sociable weavers build huge communal nests that can weigh more than a tonne.",
+    "The birds cooperate to build, defend, breed and feed in shared chambers.",
+    "The species is not listed as threatened and its numbers appear stable."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 18:50:00",
+  "tries": 2
+ }
+}

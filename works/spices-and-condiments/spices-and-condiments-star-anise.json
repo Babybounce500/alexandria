@@ -1,0 +1,26 @@
+{
+ "id": "spices-and-condiments-star-anise",
+ "title": "Star Anise",
+ "path": [
+  "Spices and Condiments",
+  "Spices",
+  "Star Anise"
+ ],
+ "tier": "normal",
+ "markdown": "Star anise is the dried fruit of an evergreen tree native to southern China and northern Vietnam. Its scientific name is *Illicium verum*, and it belongs to the Schisandraceae family. Each fruit is a woody star with usually eight points, each holding a single glossy seed. The whole fruit and its seeds carry a strong, sweet liquorice flavour from an aromatic compound called anethole. It is used whole or ground in cooking and traditional medicine across Asia and beyond.\n\n## What the tree and fruit look like\n\nThe tree grows to about ten metres tall and keeps its leathery, olive-green leaves all year. Its flowers are pale yellow or pinkish and grow singly in the leaf axils. After pollination, the ovary develops into a star-shaped aggregate fruit, technically a follicle, with six to eight boat-shaped carpels arranged around a central axis. Each carpel splits open along one seam when ripe to release one smooth, oval, brown seed. Harvesters pick the fruits while still green and dry them in the sun until they turn reddish-brown and hard. The outer wall of the fruit contains more essential oil than the seed itself.\n\n## How it is grown and harvested\n\nStar anise thrives in warm, humid subtropical forests on well-drained, slightly acidic soil. It is grown mainly in the Chinese provinces of Guangxi and Yunnan, and in northern Vietnam, with smaller plantings in Laos and Cambodia. Trees are propagated from seed or cuttings and begin bearing fruit after about six years. A mature tree can produce fruit for several decades. The main harvest runs from September to March, when workers climb the trees or use long poles to collect the clusters. After picking, the fruits are spread on mats and dried for about a week, turning them regularly to prevent mould. One hectare can yield several hundred kilograms of dried fruit per year, depending on age and management.\n\n## Flavour, chemistry and use in food\n\nThe dominant aroma comes from trans-anethole, which makes up most of the essential oil in the fruit wall and seed. The oil also contains smaller amounts of limonene, cineole and other terpenes. Whole stars are added to braised meats, soups and rice dishes and removed before serving, while ground star anise is mixed into five-spice powder along with cinnamon, cloves, fennel and Sichuan pepper. In Vietnam it flavours the broth of pho, and in parts of India it appears in biryani and masala chai. European confectioners and liqueur makers have used it since the seventeenth century to flavour syrups, baked goods and digestifs. Because the flavour is potent, recipes generally call for one or two whole stars per dish.\n\n## History and trade\n\nChinese texts from the Song period describe star anise as a cooking ingredient and a breath freshener. It reached Europe through overland caravan routes and later by sea, appearing in English herbals by the late sixteenth century. By the eighteenth century it was a regular import through the port of Canton, now Guangzhou. In the nineteenth century, chemists isolated anethole from the oil and studied its crystalline structure. Today China remains the largest exporter, shipping dried fruit and essential oil to Europe, North America and the Middle East. The trade is regulated because the fruit is also the starting material for shikimic acid, a compound used in the manufacture of antiviral medicines.\n\n## Safety and related plants\n\nStar anise should not be confused with Japanese star anise, *Illicium anisatum*, a similar-looking fruit from a different species that contains toxic compounds and has caused illness when mistaken for the edible kind. Some commercial batches have also been found contaminated with Japanese star anise, leading food authorities to issue warnings. The plant has a long history in traditional Chinese medicine, where it has been used for digestive complaints, but no health claim for it is established by modern clinical evidence. Pregnant people and young children are generally advised to avoid concentrated star-anise oil because its safety in those groups has not been studied.",
+ "related": [
+  "Sichuan Pepper",
+  "Ginger",
+  "Turmeric",
+  "Coriander",
+  "Caraway",
+  "Mustard Seed"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 23:31:53",
+ "gate_problems": []
+}

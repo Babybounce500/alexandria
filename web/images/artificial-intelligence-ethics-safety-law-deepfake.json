@@ -1,0 +1,46 @@
+{
+ "id": "artificial-intelligence-ethics-safety-law-deepfake",
+ "title": "Deepfake",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T17:25:01Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Deepfake",
+ "wikipediaTitle": "Deepfake",
+ "file": "File:Face swap with Xavier.jpg",
+ "w": 960,
+ "h": 762,
+ "license": "CC BY 2.0",
+ "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/58/Face_swap_with_Xavier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/5/58/Face_swap_with_Xavier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+ "usageTerms": "Creative Commons Attribution 2.0",
+ "author": "miguelb",
+ "credit": "https://www.flickr.com/photos/mig/26358773273/",
+ "description": "A man and a child with their faces swapped digitally",
+ "date": "2016-05-11 20:25:33",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: miguelb, CC BY 2.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Face_swap_with_Xavier.jpg",
+ "origW": 500,
+ "origH": 397,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [],
+ "rejected": [
+  {
+   "file": "File:Dictators - Kim Jong-Un by RepresentUs.webm",
+   "reason": "Format video/webm",
+   "license": "CC BY 3.0"
+  },
+  {
+   "file": "File:Pope Francis in puffy winter jacket.jpg",
+   "reason": "Restrictions: personality|ai",
+   "license": "Public domain"
+  },
+  {
+   "file": "File:Trump’s arrest (2).jpg",
+   "reason": "Restrictions: ai",
+   "license": "Public domain"
+  }
+ ]
+}

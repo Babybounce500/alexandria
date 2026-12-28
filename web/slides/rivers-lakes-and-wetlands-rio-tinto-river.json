@@ -1,0 +1,176 @@
+{
+ "v": 1,
+ "id": "rivers-lakes-and-wetlands-rio-tinto-river",
+ "title": "Rio Tinto (River)",
+ "hook": "A Spanish river runs red and acidic from ancient mines, and scientists study it as a stand-in for Mars.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "100 kilometres",
+     "label": "length of the river to the Atlantic at Huelva"
+    },
+    {
+     "value": "1873",
+     "label": "year the British Rio Tinto Company took over the mines"
+    },
+    {
+     "value": "1954",
+     "label": "year mining continued under Spanish ownership"
+    },
+    {
+     "value": "below two",
+     "label": "pH of water where some microbes survive"
+    },
+    {
+     "value": "2010s",
+     "label": "decade when proposals to reopen pits met opposition"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Why the water is red",
+   "bullets": [
+    {
+     "term": "iron",
+     "text": "High concentrations of dissolved iron give the river its red colour."
+    },
+    {
+     "term": "acidity",
+     "text": "The water is often as acidic as vinegar."
+    },
+    {
+     "term": "microbes",
+     "text": "Microbes that oxidise iron and sulphur speed up the process."
+    },
+    {
+     "term": "mining",
+     "text": "Centuries of mining have greatly increased acidity and metal load."
+    }
+   ],
+   "src": "The red water"
+  },
+  {
+   "type": "timeline",
+   "title": "Mining through the ages",
+   "events": [
+    {
+     "when": "before Roman conquest",
+     "what": "Tartessian culture worked the deposits"
+    },
+    {
+     "when": "Roman era",
+     "what": "Roman engineers dug deep galleries and smelted copper on a large scale"
+    },
+    {
+     "when": "1873",
+     "what": "British Rio Tinto Company took over the mines"
+    },
+    {
+     "when": "after 1954",
+     "what": "Mining continued under Spanish ownership as ore grades declined"
+    }
+   ],
+   "src": "Mines from Tartessos to the nineteenth century"
+  },
+  {
+   "type": "bullets",
+   "title": "The estuary at Huelva",
+   "bullets": [
+    {
+     "term": "Ría de Huelva",
+     "text": "The river reaches the Atlantic through this tidal estuary shared with the Odiel River."
+    },
+    {
+     "term": "tailings",
+     "text": "Mine tailings and acid drainage turned mudflats orange and killed much aquatic life."
+    },
+    {
+     "term": "treatment plants",
+     "text": "Treatment plants and covered waste dumps reduced the flow of metals in the early twenty-first century."
+    },
+    {
+     "term": "port of Huelva",
+     "text": "The port exports copper concentrate and other minerals mined inland."
+    }
+   ],
+   "src": "The estuary at Huelva"
+  },
+  {
+   "type": "bullets",
+   "title": "A river for scientists",
+   "bullets": [
+    {
+     "term": "astrobiology",
+     "text": "The river is a natural laboratory because its chemistry resembles early Earth or Mars."
+    },
+    {
+     "term": "bacteria and fungi",
+     "text": "Researchers found microbes surviving in water with a pH below two."
+    },
+    {
+     "term": "space agencies",
+     "text": "Agencies tested instruments there for looking for life in acidic environments on other planets."
+    },
+    {
+     "term": "catchment",
+     "text": "The river shows how mining can change a whole catchment for generations."
+    }
+   ],
+   "src": "A river for scientists"
+  },
+  {
+   "type": "bullets",
+   "title": "Protection and conflict",
+   "bullets": [
+    {
+     "term": "protected landscape",
+     "text": "The upper river and parts of its banks lie within a protected landscape."
+    },
+    {
+     "term": "cultural park",
+     "text": "The historic mining area has been proposed as a cultural park."
+    },
+    {
+     "term": "mining",
+     "text": "Mining brought jobs and built the railway and the port, but left polluted soil and acidic water."
+    },
+    {
+     "term": "2010s",
+     "text": "Proposals to reopen some pits met opposition from residents and environmental groups."
+    }
+   ],
+   "src": "Protection and conflict"
+  },
+  {
+   "type": "quiz",
+   "question": "Why do scientists consider the Rio Tinto a natural laboratory for astrobiology?",
+   "choices": [
+    "Because its chemistry resembles conditions thought to exist on early Earth or Mars",
+    "Because it is the longest river in Spain",
+    "Because it flows through a protected landscape",
+    "Because it has the highest pH of any river"
+   ],
+   "answer": "Its chemistry resembles conditions thought to exist on early Earth or Mars, and microbes there survive using iron and sulphur instead of oxygen.",
+   "src": "A river for scientists"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Rio Tinto runs red and acidic because of dissolved iron from ancient mining.",
+    "Microbes survive in its extreme water, making it a stand-in for Mars.",
+    "Mining brought jobs and wealth but left pollution and lasting conflict."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:46:15",
+  "tries": 1
+ }
+}

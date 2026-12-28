@@ -1,0 +1,198 @@
+{
+ "v": 1,
+ "id": "advanced-aerospace-and-propulsion-spacex-raptor",
+ "title": "SpaceX Raptor",
+ "hook": "The SpaceX Raptor is a full-flow staged-combustion rocket engine that burns liquid methane and liquid oxygen",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "300",
+     "label": "versions targeted pressures above bar"
+    },
+    {
+     "value": "2020",
+     "label": "Brownsville, Texas, beginning in"
+    },
+    {
+     "value": "180",
+     "label": "as the Russian RD- and the American RS-25, burned"
+    }
+   ],
+   "narration": "The SpaceX Raptor is a full-flow staged-combustion rocket engine that burns liquid methane and liquid oxygen. It powers the Super Heavy booster and the Starship upper stage, both built by SpaceX in the United States."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "SpaceX Raptor",
+   "text": "The SpaceX Raptor is a full-flow staged-combustion rocket engine that burns liquid methane and liquid oxygen",
+   "src": "",
+   "narration": "The SpaceX Raptor is a full-flow staged-combustion rocket engine that burns liquid methane and liquid oxygen. It powers the Super Heavy booster and the Starship upper stage, both built by SpaceX in the United States."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "staged-combustion",
+     "text": "The SpaceX Raptor is a full-flow staged-combustion rocket engine that burns liquid methane and liquid oxygen"
+    },
+    {
+     "term": "Super Heavy",
+     "text": "It powers the Super Heavy booster and the Starship upper stage, both built by SpaceX in the United States"
+    },
+    {
+     "term": "propellant",
+     "text": "Its defining feature is that all propellant passes through preburners before reaching the main chamber, which raises efficiency and thrust"
+    }
+   ],
+   "src": "",
+   "narration": "The SpaceX Raptor is a full-flow staged-combustion rocket engine that burns liquid methane and liquid oxygen. It powers the Super Heavy booster and the Starship upper stage, both built by SpaceX in the United States."
+  },
+  {
+   "type": "bullets",
+   "title": "Cycle and propellant",
+   "bullets": [
+    {
+     "term": "staged-combustion",
+     "text": "In a full-flow staged-combustion cycle, both fuel and oxidizer are partially burned in separate preburners before entering the main combustion chamber"
+    },
+    {
+     "term": "oxygen-rich",
+     "text": "A fuel-rich preburner drives the methane turbopump, while an oxygen-rich preburner drives the oxygen turbopump"
+    },
+    {
+     "term": "preburners",
+     "text": "The hot gases from both preburners then flow into the main chamber and burn completely"
+    },
+    {
+     "term": "Burning",
+     "text": "Burning methane with oxygen produces carbon dioxide and water vapour, and methane can be stored at a warmer temperature than liquid hydrogen…"
+    }
+   ],
+   "src": "Cycle and propellant",
+   "narration": "In a full-flow staged-combustion cycle, both fuel and oxidizer are partially burned in separate preburners before entering the main combustion chamber. A fuel-rich preburner drives the methane turbopump, while an oxygen-rich preburner drives the oxygen turbopump."
+  },
+  {
+   "type": "bullets",
+   "title": "Parts and flow path",
+   "bullets": [
+    {
+     "term": "turbopumps",
+     "text": "The engine consists of two turbopumps, two preburners, a main combustion chamber, an ignition system and a nozzle"
+    },
+    {
+     "term": "Liquid",
+     "text": "Liquid methane and liquid oxygen enter the turbopumps, which raise their pressure to hundreds of bar"
+    },
+    {
+     "term": "preburners",
+     "text": "The preburners receive most of the flow and burn it rich or lean to drive turbine wheels connected to the pumps"
+    },
+    {
+     "term": "Ignition",
+     "text": "Ignition uses a torch system rather than a pyrotechnic starter"
+    }
+   ],
+   "src": "Parts and flow path",
+   "narration": "The engine consists of two turbopumps, two preburners, a main combustion chamber, an ignition system and a nozzle. Liquid methane and liquid oxygen enter the turbopumps, which raise their pressure to hundreds of bar."
+  },
+  {
+   "type": "bullets",
+   "title": "Development and tests",
+   "bullets": [
+    {
+     "term": "SpaceX",
+     "text": "SpaceX began Raptor development in the early 2010s, initially testing a small demonstrator at its McGregor, Texas facility"
+    },
+    {
+     "term": "Early",
+     "text": "Early versions ran on methane and oxygen at lower chamber pressure, while later flight versions targeted pressures above 300 bar"
+    },
+    {
+     "term": "Starship",
+     "text": "The first flight hardware flew on Starship test vehicles at the Starbase site near Brownsville, Texas, beginning in 2020"
+    },
+    {
+     "term": "Early",
+     "text": "Early flights showed hard starts, in which combustion begins unevenly and can damage the engine, and leaks in the preburner manifolds"
+    }
+   ],
+   "src": "Development and tests",
+   "narration": "SpaceX began Raptor development in the early 2010s, initially testing a small demonstrator at its McGregor, Texas facility. Early versions ran on methane and oxygen at lower chamber pressure, while later flight versions targeted pressures above 300 bar."
+  },
+  {
+   "type": "bullets",
+   "title": "Production and flight use",
+   "bullets": [
+    {
+     "term": "Raptor",
+     "text": "Raptor engines are built at SpaceX's factory in Hawthorne, California, and later at a dedicated facility near Starbase"
+    },
+    {
+     "term": "Raptors",
+     "text": "The Super Heavy booster uses many Raptors arranged in a ring around the base plus a smaller set in the centre for…"
+    },
+    {
+     "term": "sea-level",
+     "text": "The Starship upper stage carries both sea-level engines with shorter nozzles and vacuum engines with larger nozzles for operation in space"
+    },
+    {
+     "term": "separation",
+     "text": "During launch, the booster engines gimbal to steer the vehicle, and some shut down before stage separation"
+    }
+   ],
+   "src": "Production and flight use",
+   "narration": "Raptor engines are built at SpaceX's factory in Hawthorne, California, and later at a dedicated facility near Starbase. The Super Heavy booster uses many Raptors arranged in a ring around the base plus a smaller set in the centre for landing."
+  },
+  {
+   "type": "bullets",
+   "title": "Rivals and successors",
+   "bullets": [
+    {
+     "term": "Earlier",
+     "text": "Earlier staged-combustion engines, such as the Russian RD-180 and the American RS-25, burned only one propellant through a preburner and vented the…"
+    },
+    {
+     "term": "Raptor's",
+     "text": "Raptor's full-flow layout avoids that loss but places hot, oxygen-rich gas in contact with turbine hardware, which raises materials challenges"
+    },
+    {
+     "term": "Methane",
+     "text": "Methane engines under development elsewhere include Blue Origin's BE-4, which uses an oxygen-rich staged-combustion cycle but not full flow…"
+    },
+    {
+     "term": "No",
+     "text": "No full-flow methane engine has yet completed a long operational career, so Raptor remains one of the earliest examples of the type…"
+    }
+   ],
+   "src": "Rivals and successors",
+   "narration": "Earlier staged-combustion engines, such as the Russian RD-180 and the American RS-25, burned only one propellant through a preburner and vented the other turbine exhaust."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The first flight hardware flew on Starship test vehicles at the Starbase site near Brownsville, Texas, beginning in ____.",
+   "answer": "2020 - The first flight hardware flew on Starship test vehicles at the Starbase site near Brownsville, Texas, beginning in 2020",
+   "src": "Development and tests",
+   "narration": "SpaceX began Raptor development in the early 2010s, initially testing a small demonstrator at its McGregor, Texas facility. Early versions ran on methane and oxygen at lower chamber pressure, while later flight versions targeted pressures above 300 bar."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The SpaceX Raptor is a full-flow staged-combustion rocket engine that burns liquid methane and liquid oxygen",
+    "In a full-flow staged-combustion cycle, both fuel and oxidizer are partially burned in separate preburners before entering the main combustion chamber",
+    "The engine consists of two turbopumps, two preburners, a main combustion chamber, an ignition system and a nozzle"
+   ],
+   "narration": "The SpaceX Raptor is a full-flow staged-combustion rocket engine that burns liquid methane and liquid oxygen. It powers the Super Heavy booster and the Starship upper stage, both built by SpaceX in the United States."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:56",
+  "tries": 0
+ }
+}

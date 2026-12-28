@@ -1,0 +1,46 @@
+{
+ "id": "artificial-intelligence-language-models-hallucination-ai",
+ "title": "Hallucination (AI)",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T17:04:03Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Hallucination_%28artificial_intelligence%29",
+ "wikipediaTitle": "Hallucination (artificial intelligence)",
+ "file": "File:Glenfinnan Viaduct - 2022 (cropped).jpg",
+ "w": 960,
+ "h": 585,
+ "license": "CC BY 3.0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Glenfinnan_Viaduct_-_2022_%28cropped%29.jpg/960px-Glenfinnan_Viaduct_-_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Glenfinnan_Viaduct_-_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+ "usageTerms": "Creative Commons Attribution 3.0",
+ "author": "Matthieu Riegler",
+ "credit": "",
+ "description": "The Glenfinnan Viaduct with the Jacobite",
+ "date": "2022-06-09",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: Matthieu Riegler, CC BY 3.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Glenfinnan_Viaduct_-_2022_(cropped).jpg",
+ "origW": 1414,
+ "origH": 862,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [],
+ "rejected": [
+  {
+   "file": "File:Photoreal-train.webm",
+   "reason": "Restrictions: ai",
+   "license": "Public domain"
+  },
+  {
+   "file": "File:AI Overviews result for Joaquin Correa brother, 10 August 2025.jpg",
+   "reason": "Restrictions: ai",
+   "license": "Public domain"
+  },
+  {
+   "file": "File:ChatGPT hallucination.png",
+   "reason": "Restrictions: ai|trademarked",
+   "license": "Public domain"
+  }
+ ]
+}

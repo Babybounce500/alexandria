@@ -1,0 +1,57 @@
+{
+ "id": "artificial-intelligence-deep-learning-gradient-descent",
+ "title": "Gradient Descent",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T16:55:08Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Gradient_descent",
+ "wikipediaTitle": "Gradient descent",
+ "file": "File:Gradient Descent Example Nonlinear Equations.gif",
+ "w": 960,
+ "h": 687,
+ "license": "Public domain",
+ "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Gradient_Descent_Example_Nonlinear_Equations.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Gradient_Descent_Example_Nonlinear_Equations.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "",
+ "usageTerms": "Public domain",
+ "author": "Peryeat",
+ "credit": "Own work",
+ "description": "This animation shows the first 83 iterations of a gradient descent algorithm for a 3-variable function F(X). Each arrow shows the current direction of the gradient, and each surface is an isosurface (cross-section) of F(X) at its current value. The step-length gamma is a constant 0.002. Image made with GNU OCTAVE and imagemagick.",
+ "date": "",
+ "attributionRequired": "false",
+ "attributionText": "Foto/Bild: Peryeat, Public domain, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Gradient_Descent_Example_Nonlinear_Equations.gif",
+ "origW": 602,
+ "origH": 431,
+ "mime": "image/gif",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:MIT HST.951J - 6.873J Medical Decision Support, Fall 2005 - Gradient Descent - 4814945609.jpg",
+   "w": 960,
+   "h": 710,
+   "license": "CC BY-SA 4.0",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b7/MIT_HST.951J_-_6.873J_Medical_Decision_Support%2C_Fall_2005_-_Gradient_Descent_-_4814945609.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/b7/MIT_HST.951J_-_6.873J_Medical_Decision_Support%2C_Fall_2005_-_Gradient_Descent_-_4814945609.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usageTerms": "Creative Commons Attribution-Share Alike 4.0",
+   "author": "mitopencourseware",
+   "credit": "https://www.flickr.com/photos/29280967@N02/4814945609/",
+   "description": "Negative gradient is direction of steepest descent. Format Graph Credit Figures by MIT OpenCourseWare. MIT OpenCourseWare Course of Origin HST.951J / 6.873J Medical Decision Support, Fall 2005 MIT Course Instructor Lucila Ohno-Machado Staal Vinterbo MIT Department Health Sciences and Technology License http://ocw.mit.edu/terms Publisher MIT OpenCourseWare",
+   "date": "2006-05-05 16:33:54",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: mitopencourseware, CC BY-SA 4.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:MIT_HST.951J_-_6.873J_Medical_Decision_Support,_Fall_2005_-_Gradient_Descent_-_4814945609.jpg",
+   "origW": 676,
+   "origH": 500,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Gradient descent 2D.webm",
+   "reason": "Format video/webm",
+   "license": "CC0"
+  }
+ ]
+}

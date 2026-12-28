@@ -1,0 +1,26 @@
+{
+ "id": "distributed-systems-networks-and-cloud-paxos-computer-science",
+ "title": "Paxos (computer science)",
+ "path": [
+  "Distributed Systems, Networks and Cloud",
+  "Paxos (computer science)"
+ ],
+ "tier": "normal",
+ "markdown": "Paxos is a family of protocols that lets a group of computers agree on a single value even when some machines fail or messages are lost. Leslie Lamport introduced it in 1998, describing it through the parliament of an ancient Greek island. It is a classic solution to the consensus problem in distributed systems.\n\n## The problem Paxos solves\n\nA distributed system runs on separate computers that communicate only by sending messages over a network. Consensus means that every non-faulty computer chooses the same value, and that value must have been proposed by one of the computers. Paxos is used when machines must keep identical copies of data, such as the order of transactions in a database or the state of a replicated service. The protocol must tolerate crash failures, where a computer stops responding, and lost or delayed messages. It does not handle malicious behaviour, where a computer sends false messages on purpose; that harder problem is called Byzantine fault tolerance.\n\n## Roles and phases\n\nPaxos assigns three roles to computers: proposers start a decision by suggesting a value, acceptors vote on proposals, and learners discover the chosen value. One computer can play several roles at once. The protocol runs in two numbered phases. In the prepare phase, a proposer sends a proposal number to a majority of acceptors. An acceptor promises not to accept any earlier-numbered proposal and reports the highest-numbered proposal it has already accepted, if any. In the accept phase, the proposer sends its value to a majority of acceptors. An acceptor may accept the proposal unless it has promised to a higher-numbered proposal. A value is chosen when a majority of acceptors have accepted it.\n\n## Why a majority is enough\n\nAny two majorities of acceptors share at least one computer. That shared computer carries information from one decision to the next, so a later proposal cannot overwrite an earlier chosen value without learning about it. If a proposer learns that an acceptor has already accepted a value, it must propose that same value instead of its own. This rule preserves agreement even when proposers fail and new ones take over. The protocol can stall if two proposers keep issuing higher numbers and blocking each other, but it never reaches two different decisions. Practical systems add a distinguished leader to reduce this contention.\n\n## Multi-Paxos and real systems\n\nRunning basic Paxos once decides a single value. Multi-Paxos elects a stable leader and decides a sequence of values, one for each numbered position in a log. This is useful for replicating a state machine, where every computer applies the same commands in the same order. Google’s Chubby lock service uses Paxos to keep configuration data consistent across its cells. Apache ZooKeeper uses a related protocol called Zab, and etcd uses Raft, a consensus algorithm designed to be easier to understand than Paxos. These systems power coordination in large cloud platforms.\n\n## Reading the literature\n\nLamport’s original paper presents Paxos as a story about the parliament of Paxos, which has made the protocol seem more mysterious than it is. Later explanations restate it in ordinary computer-science terms. The protocol assumes messages can be lost, reordered or duplicated, but not corrupted. It also assumes that computers do not lie. Variants such as Cheap Paxos reduce the number of replicas needed during normal operation, while Fast Paxos aims to decide a value in fewer message rounds under favourable conditions.",
+ "related": [
+  "Gossip protocol",
+  "Address Resolution Protocol",
+  "Dynamic Host Configuration Protocol",
+  "Lightweight Directory Access Protocol",
+  "Signal Protocol"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/technique-craft",
+ "created": "2026-12-28 00:55:34",
+ "gate_problems": []
+}

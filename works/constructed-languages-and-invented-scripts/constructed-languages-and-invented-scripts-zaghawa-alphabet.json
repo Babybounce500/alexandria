@@ -1,0 +1,27 @@
+{
+ "id": "constructed-languages-and-invented-scripts-zaghawa-alphabet",
+ "title": "Zaghawa Alphabet",
+ "path": [
+  "Constructed Languages and Invented Scripts",
+  "Scripts",
+  "Zaghawa Alphabet"
+ ],
+ "tier": "normal",
+ "markdown": "The Zaghawa alphabet is a writing system for the Zaghawa language, spoken mainly in Chad and Sudan. It was devised in the 1950s by Adam Tajir, a Zaghawa schoolteacher who adapted the shapes of traditional camel brands into letters. The script is written from left to right and represents both consonants and vowels.\n\n## From brands to letters\n\nZaghawa herders have long marked camels with symbols burned into the skin, each sign identifying an owner or a clan. Adam Tajir collected these marks and assigned them to the sounds of his language. He worked in the town of Oum Hadjer in Chad during the 1950s, when few Zaghawa children attended school and no standard writing existed for the language. The resulting alphabet kept the visual character of the brands while turning them into a phonetic tool.\n\n## How the script works\n\nEach letter stands for a consonant or a vowel sound, and the letters run in horizontal lines from left to right. The shapes are angular and compact, suited to being incised or drawn quickly. Tajir designed separate forms for sounds that exist in Zaghawa but not in Arabic, the language of religion and administration in the region. The script does not use capital letters, and punctuation follows the conventions Tajir set out in his primer.\n\n## Teaching and early use\n\nTajir taught the alphabet to children and adults in Oum Hadjer and nearby villages, using handwritten primers and chalkboards. Learners could read short texts within weeks because each sign matched one sound. The script spread through family networks rather than through schools, since the colonial education system used French and Arabic. By the 1970s a small body of Zaghawa could write letters, songs and records in their own language, though printed books remained almost nonexistent.\n\n## Later developments and rivals\n\nIn the 1990s and 2000s other Zaghawa writers proposed revised versions of the alphabet, adding letters or changing shapes to fit new printing technology. Some communities adopted the Latin alphabet instead, because typewriters and computers made it easier to produce documents. The Tajir script survives mainly in handwritten use and in cultural circles, while official publications in Chad and Sudan continue to appear in Arabic or French.\n\n## What it shows about invented scripts\n\nThe Zaghawa alphabet demonstrates that a writing system can grow from everyday objects rather than from an older literary script. Like the Osmanya script for Somali or the Mandombe script for Kikongo and Lingala, it arose from a local need to write a language that official institutions ignored. Its origin in camel brands makes it unusual, but its history follows a familiar pattern: invention by one person, teaching in a small community, and competition with dominant scripts.",
+ "related": [
+  "Osmanya Script",
+  "Mandombe Script",
+  "Pahawh Hmong",
+  "Sequoyah",
+  "Dromedary Camel"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-28 00:00:01",
+ "gate_problems": []
+}

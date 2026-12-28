@@ -1,0 +1,166 @@
+{
+ "v": 1,
+ "id": "antiquity-babylon-and-assyria",
+ "title": "Babylon and Assyria",
+ "hook": "Babylon and Assyria were rival Mesopotamian kingdoms whose histories were intertwined through warfare, diplomacy, and shared cuneiform culture.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "689",
+     "label": "Sennacherib sacked Babylon in 689 BCE"
+    },
+    {
+     "value": "605",
+     "label": "Nebuchadnezzar II defeated Egypt at Carchemish"
+    },
+    {
+     "value": "539",
+     "label": "Cyrus II of Persia entered Babylon"
+    }
+   ],
+   "narration": "Babylon and Assyria were two major Mesopotamian kingdoms of the ancient Near East. Sennacherib sacked Babylon in 689 BCE. In 605 BCE Nebuchadnezzar II defeated Egypt at Carchemish. The Neo-Babylonian Empire ended in 539 BCE when Cyrus II of Persia entered Babylon."
+  },
+  {
+   "type": "definition",
+   "title": "Hammurabi",
+   "term": "Hammurabi",
+   "text": "A Babylonian ruler who reigned from about 1792 to 1750 BCE and created a law code.",
+   "example": "His law code was inscribed on a diorite stele in Akkadian cuneiform.",
+   "src": "Early Babylon and the Old Babylonian period",
+   "narration": "Hammurabi was a Babylonian ruler who reigned from about 1792 to 1750 BCE. He is best known for his law code, which prescribed penalties according to social status. The code was inscribed on a diorite stele in Akkadian cuneiform."
+  },
+  {
+   "type": "bullets",
+   "title": "The rise of Assyria",
+   "bullets": [
+    {
+     "term": "Ashur",
+     "text": "The god Ashur was both the patron of the city and the national deity."
+    },
+    {
+     "term": "karum",
+     "text": "Assyrian merchants established karum trading colonies in Anatolia, particularly at Kanesh."
+    },
+    {
+     "term": "Ashur-uballit I",
+     "text": "Assyria reasserted independence under Ashur-uballit I."
+    }
+   ],
+   "src": "The rise of Assyria",
+   "narration": "Assyria took its name from its original capital, the city of Ashur. The god Ashur was both the city's patron and the national deity. Assyrian merchants established karum trading colonies in Anatolia. Assyria later reasserted independence under Ashur-uballit I."
+  },
+  {
+   "type": "timeline",
+   "title": "Neo-Assyrian Empire",
+   "events": [
+    {
+     "when": "ninth century BCE",
+     "what": "Ashurnasirpal II began systematic annual campaigns"
+    },
+    {
+     "when": "701 BCE",
+     "what": "Sennacherib's palace reliefs showed the siege of Lachish"
+    },
+    {
+     "when": "671 BCE",
+     "what": "Esarhaddon conquered Egypt"
+    }
+   ],
+   "src": "Neo-Assyrian Empire",
+   "narration": "Beginning with Ashurnasirpal II in the ninth century BCE, Assyria pursued systematic annual campaigns. Sennacherib's Southwest Palace showed the siege of Lachish in 701 BCE. Esarhaddon conquered Egypt in 671 BCE, which extended Assyrian power very far."
+  },
+  {
+   "type": "compare",
+   "title": "Babylon under Assyrian and Neo-Babylonian rule",
+   "columns": [
+    {
+     "head": "Assyrian rule",
+     "points": [
+      "Sennacherib sacked Babylon in 689 BCE",
+      "Esarhaddon rebuilt Babylon and placed his son on the throne"
+     ]
+    },
+    {
+     "head": "Babylonian revolts",
+     "points": [
+      "Babylonian cities repeatedly rebelled with support from Elam",
+      "Nabopolassar seized the Babylonian throne in 626 BCE"
+     ]
+    }
+   ],
+   "src": "Babylon under Assyrian and Neo-Babylonian rule",
+   "narration": "Relations between Assyria and Babylon were often hostile. Sennacherib sacked Babylon in 689 BCE, while Esarhaddon later rebuilt it. Babylonian cities repeatedly rebelled with support from Elam. Nabopolassar seized the Babylonian throne in 626 BCE and allied with the Medes."
+  },
+  {
+   "type": "process",
+   "title": "Neo-Babylonian Empire",
+   "steps": [
+    {
+     "head": "Conquest",
+     "text": "Nebuchadnezzar II expanded Babylonian control over the Levant."
+    },
+    {
+     "head": "Rebuilding",
+     "text": "He rebuilt Babylon, including the Ishtar Gate glazed in blue brick."
+    },
+    {
+     "head": "Fall",
+     "text": "Cyrus II entered Babylon without a battle in 539 BCE."
+    }
+   ],
+   "src": "Neo-Babylonian Empire",
+   "narration": "The Neo-Babylonian Empire passed through three phases. Nebuchadnezzar II expanded Babylonian control over the Levant. He rebuilt Babylon on a grand scale, including the Ishtar Gate. Cyrus II of Persia then entered Babylon without a battle in 539 BCE."
+  },
+  {
+   "type": "list",
+   "title": "Religion, writing, and material culture",
+   "items": [
+    {
+     "label": "Cuneiform",
+     "text": "Babylonians and Assyrians shared the cuneiform writing system on clay tablets."
+    },
+    {
+     "label": "Marduk and Ashur",
+     "text": "Marduk held supreme status in Babylon, while Ashur held it in Assyria."
+    },
+    {
+     "label": "Palaces",
+     "text": "Palaces were built of mud brick faced with baked brick and glazed reliefs."
+    }
+   ],
+   "src": "Religion, writing, and material culture",
+   "narration": "Babylonians and Assyrians shared the cuneiform writing system. Marduk held supreme status in Babylon, while Ashur held that status in Assyria. Palaces were built of mud brick faced with baked brick and decorated with glazed reliefs."
+  },
+  {
+   "type": "quiz",
+   "question": "Who entered Babylon without a battle in 539 BCE?",
+   "choices": [
+    "Cyrus II of Persia",
+    "Sennacherib of Assyria",
+    "Nabopolassar the Chaldean"
+   ],
+   "answer": "Cyrus II of Persia entered Babylon without a battle, incorporating Babylonia into the Achaemenid Empire.",
+   "src": "Neo-Babylonian Empire",
+   "narration": "This question checks the fall of the Neo-Babylonian Empire. Cyrus II of Persia entered Babylon without a battle in 539 BCE. He incorporated Babylonia into the Achaemenid Empire, and Babylon never again served as the capital of an independent empire."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Babylon and Assyria were rival kingdoms that shared cuneiform and a pantheon.",
+    "Hammurabi's law code shows how Babylon organized justice in the old Babylonian period.",
+    "Assyrian and Babylonian rivalry ended with the Achaemenid Persians."
+   ],
+   "narration": "Babylon and Assyria were rival kingdoms that shared cuneiform and a pantheon. Hammurabi's law code shows how Babylon organized justice in the old Babylonian period. The rivalry between them ended when the Achaemenid Persians took control of the region."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:15:55",
+  "tries": 1
+ }
+}

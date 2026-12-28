@@ -1,0 +1,221 @@
+{
+ "v": 1,
+ "id": "fusion-and-advanced-energy-wendelstein-7-x",
+ "title": "Wendelstein 7-X",
+ "hook": "Wendelstein 7-X is a large experimental stellarator at the Max Planck Institute for Plasma Physics in Greifswald, Germany",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "269",
+     "label": "four kelvin, or minus degrees Celsius, so they carry"
+    },
+    {
+     "value": "2005",
+     "label": "began in Greifswald in after years of design work"
+    },
+    {
+     "value": "10",
+     "label": "plasma was produced on December 2015, lasting a tenth"
+    },
+    {
+     "value": "2018",
+     "label": "By the machine had operated for"
+    }
+   ],
+   "narration": "Wendelstein 7-X is a large experimental stellarator at the Max Planck Institute for Plasma Physics in Greifswald, Germany. It uses superconducting magnets to confine hydrogen plasma heated to millions of degrees so that atomic nuclei can fuse."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Wendelstein 7-X",
+   "text": "Wendelstein 7-X is a large experimental stellarator at the Max Planck Institute for Plasma Physics in Greifswald, Germany",
+   "src": "",
+   "narration": "Wendelstein 7-X is a large experimental stellarator at the Max Planck Institute for Plasma Physics in Greifswald, Germany. It uses superconducting magnets to confine hydrogen plasma heated to millions of degrees so that atomic nuclei can fuse."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "2005",
+     "what": "Assembly began in Greifswald in 2005 after years of design work by the Max Planck Institute for Plasma…"
+    },
+    {
+     "when": "2015",
+     "what": "The first plasma was produced on 10 December 2015, lasting a tenth of a second and reaching about…"
+    },
+    {
+     "when": "2018",
+     "what": "By 2018 the machine had operated for a total of several minutes across many pulses…"
+    }
+   ],
+   "narration": "Wendelstein 7-X is a large experimental stellarator at the Max Planck Institute for Plasma Physics in Greifswald, Germany. It uses superconducting magnets to confine hydrogen plasma heated to millions of degrees so that atomic nuclei can fuse."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Wendelstein",
+     "text": "Wendelstein 7-X is a large experimental stellarator at the Max Planck Institute for Plasma Physics in Greifswald, Germany"
+    },
+    {
+     "term": "superconducting",
+     "text": "It uses superconducting magnets to confine hydrogen plasma heated to millions of degrees so that atomic nuclei can fuse"
+    },
+    {
+     "term": "stellarators",
+     "text": "Its defining feature is a precisely shaped magnetic cage designed to keep the plasma stable for much longer than earlier stellarators"
+    }
+   ],
+   "src": "",
+   "narration": "Wendelstein 7-X is a large experimental stellarator at the Max Planck Institute for Plasma Physics in Greifswald, Germany. It uses superconducting magnets to confine hydrogen plasma heated to millions of degrees so that atomic nuclei can fuse."
+  },
+  {
+   "type": "bullets",
+   "title": "Magnetic cage without a current",
+   "bullets": [
+    {
+     "term": "stellarator",
+     "text": "A stellarator confines plasma with external magnetic coils alone, unlike a tokamak, which drives a strong electric current through the plasma itself"
+    },
+    {
+     "term": "That",
+     "text": "That current can trigger disruptions that end the reaction"
+    },
+    {
+     "term": "Wendelstein",
+     "text": "Wendelstein 7-X avoids this by twisting the magnetic field into a complex three-dimensional shape calculated in advance"
+    },
+    {
+     "term": "particles",
+     "text": "The field lines form nested surfaces around the plasma, keeping charged particles from drifting into the walls"
+    }
+   ],
+   "src": "Magnetic cage without a current",
+   "narration": "A stellarator confines plasma with external magnetic coils alone, unlike a tokamak, which drives a strong electric current through the plasma itself. That current can trigger disruptions that end the reaction."
+  },
+  {
+   "type": "bullets",
+   "title": "Fifty superconducting coils",
+   "bullets": [
+    {
+     "term": "superconducting",
+     "text": "The device contains fifty non-planar superconducting coils, each with a unique shape, plus twenty planar coils"
+    },
+    {
+     "term": "Celsius",
+     "text": "They are cooled with liquid helium to about four kelvin, or minus 269 degrees Celsius, so they carry current without resistance"
+    },
+    {
+     "term": "impurities",
+     "text": "The vacuum vessel is lined with graphite tiles to absorb heat and impurities from the plasma edge"
+    },
+    {
+     "term": "millimetres",
+     "text": "The coils sit inside a steel support structure that must withstand strong magnetic forces while holding the field geometry to within millimetres…"
+    }
+   ],
+   "src": "Fifty superconducting coils",
+   "narration": "The device contains fifty non-planar superconducting coils, each with a unique shape, plus twenty planar coils. They are cooled with liquid helium to about four kelvin, or minus 269 degrees Celsius, so they carry current without resistance."
+  },
+  {
+   "type": "bullets",
+   "title": "Construction and first plasma",
+   "bullets": [
+    {
+     "term": "Assembly",
+     "text": "Assembly began in Greifswald in 2005 after years of design work by the Max Planck Institute for Plasma Physics and partners across…"
+    },
+    {
+     "term": "December",
+     "text": "The first plasma was produced on 10 December 2015, lasting a tenth of a second and reaching about one million degrees"
+    },
+    {
+     "term": "temperature",
+     "text": "In later campaigns the team extended the discharge length and raised the plasma temperature"
+    },
+    {
+     "term": "2018",
+     "text": "By 2018 the machine had operated for a total of several minutes across many pulses…"
+    }
+   ],
+   "src": "Construction and first plasma",
+   "narration": "Assembly began in Greifswald in 2005 after years of design work by the Max Planck Institute for Plasma Physics and partners across Europe. The first plasma was produced on 10 December 2015, lasting a tenth of a second and reaching about one million degrees."
+  },
+  {
+   "type": "bullets",
+   "title": "What the experiments measure",
+   "bullets": [
+    {
+     "term": "Researchers",
+     "text": "Researchers inject hydrogen or helium gas and heat it with microwave beams up to ten megawatts"
+    },
+    {
+     "term": "Diagnostics",
+     "text": "Diagnostics measure density, temperature and impurity levels while the plasma lasts"
+    },
+    {
+     "term": "electricity",
+     "text": "The goal is not to generate electricity but to prove that the optimised magnetic field confines heat well enough for a future…"
+    },
+    {
+     "term": "Early",
+     "text": "Early results confirmed that the field reduces energy losses compared with classical stellarator designs…"
+    }
+   ],
+   "src": "What the experiments measure",
+   "narration": "Researchers inject hydrogen or helium gas and heat it with microwave beams up to ten megawatts. Diagnostics measure density, temperature and impurity levels while the plasma lasts."
+  },
+  {
+   "type": "bullets",
+   "title": "Stellarator versus tokamak",
+   "bullets": [
+    {
+     "term": "Tokamaks",
+     "text": "Tokamaks such as the Joint European Torus in England and ITER under construction in France rely on plasma current and have achieved…"
+    },
+    {
+     "term": "Wendelstein",
+     "text": "Wendelstein 7-X tests whether a stellarator can match that confinement while running continuously"
+    },
+    {
+     "term": "No",
+     "text": "No stellarator has yet produced net fusion power, and Wendelstein 7-X does not use tritium fuel…"
+    },
+    {
+     "term": "steady-state",
+     "text": "Its role is to validate the physics and engineering of steady-state magnetic confinement"
+    }
+   ],
+   "src": "Stellarator versus tokamak",
+   "narration": "Tokamaks such as the Joint European Torus in England and ITER under construction in France rely on plasma current and have achieved higher fusion performance, but they operate in pulses and face disruption risks."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Assembly began in Greifswald in ____ after years of design work by the Max Planck Institute for Plasma Physics and partners across Europe.",
+   "answer": "2005 - Assembly began in Greifswald in 2005 after years of design work by the Max Planck Institute for Plasma Physics and partners across Europe",
+   "src": "Construction and first plasma",
+   "narration": "Assembly began in Greifswald in 2005 after years of design work by the Max Planck Institute for Plasma Physics and partners across Europe. The first plasma was produced on 10 December 2015, lasting a tenth of a second and reaching about one million degrees."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Wendelstein 7-X is a large experimental stellarator at the Max Planck Institute for Plasma Physics in Greifswald, Germany",
+    "A stellarator confines plasma with external magnetic coils alone, unlike a tokamak, which drives a strong electric current through the plasma itself",
+    "The device contains fifty non-planar superconducting coils, each with a unique shape, plus twenty planar coils"
+   ],
+   "narration": "Wendelstein 7-X is a large experimental stellarator at the Max Planck Institute for Plasma Physics in Greifswald, Germany. It uses superconducting magnets to confine hydrogen plasma heated to millions of degrees so that atomic nuclei can fuse."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:07",
+  "tries": 0
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "v": 1,
+ "id": "bicycles-and-cycling-draisine",
+ "title": "Draisine",
+ "hook": "The draisine is a two-wheeled vehicle propelled by the rider pushing against the ground with the feet",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1817",
+     "label": "Drais in Baden in and became known as the"
+    },
+    {
+     "value": "1818",
+     "label": "of patent, in January"
+    },
+    {
+     "value": "1819",
+     "label": "his own version in , calling it a pedestrian"
+    }
+   ],
+   "narration": "The draisine is a two-wheeled vehicle propelled by the rider pushing against the ground with the feet. It was invented by Karl Drais in Baden in 1817 and became known as the running machine."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Draisine",
+   "text": "The draisine is a two-wheeled vehicle propelled by the rider pushing against the ground with the feet",
+   "src": "",
+   "narration": "The draisine is a two-wheeled vehicle propelled by the rider pushing against the ground with the feet. It was invented by Karl Drais in Baden in 1817 and became known as the running machine."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1817",
+     "what": "It was invented by Karl Drais in Baden in 1817 and became known as the running machine"
+    },
+    {
+     "when": "1818",
+     "what": "He called it a Laufmaschine, or running machine, and received a grand-ducal privilege, a form of patent…"
+    },
+    {
+     "when": "1819",
+     "what": "In London, the coachmaker Denis Johnson began making his own version in 1819…"
+    }
+   ],
+   "narration": "The draisine is a two-wheeled vehicle propelled by the rider pushing against the ground with the feet. It was invented by Karl Drais in Baden in 1817 and became known as the running machine."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "two-wheeled",
+     "text": "The draisine is a two-wheeled vehicle propelled by the rider pushing against the ground with the feet"
+    },
+    {
+     "term": "Karl Drais",
+     "text": "It was invented by Karl Drais in Baden in 1817 and became known as the running machine"
+    },
+    {
+     "term": "straddling",
+     "text": "Its defining feature is the absence of pedals: the rider sits astride a wooden frame and walks or runs while straddling it"
+    }
+   ],
+   "src": "",
+   "narration": "The draisine is a two-wheeled vehicle propelled by the rider pushing against the ground with the feet. It was invented by Karl Drais in Baden in 1817 and became known as the running machine."
+  },
+  {
+   "type": "bullets",
+   "title": "The machine of 1817",
+   "bullets": [
+    {
+     "term": "Karl Drais",
+     "text": "Karl Drais, a forest official in the Grand Duchy of Baden, built his first machine in 1817"
+    },
+    {
+     "term": "handlebar",
+     "text": "It had two wooden wheels of equal size, a saddle, and a handlebar that turned the front wheel"
+    },
+    {
+     "term": "bushings",
+     "text": "The frame and wheels were made of wood, with iron rims on the wheels and brass bushings in the wheel hubs"
+    },
+    {
+     "term": "Drais",
+     "text": "Drais demonstrated it in Mannheim in June 1817, covering several kilometres in under an hour"
+    }
+   ],
+   "src": "The machine of 1817",
+   "narration": "Karl Drais, a forest official in the Grand Duchy of Baden, built his first machine in 1817. It had two wooden wheels of equal size, a saddle, and a handlebar that turned the front wheel."
+  },
+  {
+   "type": "bullets",
+   "title": "How it moves",
+   "bullets": [
+    {
+     "term": "alternately",
+     "text": "The rider sits on the saddle and pushes off the ground alternately with each foot, so the machine advances in short strides"
+    },
+    {
+     "term": "Steering",
+     "text": "Steering comes from turning the front wheel with the handlebar, while balance is kept by the rider's body and by the slight…"
+    },
+    {
+     "term": "entirely",
+     "text": "There is no chain, crank, or pedal; speed depends entirely on how hard and fast the rider can run"
+    },
+    {
+     "term": "vibration",
+     "text": "The wooden frame absorbs some vibration, but the ride on cobbled streets was hard, and the machine worked best on firm…"
+    }
+   ],
+   "src": "How it moves",
+   "narration": "The rider sits on the saddle and pushes off the ground alternately with each foot, so the machine advances in short strides. Steering comes from turning the front wheel with the handlebar, while balance is kept by the rider's body and by the slight forward motion."
+  },
+  {
+   "type": "bullets",
+   "title": "From Baden to London and Paris",
+   "bullets": [
+    {
+     "term": "Drais",
+     "text": "Drais demonstrated the machine in Paris in April 1818, and news of it spread quickly across Europe"
+    },
+    {
+     "term": "Denis Johnson",
+     "text": "In London, the coachmaker Denis Johnson began making his own version in 1819, calling it a pedestrian curricle and selling it to…"
+    },
+    {
+     "term": "Riders",
+     "text": "Riders in Britain and France soon gave it nicknames such as hobby horse and dandy horse"
+    },
+    {
+     "term": "machines",
+     "text": "The fashion lasted only a few seasons, and by the early 1820s most machines had been put aside"
+    }
+   ],
+   "src": "From Baden to London and Paris",
+   "narration": "Drais demonstrated the machine in Paris in April 1818, and news of it spread quickly across Europe. In London, the coachmaker Denis Johnson began making his own version in 1819, calling it a pedestrian curricle and selling it to fashionable gentlemen."
+  },
+  {
+   "type": "bullets",
+   "title": "Why it did not last",
+   "bullets": [
+    {
+     "term": "mechanical",
+     "text": "The draisine offered no mechanical advantage over walking: a rider could cover ground only as fast as they could run…"
+    },
+    {
+     "term": "required",
+     "text": "It also required smooth roads and a degree of balance that many people lacked"
+    },
+    {
+     "term": "reputation",
+     "text": "The accident reports and municipal bans damaged its reputation, and the cost of a well-made machine kept it out of reach of…"
+    },
+    {
+     "term": "practical",
+     "text": "It remained a novelty for the wealthy rather than a practical means of transport"
+    }
+   ],
+   "src": "Why it did not last",
+   "narration": "The draisine offered no mechanical advantage over walking: a rider could cover ground only as fast as they could run, and uphill travel meant dismounting."
+  },
+  {
+   "type": "bullets",
+   "title": "The line to the bicycle",
+   "bullets": [
+    {
+     "term": "two-wheeled",
+     "text": "For about forty years the idea of a two-wheeled balance vehicle lay dormant"
+    },
+    {
+     "term": "French",
+     "text": "In the 1860s, French makers added pedals directly to the front wheel, creating the velocipede and later the ordinary bicycle with its…"
+    },
+    {
+     "term": "contribution",
+     "text": "The draisine's real contribution was the concept of balancing on two narrow wheels while seated, a principle that every later bicycle kept"
+    },
+    {
+     "term": "Modern",
+     "text": "Modern balance bikes for children are direct descendants of Drais's machine, though they are now made of steel or aluminium rather than…"
+    }
+   ],
+   "src": "The line to the bicycle",
+   "narration": "For about forty years the idea of a two-wheeled balance vehicle lay dormant. In the 1860s, French makers added pedals directly to the front wheel, creating the velocipede and later the ordinary bicycle with its large front wheel."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Karl Drais, a forest official in the Grand Duchy of Baden, built his first machine in ____.",
+   "answer": "1817 - Karl Drais, a forest official in the Grand Duchy of Baden, built his first machine in 1817",
+   "src": "The machine of 1817",
+   "narration": "Karl Drais, a forest official in the Grand Duchy of Baden, built his first machine in 1817. It had two wooden wheels of equal size, a saddle, and a handlebar that turned the front wheel."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The draisine is a two-wheeled vehicle propelled by the rider pushing against the ground with the feet",
+    "Karl Drais, a forest official in the Grand Duchy of Baden, built his first machine in 1817",
+    "The rider sits on the saddle and pushes off the ground alternately with each foot, so the machine advances in short strides"
+   ],
+   "narration": "The draisine is a two-wheeled vehicle propelled by the rider pushing against the ground with the feet. It was invented by Karl Drais in Baden in 1817 and became known as the running machine."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:20",
+  "tries": 0
+ }
+}

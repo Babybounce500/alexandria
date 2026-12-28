@@ -1,0 +1,31 @@
+{
+ "id": "dogs-cats-and-companion-animals-manx-cat",
+ "title": "Manx Cat",
+ "path": [
+  "Dogs, Cats and Companion Animals",
+  "Cats",
+  "Manx Cat"
+ ],
+ "tier": "normal",
+ "markdown": "The Manx cat is a domestic breed from the Isle of Man, an island in the Irish Sea between Great Britain and Ireland. Its most striking trait is a shortened or missing tail, caused by a dominant genetic mutation. The breed has been known on the island for centuries and is now kept worldwide as a companion animal.\n\n## Origins on the island\n\nThe breed takes its name from the Isle of Man, where tailless cats were common enough by the eighteenth century to attract comment from visitors. The mutation probably arose once on the island and spread because the island's closed cat population kept breeding within a small gene pool. Sailors and traders may have carried cats to and from the island, but no record names the first tailless cat or its exact origin. Local folklore offered fanciful explanations, such as a cat losing its tail when Noah closed the ark door, but these stories postdate the animal's presence and do not explain its genetics.\n\n## Tail types and body\n\nManx cats are grouped by tail length. Rumpies have no tail at all, while rumpy-risers show a small rise of bone at the base of the spine. Stumpies retain a short, often kinked tail, and longies have a near-normal tail. All four types can appear in one litter. The body is compact and rounded, with hind legs longer than the forelegs, giving a rabbit-like hop when the cat runs. The coat may be short or long, and both forms occur in many colours and patterns. The tailless trait is controlled by a dominant gene, so a cat needs only one copy to show a shortened tail.\n\n## Movement and health\n\nThe longer hind legs give the Manx a distinctive gait, often described as a hop rather than a walk. Because the same gene affects the tail and the lower spine, some cats develop Manx syndrome, a condition in which the spine is shortened and the nerves or muscles controlling the bladder and bowel do not work properly. Kittens with severe forms may die young or be euthanised, while milder cases need lifelong management. Breeding two completely tailless cats raises the risk of serious spinal defects, so many breeders pair a tailless cat with a stumpy or longy to reduce the chance.\n\n## Behaviour and keeping\n\nManx cats are active and often form close bonds with people in their household. They are known to follow their owners from room to room and to respond to their names. Like other domestic cats, they hunt small animals and climb when given the chance. Their tailless build does not appear to stop them from jumping or landing, though the spine should be supported when they are held. They need the same care as other house cats: regular food, litter trays, veterinary checks and, for long-haired forms, grooming to prevent mats.\n\n## Recognition and breeding\n\nCat registries began accepting the Manx in the early twentieth century, and it remains a recognised breed in Britain, North America and elsewhere. Show standards reward the rounded body, long hind legs and absence of tail in rumpies, while longies are usually kept out of the show ring but used in breeding. Because the tailless gene can cause spinal problems, responsible breeders avoid mating two rumpies and screen kittens for signs of Manx syndrome. The breed is not endangered, but its small founding population means genetic diversity is limited.",
+ "related": [
+  "Siamese Cat",
+  "Ship's Cat",
+  "Cat Righting Reflex",
+  "Calico Cat",
+  "Sphynx Cat",
+  "Norwegian Forest Cat",
+  "Manx Language",
+  "Tama (Cat)",
+  "Islands"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 23:58:07",
+ "gate_problems": []
+}

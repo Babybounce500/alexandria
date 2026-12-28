@@ -1,0 +1,26 @@
+{
+ "id": "distributed-systems-networks-and-cloud-microservices",
+ "title": "Microservices",
+ "path": [
+  "Distributed Systems, Networks and Cloud",
+  "Microservices"
+ ],
+ "tier": "normal",
+ "markdown": "Microservices is a way of building software as a set of small, independent services that each run their own process and communicate over a network. Each service owns its own data and can be developed, deployed and scaled separately. It differs from a monolithic application, where all functions live in one program, and from service-oriented architecture, which often relies on shared enterprise buses and larger services.\n\n## Breaking an application apart\n\nA typical online store might run separate services for product catalogues, shopping baskets, payments, shipping and user accounts. Each service has its own database and talks to the others through lightweight messages, usually over HTTP or a message queue. If the payment service needs updating, developers change only that service and redeploy it without touching the catalogue or shipping code. Teams can choose different programming languages for different services, though many organisations standardise on one or two. Because each service runs independently, a failure in the shipping service does not automatically bring down the basket service. The cost is that developers must handle network delays, missing messages and data that may be briefly inconsistent across services.\n\n## Where the idea came from\n\nThe term microservices gained wide use around 2014, when software engineers Martin Fowler and James Lewis described it in an article drawing on work at large internet companies. Amazon had already reorganised its retail software in the early 2000s into small services owned by small teams, a practice sometimes called the two-pizza team rule. Netflix followed by splitting its video-streaming platform into services after moving its infrastructure to Amazon Web Services. The approach replaced older monolithic designs, in which a single codebase handled every function, and it borrowed ideas from service-oriented architecture while rejecting its heavyweight central coordination.\n\n## Real systems compared\n\nNetflix runs hundreds of microservices for streaming, recommendations and billing, coordinated through its own open-source tools such as Eureka for service discovery. Amazon's retail site similarly decomposes functions into services that teams own end to end. Uber built its ride-hailing platform around services for matching, pricing, maps and payments, each with its own data store. These cases differ from a bank's internal system, where services may still share a central database and run in a private data centre rather than on public cloud. Netflix and Uber rely heavily on cloud elasticity to handle traffic spikes, while a bank may prioritise strict audit trails and data residency over rapid scaling.\n\n## Running services in production\n\nOperating microservices requires automation that monolithic software does not. Containers package each service with its libraries and settings, and tools such as Kubernetes schedule them across servers and restart them if they fail. Developers use continuous delivery pipelines to test and deploy small changes many times a day. Observability tools collect logs, metrics and traces so engineers can follow a single user request as it crosses several services. Service meshes manage retries, timeouts and encryption between services. Without these practices, the number of moving parts makes the system hard to debug and operate.\n\n## Trade-offs and open questions\n\nMicroservices suit organisations that need frequent, independent releases and have the engineering staff to run them. Smaller teams often find a monolith simpler to build and test, since all code lives in one repository and calls between functions are local. Critics note that splitting an application too early creates unnecessary complexity, and that network calls are slower and less reliable than in-process calls. Security also becomes harder, because every service boundary is a potential entry point. Whether the benefits outweigh the costs depends on team size, release frequency and the operational skills available.",
+ "related": [
+  "Service-oriented architecture",
+  "Docker (software)",
+  "Amazon Web Services",
+  "Software Engineering",
+  "IT service management"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-28 00:56:00",
+ "gate_problems": []
+}

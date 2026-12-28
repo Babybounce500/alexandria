@@ -1,0 +1,149 @@
+{
+ "v": 1,
+ "id": "vernacular-architecture-musgum-mud-huts",
+ "title": "Musgum Mud Huts",
+ "hook": "Musgum mud huts are tall, conical earthen houses built by the Musgum people of the Far North Region of Cameroon, near the border with Chad",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Musgum Mud Huts",
+   "text": "Musgum mud huts are tall, conical earthen houses built by the Musgum people of the Far North Region of Cameroon, near the border with Chad",
+   "src": "",
+   "narration": "Musgum mud huts are tall, conical earthen houses built by the Musgum people of the Far North Region of Cameroon, near the border with Chad."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Musgum",
+     "text": "Musgum mud huts are tall, conical earthen houses built by the Musgum people of the Far North Region of Cameroon…"
+    },
+    {
+     "term": "shell-like",
+     "text": "Their walls are made of mud mixed with straw and shaped into a shell-like profile that sheds rain and supports its own…"
+    },
+    {
+     "term": "generations",
+     "text": "The form has developed over generations without architects or drawn plans"
+    }
+   ],
+   "src": "",
+   "narration": "Musgum mud huts are tall, conical earthen houses built by the Musgum people of the Far North Region of Cameroon, near the border with Chad."
+  },
+  {
+   "type": "bullets",
+   "title": "Materials and shape",
+   "bullets": [
+    {
+     "term": "Builders",
+     "text": "Builders mix clay soil with water and straw, then knead the mixture by hand or foot until it holds together"
+    },
+    {
+     "term": "Walls",
+     "text": "Walls rise in layers, each one left to dry before the next is added…"
+    },
+    {
+     "term": "vertical",
+     "text": "The profile narrows toward the top like a shell, with vertical grooves running from base to apex"
+    },
+    {
+     "term": "rainwater",
+     "text": "These grooves carry rainwater down the face and give the mud extra stiffness, much like the ribs of a shell"
+    }
+   ],
+   "src": "Materials and shape",
+   "narration": "Builders mix clay soil with water and straw, then knead the mixture by hand or foot until it holds together. Walls rise in layers, each one left to dry before the next is added, so the structure does not slump under its own weight."
+  },
+  {
+   "type": "bullets",
+   "title": "How the house works",
+   "bullets": [
+    {
+     "term": "earthen",
+     "text": "The thick earthen walls absorb heat during the day and release it slowly at night…"
+    },
+    {
+     "term": "doorway",
+     "text": "A small doorway low in the wall limits the entry of hot air and blowing dust…"
+    },
+    {
+     "term": "Logone River",
+     "text": "The conical shape directs rainwater away from the base, which matters during the rainy season when the Logone River floodplain becomes wet…"
+    },
+    {
+     "term": "Because",
+     "text": "Because the material breathes, moisture does not collect inside the way it can in walls sealed with cement or paint"
+    }
+   ],
+   "src": "How the house works",
+   "narration": "The thick earthen walls absorb heat during the day and release it slowly at night, keeping the interior cool in a region where daytime temperatures often rise well above thirty degrees Celsius."
+  },
+  {
+   "type": "bullets",
+   "title": "Building and repair",
+   "bullets": [
+    {
+     "term": "Construction",
+     "text": "Construction is a communal task"
+    },
+    {
+     "term": "Men",
+     "text": "Men usually shape the walls while women fetch water and prepare the straw mixture"
+    },
+    {
+     "term": "No",
+     "text": "No scaffolding is needed; builders stand on the wall as it grows and add mud from above"
+    },
+    {
+     "term": "finished",
+     "text": "A finished hut may stand for several years, but the surface erodes in rain…"
+    }
+   ],
+   "src": "Building and repair",
+   "narration": "Construction is a communal task. Men usually shape the walls while women fetch water and prepare the straw mixture. No scaffolding is needed; builders stand on the wall as it grows and add mud from above."
+  },
+  {
+   "type": "bullets",
+   "title": "Place in the landscape",
+   "bullets": [
+    {
+     "term": "Musgum",
+     "text": "Musgum villages sit on the clay plains of the Logone basin, where stone and timber are scarce and earth is the obvious…"
+    },
+    {
+     "term": "granaries",
+     "text": "The huts stand close together, often with granaries of the same material nearby"
+    },
+    {
+     "term": "Colonial",
+     "text": "Colonial administrators and later government builders introduced rectangular houses with corrugated iron roofs, and many families now live in those instead"
+    },
+    {
+     "term": "ceremonies",
+     "text": "The conical huts remain visible in some villages and are still built for ceremonies or as guest houses…"
+    }
+   ],
+   "src": "Place in the landscape",
+   "narration": "Musgum villages sit on the clay plains of the Logone basin, where stone and timber are scarce and earth is the obvious building material. The huts stand close together, often with granaries of the same material nearby."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Musgum mud huts are tall, conical earthen houses built by the Musgum people of the Far North Region of Cameroon…",
+    "Builders mix clay soil with water and straw, then knead the mixture by hand or foot until it holds together",
+    "The thick earthen walls absorb heat during the day and release it slowly at night…"
+   ],
+   "narration": "Musgum mud huts are tall, conical earthen houses built by the Musgum people of the Far North Region of Cameroon, near the border with Chad."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:54",
+  "tries": 0,
+  "noquiz": true
+ }
+}

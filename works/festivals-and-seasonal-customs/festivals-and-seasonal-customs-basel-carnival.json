@@ -1,0 +1,26 @@
+{
+ "id": "festivals-and-seasonal-customs-basel-carnival",
+ "title": "Basel Carnival",
+ "path": [
+  "Festivals and Seasonal Customs",
+  "Europe",
+  "Basel Carnival"
+ ],
+ "tier": "normal",
+ "markdown": "Basel Carnival is a street festival held in Basel, Switzerland, on the Monday after Ash Wednesday and lasting seventy-two hours. It is one of the largest carnivals in Switzerland and is known for beginning at four in the morning, when the city centre goes dark and thousands of masked participants march with lanterns and piccolos. UNESCO added it to its list of intangible cultural heritage in 2017.\n\n## Morgestraich\n\nThe carnival opens on the Monday after Ash Wednesday at exactly four in the morning. All street lighting in the old town is switched off, and participants gather in the dark wearing masks and costumes. Groups called cliques march through the streets carrying large painted lanterns, some several metres tall, while playing piccolos and drums. The word Morgestraich means \"morning strike\" in the local Alemannic dialect. Spectators line the streets in silence until the music begins, then follow the processions through the city centre.\n\n## Cliques and costumes\n\nA clique is a group of participants who design their own masks, costumes and lanterns around a single theme chosen months in advance. Themes often comment on politics, local affairs or public figures, and the costumes are made to hide the wearer's identity completely. Masks are traditionally made of papier-mâché and painted by hand. Each clique also commissions a satirical verse sheet, printed in the local Basel German dialect, which explains the theme and is handed out during the parade. The largest cliques include dozens of members, while smaller ones may have only a handful.\n\n## Children's carnival and the Tuesday parade\n\nOn the afternoon of Shrove Tuesday, children take part in their own procession through the city centre, often in school groups or family cliques. They wear costumes and throw confetti to spectators. The main adult parade, called the Cortège, takes place on the same afternoon and features the largest lanterns and musical groups. Wagons carry clique members who throw sweets, oranges and small gifts to the crowd. The route runs through the central streets of Grossbasel and Kleinbasel, crossing the Rhine on one of the city's bridges.\n\n## Music and food\n\nThe music of Basel Carnival is dominated by the piccolo, a small transverse flute, and by drums of two sizes. Cliques rehearse their marches for months, and the tunes are played only during the carnival. Food stalls sell flour soup, a broth made from roasted flour, onions and butter, traditionally eaten in the early hours, as well as onion tarts and mulled wine. Bakeries produce special carnival pastries, including sugar-coated doughnuts shaped like ears. The flour soup is served from large cauldrons in the streets and in the cellars of old town restaurants.\n\n## History and present day\n\nThe earliest reliable mention of carnival in Basel dates to the fourteenth century, though the modern form with cliques and lanterns took shape in the nineteenth century. The Protestant Reformation of the sixteenth century suppressed many church festivals, but the Basel celebration survived as a civic event. In the twentieth century the city fixed the dates and regulated the lanterns and music to keep the event manageable. Today the carnival draws around two hundred thousand visitors to a city of about one hundred and eighty thousand inhabitants. Participation remains organised by the cliques themselves, and membership is open to residents who join a group and take part in its preparations.",
+ "related": [
+  "Carnival of Venice",
+  "Carnival of Rijeka",
+  "Guy Fawkes Night",
+  "Saint Nicholas Day"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/culture-practice",
+ "created": "2026-12-27 23:35:05",
+ "gate_problems": []
+}

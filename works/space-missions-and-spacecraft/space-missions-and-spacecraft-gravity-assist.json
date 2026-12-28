@@ -1,0 +1,26 @@
+{
+ "id": "space-missions-and-spacecraft-gravity-assist",
+ "title": "Gravity Assist",
+ "path": [
+  "Space Missions and Spacecraft",
+  "Stations, Rockets and Techniques",
+  "Gravity Assist"
+ ],
+ "tier": "normal",
+ "markdown": "Gravity assist is a way of changing a spacecraft's speed and direction by flying close to a planet. The spacecraft borrows a small part of the planet's orbital motion around the Sun, gaining or losing velocity without using its own fuel. It is a standard technique for reaching distant planets and the outer Solar System.\n\n## The exchange of motion\n\nA planet moves around the Sun at many kilometres per second. A spacecraft that swings past it enters the planet's gravitational field, is bent along a curved path, and leaves again. Relative to the planet its speed before and after the encounter is nearly the same, but relative to the Sun its velocity has changed. If the spacecraft passes behind the planet in its orbit, it is pulled forward and gains speed; passing ahead of the planet slows it down. The planet loses or gains an equal amount of orbital energy, but because its mass is so large the change to its motion is too small to measure. The technique works only because the spacecraft spends a short time deep in the planet's gravity well and leaves on a different path than it arrived on.\n\n## Planning the flyby\n\nMission designers choose the closest approach distance, called the periapsis, to set how strongly the path bends. A closer pass gives a larger change in direction, while a distant pass gives a gentle nudge. The timing of the launch must match the positions of the planets, since each flyby happens only when the spacecraft and the target planet reach the same point at the same time. Several assists can be chained together, with each planet adding to the effect of the last. The path is calculated using the conservation of energy and momentum, treating the encounter as an elastic bounce in the planet's frame of reference.\n\n## Mariner 10 and Venus\n\nMariner 10, launched by NASA in 1973, was the first spacecraft to use a gravity assist. It flew past Venus in February 1974, using the planet's gravity to bend its path back toward the inner Solar System. The assist let it make three passes by Mercury in 1974 and 1975, returning the first close-up images of that planet. Without the Venus flyby, the spacecraft would not have had enough fuel to reach Mercury more than once. The mission showed that a single planetary encounter could reshape an entire tour of the inner planets.\n\n## Voyager and the outer planets\n\nVoyager 2, launched in 1977, used gravity assists at Jupiter in 1979, Saturn in 1981, Uranus in 1986 and Neptune in 1989. Each encounter added speed and redirected the craft toward the next planet. The Jupiter flyby alone cut the travel time to Saturn by years. The alignment of the four giant planets that made this tour possible happens only once every 175 years. Voyager 1 took a different route, flying by Jupiter and Saturn before heading out of the Solar System. Both spacecraft are still sending data from beyond the orbit of Pluto.\n\n## Limits and alternatives\n\nA gravity assist cannot be used at will; it depends on planetary positions and on having a launch vehicle powerful enough to reach the first planet. The assist also fixes the arrival speed and direction, which can make entering orbit around the target difficult. When a suitable planet is not available, mission designers use more fuel, a more powerful rocket, or an ion thruster that produces thrust over months or years. The technique remains the cheapest way to send heavy payloads to the outer Solar System, because the energy comes from the planets themselves.",
+ "related": [
+  "Voyager",
+  "Mariner 10",
+  "Cassini–Huygens",
+  "Galileo",
+  "New Horizons",
+  "Pioneer 10"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/science-method",
+ "created": "2026-12-27 20:59:13",
+ "gate_problems": []
+}

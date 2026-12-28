@@ -1,0 +1,154 @@
+{
+ "v": 1,
+ "id": "middle-ages-illuminated-manuscripts-and-scriptoria",
+ "title": "Illuminated Manuscripts and Scriptoria",
+ "hook": "Illuminated manuscripts were hand-copied books decorated with gold, silver, and vivid pigments in monastic workshops.",
+ "slides": [
+  {
+   "type": "process",
+   "title": "Production and materials",
+   "steps": [
+    {
+     "head": "parchment",
+     "text": "Manuscripts were written on parchment made from calf, sheep, or goat skin."
+    },
+    {
+     "head": "pigments",
+     "text": "Illumination used pigments ground with a binder such as egg white or gum arabic."
+    },
+    {
+     "head": "gold leaf",
+     "text": "Gold leaf was applied over a sticky ground called gesso, then burnished."
+    }
+   ],
+   "src": "Production and Materials",
+   "narration": "Manuscripts were written on parchment made from calf, sheep, or goat skin. Illumination used pigments ground with a binder such as egg white or gum arabic. Gold leaf was applied over a sticky ground called gesso and then burnished to a reflective surface."
+  },
+  {
+   "type": "bullets",
+   "title": "Inside the scriptorium",
+   "bullets": [
+    {
+     "term": "armarius",
+     "text": "A head scribe, sometimes called an armarius, managed parchment, ink, and exemplars."
+    },
+    {
+     "term": "exemplars",
+     "text": "The exemplars were the model texts from which copies were made."
+    },
+    {
+     "term": "Scribes",
+     "text": "Scribes worked in silence, copying texts letter by letter."
+    }
+   ],
+   "src": "The Scriptorium",
+   "narration": "Medieval scriptoria varied in size and organization. A head scribe, sometimes called an armarius, managed the supply of parchment, ink, and exemplars. Scribes worked in silence, while the illuminators decorated the text after it was complete."
+  },
+  {
+   "type": "list",
+   "title": "Texts and functions",
+   "items": [
+    {
+     "label": "Religious works",
+     "text": "Bibles, psalters, gospel books, and missals were copied for liturgical use."
+    },
+    {
+     "label": "Aristotle",
+     "text": "Monasteries also produced texts by Aristotle, Virgil, and Boethius."
+    },
+    {
+     "label": "Luxury manuscripts",
+     "text": "Luxury manuscripts served as display objects as well as reading texts."
+    }
+   ],
+   "src": "Texts and Functions",
+   "narration": "Religious works dominated manuscript production. Monasteries also produced texts by Aristotle, Virgil, and Boethius. Luxury manuscripts served as display objects as well as reading texts."
+  },
+  {
+   "type": "bullets",
+   "title": "Scripts and decoration",
+   "bullets": [
+    {
+     "term": "Caroline minuscule",
+     "text": "From the eighth century, Caroline minuscule became the standard book hand across much of Western Europe."
+    },
+    {
+     "term": "Historiated initials",
+     "text": "Historiated initials contain figures or scenes within the letter itself."
+    },
+    {
+     "term": "carpet pages",
+     "text": "Carpet pages were entire pages filled with abstract ornament."
+    }
+   ],
+   "src": "Scripts and Decoration",
+   "narration": "The script of a manuscript helps scholars date and localize it. From the eighth century, Caroline minuscule became the standard book hand across much of Western Europe. Historiated initials contain figures or scenes within the letter itself."
+  },
+  {
+   "type": "compare",
+   "title": "Major centers and styles",
+   "columns": [
+    {
+     "head": "Insular art",
+     "points": [
+      "produced in Irish and Northumbrian monasteries",
+      "Book of Kells made around 800"
+     ]
+    },
+    {
+     "head": "Ottonian manuscripts",
+     "points": [
+      "monumental figures and gold backgrounds",
+      "associated with Reichenau and Echternach"
+     ]
+    }
+   ],
+   "src": "Major Centers and Styles",
+   "narration": "The styles varied by region across Europe. Insular art was produced in Irish and Northumbrian monasteries, and the Book of Kells was made around 800. Ottonian manuscripts featured monumental figures and gold backgrounds, associated with Reichenau and Echternach."
+  },
+  {
+   "type": "bullets",
+   "title": "Legacy",
+   "bullets": [
+    {
+     "term": "movable-type",
+     "text": "The invention of movable-type printing gradually reduced demand for hand-copied books."
+    },
+    {
+     "term": "Vatican Library",
+     "text": "Surviving manuscripts are held in major libraries, including the Vatican Library."
+    }
+   ],
+   "src": "Legacy",
+   "narration": "The invention of movable-type printing in the mid-fifteenth century gradually reduced demand for hand-copied books. Illuminated manuscripts continued for wealthy patrons into the sixteenth century. Surviving manuscripts are held in major libraries, including the Vatican Library."
+  },
+  {
+   "type": "quiz",
+   "question": "Which script became the standard book hand across much of Western Europe from the eighth century?",
+   "choices": [
+    "Caroline minuscule",
+    "Gothic textualis",
+    "uncial"
+   ],
+   "answer": "Caroline minuscule, developed under Charlemagne's court school, became the standard book hand.",
+   "src": "Scripts and Decoration",
+   "narration": "The question checks the script history of medieval books. Caroline minuscule was developed under Charlemagne's court school. From the eighth century, it became the standard book hand across much of Western Europe."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Illuminated manuscripts combined handwriting with gold, silver, and vivid pigments.",
+    "Scriptoria preserved classical and religious literature while developing regional styles.",
+    "Manuscripts that survive remain primary sources for medieval language, religion, and art."
+   ],
+   "narration": "Illuminated manuscripts were handwritten books decorated with gold, silver, and vivid pigments. Scriptoria preserved classical and religious literature while developing regional styles of script. Manuscripts that survive remain primary sources for medieval language, religion, art, and the history of the book."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:44",
+  "tries": 1
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "id": "art-movements-and-styles-japonisme",
+ "title": "Japonisme",
+ "path": [
+  "Art Movements and Styles",
+  "Europe before 1900",
+  "Japonisme"
+ ],
+ "tier": "normal",
+ "markdown": "Japonisme was the enthusiasm for Japanese art and design in Europe and North America from the mid-nineteenth century. It began after Japan opened its ports to foreign trade in the 1850s, when woodblock prints, lacquerware and ceramics reached Western markets in large numbers. The word names a taste and an influence rather than a single style or school.\n\n## What counts as Japonisme\n\nJaponisme describes the adoption of Japanese visual ideas by Western artists and designers. It covers paintings, prints, posters, furniture, wallpaper, ceramics and fashion. It is not the same as Japanese art itself, nor is it a movement with a shared programme. A European painting that borrows a Japanese composition counts; a Japanese screen made for export does not. The term is sometimes confused with chinoiserie, an earlier European fashion for imagined Chinese motifs, but Japonisme responded to real Japanese objects that circulated after the 1850s.\n\n## How Japanese prints changed Western composition\n\nJapanese woodblock prints arrived in Europe as wrapping paper, as cheap imports and as objects in specialist shops. They offered flat areas of colour, strong outlines, high viewpoints and subjects cut off at the edge of the sheet. Artists copied these devices instead of using traditional perspective and modelling. Vincent van Gogh made copies after prints by Hiroshige and used their bright, unmodulated colour in his own work. Edgar Degas placed figures asymmetrically and cropped them at the frame, as in his ballet and racecourse scenes. James McNeill Whistler arranged figures and objects against plain backgrounds with little shadow. The effect was not imitation but a new way of organising a picture.\n\n## Where the taste came from\n\nJapan had restricted foreign contact for more than two centuries before the treaties of the 1850s reopened its ports. Japanese goods appeared at international exhibitions, including the London exhibition of 1862 and the Paris exposition of 1867. Shops in Paris and London sold prints, fans and textiles, and collectors such as the printmaker Félix Bracquemond circulated them among artists. Critics wrote about Japanese art in art journals, and dealers stocked ukiyo-e prints by artists such as Hiroshige and Kunisada. The fashion spread from France to Britain, the Netherlands and the United States within a few decades.\n\n## Real cases compared\n\nIn France, the Impressionists absorbed Japanese devices into scenes of modern life. Mary Cassatt made a series of colour prints in the 1890s that used flat patterns and bold outlines after Japanese models. In Britain, James McNeill Whistler painted full-length figures in kimonos and arranged interiors with Japanese ceramics. The Arts and Crafts designers took Japanese ideas into furniture, metalwork and wallpaper, favouring asymmetry and natural forms. These cases differ: the French painters used Japanese composition for contemporary subjects, while the British designers adapted Japanese ornament for objects and interiors.\n\n## Criticism and misunderstandings\n\nJaponisme was selective. European artists took compositional devices from Japanese prints but rarely engaged with Japanese religion, language or history. Some scholars call this a one-sided borrowing that turned Japan into a source of style rather than a culture. Others argue that the exchange was real, since Japanese artists also studied Western techniques in the same period. The fashion faded by the early twentieth century, though its influence on composition and design remained.",
+ "related": [
+  "Impressionism",
+  "Arts and Crafts Movement",
+  "Pre-Raphaelite Brotherhood",
+  "Symbolism (Arts)"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 23:40:59",
+ "gate_problems": []
+}

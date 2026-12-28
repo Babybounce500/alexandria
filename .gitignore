@@ -2,3 +2,8 @@ run.log
 *.tmp
 __pycache__/
 work/
+*.out
+catalog.json.vor-*
+factfix-backup/
+.env
+*.key

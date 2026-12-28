@@ -1,0 +1,173 @@
+{
+ "v": 1,
+ "id": "longevity-and-biomedical-engineering-telomere",
+ "title": "Telomere",
+ "hook": "Telomeres are repeating DNA sequences at the ends of linear chromosomes that protect genetic material during cell division",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Telomere",
+   "text": "Telomeres are repeating DNA sequences at the ends of linear chromosomes that protect genetic material during cell division",
+   "src": "",
+   "narration": "Telomeres are repeating DNA sequences at the ends of linear chromosomes that protect genetic material during cell division. They shorten each time a cell divides, acting as a molecular clock that limits how many times a cell can reproduce."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Telomeres",
+     "text": "Telomeres are repeating DNA sequences at the ends of linear chromosomes that protect genetic material during cell division"
+    },
+    {
+     "term": "molecular",
+     "text": "They shorten each time a cell divides, acting as a molecular clock that limits how many times a cell can reproduce"
+    },
+    {
+     "term": "telomere",
+     "text": "This link between telomere length and cell ageing makes them central to research on ageing and disease"
+    }
+   ],
+   "src": "",
+   "narration": "Telomeres are repeating DNA sequences at the ends of linear chromosomes that protect genetic material during cell division. They shorten each time a cell divides, acting as a molecular clock that limits how many times a cell can reproduce."
+  },
+  {
+   "type": "bullets",
+   "title": "Structure and function",
+   "bullets": [
+    {
+     "term": "Telomeres",
+     "text": "Telomeres consist of short DNA sequences repeated many times"
+    },
+    {
+     "term": "TTAGGG",
+     "text": "In humans the repeating unit is TTAGGG, and the strand runs thousands of repeats long"
+    },
+    {
+     "term": "shelterin",
+     "text": "A protein complex called shelterin binds to these repeats and folds the end back into a loop called a t-loop…"
+    },
+    {
+     "term": "Without",
+     "text": "Without this cap, the cell would mistake the end for a broken strand and try to fuse it to another chromosome"
+    }
+   ],
+   "src": "Structure and function",
+   "narration": "Telomeres consist of short DNA sequences repeated many times. In humans the repeating unit is TTAGGG, and the strand runs thousands of repeats long. A protein complex called shelterin binds to these repeats and folds the end back into a loop called a t-loop, hiding the chromosome tip from the cell's repair machinery."
+  },
+  {
+   "type": "bullets",
+   "title": "Shortening with division",
+   "bullets": [
+    {
+     "term": "DNA",
+     "text": "When a cell copies its DNA before dividing, the enzyme that builds the new strand cannot finish the very end of the…"
+    },
+    {
+     "term": "end-replication",
+     "text": "This is known as the end-replication problem, and it removes a small number of repeats with every division"
+    },
+    {
+     "term": "Human",
+     "text": "Human telomeres start at roughly 10 to 15 kilobases in early life and fall by about 50 to 100 base pairs per…"
+    },
+    {
+     "term": "senescence",
+     "text": "When they become too short, the cell stops dividing and enters senescence, or dies"
+    }
+   ],
+   "src": "Shortening with division",
+   "narration": "When a cell copies its DNA before dividing, the enzyme that builds the new strand cannot finish the very end of the lagging strand. This is known as the end-replication problem, and it removes a small number of repeats with every division."
+  },
+  {
+   "type": "bullets",
+   "title": "Telomerase and immortal cells",
+   "bullets": [
+    {
+     "term": "Telomerase",
+     "text": "Telomerase is an enzyme that adds telomeric repeats back onto chromosome ends, counteracting shortening"
+    },
+    {
+     "term": "RNA",
+     "text": "It contains an RNA template that matches the telomere sequence and a protein subunit that builds DNA"
+    },
+    {
+     "term": "Telomerase",
+     "text": "Telomerase is active in embryonic cells and in stem cells, but it is switched off in most adult body tissues"
+    },
+    {
+     "term": "Cancer",
+     "text": "Cancer cells often reactivate telomerase, allowing them to divide without limit"
+    }
+   ],
+   "src": "Telomerase and immortal cells",
+   "narration": "Telomerase is an enzyme that adds telomeric repeats back onto chromosome ends, counteracting shortening. It contains an RNA template that matches the telomere sequence and a protein subunit that builds DNA."
+  },
+  {
+   "type": "bullets",
+   "title": "Telomeres and ageing",
+   "bullets": [
+    {
+     "term": "Studies",
+     "text": "Studies have found that people with shorter telomeres in white blood cells tend to have higher risks of cardiovascular disease and some…"
+    },
+    {
+     "term": "Rare",
+     "text": "Rare inherited disorders caused by telomerase gene mutations, such as dyskeratosis congenita, produce premature ageing symptoms including bone marrow failure and lung…"
+    },
+    {
+     "term": "Whether",
+     "text": "Whether telomere shortening drives ageing in the whole body, or simply marks it, remains debated"
+    },
+    {
+     "term": "Lifestyle",
+     "text": "Lifestyle factors such as smoking and chronic stress have been associated with faster shortening…"
+    }
+   ],
+   "src": "Telomeres and ageing",
+   "narration": "Studies have found that people with shorter telomeres in white blood cells tend to have higher risks of cardiovascular disease and some conditions linked to ageing."
+  },
+  {
+   "type": "bullets",
+   "title": "Measuring telomeres",
+   "bullets": [
+    {
+     "term": "Researchers",
+     "text": "Researchers measure telomere length by extracting DNA from blood or tissue and comparing the telomere signal to a single-copy gene"
+    },
+    {
+     "term": "PCR",
+     "text": "The most common method is quantitative PCR, which reports a relative ratio rather than an exact number of bases"
+    },
+    {
+     "term": "Other",
+     "text": "Other techniques, such as Southern blotting and single telomere length analysis, give more detail but require more DNA and take longer"
+    },
+    {
+     "term": "Results",
+     "text": "Results can differ between laboratories and between cell types, so telomere length is not yet used as a routine clinical test for…"
+    }
+   ],
+   "src": "Measuring telomeres",
+   "narration": "Researchers measure telomere length by extracting DNA from blood or tissue and comparing the telomere signal to a single-copy gene. The most common method is quantitative PCR, which reports a relative ratio rather than an exact number of bases."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Telomeres are repeating DNA sequences at the ends of linear chromosomes that protect genetic material during cell division",
+    "Telomeres consist of short DNA sequences repeated many times",
+    "When a cell copies its DNA before dividing, the enzyme that builds the new strand cannot finish the very end of the…"
+   ],
+   "narration": "Telomeres are repeating DNA sequences at the ends of linear chromosomes that protect genetic material during cell division. They shorten each time a cell divides, acting as a molecular clock that limits how many times a cell can reproduce."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:43",
+  "tries": 0,
+  "noquiz": true
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "classic-experiments-eotvos-experiment",
+ "title": "Eötvös Experiment",
+ "path": [
+  "Classic Experiments",
+  "Physics and Chemistry",
+  "Eötvös Experiment"
+ ],
+ "tier": "normal",
+ "markdown": "The Eötvös experiment tests whether gravity pulls equally on bodies made of different materials. It uses a sensitive balance to compare the gravitational attraction of two objects with their inertial mass, checking whether any material feels a different pull per unit of mass. The work belongs to experimental physics and dates from the early twentieth century.\n\n## The balance and its logic\n\nLoránd Eötvös built a torsion balance, a device that measures tiny twisting forces. A thin vertical wire hangs from a fixed point, and a horizontal bar is fixed to its lower end. A heavy mass hangs from each end of the bar. If Earth pulls one mass more strongly than the other relative to its mass, the bar turns slightly, twisting the wire. The amount of twist reveals the difference. Eötvös enclosed the apparatus in a case to keep out air currents and temperature changes, and he read the position of a mirror on the wire by reflecting a light beam onto a scale.\n\n## The key relation\n\nThe experiment compares gravitational mass, which sets how strongly a body is attracted, with inertial mass, which sets how hard it is to accelerate. Newton's second law says force equals mass times acceleration, written as F equals m times a. If gravitational mass and inertial mass were not equal for every material, two bodies of different composition but equal inertial mass would fall with different accelerations. Eötvös looked for exactly such a difference by letting Earth's gravity act on the two ends of his bar while the wire resisted any turn.\n\n## What the measurements showed\n\nEötvös tested pairs of materials including wood, copper, platinum and glass. He found no measurable difference in their gravitational behaviour. His result agreed with equality to about one part in a hundred million, meaning that if one material were pulled more strongly than another, the effect was smaller than one part in 100,000,000. Later repetitions by other researchers confirmed the absence of any material-dependent effect at comparable precision. The outcome supported the idea that all bodies fall alike regardless of what they are made of, a principle that later became central to Einstein's general theory of relativity.\n\n## Limits and later checks\n\nThe torsion balance is vulnerable to seismic vibration, magnetic forces and electrostatic charges on the masses, so Eötvös took care to demagnetise his materials and to shield the apparatus. Modern versions use laser interferometry and freely falling test masses to reach far greater sensitivity. Some proposed extensions of gravity predict tiny differences between materials at levels beyond Eötvös's reach, so the experiment remains a boundary test rather than a final proof that no difference exists anywhere.",
+ "related": [
+  "Galileo's Leaning Tower Experiment",
+  "Schiehallion Experiment",
+  "Eddington Experiment"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/science-method",
+ "created": "2026-12-27 21:56:43",
+ "gate_problems": []
+}

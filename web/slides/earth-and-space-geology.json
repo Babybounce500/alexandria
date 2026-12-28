@@ -1,0 +1,179 @@
+{
+ "v": 1,
+ "id": "earth-and-space-geology",
+ "title": "Geology",
+ "hook": "Geology studies the Earth, its materials, and the processes that act upon it over time.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "4.5",
+     "label": "Earth formed approximately 4.5 billion years ago"
+    },
+    {
+     "value": "541",
+     "label": "The Phanerozoic Eon began about 541 million years ago"
+    },
+    {
+     "value": "1830s",
+     "label": "Charles Lyell published Principles of Geology beginning in the 1830s"
+    }
+   ],
+   "narration": "The facts below place the history of the planet in context. Earth formed approximately 4.5 billion years ago. The Phanerozoic Eon began about 541 million years ago. Charles Lyell published Principles of Geology beginning in the 1830s."
+  },
+  {
+   "type": "bullets",
+   "title": "Historical development",
+   "bullets": [
+    {
+     "term": "James Hutton",
+     "text": "James Hutton is often credited with establishing the principle of uniformitarianism."
+    },
+    {
+     "term": "William Smith",
+     "text": "William Smith produced the first nationwide geological map of England and Wales."
+    },
+    {
+     "term": "Charles Lyell",
+     "text": "Charles Lyell further popularized uniformitarianism and influenced evolutionary biology."
+    }
+   ],
+   "src": "Historical development",
+   "narration": "James Hutton is often credited with establishing the principle of uniformitarianism. William Smith produced the first nationwide geological map of England and Wales. Charles Lyell further popularized uniformitarianism and influenced the development of evolutionary biology. Geology emerged as a distinct discipline in the eighteenth and nineteenth centuries."
+  },
+  {
+   "type": "bullets",
+   "title": "Plate tectonics and Earth structure",
+   "bullets": [
+    {
+     "term": "Alfred Wegener",
+     "text": "The theory builds on the hypothesis of continental drift proposed by Alfred Wegener."
+    },
+    {
+     "term": "Plate boundaries",
+     "text": "Plate boundaries are classified as divergent, convergent, and transform."
+    },
+    {
+     "term": "lithosphere",
+     "text": "The crust and uppermost mantle together form the lithosphere, which is broken into tectonic plates."
+    }
+   ],
+   "src": "Plate tectonics and Earth structure",
+   "narration": "The modern framework of geology is plate tectonics, which describes the lithosphere as divided into rigid plates. The theory builds on the hypothesis of continental drift proposed by Alfred Wegener. Plate boundaries are classified as divergent, convergent, and transform. The Earth is structured into concentric layers."
+  },
+  {
+   "type": "list",
+   "title": "Minerals and rocks",
+   "items": [
+    {
+     "label": "Igneous rocks",
+     "text": "Igneous rocks form from the cooling and solidification of magma or lava, such as granite and basalt."
+    },
+    {
+     "label": "Sedimentary rocks",
+     "text": "Sedimentary rocks form from the accumulation and lithification of sediments."
+    },
+    {
+     "label": "Metamorphic rocks",
+     "text": "Metamorphic rocks form when existing rocks are altered by heat and pressure."
+    },
+    {
+     "label": "Minerals",
+     "text": "Minerals are naturally occurring, inorganic solids with a definite chemical composition."
+    }
+   ],
+   "src": "Minerals and rocks",
+   "narration": "Igneous rocks form from the cooling and solidification of magma or lava, such as granite and basalt. Sedimentary rocks form from the accumulation and lithification of sediments. Metamorphic rocks form when existing rocks are altered by heat and pressure. Minerals are naturally occurring, inorganic solids with a definite chemical composition."
+  },
+  {
+   "type": "bullets",
+   "title": "Geological time and dating",
+   "bullets": [
+    {
+     "term": "Phanerozoic Eon",
+     "text": "The Phanerozoic Eon, beginning about 541 million years ago, is characterized by abundant fossil evidence."
+    },
+    {
+     "term": "Relative dating",
+     "text": "Relative dating uses principles such as superposition and cross-cutting relationships."
+    },
+    {
+     "term": "Absolute dating",
+     "text": "Absolute dating relies on radioactive decay to provide numerical ages for minerals."
+    }
+   ],
+   "src": "Geological time and dating",
+   "narration": "The Phanerozoic Eon, beginning about 541 million years ago, is characterized by abundant fossil evidence of complex life. Relative dating uses principles such as superposition and cross-cutting relationships. Absolute dating relies on radioactive decay to provide numerical ages for minerals and organic materials. These methods have established a calibrated geological timescale."
+  },
+  {
+   "type": "list",
+   "title": "Applied geology",
+   "items": [
+    {
+     "label": "Economic geology",
+     "text": "Economic geology concerns the location and extraction of mineral deposits, fossil fuels, and groundwater."
+    },
+    {
+     "label": "Engineering geology",
+     "text": "Engineering geology assesses ground conditions for construction, mining, and infrastructure projects."
+    },
+    {
+     "label": "Hydrogeology",
+     "text": "Hydrogeology studies the distribution and movement of groundwater in aquifers."
+    }
+   ],
+   "src": "Applied geology",
+   "narration": "Economic geology concerns the location and extraction of mineral deposits, fossil fuels, and groundwater. Engineering geology assesses ground conditions for construction, mining, and infrastructure projects. Hydrogeology studies the distribution and movement of groundwater in aquifers. Geologists also evaluate natural hazards such as earthquakes and volcanic eruptions."
+  },
+  {
+   "type": "bullets",
+   "title": "Earth systems and planetary geology",
+   "bullets": [
+    {
+     "term": "Planetary geology",
+     "text": "Planetary geology extends geological principles to other bodies in the Solar System, including the Moon and Mars."
+    },
+    {
+     "term": "Comparative planetology",
+     "text": "Comparative planetology uses data from orbiters, landers, and meteorites."
+    },
+    {
+     "term": "Geochemistry",
+     "text": "Geochemistry analyzes the chemical composition of rocks and fluids."
+    }
+   ],
+   "src": "Earth systems and planetary geology",
+   "narration": "Planetary geology extends geological principles to other bodies in the Solar System, including the Moon and Mars. Comparative planetology uses data from orbiters, landers, and meteorites. Geochemistry analyzes the chemical composition of rocks and fluids. Contemporary geology treats the Earth as an integrated system."
+  },
+  {
+   "type": "quiz",
+   "question": "James Hutton is credited with establishing which principle?",
+   "choices": [
+    "uniformitarianism",
+    "continental drift",
+    "superposition"
+   ],
+   "answer": "James Hutton is often credited with establishing the principle of uniformitarianism.",
+   "src": "Historical development",
+   "narration": "James Hutton is often credited with establishing the principle of uniformitarianism. The principle challenged earlier notions that landforms were created by sudden supernatural events or a single global flood. Geological processes observable today have operated in much the same way throughout Earth history."
+  },
+  {
+   "type": "summary",
+   "title": "Key takeaways",
+   "points": [
+    "Geology studies rocks, minerals, fossils, landforms, and the internal dynamics of the planet.",
+    "Plate tectonics describes the lithosphere as divided into rigid plates.",
+    "Geologists use relative and absolute dating to determine the age of rocks."
+   ],
+   "narration": "Geology studies rocks, minerals, fossils, landforms, and the internal dynamics of the planet. Plate tectonics describes the lithosphere as divided into rigid plates. Geologists use relative and absolute dating to determine the age of rocks. The discipline is fundamental to natural hazards and resource distribution."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:41",
+  "tries": 1
+ }
+}

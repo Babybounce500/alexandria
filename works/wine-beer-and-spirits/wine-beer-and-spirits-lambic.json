@@ -1,0 +1,27 @@
+{
+ "id": "wine-beer-and-spirits-lambic",
+ "title": "Lambic",
+ "path": [
+  "Wine, Beer and Spirits",
+  "Beer and Cider",
+  "Lambic"
+ ],
+ "tier": "normal",
+ "markdown": "Lambic is a Belgian beer fermented by wild yeasts and bacteria drawn from the open air rather than by a cultured yeast added by the brewer. It is made mainly in the Pajottenland, the rolling countryside southwest of Brussels, and in parts of the Brussels region itself. The defining feature is spontaneous fermentation, in which the cooled wort is left exposed to the local microflora before ageing in wooden casks.\n\n## The brewing process\n\nBrewers mash malted barley together with unmalted wheat, which makes up roughly a third of the grain bill. Hops are aged for several years so that their bitterness fades while their preservative effect remains. After boiling, the liquid is cooled in a shallow, open vessel called a coolship, where it sits overnight exposed to the night air of the Pajottenland. Yeasts and bacteria settle into the liquid from the surrounding environment. The beer is then transferred to wooden barrels, where it ferments and matures for one to three years. The season matters: brewing traditionally happens between October and May, when the air carries the desired mix of organisms and the cool nights help control the early stages.\n\n## What lives in the beer\n\nThe fermentation is carried out by a succession of microorganisms rather than a single yeast strain. Saccharomyces cerevisiae begins the main fermentation, followed by Brettanomyces bruxellensis and Brettanomyces lambicus, which slowly consume complex sugars and add earthy, leathery notes. Pediococcus damnosus and Lactobacillus species produce lactic acid, giving the beer its sharp tartness. Because each brewery draws air from a different location, the microbial mix varies from cellar to cellar, so lambics from neighbouring villages can taste recognisably different. The wooden barrels also harbour resident cultures that influence later batches.\n\n## Styles and blending\n\nYoung lambic is still, cloudy and sharply sour. When bottled with added sugar and yeast it undergoes a second fermentation and becomes gueuze, a sparkling blend usually made from one-, two- and three-year-old lambics. Fruit lambics are made by adding whole fruit during maturation; traditional kriek uses sour cherries, while framboise uses raspberries. Some producers sweeten the finished beer for export, creating a milder, filtered product. Blending is the brewer’s skill: a master blender tastes barrels from different ages and cellars to reach a consistent house style, since no two casks mature identically.\n\n## Place and protection\n\nThe Senne valley and the Pajottenland provide the climate and airborne flora that brewers credit for the beer’s character. Around Brussels, breweries such as Cantillon have worked in the same buildings for more than a century, and other historic producers are found in towns including Beersel and Dworm. European Union rules protect the names lambic, gueuze and kriek as traditional specialities, meaning they may be used only for beers made by the established methods in the defined region. Lambic remains a small-scale product beside industrial lagers, but it has influenced sour-beer brewing far beyond Belgium.",
+ "related": [
+  "Beer",
+  "Gose",
+  "Fermentation",
+  "Sahti",
+  "Trappist Beer"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:34:57",
+ "gate_problems": []
+}

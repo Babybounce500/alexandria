@@ -1,0 +1,225 @@
+{
+ "v": 1,
+ "id": "scientific-instruments-hair-hygrometer-of-saussure",
+ "title": "Hair Hygrometer of Saussure",
+ "hook": "The hair hygrometer of Saussure is an instrument for measuring humidity, invented by the Genevan naturalist Horace-Bénédict de Saussure in 1783",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1783",
+     "label": "Horace-Bénédict de Saussure in"
+    },
+    {
+     "value": "1740",
+     "label": "born in Geneva in into a family of the"
+    },
+    {
+     "value": "1762",
+     "label": "of philosophy there in"
+    },
+    {
+     "value": "1787",
+     "label": "climbing Mont Blanc in and recording temperature, air pressure"
+    }
+   ],
+   "narration": "The hair hygrometer of Saussure is an instrument for measuring humidity, invented by the Genevan naturalist Horace-Bénédict de Saussure in 1783. It uses a strand of human hair, which lengthens as the air grows damp and shortens as it dries, moving a pointer across a dial."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Hair Hygrometer of Saussure",
+   "text": "The hair hygrometer of Saussure is an instrument for measuring humidity, invented by the Genevan naturalist Horace-Bénédict de Saussure in 1783",
+   "src": "",
+   "narration": "The hair hygrometer of Saussure is an instrument for measuring humidity, invented by the Genevan naturalist Horace-Bénédict de Saussure in 1783. It uses a strand of human hair, which lengthens as the air grows damp and shortens as it dries, moving a pointer across a dial."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1783",
+     "what": "The hair hygrometer of Saussure is an instrument for measuring humidity, invented by the Genevan naturalist Horace-Bénédict de…"
+    },
+    {
+     "when": "1740",
+     "what": "Horace-Bénédict de Saussure was born in Geneva in 1740 into a family of the city's patrician class"
+    },
+    {
+     "when": "1762",
+     "what": "He studied mathematics and natural philosophy at the Academy of Geneva and became professor of philosophy there in…"
+    },
+    {
+     "when": "1787",
+     "what": "From the 1760s he made repeated journeys into the Alps, climbing Mont Blanc in 1787 and recording temperature…"
+    }
+   ],
+   "narration": "The hair hygrometer of Saussure is an instrument for measuring humidity, invented by the Genevan naturalist Horace-Bénédict de Saussure in 1783. It uses a strand of human hair, which lengthens as the air grows damp and shortens as it dries, moving a pointer across a dial."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Saussure",
+     "text": "The hair hygrometer of Saussure is an instrument for measuring humidity, invented by the Genevan naturalist Horace-Bénédict de Saussure in 1783"
+    },
+    {
+     "term": "lengthens",
+     "text": "It uses a strand of human hair, which lengthens as the air grows damp and shortens as it dries…"
+    },
+    {
+     "term": "Saussure",
+     "text": "Saussure developed it while studying weather in the Alps, where changes in moisture affect clouds and temperature"
+    }
+   ],
+   "src": "",
+   "narration": "The hair hygrometer of Saussure is an instrument for measuring humidity, invented by the Genevan naturalist Horace-Bénédict de Saussure in 1783. It uses a strand of human hair, which lengthens as the air grows damp and shortens as it dries, moving a pointer across a dial."
+  },
+  {
+   "type": "bullets",
+   "title": "Saussure and the Alpine laboratory",
+   "bullets": [
+    {
+     "term": "Horace-Bénédict de Saussure",
+     "text": "Horace-Bénédict de Saussure was born in Geneva in 1740 into a family of the city's patrician class"
+    },
+    {
+     "term": "Academy of Geneva",
+     "text": "He studied mathematics and natural philosophy at the Academy of Geneva and became professor of philosophy there in 1762"
+    },
+    {
+     "term": "Alps",
+     "text": "From the 1760s he made repeated journeys into the Alps, climbing Mont Blanc in 1787 and recording temperature…"
+    },
+    {
+     "term": "instruments",
+     "text": "He built instruments himself and kept careful notes on how each reacted to cold, wind and damp"
+    }
+   ],
+   "src": "Saussure and the Alpine laboratory",
+   "narration": "Horace-Bénédict de Saussure was born in Geneva in 1740 into a family of the city's patrician class. He studied mathematics and natural philosophy at the Academy of Geneva and became professor of philosophy there in 1762."
+  },
+  {
+   "type": "bullets",
+   "title": "Why hair responds to moisture",
+   "bullets": [
+    {
+     "term": "Human",
+     "text": "Human hair is made of keratin, a protein whose molecules absorb water vapour from the air"
+    },
+    {
+     "term": "contracts",
+     "text": "When humidity rises, the strand swells and becomes longer; when the air dries, it contracts"
+    },
+    {
+     "term": "Saussure",
+     "text": "Saussure found that a single hair, kept under slight tension and freed from oils by washing…"
+    },
+    {
+     "term": "attached",
+     "text": "He attached one end of the hair to a fixed point and the other to a lever that turned a needle on…"
+    }
+   ],
+   "src": "Why hair responds to moisture",
+   "narration": "Human hair is made of keratin, a protein whose molecules absorb water vapour from the air. When humidity rises, the strand swells and becomes longer; when the air dries, it contracts."
+  },
+  {
+   "type": "bullets",
+   "title": "Building the instrument",
+   "bullets": [
+    {
+     "term": "Saussure",
+     "text": "Saussure described the hygrometer in his 1783 work Essais sur l'hygrométrie"
+    },
+    {
+     "term": "remained",
+     "text": "He mounted a hair inside a wooden case with a glass front, so dust could not reach it while the dial remained…"
+    },
+    {
+     "term": "movement",
+     "text": "A fine silk thread carried the movement from the hair to a pointer…"
+    },
+    {
+     "term": "wet-and-dry",
+     "text": "He compared his readings with those of a wet-and-dry bulb thermometer and found the two agreed closely enough for weather watching"
+    }
+   ],
+   "src": "Building the instrument",
+   "narration": "Saussure described the hygrometer in his 1783 work Essais sur l'hygrométrie. He mounted a hair inside a wooden case with a glass front, so dust could not reach it while the dial remained visible."
+  },
+  {
+   "type": "bullets",
+   "title": "Use in the mountains and beyond",
+   "bullets": [
+    {
+     "term": "Saussure",
+     "text": "Saussure took the hygrometer on his Alpine expeditions and used it to show that humidity changes with altitude and time of day"
+    },
+    {
+     "term": "recorded",
+     "text": "He recorded how moisture rose in valleys at night and fell on exposed ridges, helping to explain where clouds formed"
+    },
+    {
+     "term": "Other",
+     "text": "Other scientists adopted the instrument for similar work; the Swiss meteorologist Rudolf Wolf used hair hygrometers in Zurich in the mid-nineteenth century"
+    },
+    {
+     "term": "Because",
+     "text": "Because the hair responds slowly, the instrument was less suited to sudden changes than to steady conditions…"
+    }
+   ],
+   "src": "Use in the mountains and beyond",
+   "narration": "Saussure took the hygrometer on his Alpine expeditions and used it to show that humidity changes with altitude and time of day. He recorded how moisture rose in valleys at night and fell on exposed ridges, helping to explain where clouds formed."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and later standing",
+   "bullets": [
+    {
+     "term": "differently",
+     "text": "The hair hygrometer drifts over time: a strand can lose elasticity, collect dust, or respond differently after long exposure"
+    },
+    {
+     "term": "relative",
+     "text": "It also gives a relative reading rather than an exact measure of water vapour, so it must be checked against a standard"
+    },
+    {
+     "term": "Saussure's",
+     "text": "By the late nineteenth century, instruments such as the hair tension hygrometer improved on Saussure's original…"
+    },
+    {
+     "term": "hygrometers",
+     "text": "The principle survives in some cheap dial hygrometers sold for homes and greenhouses"
+    }
+   ],
+   "src": "Limits and later standing",
+   "narration": "The hair hygrometer drifts over time: a strand can lose elasticity, collect dust, or respond differently after long exposure. It also gives a relative reading rather than an exact measure of water vapour, so it must be checked against a standard."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Horace-Bénédict de Saussure was born in Geneva in ____ into a family of the city's patrician class.",
+   "answer": "1740 - Horace-Bénédict de Saussure was born in Geneva in 1740 into a family of the city's patrician class",
+   "src": "Saussure and the Alpine laboratory",
+   "narration": "Horace-Bénédict de Saussure was born in Geneva in 1740 into a family of the city's patrician class. He studied mathematics and natural philosophy at the Academy of Geneva and became professor of philosophy there in 1762."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The hair hygrometer of Saussure is an instrument for measuring humidity, invented by the Genevan naturalist Horace-Bénédict de Saussure in 1783",
+    "Horace-Bénédict de Saussure was born in Geneva in 1740 into a family of the city's patrician class",
+    "Human hair is made of keratin, a protein whose molecules absorb water vapour from the air"
+   ],
+   "narration": "The hair hygrometer of Saussure is an instrument for measuring humidity, invented by the Genevan naturalist Horace-Bénédict de Saussure in 1783. It uses a strand of human hair, which lengthens as the air grows damp and shortens as it dries, moving a pointer across a dial."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-27 21:41:40",
+  "tries": 3
+ }
+}

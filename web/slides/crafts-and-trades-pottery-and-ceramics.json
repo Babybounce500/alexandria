@@ -1,0 +1,145 @@
+{
+ "v": 1,
+ "id": "crafts-and-trades-pottery-and-ceramics",
+ "title": "Pottery and Ceramics",
+ "hook": "Pottery and ceramics shape clay into objects that are hardened by firing at high temperatures.",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "Materials and clay bodies",
+   "src": "Materials and clay bodies",
+   "term": "Porcelain",
+   "text": "Porcelain, typically made from kaolin and petuntse, was first produced in China.",
+   "example": "Porcelain was reproduced at Meissen in Saxony from about 1708.",
+   "narration": "Clay is a fine-grained natural material composed primarily of hydrated aluminum silicates. Earthenware fires at relatively low temperatures and remains porous unless glazed. Porcelain, typically made from kaolin and petuntse, was first produced in China and reproduced in Europe at Meissen in Saxony from about 1708."
+  },
+  {
+   "type": "bullets",
+   "title": "Forming techniques",
+   "src": "Forming techniques",
+   "bullets": [
+    {
+     "term": "Hand-building",
+     "text": "Hand-building is among the oldest methods and includes coiling and pinching."
+    },
+    {
+     "term": "potter's wheel",
+     "text": "The potter's wheel was developed in Mesopotamia during the fourth millennium BCE."
+    },
+    {
+     "term": "slip casting",
+     "text": "Mold casting, including slip casting, allows the replication of complex shapes."
+    }
+   ],
+   "narration": "Hand-building is among the oldest methods and includes coiling and pinching. The potter's wheel was developed in Mesopotamia during the fourth millennium BCE, enabling rapid production of symmetrical vessels. Mold casting, including slip casting, allows the replication of complex shapes."
+  },
+  {
+   "type": "bullets",
+   "title": "Firing and glazing",
+   "src": "Firing and glazing",
+   "bullets": [
+    {
+     "term": "Bisque firing",
+     "text": "Bisque firing hardens the shaped clay before glazing."
+    },
+    {
+     "term": "Glazes",
+     "text": "Glazes are mixtures of silica, fluxes, and alumina, often colored with metal oxides."
+    },
+    {
+     "term": "Salt glazing",
+     "text": "Salt glazing and wood firing introduce atmospheric effects during firing."
+    }
+   ],
+   "narration": "Firing takes place in a kiln, an insulated chamber capable of reaching high temperatures. Bisque firing hardens the shaped clay before glazing, while glaze firing melts a vitreous coating onto the surface. Glazes are mixtures of silica, fluxes, and alumina, often colored with metal oxides."
+  },
+  {
+   "type": "bullets",
+   "title": "Major traditions",
+   "src": "Major traditions",
+   "bullets": [
+    {
+     "term": "Jingdezhen",
+     "text": "Chinese ceramics have major production centers including Jingdezhen and Longquan."
+    },
+    {
+     "term": "celadon",
+     "text": "Korean celadon of the Goryeo dynasty is known for its green glaze."
+    },
+    {
+     "term": "raku",
+     "text": "Japanese raku ware was developed in the sixteenth century for the tea ceremony."
+    }
+   ],
+   "narration": "Chinese ceramics span from Neolithic earthenware to high-fired stoneware and porcelain. Korean celadon of the Goryeo dynasty is known for its green glaze. Japanese raku ware was developed in the sixteenth century for the tea ceremony."
+  },
+  {
+   "type": "bullets",
+   "title": "Studio and industrial production",
+   "src": "Studio and industrial production",
+   "bullets": [
+    {
+     "term": "Studio pottery",
+     "text": "Studio pottery emerged as a distinct movement in the late nineteenth and early twentieth centuries."
+    },
+    {
+     "term": "Bernard Leach",
+     "text": "Bernard Leach in England and Shoji Hamada in Japan helped shape modern studio ceramics."
+    },
+    {
+     "term": "Industrial ceramics",
+     "text": "Industrial ceramics manufacture tableware, sanitary ware, tiles, and technical components."
+    }
+   ],
+   "narration": "Studio pottery emerged as a distinct movement in the late nineteenth and early twentieth centuries. Bernard Leach in England and Shoji Hamada in Japan helped shape modern studio ceramics. Industrial ceramics manufacture tableware, sanitary ware, tiles, and technical components on a large scale."
+  },
+  {
+   "type": "bullets",
+   "title": "Conservation and archaeology",
+   "src": "Conservation and archaeology",
+   "bullets": [
+    {
+     "term": "Ceramics",
+     "text": "Ceramics are among the most durable artifacts in the archaeological record."
+    },
+    {
+     "term": "Sherds",
+     "text": "Sherds, or broken fragments, are used to date sites and trace trade routes."
+    },
+    {
+     "term": "crazing",
+     "text": "Museum collections keep ceramics under controlled humidity to prevent crazing."
+    }
+   ],
+   "narration": "Ceramics are among the most durable artifacts in the archaeological record, often surviving when organic materials decay. Sherds, or broken fragments, are used to date sites and trace trade routes. Museum collections keep ceramics under controlled humidity to prevent crazing, flaking, or deterioration."
+  },
+  {
+   "type": "quiz",
+   "question": "The text says porcelain was first produced in which country?",
+   "choices": [
+    "China",
+    "Saxony",
+    "Mesopotamia"
+   ],
+   "answer": "The answer is China, where porcelain was first produced before it reached Meissen.",
+   "src": "Materials and clay bodies",
+   "narration": "This question checks the origin of porcelain. The text says it was first produced in China. Saxony is where it was reproduced in Europe from about 1708."
+  },
+  {
+   "type": "summary",
+   "title": "Pottery and ceramics",
+   "points": [
+    "Clay bodies differ in firing temperature, porosity, and whiteness.",
+    "Firing melts a vitreous coating onto the surface during glaze firing.",
+    "Porcelain is noted for its whiteness, translucency, and strength."
+   ],
+   "narration": "Pottery and ceramics shape clay and other minerals into objects hardened by firing at high temperatures. Firing melts a vitreous coating onto the surface during glaze firing. Ceramics are among the most durable artifacts in the archaeological record."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:12",
+  "tries": 1
+ }
+}

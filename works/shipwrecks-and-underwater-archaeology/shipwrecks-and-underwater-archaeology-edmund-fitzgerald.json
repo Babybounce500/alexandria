@@ -1,0 +1,27 @@
+{
+ "id": "shipwrecks-and-underwater-archaeology-edmund-fitzgerald",
+ "title": "Edmund Fitzgerald",
+ "path": [
+  "Shipwrecks and Underwater Archaeology",
+  "Modern Wrecks",
+  "Edmund Fitzgerald"
+ ],
+ "tier": "normal",
+ "markdown": "The SS Edmund Fitzgerald was a bulk freighter that sank on Lake Superior during a storm on 10 November 1975. All twenty-nine crew members died, making it one of the deadliest shipwrecks on the Great Lakes. The vessel had carried iron ore for seventeen years before its final voyage.\n\n## A freighter built for the lakes\n\nThe Edmund Fitzgerald entered service in 1958 as one of the largest ships on the Great Lakes, measuring 222 metres long and able to carry more than 26,000 tons of iron ore. It was owned by the Oglebay Norton Company and operated by the Columbia Transportation Division. The ship normally sailed between mines near Duluth, Minnesota, and steel mills on the lower lakes. Its size made it a familiar sight to people along the shoreline, and it was nicknamed the Queen of the Lakes.\n\n## The final voyage\n\nThe freighter left Superior, Wisconsin, on the afternoon of 9 November 1975, loaded with taconite pellets bound for a steel mill near Detroit. Captain Ernest McSorley commanded the vessel, with a crew of twenty-eight others aboard. A second freighter, the Arthur M. Anderson, followed behind on the same route. Both captains knew a storm was approaching and adjusted their course to stay closer to the northern shore of Lake Superior.\n\n## The storm and the sinking\n\nWinds reached hurricane force and waves rose to more than seven metres as the storm crossed the lake during the evening of 10 November. The Edmund Fitzgerald reported damage to its railings and a list to one side, and Captain McSorley spoke with the Anderson around seven o'clock in the evening. Shortly after that, the ship vanished from radar. No distress signal was received, and none of the crew was ever found. The Anderson reached Whitefish Bay later that night and reported the loss.\n\n## Search and discovery\n\nAircraft and ships searched the area for days, finding only a lifeboat and debris floating near the surface. In May 1976 a United States Navy survey located the wreck in two main pieces at a depth of about 160 metres, roughly twenty-seven kilometres from Whitefish Point. Later dives showed the hull had broken apart, but the exact cause remains uncertain. Theories include structural failure, flooding through hatch covers, or striking a shoal.\n\n## Memory and regulation\n\nThe wreck inspired a song by Gordon Lightfoot released in 1976, which named the crew members and described the storm. Families of the lost crew pressed for changes in Great Lakes shipping, including better weather forecasts, survival suits, and improved hatch fastenings. A bell recovered from the wreck is displayed at the Great Lakes Shipwreck Museum at Whitefish Point, where an annual ceremony marks the loss.",
+ "related": [
+  "SS Central America",
+  "RMS Lusitania",
+  "Clotilda (Slave Ship)",
+  "Batavia (1628 Ship)",
+  "Thistlegorm"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/event",
+ "created": "2026-12-28 00:07:34",
+ "gate_problems": []
+}

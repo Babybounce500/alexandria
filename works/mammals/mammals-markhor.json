@@ -1,0 +1,25 @@
+{
+ "id": "mammals-markhor",
+ "title": "Markhor",
+ "path": [
+  "Mammals",
+  "Odd and Rare",
+  "Markhor"
+ ],
+ "tier": "normal",
+ "markdown": "The markhor (*Capra falconeri*) is a wild goat of Central and South Asia, famous for the long, spiralling horns of the male. It lives in steep, dry mountains from Afghanistan to Pakistan and Kashmir, where it climbs cliffs and browses on scrub. Its name comes from Persian words meaning snake and eater, though it does not hunt snakes.\n\n## Body and horns\n\nA male stands about one metre at the shoulder and weighs up to 110 kilograms, while females are smaller and lighter. The coat is grey-brown in summer and grows longer and paler in winter, with a shaggy mane along the neck and chest. Male horns can reach 160 centimetres and twist in open spirals, while female horns are shorter and less twisted. The hooves have hard outer edges and soft centres, giving grip on rock and scree. Males use their horns in fights during the mating season, locking them and pushing until one gives way.\n\n## Food and movement\n\nMarkhors are herbivores, eating grasses, leaves, twigs and shrubs. In summer they graze on alpine meadows above the tree line, and in winter they descend to lower slopes where snow is thinner. They are most active in the early morning and late afternoon, resting on ledges during the heat of the day. They can climb near-vertical rock faces and move along narrow ridges that few predators can follow. Females and young form small herds, while adult males often live alone or in bachelor groups outside the breeding season.\n\n## Young and breeding\n\nThe mating season runs from late autumn into early winter. Males compete by rearing on their hind legs and clashing horns, and the strongest males mate with several females. After a gestation of about five months, a female gives birth to one or two kids on a secluded cliff ledge. A kid can stand within hours and follows its mother within days. It is weaned after several months but stays with her for up to a year. Females can breed from about two years old, while males usually wait longer because they must win access to females.\n\n## Range and neighbours\n\nMarkhors live in scattered populations across Afghanistan, Pakistan, India, Tajikistan, Turkmenistan and Uzbekistan. They inhabit rugged terrain between roughly 600 and 3,600 metres above sea level, often in juniper and pine forest with rocky outcrops. Snow leopards, wolves and lynx prey on them, especially young or sick animals. Golden eagles may take very small kids. Markhors share their range with ibex, urial sheep and Himalayan black bears, but they do not mix with domestic goats except where herds wander close to the wild cliffs.\n\n## People and protection\n\nLocal people have hunted markhors for meat and for trophies, and their horns have been prized as ornaments. Habitat loss from grazing, logging and road building has shrunk their range. Several countries now protect them inside national parks and wildlife reserves, and hunting permits are limited or banned in many areas. The International Union for Conservation of Nature has listed the species as near threatened, meaning it is close to qualifying for a threatened category. Some community-run conservation programmes in Pakistan have helped local populations recover by linking protection to limited, regulated hunting.",
+ "related": [
+  "Saola",
+  "Solenodon",
+  "Pink Fairy Armadillo",
+  "Myotonic Goat",
+  "Tree-Climbing Goats of Morocco"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 18:57:06",
+ "gate_problems": []
+}

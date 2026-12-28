@@ -1,0 +1,225 @@
+{
+ "v": 1,
+ "id": "constellations-and-deep-sky-objects-tabbys-star",
+ "title": "Tabby's Star",
+ "hook": "Tabby's Star is a yellow-white star about 1,470 light years from Earth in the constellation Cygnus",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1,470",
+     "label": "a yellow-white star about light years from Earth in"
+    },
+    {
+     "value": "8462852",
+     "label": "is officially named KIC and is also called Boyajian's"
+    },
+    {
+     "value": "2016",
+     "label": "Tabetha Boyajian led a paper describing the star, after"
+    },
+    {
+     "value": "2009",
+     "label": "Between and 2013 the star's brightness"
+    },
+    {
+     "value": "20 percent",
+     "label": "also faded by about over the previous century, though"
+    }
+   ],
+   "narration": "Tabby's Star is a yellow-white star about 1,470 light years from Earth in the constellation Cygnus. It is officially named KIC 8462852 and is also called Boyajian's Star after the astronomer who first drew attention to its behaviour."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Tabby's Star",
+   "text": "Tabby's Star is a yellow-white star about 1,470 light years from Earth in the constellation Cygnus",
+   "src": "",
+   "narration": "Tabby's Star is a yellow-white star about 1,470 light years from Earth in the constellation Cygnus. It is officially named KIC 8462852 and is also called Boyajian's Star after the astronomer who first drew attention to its behaviour."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "2016",
+     "what": "Astronomer Tabetha Boyajian led a 2016 paper describing the star, after which it became widely known as Tabby's…"
+    },
+    {
+     "when": "2009",
+     "what": "Between 2009 and 2013 the star's brightness fell by up to 22 percent in separate episodes, named D800…"
+    },
+    {
+     "when": "2013",
+     "what": "Kepler stopped observing the original field in 2013, but ground-based telescopes continued to watch the star"
+    }
+   ],
+   "narration": "Tabby's Star is a yellow-white star about 1,470 light years from Earth in the constellation Cygnus. It is officially named KIC 8462852 and is also called Boyajian's Star after the astronomer who first drew attention to its behaviour."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Tabby's Star",
+     "text": "Tabby's Star is a yellow-white star about 1,470 light years from Earth in the constellation Cygnus"
+    },
+    {
+     "term": "KIC",
+     "text": "It is officially named KIC 8462852 and is also called Boyajian's Star after the astronomer who first drew attention to its behaviour"
+    },
+    {
+     "term": "ordinary",
+     "text": "Its light fades by amounts that ordinary stellar physics does not easily explain"
+    }
+   ],
+   "src": "",
+   "narration": "Tabby's Star is a yellow-white star about 1,470 light years from Earth in the constellation Cygnus. It is officially named KIC 8462852 and is also called Boyajian's Star after the astronomer who first drew attention to its behaviour."
+  },
+  {
+   "type": "bullets",
+   "title": "Discovery and the Kepler data",
+   "bullets": [
+    {
+     "term": "Kepler Input Catalogue",
+     "text": "The star entered the Kepler Input Catalogue as KIC 8462852, one of more than 150…"
+    },
+    {
+     "term": "Kepler",
+     "text": "Kepler measured brightness to look for the tiny, regular dips caused by planets passing in front of their stars"
+    },
+    {
+     "term": "Citizen",
+     "text": "Citizen scientists in the Planet Hunters project flagged KIC 8462852 because its light curve showed irregular dimmings unlike any planet transit"
+    },
+    {
+     "term": "Astronomer Tabetha Boyajian",
+     "text": "Astronomer Tabetha Boyajian led a 2016 paper describing the star, after which it became widely known as Tabby's Star"
+    }
+   ],
+   "src": "Discovery and the Kepler data",
+   "narration": "The star entered the Kepler Input Catalogue as KIC 8462852, one of more than 150,000 stars watched by NASA's Kepler space telescope between 2009 and 2013."
+  },
+  {
+   "type": "bullets",
+   "title": "The deep dimming events",
+   "bullets": [
+    {
+     "term": "Between",
+     "text": "Between 2009 and 2013 the star's brightness fell by up to 22 percent in separate episodes, named D800, D1500…"
+    },
+    {
+     "term": "symmetrical",
+     "text": "The dips were not symmetrical: brightness often fell more slowly than it recovered, and no repeating period emerged"
+    },
+    {
+     "term": "Follow-up",
+     "text": "Follow-up observations found no excess infrared radiation, which would be expected if warm dust surrounded the star"
+    },
+    {
+     "term": "20 percent",
+     "text": "A long-term study of archival photographic plates suggested the star had also faded by about 20 percent over the previous century…"
+    }
+   ],
+   "src": "The deep dimming events",
+   "narration": "Between 2009 and 2013 the star's brightness fell by up to 22 percent in separate episodes, named D800, D1500, D1600 and D1700 after their approximate day numbers in the Kepler record."
+  },
+  {
+   "type": "bullets",
+   "title": "Explanations considered",
+   "bullets": [
+    {
+     "term": "elliptical",
+     "text": "A swarm of comets on highly elliptical orbits could pass in front of the star one group at a time and produce…"
+    },
+    {
+     "term": "irregular",
+     "text": "A ringed planet or a planet with a large system of moons might also create irregular light curves…"
+    },
+    {
+     "term": "planetesimals",
+     "text": "A cloud of dust and debris from a collision between planets or planetesimals could block starlight unevenly…"
+    },
+    {
+     "term": "artificial",
+     "text": "Some observers suggested a vast artificial structure built to collect starlight, but no radio or optical signals have been found to support…"
+    }
+   ],
+   "src": "Explanations considered",
+   "narration": "A swarm of comets on highly elliptical orbits could pass in front of the star one group at a time and produce uneven dimming without repeating on a short schedule."
+  },
+  {
+   "type": "bullets",
+   "title": "Observations after Kepler",
+   "bullets": [
+    {
+     "term": "Kepler",
+     "text": "Kepler stopped observing the original field in 2013, but ground-based telescopes continued to watch the star"
+    },
+    {
+     "term": "Las Cumbres Observatory",
+     "text": "In 2016 and 2017 several new dimming events were recorded by networks such as the Las Cumbres Observatory"
+    },
+    {
+     "term": "Spectroscopy",
+     "text": "Spectroscopy during these dips showed that the star became redder as it faded, which means the blocking material is made of small…"
+    },
+    {
+     "term": "appears",
+     "text": "The dust appears to be thin and uneven, like a cloud with gaps, rather than a uniform ring"
+    }
+   ],
+   "src": "Observations after Kepler",
+   "narration": "Kepler stopped observing the original field in 2013, but ground-based telescopes continued to watch the star. In 2016 and 2017 several new dimming events were recorded by networks such as the Las Cumbres Observatory."
+  },
+  {
+   "type": "bullets",
+   "title": "Place in astronomy",
+   "bullets": [
+    {
+     "term": "KIC",
+     "text": "KIC 8462852 is an F-type main-sequence star, somewhat hotter, more massive and more luminous than the Sun"
+    },
+    {
+     "term": "Cygnus",
+     "text": "It lies in the northern sky within Cygnus, the constellation marked by the bright star Deneb and the Northern Cross pattern"
+    },
+    {
+     "term": "telescope",
+     "text": "The star is too faint to see with the naked eye and requires a telescope"
+    },
+    {
+     "term": "Kepler",
+     "text": "Its unusual light curve has made it one of the most intensively studied individual stars observed by Kepler…"
+    }
+   ],
+   "src": "Place in astronomy",
+   "narration": "KIC 8462852 is an F-type main-sequence star, somewhat hotter, more massive and more luminous than the Sun. It lies in the northern sky within Cygnus, the constellation marked by the bright star Deneb and the Northern Cross pattern."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The star entered the Kepler Input Catalogue as KIC 8462852, one of more than 150,000 stars watched by NASA's Kepler space telescope between ____ and 2013.",
+   "answer": "2009 - The star entered the Kepler Input Catalogue as KIC 8462852, one of more than 150,000 stars watched by NASA's Kepler space telescope between 2009 and 2013",
+   "src": "Discovery and the Kepler data",
+   "narration": "The star entered the Kepler Input Catalogue as KIC 8462852, one of more than 150,000 stars watched by NASA's Kepler space telescope between 2009 and 2013."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Tabby's Star is a yellow-white star about 1,470 light years from Earth in the constellation Cygnus",
+    "The star entered the Kepler Input Catalogue as KIC 8462852, one of more than 150…",
+    "Between 2009 and 2013 the star's brightness fell by up to 22 percent in separate episodes, named D800, D1500…"
+   ],
+   "narration": "Tabby's Star is a yellow-white star about 1,470 light years from Earth in the constellation Cygnus. It is officially named KIC 8462852 and is also called Boyajian's Star after the astronomer who first drew attention to its behaviour."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-27 20:33:47",
+  "tries": 3
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "nanotechnology-and-advanced-materials-photonic-crystal",
+ "title": "Photonic crystal",
+ "path": [
+  "Nanotechnology and Advanced Materials",
+  "Photonic crystal"
+ ],
+ "tier": "normal",
+ "markdown": "A photonic crystal is a material whose refractive index changes in a repeating pattern at scales comparable to the wavelength of light. That pattern can block certain wavelengths from propagating in certain directions, creating what is called a photonic band gap. Unlike an ordinary crystal, which arranges atoms, a photonic crystal arranges regions of different optical materials, and it controls photons rather than electrons.\n\n## How the gap forms\n\nLight travelling through a uniform medium moves freely, but a repeating stack of high- and low-index layers reflects part of the wave at each boundary. When the spacing matches half the wavelength inside the material, the reflected waves add together and cancel transmission, so that colour cannot pass. A one-dimensional stack behaves like a selective mirror; adding periodicity in two or three dimensions can forbid light from travelling in whole ranges of directions. The gap depends on the lattice constant, the index contrast and the angle at which the light enters, so changing any one of them shifts which wavelengths are blocked.\n\n## A worked example\n\nTake alternating layers of titanium dioxide and silicon dioxide, each about one hundred nanometres thick, deposited on glass. For light striking the stack head-on, waves reflected at each interface reinforce one another around five hundred nanometres, so green light is strongly reflected while red and blue pass through. The stack therefore looks green from the front but becomes more transparent when viewed from an angle, because the effective optical path length changes. If the layer thicknesses are graded across the surface, the reflected colour shifts across the sheet, which is how some security foils produce colour that moves when the document is tilted. The same principle appears in the iridescent scales of the Morpho butterfly, where chitin and air form a natural multilayer.\n\n## From theory to fabrication\n\nThe idea of a three-dimensional photonic band gap was proposed in 1987 by Eli Yablonovitch and, independently, by Sajeev John, who were studying how to control spontaneous emission of light. Early attempts drilled millimetre-scale holes in microwave cavities to test the concept at radio wavelengths. Making the same structure for visible light required features below one micrometre, so researchers turned to semiconductor processing and self-assembly. Opals, which are natural close-packed spheres of silica, inspired synthetic versions made by letting polystyrene beads settle in water and then filling the gaps with a higher-index material before removing the beads. The result is an inverse opal, a three-dimensional network of air voids in a solid that can show a complete band gap if the index contrast is high enough.\n\n## Real devices\n\nA photonic-crystal fibre, first demonstrated around 1996, consists of a solid silica core surrounded by a ring of microscopic air holes running along its length. The holes prevent light in a chosen range from escaping sideways, so the core guides light even when the fibre is bent tightly, and the same design can confine light so strongly that it generates new colours in a short length of glass. In a photonic-crystal laser, a thin membrane patterned with a lattice of holes traps light in a tiny cavity, lowering the power needed to make it lase. Such devices have been used in on-chip optical interconnects and in sensors that detect minute changes in the surrounding liquid because any shift in refractive index moves the band gap.\n\n## Limits and misunderstandings\n\nA photonic crystal does not bend light like a lens, nor does it store light indefinitely; it only forbids propagation within the gap, and even then imperfections and absorption let some light through. Fabrication tolerances are severe: a variation of a few nanometres in hole position can shift the gap enough to spoil a device. The effect is also strongly polarisation-dependent in two-dimensional structures, so light with the wrong electric-field orientation may pass where the other is blocked. Researchers continue to debate how large a complete three-dimensional gap can be made at visible wavelengths with materials that absorb little light, and whether self-assembly can ever match the precision of lithography for commercial production.",
+ "related": [
+  "Light field",
+  "Crystal Habit",
+  "Light Pillar",
+  "Crystal Radio",
+  "Crystal Jelly",
+  "Marfa Lights"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 22:31:41",
+ "gate_problems": []
+}

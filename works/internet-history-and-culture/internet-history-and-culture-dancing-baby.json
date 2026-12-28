@@ -1,0 +1,25 @@
+{
+ "id": "internet-history-and-culture-dancing-baby",
+ "title": "Dancing Baby",
+ "path": [
+  "Internet History and Culture",
+  "Culture and Folklore",
+  "Dancing Baby"
+ ],
+ "tier": "normal",
+ "markdown": "The Dancing Baby is an early internet meme: a three-dimensional animation of a baby dancing, created in the mid-1990s to show what computer animation software could do. It spread through email chains and web pages before social media existed, and later appeared on a television show. Scholars of internet culture treat it as one of the first viral media objects.\n\n## Making the animation\n\nMichael Girard and Robert Lurye, working at the software company Autodesk, produced the animation in 1996 as a demonstration of character animation tools. The baby moves its arms and legs in a jerky, looping dance against a plain background. The file was small enough to move across slow internet connections of the time. Ron Lussier, another Autodesk employee, later converted the file into an animated GIF so it could play automatically in web browsers and email programs.\n\n## How it spread\n\nA graphic designer named John Woodell received the file by email in 1996 and posted it on his personal website, where visitors could download it. From there it circulated through email forwards and early web directories. By 1997 it had reached mainstream news outlets, including a segment on the television show Ally McBeal, in which the dancing baby appeared as a hallucination experienced by the main character. The clip's spread predated video-sharing platforms, so most people saw it as a small looping image rather than a video.\n\n## Legal dispute\n\nThe animation became the subject of a copyright lawsuit in the late 1990s. A company called Babyworks claimed rights to the dancing baby image and sued several websites that displayed it. The case illustrated how copyright law struggled to fit files that users copied and forwarded without permission. It ended without a clear precedent for viral images, and the animation remained widely available online.\n\n## Meaning for internet culture\n\nThe Dancing Baby shows how content could become popular through personal networks before platforms existed to track views or shares. It arrived at a time when most internet users connected through telephone modems, so a tiny animated file could travel faster than a photograph. Later memes followed the same pattern of remixing and repetition, though they spread through social media instead of email. The baby also marked an early moment when a piece of software demonstration material escaped its original purpose and entered everyday conversation.\n\n## Later appearances\n\nThe animation continued to appear in web histories and retrospectives about the early internet. It has been referenced in television programmes and online articles as an example of how quickly digital images can travel. Its crude motion and low resolution now mark it as a product of the mid-1990s, when three-dimensional animation on personal computers was still a novelty. The file remains one of the best-known examples of an internet phenomenon that began before the word meme was common online.",
+ "related": [
+  "Hampster Dance",
+  "Rickrolling",
+  "Internet Meme",
+  "Cinema Technology and Animation",
+  "World Wide Web"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/curiosity-legend",
+ "created": "2026-12-27 23:17:21",
+ "gate_problems": []
+}

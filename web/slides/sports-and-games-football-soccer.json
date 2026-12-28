@@ -1,0 +1,237 @@
+{
+ "v": 1,
+ "id": "sports-and-games-football-soccer",
+ "title": "Football (Soccer)",
+ "hook": "Football, commonly known as soccer in some countries, is a team sport played between two teams of eleven players using a spherical ball",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1904",
+     "label": "Football Association, founded in , and its rules are"
+    },
+    {
+     "value": "1863",
+     "label": "In , representatives from several London"
+    },
+    {
+     "value": "1871",
+     "label": "competition was held in , and the Football League"
+    },
+    {
+     "value": "1930",
+     "label": "Cup, first held in , is the premier international"
+    },
+    {
+     "value": "1991",
+     "label": "Cup first held in and Olympic women's football introduced"
+    }
+   ],
+   "narration": "Football, commonly known as soccer in some countries, is a team sport played between two teams of eleven players using a spherical ball. It is played on a rectangular field with a goal at each end, and the objective is to score by moving the ball beyond the opposing team's goal line into the net."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Football (Soccer)",
+   "text": "Football, commonly known as soccer in some countries, is a team sport played between two teams of eleven players using a spherical ball",
+   "src": "",
+   "narration": "Football, commonly known as soccer in some countries, is a team sport played between two teams of eleven players using a spherical ball. It is played on a rectangular field with a goal at each end, and the objective is to score by moving the ball beyond the opposing team's goal line into the net."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1904",
+     "what": "The sport is governed internationally by the Fédération Internationale de Football Association, founded in 1904…"
+    },
+    {
+     "when": "1863",
+     "what": "In 1863, representatives from several London and suburban clubs met at the Freemasons' Tavern to establish the Football…"
+    },
+    {
+     "when": "1871",
+     "what": "The first FA Cup competition was held in 1871, and the Football League…"
+    },
+    {
+     "when": "1930",
+     "what": "The FIFA World Cup, first held in 1930, is the premier international tournament for national teams and takes…"
+    },
+    {
+     "when": "1991",
+     "what": "Women's football has grown substantially since the late twentieth century…"
+    }
+   ],
+   "narration": "Football, commonly known as soccer in some countries, is a team sport played between two teams of eleven players using a spherical ball. It is played on a rectangular field with a goal at each end, and the objective is to score by moving the ball beyond the opposing team's goal line into the net."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Football",
+     "text": "Football, commonly known as soccer in some countries, is a team sport played between two teams of eleven players using a spherical…"
+    },
+    {
+     "term": "rectangular",
+     "text": "It is played on a rectangular field with a goal at each end, and the objective is to score by moving the…"
+    },
+    {
+     "term": "Fédération Internationale de Football Association",
+     "text": "The sport is governed internationally by the Fédération Internationale de Football Association, founded in 1904…"
+    },
+    {
+     "term": "Football",
+     "text": "Football is among the most widely played and watched sports in the world, with professional leagues and national teams across every inhabited…"
+    }
+   ],
+   "src": "",
+   "narration": "Football, commonly known as soccer in some countries, is a team sport played between two teams of eleven players using a spherical ball. It is played on a rectangular field with a goal at each end, and the objective is to score by moving the ball beyond the opposing team's goal line into the net."
+  },
+  {
+   "type": "bullets",
+   "title": "Origins and early development",
+   "bullets": [
+    {
+     "term": "Various",
+     "text": "Various forms of ball games have existed in different cultures for centuries, including medieval folk football in England and cuju in China"
+    },
+    {
+     "term": "England",
+     "text": "The modern game began to take shape in the nineteenth century when public schools and universities in England codified distinct sets of…"
+    },
+    {
+     "term": "London",
+     "text": "In 1863, representatives from several London and suburban clubs met at the Freemasons' Tavern to establish the Football Association…"
+    },
+    {
+     "term": "distinguished",
+     "text": "These laws distinguished association football from rugby football by prohibiting carrying the ball with the hands"
+    }
+   ],
+   "src": "Origins and early development",
+   "narration": "Various forms of ball games have existed in different cultures for centuries, including medieval folk football in England and cuju in China. The modern game began to take shape in the nineteenth century when public schools and universities in England codified distinct sets of rules."
+  },
+  {
+   "type": "bullets",
+   "title": "Laws of the game",
+   "bullets": [
+    {
+     "term": "Game",
+     "text": "The Laws of the Game are maintained by the International Football Association Board, which includes representatives from the four British football associations…"
+    },
+    {
+     "term": "forty-five",
+     "text": "A standard match consists of two halves of forty-five minutes, with additional time added for stoppages"
+    },
+    {
+     "term": "Each",
+     "text": "Each team fields eleven players, one of whom is the goalkeeper, the only player permitted to handle the ball within the penalty…"
+    },
+    {
+     "term": "traditionally",
+     "text": "The ball must be spherical and made of suitable material, traditionally leather panels stitched together, though modern synthetic materials are now common"
+    }
+   ],
+   "src": "Laws of the game",
+   "narration": "The Laws of the Game are maintained by the International Football Association Board, which includes representatives from the four British football associations and FIFA. A standard match consists of two halves of forty-five minutes, with additional time added for stoppages."
+  },
+  {
+   "type": "bullets",
+   "title": "Major competitions",
+   "bullets": [
+    {
+     "term": "1930",
+     "text": "The FIFA World Cup, first held in 1930, is the premier international tournament for national teams and takes place every four years"
+    },
+    {
+     "term": "Continental",
+     "text": "Continental championships include the UEFA European Championship, Copa América, Africa Cup of Nations, AFC Asian Cup, CONCACAF Gold Cup…"
+    },
+    {
+     "term": "UEFA Champions League",
+     "text": "At the club level, the most prominent competitions include the UEFA Champions League in Europe, the Copa Libertadores in South America…"
+    },
+    {
+     "term": "continental",
+     "text": "The FIFA Club World Cup brings together continental club champions"
+    }
+   ],
+   "src": "Major competitions",
+   "narration": "The FIFA World Cup, first held in 1930, is the premier international tournament for national teams and takes place every four years. Continental championships include the UEFA European Championship, Copa América, Africa Cup of Nations, AFC Asian Cup, CONCACAF Gold Cup, and OFC Nations Cup."
+  },
+  {
+   "type": "bullets",
+   "title": "Playing positions and tactics",
+   "bullets": [
+    {
+     "term": "Players",
+     "text": "Players are generally categorized into goalkeepers, defenders, midfielders, and forwards"
+    },
+    {
+     "term": "Goalkeepers",
+     "text": "Goalkeepers defend the goal and may use their hands within the penalty area"
+    },
+    {
+     "term": "Defenders",
+     "text": "Defenders, including centre-backs and full-backs, aim to prevent opposing attackers from scoring"
+    },
+    {
+     "term": "Midfielders",
+     "text": "Midfielders link defence and attack and may have defensive, central, or attacking roles"
+    }
+   ],
+   "src": "Playing positions and tactics",
+   "narration": "Players are generally categorized into goalkeepers, defenders, midfielders, and forwards. Goalkeepers defend the goal and may use their hands within the penalty area. Defenders, including centre-backs and full-backs, aim to prevent opposing attackers from scoring."
+  },
+  {
+   "type": "bullets",
+   "title": "Global culture and organization",
+   "bullets": [
+    {
+     "term": "Football",
+     "text": "Football is organized through a hierarchy of governing bodies, with FIFA at the international level, six continental confederations beneath it…"
+    },
+    {
+     "term": "Professional",
+     "text": "Professional clubs operate within league systems that often feature promotion and relegation between divisions"
+    },
+    {
+     "term": "broadcasting",
+     "text": "The sport has significant economic and social influence, involving broadcasting rights, sponsorship, player transfers, and matchday attendance"
+    },
+    {
+     "term": "Major",
+     "text": "Major tournaments generate substantial global audiences, and football plays a role in national identity and community life in many countries"
+    }
+   ],
+   "src": "Global culture and organization",
+   "narration": "Football is organized through a hierarchy of governing bodies, with FIFA at the international level, six continental confederations beneath it, and national associations in individual countries."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: In ____, representatives from several London and suburban clubs met at the Freemasons' Tavern to establish the Football Association, which produced the first standardized laws of the game.",
+   "answer": "1863 - In 1863, representatives from several London and suburban clubs met at the Freemasons' Tavern to establish the Football Association, which produced the first standardized laws of the game",
+   "src": "Origins and early development",
+   "narration": "Various forms of ball games have existed in different cultures for centuries, including medieval folk football in England and cuju in China. The modern game began to take shape in the nineteenth century when public schools and universities in England codified distinct sets of rules."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Football, commonly known as soccer in some countries, is a team sport played between two teams of eleven players using a spherical…",
+    "Various forms of ball games have existed in different cultures for centuries, including medieval folk football in England and cuju in China",
+    "The Laws of the Game are maintained by the International Football Association Board, which includes representatives from the four British football associations…"
+   ],
+   "narration": "Football, commonly known as soccer in some countries, is a team sport played between two teams of eleven players using a spherical ball. It is played on a rectangular field with a goal at each end, and the objective is to score by moving the ball beyond the opposing team's goal line into the net."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:14",
+  "tries": 0
+ }
+}

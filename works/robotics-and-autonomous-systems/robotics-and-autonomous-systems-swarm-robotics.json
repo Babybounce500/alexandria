@@ -1,0 +1,24 @@
+{
+ "id": "robotics-and-autonomous-systems-swarm-robotics",
+ "title": "Swarm robotics",
+ "path": [
+  "Robotics and Autonomous Systems",
+  "Swarm robotics"
+ ],
+ "tier": "normal",
+ "markdown": "Swarm robotics is a field of robotics in which many simple robots coordinate their actions without a central controller. Each robot follows local rules and reacts only to nearby neighbours, yet the group can search an area, move objects or monitor conditions together. The approach draws on the behaviour of ants, bees and termites and is used in research and in some commercial systems.\n\n## Principle\n\nThe core idea is that complex group behaviour emerges from simple individual rules. A robot does not need a map of the whole area or knowledge of how many others are present. It senses its immediate surroundings, shares short-range signals with neighbours, and adjusts its motion accordingly. If one robot finds a target, nearby robots change direction and join it; if several robots cluster at one spot, others move away to cover empty space. This is called emergent behaviour, meaning that the group shows abilities no single robot was programmed to have. Because there is no central computer, the loss of one robot does not stop the swarm, and adding more robots usually increases coverage without requiring new programming for each unit.\n\n## Procedure\n\nA swarm task begins by defining the goal, such as searching a room for a heat source. Engineers choose the number of robots, their sensors and their communication range, then load the same rule set into each one. The robots are released into the area and begin moving according to the rules. They measure light, sound, temperature or radio signals, and broadcast their own state to robots within a few metres. When a robot detects the target, it signals neighbours, which move toward it and reinforce the signal. The group continues until the target is surrounded or the area is covered. Operators monitor the swarm from a laptop but do not steer individual robots. If a robot runs out of power or breaks down, the others keep working and fill the gap in coverage.\n\n## History\n\nResearchers began studying robot swarms in the 1980s and 1990s, inspired by insect colonies. Early work at the Swiss Federal Institute of Technology in Lausanne used small wheeled robots with infrared sensors to show that groups could aggregate and disperse without a leader. In the early 2000s, the iRobot company developed the s-bot, a small robot that could grip other s-bots to cross gaps or pull objects together. Around the same time, Kilobots appeared as low-cost robots designed to test swarm algorithms in groups of a thousand or more. These experiments showed that simple rules could produce shapes, sorting and transport, but they also revealed that real-world noise and sensor errors make swarms harder to control than computer simulations suggest.\n\n## Accuracy\n\nSwarm robotics works best when individual failures do not matter and when the task tolerates approximate results. Its main weakness is unpredictability: the same rules can produce different outcomes in different runs because small differences in starting position grow over time. Robots may also jam together, fail to detect neighbours, or follow outdated signals. Battery life limits how long a swarm can operate, and radio interference can break communication. For tasks that require exact placement or a guaranteed completion time, engineers often use a single capable robot or a small team under central control instead. Swarms are therefore chosen for exploration, environmental monitoring and disaster response, where coverage and robustness matter more than precision.\n\n## Present uses\n\nSwarm robots have been tested in search and rescue, where they enter collapsed buildings after earthquakes and map safe routes for responders. In agriculture, small robots spread across a field to monitor soil moisture and crop health, reducing the need for large machines that compact the soil. Warehouse operators use groups of mobile robots to move shelves, although many of these systems rely on central coordination rather than pure swarm rules. Military research examines swarms for reconnaissance and mine clearance. As of the early 2020s, most deployed multi-robot systems still use a central planner, while true swarm behaviour remains common in research laboratories and pilot projects.",
+ "related": [
+  "Swarm Intelligence",
+  "Robotics",
+  "Delivery robot",
+  "Agricultural robot",
+  "Military robot"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/science-method",
+ "created": "2026-12-27 22:19:29",
+ "gate_problems": []
+}

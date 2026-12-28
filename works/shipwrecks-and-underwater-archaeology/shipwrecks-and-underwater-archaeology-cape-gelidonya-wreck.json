@@ -1,0 +1,26 @@
+{
+ "id": "shipwrecks-and-underwater-archaeology-cape-gelidonya-wreck",
+ "title": "Cape Gelidonya Wreck",
+ "path": [
+  "Shipwrecks and Underwater Archaeology",
+  "Ancient and Medieval Wrecks",
+  "Cape Gelidonya Wreck"
+ ],
+ "tier": "normal",
+ "markdown": "The Cape Gelidonya wreck is a Late Bronze Age merchant ship that sank off the southern coast of Turkey around 1200 BCE. In 1960 a team led by George Bass excavated it on the seabed, making it one of the earliest shipwrecks ever dug by archaeologists underwater. The cargo of copper ingots, bronze scrap and tools shows how metal moved between the eastern Mediterranean and Anatolia at the end of the Bronze Age.\n\n## The find and the first dives\n\nA sponge diver from Bodrum told archaeologists at the University of Pennsylvania about a pile of metal on the seabed near Cape Gelidonya in 1954. George Bass, then a graduate student, dived on the site in 1958 and identified it as a shipwreck rather than a lost cargo jettisoned from a vessel. He returned in 1960 with a team that spent about two months working underwater. The wreck lay at roughly 27 metres depth, within reach of divers using standard equipment of the period.\n\n## How the dig was run\n\nThe archaeologists laid a grid over the site and raised objects one by one, recording where each piece lay before lifting it. They used airlifts to clear sand and mapped the position of every ingot and tool on the seabed. This was one of the first times a shipwreck was excavated as a complete archaeological site instead of being salvaged for valuable objects. The work showed that careful underwater archaeology was possible without disturbing the context of the finds.\n\n## The cargo and what it carried\n\nThe ship carried about a ton of copper ingots, some shaped like oxhides and others in bun form, along with scrap bronze and broken tools. Among the finds were a bronze axe, adzes, a chisel and a whetstone, suggesting the vessel may have belonged to a travelling metalworker or a merchant who carried goods for repair and trade. The copper probably came from Cyprus, while the ship itself may have sailed from a port in the Levant or Anatolia. No large part of the hull survived, but the scattered cargo marks where the vessel broke up.\n\n## Why the wreck matters\n\nThe Cape Gelidonya excavation proved that archaeologists could recover and record a wreck on the seabed with the same care as a dig on land. George Bass went on to found the Institute of Nautical Archaeology and to train a generation of underwater archaeologists. The cargo also dates to a period when the great palace economies of the eastern Mediterranean were breaking down, and it shows that small merchants still moved metal across the sea. Later wrecks, such as the Uluburun ship, were excavated using methods first tested at Gelidonya.\n\n## What survives today\n\nMany of the objects raised from the seabed are conserved and displayed at the Museum of Underwater Archaeology in Bodrum Castle. The site itself has been revisited by divers, but most of the cargo was removed in 1960. Scholars still discuss whether the ship was Cypriot, Levantine or Anatolian, and how its crew lived, because no written record from the vessel survives. The wreck remains a reference point for anyone studying Bronze Age seafaring.",
+ "related": [
+  "Uluburun Shipwreck",
+  "Belitung Shipwreck",
+  "Shinan Shipwreck",
+  "Dover Bronze Age Boat"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/event",
+ "created": "2026-12-28 00:07:06",
+ "gate_problems": []
+}

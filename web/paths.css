@@ -1,0 +1,28 @@
+.paths{max-width:1180px;margin:0 auto;padding:32px 20px 56px}
+.paths-head{max-width:850px;margin-bottom:26px}
+.paths-head h1{font-size:clamp(32px,5vw,54px);margin:6px 0 12px}
+.paths-head>p{line-height:1.6}
+.paths-head .notice{max-width:none}
+.paths-layout{display:grid;grid-template-columns:minmax(250px,360px) minmax(0,1fr);gap:24px;align-items:start}
+.paths-layout h2{font-size:20px}
+.path-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.path-card{width:100%;display:flex;flex-direction:column;gap:7px;padding:14px 16px;text-align:left;border:1px solid var(--linie);border-radius:var(--r-gross);background:var(--karte);color:var(--text);cursor:pointer}
+.path-card:hover,.path-card.selected{border-color:var(--akzent);background:var(--karte-hoch)}
+.path-card-title{font-weight:700;line-height:1.35}
+.path-review{font-size:12px;line-height:1.35}
+.path-review.no{color:var(--warn)}
+.path-review.yes{color:var(--ok)}
+.path-detail{padding:20px 22px;background:var(--karte);border:1px solid var(--linie);border-radius:var(--r-gross);min-width:0}
+.path-detail>p{line-height:1.55}
+.path-progress{display:flex;align-items:center;gap:12px;margin:16px 0}
+.path-progress progress{width:min(320px,70%);accent-color:var(--akzent)}
+.path-steps{list-style:none;padding:0;margin:18px 0;display:grid;gap:10px;counter-reset:step}
+.path-step{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:5px 10px;align-items:center;padding:10px 0;border-top:1px solid var(--linie)}
+.path-step-number{display:inline-flex;align-items:center;justify-content:center;width:25px;height:25px;border-radius:50%;background:var(--bg-tief);color:var(--akzent-hell);font-size:12px;font-weight:700}
+.path-step>a{font-weight:650;overflow-wrap:anywhere}
+.path-step>.meta{grid-column:2}
+.path-step.current .path-step-number{outline:2px solid var(--akzent)}
+.path-step.read>a{color:var(--gedaempft);text-decoration:line-through}
+.path-read{grid-column:3;grid-row:1 / span 2;min-height:34px;padding:0 10px;border:1px solid var(--linie);border-radius:var(--r);background:var(--bg-tief);color:var(--text);cursor:pointer;font-size:12px}
+.path-detail>.knopf{margin-top:8px}
+@media(max-width:800px){.paths-layout{grid-template-columns:1fr}.path-detail{padding:16px}.path-step{grid-template-columns:28px minmax(0,1fr)}.path-read{grid-column:2;grid-row:auto;justify-self:start}.paths{padding:22px 14px 40px}}

@@ -1,0 +1,166 @@
+{
+ "v": 1,
+ "id": "autonomous-vehicles-and-future-mobility-tesla-autopilot",
+ "title": "Tesla Autopilot",
+ "hook": "Tesla Autopilot steers, accelerates and brakes within a lane, yet the driver remains responsible at all times.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2015",
+     "label": "Year Autopilot was introduced, in October 2015"
+    },
+    {
+     "value": "eight",
+     "label": "External cameras that Autopilot relies on"
+    },
+    {
+     "value": "twelve",
+     "label": "Ultrasonic sensors that Autopilot relies on"
+    },
+    {
+     "value": "2021",
+     "label": "Year Tesla removed radar from new Model 3 and Model Y vehicles"
+    }
+   ],
+   "narration": "Tesla Autopilot was introduced in October 2015. It relies on eight external cameras and twelve ultrasonic sensors. Tesla removed radar from new Model 3 and Model Y vehicles in 2021. The system then moved to camera-only operation."
+  },
+  {
+   "type": "bullets",
+   "title": "Sensors and software",
+   "bullets": [
+    {
+     "term": "cameras",
+     "text": "Autopilot relies on eight external cameras and twelve ultrasonic sensors."
+    },
+    {
+     "term": "neural network",
+     "text": "The cameras feed images to a neural network running on a custom chip."
+    },
+    {
+     "term": "Tesla Vision",
+     "text": "Tesla switched to camera-only operation, which it calls Tesla Vision."
+    }
+   ],
+   "src": "Sensors and software",
+   "narration": "Autopilot relies on eight external cameras and twelve ultrasonic sensors. The cameras feed images to a neural network running on a custom chip. Tesla removed radar from new Model 3 and Model Y vehicles in 2021. It switched to camera-only operation, which it calls Tesla Vision."
+  },
+  {
+   "type": "list",
+   "title": "What the system does",
+   "items": [
+    {
+     "label": "Basic",
+     "text": "Traffic-aware cruise control keeps a set speed and distance from the car ahead."
+    },
+    {
+     "label": "Enhanced",
+     "text": "Adds automatic lane changes on highways and navigation on autopilot."
+    },
+    {
+     "label": "Full Self-Driving",
+     "text": "Sold separately, it adds city-street driving and traffic-light recognition."
+    },
+    {
+     "label": "Limit",
+     "text": "None of these features makes the car fully autonomous."
+    }
+   ],
+   "src": "What the system does",
+   "narration": "Basic Autopilot includes traffic-aware cruise control and autosteer, which keeps the car centred in its lane. Enhanced Autopilot adds automatic lane changes on highways. Full Self-Driving Capability is a separate option that adds city-street driving. None of these features makes the car fully autonomous."
+  },
+  {
+   "type": "process",
+   "title": "How drivers use it",
+   "steps": [
+    {
+     "head": "Engage",
+     "text": "Drivers engage Autopilot by pulling the gear stalk twice on most models."
+    },
+    {
+     "head": "Monitor",
+     "text": "The car controls speed and steering while the driver monitors the road."
+    },
+    {
+     "head": "Warn",
+     "text": "A steering-wheel nag warns the driver if no torque is detected for a period."
+    }
+   ],
+   "src": "How drivers use it",
+   "narration": "Drivers engage Autopilot by pulling the gear stalk twice on most models. The car then controls speed and steering, while the driver keeps watching the road. A steering-wheel nag warns the driver if no torque is detected for a while. The driver must stay alert, because the system can fail in heavy rain."
+  },
+  {
+   "type": "bullets",
+   "title": "Crashes and regulation",
+   "bullets": [
+    {
+     "term": "Florida",
+     "text": "A 2016 collision in Florida involved a Model S and a tractor-trailer crossing its path."
+    },
+    {
+     "term": "investigations",
+     "text": "The National Highway Traffic Safety Administration has opened multiple investigations into Tesla's features."
+    },
+    {
+     "term": "over-reliance",
+     "text": "Critics say the name Autopilot encourages over-reliance."
+    }
+   ],
+   "src": "Crashes and regulation",
+   "narration": "A 2016 collision in Florida involved a Model S that struck a tractor-trailer crossing its path. The National Highway Traffic Safety Administration has opened multiple investigations. Critics say the name Autopilot encourages over-reliance. Tesla says its data show fewer crashes per mile when the system is engaged."
+  },
+  {
+   "type": "compare",
+   "title": "Rivals and successors",
+   "columns": [
+    {
+     "head": "General Motors",
+     "points": [
+      "Super Cruise allows hands-free driving on mapped highways",
+      "A driver-monitoring camera supports it"
+     ]
+    },
+    {
+     "head": "Ford",
+     "points": [
+      "BlueCruise provides similar capability on selected roads"
+     ]
+    },
+    {
+     "head": "Mercedes-Benz",
+     "points": [
+      "Drive Pilot received approval in Germany and Nevada",
+      "It is certified for conditional automation at certain speeds"
+     ]
+    }
+   ],
+   "src": "Rivals and successors",
+   "narration": "General Motors offers Super Cruise for hands-free driving on mapped highways. Ford's BlueCruise provides similar capability on selected roads. Mercedes-Benz received approval in Germany and Nevada for Drive Pilot. That system is certified for conditional automation at certain speeds."
+  },
+  {
+   "type": "quiz",
+   "question": "Why must the human driver supervise Tesla's Autopilot today?",
+   "answer": "The technology remains at level two of driving automation, so the human driver must supervise.",
+   "src": "Rivals and successors",
+   "narration": "Think about who must watch the road today. The technology remains at level two on the scale of driving automation. At that level, the human driver must supervise the system at all times."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Autopilot combines cameras, radar and ultrasonic sensors with driving software.",
+    "The driver remains responsible for the vehicle at all times.",
+    "Driverless operation on public roads had not been approved in the early 2020s."
+   ],
+   "narration": "Autopilot combines cameras, radar and ultrasonic sensors with driving software. The driver remains responsible for the vehicle at all times. Driverless operation on public roads had not been approved in the early 2020s."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 01:09:44",
+  "tries": 1
+ }
+}

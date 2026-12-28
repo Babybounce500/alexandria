@@ -1,0 +1,162 @@
+{
+ "v": 1,
+ "id": "crafts-and-trades-masonry-and-stonework-stone-cutting",
+ "title": "Stone Cutting",
+ "hook": "Stone cutting shapes natural rock into blocks, slabs, and decorative forms, and it has existed since prehistoric times.",
+ "slides": [
+  {
+   "type": "timeline",
+   "title": "History",
+   "src": "History",
+   "events": [
+    {
+     "when": "Neolithic period",
+     "what": "early builders shaped megaliths for tombs and monuments"
+    },
+    {
+     "when": "Greek and Roman",
+     "what": "masons used iron chisels and wedges to produce ashlar blocks"
+    },
+    {
+     "when": "Medieval",
+     "what": "cathedral builders developed techniques for carving architectural sculpture"
+    },
+    {
+     "when": "Industrial Revolution",
+     "what": "steam-powered saws and later diamond-tipped tools were introduced"
+    }
+   ],
+   "narration": "Stone cutting dates to the Neolithic period, when early builders shaped megaliths for tombs and monuments. Greek and Roman masons later used iron chisels and wedges to produce ashlar blocks. The Industrial Revolution introduced steam-powered saws and later diamond-tipped tools."
+  },
+  {
+   "type": "bullets",
+   "title": "Materials and rock types",
+   "src": "Materials and rock types",
+   "bullets": [
+    {
+     "term": "Igneous rocks",
+     "text": "Igneous rocks such as granite and basalt are hard and crystalline."
+    },
+    {
+     "term": "Sedimentary rocks",
+     "text": "Sedimentary rocks such as limestone and sandstone are generally softer."
+    },
+    {
+     "term": "Slate",
+     "text": "Slate splits naturally along cleavage planes into thin sheets."
+    }
+   ],
+   "narration": "Cutters classify stone by geological origin and physical properties. Igneous rocks such as granite and basalt are hard and crystalline, requiring abrasive or diamond tools. Slate splits naturally along cleavage planes into thin sheets used for roofing and flooring."
+  },
+  {
+   "type": "bullets",
+   "title": "Hand tools and techniques",
+   "src": "Hand tools and techniques",
+   "bullets": [
+    {
+     "term": "feathers",
+     "text": "Metal wedges are set between two half-round shims known as feathers."
+    },
+    {
+     "term": "banker bench",
+     "text": "A banker mason works on a banker bench, marking shapes with a square."
+    },
+    {
+     "term": "point chisel",
+     "text": "A point chisel refines surfaces, and an abrasive rubbing stone smooths them."
+    }
+   ],
+   "narration": "Traditional stone cutting relies on hand tools matched to the task. Metal wedges set between two half-round shims known as feathers split a block along a planned line. A banker mason works on a banker bench, marking shapes with a square before cutting."
+  },
+  {
+   "type": "compare",
+   "title": "Machine processes",
+   "src": "Machine processes",
+   "columns": [
+    {
+     "head": "Circular saws",
+     "points": [
+      "Circular saws with diamond blades cut slabs from quarry blocks",
+      "Bridge saws guide a circular blade over a stationary slab"
+     ]
+    },
+    {
+     "head": "CNC routers",
+     "points": [
+      "CNC routers and waterjet cutters shape complex profiles",
+      "Water is applied to suppress dust and cool the blade"
+     ]
+    }
+   ],
+   "narration": "Modern stone cutting uses powered equipment for speed and precision. Circular saws with diamond blades cut slabs from quarry blocks, while wire saws slice through hard rock. CNC routers and waterjet cutters can shape complex profiles without direct contact."
+  },
+  {
+   "type": "bullets",
+   "title": "Finishes and applications",
+   "src": "Finishes and applications",
+   "bullets": [
+    {
+     "term": "honed",
+     "text": "A honed surface is smooth but matte."
+    },
+    {
+     "term": "polished",
+     "text": "A polished surface is reflective and common for interior flooring and countertops."
+    },
+    {
+     "term": "Bush-hammered",
+     "text": "Bush-hammered and sandblasted finishes create slip-resistant textures for paving."
+    }
+   ],
+   "narration": "Cut stone receives different surface finishes depending on its intended use. A honed surface is smooth but matte, while a polished surface is reflective and common for interior flooring and countertops. Bush-hammered and sandblasted finishes create slip-resistant textures for paving."
+  },
+  {
+   "type": "bullets",
+   "title": "Safety and workshop practice",
+   "src": "Safety and workshop practice",
+   "bullets": [
+    {
+     "term": "silicosis",
+     "text": "Stone cutting produces silica dust, which can cause silicosis."
+    },
+    {
+     "term": "respirators",
+     "text": "Workshops use water suppression, local exhaust ventilation, and respirators."
+    },
+    {
+     "term": "hearing protection",
+     "text": "Noise from pneumatic tools and saws requires hearing protection."
+    }
+   ],
+   "narration": "Stone cutting produces silica dust, which can cause the incurable lung disease silicosis when inhaled over time. Workshops use water suppression, local exhaust ventilation, and respirators to reduce exposure. Noise from pneumatic tools and saws requires hearing protection, and heavy blocks are moved with cranes."
+  },
+  {
+   "type": "quiz",
+   "question": "The text says stone cutting produces which dust that can cause silicosis?",
+   "choices": [
+    "silica dust",
+    "limestone dust",
+    "granite dust"
+   ],
+   "answer": "The answer is silica dust, which is why workshops use water suppression and respirators.",
+   "src": "Safety and workshop practice",
+   "narration": "This question checks the health risk of the trade. Stone cutting produces silica dust, which can cause silicosis when inhaled over time. Workshops reduce that exposure with water, ventilation, and respirators."
+  },
+  {
+   "type": "summary",
+   "title": "Stone Cutting",
+   "points": [
+    "Hand tools and machines both shape stone according to its mineral composition and grain.",
+    "Igneous rock such as granite requires abrasive or diamond tools, while steel chisels suit softer stone.",
+    "Water is applied to suppress dust and cool the blade during cutting."
+   ],
+   "narration": "Stone cutting is the craft of shaping natural stone into blocks, slabs, or decorative forms. Practitioners use hand tools or machines to split, saw, grind, and polish rock according to its mineral composition and grain. The trade remains central to masonry and monumental construction."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:42",
+  "tries": 1
+ }
+}

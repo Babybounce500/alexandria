@@ -1,0 +1,24 @@
+{
+ "id": "frontier-physics-experiments-alpha-experiment",
+ "title": "ALPHA experiment",
+ "path": [
+  "Frontier Physics Experiments",
+  "ALPHA experiment"
+ ],
+ "tier": "normal",
+ "markdown": "The ALPHA experiment at CERN traps antihydrogen atoms in a magnetic bottle and compares them with ordinary hydrogen atoms. Antihydrogen consists of an antiproton orbited by a positron, the antimatter counterpart of the electron. The experiment tests whether antimatter obeys the same laws of physics as matter, especially whether it falls downward in Earth's gravity. It is one of the few places where physicists can study antimatter atoms directly rather than as fleeting particles.\n\n## Making antihydrogen\n\nALPHA produces antihydrogen by mixing clouds of antiprotons and positrons inside a vacuum chamber. The antiprotons come from CERN's Antiproton Decelerator, which slows them to low energies, while positrons are collected from a radioactive source. When an antiproton and a positron bind, they form an antihydrogen atom. Because any contact with ordinary matter causes annihilation, the apparatus must remain at ultra-high vacuum and the atoms must be held away from the chamber walls. The team typically creates thousands of antihydrogen atoms per experimental cycle, though only a small fraction are cold enough to trap.\n\n## Trapping and holding\n\nNeutral antihydrogen atoms are held in a magnetic trap because they behave like tiny magnets. The trap uses superconducting coils to create a field that is strongest at the walls and weakest at the centre, so cold atoms seek the middle. If an atom gains too much energy it reaches the wall, meets ordinary matter, and annihilates in a flash of particles that detectors record. ALPHA has kept antihydrogen trapped for up to 1,000 seconds, long enough to probe its internal structure. The experiment also uses laser light to excite the atoms and measure the colour of the light they absorb or emit.\n\n## Comparing with hydrogen\n\nThe key measurement is the 1S-2S transition, a jump between two energy levels in hydrogen that has been measured in ordinary atoms to extreme precision. ALPHA shines laser light at antihydrogen and looks for the same frequency. So far the antihydrogen spectrum matches hydrogen within the experiment's uncertainty, supporting the idea that antimatter mirrors matter. A separate line of work tests gravity by releasing trapped antihydrogen and watching which way it moves. Early results are consistent with normal downward fall, though the precision is still far below that of ordinary matter tests.\n\n## What the results mean\n\nIf antihydrogen differed from hydrogen in spectrum or in gravitational behaviour, it would point to physics beyond the standard model and might help explain why the universe contains almost no antimatter despite the Big Bang producing equal amounts of matter and antimatter. So far no such difference has appeared. The experiment continues to improve its lasers, its cooling and its trap, aiming for sharper comparisons. Any confirmed asymmetry would rank among the most important discoveries in modern physics.",
+ "related": [
+  "Antihydrogen",
+  "CERN",
+  "ATLAS experiment"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/science-method",
+ "created": "2026-12-28 00:38:04",
+ "gate_problems": []
+}

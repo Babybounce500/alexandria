@@ -1,0 +1,35 @@
+{
+ "id": "women-in-science-ynes-mexia",
+ "title": "Ynes Mexia",
+ "path": [
+  "Women in Science",
+  "Life and Earth Sciences",
+  "Ynes Mexia"
+ ],
+ "tier": "normal",
+ "markdown": "Ynes Mexia (1870-1938) was a Mexican-American botanist who began collecting plants in her mid-fifties. Over the next thirteen years she gathered more than 145,000 specimens from Mexico, Alaska, Brazil, Peru, Ecuador, Chile and Argentina. Her collections are held in major herbaria, and about fifty plant species carry her name.\n\n## A late start in botany\n\nMexia was born in Washington, D.C., to a Mexican diplomat and grew up in Texas, Mexico City and Philadelphia. She married twice, ran a ranch in Mexico, and spent years caring for family members before turning to science. In 1921, at the age of fifty-one, she enrolled at the University of California, Berkeley, where she studied with the botanist Willis Linn Jepson. She joined the Sierra Club and began taking field trips into the California mountains. Her first collecting expedition, to Sinaloa in western Mexico in 1925, produced about 500 specimens. She was already past the age when most field botanists began their careers, and she had no formal degree when she set out.\n\n## Collecting across the Americas\n\nMexia travelled alone or with small teams, often on horseback or on foot, carrying a plant press, newspapers, blotters and a vasculum for fresh material. In 1926 she joined an expedition to Mount McKinley in Alaska, collecting alpine plants in a landscape few botanists had visited. She spent long periods in South America from 1929 onward, travelling up the Amazon River and its tributaries by boat, then continuing on foot through forest and mountain terrain. In Ecuador she climbed the slopes of Mount Pichincha near Quito and collected in the cloud forest. In Peru she worked in the Andes and along the coastal desert. She preserved specimens by pressing them between sheets of paper and drying them over a stove or campfire, then shipped bundles back to Berkeley and to the herbaria of the California Academy of Sciences and the Field Museum in Chicago.\n\n## What her specimens became\n\nMexia's collections filled more than 145,000 numbered sheets, each recording the plant, the place, the date and the habitat. Botanists at herbaria identified many species new to science from her material, and about fifty species now carry her name, including Mimosa mexiae and several daisies and grasses. She collected the first known specimens of several Mexican plants, including a species of Spigelia later named for her. Her notes described not only the plants but also the soil, altitude and local uses she observed. Because she worked across such a wide range of climates, from Alaskan tundra to Amazonian rainforest, her material helped botanists map the distribution of plant families across the Western Hemisphere.\n\n## Working with institutions\n\nMexia did not hold a university post, but she worked closely with herbaria and with botanists such as Alice Eastwood of the California Academy of Sciences. Eastwood helped her prepare specimens and arrange loans to specialists who could identify difficult groups. The Sierra Club published accounts of her trips, and she lectured to Bay Area audiences about her travels. She sold some sets of duplicates to institutions to fund further expeditions, a common practice among independent collectors of her era. She was elected to the California Academy of Sciences and corresponded with herbaria in Europe and the United States. Her lack of a doctorate did not stop her from becoming one of the most prolific plant collectors of her generation.\n\n## Death and what remained\n\nMexia developed lung cancer and died in Berkeley in 1938, at the age of sixty-eight. She left her field notes and many specimens to the University of California and the California Academy of Sciences. Her collections continue to be used by taxonomists, ecologists and climate researchers who compare historical plant locations with present-day distributions. The story that she began collecting only because she was ill is not supported by her own letters; she took up botany after years of study and preparation. Several plants bear her name, and her papers are held at the Bancroft Library in Berkeley.",
+ "related": [
+  "Janaki Ammal",
+  "Anna Atkins",
+  "Rachel Carson",
+  "Jeanne Villepreux-Power",
+  "Nettie Stevens",
+  "Eunice Newton Foote",
+  "Laura Bassi",
+  "Dorothy Vaughan",
+  "Maria Goeppert Mayer",
+  "Inge Lehmann",
+  "Lynn Margulis",
+  "Gerty Cori",
+  "Rita Levi-Montalcini",
+  "Mária Telkes",
+  "Esther Lederberg"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/person",
+ "created": "2026-12-27 22:00:12",
+ "gate_problems": []
+}

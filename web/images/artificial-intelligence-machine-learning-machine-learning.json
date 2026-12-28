@@ -1,0 +1,57 @@
+{
+ "id": "artificial-intelligence-machine-learning-machine-learning",
+ "title": "Machine Learning",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T16:49:02Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Machine_learning",
+ "wikipediaTitle": "Machine learning",
+ "file": "File:Complex-adaptive-system.jpg",
+ "w": 960,
+ "h": 686,
+ "license": "Public domain",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Complex-adaptive-system.jpg/960px-Complex-adaptive-system.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/0/00/Complex-adaptive-system.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "",
+ "usageTerms": "Public domain",
+ "author": "Acadac",
+ "credit": "Own work by Acadac : Taken from en.wikipedia.org, where Acadac was inspired to create this graphic after reading: Roger Lewin (1992) Complexity: Life and the Edge of Chaos Steven Johnson (2001) Emergence: The Connected Lives of Ants, Brains, Cities, and Software This image has previously been published in: Andrus, D. Calvin, The Wiki and the Blog: Toward a Complex Adaptive Intelligence Community. Studies in Intelligence, Vol 49, No 3, September 2005. Available at SSRN: http://ssrn.com/abstract=755904 Toward a Complex Adaptive Intelligence Community: The Wiki and the Blog D. Calvin Andrus (Central Intelligence Agency). on cia.gov See also: \"The Wiki and The Blog\". D. Calvin Andrus, Ph.D. at acadac.net",
+ "description": "Complex adaptive system : A way of modelling a Complex Adaptive System. A system with high adaptive capacity exerts complex adaptive behavior in a changing environment.",
+ "date": "2005",
+ "attributionRequired": "false",
+ "attributionText": "Foto/Bild: Acadac, Public domain, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Complex-adaptive-system.jpg",
+ "origW": 2100,
+ "origH": 1500,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": null,
+ "more": [
+  {
+   "file": "File:Decision Tree.jpg",
+   "w": 960,
+   "h": 994,
+   "license": "CC BY-SA 4.0",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Decision_Tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Decision_Tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usageTerms": "Creative Commons Attribution-Share Alike 4.0",
+   "author": "Gilgoldm",
+   "credit": "Own work",
+   "description": "A tree showing survival of passengers on the Titanic (\"sibsp\" is the number of spouses or siblings aboard). The figures under the leaves show the probability of survival and the percentage of observations in the leaf. Based on a previous work by Stephen Milborrow to, helpfully, better reflect the current description of a decision tree on https://en.wikipedia.org/wiki/Decision_tree_learning.",
+   "date": "2020-05-18",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: Gilgoldm, CC BY-SA 4.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Decision_Tree.jpg",
+   "origW": 457,
+   "origH": 473,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Overfitted Data.png",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY-SA 4.0"
+  }
+ ]
+}

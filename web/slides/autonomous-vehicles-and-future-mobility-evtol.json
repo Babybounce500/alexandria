@@ -1,0 +1,165 @@
+{
+ "v": 1,
+ "id": "autonomous-vehicles-and-future-mobility-evtol",
+ "title": "EVTOL",
+ "hook": "An eVTOL lifts straight up and then flies forward like a conventional plane, powered by batteries and electric motors.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2017",
+     "label": "Year Joby Aviation flew a full-scale prototype in California"
+    },
+    {
+     "value": "2019",
+     "label": "Year Volocopter flew a two-seat multicopter over Singapore"
+    },
+    {
+     "value": "2021",
+     "label": "Year Joby began piloted flight tests"
+    },
+    {
+     "value": "100",
+     "label": "Upper end of a typical design's trip range in kilometres"
+    }
+   ],
+   "narration": "Joby Aviation flew a full-scale prototype in California in 2017. Volocopter flew a two-seat multicopter over Singapore in 2019. Joby began piloted flight tests in 2021. A typical design aims for trips up to 100 kilometres."
+  },
+  {
+   "type": "process",
+   "title": "Lift and cruise in one frame",
+   "steps": [
+    {
+     "head": "Lift",
+     "text": "One set of rotors pushes air straight down to lift the craft from a pad."
+    },
+    {
+     "head": "Cruise",
+     "text": "Another set drives it forward once it is airborne."
+    },
+    {
+     "head": "Stability",
+     "text": "Electric motors react faster than piston engines, helping keep the aircraft level."
+    }
+   ],
+   "src": "Lift and cruise in one frame",
+   "narration": "Most eVTOLs split their propulsion into two jobs. One set of rotors lifts the craft from a rooftop or pad. Another set drives it forward once it is airborne. Electric motors react faster than piston engines, which helps keep the aircraft level."
+  },
+  {
+   "type": "bullets",
+   "title": "Batteries and range",
+   "bullets": [
+    {
+     "term": "lithium-ion",
+     "text": "Lithium-ion cells store the energy, and their weight limits how far the aircraft can go."
+    },
+    {
+     "term": "vertiports",
+     "text": "Operators plan vertiports with fast chargers or battery swapping."
+    },
+    {
+     "term": "battery output",
+     "text": "Cold weather reduces battery output."
+    }
+   ],
+   "src": "Batteries and range",
+   "narration": "Lithium-ion cells store the energy, and their weight limits how far the aircraft can go. A typical design aims for a trip of 25 to 100 kilometres. Operators plan vertiports with fast chargers or battery swapping. Cold weather reduces battery output."
+  },
+  {
+   "type": "timeline",
+   "title": "From prototypes to certification",
+   "events": [
+    {
+     "when": "2017",
+     "what": "Joby Aviation in California flew a full-scale prototype."
+    },
+    {
+     "when": "2019",
+     "what": "Volocopter flew a two-seat multicopter over Singapore."
+    },
+    {
+     "when": "2021",
+     "what": "Joby began piloted flight tests."
+    }
+   ],
+   "src": "From prototypes to certification",
+   "narration": "Joby Aviation in California flew a full-scale prototype in 2017. Volocopter flew a two-seat multicopter over Singapore in 2019. Joby began piloted flight tests in 2021. Full type certification was still pending in the early 2020s."
+  },
+  {
+   "type": "list",
+   "title": "Who would fly and where",
+   "items": [
+    {
+     "label": "Routes",
+     "text": "Short hops between an airport and a city centre, or between suburbs."
+    },
+    {
+     "label": "Emergency",
+     "text": "Emergency services could use the craft to move patients or supplies."
+    },
+    {
+     "label": "Vertiports",
+     "text": "Vertiports need charging points, landing pads and noise barriers."
+    },
+    {
+     "label": "Pilots",
+     "text": "Early flights will almost certainly carry a pilot."
+    }
+   ],
+   "src": "Who would fly and where",
+   "narration": "Operators envision short hops between an airport and a city centre, or between suburbs. Emergency services could use the craft to move patients or supplies over traffic. Vertiports need charging points, landing pads and noise barriers. Early flights will almost certainly carry a pilot."
+  },
+  {
+   "type": "compare",
+   "title": "What could replace it",
+   "columns": [
+    {
+     "head": "Hydrogen",
+     "points": [
+      "Fuel cells could extend range by storing energy more lightly",
+      "Fuel tanks take up cabin space"
+     ]
+    },
+    {
+     "head": "Runways",
+     "points": [
+      "Conventional electric aircraft avoid the power needed for vertical lift"
+     ]
+    },
+    {
+     "head": "Cars and bicycles",
+     "points": [
+      "For very short urban trips, an electric car or electric bicycle remains cheaper and simpler"
+     ]
+    }
+   ],
+   "src": "What could replace it",
+   "narration": "Hydrogen fuel cells could extend range by storing energy more lightly than batteries. Conventional electric aircraft with runways avoid the power needed for vertical lift. For very short urban trips, an electric car or electric bicycle remains cheaper and simpler."
+  },
+  {
+   "type": "quiz",
+   "question": "Why do eVTOL designers add extra motors and rotors?",
+   "answer": "So that losing one set does not crash the craft.",
+   "src": "Batteries and range",
+   "narration": "Consider what happens when power fails in the air. A total power loss leaves no engine to glide with. Designers therefore add extra motors and rotors. That way, the loss of one does not crash the craft."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "An eVTOL takes off vertically and then flies forward like a conventional plane.",
+    "Battery weight limits how far the aircraft can go.",
+    "Full certification was still pending in the early 2020s."
+   ],
+   "narration": "An eVTOL takes off vertically and then flies forward like a conventional plane. Battery weight limits how far it can go. Full certification was still pending in the early 2020s."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 01:09:44",
+  "tries": 1
+ }
+}

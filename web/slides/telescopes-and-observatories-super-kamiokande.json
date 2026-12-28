@@ -1,0 +1,237 @@
+{
+ "v": 1,
+ "id": "telescopes-and-observatories-super-kamiokande",
+ "title": "Super-Kamiokande",
+ "hook": "Super-Kamiokande is a neutrino observatory built inside a zinc mine in Japan",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1996",
+     "label": "detector began operation in and has helped show that"
+    },
+    {
+     "value": "41 metres",
+     "label": "a cylindrical stainless-steel tank tall and 39 metres across"
+    },
+    {
+     "value": "11,000",
+     "label": "About photomultiplier tubes line the inner"
+    },
+    {
+     "value": "1,000",
+     "label": "of Gifu Prefecture, about metres below the surface"
+    },
+    {
+     "value": "1983",
+     "label": "which began running in"
+    }
+   ],
+   "narration": "Super-Kamiokande is a neutrino observatory built inside a zinc mine in Japan. It watches for faint flashes of light produced when neutrinos from the Sun, the atmosphere and distant stars meet water deep underground."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Super-Kamiokande",
+   "text": "Super-Kamiokande is a neutrino observatory built inside a zinc mine in Japan",
+   "src": "",
+   "narration": "Super-Kamiokande is a neutrino observatory built inside a zinc mine in Japan. It watches for faint flashes of light produced when neutrinos from the Sun, the atmosphere and distant stars meet water deep underground."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1996",
+     "what": "The detector began operation in 1996 and has helped show that neutrinos have mass"
+    },
+    {
+     "when": "1983",
+     "what": "The site was already home to the original Kamiokande detector, which began running in 1983"
+    },
+    {
+     "when": "2001",
+     "what": "In 2001 an accident destroyed roughly half the photomultiplier tubes when a pressure wave broke one tube and…"
+    },
+    {
+     "when": "2002",
+     "what": "The detector was repaired with fewer tubes and resumed operation in 2002"
+    },
+    {
+     "when": "1998",
+     "what": "In 1998 the collaboration reported that atmospheric neutrinos change type as they travel, a phenomenon called oscillation"
+    },
+    {
+     "when": "2015",
+     "what": "Takaaki Kajita shared the 2015 Nobel Prize in Physics for the atmospheric-neutrino result"
+    }
+   ],
+   "narration": "Super-Kamiokande is a neutrino observatory built inside a zinc mine in Japan. It watches for faint flashes of light produced when neutrinos from the Sun, the atmosphere and distant stars meet water deep underground."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Super-Kamiokande",
+     "text": "Super-Kamiokande is a neutrino observatory built inside a zinc mine in Japan"
+    },
+    {
+     "term": "Sun",
+     "text": "It watches for faint flashes of light produced when neutrinos from the Sun, the atmosphere and distant stars meet water deep underground"
+    },
+    {
+     "term": "1996",
+     "text": "The detector began operation in 1996 and has helped show that neutrinos have mass"
+    }
+   ],
+   "src": "",
+   "narration": "Super-Kamiokande is a neutrino observatory built inside a zinc mine in Japan. It watches for faint flashes of light produced when neutrinos from the Sun, the atmosphere and distant stars meet water deep underground."
+  },
+  {
+   "type": "bullets",
+   "title": "The tank and the water",
+   "bullets": [
+    {
+     "term": "41 metres",
+     "text": "The detector occupies a cylindrical stainless-steel tank 41 metres tall and 39 metres across, holding 50,000 tonnes of ultra-pure water"
+    },
+    {
+     "term": "About",
+     "text": "About 11,000 photomultiplier tubes line the inner wall, each one a glass sphere that converts a single photon into an electrical pulse"
+    },
+    {
+     "term": "background",
+     "text": "The water must be cleaner than drinking water because dissolved particles scatter light and create background noise"
+    },
+    {
+     "term": "radioactivity",
+     "text": "A separate outer tank of water shields the inner volume from radioactivity in the surrounding rock"
+    }
+   ],
+   "src": "The tank and the water",
+   "narration": "The detector occupies a cylindrical stainless-steel tank 41 metres tall and 39 metres across, holding 50,000 tonnes of ultra-pure water. About 11,000 photomultiplier tubes line the inner wall, each one a glass sphere that converts a single photon into an electrical pulse."
+  },
+  {
+   "type": "bullets",
+   "title": "How a neutrino becomes visible",
+   "bullets": [
+    {
+     "term": "Neutrinos",
+     "text": "Neutrinos almost never interact with matter, so most pass through the tank without a trace"
+    },
+    {
+     "term": "electron",
+     "text": "When one does collide with an electron or an atomic nucleus in the water, it can create a charged particle moving faster…"
+    },
+    {
+     "term": "That",
+     "text": "That particle emits Cherenkov radiation, a faint cone of blue light"
+    },
+    {
+     "term": "photomultipliers",
+     "text": "The photomultipliers record the arrival time and brightness of each photon, and computers reconstruct the particle's path and energy from the pattern"
+    }
+   ],
+   "src": "How a neutrino becomes visible",
+   "narration": "Neutrinos almost never interact with matter, so most pass through the tank without a trace. When one does collide with an electron or an atomic nucleus in the water, it can create a charged particle moving faster than light travels in water."
+  },
+  {
+   "type": "bullets",
+   "title": "The mountain above",
+   "bullets": [
+    {
+     "term": "Mount Ikeno",
+     "text": "The mine lies under Mount Ikeno in the Kamioka area of Gifu Prefecture, about 1,000 metres below the surface"
+    },
+    {
+     "term": "otherwise",
+     "text": "The rock above absorbs cosmic rays, which would otherwise swamp the rare neutrino signals"
+    },
+    {
+     "term": "Kamiokande",
+     "text": "The site was already home to the original Kamiokande detector, which began running in 1983"
+    },
+    {
+     "term": "Super-Kamiokande",
+     "text": "Super-Kamiokande was built in the same cavern and started taking data in 1996"
+    }
+   ],
+   "src": "The mountain above",
+   "narration": "The mine lies under Mount Ikeno in the Kamioka area of Gifu Prefecture, about 1,000 metres below the surface. The rock above absorbs cosmic rays, which would otherwise swamp the rare neutrino signals."
+  },
+  {
+   "type": "bullets",
+   "title": "What it has found",
+   "bullets": [
+    {
+     "term": "1998",
+     "text": "In 1998 the collaboration reported that atmospheric neutrinos change type as they travel, a phenomenon called oscillation"
+    },
+    {
+     "term": "Because",
+     "text": "Because oscillation can happen only if neutrinos have mass, the result contradicted the standard model of particle physics…"
+    },
+    {
+     "term": "Sun",
+     "text": "The detector has also measured neutrinos from the Sun and from supernova 1987A…"
+    },
+    {
+     "term": "Takaaki Kajita",
+     "text": "Takaaki Kajita shared the 2015 Nobel Prize in Physics for the atmospheric-neutrino result"
+    }
+   ],
+   "src": "What it has found",
+   "narration": "In 1998 the collaboration reported that atmospheric neutrinos change type as they travel, a phenomenon called oscillation. Because oscillation can happen only if neutrinos have mass, the result contradicted the standard model of particle physics, which had assumed they were massless."
+  },
+  {
+   "type": "bullets",
+   "title": "Upgrades and successors",
+   "bullets": [
+    {
+     "term": "2018",
+     "text": "In 2018 the tank was loaded with gadolinium, a rare-earth element that captures neutrons and makes antineutrino signals easier to identify"
+    },
+    {
+     "term": "antineutrinos",
+     "text": "The upgrade improves the detector's ability to spot distant supernovae and to distinguish neutrinos from antineutrinos"
+    },
+    {
+     "term": "Hyper-Kamiokande",
+     "text": "A much larger successor, Hyper-Kamiokande, is under construction nearby and will hold about 260,000 tonnes of water"
+    },
+    {
+     "term": "IceCube",
+     "text": "IceCube at the South Pole uses Antarctic ice instead of water and looks for higher-energy neutrinos…"
+    }
+   ],
+   "src": "Upgrades and successors",
+   "narration": "In 2018 the tank was loaded with gadolinium, a rare-earth element that captures neutrons and makes antineutrino signals easier to identify. The upgrade improves the detector's ability to spot distant supernovae and to distinguish neutrinos from antineutrinos."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The site was already home to the original Kamiokande detector, which began running in ____.",
+   "answer": "1983 - The site was already home to the original Kamiokande detector, which began running in 1983",
+   "src": "The mountain above",
+   "narration": "The mine lies under Mount Ikeno in the Kamioka area of Gifu Prefecture, about 1,000 metres below the surface. The rock above absorbs cosmic rays, which would otherwise swamp the rare neutrino signals."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Super-Kamiokande is a neutrino observatory built inside a zinc mine in Japan",
+    "The detector occupies a cylindrical stainless-steel tank 41 metres tall and 39 metres across, holding 50,000 tonnes of ultra-pure water",
+    "Neutrinos almost never interact with matter, so most pass through the tank without a trace"
+   ],
+   "narration": "Super-Kamiokande is a neutrino observatory built inside a zinc mine in Japan. It watches for faint flashes of light produced when neutrinos from the Sun, the atmosphere and distant stars meet water deep underground."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-27 21:25:12",
+  "tries": 3
+ }
+}

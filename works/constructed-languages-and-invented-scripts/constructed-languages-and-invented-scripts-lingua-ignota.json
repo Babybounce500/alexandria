@@ -1,0 +1,30 @@
+{
+ "id": "constructed-languages-and-invented-scripts-lingua-ignota",
+ "title": "Lingua Ignota",
+ "path": [
+  "Constructed Languages and Invented Scripts",
+  "Philosophical and International Languages",
+  "Lingua Ignota"
+ ],
+ "tier": "normal",
+ "markdown": "Lingua Ignota is a constructed language made by Hildegard of Bingen, a German abbess, mystic and scholar who lived from 1098 to 1179. She recorded it in two twelfth-century manuscripts, giving it a vocabulary of more than a thousand words and an alphabet of twenty-three letters. Its name means unknown language in Latin.\n\n## Hildegard and her monastery\n\nHildegard entered religious life as a child and became abbess of the Benedictine convent at Rupertsberg near Bingen in the Rhineland. She wrote theological works, composed music and produced medical texts, and she corresponded with popes and emperors. She said she received visions from God, which she described in her book Scivias. The language appears in two manuscripts, one from her own monastery at Rupertsberg and another copied later at the convent of Eibingen, which she also founded. No contemporary record says who was meant to learn it or whether anyone besides Hildegard ever used it.\n\n## Words and their order\n\nThe surviving vocabulary contains about 1,011 words, arranged in a fixed sequence that begins with God and angels and moves through people, body parts, plants, animals and objects. The entries are Latin words followed by invented forms such as aigonz for God and orz for bishop. The grammar is not explained, and the language seems to be a list of nouns rather than a full system for making sentences. Scholars cannot tell whether Hildegard invented the words herself or adapted them from a source that has not survived.\n\n## Letters and sound\n\nHildegard created an alphabet of twenty-three letters, known as litterae ignotae, which she used to write the invented words in the manuscripts. The letters look unlike ordinary Latin script, with forms that resemble stylised plants or symbols. She did not give a pronunciation guide, so modern readers cannot know how the words were spoken. The alphabet appears only alongside the vocabulary list, not in any longer text, which suggests it was made to set the language apart visually rather than for everyday writing.\n\n## Copies and survival\n\nThe language survives in two manuscripts: a twelfth-century codex from Rupertsberg now kept in Wiesbaden, and a later copy from Eibingen held in the Vatican Library. Neither manuscript contains a grammar or a sample conversation. The work was not printed in Hildegard's lifetime, and it remained obscure until scholars edited the vocabulary in the modern period. Because the evidence consists of two monastic books, any claim about how widely it was known rests on inference rather than record.\n\n## Meanings and uses\n\nMedieval readers may have seen the language as a sign of divine inspiration, since Hildegard said her writings came through visions. Modern scholars have called it a private devotional code, a mnemonic aid for her visions, or an early constructed language. No evidence shows that nuns at Rupertsberg spoke it, and Hildegard never explained its purpose in her surviving letters. The lack of a grammar and the religious order of the words make it unlikely that it was meant for ordinary conversation.",
+ "related": [
+  "Hildegard of Bingen",
+  "Characteristica Universalis",
+  "An Essay Towards a Real Character",
+  "Universal Language",
+  "L. L. Zamenhof",
+  "Solresol",
+  "Basic English",
+  "Constructed Languages and Invented Scripts"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/work-text",
+ "created": "2026-12-27 23:59:50",
+ "gate_problems": []
+}

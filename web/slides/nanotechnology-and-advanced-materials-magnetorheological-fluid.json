@@ -1,0 +1,176 @@
+{
+ "v": 1,
+ "id": "nanotechnology-and-advanced-materials-magnetorheological-fluid",
+ "title": "Magnetorheological fluid",
+ "hook": "Magnetorheological fluid is a liquid that turns into a solid-like material when a magnetic field is applied",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Magnetorheological fluid",
+   "text": "Magnetorheological fluid is a liquid that turns into a solid-like material when a magnetic field is applied",
+   "src": "",
+   "narration": "Magnetorheological fluid is a liquid that turns into a solid-like material when a magnetic field is applied. It consists of tiny magnetic particles suspended in a carrier liquid, and its resistance to flow can change within milliseconds."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Magnetorheological",
+     "text": "Magnetorheological fluid is a liquid that turns into a solid-like material when a magnetic field is applied"
+    },
+    {
+     "term": "milliseconds",
+     "text": "It consists of tiny magnetic particles suspended in a carrier liquid, and its resistance to flow can change within milliseconds"
+    },
+    {
+     "term": "Engineers",
+     "text": "Engineers use it where a device must switch between soft and stiff states without moving parts"
+    }
+   ],
+   "src": "",
+   "narration": "Magnetorheological fluid is a liquid that turns into a solid-like material when a magnetic field is applied. It consists of tiny magnetic particles suspended in a carrier liquid, and its resistance to flow can change within milliseconds."
+  },
+  {
+   "type": "bullets",
+   "title": "What the fluid is made of",
+   "bullets": [
+    {
+     "term": "micron-sized",
+     "text": "The fluid contains micron-sized particles of iron or iron oxide dispersed in oil, water or synthetic oil"
+    },
+    {
+     "term": "Surfactants",
+     "text": "Surfactants coat each particle so that the particles do not clump together and settle out when the field is off"
+    },
+    {
+     "term": "Without",
+     "text": "Without a magnetic field the particles move freely and the liquid pours like ordinary oil"
+    },
+    {
+     "term": "particles",
+     "text": "When a field is applied, the particles magnetise and form chains along the field lines"
+    }
+   ],
+   "src": "What the fluid is made of",
+   "narration": "The fluid contains micron-sized particles of iron or iron oxide dispersed in oil, water or synthetic oil. Surfactants coat each particle so that the particles do not clump together and settle out when the field is off."
+  },
+  {
+   "type": "bullets",
+   "title": "How the field changes the flow",
+   "bullets": [
+    {
+     "term": "reversible",
+     "text": "The effect is reversible and happens almost as fast as the field can be switched"
+    },
+    {
+     "term": "Removing",
+     "text": "Removing the field breaks the chains and the fluid returns to its liquid state"
+    },
+    {
+     "term": "electromagnet",
+     "text": "The change is controlled by the current in an electromagnet, so a computer can adjust damping continuously"
+    },
+    {
+     "term": "Because",
+     "text": "Because the particles are solid and the carrier is liquid, the device has no valves or sliding seals that wear out"
+    }
+   ],
+   "src": "How the field changes the flow",
+   "narration": "The effect is reversible and happens almost as fast as the field can be switched. Removing the field breaks the chains and the fluid returns to its liquid state."
+  },
+  {
+   "type": "bullets",
+   "title": "Where it is used",
+   "bullets": [
+    {
+     "term": "best-known",
+     "text": "The best-known use is in car suspension"
+    },
+    {
+     "term": "Delphi",
+     "text": "The Cadillac Seville STS, introduced for the 2002 model year, used magnetorheological dampers developed by Delphi to stiffen or soften each wheel…"
+    },
+    {
+     "term": "Audi and Ferrari",
+     "text": "Audi and Ferrari later adopted similar systems"
+    },
+    {
+     "term": "pre-tensioners",
+     "text": "The fluid also appears in seat and seatbelt pre-tensioners, in washing machines that reduce vibration during the spin cycle…"
+    }
+   ],
+   "src": "Where it is used",
+   "narration": "The best-known use is in car suspension. The Cadillac Seville STS, introduced for the 2002 model year, used magnetorheological dampers developed by Delphi to stiffen or soften each wheel within milliseconds."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and care in use",
+   "bullets": [
+    {
+     "term": "formulated",
+     "text": "The particles gradually settle over time, so the fluid must be mixed or formulated to stay uniform"
+    },
+    {
+     "term": "Extreme",
+     "text": "Extreme cold thickens the carrier liquid, while high heat can break down the surfactant"
+    },
+    {
+     "term": "interfere",
+     "text": "The fluid works best in a sealed unit, because dust and water can interfere with the particles"
+    },
+    {
+     "term": "strength",
+     "text": "The maximum force it can provide is limited by the strength of the magnetic field and by how much particle loading the…"
+    }
+   ],
+   "src": "Limits and care in use",
+   "narration": "The particles gradually settle over time, so the fluid must be mixed or formulated to stay uniform. Extreme cold thickens the carrier liquid, while high heat can break down the surfactant."
+  },
+  {
+   "type": "bullets",
+   "title": "Successors and related ideas",
+   "bullets": [
+    {
+     "term": "Electrorheological",
+     "text": "Electrorheological fluids respond to electric fields instead of magnetic ones, but they generally need higher voltages and are less robust"
+    },
+    {
+     "term": "Magnetorheological",
+     "text": "Magnetorheological elastomers embed the same particles in rubber, giving a solid that stiffens under a field but does not flow"
+    },
+    {
+     "term": "Neither",
+     "text": "Neither idea has replaced the fluid in car suspensions, where the combination of liquid flow and rapid electronic control remains hard to…"
+    }
+   ],
+   "src": "Successors and related ideas",
+   "narration": "Electrorheological fluids respond to electric fields instead of magnetic ones, but they generally need higher voltages and are less robust. Magnetorheological elastomers embed the same particles in rubber, giving a solid that stiffens under a field but does not flow."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The Cadillac Seville STS, introduced for the ____ model year, used magnetorheological dampers developed by Delphi to stiffen or soften each wheel within milliseconds.",
+   "answer": "2002 - The Cadillac Seville STS, introduced for the 2002 model year, used magnetorheological dampers developed by Delphi to stiffen or soften each wheel within milliseconds",
+   "src": "Where it is used",
+   "narration": "The best-known use is in car suspension. The Cadillac Seville STS, introduced for the 2002 model year, used magnetorheological dampers developed by Delphi to stiffen or soften each wheel within milliseconds."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Magnetorheological fluid is a liquid that turns into a solid-like material when a magnetic field is applied",
+    "The fluid contains micron-sized particles of iron or iron oxide dispersed in oil, water or synthetic oil",
+    "The effect is reversible and happens almost as fast as the field can be switched"
+   ],
+   "narration": "Magnetorheological fluid is a liquid that turns into a solid-like material when a magnetic field is applied. It consists of tiny magnetic particles suspended in a carrier liquid, and its resistance to flow can change within milliseconds."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:47",
+  "tries": 0,
+  "noquiz": false
+ }
+}

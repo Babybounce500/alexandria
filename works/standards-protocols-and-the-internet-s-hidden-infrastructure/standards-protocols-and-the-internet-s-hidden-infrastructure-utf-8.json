@@ -1,0 +1,25 @@
+{
+ "id": "standards-protocols-and-the-internet-s-hidden-infrastructure-utf-8",
+ "title": "UTF-8",
+ "path": [
+  "Standards, Protocols and the Internet's Hidden Infrastructure",
+  "UTF-8"
+ ],
+ "tier": "normal",
+ "markdown": "UTF-8 is a way of turning every character in the Unicode standard into a sequence of one to four eight-bit bytes. It is the dominant character encoding of the web, used by the great majority of websites as of the early 2020s. The encoding was designed by Ken Thompson and Rob Pike in 1992.\n\n## How the encoding works\n\nUTF-8 is a variable-length encoding. Characters from the original ASCII set, including the English alphabet and common punctuation, are stored as a single byte identical to their ASCII value. Characters outside that range use two, three or four bytes. The first byte of a multi-byte character begins with a pattern of ones that tells a program how many bytes follow, while every continuation byte starts with the bits 10. This structure lets software tell where one character ends and the next begins, even if it starts reading in the middle of a sequence.\n\n## Why it replaced older encodings\n\nEarlier systems such as ISO 8859-1 covered only one alphabet or script at a time, so a document mixing Greek and Cyrillic could not be stored reliably in one encoding. UTF-8 can represent every character defined in Unicode, including modern scripts, historic writing systems and emoji. It is also self-synchronising: a corrupted byte cannot make a reader lose its place for the rest of the file. Because ASCII text is valid UTF-8 unchanged, decades of existing English documents and computer programs needed no conversion.\n\n## Adoption on the web\n\nThe World Wide Web Consortium recommended UTF-8 for HTML and XML, and web servers began labelling pages with the header Content-Type: text/html; charset=utf-8. By the early 2020s, UTF-8 accounted for more than ninety per cent of all websites whose encoding could be detected. Operating systems adopted it for file names and text files, and programming languages such as JavaScript use UTF-16 internally while exchanging data with the web in UTF-8. JSON, a common data format on the internet, requires its text to be encoded in UTF-8.\n\n## Limits and faults\n\nUTF-8 uses more space than single-byte encodings for text in scripts such as Devanagari or Arabic, because those characters need three bytes each. Some older software assumes that one byte equals one character, which breaks when it meets multi-byte sequences. Invalid byte sequences can also be used to confuse parsers, so web applications must reject malformed UTF-8 before processing input. The encoding does not by itself indicate which language a text is in, nor does it choose a font.",
+ "related": [
+  "Character encoding",
+  "World Wide Web Consortium",
+  "JSON",
+  "Web browser"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/technique-craft",
+ "created": "2026-12-28 00:45:16",
+ "gate_problems": []
+}

@@ -1,0 +1,62 @@
+{
+ "id": "artificial-intelligence-deep-learning-activation-functions",
+ "title": "Activation Functions",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T16:58:17Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Activation_function",
+ "wikipediaTitle": "Activation function",
+ "file": "File:Logistic-curve.svg",
+ "w": 960,
+ "h": 640,
+ "license": "Public domain",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Logistic-curve.svg/960px-Logistic-curve.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/8/88/Logistic-curve.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "",
+ "usageTerms": "Public domain",
+ "author": "Qef (talk)",
+ "credit": "Created from scratch with gnuplot",
+ "description": "The logistic sigmoid function.",
+ "date": "2008-07-02",
+ "attributionRequired": "false",
+ "attributionText": "Foto/Bild: Qef (talk), Public domain, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Logistic-curve.svg",
+ "origW": 600,
+ "origH": 400,
+ "mime": "image/svg+xml",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Activation gelu.png",
+   "w": 960,
+   "h": 640,
+   "license": "CC BY-SA 4.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Activation_gelu.png/960px-Activation_gelu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Activation_gelu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usageTerms": "Creative Commons Attribution-Share Alike 4.0",
+   "author": "Ringdongling",
+   "credit": "Own work",
+   "description": "A rendering of the neural network activation function GELU(x) = x * Phi(x).",
+   "date": "2019-12-29",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: Ringdongling, CC BY-SA 4.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Activation_gelu.png",
+   "origW": 1200,
+   "origH": 800,
+   "mime": "image/png"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Activation selu.png",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "file": "File:SMHTAF size.png",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY-SA 4.0"
+  }
+ ]
+}

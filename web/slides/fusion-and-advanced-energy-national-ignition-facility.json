@@ -1,0 +1,206 @@
+{
+ "v": 1,
+ "id": "fusion-and-advanced-energy-national-ignition-facility",
+ "title": "National Ignition Facility",
+ "hook": "The National Ignition Facility is a laser-driven fusion research centre at Lawrence Livermore National Laboratory in Livermore, California, about 65 kilometres east of San Francisco",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "65 kilometres",
+     "label": "in Livermore, California, about east of San Francisco"
+    },
+    {
+     "value": "192",
+     "label": "It uses powerful laser beams to compress"
+    },
+    {
+     "value": "2022",
+     "label": "In December it became the first laboratory"
+    },
+    {
+     "value": "1997",
+     "label": "Construction began in at Lawrence Livermore National Laboratory"
+    },
+    {
+     "value": "100",
+     "label": "the centre reaches about million degrees Celsius, deuterium and"
+    }
+   ],
+   "narration": "The National Ignition Facility is a laser-driven fusion research centre at Lawrence Livermore National Laboratory in Livermore, California, about 65 kilometres east of San Francisco."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "National Ignition Facility",
+   "text": "The National Ignition Facility is a laser-driven fusion research centre at Lawrence Livermore National Laboratory in Livermore, California, about 65 kilometres east of San Francisco",
+   "src": "",
+   "narration": "The National Ignition Facility is a laser-driven fusion research centre at Lawrence Livermore National Laboratory in Livermore, California, about 65 kilometres east of San Francisco."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Lawrence Livermore National Laboratory",
+     "text": "The National Ignition Facility is a laser-driven fusion research centre at Lawrence Livermore National Laboratory in Livermore, California…"
+    },
+    {
+     "term": "192",
+     "text": "It uses 192 powerful laser beams to compress a tiny capsule of hydrogen fuel until its nuclei fuse and release energy"
+    },
+    {
+     "term": "2022",
+     "text": "In December 2022 it became the first laboratory experiment to produce more fusion energy than the laser energy delivered to the target"
+    }
+   ],
+   "src": "",
+   "narration": "The National Ignition Facility is a laser-driven fusion research centre at Lawrence Livermore National Laboratory in Livermore, California, about 65 kilometres east of San Francisco."
+  },
+  {
+   "type": "bullets",
+   "title": "Building the machine",
+   "bullets": [
+    {
+     "term": "Construction",
+     "text": "Construction began in 1997 at Lawrence Livermore National Laboratory, and the facility was dedicated in 2009"
+    },
+    {
+     "term": "United States",
+     "text": "It cost about 3.5 billion dollars and was designed to support the United States nuclear stockpile stewardship programme…"
+    },
+    {
+     "term": "occupies",
+     "text": "The laser occupies a building the size of a sports stadium"
+    },
+    {
+     "term": "192",
+     "text": "Its 192 beams start as a single low-energy pulse and are amplified through glass slabs until they carry roughly two megajoules of…"
+    }
+   ],
+   "src": "Building the machine",
+   "narration": "Construction began in 1997 at Lawrence Livermore National Laboratory, and the facility was dedicated in 2009. It cost about 3.5 billion dollars and was designed to support the United States nuclear stockpile stewardship programme, which maintains weapons without underground testing."
+  },
+  {
+   "type": "bullets",
+   "title": "How the beams compress fuel",
+   "bullets": [
+    {
+     "term": "confinement",
+     "text": "The facility uses inertial confinement fusion, in which fuel is squeezed so quickly that its own inertia holds it together long enough…"
+    },
+    {
+     "term": "millimetres",
+     "text": "A capsule about two millimetres wide holds deuterium and tritium, two heavy forms of hydrogen"
+    },
+    {
+     "term": "X-rays",
+     "text": "The lasers strike the inside walls of a small gold cylinder called a hohlraum, which converts the light into X-rays"
+    },
+    {
+     "term": "Those X-rays",
+     "text": "Those X-rays heat the capsule surface, which blows outward and drives the remaining fuel inward at hundreds of kilometres per second"
+    }
+   ],
+   "src": "How the beams compress fuel",
+   "narration": "The facility uses inertial confinement fusion, in which fuel is squeezed so quickly that its own inertia holds it together long enough for reactions to occur."
+  },
+  {
+   "type": "bullets",
+   "title": "Ignition and what it means",
+   "bullets": [
+    {
+     "term": "Ignition",
+     "text": "Ignition means that the fusion reactions release at least as much energy as the laser energy deposited in the fuel"
+    },
+    {
+     "term": "December",
+     "text": "On 5 December 2022, the facility delivered 2.05 megajoules of laser energy to a target and recorded 3.15 megajoules of fusion energy…"
+    },
+    {
+     "term": "symmetrical",
+     "text": "The experiment used a diamond capsule and a carefully shaped laser pulse to keep the implosion symmetrical"
+    },
+    {
+     "term": "Repeating",
+     "text": "Repeating the result has proved difficult because tiny imperfections in the target or beam alignment can spoil the compression"
+    }
+   ],
+   "src": "Ignition and what it means",
+   "narration": "Ignition means that the fusion reactions release at least as much energy as the laser energy deposited in the fuel. On 5 December 2022, the facility delivered 2.05 megajoules of laser energy to a target and recorded 3.15 megajoules of fusion energy output."
+  },
+  {
+   "type": "bullets",
+   "title": "Stockpile stewardship and basic science",
+   "bullets": [
+    {
+     "term": "Congress",
+     "text": "Congress authorised the facility mainly to verify computer models of ageing nuclear weapons without full-scale explosions"
+    },
+    {
+     "term": "Each",
+     "text": "Each shot creates conditions similar to those inside a detonating warhead, so physicists can study material behaviour under extreme pressure"
+    },
+    {
+     "term": "electrons",
+     "text": "The same shots also produce plasma, an ionised gas in which electrons separate from atomic nuclei…"
+    },
+    {
+     "term": "Experiments",
+     "text": "Experiments are scheduled months in advance, and only a small fraction of shots attempt ignition"
+    }
+   ],
+   "src": "Stockpile stewardship and basic science",
+   "narration": "Congress authorised the facility mainly to verify computer models of ageing nuclear weapons without full-scale explosions. Each shot creates conditions similar to those inside a detonating warhead, so physicists can study material behaviour under extreme pressure."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and the path ahead",
+   "bullets": [
+    {
+     "term": "inspected",
+     "text": "The facility fires its lasers no more than once a day, because optics must be inspected and targets assembled by hand"
+    },
+    {
+     "term": "electricity",
+     "text": "A practical power plant would need many shots per minute and a way to capture the heat and neutrons for electricity"
+    },
+    {
+     "term": "electricity",
+     "text": "The facility does not generate power for the grid, and its lasers convert only a small fraction of input electricity into beam…"
+    },
+    {
+     "term": "Researchers",
+     "text": "Researchers continue to improve target quality and laser precision, but inertial confinement remains far from commercial energy production"
+    }
+   ],
+   "src": "Limits and the path ahead",
+   "narration": "The facility fires its lasers no more than once a day, because optics must be inspected and targets assembled by hand. A practical power plant would need many shots per minute and a way to capture the heat and neutrons for electricity."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Construction began in ____ at Lawrence Livermore National Laboratory, and the facility was dedicated in 2009.",
+   "answer": "1997 - Construction began in 1997 at Lawrence Livermore National Laboratory, and the facility was dedicated in 2009",
+   "src": "Building the machine",
+   "narration": "Construction began in 1997 at Lawrence Livermore National Laboratory, and the facility was dedicated in 2009. It cost about 3.5 billion dollars and was designed to support the United States nuclear stockpile stewardship programme, which maintains weapons without underground testing."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The National Ignition Facility is a laser-driven fusion research centre at Lawrence Livermore National Laboratory in Livermore, California…",
+    "Construction began in 1997 at Lawrence Livermore National Laboratory, and the facility was dedicated in 2009",
+    "The facility uses inertial confinement fusion, in which fuel is squeezed so quickly that its own inertia holds it together long enough…"
+   ],
+   "narration": "The National Ignition Facility is a laser-driven fusion research centre at Lawrence Livermore National Laboratory in Livermore, California, about 65 kilometres east of San Francisco."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:06",
+  "tries": 0
+ }
+}

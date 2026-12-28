@@ -1,0 +1,188 @@
+{
+ "v": 1,
+ "id": "biotechnology-and-synthetic-biology-cryo-electron-microscopy",
+ "title": "Cryo-electron microscopy",
+ "hook": "Cryo-electron microscopy images molecules frozen in a thin layer of ice so that their natural shape is preserved",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2017",
+     "label": "Prize in Chemistry in and is now used to"
+    },
+    {
+     "value": "180",
+     "label": "is kept below minus degrees Celsius and moved into"
+    },
+    {
+     "value": "Cryo-electron",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "Cryo-electron microscopy images molecules frozen in a thin layer of ice so that their natural shape is preserved. A beam of electrons passes through the specimen, and detectors record how the electrons scatter, producing pictures of proteins, viruses and cell parts too small for light microscopes."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Cryo-electron microscopy",
+   "text": "Cryo-electron microscopy images molecules frozen in a thin layer of ice so that their natural shape is preserved",
+   "src": "",
+   "narration": "Cryo-electron microscopy images molecules frozen in a thin layer of ice so that their natural shape is preserved. A beam of electrons passes through the specimen, and detectors record how the electrons scatter, producing pictures of proteins, viruses and cell parts too small for light microscopes."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Cryo-electron",
+     "text": "Cryo-electron microscopy images molecules frozen in a thin layer of ice so that their natural shape is preserved"
+    },
+    {
+     "term": "electrons",
+     "text": "A beam of electrons passes through the specimen, and detectors record how the electrons scatter, producing pictures of proteins…"
+    },
+    {
+     "term": "Nobel Prize",
+     "text": "The technique won the Nobel Prize in Chemistry in 2017 and is now used to map the structure of molecules at near-atomic…"
+    }
+   ],
+   "src": "",
+   "narration": "Cryo-electron microscopy images molecules frozen in a thin layer of ice so that their natural shape is preserved. A beam of electrons passes through the specimen, and detectors record how the electrons scatter, producing pictures of proteins, viruses and cell parts too small for light microscopes."
+  },
+  {
+   "type": "bullets",
+   "title": "Freezing the specimen",
+   "bullets": [
+    {
+     "term": "containing",
+     "text": "A drop of liquid containing purified molecules is placed on a tiny metal grid and blotted with filter paper until only a…"
+    },
+    {
+     "term": "milliseconds",
+     "text": "The grid is plunged into liquid ethane cooled by liquid nitrogen, freezing the water in milliseconds"
+    },
+    {
+     "term": "molecules",
+     "text": "This speed prevents ice crystals from forming, which would tear the molecules apart and blur the image"
+    },
+    {
+     "term": "glass-like",
+     "text": "The result is vitreous ice, a glass-like solid in which the molecules stay in the positions they had in solution"
+    }
+   ],
+   "src": "Freezing the specimen",
+   "narration": "A drop of liquid containing purified molecules is placed on a tiny metal grid and blotted with filter paper until only a film a few hundred nanometres thick remains."
+  },
+  {
+   "type": "bullets",
+   "title": "The microscope and the beam",
+   "bullets": [
+    {
+     "term": "transmission",
+     "text": "The instrument is a transmission electron microscope fitted with a cryogenic specimen holder"
+    },
+    {
+     "term": "Electrons",
+     "text": "Electrons are generated at the top of the column, accelerated through a high voltage, and focused onto the frozen grid"
+    },
+    {
+     "term": "Because",
+     "text": "Because electrons are easily scattered by air, the column is kept under high vacuum"
+    },
+    {
+     "term": "sensitive",
+     "text": "The specimen is sensitive to radiation, so the dose must be kept low enough that the image does not destroy the very…"
+    }
+   ],
+   "src": "The microscope and the beam",
+   "narration": "The instrument is a transmission electron microscope fitted with a cryogenic specimen holder. Electrons are generated at the top of the column, accelerated through a high voltage, and focused onto the frozen grid."
+  },
+  {
+   "type": "bullets",
+   "title": "From pictures to structures",
+   "bullets": [
+    {
+     "term": "two-dimensional",
+     "text": "A single frozen molecule is oriented at random, so the microscope records thousands of two-dimensional projections from many different angles"
+    },
+    {
+     "term": "Software",
+     "text": "Software sorts these images into groups by view and combines them into a three-dimensional model"
+    },
+    {
+     "term": "symmetrical",
+     "text": "For symmetrical objects such as viruses, the symmetry can be imposed to sharpen the result"
+    },
+    {
+     "term": "X-ray",
+     "text": "In single-particle analysis, no crystals are needed, unlike X-ray crystallography, which was the main structural method for decades"
+    }
+   ],
+   "src": "From pictures to structures",
+   "narration": "A single frozen molecule is oriented at random, so the microscope records thousands of two-dimensional projections from many different angles. Software sorts these images into groups by view and combines them into a three-dimensional model."
+  },
+  {
+   "type": "bullets",
+   "title": "What the method has shown",
+   "bullets": [
+    {
+     "term": "technique",
+     "text": "The technique has revealed the structure of the ribosome, the molecular machine that builds proteins…"
+    },
+    {
+     "term": "SARS-CoV-2",
+     "text": "It has been used to study the spike protein of the SARS-CoV-2 virus, helping to guide vaccine design…"
+    },
+    {
+     "term": "Structures",
+     "text": "Structures determined by cryo-electron microscopy are stored in public databases, where other researchers can inspect and reuse them"
+    },
+    {
+     "term": "Resolution",
+     "text": "Resolution is reported in angstroms, and structures better than about three angstroms can show the path of the protein chain and the…"
+    }
+   ],
+   "src": "What the method has shown",
+   "narration": "The technique has revealed the structure of the ribosome, the molecular machine that builds proteins, and of membrane proteins that sit in cell membranes and are hard to crystallise."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and present use",
+   "bullets": [
+    {
+     "term": "microscopes",
+     "text": "The method requires expensive microscopes, stable power, vibration isolation and staff trained to prepare grids and interpret data"
+    },
+    {
+     "term": "Beam",
+     "text": "Beam damage still limits how much information can be collected from each molecule, and flexible or very small proteins remain difficult to…"
+    },
+    {
+     "term": "pharmaceutical",
+     "text": "As of the early 2020s, cryo-electron microscopy is a standard tool in structural biology laboratories and pharmaceutical research…"
+    }
+   ],
+   "src": "Limits and present use",
+   "narration": "The method requires expensive microscopes, stable power, vibration isolation and staff trained to prepare grids and interpret data. Beam damage still limits how much information can be collected from each molecule, and flexible or very small proteins remain difficult to image."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Cryo-electron microscopy images molecules frozen in a thin layer of ice so that their natural shape is preserved",
+    "A drop of liquid containing purified molecules is placed on a tiny metal grid and blotted with filter paper until only a…",
+    "The instrument is a transmission electron microscope fitted with a cryogenic specimen holder"
+   ],
+   "narration": "Cryo-electron microscopy images molecules frozen in a thin layer of ice so that their natural shape is preserved. A beam of electrons passes through the specimen, and detectors record how the electrons scatter, producing pictures of proteins, viruses and cell parts too small for light microscopes."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:31",
+  "tries": 0,
+  "noquiz": true
+ }
+}

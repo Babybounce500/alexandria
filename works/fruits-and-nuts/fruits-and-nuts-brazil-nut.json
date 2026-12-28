@@ -1,0 +1,26 @@
+{
+ "id": "fruits-and-nuts-brazil-nut",
+ "title": "Brazil Nut",
+ "path": [
+  "Fruits and Nuts",
+  "Nuts and Seeds",
+  "Brazil Nut"
+ ],
+ "tier": "normal",
+ "markdown": "The Brazil nut is the seed of *Bertholletia excelsa*, a tall tree of the Amazon rainforest. Its large, woody fruit falls whole from the canopy and contains up to twenty hard-shelled seeds. The tree grows wild across Brazil, Bolivia, Peru and neighbouring countries, and its harvest depends on bees that live only in undisturbed forest.\n\n## The tree and its fruit\n\n*Bertholletia excelsa* can reach fifty metres in height, with a straight trunk that may be two metres across. It sheds its leaves in the dry season and bears pale yellow flowers high in the crown. The fruit is a round capsule as large as a grapefruit, with a woody wall thick enough to survive a fall from the treetops. Inside, a dozen to twenty-four triangular seeds sit in segments like sections of an orange. Each seed is wrapped in a dark, hard shell that must be cracked before the white kernel can be eaten.\n\n## Harvest without plantations\n\nBrazil nuts are gathered almost entirely from wild trees, because the species has resisted cultivation outside its natural forest. Collectors walk beneath the canopy during the wet season, from December to March, and gather capsules after they fall. In the Pando department of Bolivia, families camp in the forest for weeks and sell the nuts to local buyers. A single mature tree can produce several hundred kilograms of fruit in a year, though output varies widely between trees and years. The harvest provides cash income in places where few other crops grow.\n\n## Bees and the forest\n\nThe tree cannot set fruit without large bees that can force open its complex flowers. These are mainly euglossine bees, sometimes called orchid bees, which live in the forest canopy and travel long distances between trees. Male bees collect scent compounds from orchids, while females visit the Brazil nut flowers for nectar and pollen. Where forest has been cut into fragments, bee numbers fall and nut production drops. This means the crop depends on standing forest, not on hives brought in by growers.\n\n## From shell to market\n\nAfter collection, the capsules are split open with a machete and the seeds are dried in the sun. Workers crack the shells by hand or with simple machines, then sort the kernels by size. The nuts are exported raw, roasted, salted or pressed for oil. Bolivia and Brazil are the largest exporters, and the trade moves through ports such as Santos and Paranaguá. Because the nuts are rich in oil, they turn rancid if stored warm and damp for long periods.\n\n## People, science and protection\n\nIndigenous peoples of the Amazon have eaten Brazil nuts for generations, and the kernels remain a source of protein and fat in forest diets. The tree is protected by law in Brazil, where felling it is forbidden, though enforcement varies across the region. Scientists study the tree’s genetics and its dependence on intact forest, while conservation groups promote the nut as a reason to keep standing forest rather than clear it for pasture. The species is listed as vulnerable on the global Red List, reflecting loss of habitat and pressure from logging.",
+ "related": [
+  "Stingless Bee",
+  "Coco de Mer",
+  "Brazil Nut Effect",
+  "Fruits and Nuts",
+  "Cashew",
+  "Coconut"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 23:30:04",
+ "gate_problems": []
+}

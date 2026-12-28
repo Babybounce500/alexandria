@@ -1,0 +1,179 @@
+{
+ "v": 1,
+ "id": "idioms-wordplay-and-language-curiosities-autological-word",
+ "title": "Autological Word",
+ "hook": "An autological word is a word that describes itself, such as \"short\" or \"English\"",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Autological Word",
+   "text": "An autological word is a word that describes itself, such as \"short\" or \"English\"",
+   "src": "",
+   "narration": "An autological word is a word that describes itself, such as \"short\" or \"English\". Its opposite is heterological, a word that does not describe itself, such as \"long\" or \"French\"."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "English",
+     "text": "An autological word is a word that describes itself, such as \"short\" or \"English\""
+    },
+    {
+     "term": "French",
+     "text": "Its opposite is heterological, a word that does not describe itself, such as \"long\" or \"French\""
+    },
+    {
+     "term": "distinction",
+     "text": "The distinction belongs to logic and linguistics rather than to ordinary grammar, and it turns on whether a word possesses the property…"
+    }
+   ],
+   "src": "",
+   "narration": "An autological word is a word that describes itself, such as \"short\" or \"English\". Its opposite is heterological, a word that does not describe itself, such as \"long\" or \"French\"."
+  },
+  {
+   "type": "bullets",
+   "title": "How self-description works",
+   "bullets": [
+    {
+     "term": "autological",
+     "text": "A word is autological when its meaning applies to its own form"
+    },
+    {
+     "term": "Polysyllabic",
+     "text": "\"Polysyllabic\" has four syllables, so it names itself"
+    },
+    {
+     "term": "English",
+     "text": "\"English\" is an English word, and \"noun\" is a noun"
+    },
+    {
+     "term": "Short",
+     "text": "\"Short\" has five letters, which is short for an English word, though the claim rests on convention rather than measurement"
+    }
+   ],
+   "src": "How self-description works",
+   "narration": "A word is autological when its meaning applies to its own form. \"Polysyllabic\" has four syllables, so it names itself. \"English\" is an English word, and \"noun\" is a noun."
+  },
+  {
+   "type": "bullets",
+   "title": "The paradox of heterological",
+   "bullets": [
+    {
+     "term": "Kurt Grelling",
+     "text": "The philosopher Kurt Grelling used this pair to build a puzzle now called Grelling's paradox, published with Leonard Nelson in 1908"
+    },
+    {
+     "term": "Ask",
+     "text": "Ask whether \"heterological\" is heterological"
+    },
+    {
+     "term": "If",
+     "text": "If it is, then it does not describe itself, which means it is autological"
+    },
+    {
+     "term": "If",
+     "text": "If it is not heterological, then it does describe itself, which makes it heterological"
+    }
+   ],
+   "src": "The paradox of heterological",
+   "narration": "The philosopher Kurt Grelling used this pair to build a puzzle now called Grelling's paradox, published with Leonard Nelson in 1908. Ask whether \"heterological\" is heterological."
+  },
+  {
+   "type": "bullets",
+   "title": "Cases that divide dictionaries",
+   "bullets": [
+    {
+     "term": "Monosyllabic",
+     "text": "\"Monosyllabic\" is autological in sound but heterological in spelling, since it has five syllables when spoken"
+    },
+    {
+     "term": "Tetrasyllabic",
+     "text": "\"Tetrasyllabic\" has five syllables, so it fails its own claim by one"
+    },
+    {
+     "term": "Sesquipedalian",
+     "text": "\"Sesquipedalian\" means long and is itself long, though dictionaries disagree on whether it has five or six syllables"
+    },
+    {
+     "term": "Adjectival",
+     "text": "\"Adjectival\" is an adjective, and \"nominal\" is a noun in form but an adjective in use…"
+    }
+   ],
+   "src": "Cases that divide dictionaries",
+   "narration": "\"Monosyllabic\" is autological in sound but heterological in spelling, since it has five syllables when spoken. \"Tetrasyllabic\" has five syllables, so it fails its own claim by one."
+  },
+  {
+   "type": "bullets",
+   "title": "What the distinction is used for",
+   "bullets": [
+    {
+     "term": "Autology",
+     "text": "Autology appears in logic textbooks as a simple way to introduce self-reference, metalanguage and the limits of definition"
+    },
+    {
+     "term": "metalanguage",
+     "text": "A metalanguage is a language used to talk about another language, and autological words sit inside that discussion because they talk about…"
+    },
+    {
+     "term": "Puzzle",
+     "text": "Puzzle writers use the pair for wordplay, asking readers to sort a list into self-describing and non-self-describing words"
+    },
+    {
+     "term": "dictionaries",
+     "text": "The category is not part of standard grammar, and dictionaries rarely mark a word as autological"
+    }
+   ],
+   "src": "What the distinction is used for",
+   "narration": "Autology appears in logic textbooks as a simple way to introduce self-reference, metalanguage and the limits of definition. A metalanguage is a language used to talk about another language, and autological words sit inside that discussion because they talk about themselves."
+  },
+  {
+   "type": "bullets",
+   "title": "Misunderstandings and limits",
+   "bullets": [
+    {
+     "term": "Autological",
+     "text": "Autological does not mean self-referential in every sense"
+    },
+    {
+     "term": "describe",
+     "text": "\"I\" refers to the speaker, but it does not describe itself as a pronoun…"
+    },
+    {
+     "term": "self-description",
+     "text": "A palindrome reads the same backwards, but that is a formal trick, not self-description"
+    },
+    {
+     "term": "autological",
+     "text": "The word \"autological\" is itself autological, since it names a property it possesses"
+    }
+   ],
+   "src": "Misunderstandings and limits",
+   "narration": "Autological does not mean self-referential in every sense. \"I\" refers to the speaker, but it does not describe itself as a pronoun, so it is not autological in the strict sense."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The philosopher Kurt Grelling used this pair to build a puzzle now called Grelling's paradox, published with Leonard Nelson in ____.",
+   "answer": "1908 - The philosopher Kurt Grelling used this pair to build a puzzle now called Grelling's paradox, published with Leonard Nelson in 1908",
+   "src": "The paradox of heterological",
+   "narration": "The philosopher Kurt Grelling used this pair to build a puzzle now called Grelling's paradox, published with Leonard Nelson in 1908. Ask whether \"heterological\" is heterological."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "An autological word is a word that describes itself, such as \"short\" or \"English\"",
+    "A word is autological when its meaning applies to its own form",
+    "The philosopher Kurt Grelling used this pair to build a puzzle now called Grelling's paradox, published with Leonard Nelson in 1908"
+   ],
+   "narration": "An autological word is a word that describes itself, such as \"short\" or \"English\". Its opposite is heterological, a word that does not describe itself, such as \"long\" or \"French\"."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:08",
+  "tries": 0
+ }
+}

@@ -1,0 +1,225 @@
+{
+ "v": 1,
+ "id": "writing-scripts-and-books-letterlocking",
+ "title": "Letterlocking",
+ "hook": "Letterlocking is the practice of folding, cutting and sealing a letter so that it becomes its own envelope",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1689",
+     "label": "to The Hague between and 1706"
+    },
+    {
+     "value": "1926",
+     "label": "Dutch postal museum in , in what is now"
+    },
+    {
+     "value": "2021",
+     "label": "According to the study in Nature Communications, the"
+    },
+    {
+     "value": "1697",
+     "label": "an unopened letter dated without cutting it open"
+    },
+    {
+     "value": "250,000",
+     "label": "a study of about historical letters to create a"
+    }
+   ],
+   "narration": "Letterlocking is the practice of folding, cutting and sealing a letter so that it becomes its own envelope. The folds, slits and tucks made the letter hard to open without leaving a trace."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Letterlocking",
+   "text": "Letterlocking is the practice of folding, cutting and sealing a letter so that it becomes its own envelope",
+   "src": "",
+   "narration": "Letterlocking is the practice of folding, cutting and sealing a letter so that it becomes its own envelope. The folds, slits and tucks made the letter hard to open without leaving a trace."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1689",
+     "what": "The most important body of evidence is the Brienne Collection, a postmaster's trunk of undelivered letters sent to…"
+    },
+    {
+     "when": "1926",
+     "what": "The trunk was given to the Dutch postal museum in 1926…"
+    },
+    {
+     "when": "2021",
+     "what": "According to the 2021 study in Nature Communications, the trunk contains 3,148 catalogued items, including 2,571 opened letters…"
+    },
+    {
+     "when": "1697",
+     "what": "The team read an unopened letter dated 1697 without cutting it open"
+    }
+   ],
+   "narration": "Letterlocking is the practice of folding, cutting and sealing a letter so that it becomes its own envelope. The folds, slits and tucks made the letter hard to open without leaving a trace."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Letterlocking",
+     "text": "Letterlocking is the practice of folding, cutting and sealing a letter so that it becomes its own envelope"
+    },
+    {
+     "term": "without",
+     "text": "The folds, slits and tucks made the letter hard to open without leaving a trace"
+    },
+    {
+     "term": "Europe",
+     "text": "The technique was widely used in Europe before ready-made envelopes became common, and the modern study of it began with the conservator…"
+    }
+   ],
+   "src": "",
+   "narration": "Letterlocking is the practice of folding, cutting and sealing a letter so that it becomes its own envelope. The folds, slits and tucks made the letter hard to open without leaving a trace."
+  },
+  {
+   "type": "bullets",
+   "title": "How a letter locks itself",
+   "bullets": [
+    {
+     "term": "letterlocker",
+     "text": "A letterlocker starts with a single sheet that carries the message"
+    },
+    {
+     "term": "",
+     "text": "The sheet is folded into a packet, and cuts and slits are made so that strips of the same paper can be…"
+    },
+    {
+     "term": "adhesive",
+     "text": "The packet is often secured with wax, a seal, thread or adhesive"
+    },
+    {
+     "term": "envelope",
+     "text": "In place of an envelope, the paper itself is the lock, and the closed packet shows whether anyone has opened it"
+    }
+   ],
+   "src": "How a letter locks itself",
+   "narration": "A letterlocker starts with a single sheet that carries the message. The sheet is folded into a packet, and cuts and slits are made so that strips of the same paper can be threaded through and tucked back."
+  },
+  {
+   "type": "bullets",
+   "title": "Evidence from the Brienne trunk",
+   "bullets": [
+    {
+     "term": "Brienne Collection",
+     "text": "The most important body of evidence is the Brienne Collection, a postmaster's trunk of undelivered letters sent to The Hague between 1689…"
+    },
+    {
+     "term": "Simon de Brienne and Marie Germain",
+     "text": "The trunk belonged to the postmasters Simon de Brienne and Marie Germain"
+    },
+    {
+     "term": "Letters",
+     "text": "Letters were held back because recipients had to pay for them, and a postmaster could keep the undelivered ones in hope of…"
+    },
+    {
+     "term": "Dutch",
+     "text": "The trunk was given to the Dutch postal museum in 1926, in what is now the Museum voor Communicatie in The Hague…"
+    }
+   ],
+   "src": "Evidence from the Brienne trunk",
+   "narration": "The most important body of evidence is the Brienne Collection, a postmaster's trunk of undelivered letters sent to The Hague between 1689 and 1706. The trunk belonged to the postmasters Simon de Brienne and Marie Germain."
+  },
+  {
+   "type": "bullets",
+   "title": "Reading a sealed letter",
+   "bullets": [
+    {
+     "term": "MIT",
+     "text": "In 2021 a team from MIT, Queen Mary University of London and several other institutions reported a method for reading unopened letters"
+    },
+    {
+     "term": "X-ray",
+     "text": "They scanned the packets with X-ray microtomography, using a very sensitive scanner developed in the dental research laboratories of Queen Mary University…"
+    },
+    {
+     "term": "1697",
+     "text": "The team read an unopened letter dated 1697 without cutting it open"
+    },
+    {
+     "term": "Jana Dambrogio",
+     "text": "The authors, led by Jana Dambrogio, also used a study of about 250,000 historical letters to create a first systematic classification of…"
+    }
+   ],
+   "src": "Reading a sealed letter",
+   "narration": "In 2021 a team from MIT, Queen Mary University of London and several other institutions reported a method for reading unopened letters. They scanned the packets with X-ray microtomography, using a very sensitive scanner developed in the dental research laboratories of Queen Mary University of London, and then used software to virtually unfold the pages."
+  },
+  {
+   "type": "bullets",
+   "title": "Why the fold matters",
+   "bullets": [
+    {
+     "term": "evidence",
+     "text": "A locked letter is evidence about the sender as well as about the message"
+    },
+    {
+     "term": "available",
+     "text": "The choice of lock may show how much trust the writer placed in the carrier, how much time was available…"
+    },
+    {
+     "term": "Conservators",
+     "text": "Conservators therefore treat a locked letter as an object whose folds record how it was made…"
+    },
+    {
+     "term": "Understanding",
+     "text": "Understanding the lock makes it possible to preserve the fold and, in some cases, to read the text without damage"
+    }
+   ],
+   "src": "Why the fold matters",
+   "narration": "A locked letter is evidence about the sender as well as about the message. The choice of lock may show how much trust the writer placed in the carrier, how much time was available, and what skills the sender had."
+  },
+  {
+   "type": "bullets",
+   "title": "Decline and present study",
+   "bullets": [
+    {
+     "term": "letterlocking",
+     "text": "The use of letterlocking declined as envelopes, which could be bought ready made, replaced the self-sealing sheet in the nineteenth century"
+    },
+    {
+     "term": "collaboration",
+     "text": "The modern field is young, and its work depends on collaboration between conservators, historians, computer scientists and engineers"
+    },
+    {
+     "term": "Brienne",
+     "text": "Its main sources remain the Brienne trunk and other archives, and the best evidence for any given lock is a letter that…"
+    }
+   ],
+   "src": "Decline and present study",
+   "narration": "The use of letterlocking declined as envelopes, which could be bought ready made, replaced the self-sealing sheet in the nineteenth century. The modern field is young, and its work depends on collaboration between conservators, historians, computer scientists and engineers."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The most important body of evidence is the Brienne Collection, a postmaster's trunk of undelivered letters sent to The Hague between ____ and 1706.",
+   "answer": "1689 - The most important body of evidence is the Brienne Collection, a postmaster's trunk of undelivered letters sent to The Hague between 1689 and 1706",
+   "src": "Evidence from the Brienne trunk",
+   "narration": "The most important body of evidence is the Brienne Collection, a postmaster's trunk of undelivered letters sent to The Hague between 1689 and 1706. The trunk belonged to the postmasters Simon de Brienne and Marie Germain."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Letterlocking is the practice of folding, cutting and sealing a letter so that it becomes its own envelope",
+    "A letterlocker starts with a single sheet that carries the message",
+    "The most important body of evidence is the Brienne Collection, a postmaster's trunk of undelivered letters sent to The Hague between 1689…"
+   ],
+   "narration": "Letterlocking is the practice of folding, cutting and sealing a letter so that it becomes its own envelope. The folds, slits and tucks made the letter hard to open without leaving a trace."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:16",
+  "tries": 0
+ }
+}

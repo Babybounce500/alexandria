@@ -1,0 +1,217 @@
+{
+ "v": 1,
+ "id": "frontier-physics-experiments-laser-interferometer-space-antenna",
+ "title": "Laser Interferometer Space Antenna",
+ "hook": "The Laser Interferometer Space Antenna is a planned space-based observatory designed to detect gravitational waves at frequencies too low for detectors on Earth",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2011",
+     "label": "before NASA withdrew in"
+    },
+    {
+     "value": "2017",
+     "label": "Cosmic Vision programme in , adopting the name LISA"
+    },
+    {
+     "value": "2015",
+     "label": "Pathfinder mission, launched in , flew a single spacecraft"
+    }
+   ],
+   "narration": "The Laser Interferometer Space Antenna is a planned space-based observatory designed to detect gravitational waves at frequencies too low for detectors on Earth. Led by the European Space Agency with NASA contributions, it will consist of three spacecraft flying in a triangular formation millions of kilometres apart."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Laser Interferometer Space Antenna",
+   "text": "The Laser Interferometer Space Antenna is a planned space-based observatory designed to detect gravitational waves at frequencies too low for detectors on Earth",
+   "src": "",
+   "narration": "The Laser Interferometer Space Antenna is a planned space-based observatory designed to detect gravitational waves at frequencies too low for detectors on Earth. Led by the European Space Agency with NASA contributions, it will consist of three spacecraft flying in a triangular formation millions of kilometres apart."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "2011",
+     "what": "The concept grew out of studies in the 1980s and 1990s…"
+    },
+    {
+     "when": "2017",
+     "what": "ESA selected the revised, European-led mission as its third large-class mission in the Cosmic Vision programme in 2017…"
+    },
+    {
+     "when": "2015",
+     "what": "The LISA Pathfinder mission, launched in 2015, flew a single spacecraft to test drag-free control and laser interferometry…"
+    }
+   ],
+   "narration": "The Laser Interferometer Space Antenna is a planned space-based observatory designed to detect gravitational waves at frequencies too low for detectors on Earth. Led by the European Space Agency with NASA contributions, it will consist of three spacecraft flying in a triangular formation millions of kilometres apart."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Interferometer",
+     "text": "The Laser Interferometer Space Antenna is a planned space-based observatory designed to detect gravitational waves at frequencies too low for detectors on…"
+    },
+    {
+     "term": "Led",
+     "text": "Led by the European Space Agency with NASA contributions, it will consist of three spacecraft flying in a triangular formation millions of…"
+    },
+    {
+     "term": "Laser",
+     "text": "Laser beams travelling between the spacecraft will measure changes in their separation caused by passing ripples in spacetime"
+    }
+   ],
+   "src": "",
+   "narration": "The Laser Interferometer Space Antenna is a planned space-based observatory designed to detect gravitational waves at frequencies too low for detectors on Earth. Led by the European Space Agency with NASA contributions, it will consist of three spacecraft flying in a triangular formation millions of kilometres apart."
+  },
+  {
+   "type": "bullets",
+   "title": "The measurement principle",
+   "bullets": [
+    {
+     "term": "gravitational",
+     "text": "A gravitational wave stretches space in one direction while squeezing it in the perpendicular direction…"
+    },
+    {
+     "term": "LISA",
+     "text": "LISA will use laser interferometry: light from a laser on each spacecraft is sent to the other two…"
+    },
+    {
+     "term": "If",
+     "text": "If a gravitational wave passes, the arm lengths change by a tiny amount, shifting the interference pattern of the recombined light"
+    },
+    {
+     "term": "Each",
+     "text": "Each arm will be 2.5 million kilometres long, so even a change smaller than an atom can be detected as a phase…"
+    }
+   ],
+   "src": "The measurement principle",
+   "narration": "A gravitational wave stretches space in one direction while squeezing it in the perpendicular direction, then reverses the effect half a cycle later. LISA will use laser interferometry: light from a laser on each spacecraft is sent to the other two, and the returning beams are combined."
+  },
+  {
+   "type": "bullets",
+   "title": "Why it must fly in space",
+   "bullets": [
+    {
+     "term": "Ground-based",
+     "text": "Ground-based detectors such as Kamioka Gravitational Wave Detector and Virgo interferometer have arms only a few kilometres long and are limited to…"
+    },
+    {
+     "term": "frequencies",
+     "text": "At lower frequencies, seismic motion and the gravity gradient of moving objects near the ground drown out the signal"
+    },
+    {
+     "term": "LISA",
+     "text": "LISA will observe roughly between 0.1 millihertz and one hertz, a band inaccessible from Earth"
+    },
+    {
+     "term": "Earth",
+     "text": "In space, the three spacecraft will trail Earth in its orbit around the Sun, forming an equilateral triangle whose centre follows the…"
+    }
+   ],
+   "src": "Why it must fly in space",
+   "narration": "Ground-based detectors such as Kamioka Gravitational Wave Detector and Virgo interferometer have arms only a few kilometres long and are limited to frequencies above about ten hertz."
+  },
+  {
+   "type": "bullets",
+   "title": "What it will observe",
+   "bullets": [
+    {
+     "term": "low-frequency",
+     "text": "The low-frequency band is dominated by massive systems"
+    },
+    {
+     "term": "LISA",
+     "text": "LISA is expected to detect mergers of supermassive black holes at the centres of galaxies…"
+    },
+    {
+     "term": "spiralling",
+     "text": "It will also observe compact stellar remnants spiralling into much larger black holes, known as extreme mass-ratio inspirals…"
+    },
+    {
+     "term": "Close",
+     "text": "Close pairs of white dwarfs in the Milky Way will appear as a foreground of millions of sources…"
+    }
+   ],
+   "src": "What it will observe",
+   "narration": "The low-frequency band is dominated by massive systems. LISA is expected to detect mergers of supermassive black holes at the centres of galaxies, capturing the final inspiral and ringdown when the two objects coalesce."
+  },
+  {
+   "type": "bullets",
+   "title": "Development and schedule",
+   "bullets": [
+    {
+     "term": "LISA",
+     "text": "The concept grew out of studies in the 1980s and 1990s, and LISA was once planned as a joint NASA–ESA mission before…"
+    },
+    {
+     "term": "ESA",
+     "text": "ESA selected the revised, European-led mission as its third large-class mission in the Cosmic Vision programme in 2017, adopting the name LISA"
+    },
+    {
+     "term": "2015",
+     "text": "The LISA Pathfinder mission, launched in 2015, flew a single spacecraft to test drag-free control and laser interferometry at the required precision…"
+    },
+    {
+     "term": "LISA",
+     "text": "LISA is now scheduled for launch in the mid-2030s on an Ariane 6 rocket…"
+    }
+   ],
+   "src": "Development and schedule",
+   "narration": "The concept grew out of studies in the 1980s and 1990s, and LISA was once planned as a joint NASA–ESA mission before NASA withdrew in 2011."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and challenges",
+   "bullets": [
+    {
+     "term": "Laser",
+     "text": "Laser frequency noise is one of the main noise sources, and it must be removed by combining measurements from all three arms…"
+    },
+    {
+     "term": "micro-newton",
+     "text": "The spacecraft must also maintain their formation without thrusters shaking the test masses, using micro-newton propulsion and precise sensing"
+    },
+    {
+     "term": "LISA",
+     "text": "Unlike ground-based detectors, LISA cannot be repaired or upgraded after launch, so every component must survive launch and years in space"
+    },
+    {
+     "term": "distinguishing",
+     "text": "The detection of a signal will require subtracting the galactic white-dwarf background and distinguishing true waves from instrumental glitches…"
+    }
+   ],
+   "src": "Limits and challenges",
+   "narration": "Laser frequency noise is one of the main noise sources, and it must be removed by combining measurements from all three arms in a technique called time-delay interferometry."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The concept grew out of studies in the 1980s and 1990s, and LISA was once planned as a joint NASA–ESA mission before NASA withdrew in ____.",
+   "answer": "2011 - The concept grew out of studies in the 1980s and 1990s, and LISA was once planned as a joint NASA–ESA mission before NASA withdrew in 2011",
+   "src": "Development and schedule",
+   "narration": "The concept grew out of studies in the 1980s and 1990s, and LISA was once planned as a joint NASA–ESA mission before NASA withdrew in 2011."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Laser Interferometer Space Antenna is a planned space-based observatory designed to detect gravitational waves at frequencies too low for detectors on…",
+    "A gravitational wave stretches space in one direction while squeezing it in the perpendicular direction…",
+    "Ground-based detectors such as Kamioka Gravitational Wave Detector and Virgo interferometer have arms only a few kilometres long and are limited to…"
+   ],
+   "narration": "The Laser Interferometer Space Antenna is a planned space-based observatory designed to detect gravitational waves at frequencies too low for detectors on Earth. Led by the European Space Agency with NASA contributions, it will consist of three spacecraft flying in a triangular formation millions of kilometres apart."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:06",
+  "tries": 0
+ }
+}

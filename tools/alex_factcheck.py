@@ -6,16 +6,18 @@ Eingabe:  reviewed/<domain>/<id>.json (nur tier normal). Ausgabe: factcheck/<dom
 Ablauf:   1) Gemini zieht aus dem Artikeltext die pruefbaren Einzelbehauptungen (Jahre, Namen, Orte, Zahlen) -> 2) je Behauptung Websuche mit Signal
           CONFIRMED / CONTRADICTED / PARTLY / NOT_FOUND + Quellen (Google-Weiterleitungslinks, Domain als Titel).
 Wichtig:  Das Signal ist VORLAEUFIG (Suchmodell). Pruefer ist Sonnet/Master: CONTRADICTED/PARTLY/NOT_FOUND werden dort gegengeprueft.
-          Es gehen nur oeffentliche Artikeltexte/Behauptungen an den Proxy. Token aus dem Benutzerordner, wird nie ausgegeben."""
-import argparse, concurrent.futures as cf, json, pathlib, re, sys, time, urllib.request
+          Es gehen nur oeffentliche Artikeltexte/Behauptungen an den Proxy. Schluessel wie alex_run.py (ALEX_API_KEY / ALEX_KEY_FILE), wird nie ausgegeben."""
+import argparse, concurrent.futures as cf, json, os, pathlib, re, sys, time, urllib.request
 R = pathlib.Path(__file__).resolve().parent.parent
 REV = R / "reviewed"; OUT = R / "factcheck"
-GEMINI = "https://glow-up-gemini.replit.app/gemini/models/gemini-flash-lite-latest/generateContent"
-TOK = (pathlib.Path.home() / ".opencode-proxy" / "token.txt")
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import alex_run as A   # key lookup shared with the queue runner: ALEX_API_KEY, ALEX_KEY_FILE, legacy file
+# Native Gemini generateContent endpoint (not OpenAI-compatible, optional step). Override with ALEX_FACTCHECK_URL.
+GEMINI = os.environ.get("ALEX_FACTCHECK_URL", "https://glow-up-gemini.replit.app/gemini/models/gemini-flash-lite-latest/generateContent")
 
 
 def gem(prompt, search=False, max_out=2000):
-    tok = TOK.read_text(encoding="utf-8").strip()
+    tok = A.token()
     body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.1, "maxOutputTokens": max_out}}
     if search:
         body["tools"] = [{"google_search": {}}]

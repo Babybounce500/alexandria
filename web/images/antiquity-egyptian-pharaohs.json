@@ -1,0 +1,62 @@
+{
+ "id": "antiquity-egyptian-pharaohs",
+ "title": "Egyptian Pharaohs",
+ "domain": "Antiquity",
+ "checkedAt": "2026-12-27T17:35:06Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Pharaoh",
+ "wikipediaTitle": "Pharaoh",
+ "file": "File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg",
+ "w": 960,
+ "h": 1200,
+ "license": "Public domain",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/CairoEgMuseumTaaMaskMostlyPhotographed.jpg/960px-CairoEgMuseumTaaMaskMostlyPhotographed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/2/27/CairoEgMuseumTaaMaskMostlyPhotographed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "",
+ "usageTerms": "Public domain",
+ "author": "Roland Unger",
+ "credit": "Own work",
+ "description": "Since January 1, 2016 it is possible again to take photographs in the Egyptian Museum in Cairo. The funerary mask of Tutankhamun is certainly the most demanded exhibit.",
+ "date": "2016-01-01",
+ "attributionRequired": "false",
+ "attributionText": "Foto/Bild: Roland Unger, Public domain, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg",
+ "origW": 1600,
+ "origH": 2000,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:GuardianStatueofAmenemhmatII.jpg",
+   "w": 960,
+   "h": 1287,
+   "license": "CC0",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0b/GuardianStatueofAmenemhmatII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/0/0b/GuardianStatueofAmenemhmatII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "usageTerms": "Creative Commons Zero, Public Domain Dedication",
+   "author": "The Metropolitan Museum.",
+   "credit": "https://www.metmuseum.org/art/collection/search/543864",
+   "description": "Funerary Guardian Figure, ca. 1919–1878 B.C. Egyptian, Middle Kingdom Cedar wood, plaster, paint ; H. 57.6 cm (22 11/16 in.); W. 11 cm (4 5/16 in.); D. 26 cm (10 1/4 in.) The Metropolitan Museum of Art, New York, Rogers Fund and Edward S. Harkness Gift, 1914 (14.3.17) https://www.metmuseum.org/Collections/search-the-collections/543864",
+   "date": "2021-02-03",
+   "attributionRequired": "false",
+   "attributionText": "Foto/Bild: The Metropolitan Museum., CC0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:GuardianStatueofAmenemhmatII.jpg",
+   "origW": 895,
+   "origH": 1200,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Double crown.svg",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "file": "File:Abydos-Bold-hieroglyph-S12.png",
+   "reason": "unter 400 px Breite",
+   "license": "Public domain"
+  }
+ ]
+}

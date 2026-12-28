@@ -1,0 +1,164 @@
+{
+ "v": 1,
+ "id": "moons-asteroids-and-comets-chariklo",
+ "title": "Chariklo",
+ "hook": "Chariklo, the largest centaur, is the smallest body known to have rings.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1997",
+     "label": "year Chariklo was discovered"
+    },
+    {
+     "value": "63",
+     "label": "years for one orbit around the Sun"
+    },
+    {
+     "value": "250",
+     "label": "kilometres across Chariklo is"
+    },
+    {
+     "value": "2013",
+     "label": "year its rings were found"
+    },
+    {
+     "value": "400",
+     "label": "kilometres from centre where rings lie"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Discovery and orbit",
+   "bullets": [
+    {
+     "term": "Chariklo",
+     "text": "Astronomers discovered Chariklo in 1997 at Kitt Peak National Observatory in Arizona."
+    },
+    {
+     "term": "orbit",
+     "text": "It travels around the Sun once every 63 years on an elliptical path."
+    },
+    {
+     "term": "centaur",
+     "text": "Chariklo is about 250 kilometres across, the largest centaur found so far."
+    }
+   ],
+   "src": "Discovery and orbit"
+  },
+  {
+   "type": "list",
+   "title": "The rings",
+   "items": [
+    {
+     "label": "Oiapoque",
+     "text": "Inner ring about 3 kilometres wide."
+    },
+    {
+     "label": "Chuí",
+     "text": "Outer ring about 2 kilometres wide."
+    },
+    {
+     "label": "Gap",
+     "text": "Roughly 9 kilometres separates the two rings."
+    },
+    {
+     "label": "Distance",
+     "text": "Rings lie about 400 kilometres from Chariklo's centre."
+    }
+   ],
+   "src": "The rings"
+  },
+  {
+   "type": "process",
+   "title": "Shepherd moons",
+   "steps": [
+    {
+     "head": "Problem",
+     "text": "The rings are too narrow to survive for long on their own."
+    },
+    {
+     "head": "Idea",
+     "text": "One or more small moons orbit inside the rings as shepherds."
+    },
+    {
+     "head": "Effect",
+     "text": "Their gravity confines ring particles and stops the bands from spreading."
+    }
+   ],
+   "src": "Shepherd moons"
+  },
+  {
+   "type": "timeline",
+   "title": "Occultations and observations",
+   "events": [
+    {
+     "when": "2013",
+     "what": "Seven telescopes in South America recorded the same pair of dips."
+    },
+    {
+     "when": "2017",
+     "what": "Later occultation confirmed the rings' positions."
+    },
+    {
+     "when": "2022",
+     "what": "Another occultation showed the rings have not changed much."
+    },
+    {
+     "when": "2023",
+     "what": "James Webb Space Telescope detected water ice in the rings."
+    }
+   ],
+   "src": "Occultations and observations"
+  },
+  {
+   "type": "bullets",
+   "title": "What it means",
+   "bullets": [
+    {
+     "term": "rings",
+     "text": "Before Chariklo, rings were known only around the giant planets."
+    },
+    {
+     "term": "shepherd moons",
+     "text": "A small body can hold a stable ring system if shepherd moons confine particles."
+    },
+    {
+     "term": "rings",
+     "text": "Rings may be common among small bodies in the outer Solar System."
+    }
+   ],
+   "src": "What it means"
+  },
+  {
+   "type": "quiz",
+   "question": "Why do astronomers think shepherd moons exist around Chariklo?",
+   "choices": [
+    "They were seen directly",
+    "The rings are too narrow to survive without them",
+    "They cause the occultations",
+    "They reflect infrared light"
+   ],
+   "answer": "The rings are too narrow to survive for long without something keeping their particles in line.",
+   "src": "Shepherd moons"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Chariklo is the largest centaur and the smallest body known to have rings.",
+    "Two narrow rings, Oiapoque and Chuí, circle Chariklo about 400 kilometres from its centre.",
+    "Shepherd moons may keep the rings stable, suggesting rings could be common among small outer Solar System bodies."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 20:09:29",
+  "tries": 1
+ }
+}

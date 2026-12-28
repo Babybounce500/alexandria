@@ -1,0 +1,171 @@
+{
+ "v": 1,
+ "id": "mathematics-mathematical-logic",
+ "title": "Mathematical Logic",
+ "hook": "Mathematical logic treats proofs, formulas, and models as precise objects of study.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Key facts",
+   "facts": [
+    {
+     "value": "1931",
+     "label": "Year Gödel's incompleteness theorems were published"
+    },
+    {
+     "value": "1930s",
+     "label": "Decade when Gentzen introduced natural deduction and sequent calculus"
+    },
+    {
+     "value": "1960s",
+     "label": "Decade when Paul Cohen developed forcing"
+    }
+   ],
+   "narration": "Mathematical logic has several dated milestones. Kurt Gödel's incompleteness theorems were published in 1931. Gentzen introduced natural deduction and sequent calculus in the 1930s, and Paul Cohen developed forcing in the 1960s."
+  },
+  {
+   "type": "bullets",
+   "title": "Propositional logic",
+   "bullets": [
+    {
+     "term": "Connectives",
+     "text": "Propositional logic combines statements with conjunction, disjunction, negation, implication, and equivalence."
+    },
+    {
+     "term": "Valid",
+     "text": "A formula is valid if it is true under every assignment of truth values."
+    },
+    {
+     "term": "Proof systems",
+     "text": "Truth tables, natural deduction, and sequent calculus are proof systems."
+    }
+   ],
+   "src": "Propositional and Predicate Logic",
+   "narration": "Propositional logic studies statements that are either true or false. Its connectives include conjunction, disjunction, negation, implication, and equivalence. A formula is valid if it is true under every assignment of truth values."
+  },
+  {
+   "type": "definition",
+   "title": "Predicate logic",
+   "term": "First-order logic",
+   "text": "Predicate logic extends propositional logic with quantifiers and variables ranging over objects in a domain.",
+   "example": "There exists an x such that x is prime.",
+   "src": "Propositional and Predicate Logic",
+   "narration": "Predicate logic, also called first-order logic, extends propositional logic with quantifiers and variables. It allows statements such as there exists an x such that x is prime. Terms denote objects, while formulas express properties or relations."
+  },
+  {
+   "type": "timeline",
+   "title": "Set Theory and Foundations",
+   "events": [
+    {
+     "when": "Late nineteenth century",
+     "what": "Georg Cantor developed the theory of infinite sets"
+    },
+    {
+     "when": "Early twentieth century",
+     "what": "David Hilbert proposed a program to formalize all of mathematics"
+    },
+    {
+     "when": "1931",
+     "what": "Gödel's incompleteness theorems were published"
+    }
+   ],
+   "src": "Set Theory and Foundations",
+   "narration": "Set theory provides the standard language in which most contemporary mathematics is formulated. Georg Cantor developed the theory of infinite sets in the late nineteenth century. Kurt Gödel's incompleteness theorems, published in 1931, reshaped the understanding of formal systems."
+  },
+  {
+   "type": "bullets",
+   "title": "Model Theory",
+   "bullets": [
+    {
+     "term": "Compactness",
+     "text": "A set of first-order sentences has a model if every finite subset has a model."
+    },
+    {
+     "term": "Model",
+     "text": "A model of a theory is a structure in which every sentence of the theory is true."
+    },
+    {
+     "term": "Löwenheim-Skolem",
+     "text": "These theorems concern the cardinalities of models of first-order theories."
+    }
+   ],
+   "src": "Model Theory",
+   "narration": "Model theory studies the relationship between formal languages and their interpretations. A model of a theory is a structure in which every sentence of the theory is true. The compactness theorem is one of the central results of the field."
+  },
+  {
+   "type": "process",
+   "title": "Proof Theory",
+   "steps": [
+    {
+     "head": "Axioms",
+     "text": "A proof system consists of axioms and inference rules."
+    },
+    {
+     "head": "Derivation",
+     "text": "A derivation is a finite sequence of formulas ending in a theorem."
+    },
+    {
+     "head": "Cut-elimination",
+     "text": "Any proof using the cut rule can be transformed into a cut-free proof."
+    }
+   ],
+   "src": "Proof Theory",
+   "narration": "Proof theory analyzes the structure of mathematical proofs as formal objects. A proof system consists of axioms and inference rules. Gentzen introduced natural deduction and sequent calculus, which led to the cut-elimination theorem."
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "Church and Turing both introduced formal models of computation in the 1930s.",
+   "src": "Computability and Recursion Theory",
+   "narration": "Computability theory examines which functions and sets can be computed by algorithms. Alonzo Church introduced lambda calculus, and Alan Turing introduced Turing machines, both in the 1930s. These are formal models of computation."
+  },
+  {
+   "type": "list",
+   "title": "Non-Classical and Extensions",
+   "items": [
+    {
+     "label": "Second-order logic",
+     "text": "Allows quantification over sets or relations, increasing expressive power."
+    },
+    {
+     "label": "Modal logic",
+     "text": "Adds operators for necessity and possibility."
+    },
+    {
+     "label": "Intuitionistic logic",
+     "text": "Rejects the law of excluded middle and aligns with constructive mathematics."
+    }
+   ],
+   "src": "Non-Classical and Extensions",
+   "narration": "Beyond classical first-order logic, mathematical logic studies many extensions. Second-order logic allows quantification over sets or relations. Modal logic adds operators for necessity and possibility, while intuitionistic logic rejects the law of excluded middle."
+  },
+  {
+   "type": "quiz",
+   "question": "What did Paul Cohen's forcing prove?",
+   "answer": "Forcing proved the independence of the continuum hypothesis and the axiom of choice from ZFC, assuming ZFC is consistent.",
+   "choices": [
+    "Independence of the continuum hypothesis from ZFC",
+    "That ZFC proves every theorem",
+    "That first-order logic is complete for sets"
+   ],
+   "src": "Non-Classical and Extensions",
+   "narration": "Set theory also extends beyond ZFC through large cardinal axioms and forcing. Forcing, developed by Paul Cohen in the 1960s, proved the independence of the continuum hypothesis and the axiom of choice from ZFC. This assumes ZFC is consistent."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Mathematical logic studies formal systems and their limitations.",
+    "Gödel's incompleteness theorems showed limits of axiomatic proof.",
+    "Computability and model theory extend logic into computer science and algebra."
+   ],
+   "narration": "Mathematical logic is the branch of mathematics that studies formal systems, their expressive power, and their limitations. Gödel's incompleteness theorems showed limits of axiomatic proof. Computability and model theory extend logic into computer science and algebra."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:13",
+  "tries": 1
+ }
+}

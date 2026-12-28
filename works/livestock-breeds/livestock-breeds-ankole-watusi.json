@@ -1,0 +1,28 @@
+{
+ "id": "livestock-breeds-ankole-watusi",
+ "title": "Ankole-Watusi",
+ "path": [
+  "Livestock Breeds",
+  "Cattle and Buffalo",
+  "Ankole-Watusi"
+ ],
+ "tier": "normal",
+ "markdown": "The Ankole-Watusi is a breed of domestic cattle (*Bos taurus*) known for enormous, sweeping horns. It descends from long-horned cattle of East Africa and was developed in the United States from animals imported in the twentieth century. The horns contain blood vessels and help the animal shed body heat in hot climates. The breed is kept mainly for show, for breeding stock and for lean beef.\n\n## Origins in East Africa\n\nLong-horned cattle have lived around the Great Lakes region of East Africa for centuries, especially in what is now Uganda, Rwanda and Burundi. The Ankole kingdom in southwestern Uganda kept large herds, and the animals were prized for milk, blood and status rather than for meat. Some herds were so valued that owners gave individual names to favourite cows. American breeders imported foundation stock from European zoos and private collections beginning in the 1960s, then registered the animals as Ankole-Watusi in a herdbook opened in 1983. The name combines the Ugandan Ankole with the Tutsi herdsmen of Rwanda and Burundi, though the modern American breed is a distinct population shaped by selection in captivity.\n\n## Horns as cooling organs\n\nA mature bull's horns can measure more than one hundred centimetres from tip to tip and may weigh forty-five kilograms or more. The horn sheath covers a bony core with a honeycomb of air spaces and a rich supply of blood vessels. Warm blood flowing through the sheath loses heat to the air before returning to the body, so the horns act like a radiator. The effect is strongest when the animal stands in shade or moves slowly, and it matters most in climates where daytime temperatures stay high for months. Cattle with smaller horns cannot shed heat as easily and must spend more time resting in shade or panting.\n\n## Size, coat and behaviour\n\nCows stand about 120 centimetres at the shoulder and weigh from 400 to 700 kilograms; bulls are larger, reaching roughly 130 centimetres and up to 730 kilograms. The coat is short and may be solid red, brown, black, white or speckled, with a dark switch at the end of the tail. The udder is small, reflecting the breed's history as a low-input dairy animal rather than a high-yield dairy cow. Ankole-Watusi cattle are alert and can be defensive with calves, but they learn routines quickly and settle into handling pens when worked regularly. They walk long distances on poor pasture and tolerate dry seasons better than many European dairy breeds.\n\n## Feeding and breeding\n\nThe animals graze grasses and browse shrubs, and they can maintain condition on forage that would leave thinner breeds in poor shape. Breeders in the United States select for horn length, horn base circumference, body depth and temperament. Cows usually calve for the first time at two to three years of age, and a single calf is the norm. Calves are born small, which reduces difficulty at birth, and they grow quickly on milk and grass. The breed is not used for heavy draft work, and its milk is too low in volume for commercial dairies, so most herds exist to produce breeding bulls, replacement heifers and lean carcasses for specialty beef markets.\n\n## People, uses and status\n\nThe International Ankole-Watusi Association, based in the United States, maintains pedigree records and holds shows where horn spread is judged. Breeders sell semen, embryos and live animals to herds in North America and elsewhere. In its original East African setting, the cattle remain symbols of wealth and are used in marriage payments and ceremonies, though crossbreeding and land pressure have reduced pure herds. The global population is small enough that breed societies monitor inbreeding, but the animal is not listed as endangered by major livestock conservation bodies. Heat stress, poor-quality pasture and loss of grazing land are the main threats wherever the breed is kept.",
+ "related": [
+  "Holstein Friesian",
+  "N'Dama",
+  "Texas Longhorn",
+  "Hungarian Grey",
+  "Dexter Cattle",
+  "White Park Cattle"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 23:58:22",
+ "gate_problems": []
+}

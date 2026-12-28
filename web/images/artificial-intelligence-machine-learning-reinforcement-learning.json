@@ -1,0 +1,36 @@
+{
+ "id": "artificial-intelligence-machine-learning-reinforcement-learning",
+ "title": "Reinforcement Learning",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T16:50:12Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Reinforcement_learning",
+ "wikipediaTitle": "Reinforcement learning",
+ "file": "File:Shadow Hand Bulb large.jpg",
+ "w": 960,
+ "h": 1440,
+ "license": "CC BY-SA 3.0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Shadow_Hand_Bulb_large.jpg/960px-Shadow_Hand_Bulb_large.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Shadow_Hand_Bulb_large.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+ "usageTerms": "Creative Commons Attribution-Share Alike 3.0",
+ "author": "Richard Greenhill and Hugo Elias (myself) of the Shadow Robot Company",
+ "credit": "http://www.shadowrobot.com/media/pictures.shtml",
+ "description": "Shadow Dexterous Robot Hand holding a lightbulb",
+ "date": "2007-01-09",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: Richard Greenhill and Hugo Elias (myself) of the Shadow Robot Company, CC BY-SA 3.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Shadow_Hand_Bulb_large.jpg",
+ "origW": 2560,
+ "origH": 3840,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [],
+ "rejected": [
+  {
+   "file": "File:Reinforcement learning diagram.svg",
+   "reason": "unter 400 px Breite",
+   "license": "CC0"
+  }
+ ]
+}

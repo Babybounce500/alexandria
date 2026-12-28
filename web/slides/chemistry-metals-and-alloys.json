@@ -1,0 +1,144 @@
+{
+ "v": 1,
+ "id": "chemistry-metals-and-alloys",
+ "title": "Metals and Alloys",
+ "hook": "Metals and alloys are classes of solid materials characterized by metallic bonding, in which valence electrons are delocalized.",
+ "slides": [
+  {
+   "type": "list",
+   "title": "Classification of metals",
+   "items": [
+    {
+     "label": "ferrous metals",
+     "text": "Contain iron as a principal constituent, including iron itself and steels."
+    },
+    {
+     "label": "non-ferrous metals",
+     "text": "Include aluminum, copper, lead, zinc, tin, nickel, titanium, and precious metals such as gold, silver, and platinum."
+    },
+    {
+     "label": "base and noble metals",
+     "text": "Noble metals resist corrosion and oxidation more effectively."
+    }
+   ],
+   "src": "Classification of metals",
+   "narration": "Metals are commonly divided into ferrous and non-ferrous categories based on iron content. Ferrous metals contain iron as a principal constituent. Non-ferrous metals include aluminum, copper, lead, and precious metals such as gold, silver, and platinum. Another distinction separates base metals from noble metals."
+  },
+  {
+   "type": "definition",
+   "title": "Alloying and phase formation",
+   "term": "alloy",
+   "text": "A metallic material produced by combining a base metal with one or more alloying elements.",
+   "src": "Alloying and phase formation",
+   "narration": "An alloy is produced by combining a base metal with one or more alloying elements. The resulting material may form a solid solution, in which solute atoms dissolve within a crystal lattice. Alloying can lower melting points relative to pure constituents, as in solder alloys based on tin and lead."
+  },
+  {
+   "type": "bullets",
+   "title": "Important alloy systems",
+   "bullets": [
+    {
+     "term": "steel",
+     "text": "An alloy of iron and carbon, typically with less than two percent carbon by weight."
+    },
+    {
+     "term": "stainless steels",
+     "text": "Contain chromium, often with nickel, and form a passive chromium oxide layer."
+    },
+    {
+     "term": "titanium alloys",
+     "text": "Offer high strength-to-weight ratios and biocompatibility."
+    }
+   ],
+   "src": "Important alloy systems",
+   "narration": "Steel is an alloy of iron and carbon, typically containing less than two percent carbon by weight. Stainless steels contain chromium, often with nickel, and form a passive chromium oxide layer. Aluminum alloys are valued for low density and corrosion resistance. Titanium alloys offer high strength-to-weight ratios and biocompatibility."
+  },
+  {
+   "type": "bullets",
+   "title": "Extraction and processing",
+   "bullets": [
+    {
+     "term": "Pyrometallurgy",
+     "text": "Uses high-temperature reduction in blast furnaces or smelters."
+    },
+    {
+     "term": "Hydrometallurgy",
+     "text": "Employs aqueous chemical solutions to leach metals from ores."
+    },
+    {
+     "term": "Electrometallurgy",
+     "text": "Uses electrolysis to produce highly pure metals such as aluminum and copper."
+    }
+   ],
+   "src": "Extraction and processing",
+   "narration": "Most metals are extracted from naturally occurring ores through mining and metallurgical processes. Pyrometallurgy uses high-temperature reduction in blast furnaces or smelters. Hydrometallurgy employs aqueous chemical solutions to leach metals from ores. Electrometallurgy uses electrolysis to produce highly pure metals such as aluminum and copper."
+  },
+  {
+   "type": "bullets",
+   "title": "Properties and testing",
+   "bullets": [
+    {
+     "term": "tensile testing",
+     "text": "Determines yield strength, ultimate tensile strength, and elongation."
+    },
+    {
+     "term": "hardness",
+     "text": "Assessed by indentation methods such as Brinell, Vickers, or Rockwell."
+    },
+    {
+     "term": "tungsten",
+     "text": "Has one of the highest melting points of all metals."
+    }
+   ],
+   "src": "Properties and testing",
+   "narration": "Metallic properties are measured through standardized tests. Tensile testing determines yield strength, ultimate tensile strength, and elongation. Hardness is assessed by indentation methods such as Brinell, Vickers, or Rockwell. Tungsten has one of the highest melting points of all metals."
+  },
+  {
+   "type": "bullets",
+   "title": "Applications and recycling",
+   "bullets": [
+    {
+     "term": "Copper",
+     "text": "Dominates electrical conductors because of its high conductivity."
+    },
+    {
+     "term": "aluminum",
+     "text": "Is preferred where weight savings matter."
+    },
+    {
+     "term": "recycling",
+     "text": "Generally requires less energy than primary production from ore."
+    }
+   ],
+   "src": "Applications and recycling",
+   "narration": "Metals and alloys are used in structural frameworks, electrical wiring, pipelines, and aircraft components. Copper dominates electrical conductors because of its high conductivity. Aluminum is preferred where weight savings matter. Recycling metals generally requires less energy than primary production from ore."
+  },
+  {
+   "type": "quiz",
+   "question": "Copper dominates electrical conductors because of which property?",
+   "choices": [
+    "high conductivity",
+    "high density",
+    "low melting point"
+   ],
+   "answer": "Its high conductivity.",
+   "src": "Applications and recycling",
+   "narration": "Copper dominates electrical conductors because of its high conductivity. Aluminum is preferred where weight savings matter. The question asks what makes copper the dominant choice for electrical conductors."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "metallic bonding gives metals conductivity, malleability, and ductility",
+    "alloys are metallic materials composed of two or more elements, at least one of which is a metal",
+    "recycling metals generally requires less energy than primary production from ore"
+   ],
+   "narration": "Metals and alloys are classes of solid materials characterized by metallic bonding. Alloys are metallic materials composed of two or more elements, at least one of which is a metal. Steel is an alloy of iron and carbon. Recycling metals generally requires less energy than primary production from ore."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:41",
+  "tries": 1
+ }
+}

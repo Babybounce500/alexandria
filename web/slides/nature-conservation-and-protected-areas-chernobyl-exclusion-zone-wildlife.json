@@ -1,0 +1,172 @@
+{
+ "v": 1,
+ "id": "nature-conservation-and-protected-areas-chernobyl-exclusion-zone-wildlife",
+ "title": "Chernobyl Exclusion Zone Wildlife",
+ "hook": "Large mammals, birds and wolves have returned to the abandoned forests and towns of the Chernobyl Exclusion Zone.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2,600",
+     "label": "square kilometres in the exclusion zone"
+    },
+    {
+     "value": "1986",
+     "label": "year of the nuclear accident"
+    },
+    {
+     "value": "1990s",
+     "label": "decade Przewalski's horses were reintroduced"
+    },
+    {
+     "value": "northern Ukraine",
+     "label": "location of the zone"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Animals that moved back",
+   "bullets": [
+    {
+     "term": "Elk",
+     "text": "Elk numbers rose sharply across the zone by the early 1990s."
+    },
+    {
+     "term": "Wild boar",
+     "text": "Wild boar rooted through gardens in deserted villages."
+    },
+    {
+     "term": "Wolves",
+     "text": "Wolves, lynx and brown bears followed prey into the zone."
+    },
+    {
+     "term": "Przewalski's horses",
+     "text": "Przewalski's horses graze on overgrown fields near the reactor."
+    }
+   ],
+   "src": "Animals that moved back"
+  },
+  {
+   "type": "bullets",
+   "title": "Radiation and animal health",
+   "bullets": [
+    {
+     "term": "Caesium-137",
+     "text": "Caesium-137 and strontium-90 settled unevenly across the zone."
+    },
+    {
+     "term": "Cataracts",
+     "text": "Animals in the most contaminated areas show higher rates of cataracts."
+    },
+    {
+     "term": "Genetic damage",
+     "text": "More genetic damage in blood cells appears in contaminated zones."
+    },
+    {
+     "term": "Barn swallows",
+     "text": "Barn swallows near the reactor show lower survival and more deformities."
+    }
+   ],
+   "src": "Radiation and animal health"
+  },
+  {
+   "type": "timeline",
+   "title": "The Red Forest",
+   "events": [
+    {
+     "when": "1986",
+     "what": "The pine forest closest to the reactor received the heaviest fallout."
+    },
+    {
+     "when": "1986",
+     "what": "Its trees turned reddish-brown and died, giving the area the name Red Forest."
+    },
+    {
+     "when": "1986",
+     "what": "Workers bulldozed much of the dead forest and buried it in trenches."
+    },
+    {
+     "when": "after 1986",
+     "what": "New trees grew back, mostly birch and pine."
+    }
+   ],
+   "src": "The Red Forest"
+  },
+  {
+   "type": "bullets",
+   "title": "Large carnivores and people",
+   "bullets": [
+    {
+     "term": "Wolves",
+     "text": "Wolves roam across abandoned apartment blocks, schoolyards and industrial sites."
+    },
+    {
+     "term": "GPS tracking",
+     "text": "GPS tracking shows some wolves crossing the zone boundary into Belarus."
+    },
+    {
+     "term": "Lynx",
+     "text": "Lynx and brown bears have been recorded by camera traps."
+    },
+    {
+     "term": "Hunting",
+     "text": "Hunting is banned inside the zone, so large carnivores live without that pressure."
+    }
+   ],
+   "src": "Large carnivores and people"
+  },
+  {
+   "type": "bullets",
+   "title": "What the zone tells conservationists",
+   "bullets": [
+    {
+     "term": "Experiment",
+     "text": "The zone functions as an unplanned experiment in what happens when people withdraw."
+    },
+    {
+     "term": "Wolf population",
+     "text": "The zone holds one of the densest wolf populations in the region."
+    },
+    {
+     "term": "Korean Demilitarized Zone",
+     "text": "Conservationists compare it with the Korean Demilitarized Zone."
+    },
+    {
+     "term": "Lesson",
+     "text": "Removing human pressure can outweigh some environmental damage."
+    }
+   ],
+   "src": "What the zone tells conservationists"
+  },
+  {
+   "type": "quiz",
+   "question": "What does the Chernobyl Exclusion Zone show about removing human pressure from a landscape?",
+   "choices": [
+    "It always prevents wildlife from returning",
+    "It can outweigh some environmental damage despite radiation harm",
+    "It creates a pristine wilderness with no biological harm",
+    "It only helps insects and small mammals"
+   ],
+   "answer": "Removing human pressure can outweigh some environmental damage, though radiation still shapes where animals live and how healthy they are.",
+   "src": "What the zone tells conservationists"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Wildlife has returned to the abandoned forests and towns of the zone.",
+    "Radiation causes measurable harm in the most contaminated patches.",
+    "Removing human pressure can help wildlife even where radiation remains."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 20:05:34",
+  "tries": 1
+ }
+}

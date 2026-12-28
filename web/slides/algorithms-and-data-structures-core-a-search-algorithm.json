@@ -1,0 +1,173 @@
+{
+ "v": 1,
+ "id": "algorithms-and-data-structures-core-a-search-algorithm",
+ "title": "A* search algorithm",
+ "hook": "A search algorithm is a path-finding method that finds the cheapest route between two points in a graph, where a graph is a set of locations connected by links",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "A* search algorithm",
+   "text": "A search algorithm is a path-finding method that finds the cheapest route between two points in a graph, where a graph is a set of locations connected by links",
+   "src": "",
+   "narration": "A search algorithm is a path-finding method that finds the cheapest route between two points in a graph, where a graph is a set of locations connected by links."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "path-finding",
+     "text": "A search algorithm is a path-finding method that finds the cheapest route between two points in a graph…"
+    },
+    {
+     "term": "remaining",
+     "text": "It combines the actual cost of reaching a location with an estimate of the remaining cost, called a heuristic"
+    },
+    {
+     "term": "Peter Hart",
+     "text": "Peter Hart, Nils Nilsson and Bertram Raphael introduced it at the Stanford Research Institute in 1968…"
+    }
+   ],
+   "src": "",
+   "narration": "A search algorithm is a path-finding method that finds the cheapest route between two points in a graph, where a graph is a set of locations connected by links."
+  },
+  {
+   "type": "bullets",
+   "title": "How the search chooses its next step",
+   "bullets": [
+    {
+     "term": "locations",
+     "text": "A keeps two lists of locations"
+    },
+    {
+     "term": "expanded",
+     "text": "The open list holds places reached but not yet expanded, while the closed list holds places already fully examined"
+    },
+    {
+     "term": "Each",
+     "text": "Each location receives a score equal to the cost of the path from the start plus an estimated cost to the goal"
+    },
+    {
+     "term": "repeatedly",
+     "text": "The algorithm repeatedly removes the location with the lowest score from the open list, examines its neighbours…"
+    }
+   ],
+   "src": "How the search chooses its next step",
+   "narration": "A keeps two lists of locations. The open list holds places reached but not yet expanded, while the closed list holds places already fully examined."
+  },
+  {
+   "type": "bullets",
+   "title": "What makes the estimate trustworthy",
+   "bullets": [
+    {
+     "term": "overestimate",
+     "text": "The heuristic must never overestimate the true remaining cost; such a function is called admissible"
+    },
+    {
+     "term": "straight-line",
+     "text": "On a flat map where movement cost equals distance, the straight-line distance to the goal is admissible because no route can be…"
+    },
+    {
+     "term": "If",
+     "text": "If movement is restricted to north, south, east and west steps, the Manhattan distance, which adds the horizontal and vertical gaps…"
+    },
+    {
+     "term": "non-negative",
+     "text": "When the heuristic is admissible and the costs are non-negative, A is guaranteed to return a cheapest path if one exists"
+    }
+   ],
+   "src": "What makes the estimate trustworthy",
+   "narration": "The heuristic must never overestimate the true remaining cost; such a function is called admissible. On a flat map where movement cost equals distance, the straight-line distance to the goal is admissible because no route can be shorter than a direct line."
+  },
+  {
+   "type": "bullets",
+   "title": "Why it examines fewer places than simpler searches",
+   "bullets": [
+    {
+     "term": "Dijkstra's",
+     "text": "Dijkstra's algorithm explores locations in order of cost from the start in every direction, like ripples on a pond"
+    },
+    {
+     "term": "exploration",
+     "text": "A biases the exploration toward the goal using the heuristic, so it often ignores large regions that cannot lie on a good…"
+    },
+    {
+     "term": "Breadth-first",
+     "text": "Breadth-first search examines every location at one step distance before moving to two steps, regardless of cost…"
+    },
+    {
+     "term": "Greedy",
+     "text": "Greedy best-first search follows only the heuristic and can find a route quickly…"
+    }
+   ],
+   "src": "Why it examines fewer places than simpler searches",
+   "narration": "Dijkstra's algorithm explores locations in order of cost from the start in every direction, like ripples on a pond. A biases the exploration toward the goal using the heuristic, so it often ignores large regions that cannot lie on a good route."
+  },
+  {
+   "type": "bullets",
+   "title": "Where it is used",
+   "bullets": [
+    {
+     "term": "Navigation",
+     "text": "Navigation systems apply A to road networks, where intersections are locations and road segments are links weighted by travel time or distance"
+    },
+    {
+     "term": "Video",
+     "text": "Video games use it for unit movement across tile maps, often with a grid of square cells and diagonal movement allowed at…"
+    },
+    {
+     "term": "Robotics",
+     "text": "Robotics planners use variants for motion planning in continuous spaces, and network routing uses related methods for packet paths"
+    },
+    {
+     "term": "developers",
+     "text": "In games, developers sometimes limit the number of locations expanded per frame so that many units can move at once without freezing…"
+    }
+   ],
+   "src": "Where it is used",
+   "narration": "Navigation systems apply A to road networks, where intersections are locations and road segments are links weighted by travel time or distance. Video games use it for unit movement across tile maps, often with a grid of square cells and diagonal movement allowed at a higher cost than straight moves."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and practical adjustments",
+   "bullets": [
+    {
+     "term": "location",
+     "text": "A stores one score and one parent pointer for every location it reaches…"
+    },
+    {
+     "term": "available",
+     "text": "On very large maps this can exceed available memory"
+    },
+    {
+     "term": "Variants",
+     "text": "Variants such as IDA repeat the search with increasing cost limits to use less memory…"
+    },
+    {
+     "term": "If",
+     "text": "If the heuristic overestimates, A may return a path that is not cheapest, so choosing an admissible estimate matters"
+    }
+   ],
+   "src": "Limits and practical adjustments",
+   "narration": "A stores one score and one parent pointer for every location it reaches, so its memory use grows with the size of the search space."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A search algorithm is a path-finding method that finds the cheapest route between two points in a graph…",
+    "A keeps two lists of locations",
+    "The heuristic must never overestimate the true remaining cost; such a function is called admissible"
+   ],
+   "narration": "A search algorithm is a path-finding method that finds the cheapest route between two points in a graph, where a graph is a set of locations connected by links."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 01:13:17",
+  "tries": 0,
+  "noquiz": true
+ }
+}

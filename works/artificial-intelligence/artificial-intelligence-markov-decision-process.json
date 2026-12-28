@@ -1,0 +1,26 @@
+{
+ "id": "artificial-intelligence-markov-decision-process",
+ "title": "Markov decision process",
+ "path": [
+  "Artificial Intelligence",
+  "Markov decision process"
+ ],
+ "tier": "normal",
+ "markdown": "A Markov decision process is a mathematical framework for choosing actions when outcomes are uncertain and results unfold over time. It models an agent moving through states, taking actions, receiving rewards, and facing transitions that depend only on the current state and action. The framework is central to reinforcement learning and to planning under uncertainty in artificial intelligence.\n\n## States, actions and rewards\n\nA Markov decision process consists of a set of states, a set of actions available in each state, transition probabilities, rewards, and a discount factor. The transition probability gives the chance of moving from one state to another after a particular action. The reward is a number received after each transition. The discount factor, a number between zero and one, reduces the weight of rewards received later. A discount factor of zero means the agent cares only about the immediate reward, while a value near one makes distant rewards almost as important as immediate ones.\n\n## The Markov property\n\nThe defining assumption is that the future depends only on the present state and action, not on the history that led there. This is called the Markov property. If a robot knows its current location and battery level, the next location depends on those facts and its chosen movement, not on the route it took earlier. When the property fails, for example if the outcome depends on how long the agent has already waited, the model must either enlarge the state to include that history or abandon the framework.\n\n## Finding a policy\n\nA policy is a rule that selects an action for every state. The goal is to find a policy that maximizes the total discounted reward over time. The value of a state under a policy is the expected sum of discounted rewards starting from that state. The Bellman equation expresses this value as the immediate reward plus the discounted value of the next state. Dynamic programming methods such as value iteration and policy iteration compute these values by repeated updates until they stop changing.\n\n## Grid world example\n\nConsider a three-by-three grid. The agent starts in the centre and wants to reach the top-right cell, which gives a reward of one. Every other step gives zero, and each move succeeds with probability zero point eight, while with probability zero point two the agent drifts into a random neighbouring cell. With a discount factor of zero point nine, moving toward the goal is usually best, but near the goal the risk of drifting away can make waiting or moving sideways preferable. Solving the Bellman equations assigns a value to each cell and yields an optimal action for every state.\n\n## Uses and limits\n\nMarkov decision processes underlie robot navigation, inventory control, and dialogue systems. They also form the basis of reinforcement learning algorithms such as Q-learning, which estimate values from experience rather than from a known model. The framework struggles when the state space is enormous or continuous, when the transition probabilities are unknown and hard to learn, or when the true state is only partly observable. In the last case, researchers use partially observable Markov decision processes, which maintain a belief over possible states rather than a single known state.",
+ "related": [
+  "Hidden Markov model",
+  "Markov chain",
+  "Decision problem",
+  "Instruction Tuning and RLHF",
+  "Dimensionality Reduction (PCA)"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/science-method",
+ "created": "2026-12-28 01:05:00",
+ "gate_problems": []
+}

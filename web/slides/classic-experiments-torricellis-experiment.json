@@ -1,0 +1,225 @@
+{
+ "v": 1,
+ "id": "classic-experiments-torricellis-experiment",
+ "title": "Torricelli's Experiment",
+ "hook": "Torricelli's experiment was carried out in Florence in 1643 by Evangelista Torricelli, a pupil of Galileo Galilei",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1643",
+     "label": "out in Florence in by Evangelista Torricelli, a pupil"
+    },
+    {
+     "value": "101,325",
+     "label": "atmospheric pressure at about pascals, which supports a mercury"
+    },
+    {
+     "value": "1644",
+     "label": "to Michelangelo Ricci in , and the result spread"
+    },
+    {
+     "value": "1648",
+     "label": "and wine, and in his brother-in-law Florin Périer carried"
+    }
+   ],
+   "narration": "Torricelli's experiment was carried out in Florence in 1643 by Evangelista Torricelli, a pupil of Galileo Galilei. He filled a glass tube about one metre long with mercury, sealed one end, and inverted it into a dish of mercury."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Torricelli's Experiment",
+   "text": "Torricelli's experiment was carried out in Florence in 1643 by Evangelista Torricelli, a pupil of Galileo Galilei",
+   "src": "",
+   "narration": "Torricelli's experiment was carried out in Florence in 1643 by Evangelista Torricelli, a pupil of Galileo Galilei. He filled a glass tube about one metre long with mercury, sealed one end, and inverted it into a dish of mercury."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1643",
+     "what": "Torricelli's experiment was carried out in Florence in 1643 by Evangelista Torricelli, a pupil of Galileo Galilei"
+    },
+    {
+     "when": "1644",
+     "what": "Torricelli described the experiment in a letter to Michelangelo Ricci in 1644…"
+    },
+    {
+     "when": "1648",
+     "what": "Blaise Pascal repeated it with water and wine, and in 1648 his brother-in-law Florin Périer carried a barometer…"
+    }
+   ],
+   "narration": "Torricelli's experiment was carried out in Florence in 1643 by Evangelista Torricelli, a pupil of Galileo Galilei. He filled a glass tube about one metre long with mercury, sealed one end, and inverted it into a dish of mercury."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Torricelli's",
+     "text": "Torricelli's experiment was carried out in Florence in 1643 by Evangelista Torricelli, a pupil of Galileo Galilei"
+    },
+    {
+     "term": "inverted",
+     "text": "He filled a glass tube about one metre long with mercury, sealed one end, and inverted it into a dish of mercury"
+    },
+    {
+     "term": "partway",
+     "text": "The column inside the tube fell partway down and left an empty space at the top…"
+    },
+    {
+     "term": "demonstrations",
+     "text": "The experiment is one of the earliest demonstrations of atmospheric pressure and the first sustained vacuum produced in a laboratory"
+    }
+   ],
+   "src": "",
+   "narration": "Torricelli's experiment was carried out in Florence in 1643 by Evangelista Torricelli, a pupil of Galileo Galilei. He filled a glass tube about one metre long with mercury, sealed one end, and inverted it into a dish of mercury."
+  },
+  {
+   "type": "bullets",
+   "title": "The question Torricelli set out to answer",
+   "bullets": [
+    {
+     "term": "Galileo",
+     "text": "Galileo had noticed that suction pumps could not raise water more than about ten metres, but he could not explain why"
+    },
+    {
+     "term": "philosophers",
+     "text": "Some philosophers said nature abhors a vacuum, meaning that empty space cannot exist because matter rushes in to fill it"
+    },
+    {
+     "term": "Torricelli",
+     "text": "Torricelli proposed instead that the weight of the atmosphere pushes down on liquids and holds them up in a tube"
+    },
+    {
+     "term": "thirteen",
+     "text": "He chose mercury because it is about thirteen times as dense as water, so a much shorter tube would show the effect…"
+    }
+   ],
+   "src": "The question Torricelli set out to answer",
+   "narration": "Galileo had noticed that suction pumps could not raise water more than about ten metres, but he could not explain why. Some philosophers said nature abhors a vacuum, meaning that empty space cannot exist because matter rushes in to fill it."
+  },
+  {
+   "type": "bullets",
+   "title": "What the apparatus looked like",
+   "bullets": [
+    {
+     "term": "Torricelli",
+     "text": "Torricelli used a glass tube closed at one end, roughly one metre long and about one centimetre wide"
+    },
+    {
+     "term": "completely",
+     "text": "He filled it completely with mercury, covered the open end with his finger…"
+    },
+    {
+     "term": "seventy-six",
+     "text": "When he removed his finger, mercury flowed out of the tube until the column stood about seventy-six centimetres above the surface in…"
+    },
+    {
+     "term": "Above",
+     "text": "Above that column was a space with no visible liquid or solid in it"
+    }
+   ],
+   "src": "What the apparatus looked like",
+   "narration": "Torricelli used a glass tube closed at one end, roughly one metre long and about one centimetre wide. He filled it completely with mercury, covered the open end with his finger, and turned it upside down into a shallow dish also containing mercury."
+  },
+  {
+   "type": "bullets",
+   "title": "Why the column stays up",
+   "bullets": [
+    {
+     "term": "atmosphere",
+     "text": "The pressure of the atmosphere on the surface of the mercury in the dish pushes the liquid up the tube"
+    },
+    {
+     "term": "balances",
+     "text": "The column stops rising when its own weight balances that pressure"
+    },
+    {
+     "term": "If",
+     "text": "If the tube is tilted, the column follows the slant but its vertical height stays the same"
+    },
+    {
+     "term": "If",
+     "text": "If the tube is lifted higher above the dish, the space at the top grows larger but the column does not fall…"
+    }
+   ],
+   "src": "Why the column stays up",
+   "narration": "The pressure of the atmosphere on the surface of the mercury in the dish pushes the liquid up the tube. The column stops rising when its own weight balances that pressure."
+  },
+  {
+   "type": "bullets",
+   "title": "What happened next",
+   "bullets": [
+    {
+     "term": "Torricelli",
+     "text": "Torricelli described the experiment in a letter to Michelangelo Ricci in 1644, and the result spread through European scientific circles"
+    },
+    {
+     "term": "Blaise Pascal",
+     "text": "Blaise Pascal repeated it with water and wine, and in 1648 his brother-in-law Florin Périer carried a barometer up the Puy de…"
+    },
+    {
+     "term": "atmospheric",
+     "text": "The mercury column fell as he climbed, showing that atmospheric pressure decreases with height"
+    },
+    {
+     "term": "Pascal",
+     "text": "Pascal also compared the experiment on a hilltop with one in the valley at the same time"
+    }
+   ],
+   "src": "What happened next",
+   "narration": "Torricelli described the experiment in a letter to Michelangelo Ricci in 1644, and the result spread through European scientific circles. Blaise Pascal repeated it with water and wine, and in 1648 his brother-in-law Florin Périer carried a barometer up the Puy de Dôme in central France."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and what replaced it",
+   "bullets": [
+    {
+     "term": "Torricelli's",
+     "text": "Torricelli's tube works only because mercury is dense and does not evaporate quickly at room temperature"
+    },
+    {
+     "term": "Water",
+     "text": "Water would require a column more than ten metres high, which is impractical indoors"
+    },
+    {
+     "term": "pressure",
+     "text": "The space above the mercury is not a perfect vacuum because mercury vapour exerts a tiny pressure…"
+    },
+    {
+     "term": "Aneroid",
+     "text": "Aneroid barometers, which use a sealed metal box instead of liquid, replaced mercury instruments in many settings because they are portable and…"
+    }
+   ],
+   "src": "Limits and what replaced it",
+   "narration": "Torricelli's tube works only because mercury is dense and does not evaporate quickly at room temperature. Water would require a column more than ten metres high, which is impractical indoors."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Torricelli described the experiment in a letter to Michelangelo Ricci in ____, and the result spread through European scientific circles.",
+   "answer": "1644 - Torricelli described the experiment in a letter to Michelangelo Ricci in 1644, and the result spread through European scientific circles",
+   "src": "What happened next",
+   "narration": "Torricelli described the experiment in a letter to Michelangelo Ricci in 1644, and the result spread through European scientific circles. Blaise Pascal repeated it with water and wine, and in 1648 his brother-in-law Florin Périer carried a barometer up the Puy de Dôme in central France."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Torricelli's experiment was carried out in Florence in 1643 by Evangelista Torricelli, a pupil of Galileo Galilei",
+    "Galileo had noticed that suction pumps could not raise water more than about ten metres, but he could not explain why",
+    "Torricelli used a glass tube closed at one end, roughly one metre long and about one centimetre wide"
+   ],
+   "narration": "Torricelli's experiment was carried out in Florence in 1643 by Evangelista Torricelli, a pupil of Galileo Galilei. He filled a glass tube about one metre long with mercury, sealed one end, and inverted it into a dish of mercury."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-27 21:52:40",
+  "tries": 3
+ }
+}

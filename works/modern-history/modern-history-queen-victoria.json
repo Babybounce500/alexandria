@@ -1,0 +1,27 @@
+{
+ "id": "modern-history-queen-victoria",
+ "title": "Queen Victoria",
+ "path": [
+  "Modern History",
+  "Queen Victoria"
+ ],
+ "tier": "normal",
+ "markdown": "Queen Victoria (1819-1901) was queen of the United Kingdom of Great Britain and Ireland from 1837 until her death, and empress of India from 1876. She reigned for more than sixty-three years, a span known as the Victorian era, during which Britain became the world's leading industrial and imperial power. Her marriage to her cousin Prince Albert produced nine children who married into many of Europe's royal families.\n\n## A sheltered princess\n\nVictoria was born at Kensington Palace in London, the daughter of Prince Edward, Duke of Kent, and Princess Victoria of Saxe-Coburg-Saalfeld. Her father died when she was eight months old, and she was raised under the strict rules known as the Kensington System, which limited her contact with people outside her mother's household. She studied history, languages, music and drawing, and kept a journal for most of her life. She became heir to the throne after her uncle, the Duke of York, died without surviving children, and she succeeded her uncle King William IV on 20 June 1837, aged eighteen.\n\n## Marriage and family\n\nVictoria married Prince Albert of Saxe-Coburg and Gotha in February 1840 at the Chapel Royal, St James's Palace. The couple had nine children, including Victoria, who married the future German emperor Frederick III, and Albert Edward, who became King Edward VII. Albert took on growing public duties, organised the Great Exhibition of 1851 at the Crystal Palace in Hyde Park, and advised the queen on politics and foreign affairs. His death from typhoid fever at Windsor Castle in December 1861 left Victoria in deep mourning. She wore black for the rest of her life and withdrew from many public appearances, which damaged her popularity for years.\n\n## Empire and politics\n\nVictoria became empress of India on 1 May 1876 under the Royal Titles Act, a move promoted by the Conservative prime minister Benjamin Disraeli. She was proclaimed empress at a grand assembly in Delhi known as the Delhi Durbar, though she did not attend in person. Her reign covered major conflicts including the Crimean War of 1853 to 1856 and the Indian Rebellion of 1857, after which the British government took direct control of India from the East India Company. She worked with ten prime ministers, from Lord Melbourne to Lord Salisbury, and generally favoured Disraeli over his Liberal rival William Gladstone. By the end of her reign the British Empire covered about a quarter of the world's land surface.\n\n## Jubilee and later years\n\nPublic affection for Victoria returned in her later decades. Her Golden Jubilee in 1887 marked fifty years on the throne with a service at Westminster Abbey and a procession through London. The Diamond Jubilee in 1897 celebrated sixty years and included troops from across the empire marching past the queen. She spent increasing amounts of time at Osborne House on the Isle of Wight and at Balmoral Castle in Scotland. She died at Osborne House on 22 January 1901, aged eighty-one, and was buried beside Albert at Frogmore Mausoleum near Windsor. Her son Albert Edward succeeded her as King Edward VII.\n\n## Memory and meaning\n\nVictoria's reign gave its name to an age of industrial growth, scientific change and imperial expansion. She was the first British monarch to travel by train and to be photographed regularly, and her image appeared on coins and stamps across the empire. Her descendants included the German emperor Wilhelm II and Tsarina Alexandra of Russia, linking her family to the royal houses that fought on opposite sides in the First World War. The Victoria Cross, the highest British award for military valour, was instituted in 1856 and named after her.",
+ "related": [
+  "Napoleonic Wars",
+  "Abolitionism",
+  "Suffragettes",
+  "Menelik II",
+  "Battle of Adwa",
+  "World War I"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/person",
+ "created": "2026-12-28 00:48:48",
+ "gate_problems": []
+}

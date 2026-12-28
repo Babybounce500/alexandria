@@ -1,0 +1,237 @@
+{
+ "v": 1,
+ "id": "modern-history-world-war-ii",
+ "title": "World War II",
+ "hook": "World War II was a global conflict fought between 1939 and 1945 involving most of the world’s nations, which were grouped into two opposing military alliances: the Allies and the…",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1939",
+     "label": "global conflict fought between and 1945 involving most of"
+    },
+    {
+     "value": "1935",
+     "label": "Mussolini invaded Ethiopia in and Albania in 1939, while"
+    },
+    {
+     "value": "1940",
+     "label": "In , Germany invaded Denmark and"
+    },
+    {
+     "value": "1941",
+     "label": "In June , Germany launched Operation Barbarossa"
+    },
+    {
+     "value": "1945",
+     "label": "in April and May"
+    }
+   ],
+   "narration": "World War II was a global conflict fought between 1939 and 1945 involving most of the world’s nations, which were grouped into two opposing military alliances: the Allies and the Axis powers."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "World War II",
+   "text": "World War II was a global conflict fought between 1939 and 1945 involving most of the world’s nations, which were grouped into two opposing military alliances: the Allies and the Axis powers",
+   "src": "",
+   "narration": "World War II was a global conflict fought between 1939 and 1945 involving most of the world’s nations, which were grouped into two opposing military alliances: the Allies and the Axis powers."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1939",
+     "what": "World War II was a global conflict fought between 1939 and 1945 involving most of the world’s nations…"
+    },
+    {
+     "when": "1935",
+     "what": "Italy under Benito Mussolini invaded Ethiopia in 1935 and Albania in 1939…"
+    },
+    {
+     "when": "1940",
+     "what": "In 1940, Germany invaded Denmark and Norway, then launched an offensive through the Low Countries and France"
+    },
+    {
+     "when": "1941",
+     "what": "In June 1941, Germany launched Operation Barbarossa, the invasion of the Soviet Union, opening the Eastern Front"
+    },
+    {
+     "when": "1945",
+     "what": "Soviet forces pushed westward through Eastern Europe, reaching Berlin in April and May 1945"
+    },
+    {
+     "when": "1943",
+     "what": "In North Africa, British and Commonwealth forces fought Italian and German troops…"
+    }
+   ],
+   "narration": "World War II was a global conflict fought between 1939 and 1945 involving most of the world’s nations, which were grouped into two opposing military alliances: the Allies and the Axis powers."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "World War II",
+     "text": "World War II was a global conflict fought between 1939 and 1945 involving most of the world’s nations…"
+    },
+    {
+     "term": "Holocaust",
+     "text": "It was the deadliest conflict in human history, marked by total war, the mobilization of civilian economies, the Holocaust…"
+    },
+    {
+     "term": "European",
+     "text": "The war reshaped international borders, ended the dominance of European colonial empires…"
+    }
+   ],
+   "src": "",
+   "narration": "World War II was a global conflict fought between 1939 and 1945 involving most of the world’s nations, which were grouped into two opposing military alliances: the Allies and the Axis powers."
+  },
+  {
+   "type": "bullets",
+   "title": "Origins and outbreak",
+   "bullets": [
+    {
+     "term": "World War",
+     "text": "The Treaty of Versailles, which ended World War I, imposed heavy reparations and territorial losses on Germany, fostering widespread resentment"
+    },
+    {
+     "term": "Adolf Hitler",
+     "text": "In the 1930s, Adolf Hitler and the Nazi Party rose to power in Germany, pursuing rearmament, the annexation of Austria…"
+    },
+    {
+     "term": "Italy",
+     "text": "Italy under Benito Mussolini invaded Ethiopia in 1935 and Albania in 1939, while Japan expanded its empire in East Asia…"
+    },
+    {
+     "term": "Germany",
+     "text": "Germany invaded Poland on 1 September 1939 using combined arms tactics known as blitzkrieg"
+    }
+   ],
+   "src": "Origins and outbreak",
+   "narration": "The Treaty of Versailles, which ended World War I, imposed heavy reparations and territorial losses on Germany, fostering widespread resentment. In the 1930s, Adolf Hitler and the Nazi Party rose to power in Germany, pursuing rearmament, the annexation of Austria, and the occupation of the Sudetenland."
+  },
+  {
+   "type": "bullets",
+   "title": "Expansion of the war",
+   "bullets": [
+    {
+     "term": "Germany",
+     "text": "In 1940, Germany invaded Denmark and Norway, then launched an offensive through the Low Countries and France"
+    },
+    {
+     "term": "British and French",
+     "text": "British and French forces were evacuated from Dunkirk, and France signed an armistice in June 1940"
+    },
+    {
+     "term": "Italy",
+     "text": "Italy entered the war on the side of the Axis and invaded British Somaliland and Egypt"
+    },
+    {
+     "term": "Germany",
+     "text": "Germany began the Battle of Britain, an air campaign intended to gain air superiority over the United Kingdom in preparation for a…"
+    }
+   ],
+   "src": "Expansion of the war",
+   "narration": "In 1940, Germany invaded Denmark and Norway, then launched an offensive through the Low Countries and France. British and French forces were evacuated from Dunkirk, and France signed an armistice in June 1940."
+  },
+  {
+   "type": "bullets",
+   "title": "Major theaters and campaigns",
+   "bullets": [
+    {
+     "term": "bloodiest",
+     "text": "The Eastern Front became the largest and bloodiest theater of the war"
+    },
+    {
+     "term": "Moscow",
+     "text": "The German advance stalled before Moscow in the winter of 1941, and the Soviet victory at Stalingrad in 1943 marked a major…"
+    },
+    {
+     "term": "Soviet",
+     "text": "Soviet forces pushed westward through Eastern Europe, reaching Berlin in April and May 1945"
+    },
+    {
+     "term": "British and Commonwealth",
+     "text": "In North Africa, British and Commonwealth forces fought Italian and German troops, with the Axis surrender in Tunisia in May 1943"
+    }
+   ],
+   "src": "Major theaters and campaigns",
+   "narration": "The Eastern Front became the largest and bloodiest theater of the war. The German advance stalled before Moscow in the winter of 1941, and the Soviet victory at Stalingrad in 1943 marked a major turning point."
+  },
+  {
+   "type": "bullets",
+   "title": "The Holocaust and war crimes",
+   "bullets": [
+    {
+     "term": "Nazi Germany",
+     "text": "Nazi Germany and its collaborators carried out the Holocaust, the systematic genocide of approximately six million Jews…"
+    },
+    {
+     "term": "Victims",
+     "text": "Victims were deported to ghettos and extermination camps equipped with gas chambers, including Auschwitz-Birkenau, Treblinka, and Sobibor"
+    },
+    {
+     "term": "committed",
+     "text": "The Axis powers committed numerous other war crimes and crimes against humanity"
+    },
+    {
+     "term": "Japanese",
+     "text": "Japanese forces were responsible for the Nanjing Massacre, the use of forced labor, and the mistreatment of prisoners of war"
+    }
+   ],
+   "src": "The Holocaust and war crimes",
+   "narration": "Nazi Germany and its collaborators carried out the Holocaust, the systematic genocide of approximately six million Jews, along with the murder of Roma, people with disabilities, Slavs, political dissidents, homosexuals, and other groups."
+  },
+  {
+   "type": "bullets",
+   "title": "Aftermath and legacy",
+   "bullets": [
+    {
+     "term": "Germany",
+     "text": "The war ended with the unconditional surrender of Germany in May 1945 and Japan in September 1945"
+    },
+    {
+     "term": "Germany",
+     "text": "Germany was divided into four occupation zones administered by the United States, the United Kingdom, France, and the Soviet Union"
+    },
+    {
+     "term": "Japan",
+     "text": "Japan was occupied by Allied forces under General Douglas MacArthur"
+    },
+    {
+     "term": "League of Nations",
+     "text": "The United Nations was established in 1945 to replace the League of Nations and promote international cooperation"
+    }
+   ],
+   "src": "Aftermath and legacy",
+   "narration": "The war ended with the unconditional surrender of Germany in May 1945 and Japan in September 1945. Germany was divided into four occupation zones administered by the United States, the United Kingdom, France, and the Soviet Union."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Italy under Benito Mussolini invaded Ethiopia in ____ and Albania in 1939, while Japan expanded its empire in East Asia, invading Manchuria in 1931 and China proper in 1937.",
+   "answer": "1935 - Italy under Benito Mussolini invaded Ethiopia in 1935 and Albania in 1939, while Japan expanded its empire in East Asia, invading Manchuria in 1931 and China proper in 1937",
+   "src": "Origins and outbreak",
+   "narration": "The Treaty of Versailles, which ended World War I, imposed heavy reparations and territorial losses on Germany, fostering widespread resentment. In the 1930s, Adolf Hitler and the Nazi Party rose to power in Germany, pursuing rearmament, the annexation of Austria, and the occupation of the Sudetenland."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "World War II was a global conflict fought between 1939 and 1945 involving most of the world’s nations…",
+    "The Treaty of Versailles, which ended World War I, imposed heavy reparations and territorial losses on Germany, fostering widespread resentment",
+    "In 1940, Germany invaded Denmark and Norway, then launched an offensive through the Low Countries and France"
+   ],
+   "narration": "World War II was a global conflict fought between 1939 and 1945 involving most of the world’s nations, which were grouped into two opposing military alliances: the Allies and the Axis powers."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:13",
+  "tries": 0
+ }
+}

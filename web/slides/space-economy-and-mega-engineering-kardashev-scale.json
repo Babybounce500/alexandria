@@ -1,0 +1,164 @@
+{
+ "v": 1,
+ "id": "space-economy-and-mega-engineering-kardashev-scale",
+ "title": "Kardashev scale",
+ "hook": "The Kardashev scale ranks civilisations by the total energy they can command, from a single planet to an entire galaxy",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1964",
+     "label": "Kardashev proposed it in as a way to search"
+    },
+    {
+     "value": "10",
+     "label": "star, estimated at roughly ^16 watts for Earth, including"
+    },
+    {
+     "value": "18",
+     "label": "use worldwide was about terawatts in the early 2020s"
+    }
+   ],
+   "narration": "The Kardashev scale ranks civilisations by the total energy they can command, from a single planet to an entire galaxy. Soviet astronomer Nikolai Kardashev proposed it in 1964 as a way to search for signs of extraterrestrial technology."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Kardashev scale",
+   "text": "The Kardashev scale ranks civilisations by the total energy they can command, from a single planet to an entire galaxy",
+   "src": "",
+   "narration": "The Kardashev scale ranks civilisations by the total energy they can command, from a single planet to an entire galaxy. Soviet astronomer Nikolai Kardashev proposed it in 1964 as a way to search for signs of extraterrestrial technology."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "civilisations",
+     "text": "The Kardashev scale ranks civilisations by the total energy they can command, from a single planet to an entire galaxy"
+    },
+    {
+     "term": "Soviet",
+     "text": "Soviet astronomer Nikolai Kardashev proposed it in 1964 as a way to search for signs of extraterrestrial technology"
+    },
+    {
+     "term": "technology",
+     "text": "It measures energy use alone, not morality, technology in general, or population size"
+    }
+   ],
+   "src": "",
+   "narration": "The Kardashev scale ranks civilisations by the total energy they can command, from a single planet to an entire galaxy. Soviet astronomer Nikolai Kardashev proposed it in 1964 as a way to search for signs of extraterrestrial technology."
+  },
+  {
+   "type": "bullets",
+   "title": "Three types of civilisation",
+   "bullets": [
+    {
+     "term": "Type",
+     "text": "A Type I civilisation can use all the energy reaching its home planet from its star…"
+    },
+    {
+     "term": "Type II",
+     "text": "A Type II civilisation commands the full output of its star, about 10^26 watts for a Sun-like star…"
+    },
+    {
+     "term": "Type III",
+     "text": "A Type III civilisation uses the energy of an entire galaxy, around 10^37 watts, drawn from billions of stars"
+    },
+    {
+     "term": "Kardashev",
+     "text": "Kardashev defined these as broad orders of magnitude rather than precise milestones"
+    }
+   ],
+   "src": "Three types of civilisation",
+   "narration": "A Type I civilisation can use all the energy reaching its home planet from its star, estimated at roughly 10^16 watts for Earth, including solar, wind, tidal and geothermal power."
+  },
+  {
+   "type": "bullets",
+   "title": "Where humanity stands",
+   "bullets": [
+    {
+     "term": "Humanity",
+     "text": "Humanity has not reached Type I. Total primary energy use worldwide was about 18 terawatts in the early 2020s…"
+    },
+    {
+     "term": "Astronomer Carl Sagan",
+     "text": "Astronomer Carl Sagan later suggested a continuous version of the scale and placed humanity at roughly 0.7 in the early 1970s…"
+    },
+    {
+     "term": "Reaching Type",
+     "text": "Reaching Type I would require harnessing a large share of incoming sunlight and other planetary energy flows, not merely increasing electricity use"
+    }
+   ],
+   "src": "Where humanity stands",
+   "narration": "Humanity has not reached Type I. Total primary energy use worldwide was about 18 terawatts in the early 2020s, far below the planetary total available."
+  },
+  {
+   "type": "bullets",
+   "title": "How the scale is used",
+   "bullets": [
+    {
+     "term": "extraterrestrial",
+     "text": "The scale gives researchers a common language when discussing possible extraterrestrial signals"
+    },
+    {
+     "term": "Type II",
+     "text": "A Type II or Type III civilisation might produce waste heat or other detectable signatures that radio telescopes or infrared surveys could…"
+    },
+    {
+     "term": "Dysonian SETI",
+     "text": "The search for such signatures is sometimes called Dysonian SETI"
+    },
+    {
+     "term": "Critics",
+     "text": "Critics note that a civilisation could remain difficult to detect if it uses energy efficiently or confines its activity to a small…"
+    }
+   ],
+   "src": "How the scale is used",
+   "narration": "The scale gives researchers a common language when discussing possible extraterrestrial signals. A Type II or Type III civilisation might produce waste heat or other detectable signatures that radio telescopes or infrared surveys could spot."
+  },
+  {
+   "type": "bullets",
+   "title": "Criticism and misunderstandings",
+   "bullets": [
+    {
+     "term": "assumptions",
+     "text": "The scale assumes that energy use rises steadily and that expansion is desirable, which reflects particular historical assumptions rather than a law…"
+    },
+    {
+     "term": "civilisation",
+     "text": "It also says nothing about how energy is distributed, whether a civilisation is peaceful, or how it governs itself"
+    },
+    {
+     "term": "Kardashev",
+     "text": "Two civilisations at the same Kardashev level could differ greatly in social organisation"
+    },
+    {
+     "term": "Scholars",
+     "text": "Scholars also point out that the scale was designed for radio-era astronomy and does not account for information processing or other possible…"
+    }
+   ],
+   "src": "Criticism and misunderstandings",
+   "narration": "The scale assumes that energy use rises steadily and that expansion is desirable, which reflects particular historical assumptions rather than a law of development. It also says nothing about how energy is distributed, whether a civilisation is peaceful, or how it governs itself."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Kardashev scale ranks civilisations by the total energy they can command, from a single planet to an entire galaxy",
+    "A Type I civilisation can use all the energy reaching its home planet from its star…",
+    "Humanity has not reached Type I. Total primary energy use worldwide was about 18 terawatts in the early 2020s…"
+   ],
+   "narration": "The Kardashev scale ranks civilisations by the total energy they can command, from a single planet to an entire galaxy. Soviet astronomer Nikolai Kardashev proposed it in 1964 as a way to search for signs of extraterrestrial technology."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:51",
+  "tries": 0,
+  "noquiz": true
+ }
+}

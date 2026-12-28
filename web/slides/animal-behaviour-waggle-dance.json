@@ -1,0 +1,188 @@
+{
+ "v": 1,
+ "id": "animal-behaviour-waggle-dance",
+ "title": "Waggle Dance",
+ "hook": "A honeybee dances inside a dark hive to tell nestmates where to find food, water or a new nest site.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "mid-twentieth century",
+     "label": "when Karl von Frisch decoded the signal"
+    },
+    {
+     "value": "seven hundred and fifty metres",
+     "label": "distance for a one second waggle run"
+    },
+    {
+     "value": "one thousand five hundred metres",
+     "label": "distance for a two second waggle run"
+    },
+    {
+     "value": "fifty metres",
+     "label": "range for the round dance instead of waggle dance"
+    },
+    {
+     "value": "1973",
+     "label": "year von Frisch shared the Nobel Prize"
+    },
+    {
+     "value": "1920s",
+     "label": "decade von Frisch began experiments with marked bees"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "How the dance encodes direction",
+   "steps": [
+    {
+     "head": "Food toward sun",
+     "text": "Bee faces straight up on the vertical honeycomb."
+    },
+    {
+     "head": "Food at angle",
+     "text": "She dances at the same angle to the right of vertical."
+    },
+    {
+     "head": "Night or cloud",
+     "text": "Bees orient by polarised light detected with compound eyes."
+    },
+    {
+     "head": "Followers",
+     "text": "Other bees touch the dancer with antennae and sense vibrations."
+    }
+   ],
+   "src": "How the dance encodes direction"
+  },
+  {
+   "type": "process",
+   "title": "How the dance encodes distance",
+   "steps": [
+    {
+     "head": "Longer run",
+     "text": "The longer the straight waggle run, the farther away the target."
+    },
+    {
+     "head": "One second",
+     "text": "Signals a source roughly seven hundred and fifty metres away."
+    },
+    {
+     "head": "Two seconds",
+     "text": "Points to a source about one thousand five hundred metres away."
+    },
+    {
+     "head": "Close source",
+     "text": "Within roughly fifty metres, bees perform a round dance instead."
+    },
+    {
+     "head": "Quality",
+     "text": "A richer source produces more vigorous waggling and more repeated circuits."
+    }
+   ],
+   "src": "How the dance encodes distance"
+  },
+  {
+   "type": "process",
+   "title": "Recruitment and decision-making",
+   "steps": [
+    {
+     "head": "Watch dance",
+     "text": "Foragers leave the hive and search along the indicated direction and distance."
+    },
+    {
+     "head": "Pinpoint spot",
+     "text": "They use landmarks and odour to find the exact location."
+    },
+    {
+     "head": "Amplify",
+     "text": "A successful bee may return and dance herself, amplifying the signal."
+    },
+    {
+     "head": "New home",
+     "text": "Scout bees dance for potential cavities when a swarm needs a home."
+    },
+    {
+     "head": "Choose site",
+     "text": "The site attracting the most dancers and repeated visits is usually chosen."
+    }
+   ],
+   "src": "Recruitment and decision-making"
+  },
+  {
+   "type": "bullets",
+   "title": "Von Frisch and the controversy",
+   "bullets": [
+    {
+     "term": "Karl von Frisch",
+     "text": "An Austrian ethologist who worked out the meaning of the dance from the 1920s onward."
+    },
+    {
+     "term": "Nobel Prize",
+     "text": "He shared the Nobel Prize in Physiology or Medicine in 1973."
+    },
+    {
+     "term": "Controversy",
+     "text": "Some researchers argued odour alone could guide recruits to a food source."
+    },
+    {
+     "term": "Controlled studies",
+     "text": "Artificial feeders and manipulated dance angles showed bees use directional information."
+    }
+   ],
+   "src": "Von Frisch and the controversy"
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and misunderstandings",
+   "bullets": [
+    {
+     "term": "Not a map",
+     "text": "The dance is not a map with symbols and is not human language."
+    },
+    {
+     "term": "Worker honeybees",
+     "text": "Only worker honeybees of the genus Apis perform it; bumblebees do not."
+    },
+    {
+     "term": "Outdated",
+     "text": "The signal degrades over time, so late dancers may give outdated information."
+    },
+    {
+     "term": "Colony adjusts",
+     "text": "The colony relies on the most recent arrivals for current information."
+    }
+   ],
+   "src": "Limits and misunderstandings"
+  },
+  {
+   "type": "quiz",
+   "question": "What does the duration of the straight waggle run encode?",
+   "choices": [
+    "Direction",
+    "Distance",
+    "Food quality",
+    "Time of day"
+   ],
+   "answer": "The duration of the straight waggle run encodes distance to the target.",
+   "src": "How the dance encodes distance"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The waggle dance encodes direction by angle and distance by run duration.",
+    "Bees use the dance to recruit nestmates and make collective decisions about food or nest sites.",
+    "Karl von Frisch decoded the dance and shared the 1973 Nobel Prize for this discovery."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:37:50",
+  "tries": 2
+ }
+}

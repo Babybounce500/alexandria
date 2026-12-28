@@ -1,0 +1,25 @@
+{
+ "id": "birds-and-ornithology-kea",
+ "title": "Kea",
+ "path": [
+  "Birds and Ornithology",
+  "Remarkable Species",
+  "Kea"
+ ],
+ "tier": "normal",
+ "markdown": "The kea (*Nestor notabilis*) is a large olive-green parrot that lives only in the South Island of New Zealand, mainly above the tree line. It is the world's only alpine parrot, nesting in rocky crevices and foraging among snowfields and scree. Its bold curiosity and skill at solving mechanical puzzles have made it famous among birds.\n\n## Appearance and body\n\nAn adult kea measures about forty-six centimetres from beak to tail and weighs roughly eight hundred grams to one kilogram. Its plumage is mostly olive green, with bright orange feathers under the wings that flash in flight. The upper beak is long, sharply curved and pointed, suited to prising apart bark, soil and rubbish. The feet have two toes forward and two back, giving a strong grip on branches and rock faces. Juveniles have a pale yellow ring around the eye and a yellow cere at the base of the beak, features that fade as the bird matures.\n\n## Food and foraging\n\nKea are omnivores and eat almost anything they can reach. They dig for grubs and roots, strip bark to find insects, eat berries and leaves, and scavenge dead animals. In the mountains they sometimes attack nestlings and eggs of other birds, and there are documented cases of kea pecking at sheep to reach fat around the kidneys, though healthy adult sheep are rarely killed. They learn new foods by watching each other, and a discovery by one bird can spread quickly through a flock. Their strong beak lets them open containers that defeat many other birds.\n\n## Curiosity and problem solving\n\nKea investigate unfamiliar objects by pulling, biting and pushing them, often in groups. In controlled tests they have opened boxes with multiple steps, chosen the correct tool to reach food, and worked together so that one bird holds a tray while another pulls a string. They appear to learn from watching other kea succeed, and they remember solutions for weeks. This behaviour is linked to their harsh habitat, where food is scattered and hard to reach, and to their long period of dependence on parents, which gives juveniles time to explore.\n\n## Breeding and nesting\n\nKea nest in crevices among boulders or in hollows under fallen logs, lining the site with moss and lichen. The female lays two to four white eggs and incubates them for about three weeks while the male brings food. Chicks stay in the nest for roughly thirteen weeks and are fed by both parents. Family groups remain together after fledging, and young birds join loose flocks that roam the mountains. Breeding success depends on the weather and on food supply, and in poor years many pairs do not attempt to nest.\n\n## People and threats\n\nEarly European settlers shot kea because of the attacks on sheep, and a government bounty ran from the nineteenth century until 1970. The species has been protected since 1986, and the Department of Conservation lists it as Nationally Endangered. Lead poisoning from old building nails and flashings is a major cause of death, and kea are also killed by cars and by predators such as stoats and possums. Tourists often feed them, which teaches the birds to approach vehicles and damages their health. Research stations in Arthur's Pass and Fiordland study their intelligence and population trends.",
+ "related": [
+  "Kiwi (Bird)",
+  "Bearded Vulture",
+  "Tawny Frogmouth",
+  "Dipper (Bird)",
+  "Alpine Club"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 18:47:37",
+ "gate_problems": []
+}

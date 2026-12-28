@@ -1,0 +1,25 @@
+{
+ "id": "idioms-wordplay-and-language-curiosities-dord",
+ "title": "Dord",
+ "path": [
+  "Idioms, Wordplay and Language Curiosities",
+  "Words and Sayings",
+  "Dord"
+ ],
+ "tier": "normal",
+ "markdown": "Dord is a ghost word, a dictionary entry that never existed as an English word. It appeared in the second edition of Webster's New International Dictionary in 1934 as a noun meaning density. Its entry was the result of a misread note on a filing card, and it stayed in print for thirteen years before editors removed it.\n\n## How dord entered the dictionary\n\nThe word came from a note written by an editor at G. and C. Merriam Company in Springfield, Massachusetts. The note said \"D or d,\" meaning that the capital letter D and the lowercase d should both be listed as abbreviations for density. A later editor read the phrase as a single headword, \"Dord,\" and assigned it a part of speech and a definition. The entry appeared in the 1934 second edition of Webster's New International Dictionary. It was not based on any use by writers or speakers, and no example sentence accompanied it. The mistake passed through the dictionary's proofreading stages without being caught.\n\n## What the entry looked like\n\nThe dictionary printed \"Dord\" as a noun and defined it as density, with a note that it was used in physics and chemistry. It occupied its own column between \"Dorcopsis,\" a genus of wallabies, and \"Dore,\" a variant spelling of dory, a kind of fish. Readers had no way to tell from the page that the word was an error. The entry carried the authority of a major reference work, and nothing in its typography marked it as doubtful. It remained in the dictionary through reprints until an editor noticed the anomaly in 1947 and took it out.\n\n## Ghost words and how they happen\n\nDord belongs to a small class of dictionary errors known as ghost words, entries created by misreading, miscopying or typesetting mistakes rather than by actual use. Another example is \"syllabus,\" which entered Latin through a misreading of an older Greek word in a manuscript. Dictionary makers rely on quotation files and reading programmes, but a single misread card can survive if no one checks it against real examples. The dord case shows how an internal filing instruction can become a published definition when the chain of verification breaks. Once printed, such an error can persist because later editors assume earlier editors checked it.\n\n## Why the mistake lasted\n\nThe entry survived for thirteen years because dictionary staff did not routinely compare every entry against new evidence, and because the definition sounded plausible. Density is a real scientific term, and D as its abbreviation was believable enough. No reader appears to have written in to challenge it during those years. When the error was finally removed, the dictionary did not issue a public correction. The story became known later through accounts by dictionary editors and language writers, who used it as an example of how reference works can carry human mistakes into print.\n\n## What dord means now\n\nDord is no longer in current dictionaries, but it survives in books about language errors and in discussions of lexicography, the practice of making dictionaries. It is often cited alongside other ghost words to show that even large scholarly works contain accidents. The case is useful because it is documented: editors know when the card was written, when the dictionary was published and when the word was deleted. It reminds readers that a dictionary records decisions made by people, not a pure list of words that exist in the wild.",
+ "related": [
+  "Ghost Word",
+  "Fictitious Entry",
+  "Oxford English Dictionary"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/curiosity-legend",
+ "created": "2026-12-28 00:01:14",
+ "gate_problems": []
+}

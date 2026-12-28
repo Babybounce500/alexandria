@@ -1,0 +1,27 @@
+{
+ "id": "privacy-security-standards-and-it-governance-information-privacy",
+ "title": "Information privacy",
+ "path": [
+  "Privacy, Security Standards and IT Governance",
+  "Information privacy"
+ ],
+ "tier": "normal",
+ "markdown": "Information privacy is the right of a person to control how personal information about them is collected, used and shared. Personal information includes names, addresses, identification numbers, health records and online behaviour. The right applies to information held by governments, companies and other organisations, and it is distinct from the broader right to privacy over one's body, home and correspondence.\n\n## What counts as personal information\n\nPersonal information is any detail that identifies a living person or could identify them when combined with other facts. A name alone may not be enough, but a name paired with a date of birth or an identification number usually is. Online identifiers such as an internet protocol address, a cookie identifier or a device serial number can also count, especially when they are linked to a profile. Information that has been stripped of direct identifiers may still be personal if re-identification remains possible. Public records, such as a court judgment naming a party, are personal information even though they are accessible to anyone. Anonymous statistics about a whole population do not count, because no individual can be singled out.\n\n## How control works in practice\n\nControl begins with notice: an organisation tells a person what information it wants and why. Consent means the person agrees freely, without pressure, and can withdraw that agreement later. Purpose limitation means the information may be used only for the reason it was collected, so a shop that gathers an email address for a receipt cannot later sell it to a marketer. Data minimisation requires collecting no more than necessary. A person may ask to see their information, correct mistakes or request deletion. These steps are often set out in a privacy notice, which should be written in plain language rather than legal jargon.\n\n## Where the idea came from\n\nThe modern idea took shape in the late nineteenth century, when American lawyers Samuel Warren and Louis Brandeis argued that new technologies such as instant photography and newspapers threatened a person's right to be let alone. In the 1970s, governments turned that principle into rules about records held by computers. The United States passed the Privacy Act of 1974, which limited how federal agencies could collect and disclose personal information and gave people a right to see and correct their own files. The Council of Europe followed with Convention 108 in 1981, the first binding international treaty on data protection. These laws replaced an earlier assumption that any information an organisation lawfully held was its to use as it wished.\n\n## Real cases compared\n\nThe European Union's General Data Protection Regulation, in force since 2018, applies to any organisation handling information about people in the EU and allows fines of up to four per cent of global turnover. California's Consumer Privacy Act, effective from 2020, gives state residents the right to know what information a business holds about them and to opt out of its sale. India's Digital Personal Data Protection Act, passed in 2023, creates a data protection board and sets rules for both public and private bodies. The EU regime is broader in reach and stricter on consent, while the California law focuses on the sale of information and the Indian law gives the government wide exemptions for state functions.\n\n## Criticism and open questions\n\nBusinesses say that differing rules across countries raise costs and make it hard to operate a single service worldwide. Privacy advocates argue that consent notices are too long to read and that people rarely have a real choice when refusing means losing access to a service. It is also unclear how the right applies to information about one person that reveals details about another, such as a family medical history. Artificial intelligence systems that infer sensitive traits from ordinary behaviour add another uncertainty, because the person never provided the information directly. No settled answer exists yet on how long organisations may keep information for future research or how strongly children can consent on their own.",
+ "related": [
+  "Right to privacy",
+  "Privacy law",
+  "California Consumer Privacy Act",
+  "Privacy by design",
+  "Differential privacy",
+  "Privacy-enhancing technologies"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-28 01:03:10",
+ "gate_problems": []
+}

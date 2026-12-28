@@ -1,0 +1,149 @@
+{
+ "v": 1,
+ "id": "wine-beer-and-spirits-lambic",
+ "title": "Lambic",
+ "hook": "Lambic is a Belgian beer fermented by wild yeasts and bacteria drawn from the open air rather than by a cultured yeast added by the brewer",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Lambic",
+   "text": "Lambic is a Belgian beer fermented by wild yeasts and bacteria drawn from the open air rather than by a cultured yeast added by the brewer",
+   "src": "",
+   "narration": "Lambic is a Belgian beer fermented by wild yeasts and bacteria drawn from the open air rather than by a cultured yeast added by the brewer."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Lambic",
+     "text": "Lambic is a Belgian beer fermented by wild yeasts and bacteria drawn from the open air rather than by a cultured yeast…"
+    },
+    {
+     "term": "Pajottenland",
+     "text": "It is made mainly in the Pajottenland, the rolling countryside southwest of Brussels, and in parts of the Brussels region itself"
+    },
+    {
+     "term": "fermentation",
+     "text": "The defining feature is spontaneous fermentation, in which the cooled wort is left exposed to the local microflora before ageing in wooden…"
+    }
+   ],
+   "src": "",
+   "narration": "Lambic is a Belgian beer fermented by wild yeasts and bacteria drawn from the open air rather than by a cultured yeast added by the brewer."
+  },
+  {
+   "type": "bullets",
+   "title": "The brewing process",
+   "bullets": [
+    {
+     "term": "Brewers",
+     "text": "Brewers mash malted barley together with unmalted wheat, which makes up roughly a third of the grain bill"
+    },
+    {
+     "term": "Hops",
+     "text": "Hops are aged for several years so that their bitterness fades while their preservative effect remains"
+    },
+    {
+     "term": "coolship",
+     "text": "After boiling, the liquid is cooled in a shallow, open vessel called a coolship…"
+    },
+    {
+     "term": "Yeasts",
+     "text": "Yeasts and bacteria settle into the liquid from the surrounding environment"
+    }
+   ],
+   "src": "The brewing process",
+   "narration": "Brewers mash malted barley together with unmalted wheat, which makes up roughly a third of the grain bill. Hops are aged for several years so that their bitterness fades while their preservative effect remains."
+  },
+  {
+   "type": "bullets",
+   "title": "What lives in the beer",
+   "bullets": [
+    {
+     "term": "microorganisms",
+     "text": "The fermentation is carried out by a succession of microorganisms rather than a single yeast strain"
+    },
+    {
+     "term": "Saccharomyces",
+     "text": "Saccharomyces cerevisiae begins the main fermentation, followed by Brettanomyces bruxellensis and Brettanomyces lambicus, which slowly consume complex sugars and add earthy…"
+    },
+    {
+     "term": "Pediococcus",
+     "text": "Pediococcus damnosus and Lactobacillus species produce lactic acid, giving the beer its sharp tartness"
+    },
+    {
+     "term": "Because",
+     "text": "Because each brewery draws air from a different location, the microbial mix varies from cellar to cellar…"
+    }
+   ],
+   "src": "What lives in the beer",
+   "narration": "The fermentation is carried out by a succession of microorganisms rather than a single yeast strain. Saccharomyces cerevisiae begins the main fermentation, followed by Brettanomyces bruxellensis and Brettanomyces lambicus, which slowly consume complex sugars and add earthy, leathery notes."
+  },
+  {
+   "type": "bullets",
+   "title": "Styles and blending",
+   "bullets": [
+    {
+     "term": "Young",
+     "text": "Young lambic is still, cloudy and sharply sour"
+    },
+    {
+     "term": "fermentation",
+     "text": "When bottled with added sugar and yeast it undergoes a second fermentation and becomes gueuze, a sparkling blend usually made from one-…"
+    },
+    {
+     "term": "Fruit",
+     "text": "Fruit lambics are made by adding whole fruit during maturation; traditional kriek uses sour cherries, while framboise uses raspberries"
+    },
+    {
+     "term": "producers",
+     "text": "Some producers sweeten the finished beer for export, creating a milder, filtered product"
+    }
+   ],
+   "src": "Styles and blending",
+   "narration": "Young lambic is still, cloudy and sharply sour. When bottled with added sugar and yeast it undergoes a second fermentation and becomes gueuze, a sparkling blend usually made from one-, two- and three-year-old lambics."
+  },
+  {
+   "type": "bullets",
+   "title": "Place and protection",
+   "bullets": [
+    {
+     "term": "Pajottenland",
+     "text": "The Senne valley and the Pajottenland provide the climate and airborne flora that brewers credit for the beer’s character"
+    },
+    {
+     "term": "Around Brussels",
+     "text": "Around Brussels, breweries such as Cantillon have worked in the same buildings for more than a century…"
+    },
+    {
+     "term": "European Union",
+     "text": "European Union rules protect the names lambic, gueuze and kriek as traditional specialities…"
+    },
+    {
+     "term": "Lambic",
+     "text": "Lambic remains a small-scale product beside industrial lagers, but it has influenced sour-beer brewing far beyond Belgium"
+    }
+   ],
+   "src": "Place and protection",
+   "narration": "The Senne valley and the Pajottenland provide the climate and airborne flora that brewers credit for the beer’s character. Around Brussels, breweries such as Cantillon have worked in the same buildings for more than a century, and other historic producers are found in towns including Beersel and Dworm."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Lambic is a Belgian beer fermented by wild yeasts and bacteria drawn from the open air rather than by a cultured yeast…",
+    "Brewers mash malted barley together with unmalted wheat, which makes up roughly a third of the grain bill",
+    "The fermentation is carried out by a succession of microorganisms rather than a single yeast strain"
+   ],
+   "narration": "Lambic is a Belgian beer fermented by wild yeasts and bacteria drawn from the open air rather than by a cultured yeast added by the brewer."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:55",
+  "tries": 0,
+  "noquiz": true
+ }
+}

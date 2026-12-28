@@ -1,0 +1,181 @@
+{
+ "v": 1,
+ "id": "catholicism-catholic-liturgy-and-mass",
+ "title": "Catholic Liturgy and Mass",
+ "hook": "Catholic liturgy is the public worship of the Church, centered on the Mass.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Liturgy in brief",
+   "facts": [
+    {
+     "value": "1962",
+     "label": "The 1962 Roman Missal may be used under specific permissions"
+    },
+    {
+     "value": "1960s",
+     "label": "Liturgical reforms in the 1960s"
+    },
+    {
+     "value": "Paul VI",
+     "label": "Mass of Paul VI celebrated mainly in vernacular languages"
+    }
+   ],
+   "narration": "The 1962 Roman Missal may be used under specific permissions granted by the Holy See. Liturgical reforms in the 1960s introduced the Mass of Paul VI. That Mass was celebrated primarily in vernacular languages while retaining the Latin editio typica."
+  },
+  {
+   "type": "timeline",
+   "title": "History and development",
+   "events": [
+    {
+     "when": "fourth century",
+     "what": "Distinct liturgical traditions emerged in Rome, Alexandria, Antioch, and Milan"
+    },
+    {
+     "when": "sixteenth century",
+     "what": "Pope Pius V issued a revised Roman Missal after the Council of Trent"
+    },
+    {
+     "when": "1960s",
+     "what": "Reforms after the Second Vatican Council introduced the Mass of Paul VI"
+    }
+   ],
+   "src": "History and development",
+   "narration": "By the fourth century, distinct liturgical traditions had emerged in major Christian centers such as Rome, Alexandria, Antioch, and Milan. After the Council of Trent in the sixteenth century, Pope Pius V issued a revised Roman Missal. Reforms following the Second Vatican Council in the 1960s introduced the Mass of Paul VI."
+  },
+  {
+   "type": "process",
+   "title": "Structure of the Mass",
+   "steps": [
+    {
+     "head": "Liturgy of the Word",
+     "text": "Readings from the Old and New Testaments, a homily, and the universal prayer are included."
+    },
+    {
+     "head": "Eucharistic Prayer",
+     "text": "The Eucharistic Prayer includes the institution narrative, anamnesis, epiclesis, and doxology."
+    },
+    {
+     "head": "Holy Communion",
+     "text": "The Liturgy of the Eucharist culminates in Holy Communion."
+    }
+   ],
+   "src": "Structure of the Mass",
+   "narration": "The Mass has two principal parts, the Liturgy of the Word and the Liturgy of the Eucharist. The Liturgy of the Word includes readings, a responsorial psalm, and a homily. The Eucharistic Prayer includes the institution narrative, and the Liturgy of the Eucharist culminates in Holy Communion."
+  },
+  {
+   "type": "bullets",
+   "title": "Liturgical books and rites",
+   "bullets": [
+    {
+     "term": "Roman Missal",
+     "text": "The principal liturgical book for the Mass is the Roman Missal."
+    },
+    {
+     "term": "Lectionary",
+     "text": "The Lectionary provides the scriptural readings arranged according to the liturgical calendar."
+    },
+    {
+     "term": "Byzantine",
+     "text": "The Church also recognizes Eastern Catholic rites, including the Byzantine, Alexandrian, and Antiochene traditions."
+    }
+   ],
+   "src": "Liturgical books and rites",
+   "narration": "The principal liturgical book for the Mass is the Roman Missal. The Lectionary provides the scriptural readings arranged according to the liturgical calendar. The Church also recognizes Eastern Catholic rites, including the Byzantine rite."
+  },
+  {
+   "type": "list",
+   "title": "Liturgical year and calendar",
+   "items": [
+    {
+     "label": "Advent",
+     "text": "a season that uses violet vestments."
+    },
+    {
+     "label": "Lent",
+     "text": "a season that also uses violet vestments."
+    },
+    {
+     "label": "Christmas",
+     "text": "a season with white vestments, the color used for Christmas and Easter."
+    },
+    {
+     "label": "Ordinary Time",
+     "text": "a season with green vestments."
+    }
+   ],
+   "src": "Liturgical year and calendar",
+   "narration": "Catholic liturgy follows an annual cycle that commemorates the life, death, and resurrection of Christ. The seasons include Advent, Christmas, Lent, and Easter. Vestments change in color, so white is used for Christmas and Easter."
+  },
+  {
+   "type": "bullets",
+   "title": "Ministers and participation",
+   "bullets": [
+    {
+     "term": "priest",
+     "text": "The ordinary minister of the Eucharist is a validly ordained priest."
+    },
+    {
+     "term": "Deacons",
+     "text": "Deacons assist at the altar, proclaim the Gospel, and may distribute Holy Communion."
+    },
+    {
+     "term": "Active participation",
+     "text": "Active participation refers to the full, conscious, and active involvement of the faithful."
+    }
+   ],
+   "src": "Ministers and participation",
+   "narration": "The ordinary minister of the Eucharist is a validly ordained priest. Deacons assist at the altar, proclaim the Gospel, and may distribute Holy Communion. Active participation refers to the full, conscious, and active involvement of the faithful."
+  },
+  {
+   "type": "compare",
+   "title": "Music and sacred art",
+   "columns": [
+    {
+     "head": "Gregorian chant",
+     "points": [
+      "takes pride of place in the Roman Rite",
+      "polyphonic Mass settings developed from the medieval period onward"
+     ]
+    },
+    {
+     "head": "Sacred vessels",
+     "points": [
+      "include the chalice, paten, ciborium, and monstrance",
+      "are typically made of precious metals"
+     ]
+    }
+   ],
+   "src": "Music and sacred art",
+   "narration": "Music has long been integral to Catholic liturgy. Gregorian chant has traditionally taken pride of place in the Roman Rite. Sacred vessels used in the Mass include the chalice, paten, ciborium, and monstrance, typically made of precious metals."
+  },
+  {
+   "type": "quiz",
+   "question": "Who is the ordinary minister of the Eucharist?",
+   "choices": [
+    "A validly ordained priest",
+    "A lay reader",
+    "A deacon"
+   ],
+   "answer": "A validly ordained priest, who acts in persona Christi during the consecration.",
+   "src": "Ministers and participation",
+   "narration": "The question asks who is the ordinary minister of the Eucharist. The ordinary minister is a validly ordained priest. The priest acts in persona Christi during the consecration."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Mass is a memorial sacrifice and sacramental presence of Christ.",
+    "The liturgical year moves through Advent, Christmas, Lent, and Easter.",
+    "Active participation means the full, conscious, and active involvement of the faithful."
+   ],
+   "narration": "The Mass is a memorial sacrifice and sacramental presence of Christ. The liturgical year moves through Advent, Christmas, Lent, and Easter. Active participation means the full, conscious, and active involvement of the faithful."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:11",
+  "tries": 1
+ }
+}

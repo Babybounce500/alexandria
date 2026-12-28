@@ -1,0 +1,36 @@
+name: Report an error in an article
+description: Something is wrong in an existing article (fact, date, name, wording)
+title: "[Error] "
+labels: ["article-error"]
+body:
+  - type: input
+    id: article_id
+    attributes:
+      label: Article ID
+      description: Shown on the article page, e.g. "draisine". Leave empty if unknown.
+    validations:
+      required: false
+  - type: input
+    id: url
+    attributes:
+      label: Page URL
+      description: Link to the article on the site
+    validations:
+      required: false
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: Quote the sentence and say what is incorrect
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A source that shows the correct information (title, publisher, year, link)
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: Do not paste API keys, tokens or private file paths in this issue.

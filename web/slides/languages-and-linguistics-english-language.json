@@ -1,0 +1,226 @@
+{
+ "v": 1,
+ "id": "languages-and-linguistics-english-language",
+ "title": "English language",
+ "hook": "English is a West Germanic language spoken as a first language by about 380 million people and as a second language by more than a billion others",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "380",
+     "label": "first language by about million people and as a"
+    },
+    {
+     "value": "1066",
+     "label": "The Norman conquest of made French the language of"
+    },
+    {
+     "value": "1476",
+     "label": "by William Caxton in , which fixed spellings and"
+    },
+    {
+     "value": "1450",
+     "label": "Between and 1700, English pronunciation changed"
+    },
+    {
+     "value": "1611",
+     "label": "James Bible, published in , wrote in Early Modern"
+    }
+   ],
+   "narration": "English is a West Germanic language spoken as a first language by about 380 million people and as a second language by more than a billion others."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "English language",
+   "text": "English is a West Germanic language spoken as a first language by about 380 million people and as a second language by more than a billion others",
+   "src": "",
+   "narration": "English is a West Germanic language spoken as a first language by about 380 million people and as a second language by more than a billion others."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1066",
+     "what": "The Norman conquest of 1066 made French the language of the English court…"
+    },
+    {
+     "when": "1476",
+     "what": "The period ended with the introduction of printing by William Caxton in 1476…"
+    },
+    {
+     "when": "1450",
+     "what": "Between 1450 and 1700, English pronunciation changed sharply in what linguists call the Great Vowel Shift…"
+    },
+    {
+     "when": "1611",
+     "what": "William Shakespeare and the translators of the King James Bible, published in 1611, wrote in Early Modern English…"
+    }
+   ],
+   "narration": "English is a West Germanic language spoken as a first language by about 380 million people and as a second language by more than a billion others."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "English",
+     "text": "English is a West Germanic language spoken as a first language by about 380 million people and as a second language by…"
+    },
+    {
+     "term": "England",
+     "text": "It began in early medieval England and is now the most widely used language in the world…"
+    }
+   ],
+   "src": "",
+   "narration": "English is a West Germanic language spoken as a first language by about 380 million people and as a second language by more than a billion others."
+  },
+  {
+   "type": "bullets",
+   "title": "Old English and its roots",
+   "bullets": [
+    {
+     "term": "English",
+     "text": "English arrived in Britain with Germanic settlers from what are now northern Germany and Denmark during the fifth century"
+    },
+    {
+     "term": "Angles",
+     "text": "Their dialects, spoken by the Angles, Saxons and Jutes, displaced most Celtic speech in the lowlands and formed Old English…"
+    },
+    {
+     "term": "Beowulf",
+     "text": "The epic poem Beowulf, composed between the seventh and tenth centuries, survives in the West Saxon dialect"
+    },
+    {
+     "term": "Old English",
+     "text": "Old English absorbed some Norse words after Viking raids and settlement from the late eighth century, especially in the north and east…"
+    }
+   ],
+   "src": "Old English and its roots",
+   "narration": "English arrived in Britain with Germanic settlers from what are now northern Germany and Denmark during the fifth century. Their dialects, spoken by the Angles, Saxons and Jutes, displaced most Celtic speech in the lowlands and formed Old English, a language with four cases, three grammatical genders and a vocabulary largely Germanic."
+  },
+  {
+   "type": "bullets",
+   "title": "Norman French and Middle English",
+   "bullets": [
+    {
+     "term": "French",
+     "text": "The Norman conquest of 1066 made French the language of the English court, law and aristocracy for roughly three centuries…"
+    },
+    {
+     "term": "French",
+     "text": "When English re-emerged in writing during the fourteenth century, it had lost many inflections and borrowed thousands of French words, including court…"
+    },
+    {
+     "term": "Geoffrey Chaucer",
+     "text": "Geoffrey Chaucer wrote The Canterbury Tales in Middle English around the 1380s, using a London-based dialect that helped shape later written English"
+    },
+    {
+     "term": "William Caxton",
+     "text": "The period ended with the introduction of printing by William Caxton in 1476, which fixed spellings and spread a single written standard"
+    }
+   ],
+   "src": "Norman French and Middle English",
+   "narration": "The Norman conquest of 1066 made French the language of the English court, law and aristocracy for roughly three centuries, while English remained the speech of most people."
+  },
+  {
+   "type": "bullets",
+   "title": "Early Modern English and expansion",
+   "bullets": [
+    {
+     "term": "Between",
+     "text": "Between 1450 and 1700, English pronunciation changed sharply in what linguists call the Great Vowel Shift…"
+    },
+    {
+     "term": "William Shakespeare",
+     "text": "William Shakespeare and the translators of the King James Bible, published in 1611, wrote in Early Modern English…"
+    },
+    {
+     "term": "English",
+     "text": "From the seventeenth century, English spread to Ireland, North America, the Caribbean and South Asia through settlement, trade and colonial rule"
+    },
+    {
+     "term": "North American",
+     "text": "In each place it absorbed local words: hickory and raccoon from North American languages, bungalow and shampoo from South Asian languages"
+    }
+   ],
+   "src": "Early Modern English and expansion",
+   "narration": "Between 1450 and 1700, English pronunciation changed sharply in what linguists call the Great Vowel Shift, while printing and the Protestant Reformation spread a common written form."
+  },
+  {
+   "type": "bullets",
+   "title": "Global English today",
+   "bullets": [
+    {
+     "term": "English",
+     "text": "English is now an official language of India, Nigeria, Singapore and many other states, often alongside indigenous languages"
+    },
+    {
+     "term": "United States",
+     "text": "In countries such as the United States, Australia and Canada it is the dominant language though not always designated official by national…"
+    },
+    {
+     "term": "United Nations",
+     "text": "It is the working language of the United Nations, the International Civil Aviation Organization and much of academic publishing"
+    },
+    {
+     "term": "Non-native",
+     "text": "Non-native speakers now outnumber native speakers, and regional varieties such as Nigerian English…"
+    }
+   ],
+   "src": "Global English today",
+   "narration": "English is now an official language of India, Nigeria, Singapore and many other states, often alongside indigenous languages. In countries such as the United States, Australia and Canada it is the dominant language though not always designated official by national law."
+  },
+  {
+   "type": "bullets",
+   "title": "English and its relatives",
+   "bullets": [
+    {
+     "term": "English",
+     "text": "English belongs to the Germanic branch of the Indo-European language family, making Dutch and German its closest major relatives…"
+    },
+    {
+     "term": "Celtic",
+     "text": "It is not related to the Celtic languages once spoken across Britain, nor to Basque, Finnish or Hungarian…"
+    },
+    {
+     "term": "Scots",
+     "text": "Scots, spoken in parts of Scotland, developed from the same Northumbrian Old English as modern English but is usually treated as a…"
+    },
+    {
+     "term": "English",
+     "text": "The idea that English is a pure or logically superior language has no basis in linguistics…"
+    }
+   ],
+   "src": "English and its relatives",
+   "narration": "English belongs to the Germanic branch of the Indo-European language family, making Dutch and German its closest major relatives, though centuries of borrowing have left English with a large Romance vocabulary."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The Norman conquest of ____ made French the language of the English court, law and aristocracy for roughly three centuries, while English remained the speech of most people.",
+   "answer": "1066 - The Norman conquest of 1066 made French the language of the English court, law and aristocracy for roughly three centuries, while English remained the speech of most people",
+   "src": "Norman French and Middle English",
+   "narration": "The Norman conquest of 1066 made French the language of the English court, law and aristocracy for roughly three centuries, while English remained the speech of most people."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "English is a West Germanic language spoken as a first language by about 380 million people and as a second language by…",
+    "English arrived in Britain with Germanic settlers from what are now northern Germany and Denmark during the fifth century",
+    "The Norman conquest of 1066 made French the language of the English court, law and aristocracy for roughly three centuries…"
+   ],
+   "narration": "English is a West Germanic language spoken as a first language by about 380 million people and as a second language by more than a billion others."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:51:40",
+  "tries": 0,
+  "noquiz": false
+ }
+}

@@ -25,6 +25,8 @@ def validate(topics, cat):
     have = {}; cid = {w["id"] for w in cat}
     for w in cat:
         if w.get("ext"): continue          # bereits eingetragene Ausbauthemen sind keine Dubletten ihrer selbst
+        if w.get("import") and not w["import"].get("extra"):   # Import-Themen (alex_import_daniel.py): nur exakter Titel zaehlt, Klammerzusatz = Begriffsklaerung (z. B. Monopoly (Economics))
+            have[key(w["title"], True)] = w["title"]; continue
         have[key(w["title"])] = w["title"]; have[key(w["title"], True)] = w["title"]
     ex = [(t, set(k.split())) for k, t in have.items()]
     for n, e in enumerate(topics):

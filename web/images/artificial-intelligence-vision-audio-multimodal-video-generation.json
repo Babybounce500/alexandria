@@ -1,0 +1,17 @@
+{
+ "id": "artificial-intelligence-vision-audio-multimodal-video-generation",
+ "title": "Video Generation",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T17:09:05Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Text-to-video_model",
+ "wikipediaTitle": "Text-to-video model",
+ "status": "rejected",
+ "rejected": [
+  {
+   "file": "File:OpenAI - This is Sora 2.webm",
+   "reason": "Restrictions: ai",
+   "license": "Public domain"
+  }
+ ],
+ "note": ""
+}

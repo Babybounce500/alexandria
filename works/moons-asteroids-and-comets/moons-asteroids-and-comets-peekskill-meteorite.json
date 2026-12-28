@@ -1,0 +1,26 @@
+{
+ "id": "moons-asteroids-and-comets-peekskill-meteorite",
+ "title": "Peekskill Meteorite",
+ "path": [
+  "Moons, Asteroids and Comets",
+  "Comets and Meteors",
+  "Peekskill Meteorite"
+ ],
+ "tier": "normal",
+ "markdown": "The Peekskill meteorite is a stony meteorite that struck a parked car in Peekskill, New York, on 9 October 1992. It fell across several states as a bright fireball and was captured on video by at least sixteen people. The car was a red 1980 Chevrolet Malibu owned by teenager Michelle Knapp.\n\n## The fall\n\nThe meteorite entered Earth’s atmosphere over Kentucky at about 7:50 p.m. Eastern Time and travelled northeast for roughly 700 kilometres before landing in New York. Witnesses in at least twelve states saw a greenish fireball that broke into fragments. The main mass weighed about 12.4 kilograms and punched through the trunk of Knapp’s car, leaving a hole in the pavement beneath it. Police and firefighters arrived within minutes and found the rock still warm to the touch.\n\n## The car and its owner\n\nMichelle Knapp had bought the Chevrolet Malibu for 400 dollars and parked it in her driveway in Peekskill that evening. She was inside watching television when she heard a loud crash and ran outside to find the car damaged and the meteorite resting in the trunk. The impact bent the metal around the hole but did not set the vehicle on fire. Knapp later sold the car to a language school in Langen, Germany, where it went on display. The meteorite itself was sold to collectors and museums, and pieces of it remain in several public collections.\n\n## What the rock is\n\nThe Peekskill meteorite is an H6 monomict breccia, a stony meteorite made of fragments cemented together. Its parent body was an asteroid in the main belt between Mars and Jupiter. Analysis shows it contains ordinary chondrules, small round grains formed in the early solar system, and it has a density typical of ordinary chondrites. Scientists classed it as an ordinary chondrite, the most common type of meteorite to fall on Earth. The fall was unusual because its path was recorded on video, allowing researchers to calculate its orbit before impact.\n\n## Why so many cameras\n\nThe fireball happened on a Friday evening during a high-school football game, so spectators with camcorders were already outdoors and pointing their cameras at the sky. At least sixteen independent recordings captured the event, making it one of the most widely documented meteorite falls in history. The footage let scientists trace the object’s flight from Kentucky to New York and estimate its speed at about 14.4 kilometres per second. The number of recordings also turned the fall into a news story that appeared on television and in newspapers around the world.\n\n## After the fall\n\nThe meteorite and the damaged car became objects of public interest almost immediately. Fragments were sold at auction, and the car was exhibited in Germany before returning to the United States for occasional displays. Scientists continue to study slices of the rock to learn about conditions in the early solar system. The Peekskill fall remains one of the few meteorite impacts in which both the object and the thing it struck were preserved and widely photographed.",
+ "related": [
+  "Hoba Meteorite",
+  "Barringer Crater",
+  "Chelyabinsk Meteor",
+  "Meteorite",
+  "Ernst Chladni",
+  "Perseids"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/curiosity-legend",
+ "created": "2026-12-27 20:11:16",
+ "gate_problems": []
+}

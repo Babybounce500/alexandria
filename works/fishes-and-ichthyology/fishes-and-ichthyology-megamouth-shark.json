@@ -1,0 +1,25 @@
+{
+ "id": "fishes-and-ichthyology-megamouth-shark",
+ "title": "Megamouth Shark",
+ "path": [
+  "Fishes and Ichthyology",
+  "Sharks and Rays",
+  "Megamouth Shark"
+ ],
+ "tier": "normal",
+ "markdown": "The megamouth shark (*Megachasma pelagios*) is a deep-water filter feeder that swims with its mouth open to strain tiny prey from the sea. It was first found alive in 1976 off Hawaii, when a United States Navy research vessel hauled it up tangled in its anchor line. It belongs to its own family, Megachasmidae, and is one of only three living plankton-eating sharks.\n\n## The discovery\n\nOn 15 November 1976, a United States Navy research ship working off Oahu, Hawaii, hauled up a shark more than four metres long caught in its sea anchor. The crew had never seen anything like it, with a head as wide as its body and a mouth that reached almost to the gills. The specimen was frozen and sent to scientists, who described it as a new genus, species and family in 1983. Because it shared no close features with other known sharks, it had to be placed in a group of its own. Only a handful of sightings and strandings followed over the next decades, making it one of the rarest large fish ever described.\n\n## Body and feeding\n\nThe shark grows to about five metres long and weighs up to roughly one tonne. Its skin is dark brown above and pale below, and its head is broad and rounded. The mouth contains hundreds of tiny, hook-shaped teeth that do not cut flesh but may help hold prey against the gill rakers. Inside the mouth, a silvery band runs along the jaws and may reflect faint light to lure plankton or small crustaceans closer. It feeds by swimming slowly with its jaws open, letting water pass over the gills while food is trapped. It is thought to follow krill and other small animals as they rise toward the surface at night and sink again by day.\n\n## Where it lives and how it moves\n\nMegamouth sharks have been recorded in the Atlantic, Pacific and Indian Oceans, usually far from land. One tagged animal off California spent days at depths of more than 150 metres and rose to shallower water at night, a pattern called vertical migration. It swims at about one to two kilometres per hour, far slower than most active sharks. Its soft, flabby body and large oily liver suggest it does not chase prey but drifts through the water column instead. Sightings have come from Japan, Taiwan, the Philippines, South Africa, Ecuador and California, among other places.\n\n## What is known and what is not\n\nFewer than a hundred confirmed records exist, most of them dead animals found in nets or washed ashore. Scientists do not know how long the shark lives, how often it breeds or whether it gives birth to live young. No pregnant female has ever been examined, so the size of a litter and the length of pregnancy remain unknown. The species is listed as least concern by the global conservation authority, but that rating rests on the fact that almost nothing is known about its numbers rather than on evidence that it is common. Because it lives deep and is rarely seen, population trends cannot be measured.\n\n## People and the shark\n\nThe megamouth has no value in fisheries and is almost never targeted. It is occasionally caught by accident in drift nets or longlines set for other fish, and most of those animals die. Because so few specimens exist, each one is important to science, and several are kept in museums and research collections. The discovery showed that large ocean animals could still remain unknown in the late twentieth century, and it changed ideas about how diverse deep-water sharks are. No part of the shark is used in medicine or cooking, and it has no place in folklore or commercial culture.",
+ "related": [
+  "Whale Shark",
+  "Goblin Shark",
+  "Manta Ray",
+  "Epaulette Shark",
+  "Greenland Shark"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 19:01:14",
+ "gate_problems": []
+}

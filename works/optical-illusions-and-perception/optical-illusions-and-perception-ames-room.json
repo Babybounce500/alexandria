@@ -1,0 +1,31 @@
+{
+ "id": "optical-illusions-and-perception-ames-room",
+ "title": "Ames Room",
+ "path": [
+  "Optical Illusions and Perception",
+  "Geometry and Size",
+  "Ames Room"
+ ],
+ "tier": "normal",
+ "markdown": "An Ames room is a specially shaped room that makes people inside it appear to grow or shrink as they move from one corner to another. It was devised by the American ophthalmologist Adelbert Ames Jr. in 1946. The effect works because the room looks rectangular from one fixed viewing point, although its walls, floor and ceiling are actually slanted and unequal in size.\n\n## What the eye takes for granted\n\nThe room is built so that its true shape is hidden from one peephole. The back wall slopes, one corner is much nearer to the viewer than the other, and the floor and ceiling are not level. From the viewing point these distortions line up so that the room still looks like an ordinary cube. Because the brain assumes rooms have right angles and flat floors, it misjudges how far away each person stands. A person in the far corner looks small because the brain places them farther away than they really are.\n\n## How the trick is built\n\nThe viewer looks through a small hole so that both eyes cannot move around and check the room from another angle. With one fixed viewpoint, the distorted surfaces cast the same picture on the retina as a normal room would. The ceiling slopes down toward the near corner, and the far wall leans back, so the two corners sit at very different distances from the peephole. When two people stand in opposite corners, the one in the near corner can look twice the height of the other, even though they are the same size. The effect depends entirely on the viewer staying at that one spot.\n\n## Ames and his laboratory\n\nAdelbert Ames Jr. designed the room at Dartmouth College in Hanover, New Hampshire, and published his description in 1946. He had studied how the eye and brain judge distance, size and shape, and he built several demonstration rooms to show that perception is not a direct copy of the world. His work grew out of research on binocular vision, the way the two eyes together give information about depth. The room became one of the best-known illustrations that the brain uses assumptions, not just the light that reaches the eye.\n\n## Film, fairgrounds and the classroom\n\nThe illusion has been used in movies to make actors look tiny or giant without computer effects. In the 1971 film Willy Wonka & the Chocolate Factory, an Ames-room set makes a character appear to shrink as she walks across the floor. Science museums and psychology departments keep copies to demonstrate size constancy, the tendency to perceive an object as the same size even when its image on the retina changes. The room also shows that removing ordinary cues, such as a horizon or familiar objects, makes the brain rely on false expectations about rectangular space.\n\n## What it tells us about seeing\n\nThe Ames room separates the retinal image from the perceived object. The two people cast images of different sizes on the viewer's retina, yet the viewer sees one as a giant and one as a dwarf because the brain supplies a false distance for each. It is not a failure of the eyes but a result of the brain's shortcuts. Later researchers have used similar rooms to test whether the effect survives when people move, and found that the illusion collapses as soon as the viewpoint shifts, confirming that it depends on a single fixed eye position.",
+ "related": [
+  "Müller-Lyer Illusion",
+  "Ponzo Illusion",
+  "Ebbinghaus Illusion",
+  "Delboeuf Illusion",
+  "Zöllner Illusion",
+  "Café Wall Illusion",
+  "Penrose Stairs",
+  "Penrose Triangle",
+  "Shepard Tables",
+  "Moon Illusion",
+  "Hering Illusion"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 22:03:08",
+ "gate_problems": []
+}

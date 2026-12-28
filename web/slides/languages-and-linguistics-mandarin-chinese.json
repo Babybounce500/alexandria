@@ -1,0 +1,193 @@
+{
+ "v": 1,
+ "id": "languages-and-linguistics-mandarin-chinese",
+ "title": "Mandarin Chinese",
+ "hook": "Mandarin Chinese is a group of Sinitic languages spoken natively across northern and southwestern China and used as the basis for Standard Chinese…",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Mandarin Chinese",
+   "text": "Mandarin Chinese is a group of Sinitic languages spoken natively across northern and southwestern China and used as the basis for Standard Chinese…",
+   "src": "",
+   "narration": "Mandarin Chinese is a group of Sinitic languages spoken natively across northern and southwestern China and used as the basis for Standard Chinese, the official language of the People's Republic of China and Taiwan and one of the official languages of Singapore."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Mandarin Chinese",
+     "text": "Mandarin Chinese is a group of Sinitic languages spoken natively across northern and southwestern China and used as the basis for Standard…"
+    },
+    {
+     "term": "second-language",
+     "text": "It is the most widely spoken first language in the world, with hundreds of millions of native speakers and many additional second-language…"
+    },
+    {
+     "term": "Mandarin",
+     "text": "Mandarin varieties are tonal and predominantly analytic, with relatively little inflectional morphology compared with many Indo-European languages"
+    },
+    {
+     "term": "Chinese",
+     "text": "The written form uses Chinese characters, shared in varying degrees with other Sinitic languages and historically influential across East Asia"
+    }
+   ],
+   "src": "",
+   "narration": "Mandarin Chinese is a group of Sinitic languages spoken natively across northern and southwestern China and used as the basis for Standard Chinese, the official language of the People's Republic of China and Taiwan and one of the official languages of Singapore."
+  },
+  {
+   "type": "bullets",
+   "title": "Historical development",
+   "bullets": [
+    {
+     "term": "Mandarin",
+     "text": "Mandarin evolved from Middle Chinese, the language reflected in rime dictionaries such as the Qieyun from the seventh century"
+    },
+    {
+     "term": "Nanjing",
+     "text": "During the Ming and Qing dynasties, a koine based on the speech of the Nanjing area served as a lingua franca for…"
+    },
+    {
+     "term": "European",
+     "text": "The term guanhua, meaning the speech of officials, was used by European missionaries and Chinese scholars to describe this administrative language before…"
+    },
+    {
+     "term": "Singapore and Malaysia",
+     "text": "In Taiwan, the corresponding standard is called guoyu, while in Singapore and Malaysia it is referred to as huayu"
+    }
+   ],
+   "src": "Historical development",
+   "narration": "Mandarin evolved from Middle Chinese, the language reflected in rime dictionaries such as the Qieyun from the seventh century. During the Ming and Qing dynasties, a koine based on the speech of the Nanjing area served as a lingua franca for officials, later giving way to a Beijing-based standard in the nineteenth and twentieth centuries."
+  },
+  {
+   "type": "bullets",
+   "title": "Phonology",
+   "bullets": [
+    {
+     "term": "Mandarin",
+     "text": "Mandarin varieties typically distinguish four lexical tones in citation form, with a neutral tone occurring in unstressed syllables"
+    },
+    {
+     "term": "structure",
+     "text": "The syllable structure consists of an optional initial consonant, a final that may include a medial glide, a vowel or diphthong…"
+    },
+    {
+     "term": "Middle Chinese",
+     "text": "Many Mandarin dialects have lost final stops that were present in Middle Chinese, and some have developed retroflex initials"
+    },
+    {
+     "term": "Standard Mandarin",
+     "text": "Standard Mandarin has around twenty-one initials and thirty-five finals, though inventories vary considerably among regional varieties"
+    }
+   ],
+   "src": "Phonology",
+   "narration": "Mandarin varieties typically distinguish four lexical tones in citation form, with a neutral tone occurring in unstressed syllables. The syllable structure consists of an optional initial consonant, a final that may include a medial glide, a vowel or diphthong, and an optional coda consonant such as n or ng."
+  },
+  {
+   "type": "bullets",
+   "title": "Grammar",
+   "bullets": [
+    {
+     "term": "Mandarin",
+     "text": "Mandarin is an analytic language with no grammatical gender, no plural marking on nouns, and no verb conjugation for tense or person"
+    },
+    {
+     "term": "Tense",
+     "text": "Tense, aspect, and mood are expressed through particles such as le, guo, and zhe, as well as through adverbs and context"
+    },
+    {
+     "term": "subject-verb-object",
+     "text": "The basic word order is subject-verb-object, although topic-comment constructions are common"
+    },
+    {
+     "term": "Classifiers",
+     "text": "Classifiers are required between numerals and nouns in most contexts, with ge serving as the general classifier in Standard Mandarin"
+    }
+   ],
+   "src": "Grammar",
+   "narration": "Mandarin is an analytic language with no grammatical gender, no plural marking on nouns, and no verb conjugation for tense or person. Tense, aspect, and mood are expressed through particles such as le, guo, and zhe, as well as through adverbs and context."
+  },
+  {
+   "type": "bullets",
+   "title": "Writing system",
+   "bullets": [
+    {
+     "term": "Mandarin",
+     "text": "Mandarin is written using Chinese characters, a logographic system in which each character generally represents a morpheme"
+    },
+    {
+     "term": "Taiwan",
+     "text": "The People's Republic of China promotes simplified characters, introduced in the mid-twentieth century to increase literacy, while Taiwan, Hong Kong…"
+    },
+    {
+     "term": "Characters",
+     "text": "Characters may be pictographic, ideographic, or phono-semantic compounds, with the latter combining a semantic radical and a phonetic component"
+    },
+    {
+     "term": "Since",
+     "text": "Since the 1950s, the pinyin romanization system has been used in mainland China for teaching pronunciation, inputting characters on keyboards…"
+    }
+   ],
+   "src": "Writing system",
+   "narration": "Mandarin is written using Chinese characters, a logographic system in which each character generally represents a morpheme. The People's Republic of China promotes simplified characters, introduced in the mid-twentieth century to increase literacy, while Taiwan, Hong Kong, and many overseas communities continue to use traditional characters."
+  },
+  {
+   "type": "bullets",
+   "title": "Major regional varieties",
+   "bullets": [
+    {
+     "term": "Mandarin",
+     "text": "Mandarin is conventionally divided into several dialect groups, including Northern Mandarin, centered on Beijing; Southwestern Mandarin, spoken in Sichuan, Yunnan, and Guizhou…"
+    },
+    {
+     "term": "Mandarin",
+     "text": "These varieties differ in pronunciation, vocabulary, and to a lesser extent grammar, though speakers of different Mandarin varieties often understand one another…"
+    },
+    {
+     "term": "Standard Mandarin",
+     "text": "The Beijing dialect forms the phonological basis of Standard Mandarin, although the standard also incorporates lexical and grammatical features from other northern…"
+    }
+   ],
+   "src": "Major regional varieties",
+   "narration": "Mandarin is conventionally divided into several dialect groups, including Northern Mandarin, centered on Beijing; Southwestern Mandarin, spoken in Sichuan, Yunnan, and Guizhou; and Lower Yangtze Mandarin, found in parts of Jiangsu and Anhui."
+  },
+  {
+   "type": "bullets",
+   "title": "Sociolinguistic status",
+   "bullets": [
+    {
+     "term": "Standard Chinese",
+     "text": "Standard Chinese, based on Beijing pronunciation and northern Mandarin grammar, is the medium of instruction in schools throughout mainland China and Taiwan…"
+    },
+    {
+     "term": "Mandarin",
+     "text": "In regions where Mandarin is not the native language, such as Guangdong, Fujian, and Shanghai…"
+    },
+    {
+     "term": "Outside China",
+     "text": "Outside China, Mandarin is spoken by significant communities in Southeast Asia, North America, and Europe…"
+    }
+   ],
+   "src": "Sociolinguistic status",
+   "narration": "Standard Chinese, based on Beijing pronunciation and northern Mandarin grammar, is the medium of instruction in schools throughout mainland China and Taiwan and is used in government, broadcasting, and publishing."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Mandarin Chinese is a group of Sinitic languages spoken natively across northern and southwestern China and used as the basis for Standard…",
+    "Mandarin evolved from Middle Chinese, the language reflected in rime dictionaries such as the Qieyun from the seventh century",
+    "Mandarin varieties typically distinguish four lexical tones in citation form, with a neutral tone occurring in unstressed syllables"
+   ],
+   "narration": "Mandarin Chinese is a group of Sinitic languages spoken natively across northern and southwestern China and used as the basis for Standard Chinese, the official language of the People's Republic of China and Taiwan and one of the official languages of Singapore."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:41",
+  "tries": 0,
+  "noquiz": true
+ }
+}

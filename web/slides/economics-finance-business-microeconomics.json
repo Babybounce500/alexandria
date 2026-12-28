@@ -1,0 +1,116 @@
+{
+ "v": 1,
+ "id": "economics-finance-business-microeconomics",
+ "title": "Microeconomics",
+ "hook": "Microeconomics explains how households and firms make choices that set prices and quantities in each market.",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "Core concepts",
+   "term": "Supply and demand",
+   "text": "The point where the supply and demand curves intersect determines the market equilibrium.",
+   "src": "Core concepts",
+   "narration": "The central model in microeconomics is supply and demand. Demand describes the quantity consumers are willing to purchase at various prices. The point where the curves intersect determines the market equilibrium price and quantity. Elasticity measures how responsive quantity is to changes in price or income."
+  },
+  {
+   "type": "list",
+   "title": "Market structures",
+   "items": [
+    {
+     "label": "Perfect competition",
+     "text": "Many small firms sell identical products and are price takers."
+    },
+    {
+     "label": "Monopoly",
+     "text": "A single seller with significant market power."
+    },
+    {
+     "label": "Monopolistic competition",
+     "text": "Many firms sell differentiated products."
+    },
+    {
+     "label": "Oligopoly",
+     "text": "A small number of firms whose decisions are interdependent."
+    }
+   ],
+   "src": "Market structures",
+   "narration": "Microeconomics classifies markets by the number of firms and the nature of the product. In perfect competition, many small firms sell identical products. A monopoly consists of a single seller with significant market power. The oligopoly structure involves a small number of interdependent firms."
+  },
+  {
+   "type": "bullets",
+   "title": "Welfare economics and market failure",
+   "bullets": [
+    {
+     "term": "Consumer surplus",
+     "text": "Consumer surplus measures the benefits received by buyers relative to prices."
+    },
+    {
+     "term": "Externalities",
+     "text": "Externalities arise when actions impose costs or benefits not reflected in prices."
+    },
+    {
+     "term": "Information asymmetry",
+     "text": "Information asymmetry can lead to adverse selection and moral hazard."
+    }
+   ],
+   "src": "Welfare economics and market failure",
+   "narration": "Welfare economics evaluates how the allocation of resources affects economic well-being. Consumer surplus and producer surplus measure benefits relative to market prices. Market failure occurs when the outcome is not efficient from a social perspective. Externalities and public goods are common examples."
+  },
+  {
+   "type": "definition",
+   "title": "Factor markets",
+   "term": "Factor markets",
+   "text": "Where the inputs to production, such as labor and capital, are bought and sold.",
+   "src": "Factor markets",
+   "narration": "Factor markets are where the inputs to production are bought and sold. The labor market determines wages and employment through supply and demand. Capital markets allocate financial resources to investment projects. The marginal productivity theory pays each factor according to its contribution."
+  },
+  {
+   "type": "bullets",
+   "title": "Applications",
+   "bullets": [
+    {
+     "term": "Policy",
+     "text": "Governments use microeconomic analysis to design minimum wage and antitrust policy."
+    },
+    {
+     "term": "Business decisions",
+     "text": "Firms apply microeconomic principles to pricing and production planning."
+    },
+    {
+     "term": "Related fields",
+     "text": "The field also underpins public finance and health economics."
+    }
+   ],
+   "src": "Applications",
+   "narration": "Microeconomic analysis is applied to a wide range of policy and business questions. Governments use it to design minimum wage laws, antitrust policy, and tax systems. Firms apply it to pricing, production planning, and market entry decisions. The field also underpins public finance and health economics."
+  },
+  {
+   "type": "quiz",
+   "question": "What do externalities describe in market failure?",
+   "choices": [
+    "Costs or benefits imposed on others outside market prices",
+    "Single sellers with significant market power",
+    "Identical products sold by many small firms"
+   ],
+   "answer": "Costs or benefits imposed on others that are not reflected in market prices.",
+   "src": "Welfare economics and market failure",
+   "narration": "Externalities arise when one agent's actions impose costs or benefits on others. These effects are not reflected in market prices. Such failures often provide a rationale for government intervention through taxes or regulation."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Microeconomics studies individual agents and their interactions within specific markets.",
+    "Market structure, from perfect competition to monopoly, shapes price and output.",
+    "Market failures provide a rationale for government intervention."
+   ],
+   "narration": "Microeconomics studies the behavior of individual households and firms in specific markets. Market structure shapes price, output, and efficiency. Market failures often provide a rationale for government intervention through taxes or regulation."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:49:30",
+  "tries": 1
+ }
+}

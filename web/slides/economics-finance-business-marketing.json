@@ -1,0 +1,148 @@
+{
+ "v": 1,
+ "id": "economics-finance-business-marketing",
+ "title": "Marketing",
+ "hook": "Marketing creates, communicates, and delivers offerings that have value for customers and society.",
+ "slides": [
+  {
+   "type": "process",
+   "title": "Origins and early development",
+   "steps": [
+    {
+     "head": "Early twentieth century",
+     "text": "Marketing emerged in the United States as a distinct field of study."
+    },
+    {
+     "head": "Agricultural economics",
+     "text": "The term appeared to describe moving farm products from producer to consumer."
+    },
+    {
+     "head": "1910s and 1920s",
+     "text": "University courses began to systematize marketing as a business discipline."
+    }
+   ],
+   "src": "Origins and early development",
+   "narration": "Marketing emerged as a distinct field of study in the United States in the early twentieth century. The term first appeared in agricultural economics to describe moving farm products. By the 1910s and 1920s, university courses began to systematize marketing as a business discipline."
+  },
+  {
+   "type": "definition",
+   "title": "The marketing mix and mid-century theory",
+   "term": "Marketing mix",
+   "text": "The four Ps: product, price, place, and promotion, popularized in mid-century marketing textbooks.",
+   "src": "The marketing mix and mid-century theory",
+   "narration": "A dominant mid-century framework was the marketing mix, popularized as the four Ps. The four are product, price, place, and promotion. The model encouraged managers to view marketing as controllable decision variables. It gained wide acceptance during the 1950s and 1960s."
+  },
+  {
+   "type": "list",
+   "title": "Digital and relationship marketing",
+   "items": [
+    {
+     "label": "Direct marketing",
+     "text": "Enabled firms to reach individuals with customized messages."
+    },
+    {
+     "label": "Online channels",
+     "text": "Websites, search engines, and online advertising emerged with the World Wide Web."
+    },
+    {
+     "label": "Relationship marketing",
+     "text": "Emphasized customer retention and lifetime value over single transactions."
+    },
+    {
+     "label": "Social media",
+     "text": "Enabled user-generated content, peer reviews, and two-way engagement."
+    }
+   ],
+   "src": "Digital and relationship marketing",
+   "narration": "The spread of computers and the internet transformed marketing practice. Direct marketing and email marketing enabled customized messages. The World Wide Web introduced websites and online advertising. Relationship marketing emphasized customer retention and lifetime value."
+  },
+  {
+   "type": "bullets",
+   "title": "Core functions and processes",
+   "bullets": [
+    {
+     "term": "Market research",
+     "text": "Gathers and analyzes information about customers, competitors, and market conditions."
+    },
+    {
+     "term": "Pricing strategy",
+     "text": "Determines how much customers pay, based on costs, competition, and perceived value."
+    },
+    {
+     "term": "Place",
+     "text": "Covers the channels through which offerings reach customers."
+    }
+   ],
+   "src": "Core functions and processes",
+   "narration": "Contemporary marketing involves several interconnected functions. Market research gathers information about customers, competitors, and market conditions. Pricing strategy determines how much customers pay. Place covers the channels through which offerings reach customers."
+  },
+  {
+   "type": "bullets",
+   "title": "Ethical and regulatory considerations",
+   "bullets": [
+    {
+     "term": "Regulation",
+     "text": "Regulations address false advertising, pricing, labeling, telemarketing, and data privacy."
+    },
+    {
+     "term": "Ethical debates",
+     "text": "Concerns include unhealthy products, personal data targeting, and stereotyping in advertising."
+    },
+    {
+     "term": "Social marketing",
+     "text": "Applies marketing techniques to public health and environmental protection."
+    }
+   ],
+   "src": "Ethical and regulatory considerations",
+   "narration": "Marketing is subject to legal and ethical constraints. Regulations commonly address false or deceptive advertising and data privacy. Ethical debates concern personal data for targeting and stereotyping in advertising. Social marketing applies marketing techniques to public health."
+  },
+  {
+   "type": "bullets",
+   "title": "Marketing in organizations",
+   "bullets": [
+    {
+     "term": "Large corporations",
+     "text": "Marketing departments may specialize in brand management or market research."
+    },
+    {
+     "term": "Small businesses",
+     "text": "Often rely on informal marketing through local networks and word of mouth."
+    },
+    {
+     "term": "Effectiveness",
+     "text": "Commonly assessed through sales volume, market share, and brand awareness."
+    }
+   ],
+   "src": "Marketing in organizations",
+   "narration": "Marketing is practiced within firms of varying sizes and across many sectors. In large corporations, marketing departments may specialize in brand management. Small businesses often rely on word of mouth and low-cost digital channels. The effectiveness of marketing is commonly assessed through sales volume and market share."
+  },
+  {
+   "type": "quiz",
+   "question": "What is the four Ps framework?",
+   "choices": [
+    "Product, price, place, and promotion",
+    "Planning, organizing, leading, and controlling",
+    "Strategy, structure, staffing, and style"
+   ],
+   "answer": "Product, price, place, and promotion, the marketing mix popularized in mid-century theory.",
+   "src": "The marketing mix and mid-century theory",
+   "narration": "The marketing mix was popularized as the four Ps. The elements are product, price, place, and promotion. The approach treats marketing as controllable decision variables that can be combined to satisfy target markets."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Marketing creates, communicates, and delivers offerings that have value for customers.",
+    "Digital channels and relationship marketing changed how firms reach people.",
+    "Ethics and regulation keep marketing fair to consumers."
+   ],
+   "narration": "Marketing creates, communicates, and delivers offerings that have value for customers and society. Digital channels and relationship marketing transformed the field. Social marketing and regulation keep marketing fair to consumers."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:51:43",
+  "tries": 1
+ }
+}

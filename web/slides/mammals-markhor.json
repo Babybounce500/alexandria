@@ -1,0 +1,176 @@
+{
+ "v": 1,
+ "id": "mammals-markhor",
+ "title": "Markhor",
+ "hook": "A wild goat with horns up to 160 centimetres climbs near-vertical cliffs from Afghanistan to Kashmir.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "110",
+     "label": "kilograms maximum weight of a male"
+    },
+    {
+     "value": "160",
+     "label": "centimetres maximum length of male horns"
+    },
+    {
+     "value": "600",
+     "label": "metres lower edge of its elevation range"
+    },
+    {
+     "value": "3,600",
+     "label": "metres upper edge of its elevation range"
+    },
+    {
+     "value": "five",
+     "label": "months of gestation before birth"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Body and horns",
+   "bullets": [
+    {
+     "term": "male",
+     "text": "A male stands about one metre at the shoulder and weighs up to 110 kilograms."
+    },
+    {
+     "term": "coat",
+     "text": "The coat is grey-brown in summer and grows longer and paler in winter."
+    },
+    {
+     "term": "horns",
+     "text": "Male horns can reach 160 centimetres and twist in open spirals."
+    },
+    {
+     "term": "hooves",
+     "text": "The hooves have hard outer edges and soft centres, giving grip on rock and scree."
+    }
+   ],
+   "src": "Body and horns"
+  },
+  {
+   "type": "process",
+   "title": "Food and movement",
+   "steps": [
+    {
+     "head": "Summer",
+     "text": "They graze on alpine meadows above the tree line."
+    },
+    {
+     "head": "Winter",
+     "text": "They descend to lower slopes where snow is thinner."
+    },
+    {
+     "head": "Daily rhythm",
+     "text": "They are most active in the early morning and late afternoon."
+    },
+    {
+     "head": "Terrain",
+     "text": "They climb near-vertical rock faces and move along narrow ridges."
+    }
+   ],
+   "src": "Food and movement"
+  },
+  {
+   "type": "process",
+   "title": "Young and breeding",
+   "steps": [
+    {
+     "head": "Mating season",
+     "text": "It runs from late autumn into early winter."
+    },
+    {
+     "head": "Competition",
+     "text": "Males rear on their hind legs and clash horns."
+    },
+    {
+     "head": "Birth",
+     "text": "After about five months, a female gives birth to one or two kids."
+    },
+    {
+     "head": "Growth",
+     "text": "A kid can stand within hours and is weaned after several months."
+    }
+   ],
+   "src": "Young and breeding"
+  },
+  {
+   "type": "list",
+   "title": "Range and neighbours",
+   "items": [
+    {
+     "label": "Countries",
+     "text": "Afghanistan, Pakistan, India, Tajikistan, Turkmenistan and Uzbekistan."
+    },
+    {
+     "label": "Elevation",
+     "text": "Rugged terrain between roughly 600 and 3,600 metres above sea level."
+    },
+    {
+     "label": "Predators",
+     "text": "Snow leopards, wolves and lynx prey on them, especially young or sick animals."
+    },
+    {
+     "label": "Other neighbours",
+     "text": "Ibex, urial sheep and Himalayan black bears share their range."
+    }
+   ],
+   "src": "Range and neighbours"
+  },
+  {
+   "type": "bullets",
+   "title": "People and protection",
+   "bullets": [
+    {
+     "term": "hunting",
+     "text": "Local people have hunted markhors for meat and for trophies."
+    },
+    {
+     "term": "habitat loss",
+     "text": "Grazing, logging and road building have shrunk their range."
+    },
+    {
+     "term": "protection",
+     "text": "Several countries protect them inside national parks and wildlife reserves."
+    },
+    {
+     "term": "status",
+     "text": "The International Union for Conservation of Nature has listed the species as near threatened."
+    }
+   ],
+   "src": "People and protection"
+  },
+  {
+   "type": "quiz",
+   "question": "Why do adult males often live alone or in bachelor groups outside the breeding season?",
+   "choices": [
+    "Because they must win access to females",
+    "Because they cannot climb cliffs",
+    "Because they eat different food",
+    "Because they are smaller than females"
+   ],
+   "answer": "Adult males usually wait longer to breed because they must win access to females, so they live alone or in bachelor groups outside the breeding season.",
+   "src": "Young and breeding"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Markhors are wild goats with spiralling horns that climb steep, dry mountains.",
+    "They breed in late autumn and early winter, with kids born on secluded cliff ledges.",
+    "They are near threatened due to hunting and habitat loss, but protection programmes help."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 18:57:20",
+  "tries": 1
+ }
+}

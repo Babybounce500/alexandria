@@ -1,0 +1,57 @@
+{
+ "id": "artificial-intelligence-vision-audio-multimodal-optical-character-reco",
+ "title": "Optical Character Recognition",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T17:07:20Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Optical_character_recognition",
+ "wikipediaTitle": "Optical character recognition",
+ "file": "File:Google Ngrams (English 2009) ocurrence of laft and last.png",
+ "w": 960,
+ "h": 333,
+ "license": "CC0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Google_Ngrams_%28English_2009%29_ocurrence_of_laft_and_last.png/960px-Google_Ngrams_%28English_2009%29_ocurrence_of_laft_and_last.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Ngrams_%28English_2009%29_ocurrence_of_laft_and_last.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+ "usageTerms": "Creative Commons Zero, Public Domain Dedication",
+ "author": "Timo Tijhof",
+ "credit": "Own work",
+ "description": "Query for \"laft\" (presumed misidentified from \"laſt\", long S) and \"last\" in the English 2009 corpus of Google Ngrams.",
+ "date": "2023-07-20",
+ "attributionRequired": "false",
+ "attributionText": "Foto/Bild: Timo Tijhof, CC0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Google_Ngrams_(English_2009)_ocurrence_of_laft_and_last.png",
+ "origW": 2015,
+ "origH": 700,
+ "mime": "image/png",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Google Ngrams (English 2012) ocurrence of laft and last.png",
+   "w": 960,
+   "h": 285,
+   "license": "CC0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Google_Ngrams_%28English_2012%29_ocurrence_of_laft_and_last.png/960px-Google_Ngrams_%28English_2012%29_ocurrence_of_laft_and_last.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Google_Ngrams_%28English_2012%29_ocurrence_of_laft_and_last.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "usageTerms": "Creative Commons Zero, Public Domain Dedication",
+   "author": "Timo Tijhof",
+   "credit": "Own work",
+   "description": "Query for \"laft\" (presumed misidentified from \"laſt\", long S) and \"last\" in the English 2012 corpus of Google Ngrams.",
+   "date": "2023-07-20",
+   "attributionRequired": "false",
+   "attributionText": "Foto/Bild: Timo Tijhof, CC0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Google_Ngrams_(English_2012)_ocurrence_of_laft_and_last.png",
+   "origW": 2015,
+   "origH": 599,
+   "mime": "image/png"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Portable scanner and OCR (video).webm",
+   "reason": "Format video/webm",
+   "license": "CC BY-SA 4.0"
+  }
+ ]
+}

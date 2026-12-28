@@ -1,0 +1,140 @@
+{
+ "v": 1,
+ "id": "engineering-and-technology-robotics-engineering",
+ "title": "Robotics Engineering",
+ "hook": "Robotics engineering designs machines that sense, process information, and act in physical environments.",
+ "slides": [
+  {
+   "type": "timeline",
+   "title": "Early robotics milestones",
+   "events": [
+    {
+     "when": "1954",
+     "what": "George Devol files a patent for a programmable manipulator"
+    },
+    {
+     "when": "1961",
+     "what": "The first industrial robot is installed at a General Motors plant in New Jersey"
+    },
+    {
+     "when": "1970s and 1980s",
+     "what": "Microprocessors, computer vision, and feedback control enable complex tasks"
+    }
+   ],
+   "src": "History and Development",
+   "narration": "The modern field of robotics emerged in the mid-twentieth century. In 1954, George Devol filed a patent for a programmable manipulator. The first industrial robot was installed at a General Motors plant in New Jersey in 1961."
+  },
+  {
+   "type": "bullets",
+   "title": "Core disciplines",
+   "bullets": [
+    {
+     "term": "Mechanical engineering",
+     "text": "Provides structural design, materials selection, joints, and mobility systems."
+    },
+    {
+     "term": "Computer science",
+     "text": "Contributes algorithms for perception, planning, and decision-making."
+    },
+    {
+     "term": "Control theory",
+     "text": "Addresses stability, trajectory tracking, and response to disturbances."
+    }
+   ],
+   "src": "Core Disciplines",
+   "narration": "Robotics engineering draws on several engineering domains. Mechanical engineering provides the foundation for structural design and mobility systems. Computer science contributes algorithms for perception, planning, and decision-making. Control theory addresses stability and trajectory tracking."
+  },
+  {
+   "type": "list",
+   "title": "Key components and systems",
+   "items": [
+    {
+     "label": "Actuators",
+     "text": "Convert electrical, hydraulic, or pneumatic energy into motion."
+    },
+    {
+     "label": "Sensors",
+     "text": "Provide feedback about the robot’s state and environment, including cameras and lidar."
+    },
+    {
+     "label": "Controller",
+     "text": "Processes sensor data and executes control algorithms."
+    },
+    {
+     "label": "End effectors",
+     "text": "Task-specific tools such as grippers, welding torches, or surgical instruments."
+    }
+   ],
+   "src": "Key Components and Systems",
+   "narration": "A robot typically consists of a manipulator or mobile base, actuators, sensors, a controller, and an end effector. Actuators convert electrical, hydraulic, or pneumatic energy into motion. Sensors provide feedback about the robot’s state and environment. The controller processes sensor data and executes control algorithms."
+  },
+  {
+   "type": "bullets",
+   "title": "Major application areas",
+   "bullets": [
+    {
+     "term": "Industrial robotics",
+     "text": "Remains the largest application sector, used for welding, material handling, and assembly."
+    },
+    {
+     "term": "Medical robotics",
+     "text": "Supports minimally invasive surgery, rehabilitation, and prosthetics."
+    },
+    {
+     "term": "Field robotics",
+     "text": "Operates in unstructured environments such as agriculture, mining, and search and rescue."
+    }
+   ],
+   "src": "Major Application Areas",
+   "narration": "Industrial robotics remains the largest application sector, with robots used for welding, material handling, and assembly. Medical robotics supports minimally invasive surgery, rehabilitation, and prosthetics. Field robotics operates in unstructured environments such as agriculture and mining."
+  },
+  {
+   "type": "bullets",
+   "title": "Education and professional practice",
+   "bullets": [
+    {
+     "term": "Degree programs",
+     "text": "Taught through dedicated undergraduate and graduate programs or as specializations."
+    },
+    {
+     "term": "Coursework",
+     "text": "Includes dynamics, electronics, programming, control systems, and machine learning."
+    },
+    {
+     "term": "Ethical considerations",
+     "text": "Engineers must address safety standards, reliability, and automation's effect on employment."
+    }
+   ],
+   "src": "Education and Professional Practice",
+   "narration": "Robotics engineering is taught at undergraduate and graduate levels through dedicated degree programs. Coursework typically includes dynamics, electronics, programming, control systems, and machine learning. Engineers in the field must address safety standards, reliability, and ethical considerations."
+  },
+  {
+   "type": "quiz",
+   "question": "What do actuators do in a robot?",
+   "choices": [
+    "Convert energy into motion",
+    "Process sensor data",
+    "Provide feedback about the environment"
+   ],
+   "answer": "Actuators convert electrical, hydraulic, or pneumatic energy into motion.",
+   "src": "Key Components and Systems",
+   "narration": "Actuators convert electrical, hydraulic, or pneumatic energy into motion. Actuators include electric motors, servos, and linear actuators. Sensors, by contrast, provide feedback about the robot’s state and environment."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Robotics engineering integrates mechanical, electrical, computer science, and control theory.",
+    "Robots combine actuators, sensors, a controller, and an end effector.",
+    "Robotics serves industrial, medical, and field applications."
+   ],
+   "narration": "Robotics engineering integrates mechanical, electrical, computer science, and control theory. Robots combine actuators, sensors, a controller, and an end effector. Robotics serves industrial, medical, and field applications in factories and unstructured environments."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:48:08",
+  "tries": 1
+ }
+}

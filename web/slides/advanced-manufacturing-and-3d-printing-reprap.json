@@ -1,0 +1,217 @@
+{
+ "v": 1,
+ "id": "advanced-manufacturing-and-3d-printing-reprap",
+ "title": "RepRap",
+ "hook": "RepRap is an open-source project for a self-replicating 3D printer, begun in Britain in 2005",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2005",
+     "label": "begun in Britain in"
+    },
+    {
+     "value": "2007",
+     "label": "as Darwin, released in , printed many of their"
+    },
+    {
+     "value": "2008",
+     "label": "copy of itself in , a milestone that proved"
+    }
+   ],
+   "narration": "RepRap is an open-source project for a self-replicating 3D printer, begun in Britain in 2005. Its machines build objects by laying down thin strands of melted plastic, and many of their own parts can be printed by another RepRap."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "RepRap",
+   "text": "RepRap is an open-source project for a self-replicating 3D printer, begun in Britain in 2005",
+   "src": "",
+   "narration": "RepRap is an open-source project for a self-replicating 3D printer, begun in Britain in 2005. Its machines build objects by laying down thin strands of melted plastic, and many of their own parts can be printed by another RepRap."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "2005",
+     "what": "RepRap is an open-source project for a self-replicating 3D printer, begun in Britain in 2005"
+    },
+    {
+     "when": "2007",
+     "what": "Early models such as Darwin, released in 2007, printed many of their own plastic brackets and gears…"
+    },
+    {
+     "when": "2008",
+     "what": "The first working Darwin printed a copy of itself in 2008, a milestone that proved the self-replication principle…"
+    }
+   ],
+   "narration": "RepRap is an open-source project for a self-replicating 3D printer, begun in Britain in 2005. Its machines build objects by laying down thin strands of melted plastic, and many of their own parts can be printed by another RepRap."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "RepRap",
+     "text": "RepRap is an open-source project for a self-replicating 3D printer, begun in Britain in 2005"
+    },
+    {
+     "term": "machines",
+     "text": "Its machines build objects by laying down thin strands of melted plastic…"
+    },
+    {
+     "term": "manufacturing",
+     "text": "The project’s aim was to put low-cost manufacturing tools within reach of individuals and small workshops"
+    }
+   ],
+   "src": "",
+   "narration": "RepRap is an open-source project for a self-replicating 3D printer, begun in Britain in 2005. Its machines build objects by laying down thin strands of melted plastic, and many of their own parts can be printed by another RepRap."
+  },
+  {
+   "type": "bullets",
+   "title": "The idea behind self-replication",
+   "bullets": [
+    {
+     "term": "Adrian Bowyer",
+     "text": "Adrian Bowyer, an engineer at the University of Bath, launched RepRap in 2005 after noticing that patents on fused deposition modelling were…"
+    },
+    {
+     "term": "structural",
+     "text": "He proposed that a printer could make most of its own structural parts…"
+    },
+    {
+     "term": "GNU General Public License",
+     "text": "The design was released under the GNU General Public License, meaning anyone could copy, modify and redistribute it without paying royalties"
+    },
+    {
+     "term": "Bowyer",
+     "text": "Bowyer described this as a step toward cheap personal manufacturing rather than as a route to profit"
+    }
+   ],
+   "src": "The idea behind self-replication",
+   "narration": "Adrian Bowyer, an engineer at the University of Bath, launched RepRap in 2005 after noticing that patents on fused deposition modelling were about to expire."
+  },
+  {
+   "type": "bullets",
+   "title": "How the printer works",
+   "bullets": [
+    {
+     "term": "RepRap",
+     "text": "A RepRap melts thermoplastic filament, usually polylactic acid or acrylonitrile butadiene styrene…"
+    },
+    {
+     "term": "directions",
+     "text": "The nozzle moves in the X and Y directions on a gantry while the bed moves vertically…"
+    },
+    {
+     "term": "Stepper",
+     "text": "Stepper motors drive the motion, and a microcontroller reads a digital model sliced into thin cross-sections"
+    },
+    {
+     "term": "Early",
+     "text": "Early models such as Darwin, released in 2007, printed many of their own plastic brackets and gears, though screws, rods…"
+    }
+   ],
+   "src": "How the printer works",
+   "narration": "A RepRap melts thermoplastic filament, usually polylactic acid or acrylonitrile butadiene styrene, and extrudes it through a heated nozzle onto a flat bed. The nozzle moves in the X and Y directions on a gantry while the bed moves vertically, building the object one layer at a time."
+  },
+  {
+   "type": "bullets",
+   "title": "From Bath to a global community",
+   "bullets": [
+    {
+     "term": "RepRap",
+     "text": "RepRap spread through online forums, wikits and local maker groups rather than through a company"
+    },
+    {
+     "term": "Darwin",
+     "text": "The first working Darwin printed a copy of itself in 2008, a milestone that proved the self-replication principle in practice"
+    },
+    {
+     "term": "Commercial",
+     "text": "Commercial firms such as MakerBot and Ultimaker grew out of the same hobbyist scene, though they later moved to closed designs"
+    },
+    {
+     "term": "RepRap",
+     "text": "RepRap itself remained a loose network with no central factory or sales team"
+    }
+   ],
+   "src": "From Bath to a global community",
+   "narration": "RepRap spread through online forums, wikits and local maker groups rather than through a company. The first working Darwin printed a copy of itself in 2008, a milestone that proved the self-replication principle in practice."
+  },
+  {
+   "type": "bullets",
+   "title": "What it changed and what it could not do",
+   "bullets": [
+    {
+     "term": "RepRap",
+     "text": "RepRap demonstrated that a functional machine could be shared as a design file instead of a finished product…"
+    },
+    {
+     "term": "prototypes",
+     "text": "It let engineers test prototypes in days instead of weeks and gave artists and repairers a way to make custom brackets…"
+    },
+    {
+     "term": "Yet",
+     "text": "Yet the promise of full self-replication never arrived: printers still cannot make their own motors, circuit boards or heating elements…"
+    },
+    {
+     "term": "Print",
+     "text": "Print quality also depends on careful calibration, so the machines require more skill than consumer appliances"
+    }
+   ],
+   "src": "What it changed and what it could not do",
+   "narration": "RepRap demonstrated that a functional machine could be shared as a design file instead of a finished product, influencing the wider desktop 3D printing market."
+  },
+  {
+   "type": "bullets",
+   "title": "Successors and related methods",
+   "bullets": [
+    {
+     "term": "Fused",
+     "text": "Fused deposition modelling became the dominant low-cost 3D printing method, with many printers tracing their lineage to RepRap designs"
+    },
+    {
+     "term": "Other",
+     "text": "Other open-source projects, such as the Prusa i3, kept the spirit of shared hardware while refining reliability"
+    },
+    {
+     "term": "industrial",
+     "text": "In industrial settings, selective laser sintering and continuous liquid interface production build parts from powder or resin using light or lasers…"
+    },
+    {
+     "term": "RepRap",
+     "text": "RepRap showed that a community could develop complex hardware without a manufacturer, a precedent for later open-source hardware efforts"
+    }
+   ],
+   "src": "Successors and related methods",
+   "narration": "Fused deposition modelling became the dominant low-cost 3D printing method, with many printers tracing their lineage to RepRap designs. Other open-source projects, such as the Prusa i3, kept the spirit of shared hardware while refining reliability."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Adrian Bowyer, an engineer at the University of Bath, launched RepRap in ____ after noticing that patents on fused deposition modelling were about to expire.",
+   "answer": "2005 - Adrian Bowyer, an engineer at the University of Bath, launched RepRap in 2005 after noticing that patents on fused deposition modelling were about to expire",
+   "src": "The idea behind self-replication",
+   "narration": "Adrian Bowyer, an engineer at the University of Bath, launched RepRap in 2005 after noticing that patents on fused deposition modelling were about to expire."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "RepRap is an open-source project for a self-replicating 3D printer, begun in Britain in 2005",
+    "Adrian Bowyer, an engineer at the University of Bath, launched RepRap in 2005 after noticing that patents on fused deposition modelling were…",
+    "A RepRap melts thermoplastic filament, usually polylactic acid or acrylonitrile butadiene styrene…"
+   ],
+   "narration": "RepRap is an open-source project for a self-replicating 3D printer, begun in Britain in 2005. Its machines build objects by laying down thin strands of melted plastic, and many of their own parts can be printed by another RepRap."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:56",
+  "tries": 0
+ }
+}

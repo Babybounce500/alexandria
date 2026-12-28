@@ -1,0 +1,77 @@
+# Automatic checks for pull requests. Needs no secrets and publishes nothing.
+name: pr-check
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out (full history for the diff)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Compile Python tools
+        run: python -m py_compile tools/*.py
+
+      - name: Check JavaScript syntax
+        run: |
+          for f in tools/*.js; do node --check "$f"; done
+
+      - name: Data tests without browser
+        run: node tools/alex_site_test.js --no-browser
+
+      - name: Secret and private-path scan (added lines only)
+        env:
+          BASE: ${{ github.base_ref }}
+        run: |
+          git fetch --no-tags origin "$BASE" --depth=1
+          git diff -U0 "origin/$BASE...HEAD" -- . ':(exclude).github' ':(exclude)docs/OPEN-SOURCE.md' \
+            | grep '^+' | grep -v '^+++' > added.txt || true
+          PATTERN='nvapi-[A-Za-z0-9_-]{10,}|sk-[A-Za-z0-9]{20,}|Bearer [A-Za-z0-9._-]{20,}|BEGIN [A-Z ]*PRIVATE KEY|opencode-proxy|nvidia-build|glow-up-gemini|[A-Za-z]:[\\/]Users[\\/]|[A-Za-z]:[\\/]AI-COURSE'
+          if grep -E -n "$PATTERN" added.txt; then
+            echo "::error::Possible secret or private path in added lines (see above). Remove it; keys belong in environment variables."
+            exit 1
+          fi
+          echo "no secrets or private paths in added lines"
+
+      - name: File size limit (5 MB, images excluded)
+        env:
+          BASE: ${{ github.base_ref }}
+        run: |
+          FAIL=0
+          for f in $(git diff --name-only --diff-filter=AM "origin/$BASE...HEAD" -- . ':(exclude)web/images'); do
+            [ -f "$f" ] || continue
+            SIZE=$(stat -c%s "$f")
+            if [ "$SIZE" -gt 5242880 ]; then
+              echo "::error file=$f::File is larger than 5 MB ($SIZE bytes)"
+              FAIL=1
+            fi
+          done
+          exit $FAIL
+
+      - name: Article records have disclosure fields
+        env:
+          BASE: ${{ github.base_ref }}
+        run: |
+          CHANGED=$(git diff --name-only --diff-filter=AM "origin/$BASE...HEAD" -- 'works/*.json' 'web/a/*.json')
+          if [ -z "$CHANGED" ]; then
+            echo "no article records changed"
+          else
+            python tools/pr_check_articles.py $CHANGED
+          fi

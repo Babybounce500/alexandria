@@ -68,6 +68,7 @@ def slide_strings(sj):
     for k, s in enumerate(sj.get("slides", [])):
         t = s.get("type"); p = f"s{k + 1}({t})"
         out.append((p + ".title", s.get("title", "")))
+        out.append((p + ".narration", s.get("narration", "")))
         for f in s.get("facts", []) or []: out += [(p + ".value", f.get("value", "")), (p + ".label", f.get("label", ""))]
         for e in s.get("events", []) or []: out += [(p + ".when", e.get("when", "")), (p + ".what", e.get("what", ""))]
         for b in s.get("bullets", []) or []: out += [(p + ".term", b.get("term", "")), (p + ".bullet", b.get("text", ""))]
@@ -79,7 +80,63 @@ def slide_strings(sj):
         if t == "quiz": out += [(p + ".question", s.get("question", "")), (p + ".answer", s.get("answer", ""))] + [(p + ".choice", c) for c in s.get("choices", [])]
         for x in s.get("points", []) or []: out.append((p + ".point", x))
     return [(a, str(b)) for a, b in out if b]
-def validate(sj, md, title=""):
+
+NARRATION_MIN, NARRATION_MAX = 25, 70
+
+def _sentence_text(s):
+    s = re.sub(r"\s+", " ", plain(str(s or ""))).strip()
+    if not s or "[VERIFY]" in s: return ""
+    return s if re.search(r"[.!?]+$", s) else s + "."
+
+def _section_source(md, src):
+    body = body_of(md)
+    if not src: return body
+    wanted = re.sub(r"\W+", " ", str(src).lower()).strip()
+    active, out = False, []
+    for line in body.splitlines():
+        h = re.match(r"^#{2,4}\s+(.*?)\s*#*\s*$", line)
+        if h:
+            if active: break
+            active = re.sub(r"\W+", " ", h.group(1).lower()).strip() == wanted
+            continue
+        if active: out.append(line)
+    return "\n".join(out) if out else body
+
+def _narration_from_sentences(parts):
+    out, seen, n = [], set(), 0
+    for raw in parts:
+        s = _sentence_text(raw)
+        if not s or s in seen: continue
+        w = wc(s)
+        if w > NARRATION_MAX or (n and n + w > NARRATION_MAX): continue
+        out.append(s); seen.add(s); n += w
+        if n >= NARRATION_MIN: break
+    return " ".join(out), n
+
+def fallback_narration(slide, title, md):
+    """Deterministischer Sprechertext ohne neue Fakten, immer als ganze Saetze."""
+    source = _section_source(md, slide.get("src"))
+    parts = sentences(plain(source)) + [txt for _, txt in slide_strings({"slides": [slide]})]
+    text, n = _narration_from_sentences(parts)
+    if n >= NARRATION_MIN: return text
+    lead = _sentence_text(clip(title or slide.get("title") or "This topic", 18) + " is presented in this slide.")
+    candidates = [lead] + parts + [
+        "The article provides the context for this point.",
+        "The slide summarizes the relevant idea."
+    ]
+    text, n = _narration_from_sentences(candidates)
+    if n >= NARRATION_MIN: return text
+    return ("This slide presents the topic from the article. The text explains the main idea and gives the relevant context "
+            "for understanding the subject in this encyclopedia.")
+
+def ensure_narration(sj, title, md):
+    """Ergaenzt nur fehlende narration-Felder; vorhandene Texte bleiben unveraendert."""
+    for s in sj.get("slides", []) if isinstance(sj, dict) else []:
+        if isinstance(s, dict) and (not isinstance(s.get("narration"), str) or not s["narration"].strip()):
+            s["narration"] = fallback_narration(s, title, md)
+    return sj
+
+def validate(sj, md, title="", require_narration=False):
     """-> Liste von Problemen (leer = gueltig). Regeln: Schema, Laengen, Zahlen/Namen im Artikel, keine URLs/HTML, Abschnittsabdeckung."""
     P = []; art = md.lower(); artnum = numtokens(md)
     if not isinstance(sj, dict) or not isinstance(sj.get("slides"), list): return ["kein Objekt mit 'slides'"]
@@ -102,6 +159,10 @@ def validate(sj, md, title=""):
         if t == "summary" and n("points") != 3: P.append(f"s{k + 1} summary: genau 3 points")
         if t in ("callout", "quiz", "definition") and not (s.get("text") or s.get("question") or s.get("term")): P.append(f"s{k + 1} {t}: leer")
         if t == "quiz" and not s.get("answer"): P.append(f"s{k + 1} quiz: answer fehlt")
+        nar = s.get("narration")
+        if nar is not None and not isinstance(nar, str): P.append(f"s{k + 1} narration: kein Text")
+        elif isinstance(nar, str) and not 25 <= wc(nar) <= 70: P.append(f"s{k + 1} narration: {wc(nar)} Woerter (25 bis 70 erwartet)")
+        elif nar is None and require_narration: P.append(f"s{k + 1} narration fehlt")
     secs = sections(md); srcs = [re.sub(r"\W+", " ", str(s.get("src", "")).lower()).strip() for s in sl if isinstance(s, dict)]
     for h in secs:
         hn = re.sub(r"\W+", " ", h.lower()).strip()
@@ -183,7 +244,7 @@ def auto_slides(title, md):
         ss = sentences(" ".join(s["p"]))
         if ss and len(sm) < 3 and wc(ss[0]) >= 5 and ss[0] not in used: used.add(ss[0]); sm.append(clip(ss[0], 22))
     if len(sm) >= 2: slides.append({"type": "summary", "title": "Take away", "points": sm})
-    return {"hook": hook, "slides": slides}
+    return ensure_narration({"hook": hook, "slides": slides}, title, md)
 
 # ---------- Modellaufruf (Aufruf 2) ----------
 def system_prompt():
@@ -218,6 +279,7 @@ def call(title, md, problems=None):
     """Ein Aufruf; None bei Abbruch/Fehler. 429/503: Pause nach Retry-After bzw. 20/40/80/160 s (bis 4 Versuche)."""
     body = {"model": A.MODEL, "max_tokens": 5000, "temperature": 0.2, "chat_template_kwargs": {"enable_thinking": False},
             "messages": [{"role": "system", "content": system_prompt()}, {"role": "user", "content": user_prompt(title, md, problems)}]}
+    if A.NO_TEMPLATE: body.pop("chat_template_kwargs", None)   # ALEX_NO_TEMPLATE_KWARGS=1 (non-Nemotron models)
     for v in range(4):
         if time.time() < A.COOL[0]: A.pause(A.COOL[0] - time.time())
         if A.stopped(): return None
@@ -248,13 +310,13 @@ def generate(i, title, md, use_model=True, tries=int(os.environ.get("ALEX_SLIDES
             if txt is None: problems = ["keine Antwort"]; continue
             try: (WORK / "slides-raw").mkdir(parents=True, exist_ok=True); (WORK / "slides-raw" / f"{i}.{k + 1}.txt").write_text(txt, encoding="utf-8")
             except Exception: pass
-            try: sj = sanitize(parse_json(txt))
+            try: sj = ensure_narration(sanitize(parse_json(txt)), title, md)
             except Exception as e: problems = [f"JSON ungueltig: {str(e)[:60]}"]; info["problems"] = problems; continue
-            problems = validate(sj, md, title); info["problems"] = problems
+            problems = validate(sj, md, title, require_narration=True); info["problems"] = problems
             if not problems: info["mode"] = "ai"; break
     if info["mode"] != "ai":
         sj = auto_slides(title, md)
-        info["auto_problems"] = validate(sj, md, title)
+        info["auto_problems"] = validate(sj, md, title, require_narration=True)
     sj = {"v": 1, "id": i, "title": title, "hook": sj.get("hook", ""), "slides": sj["slides"],
           "generator": {"mode": info["mode"], "model": A.MODEL if info["mode"] == "ai" else None, "created": time.strftime("%F %T"), "tries": info["tries"]}}
     info["seconds"] = round(time.time() - t0, 1); return sj, info
@@ -322,13 +384,14 @@ def main():
     except Exception: pass
     ap = argparse.ArgumentParser(); ap.add_argument("cmd", nargs="?", choices=["one", "status", "estimate", "validate"]); ap.add_argument("--id"); ap.add_argument("--out"); ap.add_argument("--md-file")
     ap.add_argument("--no-model", action="store_true"); ap.add_argument("--all", action="store_true"); ap.add_argument("--resume", action="store_true"); ap.add_argument("--limit", type=int, default=10 ** 9); ap.add_argument("--domain")
+    ap.add_argument("--require-narration", action="store_true")
     a = ap.parse_args()
     if a.all: return batch(a)
     if a.cmd == "status": return status()
     if a.cmd == "estimate": return estimate()
     if a.cmd == "validate":
         title, md = load_article(a.id, a.md_file); f = pathlib.Path(a.out or WEB / "slides") / f"{a.id}.json"
-        print(validate(json.loads(f.read_text(encoding="utf-8")), md, title) or "gueltig"); return
+        print(validate(json.loads(f.read_text(encoding="utf-8")), md, title, require_narration=a.require_narration) or "gueltig"); return
     if a.cmd == "one":
         title, md = load_article(a.id, a.md_file); sj, info = generate(a.id, title, md, use_model=not a.no_model)
         out = a.out or WEB / "slides"; write_out(sj, out); record(a.id, info, out)

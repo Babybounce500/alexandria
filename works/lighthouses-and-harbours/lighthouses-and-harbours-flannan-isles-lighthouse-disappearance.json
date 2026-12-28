@@ -1,0 +1,25 @@
+{
+ "id": "lighthouses-and-harbours-flannan-isles-lighthouse-disappearance",
+ "title": "Flannan Isles Lighthouse Disappearance",
+ "path": [
+  "Lighthouses and Harbours",
+  "Keepers and Technology",
+  "Flannan Isles Lighthouse Disappearance"
+ ],
+ "tier": "normal",
+ "markdown": "The Flannan Isles lighthouse disappearance is an unsolved maritime mystery in which three lighthouse keepers vanished from a remote Scottish station in December 1900. The keepers were James Ducat, Thomas Marshall and Donald McArthur. The Northern Lighthouse Board treats their loss as an accident, while later writers have offered supernatural explanations.\n\n## The station and its keepers\n\nThe lighthouse stands on Eilean Mòr, the largest of the Flannan Isles, a small group in the Outer Hebrides about thirty kilometres west of the Isle of Lewis. It was built by the Northern Lighthouse Board and first lit in December 1899. The tower is twenty-three metres high and was designed by David Alan Stevenson, one of the Stevenson family of engineers who built many Scottish lighthouses. The station normally had three keepers, with a fourth on shore leave. James Ducat was principal keeper, Thomas Marshall second assistant and Donald McArthur occasional keeper. They were experienced men who had served at other stations.\n\n## The relief voyage\n\nThe supply ship Hesperus reached the island on 26 December 1900, carrying Joseph Moore, the relief keeper. Moore found no one to greet him at the landing stage. He climbed to the lighthouse and discovered that the door was shut, the fire was unlit, the beds were unmade and the clocks had stopped. A set of oilskins hung ready, suggesting that one keeper had left in a hurry. Moore sent a telegram to the Northern Lighthouse Board reporting that the three men were missing. The board sent a search party, but no trace of the keepers was ever found.\n\n## The log entries\n\nThe lighthouse logbook contained entries up to 15 December. Thomas Marshall wrote that the weather had been severe, with gales and heavy rain. He also recorded that James Ducat had been quiet and that Donald McArthur had been crying, which was unusual for a seasoned keeper. The final entry said that the storm had ended and that God was over all. No entry explained how the men left the tower. The log was later examined by Robert Muirhead, a superintendent with the Northern Lighthouse Board, who concluded that the men had probably been swept from the western landing place while trying to secure equipment during bad weather.\n\n## Explanations and afterlife\n\nThe official explanation is that all three men were washed into the sea by a large wave while working outside the lighthouse. The west landing is exposed to the Atlantic, and the keepers may have been caught by a surge while retrieving a crate or mooring a boat. Other writers have proposed murder, suicide, a sea monster or a ghost ship, none of which is supported by evidence. The story inspired a 1912 ballad by Wilfrid Wilson Gibson called Flannan Isle and a 2018 film called The Vanishing. It remains one of the best-known unsolved disappearances in British maritime history.",
+ "related": [
+  "Lighthouse Keeper",
+  "Bell Rock Lighthouse",
+  "Eddystone Lighthouse",
+  "Stevenson Family of Engineers",
+  "Grace Darling"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/curiosity-legend",
+ "created": "2026-12-27 22:10:02",
+ "gate_problems": []
+}

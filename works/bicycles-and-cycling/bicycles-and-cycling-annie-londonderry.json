@@ -1,0 +1,24 @@
+{
+ "id": "bicycles-and-cycling-annie-londonderry",
+ "title": "Annie Londonderry",
+ "path": [
+  "Bicycles and Cycling",
+  "Culture and Sport",
+  "Annie Londonderry"
+ ],
+ "tier": "normal",
+ "markdown": "Annie Londonderry was the first woman to bicycle around the world, completing the journey in fifteen months during 1894 and 1895. Born Annie Cohen Kopchovsky in Latvia in 1870, she grew up in Boston and set out at twenty-three with little money and no cycling experience. Her ride turned her into a celebrity and made her a symbol of women's independence at a time when few women travelled alone.\n\n## From Boston to the starting line\n\nAnnie Cohen Kopchovsky was born in 1870 in what is now Latvia and moved to Boston as a child. She married Simon Kopchovsky and had three children before she turned twenty-three. In 1894 she accepted a wager, reportedly offered by two Boston businessmen, that no woman could circle the globe by bicycle within fifteen months and earn five thousand dollars along the way. She left Boston on 25 June 1894 with a forty-two-pound Columbia bicycle, a change of clothes and a pearl-handled revolver. The bicycle was a safety bicycle, with two wheels of equal size and a chain drive, the modern design that had replaced the dangerous high-wheeled penny-farthing.\n\n## Crossing America\n\nShe rode west from Massachusetts through New York and Pennsylvania to Chicago, then continued across the plains and mountains to California. She slept in hotels, boarding houses and sometimes outdoors, and she earned money by selling photographs of herself, giving lectures and carrying advertising banners. In Chicago she switched to a lighter Sterling bicycle weighing about twenty-one pounds. She reached San Francisco in late 1894, having covered several thousand miles on roads that were often dirt tracks. Newspapers followed her progress, though some reports questioned whether she rode every mile or travelled part of the way by train.\n\n## Through Asia and Europe\n\nFrom San Francisco she sailed to Yokohama in Japan, then travelled by ship to Hong Kong, Singapore and other ports before reaching Egypt. She rode through the desert near Cairo and across the Suez Canal region, then sailed to Marseille and cycled across France. She continued through Germany, Austria and other parts of Europe, sometimes riding with local cyclists and sometimes alone. She arrived back in Boston in September 1895, completing the circuit within her fifteen-month deadline. She said she had travelled roughly fifteen thousand miles, though modern researchers cannot verify every stage of the route.\n\n## Money, publicity and the name\n\nLondonderry was not her family name. She took it from the Londonderry Lithia Spring Water Company of New Hampshire, which paid her to carry its placard on her bicycle and her clothing. She also sold stock in a company she claimed to represent, posed for souvenir photographs and charged admission to her lectures. Newspapers printed interviews in which she described herself as a journalist and an independent woman. Critics said her story was exaggerated and that she relied on ships and trains for long stretches. Supporters said she had done what no woman had done before and had proved that women could manage long-distance travel without male protection.\n\n## What the ride meant\n\nHer journey happened during the bicycle boom of the 1890s, when the safety bicycle made cycling cheap and practical for ordinary people. Women cyclists began to wear divided skirts or bloomers instead of long dresses, and the bicycle became a visible sign of the movement for women's rights. Londonderry lectured on women's independence and argued that a woman could support herself through travel and writing. She later moved to New York and worked as a journalist and saleswoman. She died in 1947. Historians treat parts of her account as promotion rather than strict fact, but they agree that her ride drew worldwide attention to women on bicycles.",
+ "related": [
+  "Bicycles and Women's Emancipation",
+  "Bicycle Boom of the 1890s",
+  "Safety Bicycle",
+  "Six-Day Racing"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/person",
+ "created": "2026-12-27 23:11:53",
+ "gate_problems": []
+}

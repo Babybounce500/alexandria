@@ -1,0 +1,24 @@
+{
+ "id": "bridges-and-tunnels-anji-bridge",
+ "title": "Anji Bridge",
+ "path": [
+  "Bridges and Tunnels",
+  "Historic Bridges",
+  "Anji Bridge"
+ ],
+ "tier": "normal",
+ "markdown": "The Anji Bridge is a single-arch stone bridge over the Jiao River in Zhao County, Hebei province, China. It was built between 595 and 605 by the craftsman Li Chun during the Sui dynasty. Its defining feature is an open-spandrel arch, meaning the space between the arch and the deck is pierced by two smaller arches rather than filled solid.\n\n## The stone arch\n\nThe bridge spans about 37 metres across the river, with an arch rise of roughly 7 metres. Li Chun cut the arch from twenty-eight separate stone ribs laid side by side, each rib made of dovetailed blocks that lock together without iron clamps. The spandrels above the arch contain two smaller arches on each side, which reduce the dead weight pressing on the crown and let floodwater pass through. The abutments rest on stone piers shaped with pointed cutwaters to split the current.\n\n## Why the design mattered\n\nEarlier Chinese stone bridges usually filled the spandrels solidly, which made them heavy and vulnerable to flood pressure. Li Chun’s open spandrels cut the mass of the structure while keeping the arch’s line of thrust intact. The smaller arches also act as relief openings: when the Jiao River rises, water flows through them instead of pushing against a solid wall. The dovetailed ribs distribute load across the whole arch rather than concentrating it on a single ring.\n\n## Building and survival\n\nLi Chun completed the work around 605, according to the bridge’s own inscription, which records that he built it at his own expense. The bridge has survived at least eight major floods and several earthquakes, including a severe shock in 1668 that damaged many buildings in the region. Repairs were recorded in the Yuan, Ming and Qing dynasties, and the structure was surveyed by the Chinese architect Liang Sicheng in the 1930s. It remains in use for light traffic today.\n\n## Influence and later bridges\n\nThe open-spandrel form reappeared in later Chinese bridges, including the Yongtong Bridge near Zhao County, built in the early eighth century. European masonry arch bridges of the same period generally kept solid spandrels, and the open-spandrel idea did not become common there until iron and concrete construction in the nineteenth century. The Anji Bridge is therefore an early example of a structural solution that much later bridge builders reached independently.",
+ "related": [
+  "Zhaozhou Bridge",
+  "Iron Bridge",
+  "Arkadiko Bridge",
+  "Charles Bridge"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 22:06:57",
+ "gate_problems": []
+}

@@ -1,0 +1,201 @@
+{
+ "v": 1,
+ "id": "music-music-production",
+ "title": "Music Production",
+ "hook": "Music production is the process of creating, capturing, manipulating, and presenting recorded music",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Music Production",
+   "text": "Music production is the process of creating, capturing, manipulating, and presenting recorded music",
+   "src": "",
+   "narration": "Music production is the process of creating, capturing, manipulating, and presenting recorded music. It encompasses songwriting and arrangement, sound recording, editing, mixing, and mastering, and may involve a single individual or a team of specialists."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Music",
+     "text": "Music production is the process of creating, capturing, manipulating, and presenting recorded music"
+    },
+    {
+     "term": "encompasses",
+     "text": "It encompasses songwriting and arrangement, sound recording, editing, mixing, and mastering, and may involve a single individual or a team of specialists"
+    },
+    {
+     "term": "overseeing",
+     "text": "The role of the producer has evolved from overseeing studio sessions for record labels to include artists who produce their own work…"
+    },
+    {
+     "term": "Production",
+     "text": "Production practices vary across genres, from classical orchestral recording to electronic music and hip-hop"
+    }
+   ],
+   "src": "",
+   "narration": "Music production is the process of creating, capturing, manipulating, and presenting recorded music. It encompasses songwriting and arrangement, sound recording, editing, mixing, and mastering, and may involve a single individual or a team of specialists."
+  },
+  {
+   "type": "bullets",
+   "title": "History",
+   "bullets": [
+    {
+     "term": "Early",
+     "text": "Early music production centered on acoustic recording, in which performers played directly into a horn that mechanically cut grooves into a disc…"
+    },
+    {
+     "term": "introduction",
+     "text": "The introduction of electrical recording in the 1920s, using microphones and cutting lathes…"
+    },
+    {
+     "term": "Magnetic",
+     "text": "Magnetic tape, adopted widely after World War II, enabled editing through cutting and splicing, as well as multitrack recording…"
+    },
+    {
+     "term": "elevated",
+     "text": "The rise of rock and pop in the 1960s elevated the producer to a creative figure…"
+    }
+   ],
+   "src": "History",
+   "narration": "Early music production centered on acoustic recording, in which performers played directly into a horn that mechanically cut grooves into a disc or cylinder. The introduction of electrical recording in the 1920s, using microphones and cutting lathes, allowed for greater dynamic range and more nuanced capture of sound."
+  },
+  {
+   "type": "bullets",
+   "title": "Roles and Workflow",
+   "bullets": [
+    {
+     "term": "coordinating",
+     "text": "A music producer may oversee a project from initial concept to final master, coordinating musicians, engineers, and studio time"
+    },
+    {
+     "term": "performance",
+     "text": "In some contexts, the producer focuses on artistic direction and performance, while an audio engineer handles microphone placement, signal routing…"
+    },
+    {
+     "term": "independently",
+     "text": "In other cases, especially in electronic and hip-hop music, the producer creates beats, programs synthesizers, and arranges tracks independently"
+    },
+    {
+     "term": "pre-production",
+     "text": "A typical workflow begins with pre-production, involving song selection, arrangement, and rehearsal"
+    }
+   ],
+   "src": "Roles and Workflow",
+   "narration": "A music producer may oversee a project from initial concept to final master, coordinating musicians, engineers, and studio time. In some contexts, the producer focuses on artistic direction and performance, while an audio engineer handles microphone placement, signal routing, and equipment operation."
+  },
+  {
+   "type": "bullets",
+   "title": "Recording Techniques and Equipment",
+   "bullets": [
+    {
+     "term": "Microphone",
+     "text": "Microphone choice and placement are fundamental to capturing sound"
+    },
+    {
+     "term": "Dynamic",
+     "text": "Dynamic microphones are often used for loud sources such as guitar amplifiers and drums…"
+    },
+    {
+     "term": "Ribbon",
+     "text": "Ribbon microphones are valued for their smooth high-frequency response"
+    },
+    {
+     "term": "Engineers",
+     "text": "Engineers select polar patterns—cardioid, omnidirectional, or figure-eight—to control how much room sound is captured"
+    }
+   ],
+   "src": "Recording Techniques and Equipment",
+   "narration": "Microphone choice and placement are fundamental to capturing sound. Dynamic microphones are often used for loud sources such as guitar amplifiers and drums, while condenser microphones are common for vocals and acoustic instruments."
+  },
+  {
+   "type": "bullets",
+   "title": "Mixing and Signal Processing",
+   "bullets": [
+    {
+     "term": "Mixing",
+     "text": "Mixing involves adjusting the relative volume of each track, panning sounds across the stereo spectrum…"
+    },
+    {
+     "term": "Equalization",
+     "text": "Equalization boosts or cuts specific frequency ranges to create separation between instruments"
+    },
+    {
+     "term": "Compression",
+     "text": "Compression reduces the dynamic range of a signal, making quiet passages louder and loud passages quieter"
+    },
+    {
+     "term": "Reverb",
+     "text": "Reverb and delay simulate acoustic spaces or create rhythmic echoes"
+    }
+   ],
+   "src": "Mixing and Signal Processing",
+   "narration": "Mixing involves adjusting the relative volume of each track, panning sounds across the stereo spectrum, and applying processing to shape tone and dynamics. Equalization boosts or cuts specific frequency ranges to create separation between instruments."
+  },
+  {
+   "type": "bullets",
+   "title": "Genres and Production Styles",
+   "bullets": [
+    {
+     "term": "Production",
+     "text": "Production approaches differ widely by musical genre"
+    },
+    {
+     "term": "processing",
+     "text": "In classical and jazz recording, the emphasis is often on capturing a natural acoustic balance with minimal processing…"
+    },
+    {
+     "term": "Rock",
+     "text": "Rock and pop production typically involves close miking of individual instruments, extensive editing, and layered vocal harmonies"
+    },
+    {
+     "term": "Electronic",
+     "text": "Electronic music production frequently relies on synthesizers, samplers, and drum machines, with the producer composing and sound-designing within a digital audio workstation"
+    }
+   ],
+   "src": "Genres and Production Styles",
+   "narration": "Production approaches differ widely by musical genre. In classical and jazz recording, the emphasis is often on capturing a natural acoustic balance with minimal processing, using spaced microphone arrays in concert halls."
+  },
+  {
+   "type": "bullets",
+   "title": "Distribution and Modern Practice",
+   "bullets": [
+    {
+     "term": "Finished",
+     "text": "Finished masters are distributed through streaming platforms, digital download stores, physical media such as vinyl records and compact discs, and broadcast"
+    },
+    {
+     "term": "Streaming",
+     "text": "Streaming services apply loudness normalization, which adjusts playback volume so that tracks from different sources play at a similar perceived level"
+    },
+    {
+     "term": "considerations",
+     "text": "This has influenced mastering practices, though dynamic range and tonal balance remain key considerations"
+    },
+    {
+     "term": "Home",
+     "text": "Home recording has become widespread, with many artists producing, mixing, and releasing music from personal studios"
+    }
+   ],
+   "src": "Distribution and Modern Practice",
+   "narration": "Finished masters are distributed through streaming platforms, digital download stores, physical media such as vinyl records and compact discs, and broadcast. Streaming services apply loudness normalization, which adjusts playback volume so that tracks from different sources play at a similar perceived level."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Music production is the process of creating, capturing, manipulating, and presenting recorded music",
+    "Early music production centered on acoustic recording, in which performers played directly into a horn that mechanically cut grooves into a disc…",
+    "A music producer may oversee a project from initial concept to final master, coordinating musicians, engineers, and studio time"
+   ],
+   "narration": "Music production is the process of creating, capturing, manipulating, and presenting recorded music. It encompasses songwriting and arrangement, sound recording, editing, mixing, and mastering, and may involve a single individual or a team of specialists."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:45",
+  "tries": 0,
+  "noquiz": true
+ }
+}

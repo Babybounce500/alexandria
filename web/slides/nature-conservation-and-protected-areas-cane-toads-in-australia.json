@@ -1,0 +1,180 @@
+{
+ "v": 1,
+ "id": "nature-conservation-and-protected-areas-cane-toads-in-australia",
+ "title": "Cane Toads in Australia",
+ "hook": "Cane toads brought to Australia in 1935 to eat beetles instead became one of its most damaging invasive species.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1935",
+     "label": "year cane toads were introduced to Australia"
+    },
+    {
+     "value": "101",
+     "label": "toads imported from Hawaii"
+    },
+    {
+     "value": "2,400",
+     "label": "toads released around Gordonvale and Innisfail"
+    },
+    {
+     "value": "2009",
+     "label": "year toads reached the Kimberley region"
+    },
+    {
+     "value": "more than a million",
+     "label": "square kilometres covered by their range"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Why they were brought in",
+   "bullets": [
+    {
+     "term": "greyback cane beetles",
+     "text": "Their grubs feed on cane roots below the soil and caused losses for growers."
+    },
+    {
+     "term": "1935",
+     "text": "The Bureau of Sugar Experiment Stations imported 101 cane toads from Hawaii."
+    },
+    {
+     "term": "2,400",
+     "text": "About 2,400 captive-bred toads were released around Gordonvale and Innisfail."
+    },
+    {
+     "term": "cane beetles",
+     "text": "They fly and stay high on cane stalks while toads hunt on the ground at night."
+    }
+   ],
+   "src": "Why they were brought in"
+  },
+  {
+   "type": "process",
+   "title": "How they spread",
+   "steps": [
+    {
+     "head": "Breed",
+     "text": "A single female can lay tens of thousands of eggs in a season."
+    },
+    {
+     "head": "Move",
+     "text": "Adults tolerate heat and dry conditions and can travel several kilometres a year."
+    },
+    {
+     "head": "Arrive",
+     "text": "They reached the Northern Territory by the late 1940s and the Kimberley in 2009."
+    },
+    {
+     "head": "Evolve",
+     "text": "Longer-legged toads disperse farther and offspring inherit that trait."
+    }
+   ],
+   "src": "How they spread"
+  },
+  {
+   "type": "list",
+   "title": "What they kill",
+   "items": [
+    {
+     "label": "quolls",
+     "text": "Animals that bite or swallow toads can die within minutes."
+    },
+    {
+     "label": "goannas",
+     "text": "Populations of some species have fallen sharply where toads arrived."
+    },
+    {
+     "label": "freshwater crocodiles",
+     "text": "Hatchlings are especially vulnerable because they can swallow a toad whole."
+    },
+    {
+     "label": "snakes and some birds",
+     "text": "They can die after biting or swallowing cane toads."
+    },
+    {
+     "label": "native frogs",
+     "text": "Toads compete with them for food and breeding sites."
+    }
+   ],
+   "src": "What they kill"
+  },
+  {
+   "type": "bullets",
+   "title": "What has been tried",
+   "bullets": [
+    {
+     "term": "community toad collections",
+     "text": "Authorities have used them along with fencing around dams."
+    },
+    {
+     "term": "conditioned taste aversion",
+     "text": "Researchers trained quolls and goannas to avoid toads using small non-lethal toads."
+    },
+    {
+     "term": "snakes",
+     "text": "Some have developed smaller heads or avoidance behaviour in areas with long-established toads."
+    },
+    {
+     "term": "eradicate",
+     "text": "No method has removed toads from a large area."
+    }
+   ],
+   "src": "What has been tried"
+  },
+  {
+   "type": "bullets",
+   "title": "Living with them",
+   "bullets": [
+    {
+     "term": "crows and raptors",
+     "text": "Some have learned to flip toads over and eat the non-toxic belly."
+    },
+    {
+     "term": "water rats",
+     "text": "They eat the heart and liver and avoid the poison glands."
+    },
+    {
+     "term": "climate models",
+     "text": "They suggest toads could move further south along the eastern coast."
+    },
+    {
+     "term": "management",
+     "text": "It focuses on protecting vulnerable species at key sites rather than stopping the advance."
+    }
+   ],
+   "src": "Living with them"
+  },
+  {
+   "type": "quiz",
+   "question": "Why did the plan to use cane toads against beetles fail?",
+   "choices": [
+    "Toads preferred eating beetle grubs underground",
+    "Beetles fly high on stalks while toads hunt on the ground at night",
+    "Toads could not survive the Queensland climate",
+    "Beetles ate the toads before the toads could eat them"
+   ],
+   "answer": "Cane beetles fly and stay high on the cane stalks, while the toads hunt on the ground at night, so the toads never reached the beetles.",
+   "src": "Why they were brought in"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Cane toads were brought to Australia in 1935 to control beetles but failed and spread widely.",
+    "Their poison kills predators such as quolls, goannas and crocodile hatchlings.",
+    "No method has removed them from a large area, so management aims to reduce their impact."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 20:07:53",
+  "tries": 1
+ }
+}

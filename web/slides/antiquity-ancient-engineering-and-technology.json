@@ -1,0 +1,147 @@
+{
+ "v": 1,
+ "id": "antiquity-ancient-engineering-and-technology",
+ "title": "Ancient Engineering and Technology",
+ "hook": "Engineers of antiquity solved problems in construction, transport, and water management without modern scientific theory.",
+ "slides": [
+  {
+   "type": "compare",
+   "title": "Building materials",
+   "columns": [
+    {
+     "head": "Stone and brick",
+     "points": [
+      "Mud brick formed the core of Mesopotamian architecture",
+      "Egyptian monumental construction dominated by stone",
+      "Fired brick used in the Indus Valley"
+     ]
+    },
+    {
+     "head": "Metals and glass",
+     "points": [
+      "Bronze, an alloy of copper and tin, enabled harder tools",
+      "Iron smelting became widespread in the first millennium BCE",
+      "Glassmaking was first developed in Mesopotamia and Egypt"
+     ]
+    }
+   ],
+   "src": "Materials and Production",
+   "narration": "Early builders worked with locally available substances shaped by fire, cutting, and joining. Mud brick and fired brick formed the core of Mesopotamian and Indus Valley architecture. Metallurgy advanced from copper to bronze, and iron smelting became widespread in the first millennium BCE."
+  },
+  {
+   "type": "process",
+   "title": "Roman arches and concrete",
+   "steps": [
+    {
+     "head": "Arch and vault",
+     "text": "Roman builders adopted the arch, vault, and dome."
+    },
+    {
+     "head": "Concrete",
+     "text": "Concrete made from volcanic ash, lime, and aggregate created large interior spaces."
+    },
+    {
+     "head": "Public buildings",
+     "text": "Baths, basilicas, and amphitheaters were built with these methods."
+    }
+   ],
+   "src": "Construction and Architecture",
+   "narration": "Monumental architecture required coordinated labor, surveying, and load-bearing design. Roman builders adopted the arch, vault, and dome. Using concrete made from volcanic ash, lime, and aggregate, they created large interior spaces such as baths, basilicas, and amphitheaters."
+  },
+  {
+   "type": "list",
+   "title": "Water management",
+   "items": [
+    {
+     "label": "Mesopotamia",
+     "text": "Farmers dug irrigation canals from the Tigris and Euphrates rivers."
+    },
+    {
+     "label": "Persia",
+     "text": "The qanat system transported groundwater through sloping underground tunnels."
+    },
+    {
+     "label": "Rome",
+     "text": "Aqueducts carried water over long distances using gravity-fed channels."
+    }
+   ],
+   "src": "Water Management and Hydraulics",
+   "narration": "Control of water was central to ancient agriculture and urban life. Mesopotamian farmers dug irrigation canals from the Tigris and Euphrates rivers. The qanat system developed in Persia transported groundwater, and Roman aqueducts carried water over long distances."
+  },
+  {
+   "type": "timeline",
+   "title": "Wheels and roads",
+   "events": [
+    {
+     "when": "fourth millennium BCE",
+     "what": "The wheel appeared in Mesopotamia"
+    },
+    {
+     "when": "early third century BCE",
+     "what": "The lighthouse at Alexandria was built"
+    },
+    {
+     "when": "second or first century BCE",
+     "what": "The Antikythera mechanism was made"
+    }
+   ],
+   "src": "Transport and Mechanical Devices",
+   "narration": "Land transport depended on wheeled vehicles, pack animals, and engineered roads. The wheel appeared in Mesopotamia by the fourth millennium BCE. The lighthouse at Alexandria, built in the early third century BCE, guided Mediterranean navigation, and the Antikythera mechanism followed."
+  },
+  {
+   "type": "bullets",
+   "title": "Measurement and knowledge",
+   "bullets": [
+    {
+     "term": "Surveying",
+     "text": "Egyptian rope stretchers established field boundaries after Nile floods."
+    },
+    {
+     "term": "Treatises",
+     "text": "Vitruvius's De architectura recorded Roman building practices and machines."
+    },
+    {
+     "term": "Units",
+     "text": "Roman units such as the pes and modius achieved wide circulation."
+    }
+   ],
+   "src": "Science, Measurement, and Knowledge Transmission",
+   "narration": "Ancient engineers used practical mathematics for surveying, land division, and structural proportions. Egyptian rope stretchers established field boundaries after Nile floods. Vitruvius's De architectura recorded Roman building practices, materials, and machines."
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "The Dujiangyan irrigation system diverted a river without a dam.",
+   "src": "Water Management and Hydraulics",
+   "narration": "The Dujiangyan irrigation system in Sichuan was begun around 256 BCE. It diverted a river without a dam. The example shows how engineers could manage water flow with clever design rather than massive barriers."
+  },
+  {
+   "type": "quiz",
+   "question": "What did ancient engineering rely on instead of modern scientific theory?",
+   "choices": [
+    "Empirical observation, manual calculation, and organized labor",
+    "Electric power and steel",
+    "Computer simulation"
+   ],
+   "answer": "Ancient engineers relied on empirical observation, manual calculation, and organized labor rather than modern scientific theory.",
+   "src": "Legacy",
+   "narration": "This quiz tests the basic method of ancient engineering. Engineers of antiquity relied on empirical observation, manual calculation, and organized labor. Their works still established enduring principles in mechanics, hydraulics, and structural design."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Ancient engineers used local materials, organized labor, and careful surveying.",
+    "Water systems such as aqueducts and qanats supplied fields and cities for centuries.",
+    "Their arches, concrete, and simple machines still influence modern practice."
+   ],
+   "narration": "Ancient engineers used local materials, organized labor, and careful surveying. Water systems such as aqueducts and qanats supplied fields and cities for centuries. Their arches, concrete, and simple machines still influence modern practice."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:15:54",
+  "tries": 1
+ }
+}

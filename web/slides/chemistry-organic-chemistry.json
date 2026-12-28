@@ -1,0 +1,164 @@
+{
+ "v": 1,
+ "id": "chemistry-organic-chemistry",
+ "title": "Organic Chemistry",
+ "hook": "Organic chemistry studies the structure, properties, and synthesis of carbon-containing compounds.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Historical development",
+   "bullets": [
+    {
+     "term": "vital force",
+     "text": "The vitalist belief held that compounds from living organisms possessed a vital force."
+    },
+    {
+     "term": "Friedrich Wöhler",
+     "text": "Synthesized urea from inorganic ammonium cyanate in 1828."
+    },
+    {
+     "term": "August Kekulé",
+     "text": "Proposed the tetravalency of carbon and the ring structure of benzene."
+    }
+   ],
+   "src": "Historical development",
+   "narration": "The distinction between organic and inorganic chemistry originated in the vitalist belief that living organisms produce compounds with a vital force. This view began to erode in 1828 when Friedrich Wöhler synthesized urea from inorganic ammonium cyanate. Later in the nineteenth century, August Kekulé proposed the tetravalency of carbon and the ring structure of benzene."
+  },
+  {
+   "type": "bullets",
+   "title": "Structure and bonding",
+   "bullets": [
+    {
+     "term": "carbon",
+     "text": "Carbon atoms form four covalent bonds, allowing chains, branched structures, and rings."
+    },
+    {
+     "term": "isomerism",
+     "text": "Compounds with identical molecular formulas may differ in connectivity or spatial arrangement."
+    },
+    {
+     "term": "functional groups",
+     "text": "Specific arrangements of atoms such as hydroxyl, carbonyl, carboxyl, amino, and halogen groups."
+    }
+   ],
+   "src": "Structure and bonding",
+   "narration": "Carbon atoms form four covalent bonds, allowing them to link into chains, branched structures, and rings. Isomerism is a defining feature of organic molecules. Functional groups determine most of the chemical behavior of a compound."
+  },
+  {
+   "type": "list",
+   "title": "Nomenclature and classification",
+   "items": [
+    {
+     "label": "hydrocarbons",
+     "text": "Contain only carbon and hydrogen."
+    },
+    {
+     "label": "alkanes, alkenes, alkynes",
+     "text": "Subdivide hydrocarbons, together with aromatic compounds."
+    },
+    {
+     "label": "derivatives",
+     "text": "Include alcohols, ethers, aldehydes, ketones, carboxylic acids, esters, amines, amides, and halides."
+    },
+    {
+     "label": "IUPAC",
+     "text": "Provides a systematic naming convention based on the longest carbon chain."
+    }
+   ],
+   "src": "Nomenclature and classification",
+   "narration": "Organic compounds are classified according to their carbon framework and functional groups. Hydrocarbons contain only carbon and hydrogen. Derivatives include alcohols, ethers, aldehydes, and ketones. The International Union of Pure and Applied Chemistry provides a systematic naming convention."
+  },
+  {
+   "type": "bullets",
+   "title": "Reactions and mechanisms",
+   "bullets": [
+    {
+     "term": "reaction types",
+     "text": "Substitution, addition, elimination, rearrangement, oxidation, and reduction."
+    },
+    {
+     "term": "reactive intermediates",
+     "text": "Carbocations, carbanions, free radicals, or carbenes."
+    },
+    {
+     "term": "Grignard reaction",
+     "text": "Named after its discoverer, as are the Diels-Alder reaction and the Friedel-Crafts acylation."
+    }
+   ],
+   "src": "Reactions and mechanisms",
+   "narration": "Organic reactions involve the breaking and formation of covalent bonds. Common reaction types include substitution, addition, elimination, rearrangement, oxidation, and reduction. Reaction mechanisms often involve reactive intermediates such as carbocations or free radicals. Many transformations are named after their discoverers, such as the Grignard reaction."
+  },
+  {
+   "type": "list",
+   "title": "Analytical methods",
+   "items": [
+    {
+     "label": "Nuclear magnetic resonance",
+     "text": "Reveals the chemical environment of hydrogen and carbon atoms."
+    },
+    {
+     "label": "Infrared spectroscopy",
+     "text": "Identifies functional groups through characteristic bond vibrations."
+    },
+    {
+     "label": "Mass spectrometry",
+     "text": "Provides molecular mass and fragmentation patterns."
+    },
+    {
+     "label": "X-ray crystallography",
+     "text": "Establishes the three-dimensional arrangement of atoms in crystalline solids."
+    }
+   ],
+   "src": "Analytical methods",
+   "narration": "Structure determination in organic chemistry relies on several instrumental techniques. Nuclear magnetic resonance reveals the chemical environment of hydrogen and carbon atoms. Infrared spectroscopy identifies functional groups through characteristic bond vibrations. Mass spectrometry provides molecular mass and fragmentation patterns."
+  },
+  {
+   "type": "bullets",
+   "title": "Applications",
+   "bullets": [
+    {
+     "term": "drug discovery",
+     "text": "In medicine, organic chemistry drives drug discovery and the synthesis of active ingredients."
+    },
+    {
+     "term": "polymers",
+     "text": "In materials science, it enables the design of polymers, liquid crystals, and organic semiconductors."
+    },
+    {
+     "term": "forensic toxicology",
+     "text": "Analytical applications include forensic toxicology, environmental monitoring, and food chemistry."
+    }
+   ],
+   "src": "Applications",
+   "narration": "Organic chemistry is central to the production of pharmaceuticals, agrochemicals, plastics, synthetic fibers, dyes, adhesives, and fuels. In medicine, it drives drug discovery. In materials science, it enables the design of polymers, liquid crystals, and organic semiconductors. Analytical applications include forensic toxicology."
+  },
+  {
+   "type": "quiz",
+   "question": "Compounds with identical molecular formulas may differ in what?",
+   "choices": [
+    "connectivity or spatial arrangement",
+    "molecular formula",
+    "number of elements"
+   ],
+   "answer": "Their connectivity or the spatial arrangement of their atoms.",
+   "src": "Structure and bonding",
+   "narration": "Isomerism is a defining feature of organic molecules. Compounds with identical molecular formulas may differ in connectivity, or in the spatial arrangement of atoms. The question asks what distinguishes these isomers from one another."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "organic chemistry studies carbon-containing compounds, natural and synthetic",
+    "functional groups determine most of the chemical behavior of compounds",
+    "several instrumental techniques confirm the identity and purity of compounds"
+   ],
+   "narration": "Organic chemistry is the branch of chemistry concerned with carbon-containing compounds. Functional groups determine most of the chemical behavior of a compound. Several instrumental techniques confirm the identity and purity of synthesized compounds. The field underpins pharmaceuticals, plastics, and fuels."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:41",
+  "tries": 1
+ }
+}

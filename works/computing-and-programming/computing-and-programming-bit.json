@@ -1,0 +1,26 @@
+{
+ "id": "computing-and-programming-bit",
+ "title": "Bit",
+ "path": [
+  "Computing and Programming",
+  "Bit"
+ ],
+ "tier": "normal",
+ "markdown": "A bit is the smallest unit of information in computing, representing one of two possible states such as on or off, true or false, or one or zero. It is the basic building block of digital data, from which bytes, files and programs are constructed. The word is a contraction of binary digit, coined in the mid-twentieth century.\n\n## What a bit means\n\nA bit answers a single yes-or-no question. A light switch holds one bit: it is either on or off. Eight bits grouped together form a byte, enough to represent one character such as the letter A or a small number. A kilobyte holds about one thousand bytes, and a gigabyte holds about one billion bytes. Storage devices such as hard disks and flash memory store bits by changing magnetic orientation or electrical charge, while processors move them as pulses of voltage. The bit is not a physical object but a unit of measurement, like a gram or a second, applied to information rather than matter or time.\n\n## A worked example\n\nTake the word cat. A computer stores each letter as a number using a standard code. The letter c is 99, which in binary is 01100011; a is 97, or 01100001; t is 116, or 01110100. Together these make twenty-four bits. When a program reads the word, it interprets those bits as three separate bytes and turns them back into letters on a screen. If one bit flips from 0 to 1 because of electrical noise, the letter changes and the word becomes something else, showing how a single bit can carry meaningful information.\n\n## Where the idea came from\n\nThe word bit was introduced by the American statistician John Tukey in 1947 as a shortening of binary digit, while he was working at Bell Laboratories. The mathematical foundation came two years later, when Claude Shannon published A Mathematical Theory of Communication and defined information as the reduction of uncertainty, measured in bits. Before this, engineers spoke of pulses or digits without a single unit. Shannon's work replaced vague descriptions of signal strength with a precise measure of how much information a message contains, laying the groundwork for modern data compression and error correction.\n\n## Real cases\n\nEarly computers such as the Manchester Baby, which ran its first program in 1948 at the University of Manchester, stored information in cathode-ray tubes as patterns of bits. The Apollo Guidance Computer, used on Moon missions from 1969, had about 72 kilobytes of memory, or roughly 580,000 bits, and relied on hand-woven magnetic-core memory where each bit was stored in a tiny ring. A modern smartphone holds hundreds of gigabytes, or trillions of bits, in flash memory. These cases show the same unit at vastly different scales, from a few thousand bits guiding a spacecraft to trillions storing photographs and messages in a pocket.\n\n## Misunderstandings and limits\n\nA bit is not the same as a byte, and confusing the two can make a file seem eight times larger or smaller than it really is. Internet speeds are often quoted in bits per second while file sizes are quoted in bytes, so a connection advertised at eight megabits per second transfers about one megabyte per second in ideal conditions. A bit also carries no meaning by itself; its significance depends on the code or program that reads it. The same pattern can be a number, a colour, or an instruction depending on context, which is why information theory measures quantity rather than meaning.",
+ "related": [
+  "Information Entropy",
+  "Units and Measurement",
+  "Information security",
+  "Central processing unit",
+  "Algorithmic information theory"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-28 01:04:24",
+ "gate_problems": []
+}

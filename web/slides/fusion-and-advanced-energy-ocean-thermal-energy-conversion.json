@@ -1,0 +1,210 @@
+{
+ "v": 1,
+ "id": "fusion-and-advanced-energy-ocean-thermal-energy-conversion",
+ "title": "Ocean thermal energy conversion",
+ "hook": "Ocean thermal energy conversion turns the temperature gap between warm surface seawater and cold deep seawater into electricity",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1881",
+     "label": "Jacques Arsène d'Arsonval in , and the first small"
+    },
+    {
+     "value": "25",
+     "label": "surface water at about degrees Celsius flashes into steam"
+    },
+    {
+     "value": "1930",
+     "label": "plant in Cuba in , producing about 22 kilowatts"
+    },
+    {
+     "value": "1,000",
+     "label": "cold water from roughly metres depth without losing its"
+    },
+    {
+     "value": "50",
+     "label": "off Hawaii, generated about kilowatts net in 1979, the"
+    }
+   ],
+   "narration": "Ocean thermal energy conversion turns the temperature gap between warm surface seawater and cold deep seawater into electricity. A working fluid evaporates from the heat of the upper ocean and drives a turbine, then condenses again using cold water brought from below."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Ocean thermal energy conversion",
+   "text": "Ocean thermal energy conversion turns the temperature gap between warm surface seawater and cold deep seawater into electricity",
+   "src": "",
+   "narration": "Ocean thermal energy conversion turns the temperature gap between warm surface seawater and cold deep seawater into electricity. A working fluid evaporates from the heat of the upper ocean and drives a turbine, then condenses again using cold water brought from below."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1881",
+     "what": "The idea dates to the French physicist Jacques Arsène d'Arsonval in 1881…"
+    },
+    {
+     "when": "1930",
+     "what": "Georges Claude built the first demonstration plant in Cuba in 1930, producing about 22 kilowatts"
+    },
+    {
+     "when": "1979",
+     "what": "Mini OTEC, a converted barge off Hawaii, generated about 50 kilowatts net in 1979, the first net-positive demonstration"
+    },
+    {
+     "when": "1981",
+     "what": "In 1981 a French-Japanese plant off Nauru produced roughly 120 kilowatts for a short period"
+    },
+    {
+     "when": "2011",
+     "what": "In 2011 Makai Ocean Engineering began operating a 100-kilowatt plant at the Natural Energy Laboratory of Hawaii Authority…"
+    }
+   ],
+   "narration": "Ocean thermal energy conversion turns the temperature gap between warm surface seawater and cold deep seawater into electricity. A working fluid evaporates from the heat of the upper ocean and drives a turbine, then condenses again using cold water brought from below."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Ocean",
+     "text": "Ocean thermal energy conversion turns the temperature gap between warm surface seawater and cold deep seawater into electricity"
+    },
+    {
+     "term": "evaporates",
+     "text": "A working fluid evaporates from the heat of the upper ocean and drives a turbine…"
+    },
+    {
+     "term": "French",
+     "text": "The idea dates to the French physicist Jacques Arsène d'Arsonval in 1881, and the first small plant ran in Cuba in 1930"
+    }
+   ],
+   "src": "",
+   "narration": "Ocean thermal energy conversion turns the temperature gap between warm surface seawater and cold deep seawater into electricity. A working fluid evaporates from the heat of the upper ocean and drives a turbine, then condenses again using cold water brought from below."
+  },
+  {
+   "type": "bullets",
+   "title": "Closed-cycle plants",
+   "bullets": [
+    {
+     "term": "closed-cycle",
+     "text": "In a closed-cycle plant, warm surface water heats a low-boiling fluid such as ammonia inside a heat exchanger"
+    },
+    {
+     "term": "connected",
+     "text": "The vapour expands through a turbine connected to a generator, and cold deep water condenses the vapour back into liquid so the…"
+    },
+    {
+     "term": "seawater",
+     "text": "The seawater never mixes with the working fluid; it only carries heat in and out"
+    },
+    {
+     "term": "cold-water",
+     "text": "A closed cycle needs less cold-water flow than an open cycle, but it depends on a fluid that must be contained and…"
+    }
+   ],
+   "src": "Closed-cycle plants",
+   "narration": "In a closed-cycle plant, warm surface water heats a low-boiling fluid such as ammonia inside a heat exchanger. The vapour expands through a turbine connected to a generator, and cold deep water condenses the vapour back into liquid so the loop can run again."
+  },
+  {
+   "type": "bullets",
+   "title": "Open-cycle plants",
+   "bullets": [
+    {
+     "term": "open-cycle",
+     "text": "An open-cycle plant uses warm seawater itself as the working fluid"
+    },
+    {
+     "term": "Celsius",
+     "text": "In a vacuum chamber, surface water at about 25 degrees Celsius flashes into steam, which spins a low-pressure turbine"
+    },
+    {
+     "term": "Cold",
+     "text": "Cold deep water then condenses the steam, and the condensate can leave the plant as desalinated water"
+    },
+    {
+     "term": "evaporator",
+     "text": "The cycle needs large volumes of seawater and a very low pressure inside the evaporator…"
+    }
+   ],
+   "src": "Open-cycle plants",
+   "narration": "An open-cycle plant uses warm seawater itself as the working fluid. In a vacuum chamber, surface water at about 25 degrees Celsius flashes into steam, which spins a low-pressure turbine."
+  },
+  {
+   "type": "bullets",
+   "title": "The cold-water pipe",
+   "bullets": [
+    {
+     "term": "1,000",
+     "text": "The central engineering problem is bringing cold water from roughly 1,000 metres depth without losing its chill on the way up"
+    },
+    {
+     "term": "corrosion",
+     "text": "A plant needs a pipe several metres in diameter, made to resist corrosion and the constant movement of waves and currents"
+    },
+    {
+     "term": "Pumping",
+     "text": "Pumping that volume of water consumes a large share of the power the plant generates…"
+    },
+    {
+     "term": "Moored",
+     "text": "Moored floating platforms face extra strain from storms and mooring loads"
+    }
+   ],
+   "src": "The cold-water pipe",
+   "narration": "The central engineering problem is bringing cold water from roughly 1,000 metres depth without losing its chill on the way up. A plant needs a pipe several metres in diameter, made to resist corrosion and the constant movement of waves and currents."
+  },
+  {
+   "type": "bullets",
+   "title": "Early plants and modern tests",
+   "bullets": [
+    {
+     "term": "Mini OTEC",
+     "text": "Mini OTEC, a converted barge off Hawaii, generated about 50 kilowatts net in 1979, the first net-positive demonstration"
+    },
+    {
+     "term": "French-Japanese",
+     "text": "In 1981 a French-Japanese plant off Nauru produced roughly 120 kilowatts for a short period"
+    },
+    {
+     "term": "Makai Ocean Engineering",
+     "text": "In 2011 Makai Ocean Engineering began operating a 100-kilowatt plant at the Natural Energy Laboratory of Hawaii Authority…"
+    },
+    {
+     "term": "No",
+     "text": "No commercial-scale plant has yet operated continuously"
+    }
+   ],
+   "src": "Early plants and modern tests",
+   "narration": "Mini OTEC, a converted barge off Hawaii, generated about 50 kilowatts net in 1979, the first net-positive demonstration. In 1981 a French-Japanese plant off Nauru produced roughly 120 kilowatts for a short period."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Georges Claude built the first demonstration plant in Cuba in ____, producing about 22 kilowatts.",
+   "answer": "1930 - Georges Claude built the first demonstration plant in Cuba in 1930, producing about 22 kilowatts",
+   "src": "Open-cycle plants",
+   "narration": "An open-cycle plant uses warm seawater itself as the working fluid. In a vacuum chamber, surface water at about 25 degrees Celsius flashes into steam, which spins a low-pressure turbine."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Ocean thermal energy conversion turns the temperature gap between warm surface seawater and cold deep seawater into electricity",
+    "In a closed-cycle plant, warm surface water heats a low-boiling fluid such as ammonia inside a heat exchanger",
+    "An open-cycle plant uses warm seawater itself as the working fluid"
+   ],
+   "narration": "Ocean thermal energy conversion turns the temperature gap between warm surface seawater and cold deep seawater into electricity. A working fluid evaporates from the heat of the upper ocean and drives a turbine, then condenses again using cold water brought from below."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:38",
+  "tries": 0,
+  "noquiz": false
+ }
+}

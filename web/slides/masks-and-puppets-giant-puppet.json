@@ -1,0 +1,175 @@
+{
+ "v": 1,
+ "id": "masks-and-puppets-giant-puppet",
+ "title": "Giant Puppet",
+ "hook": "A giant puppet is a human-shaped figure taller than a person, carried through streets by unseen operators",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Giant Puppet",
+   "text": "A giant puppet is a human-shaped figure taller than a person, carried through streets by unseen operators",
+   "src": "",
+   "narration": "A giant puppet is a human-shaped figure taller than a person, carried through streets by unseen operators. It moves in parades, festivals and public ceremonies, where its size makes it visible to crowds."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "human-shaped",
+     "text": "A giant puppet is a human-shaped figure taller than a person, carried through streets by unseen operators"
+    },
+    {
+     "term": "ceremonies",
+     "text": "It moves in parades, festivals and public ceremonies, where its size makes it visible to crowds"
+    },
+    {
+     "term": "tradition",
+     "text": "The tradition runs from medieval religious pageants to modern street theatre"
+    }
+   ],
+   "src": "",
+   "narration": "A giant puppet is a human-shaped figure taller than a person, carried through streets by unseen operators. It moves in parades, festivals and public ceremonies, where its size makes it visible to crowds."
+  },
+  {
+   "type": "bullets",
+   "title": "Figures in religious procession",
+   "bullets": [
+    {
+     "term": "Europe",
+     "text": "In medieval Europe, giant figures appeared in civic and religious processions, often representing biblical characters, saints or local patrons"
+    },
+    {
+     "term": "figures",
+     "text": "The figures were made of wood and cloth, painted and dressed, and carried on poles by men hidden inside or beneath the…"
+    },
+    {
+     "term": "performed",
+     "text": "In some towns they walked beside guild banners on feast days, while in others they formed part of mystery plays performed in…"
+    },
+    {
+     "term": "Records",
+     "text": "Records from the fifteenth and sixteenth centuries mention such figures in several Flemish and French cities…"
+    }
+   ],
+   "src": "Figures in religious procession",
+   "narration": "In medieval Europe, giant figures appeared in civic and religious processions, often representing biblical characters, saints or local patrons. The figures were made of wood and cloth, painted and dressed, and carried on poles by men hidden inside or beneath the frame."
+  },
+  {
+   "type": "bullets",
+   "title": "How they are made and moved",
+   "bullets": [
+    {
+     "term": "papier-mâché",
+     "text": "A modern giant puppet usually has a light frame of cane, wood or aluminium, covered with papier-mâché, fabric or painted canvas"
+    },
+    {
+     "term": "separately",
+     "text": "The head and hands are often modelled separately and attached to the body…"
+    },
+    {
+     "term": "Operators",
+     "text": "Operators inside the figure hold poles or wear a harness, and some movements are controlled by rods or strings from outside"
+    },
+    {
+     "term": "Because",
+     "text": "Because the figure is tall and catches the wind, it needs several people to keep it steady…"
+    }
+   ],
+   "src": "How they are made and moved",
+   "narration": "A modern giant puppet usually has a light frame of cane, wood or aluminium, covered with papier-mâché, fabric or painted canvas. The head and hands are often modelled separately and attached to the body, while the lower part is a skirt or a harness that hides the carriers."
+  },
+  {
+   "type": "bullets",
+   "title": "The revival in street theatre",
+   "bullets": [
+    {
+     "term": "Britain",
+     "text": "From the 1960s, companies in Britain, France and Spain began building giant puppets for street festivals rather than religious feasts"
+    },
+    {
+     "term": "Royal de Luxe",
+     "text": "The French company Royal de Luxe, founded in Nantes in 1979, made figures several storeys high that walk through city streets over…"
+    },
+    {
+     "term": "character",
+     "text": "Their shows treat the puppet as a character with a story, not just a moving statue"
+    },
+    {
+     "term": "Other",
+     "text": "Other groups, such as the British company Welfare State International, used giants in community events where local people helped build the figure…"
+    }
+   ],
+   "src": "The revival in street theatre",
+   "narration": "From the 1960s, companies in Britain, France and Spain began building giant puppets for street festivals rather than religious feasts. The French company Royal de Luxe, founded in Nantes in 1979, made figures several storeys high that walk through city streets over several days, operated by teams hidden inside the legs and torso."
+  },
+  {
+   "type": "bullets",
+   "title": "What the size changes",
+   "bullets": [
+    {
+     "term": "",
+     "text": "A giant puppet alters the scale of a street"
+    },
+    {
+     "term": "Ordinary",
+     "text": "Ordinary buildings and crowds look small beside it, and the figure can move through traffic in a way that stops normal life…"
+    },
+    {
+     "term": "Because",
+     "text": "Because its face is seen from below and at a distance, the features are painted large and simple…"
+    },
+    {
+     "term": "communicates",
+     "text": "The operators cannot speak through it easily, so the figure communicates by gesture and pace"
+    }
+   ],
+   "src": "What the size changes",
+   "narration": "A giant puppet alters the scale of a street. Ordinary buildings and crowds look small beside it, and the figure can move through traffic in a way that stops normal life for a moment."
+  },
+  {
+   "type": "bullets",
+   "title": "Successors and relatives",
+   "bullets": [
+    {
+     "term": "marionette",
+     "text": "The giant puppet shares ground with the parade float, the carnival costume and the large marionette…"
+    },
+    {
+     "term": "workshops",
+     "text": "In some cities the figures are stored in workshops and brought out once a year…"
+    },
+    {
+     "term": "Europe",
+     "text": "The form continues in festivals across Europe and in community theatre projects…"
+    }
+   ],
+   "src": "Successors and relatives",
+   "narration": "The giant puppet shares ground with the parade float, the carnival costume and the large marionette, but it differs because it walks on feet or a hidden platform instead of rolling on wheels or hanging from strings above."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The French company Royal de Luxe, founded in Nantes in ____, made figures several storeys high that walk through city streets over several days, operated by teams hidden inside the legs and torso.",
+   "answer": "1979 - The French company Royal de Luxe, founded in Nantes in 1979, made figures several storeys high that walk through city streets over several days…",
+   "src": "The revival in street theatre",
+   "narration": "From the 1960s, companies in Britain, France and Spain began building giant puppets for street festivals rather than religious feasts. The French company Royal de Luxe, founded in Nantes in 1979, made figures several storeys high that walk through city streets over several days, operated by teams hidden inside the legs and torso."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A giant puppet is a human-shaped figure taller than a person, carried through streets by unseen operators",
+    "In medieval Europe, giant figures appeared in civic and religious processions, often representing biblical characters, saints or local patrons",
+    "A modern giant puppet usually has a light frame of cane, wood or aluminium, covered with papier-mâché, fabric or painted canvas"
+   ],
+   "narration": "A giant puppet is a human-shaped figure taller than a person, carried through streets by unseen operators. It moves in parades, festivals and public ceremonies, where its size makes it visible to crowds."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:10",
+  "tries": 0
+ }
+}

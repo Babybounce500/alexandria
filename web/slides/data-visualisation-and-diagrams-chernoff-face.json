@@ -1,0 +1,140 @@
+{
+ "v": 1,
+ "id": "data-visualisation-and-diagrams-chernoff-face",
+ "title": "Chernoff Face",
+ "hook": "A Chernoff face turns several variables into features of a face, so a viewer can spot unusual cases at a glance.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1973",
+     "label": "year Chernoff introduced the method in a paper"
+    },
+    {
+     "value": "Stanford",
+     "label": "university where Chernoff worked as a statistician"
+    },
+    {
+     "value": "three",
+     "label": "variables beyond which scatter plots become hard to read"
+    }
+   ],
+   "narration": "Herman Chernoff introduced the method in 1973. He worked as a statistician at Stanford University. Scatter plots become hard to read once they carry two or three variables."
+  },
+  {
+   "type": "process",
+   "title": "How the encoding works",
+   "steps": [
+    {
+     "head": "Map",
+     "text": "Each variable is mapped to one facial dimension, such as eye size or nose length."
+    },
+    {
+     "head": "Example",
+     "text": "For cars, mouth width might show fuel economy and nose length engine power."
+    },
+    {
+     "head": "Compare",
+     "text": "Viewers compare faces by noticing which features are larger, smaller, higher or lower."
+    },
+    {
+     "head": "Caution",
+     "text": "The encoding is arbitrary, so the chosen mapping shapes what viewers notice."
+    }
+   ],
+   "src": "How the encoding works",
+   "narration": "Each variable is mapped to one facial dimension, such as eye size or nose length. For cars, mouth width might show fuel economy, and nose length might show engine power. Viewers compare faces by noticing which features are larger or higher. The encoding is arbitrary, so the mapping shapes what viewers notice."
+  },
+  {
+   "type": "timeline",
+   "title": "Where it came from",
+   "events": [
+    {
+     "when": "before 1973",
+     "what": "Researchers sought alternatives to scatter plots, which become hard to read beyond two or three variables."
+    },
+    {
+     "when": "1973",
+     "what": "Herman Chernoff, a statistician at Stanford University, introduced the method."
+    },
+    {
+     "when": "1973",
+     "what": "The paper showed faces representing points in K-dimensional space."
+    }
+   ],
+   "src": "Where it came from",
+   "narration": "Herman Chernoff, a statistician at Stanford University, introduced the method in 1973. The paper showed faces representing points in K-dimensional space. Researchers had been seeking alternatives to scatter plots, which become hard to read beyond two or three variables."
+  },
+  {
+   "type": "bullets",
+   "title": "Real cases compared",
+   "bullets": [
+    {
+     "term": "American",
+     "text": "One early example used data on American states, such as per capita income."
+    },
+    {
+     "term": "outliers",
+     "text": "The method worked best for spotting outliers rather than reading exact values."
+    },
+    {
+     "term": "scatter",
+     "text": "A scatter plot shows precise relationships, while a face shows the overall pattern without axes."
+    }
+   ],
+   "src": "Real cases compared",
+   "narration": "One early example used data on American states, with income, illiteracy and murder rates assigned to facial features. The method worked best for spotting outliers rather than reading exact values. A scatter plot shows precise relationships, while a face shows the overall pattern without axes."
+  },
+  {
+   "type": "bullets",
+   "title": "Criticism and misunderstanding",
+   "bullets": [
+    {
+     "term": "emotion",
+     "text": "Viewers read emotion into faces, seeing anger or sadness where the data contain none."
+    },
+    {
+     "term": "mapping",
+     "text": "The choice of which variable goes to which feature is subjective."
+    },
+    {
+     "term": "culture",
+     "text": "Faces carry cultural baggage, so the same chart can be read differently."
+    }
+   ],
+   "src": "Criticism and misunderstanding",
+   "narration": "Critics point out that viewers read emotion into the faces, seeing anger or sadness where the data contain none. The choice of mapping is subjective, and a different mapping can change the look entirely. Faces also carry cultural baggage, so readers may interpret them differently."
+  },
+  {
+   "type": "quiz",
+   "question": "Why do critics urge caution with Chernoff faces?",
+   "choices": [
+    "Viewers read social meaning into expressions the data never intended",
+    "Faces cannot display more than one variable",
+    "They always use exact axes and scales",
+    "They were banned from scientific papers"
+   ],
+   "answer": "Viewers read social meaning into expressions that the data never intended.",
+   "src": "Criticism and misunderstanding",
+   "narration": "The answer concerns how people interpret facial expressions. Viewers may see feelings that the data never encoded. The best option names that mismatch between meaning and data. The other choices contradict the article."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A Chernoff face encodes several variables as features of a human face.",
+    "Herman Chernoff introduced the method in 1973 for multivariate data.",
+    "The mapping is arbitrary, and viewers can read emotion where none exists."
+   ],
+   "narration": "A Chernoff face encodes several variables as features of a human face. Herman Chernoff introduced the method in 1973. The mapping is arbitrary, and viewers can read emotion where none exists."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 01:05:18",
+  "tries": 1
+ }
+}

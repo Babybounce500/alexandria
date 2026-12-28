@@ -1,0 +1,24 @@
+{
+ "id": "trees-and-shrubs-travellers-palm",
+ "title": "Traveller's Palm",
+ "path": [
+  "Trees and Shrubs",
+  "Species",
+  "Traveller's Palm"
+ ],
+ "tier": "normal",
+ "markdown": "The traveller's palm (*Ravenala madagascariensis*) is a fan-shaped plant from Madagascar that looks like a palm but belongs to the bird-of-paradise family. Its leaves grow in a single flat plane, forming a broad fan up to several metres across. Despite its name, it is not a true palm, and its trunk is actually a stack of old leaf bases rather than woody tissue.\n\n## Shape and growth\n\nThe plant reaches heights of seven to twenty metres. Each leaf can measure three metres long and is held on a thick stalk that fans out from the top of the trunk. New leaves emerge from the centre and push older ones downward, so the oldest leaves hang around the lower trunk. The trunk itself is pale grey and smooth, made of tightly packed leaf sheaths, not wood. Water collects in the cup-like base of each leaf stalk, sometimes holding a litre or more. The plant grows quickly in warm, wet conditions and does not tolerate frost.\n\n## Flowers and fruit\n\nThe flowers are white and sit inside boat-shaped bracts that rise from among the leaves. Each flower produces abundant nectar, which attracts lemurs and bats that carry pollen from one plant to another. After pollination, the plant forms woody capsules that split open to reveal bright blue seeds. Each seed is wrapped in a fibrous coat and sits in a cell of the capsule. The blue colour comes from pigments in the seed coat, not from the flesh around it. Birds and lemurs eat the seeds and spread them across the forest.\n\n## Water and the traveller's name\n\nThe name traveller's palm comes from the idea that a thirsty traveller can drink water stored in the leaf bases. The water is often murky and may contain insects or leaf debris, so it is not clean drinking water. Cutting into the base can also damage the plant and invite rot. The plant does not store water in a trunk reservoir like a baobab. In Madagascar, people have used the large leaves to thatch shelters and wrap food, and the fibrous material around the seeds has been used for stuffing.\n\n## Madagascar and beyond\n\nThe traveller's palm is native to the eastern rainforests of Madagascar, where it grows along riverbanks and in forest clearings. It is one of several species in the genus *Ravenala*, all found on the island. Outside Madagascar it is planted in tropical gardens from Southeast Asia to Florida and the Caribbean, where it is valued for its bold silhouette. It spreads by seed and by suckers from the base. In some places it has escaped cultivation and grows wild near old plantations.\n\n## Relatives and confusion\n\nThe plant belongs to the Strelitziaceae family, which also includes the bird-of-paradise flower and the traveler's palm's close relatives in southern Africa. It is not related to the oil palm, coconut palm or date palm, which are grasses-like monocots with true woody trunks. The fan shape is an adaptation to light in a forest understorey, not a sign of kinship with fan palms. The blue seeds distinguish it from most other cultivated tropical foliage plants.",
+ "related": [
+  "Kapok Tree",
+  "Cannonball Tree",
+  "Madagascar",
+  "Flowers and Ornamental Plants"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 19:18:23",
+ "gate_problems": []
+}

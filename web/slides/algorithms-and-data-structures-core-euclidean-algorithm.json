@@ -1,0 +1,207 @@
+{
+ "v": 1,
+ "id": "algorithms-and-data-structures-core-euclidean-algorithm",
+ "title": "Euclidean algorithm",
+ "hook": "The Euclidean algorithm is an ancient procedure for finding the greatest common divisor of two whole numbers, the largest number that divides both without remainder",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "300",
+     "label": "in his Elements around BCE and remains one of"
+    },
+    {
+     "value": "1071",
+     "label": "whole numbers, such as and 462"
+    },
+    {
+     "value": "462",
+     "label": "Now divide by 147, giving a quotient"
+    },
+    {
+     "value": "147",
+     "label": "Divide by 21, which divides exactly"
+    },
+    {
+     "value": "21",
+     "label": "The last nonzero remainder, , is the greatest common"
+    }
+   ],
+   "narration": "The Euclidean algorithm is an ancient procedure for finding the greatest common divisor of two whole numbers, the largest number that divides both without remainder."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Euclidean algorithm",
+   "text": "The Euclidean algorithm is an ancient procedure for finding the greatest common divisor of two whole numbers, the largest number that divides both without remainder",
+   "src": "",
+   "narration": "The Euclidean algorithm is an ancient procedure for finding the greatest common divisor of two whole numbers, the largest number that divides both without remainder."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Euclidean",
+     "text": "The Euclidean algorithm is an ancient procedure for finding the greatest common divisor of two whole numbers…"
+    },
+    {
+     "term": "Euclid",
+     "text": "It was described by Euclid in his Elements around 300 BCE and remains one of the oldest algorithms still in regular use"
+    },
+    {
+     "term": "remainder",
+     "text": "The method replaces the larger number by its remainder after division by the smaller one, repeating until the remainder is zero"
+    }
+   ],
+   "src": "",
+   "narration": "The Euclidean algorithm is an ancient procedure for finding the greatest common divisor of two whole numbers, the largest number that divides both without remainder."
+  },
+  {
+   "type": "bullets",
+   "title": "How the method works",
+   "bullets": [
+    {
+     "term": "Take",
+     "text": "Take two positive whole numbers, such as 1071 and 462"
+    },
+    {
+     "term": "Divide",
+     "text": "Divide 1071 by 462, which gives a quotient of 2 and a remainder of 147"
+    },
+    {
+     "term": "Now",
+     "text": "Now divide 462 by 147, giving a quotient of 3 and a remainder of 21"
+    },
+    {
+     "term": "Divide",
+     "text": "Divide 147 by 21, which divides exactly with remainder zero"
+    }
+   ],
+   "src": "How the method works",
+   "narration": "Take two positive whole numbers, such as 1071 and 462. Divide 1071 by 462, which gives a quotient of 2 and a remainder of 147."
+  },
+  {
+   "type": "bullets",
+   "title": "Euclid's original form",
+   "bullets": [
+    {
+     "term": "Euclid",
+     "text": "Euclid did not use division with remainder as modern writers do"
+    },
+    {
+     "term": "Elements",
+     "text": "In Book VII of his Elements he described subtraction: if two unequal numbers are given…"
+    },
+    {
+     "term": "That",
+     "text": "That equal number is their greatest common measure"
+    },
+    {
+     "term": "geometrically",
+     "text": "He phrased the result geometrically, speaking of line segments measured by a common unit rather than of abstract numbers"
+    }
+   ],
+   "src": "Euclid's original form",
+   "narration": "Euclid did not use division with remainder as modern writers do. In Book VII of his Elements he described subtraction: if two unequal numbers are given, subtract the smaller from the larger repeatedly until the two numbers become equal."
+  },
+  {
+   "type": "bullets",
+   "title": "Why it is efficient",
+   "bullets": [
+    {
+     "term": "division",
+     "text": "The number of division steps grows slowly with the size of the inputs"
+    },
+    {
+     "term": "Fibonacci",
+     "text": "The worst case occurs for consecutive Fibonacci numbers, such as 13 and 8, where each division removes only one step in the…"
+    },
+    {
+     "term": "nineteenth",
+     "text": "A theorem proved in the nineteenth century shows that the number of steps is at most five times the number of decimal…"
+    },
+    {
+     "term": "calculations",
+     "text": "This makes the algorithm practical even for integers with hundreds of digits, and it underlies calculations in modern cryptography where very large…"
+    }
+   ],
+   "src": "Why it is efficient",
+   "narration": "The number of division steps grows slowly with the size of the inputs. The worst case occurs for consecutive Fibonacci numbers, such as 13 and 8, where each division removes only one step in the sequence and the algorithm takes the maximum number of rounds for numbers of that size."
+  },
+  {
+   "type": "bullets",
+   "title": "Extensions and uses",
+   "bullets": [
+    {
+     "term": "Euclidean",
+     "text": "The extended Euclidean algorithm keeps track of the quotients at each step and finds two whole numbers, often called Bézout coefficients…"
+    },
+    {
+     "term": "1071",
+     "text": "For 1071 and 462, these coefficients are -3 and 7, since -3 times 1071 plus 7 times 462 equals 21"
+    },
+    {
+     "term": "RSA",
+     "text": "This extension is used to compute modular inverses, which are needed in the RSA encryption system and in solving linear Diophantine equations"
+    },
+    {
+     "term": "polynomials",
+     "text": "The algorithm also applies to polynomials, where division of one polynomial by another plays the same role as division of whole numbers"
+    }
+   ],
+   "src": "Extensions and uses",
+   "narration": "The extended Euclidean algorithm keeps track of the quotients at each step and finds two whole numbers, often called Bézout coefficients, such that the original numbers multiplied by them and added together equal the greatest common divisor."
+  },
+  {
+   "type": "bullets",
+   "title": "Later history and present place",
+   "bullets": [
+    {
+     "term": "Arabic",
+     "text": "After Euclid, the algorithm was preserved in Arabic mathematical texts and reached medieval Europe through Latin translations"
+    },
+    {
+     "term": "elementary",
+     "text": "It appears in elementary number theory courses and in computer science as an example of an iterative process with a simple invariant…"
+    },
+    {
+     "term": "Modern",
+     "text": "Modern programming languages often provide it as a library routine"
+    },
+    {
+     "term": "Euclidean",
+     "text": "It is taught alongside prime factorisation, though factorising large numbers is far harder than running the Euclidean algorithm on them"
+    }
+   ],
+   "src": "Later history and present place",
+   "narration": "After Euclid, the algorithm was preserved in Arabic mathematical texts and reached medieval Europe through Latin translations. It appears in elementary number theory courses and in computer science as an example of an iterative process with a simple invariant: the greatest common divisor of the current pair never changes."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Take two positive whole numbers, such as ____ and 462.",
+   "answer": "1071 - Take two positive whole numbers, such as 1071 and 462",
+   "src": "How the method works",
+   "narration": "Take two positive whole numbers, such as 1071 and 462. Divide 1071 by 462, which gives a quotient of 2 and a remainder of 147."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Euclidean algorithm is an ancient procedure for finding the greatest common divisor of two whole numbers…",
+    "Take two positive whole numbers, such as 1071 and 462",
+    "Euclid did not use division with remainder as modern writers do"
+   ],
+   "narration": "The Euclidean algorithm is an ancient procedure for finding the greatest common divisor of two whole numbers, the largest number that divides both without remainder."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 01:13:17",
+  "tries": 0,
+  "noquiz": false
+ }
+}

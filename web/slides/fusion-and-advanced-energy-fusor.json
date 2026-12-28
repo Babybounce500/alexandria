@@ -1,0 +1,199 @@
+{
+ "v": 1,
+ "id": "fusion-and-advanced-energy-fusor",
+ "title": "Fusor",
+ "hook": "A fusor is a device that uses a strong electric field to drive atomic nuclei together so that they fuse",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1966",
+     "label": "electrostatic confinement device in and described a design with"
+    },
+    {
+     "value": "1967",
+     "label": "Hirsch published results in showing neutron production consistent with"
+    },
+    {
+     "value": "Philo Farnsworth",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "A fusor is a device that uses a strong electric field to drive atomic nuclei together so that they fuse. It was first demonstrated by Philo Farnsworth in the United States in the 1960s."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Fusor",
+   "text": "A fusor is a device that uses a strong electric field to drive atomic nuclei together so that they fuse",
+   "src": "",
+   "narration": "A fusor is a device that uses a strong electric field to drive atomic nuclei together so that they fuse. It was first demonstrated by Philo Farnsworth in the United States in the 1960s."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "electric",
+     "text": "A fusor is a device that uses a strong electric field to drive atomic nuclei together so that they fuse"
+    },
+    {
+     "term": "Philo Farnsworth",
+     "text": "It was first demonstrated by Philo Farnsworth in the United States in the 1960s"
+    },
+    {
+     "term": "best-known",
+     "text": "The best-known form surrounds a central wire cage with a vacuum chamber and applies tens of thousands of volts between the cage…"
+    }
+   ],
+   "src": "",
+   "narration": "A fusor is a device that uses a strong electric field to drive atomic nuclei together so that they fuse. It was first demonstrated by Philo Farnsworth in the United States in the 1960s."
+  },
+  {
+   "type": "bullets",
+   "title": "How the electric field drives fusion",
+   "bullets": [
+    {
+     "term": "concentric",
+     "text": "A fusor contains two concentric metal grids inside a sealed chamber from which air has been pumped out"
+    },
+    {
+     "term": "introduced",
+     "text": "A small amount of hydrogen gas, often deuterium, is introduced"
+    },
+    {
+     "term": "commonly",
+     "text": "A high voltage, commonly between twenty thousand and eighty thousand volts, is applied between the inner grid and the outer chamber wall"
+    },
+    {
+     "term": "positively",
+     "text": "The electric field strips electrons from the gas atoms and pulls the positively charged ions toward the centre"
+    }
+   ],
+   "src": "How the electric field drives fusion",
+   "narration": "A fusor contains two concentric metal grids inside a sealed chamber from which air has been pumped out. A small amount of hydrogen gas, often deuterium, is introduced."
+  },
+  {
+   "type": "bullets",
+   "title": "Farnsworth and Hirsch",
+   "bullets": [
+    {
+     "term": "Philo Farnsworth",
+     "text": "Philo Farnsworth, better known for early television work, filed a patent for an inertial electrostatic confinement device in 1966 and described a…"
+    },
+    {
+     "term": "Robert Hirsch",
+     "text": "Robert Hirsch, working at the Farnsworth Television and Radio Corporation, developed the version now called the Hirsch–Meeks fusor in the late 1960s"
+    },
+    {
+     "term": "Hirsch’s",
+     "text": "Hirsch’s design added an outer grid and improved ion focusing"
+    },
+    {
+     "term": "Hirsch",
+     "text": "Hirsch published results in 1967 showing neutron production consistent with fusion"
+    }
+   ],
+   "src": "Farnsworth and Hirsch",
+   "narration": "Philo Farnsworth, better known for early television work, filed a patent for an inertial electrostatic confinement device in 1966 and described a design with a spherical inner grid."
+  },
+  {
+   "type": "bullets",
+   "title": "Why it cannot be a power plant",
+   "bullets": [
+    {
+     "term": "impossible",
+     "text": "A fusor loses energy in several ways that make net power impossible with its basic design"
+    },
+    {
+     "term": "Ions",
+     "text": "Ions collide with the thin wires of the inner grid, losing energy and heating or damaging the grid"
+    },
+    {
+     "term": "Charged",
+     "text": "Charged particles also radiate energy as they slow down in the electric field, a process called bremsstrahlung"
+    },
+    {
+     "term": "colliding",
+     "text": "The fuel is not confined long enough or densely enough for most nuclei to fuse before escaping or colliding with hardware"
+    }
+   ],
+   "src": "Why it cannot be a power plant",
+   "narration": "A fusor loses energy in several ways that make net power impossible with its basic design. Ions collide with the thin wires of the inner grid, losing energy and heating or damaging the grid."
+  },
+  {
+   "type": "bullets",
+   "title": "Use as a neutron source",
+   "bullets": [
+    {
+     "term": "Because",
+     "text": "Because fusors are comparatively simple to build and operate, they are used where a small, switchable neutron source is useful"
+    },
+    {
+     "term": "Universities",
+     "text": "Universities and companies use them to test radiation detectors, to scan cargo for contraband materials, and to study materials under neutron bombardment"
+    },
+    {
+     "term": "Commercial",
+     "text": "Commercial fusors have been sold for these purposes since the early 2000s"
+    },
+    {
+     "term": "continuously",
+     "text": "A fusor can be turned off by switching off the voltage, unlike a radioactive source that emits continuously"
+    }
+   ],
+   "src": "Use as a neutron source",
+   "narration": "Because fusors are comparatively simple to build and operate, they are used where a small, switchable neutron source is useful. Universities and companies use them to test radiation detectors, to scan cargo for contraband materials, and to study materials under neutron bombardment."
+  },
+  {
+   "type": "bullets",
+   "title": "Hobbyists and education",
+   "bullets": [
+    {
+     "term": "Fusors",
+     "text": "Fusors are among the few fusion devices that individuals have built outside large laboratories"
+    },
+    {
+     "term": "Amateur",
+     "text": "Amateur builders, often organised in online groups, have constructed working fusors using vacuum pumps, high-voltage supplies and surplus equipment"
+    },
+    {
+     "term": "demonstrate",
+     "text": "Some school and university projects use them to demonstrate plasma and particle physics"
+    },
+    {
+     "term": "Because",
+     "text": "Because the voltages involved can kill and the device produces neutrons, builders use shielding and interlocks"
+    }
+   ],
+   "src": "Hobbyists and education",
+   "narration": "Fusors are among the few fusion devices that individuals have built outside large laboratories. Amateur builders, often organised in online groups, have constructed working fusors using vacuum pumps, high-voltage supplies and surplus equipment."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Philo Farnsworth, better known for early television work, filed a patent for an inertial electrostatic confinement device in ____ and described a design with a spherical inner grid.",
+   "answer": "1966 - Philo Farnsworth, better known for early television work, filed a patent for an inertial electrostatic confinement device in 1966 and described a design with a spherical inner grid",
+   "src": "Farnsworth and Hirsch",
+   "narration": "Philo Farnsworth, better known for early television work, filed a patent for an inertial electrostatic confinement device in 1966 and described a design with a spherical inner grid."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A fusor is a device that uses a strong electric field to drive atomic nuclei together so that they fuse",
+    "A fusor contains two concentric metal grids inside a sealed chamber from which air has been pumped out",
+    "Philo Farnsworth, better known for early television work, filed a patent for an inertial electrostatic confinement device in 1966 and described a…"
+   ],
+   "narration": "A fusor is a device that uses a strong electric field to drive atomic nuclei together so that they fuse. It was first demonstrated by Philo Farnsworth in the United States in the 1960s."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:38",
+  "tries": 0,
+  "noquiz": false
+ }
+}

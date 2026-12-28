@@ -1,0 +1,166 @@
+{
+ "v": 1,
+ "id": "digital-infrastructure-nasa-deep-space-network",
+ "title": "NASA Deep Space Network",
+ "hook": "The NASA Deep Space Network keeps at least one dish pointed at distant spacecraft at all times, using three sites around Earth.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1958",
+     "label": "Year the network began as separate tracking stations"
+    },
+    {
+     "value": "1963",
+     "label": "Year the network was unified under JPL, in December"
+    },
+    {
+     "value": "three",
+     "label": "Sites that keep at least one dish pointed at distant craft"
+    },
+    {
+     "value": "64",
+     "label": "Metre dish at Goldstone that received Apollo 11 television"
+    }
+   ],
+   "narration": "The network began in 1958 as separate tracking stations. It was unified under JPL in December 1963. Three sites keep at least one dish pointed at distant craft. Its 64-metre dish at Goldstone received Apollo 11 television."
+  },
+  {
+   "type": "list",
+   "title": "Three stations around the Earth",
+   "items": [
+    {
+     "label": "Sites",
+     "text": "Stations at Goldstone in California, near Canberra in Australia and near Madrid in Spain."
+    },
+    {
+     "label": "Spacing",
+     "text": "The stations are spaced about 120 degrees apart in longitude."
+    },
+    {
+     "label": "Dishes",
+     "text": "Each site holds several dishes, including 70-metre and 34-metre models."
+    },
+    {
+     "label": "Interference",
+     "text": "The stations are remote enough to limit radio interference."
+    }
+   ],
+   "src": "Three stations around the Earth",
+   "narration": "The network has stations at Goldstone in California, near Canberra in Australia, and near Madrid in Spain. They are spaced about 120 degrees apart in longitude. Each site holds several dishes, including 70-metre and 34-metre models. The stations are remote enough to limit radio interference."
+  },
+  {
+   "type": "process",
+   "title": "How the link works",
+   "steps": [
+    {
+     "head": "Focus",
+     "text": "Spacecraft use high-gain antennas that focus radio energy toward Earth."
+    },
+    {
+     "head": "Receive",
+     "text": "Ground stations use cryogenically cooled amplifiers to pick up very weak signals."
+    },
+    {
+     "head": "Schedule",
+     "text": "Every contact is scheduled so no two missions demand the same dish at once."
+    }
+   ],
+   "src": "How the link works",
+   "narration": "Spacecraft carry small transmitters and high-gain antennas that focus radio energy toward Earth. The ground stations use sensitive receivers and cryogenically cooled amplifiers. Signals weaker than background noise can still be picked up. Every contact is scheduled so no two missions demand the same dish at once."
+  },
+  {
+   "type": "timeline",
+   "title": "From the Moon to interstellar space",
+   "events": [
+    {
+     "when": "1958",
+     "what": "The network began as separate tracking stations for early Explorer and Pioneer probes."
+    },
+    {
+     "when": "December 1963",
+     "what": "The network was unified under JPL."
+    },
+    {
+     "when": "1969",
+     "what": "Its 64-metre dish at Goldstone received television from Apollo 11 on the Moon."
+    }
+   ],
+   "src": "From the Moon to interstellar space",
+   "narration": "The network began in 1958 as separate tracking stations for early Explorer and Pioneer probes. It was unified under JPL in December 1963. In 1969, its 64-metre dish at Goldstone received television from Apollo 11 on the Moon. Voyager 1 and Voyager 2 remain in contact after leaving the planetary region."
+  },
+  {
+   "type": "bullets",
+   "title": "Upgrades and limits",
+   "bullets": [
+    {
+     "term": "optical",
+     "text": "The network is adding laser, or optical, communications, which need clear line of sight."
+    },
+    {
+     "term": "booked",
+     "text": "With dozens of missions active, dishes are heavily booked."
+    },
+    {
+     "term": "Power",
+     "text": "Power constraints on spacecraft mean transmissions are slow compared with terrestrial links."
+    }
+   ],
+   "src": "Upgrades and limits",
+   "narration": "The network is adding optical communications, which can send far more data than radio. Optical links need clear line of sight. With dozens of missions active, dishes are heavily booked. Power constraints on spacecraft mean transmissions are slow compared with terrestrial internet links."
+  },
+  {
+   "type": "compare",
+   "title": "What it replaced and what came after",
+   "columns": [
+    {
+     "head": "Earlier",
+     "points": [
+      "Each mission built its own short-range tracking gear",
+      "That gear could not reach beyond near-Earth space"
+     ]
+    },
+    {
+     "head": "The network",
+     "points": [
+      "Made continuous contact with distant craft routine"
+     ]
+    },
+    {
+     "head": "Today",
+     "points": [
+      "Works alongside the European Space Agency's Estrack network",
+      "Is being upgraded rather than replaced"
+     ]
+    }
+   ],
+   "src": "What it replaced and what came after",
+   "narration": "Before dedicated deep-space dishes, each mission built its own short-range tracking gear. The network made continuous contact with distant craft routine. Today it works alongside the European Space Agency's Estrack network. It is being upgraded rather than replaced."
+  },
+  {
+   "type": "quiz",
+   "question": "Why might a spacecraft out of view have to wait for contact?",
+   "answer": "It must wait for its next pass, because dishes are heavily booked.",
+   "src": "Upgrades and limits",
+   "narration": "Consider why contact is not continuous for every craft. A spacecraft out of view must wait for its next pass. Dishes are heavily booked, so the schedule decides when contact happens."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Deep Space Network sends commands to spacecraft and receives their data.",
+    "Three sites keep at least one dish pointed at distant craft.",
+    "The network is being upgraded rather than replaced."
+   ],
+   "narration": "The Deep Space Network sends commands to spacecraft and receives their data. Three sites keep at least one dish pointed at distant craft. The network is being upgraded rather than replaced."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 01:18:53",
+  "tries": 1
+ }
+}

@@ -3,14 +3,14 @@
 Reads catalog.json + works/ reviewed/ fixed/ factcheck/ factfix-backup/ (read-only)
 and writes web/data/*.json, web/data/*.js (file:// fallback) and web/a/<id>.json.
 No external packages."""
-import json, os, re, sys, glob, math, unicodedata, collections, datetime
+import json, os, re, sys, glob, math, unicodedata, collections, datetime, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WEB = os.path.join(ROOT, 'web')
 DATA = os.path.join(WEB, 'data')
 ADIR = os.path.join(WEB, 'a')
 
-QLABEL = ['KI-Entwurf', 'Mechanisch bereinigt', 'KI-Review (Sonnet)', 'Review + Faktencheck']
+QLABEL = ['AI draft', 'Mechanically cleaned', 'AI review (Sonnet)', 'Review + fact check']
 
 STOP = set('''a an and are as at be been but by for from has have he her his i if in into is it its of on or she so such than that the their them then there these they this to was were which while will with would not no can may also more most other some any all each both between over under about after before during one two three first used use using often many much very within without per via who whom whose what when where how why do does did their our we you your s t'''.split())
 STOP |= set('''der die das den dem des ein eine einer eines einem einen und oder aber nicht mit von zu im am auf aus bei nach vor fuer ist sind war waren wird werden wurde wurden hat haben als auch wie wenn dass sich es sie er wir ihr'''.split())
@@ -64,6 +64,96 @@ def cut(s, n):
     c = s[:n]
     sp = c.rfind(' ')
     return (c[:sp] if sp > n * 0.6 else c).rstrip(' ,;:') + '\u2026'
+
+
+GERMAN_NOTE = re.compile(r'\b(der|die|das|und|mit|von|ist|sind|nicht|auf|für|gestrichen|belegt|prüfung|quelle|artikel|jahre|den|dem|des|einer|einem|zu|im|am|aus|bei|nach|vor|über|unter|ohne|beleg)\b', re.I)
+
+
+def english_text(value):
+    """Conservative filter for public review text; German notes are never emitted."""
+    s = str(value or '').strip()
+    if not s or re.search(r'[äöüÄÖÜß]', s) or GERMAN_NOTE.search(s):
+        return False
+    return len(re.findall(r'[A-Za-z]{2,}', s)) >= 2
+
+
+def public_checks(a):
+    """Map real fact-check claims to public statuses without publishing German notes."""
+    out, excluded = [], 0
+    for claim in (a['fc'] or {}).get('claims', []):
+        text = claim.get('claim', '')
+        if not english_text(text):
+            excluded += 1
+            continue
+        action = str(claim.get('action') or '').upper()
+        signal = str(claim.get('signal') or '').upper()
+        if action == 'REMOVED' or signal == 'NOT_FOUND':
+            status = 'removed-as-unverified'
+        elif action == 'CORRECTED' or signal in ('PARTLY', 'CONTRADICTED'):
+            status = 'corrected'
+        else:
+            status = 'checked'
+        sources = []
+        for source in claim.get('sources') or []:
+            url = str(source.get('url') or '')
+            if not re.match(r'^https?://', url, re.I):
+                continue
+            title = str(source.get('title') or '')
+            if not english_text(title):
+                title = urllib.parse.urlparse(url).hostname or url
+            sources.append({'title': title, 'url': url})
+        item = {'text': text, 'status': status, 'sources': sources}
+        correction = str(claim.get('fact') or '')
+        if english_text(correction):
+            item['correction'] = correction
+        out.append(item)
+    return out, excluded
+
+
+def parse_meta_date(value):
+    """Parse only known metadata timestamps; never invent a review date."""
+    if not value:
+        return None
+    if isinstance(value, (int, float)):
+        try:
+            return datetime.datetime.fromtimestamp(value)
+        except (OverflowError, OSError, ValueError):
+            return None
+    s = str(value).strip()
+    for fmt in ('%Y-%m-%d %H:%M:%S', '%Y-%m-%d'):
+        try:
+            return datetime.datetime.strptime(s, fmt)
+        except ValueError:
+            pass
+    return None
+
+
+def review_meta(a):
+    """Return the latest explicit review/check date, with a metadata fallback."""
+    d, fc = a['d'], a['fc'] or {}
+    candidates = []
+    for key, kind in (('reviewed_at', 'review'), ('reviewed', 'review'),
+                      ('reviewed_by_claude', 'review'), ('fixed_at', 'fix')):
+        dt = parse_meta_date(d.get(key))
+        if dt:
+            candidates.append((dt, kind))
+    dt = parse_meta_date(fc.get('checked'))
+    if dt:
+        candidates.append((dt, 'factcheck'))
+    if not candidates and any(x in a['stages'] for x in ('review', 'fixed', 'factcheck', 'factfix')):
+        # Some older reviewed/fixed records have no timestamp. Their file mtime is
+        # metadata from the site input, not a claim of human approval.
+        candidates.append((datetime.datetime.fromtimestamp(a['mtime']), 'review'))
+    if not candidates:
+        return None, ''
+    dt, kind = max(candidates, key=lambda x: x[0])
+    return dt, kind
+
+
+def change_entry(a, dt, kind):
+    return {'id': a['id'], 't': a['c']['title'], 'd': a['dom'], 'dn': a['c']['domain'],
+            'at': dt.strftime('%Y-%m-%d %H:%M:%S'), 'date': dt.strftime('%Y-%m-%d'),
+            'status': a['c']['status'], 'kind': kind}
 
 
 def main():
@@ -135,6 +225,9 @@ def main():
     df = collections.Counter()
     for a in arts:
         md = a['md']
+        a['reviewed_dt'], a['review_kind'] = review_meta(a)
+        a['reviewed'] = a['reviewed_dt'].strftime('%Y-%m-%d') if a['reviewed_dt'] else None
+        a['created_dt'] = parse_meta_date(a['d'].get('created') or a['base'].get('created'))
         a['plain'] = strip_md(md)
         heads = [re.sub(r'[*_`]', '', h).strip() for h in re.findall(r'^#{2,3}\s*(.+)$', md, re.M)]
         a['heads'] = [h for h in heads if not h.lower().startswith('related:')]
@@ -166,8 +259,11 @@ def main():
             for cl in a['fc'].get('claims', []):
                 for s in cl.get('sources', []):
                     t = s.get('title') or ''
+                    u = s.get('url') or ''
+                    if not english_text(t):
+                        t = urllib.parse.urlparse(u).hostname or u
                     if t and t not in seen:
-                        seen.add(t); fcs.append({'t': t, 'u': s.get('url', '')})
+                        seen.add(t); fcs.append({'t': t, 'u': u})
         a['urls'] = urls
         a['fcs'] = fcs[:12]
         a['nsrc'] = len(urls) + len(fcs)
@@ -285,7 +381,7 @@ def main():
             if len(p) == 1:
                 overview = a['id']; continue
             if len(p) == 2 and p[1] not in children:
-                a['sub'] = 'Weitere Themen'
+                a['sub'] = 'More topics'
                 leaves.append(item); continue
             g = subs.setdefault(p[1], {'name': p[1], 'head': None, 'items': []})
             if len(p) == 2:
@@ -295,7 +391,7 @@ def main():
                 g['items'].append(item)
         sl = list(subs.values())
         if leaves:
-            sl.append({'name': 'Weitere Themen', 'head': None, 'items': leaves})
+            sl.append({'name': 'More topics', 'head': None, 'items': leaves})
         order = ([overview] if overview else []) + [it['id'] for g in sl for it in g['items']]
         for n, x in enumerate(order):
             prevnext[x] = (order[n - 1] if n > 0 else None, order[n + 1] if n + 1 < len(order) else None)
@@ -304,7 +400,7 @@ def main():
         tree.append({'slug': slug, 'name': name, 'count': len(lst), 'overview': overview, 'subs': sl})
         for a in lst:
             if len(a['c']['path']) == 1: a['sub'] = ''
-            elif a['sub'] != 'Weitere Themen': a['sub'] = a['c']['path'][1]
+            elif a['sub'] != 'More topics': a['sub'] = a['c']['path'][1]
 
     # index
     index = []
@@ -313,6 +409,7 @@ def main():
         index.append({'id': a['id'], 't': c['title'], 'd': a['dom'], 'dn': c['domain'], 'sub': a['sub'],
                       'sum': cut(first_par(a['md']), 220), 'tags': a['tags'], 'h': a['heads'][:14], 'w': a['words'],
                       'st': c['status'], 'q': a['q'], 'stg': a['stages'], 'v': a['verify'],
+                      'reviewed': a['reviewed'], 'reviewed_kind': a['review_kind'],
                       's': 1 if c['tier'] == 'sensitive' else 0, 'src': a['nsrc']})
     json_out('index', {'v': 1, 'built': datetime.date.today().isoformat(), 'syn': syn, 'qlabels': QLABEL, 'items': index})
     json_out('tree', tree)
@@ -348,17 +445,30 @@ def main():
                        'verify': sum(a['verify'] for a in arts), 'domains': sdom, 'verify_list': verify_list,
                        'sens_list': sens_list, 'recent': recent, 'sources': sum(a['nsrc'] for a in arts)})
 
+    # Public changelog: metadata only, sorted newest first. No Git or network call.
+    changes = []
+    for a in arts:
+        if a['reviewed_dt']:
+            changes.append(change_entry(a, a['reviewed_dt'], a['review_kind']))
+        if a['created_dt'] and (not a['reviewed_dt'] or a['created_dt'].date() != a['reviewed_dt'].date()):
+            changes.append(change_entry(a, a['created_dt'], 'draft'))
+    changes.sort(key=lambda e: e['at'], reverse=True)
+    json_out('changelog', {'v': 1, 'built': datetime.date.today().isoformat(), 'items': changes[:200]})
+
     # articles
     os.makedirs(ADIR, exist_ok=True)
     for a in arts:
         c = a['c']; d = a['d']
         fc = a['fc']
         rel = [{'id': r[0], 't': byid[r[0]]['c']['title'], 'sc': r[1], 'ex': r[2]} for r in related[a['id']]]
+        checks, excluded_notes = public_checks(a)
         art = {'id': a['id'], 't': c['title'], 'path': c['path'], 'd': a['dom'], 'dn': c['domain'], 'sub': a['sub'],
                'md': a['md'], 'w': a['words'], 'st': c['status'], 's': 1 if c['tier'] == 'sensitive' else 0,
                'q': a['q'], 'stg': a['stages'], 'v': a['verify'], 'model': d.get('model'), 'created': d.get('created'),
-               'rq': (a['d'].get('quality') or a['base'].get('quality')), 'rn': d.get('review_notes') or [],
-               'fn': d.get('fix_notes') or [], 'gate': d.get('gate_problems') or [],
+               'reviewed': a['reviewed'], 'reviewed_kind': a['review_kind'],
+               'rq': (a['d'].get('quality') or a['base'].get('quality')), 'rn': [], 'fn': [],
+               'checks': checks, 'review_counts': {'notes': len(d.get('review_notes') or []), 'fixes': len(d.get('fix_notes') or []), 'non_english_excluded': excluded_notes},
+               'gate': d.get('gate_problems') or [],
                'fc': ({'counts': fc.get('counts', {}), 'tool': fc.get('tool'), 'checked': fc.get('checked'), 'n': len(fc.get('claims', []))} if fc else None),
                'urls': a['urls'][:20], 'fcs': a['fcs'], 'rel': rel,
                'links': {norm(t): byid[x]['id'] for t in [byid[x]['c']['title'] for x in a['explicit']] for x in [resolve(t, a['dom'])] if x},

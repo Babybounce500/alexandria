@@ -1,0 +1,23 @@
+{
+ "id": "marine-invertebrates-scaly-foot-gastropod",
+ "title": "Scaly-Foot Gastropod",
+ "path": [
+  "Marine Invertebrates",
+  "Cephalopods and Molluscs",
+  "Scaly-Foot Gastropod"
+ ],
+ "tier": "normal",
+ "markdown": "The scaly-foot gastropod (*Chrysomallon squamiferum*) is a deep-sea snail that lives only at hydrothermal vents on the Indian Ocean floor. Its foot is covered with scales hardened by iron sulphide, a shell covering unknown in any other animal. It was first collected in 2001 and formally named in 2015.\n\n## A shell built from metal\n\nThe snail’s shell has three layers. The outer layer is made of iron sulphide minerals, mainly pyrite and greigite, which give it a black, metallic look. The middle layer is organic material similar to the protein found in other mollusc shells. The inner layer is aragonite, a form of calcium carbonate. This arrangement makes the shell unusually resistant to crushing attacks. The foot carries hundreds of overlapping scales, each with an iron sulphide coating over a soft organic core. The animal gathers dissolved iron and sulphur from the hot vent fluid and deposits them in these structures. No other gastropod is known to use metal in its skeleton.\n\n## Life at a black smoker\n\nThe species lives at depths of about 2,400 to 2,900 metres, where superheated water gushes from cracks in the seabed. It has been found at the Kairei and Solitaire hydrothermal vent fields on the Central Indian Ridge, and at the Longqi field on the Southwest Indian Ridge. The surrounding water is near freezing, while the vent fluid can exceed 300 degrees Celsius. The snail clusters on basalt rock close to the flow, where temperatures and chemistry change sharply over short distances. It cannot survive away from these vents, and its entire known range covers only a few square kilometres of ocean floor.\n\n## Food made by bacteria\n\nThe scaly-foot gastropod does not graze in the usual sense. Its gut is reduced, and it houses symbiotic bacteria in a specialised organ called the oesophageal gland. These bacteria oxidise hydrogen sulphide from the vent fluid and turn the energy into food for the snail. The snail takes in oxygen and sulphide through its gills and supplies both to its bacterial partners. Adults have been observed with large, swollen glands packed with bacteria, while juveniles have smaller glands and may feed more conventionally. This partnership allows the animal to live where there is no sunlight and no plant life.\n\n## Enemies and armour\n\nThe main predator at these vents is a crab that attacks by crushing the shell with its claws. Experiments and observations show that the iron sulphide outer layer resists cracking and blunts the crab’s claws. The scales on the foot may also protect the soft underside when the snail withdraws. The shell’s three-layer design spreads force across the structure and stops cracks from running through. Researchers have compared this natural armour with human-made protective plates, though the snail grows its shell by secreting minerals rather than forging metal. The scales do not make the snail magnetic, despite their iron content.\n\n## Discovery and protection\n\nThe first specimens were collected in 2001 during dives by the research vessel RV *Knorr* using the submersible Alvin. Scientists at the Woods Hole Oceanographic Institution and partner organisations described the animal formally in 2015. In 2019 it became the first deep-sea species listed as endangered because of the threat of deep-sea mining. Mining licences have been explored for the same vent fields where the snail lives, and removing the sulphide-rich rock would destroy its habitat and food source. No captive population exists, and the species cannot be bred outside its vent environment.",
+ "related": [
+  "Hydrothermal Vent",
+  "Cone Snail",
+  "Giant Clam"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 19:08:49",
+ "gate_problems": []
+}

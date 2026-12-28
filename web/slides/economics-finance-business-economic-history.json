@@ -1,0 +1,181 @@
+{
+ "v": 1,
+ "id": "economics-finance-business-economic-history",
+ "title": "Economic History",
+ "hook": "Economic history studies how economies have developed and changed over time, using methods from history and economics.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1930s",
+     "label": "Great Depression decade with widespread unemployment and bank failures"
+    },
+    {
+     "value": "1945",
+     "label": "Bretton Woods system created fixed exchange rates"
+    },
+    {
+     "value": "2008",
+     "label": "financial crisis discussed in the text"
+    }
+   ],
+   "narration": "The article highlights three key dates. The 1930s brought the Great Depression, with widespread unemployment and bank failures. After 1945, the Bretton Woods system set up fixed exchange rates. The financial crisis of 2008 closes this short list of key moments in the article."
+  },
+  {
+   "type": "bullets",
+   "title": "Origins and early economies",
+   "bullets": [
+    {
+     "term": "subsistence agriculture",
+     "text": "Early economic activity centered on subsistence agriculture, pastoralism, and localized exchange."
+    },
+    {
+     "term": "Roman Empire",
+     "text": "The Roman Empire integrated regional markets through roads, ports, and a common currency."
+    },
+    {
+     "term": "Hanseatic League",
+     "text": "The Hanseatic League dominated commerce in the Baltic and North Sea regions."
+    }
+   ],
+   "narration": "Early economic activity depended on subsistence agriculture and localized exchange. The Roman Empire integrated regional markets through roads, ports, and a common currency. Later, the Hanseatic League dominated commerce in the Baltic and North Sea regions.",
+   "src": "Origins and early economies"
+  },
+  {
+   "type": "compare",
+   "title": "Trade in the early modern period",
+   "columns": [
+    {
+     "head": "Joint-stock companies",
+     "points": [
+      "Joint-stock companies organized long-distance trade and colonial administration.",
+      "The Dutch East India Company was one large example."
+     ]
+    },
+    {
+     "head": "Atlantic economy",
+     "points": [
+      "The Atlantic economy linked Europe, Africa, and the Americas.",
+      "Silver from the Americas affected price levels in Europe and China."
+     ]
+    }
+   ],
+   "narration": "Two developments reshaped trade in this period. Joint-stock companies, such as the Dutch East India Company, organized long-distance trade. The Atlantic economy linked Europe, Africa, and the Americas through goods, enslaved labor, and raw materials.",
+   "src": "The early modern period and global trade"
+  },
+  {
+   "type": "timeline",
+   "title": "Industrialization and the nineteenth century",
+   "events": [
+    {
+     "when": "late eighteenth century",
+     "what": "The Industrial Revolution began in Britain."
+    },
+    {
+     "when": "nineteenth century",
+     "what": "The Industrial Revolution spread to Western Europe and North America."
+    },
+    {
+     "when": "late nineteenth century",
+     "what": "The gold standard became the basis for international monetary relations."
+    },
+    {
+     "when": "nineteenth century",
+     "what": "Mass migration to the Americas, Australia, and other regions reshaped labor markets."
+    }
+   ],
+   "narration": "The Industrial Revolution began in Britain in the late eighteenth century. During the nineteenth century, it spread to Western Europe and North America. By the late nineteenth century, the gold standard shaped international monetary relations across many countries.",
+   "src": "Industrialization and the nineteenth century"
+  },
+  {
+   "type": "bullets",
+   "title": "The twentieth century",
+   "bullets": [
+    {
+     "term": "World War I",
+     "text": "World War I ended the first era of globalization."
+    },
+    {
+     "term": "Great Depression",
+     "text": "The Great Depression of the 1930s caused widespread unemployment and bank failures."
+    },
+    {
+     "term": "Bretton Woods",
+     "text": "The Bretton Woods system tied exchange rates to the US dollar and gold."
+    }
+   ],
+   "narration": "World War I ended the first era of globalization. The Great Depression of the 1930s brought widespread unemployment and bank failures. After 1945, the Bretton Woods system tied exchange rates to the US dollar and gold.",
+   "src": "The twentieth century: crises, war, and reconstruction"
+  },
+  {
+   "type": "bullets",
+   "title": "Late twentieth century developments",
+   "bullets": [
+    {
+     "term": "1970s",
+     "text": "From the 1970s, many advanced economies faced stagflation and oil price shocks."
+    },
+    {
+     "term": "East Asian",
+     "text": "The rise of East Asian economies, including Japan, South Korea, and China, shifted trade."
+    },
+    {
+     "term": "2008",
+     "text": "Economic history has addressed financial crises, such as the one in 2008."
+    }
+   ],
+   "narration": "From the 1970s, many advanced economies faced stagflation and oil price shocks. The rise of East Asian economies, including Japan, South Korea, and China, shifted patterns of manufacturing and trade. Economic history has addressed financial crises, such as the one in 2008.",
+   "src": "Late twentieth century and contemporary developments"
+  },
+  {
+   "type": "list",
+   "title": "Methods and debates",
+   "items": [
+    {
+     "label": "Archival research",
+     "text": "Examines account books, censuses, tax records, and business correspondence."
+    },
+    {
+     "label": "Cliometrics",
+     "text": "Applies statistical and economic theory to historical data."
+    },
+    {
+     "label": "Debates",
+     "text": "Include the causes of the Industrial Revolution and the effectiveness of the New Deal."
+    }
+   ],
+   "narration": "Economic historians use both qualitative and quantitative methods. Archival research examines account books, censuses, and tax records. Cliometrics applies statistical and economic theory to historical data. Debates in the field remain active.",
+   "src": "Methods and debates"
+  },
+  {
+   "type": "quiz",
+   "question": "What does cliometrics apply to historical data?",
+   "choices": [
+    "statistical and economic theory",
+    "archival records only",
+    "oil price shocks"
+   ],
+   "answer": "Cliometrics applies statistical and economic theory to historical data.",
+   "narration": "The article describes how economic historians use both qualitative and quantitative methods. One quantitative approach, named cliometrics, appears in the methods section. The correct option is the one the article gives for what cliometrics applies to historical data.",
+   "src": "Methods and debates"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Economic history combines methods from history and economics.",
+    "Industrialization transformed manufacturing through steam power, coal, and mechanization.",
+    "Debates continue about the causes of growth and inequality."
+   ],
+   "narration": "Economic history combines methods from history and economics to explain change over time. Industrialization transformed manufacturing through steam power, coal, and mechanization. Debates about growth and inequality remain active among scholars in the field."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:48:07",
+  "tries": 1
+ }
+}

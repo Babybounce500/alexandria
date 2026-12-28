@@ -1,0 +1,26 @@
+{
+ "id": "trees-and-shrubs-tree-of-tenere",
+ "title": "Tree of Ténéré",
+ "path": [
+  "Trees and Shrubs",
+  "Famous Individual Trees",
+  "Tree of Ténéré"
+ ],
+ "tier": "normal",
+ "markdown": "The Tree of Ténéré was a solitary acacia that stood alone in the Ténéré desert of northeastern Niger for decades, the nearest other tree more than four hundred kilometres away. It became a landmark for caravans crossing the Sahara and a symbol of endurance in one of the driest places on Earth. A truck driver knocked it down in 1973, and its remains are now kept at the National Museum of Niger in Niamey.\n\n## A tree alone in the desert\n\nThe tree was an acacia, probably Acacia raddiana, a species adapted to arid ground with deep roots and small leaves that lose little water. It stood in the Ténéré, a vast sand and gravel plain inside the Sahara in northeastern Niger, where rain may fall only once in several years. Caravans travelling between Agadez and the Bilma salt pits used it as a landmark, and its isolation made it famous far beyond the region. French military officers noted it in the early twentieth century, and by the 1930s it appeared on maps as Arbre du Ténéré. Its trunk was short and gnarled, and its crown spread only a few metres across.\n\n## Roots and water\n\nBotanists who visited the site found that the tree's roots reached down to groundwater roughly thirty to thirty-six metres below the surface. That water had collected during wetter periods thousands of years earlier, when the Sahara supported grassland and scattered woodland. The tree drew on this ancient reserve while its leaves caught the little moisture that dew and rare storms provided. Its survival showed how a single plant can persist where rainfall is too slight to support most vegetation, provided its roots reach a hidden store.\n\n## Visitors and protection\n\nThe tree became a regular stop on trans-Saharan routes, and travellers left small offerings or carved initials into its trunk. In the 1960s the Nigerien authorities surrounded it with a low fence to keep camels and vehicles from crowding its roots. Despite that protection, a lorry driver struck it in 1973 and broke off much of the trunk. The tree fell, and the pieces were taken to Niamey, where they remain in the collection of the National Museum of Niger. A metal sculpture now marks the original site.\n\n## Meaning after its loss\n\nThe tree's death made it more famous than it had been in life. It appeared in travel writing and schoolbooks as an emblem of solitude and of the fragility of desert life. The sculpture at the site keeps its memory visible to passing traffic, while the preserved trunk in Niamey lets visitors see the actual wood. Its story is often told alongside other lone trees that have become local symbols, though each tree's history is its own.",
+ "related": [
+  "Hibaku Trees",
+  "Newton's Apple Tree",
+  "Quiver Tree",
+  "Árbol del Tule",
+  "Joshua Tree",
+  "Karakum Desert"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/curiosity-legend",
+ "created": "2026-12-27 19:19:53",
+ "gate_problems": []
+}

@@ -1,0 +1,226 @@
+{
+ "v": 1,
+ "id": "programming-languages-and-compilers-haskell",
+ "title": "Haskell",
+ "hook": "Haskell is a general-purpose programming language built on pure functional programming, where functions produce results without changing stored data, and lazy evaluation…",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1987",
+     "label": "In a committee met at the"
+    },
+    {
+     "value": "1990",
+     "label": "early versions released in and 1991"
+    },
+    {
+     "value": "98",
+     "label": "Haskell appeared in 1999 as a"
+    },
+    {
+     "value": "1989",
+     "label": "Haskell Compiler, begun around by Simon Peyton Jones and"
+    }
+   ],
+   "narration": "Haskell is a general-purpose programming language built on pure functional programming, where functions produce results without changing stored data, and lazy evaluation, where expressions are not computed until their values are needed."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Haskell",
+   "text": "Haskell is a general-purpose programming language built on pure functional programming, where functions produce results without changing stored data, and lazy evaluation, where expressions are not computed until their values are needed",
+   "src": "",
+   "narration": "Haskell is a general-purpose programming language built on pure functional programming, where functions produce results without changing stored data, and lazy evaluation, where expressions are not computed until their values are needed."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1987",
+     "what": "In 1987 a committee met at the Functional Programming Languages and Computer Architecture conference in Portland, Oregon…"
+    },
+    {
+     "when": "1990",
+     "what": "The result was Haskell, with early versions released in 1990 and 1991"
+    },
+    {
+     "when": "1999",
+     "what": "Haskell 98 appeared in 1999 as a stable standard intended for teaching and as a fixed target for…"
+    },
+    {
+     "when": "1989",
+     "what": "The Glasgow Haskell Compiler, begun around 1989 by Simon Peyton Jones and others…"
+    }
+   ],
+   "narration": "Haskell is a general-purpose programming language built on pure functional programming, where functions produce results without changing stored data, and lazy evaluation, where expressions are not computed until their values are needed."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Haskell",
+     "text": "Haskell is a general-purpose programming language built on pure functional programming, where functions produce results without changing stored data, and lazy evaluation…"
+    },
+    {
+     "term": "academic",
+     "text": "It emerged from academic research in the late 1980s and early 1990s"
+    },
+    {
+     "term": "Haskell Curry",
+     "text": "The language is named after the logician Haskell Curry"
+    }
+   ],
+   "src": "",
+   "narration": "Haskell is a general-purpose programming language built on pure functional programming, where functions produce results without changing stored data, and lazy evaluation, where expressions are not computed until their values are needed."
+  },
+  {
+   "type": "bullets",
+   "title": "Pure functions and lazy evaluation",
+   "bullets": [
+    {
+     "term": "function",
+     "text": "A pure function always returns the same result for the same inputs and never alters anything outside itself"
+    },
+    {
+     "term": "evaluation",
+     "text": "This makes programs easier to test and reason about because the order of evaluation cannot create hidden side effects"
+    },
+    {
+     "term": "Lazy",
+     "text": "Lazy evaluation means Haskell defers calculating an expression until another part of the program actually needs the result"
+    },
+    {
+     "term": "That",
+     "text": "That allows programmers to define infinite data structures, such as a list of all prime numbers…"
+    }
+   ],
+   "src": "Pure functions and lazy evaluation",
+   "narration": "A pure function always returns the same result for the same inputs and never alters anything outside itself. This makes programs easier to test and reason about because the order of evaluation cannot create hidden side effects."
+  },
+  {
+   "type": "bullets",
+   "title": "Strong static typing",
+   "bullets": [
+    {
+     "term": "Every",
+     "text": "Every expression in Haskell has a type that the compiler checks before the program runs"
+    },
+    {
+     "term": "Types",
+     "text": "Types catch mistakes such as adding a number to a piece of text before execution"
+    },
+    {
+     "term": "Haskell",
+     "text": "Haskell also uses type inference, so programmers often write code without naming types explicitly; the compiler works them out from context"
+    },
+    {
+     "term": "Type",
+     "text": "Type classes group types that share behaviour"
+    }
+   ],
+   "src": "Strong static typing",
+   "narration": "Every expression in Haskell has a type that the compiler checks before the program runs. Types catch mistakes such as adding a number to a piece of text before execution."
+  },
+  {
+   "type": "bullets",
+   "title": "From Miranda to Haskell 98",
+   "bullets": [
+    {
+     "term": "Researchers",
+     "text": "Researchers developed several lazy functional languages in the 1980s, including Miranda, created by David Turner"
+    },
+    {
+     "term": "Functional Programming Languages and Computer Architecture",
+     "text": "In 1987 a committee met at the Functional Programming Languages and Computer Architecture conference in Portland, Oregon…"
+    },
+    {
+     "term": "Haskell",
+     "text": "The result was Haskell, with early versions released in 1990 and 1991"
+    },
+    {
+     "term": "Haskell",
+     "text": "Haskell 98 appeared in 1999 as a stable standard intended for teaching and as a fixed target for compiler builders"
+    }
+   ],
+   "src": "From Miranda to Haskell 98",
+   "narration": "Researchers developed several lazy functional languages in the 1980s, including Miranda, created by David Turner. In 1987 a committee met at the Functional Programming Languages and Computer Architecture conference in Portland, Oregon, to design a common language that would unify this research."
+  },
+  {
+   "type": "bullets",
+   "title": "Monads and input-output",
+   "bullets": [
+    {
+     "term": "Because",
+     "text": "Because pure functions cannot perform input-output or change memory, Haskell isolates such effects in a structure called a monad"
+    },
+    {
+     "term": "information",
+     "text": "A monad describes a sequence of steps in which each step can pass information to the next…"
+    },
+    {
+     "term": "interactions",
+     "text": "The IO monad handles reading files, writing to the screen and other interactions with the outside world"
+    },
+    {
+     "term": "Other",
+     "text": "Other monads manage possible failure, state that changes over time, or programs that run without blocking"
+    }
+   ],
+   "src": "Monads and input-output",
+   "narration": "Because pure functions cannot perform input-output or change memory, Haskell isolates such effects in a structure called a monad. A monad describes a sequence of steps in which each step can pass information to the next, while the compiler keeps the underlying operations pure."
+  },
+  {
+   "type": "bullets",
+   "title": "Use and successors",
+   "bullets": [
+    {
+     "term": "Haskell",
+     "text": "Haskell is used in financial modelling, compiler construction, and tools that must process large amounts of data reliably"
+    },
+    {
+     "term": "Companies",
+     "text": "Companies such as Standard Chartered have used it for systems that calculate risk, and the version-control system Darcs is written in Haskell"
+    },
+    {
+     "term": "PureScript",
+     "text": "Its ideas have influenced newer languages, including PureScript, which compiles to JavaScript, and Idris, which adds dependent types"
+    },
+    {
+     "term": "Related",
+     "text": "Related research languages such as Clean and Miranda share its lazy, pure roots"
+    }
+   ],
+   "src": "Use and successors",
+   "narration": "Haskell is used in financial modelling, compiler construction, and tools that must process large amounts of data reliably. Companies such as Standard Chartered have used it for systems that calculate risk, and the version-control system Darcs is written in Haskell."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: In ____ a committee met at the Functional Programming Languages and Computer Architecture conference in Portland, Oregon, to design a common language that would unify this research.",
+   "answer": "1987 - In 1987 a committee met at the Functional Programming Languages and Computer Architecture conference in Portland, Oregon, to design a common language that would unify this research",
+   "src": "From Miranda to Haskell 98",
+   "narration": "Researchers developed several lazy functional languages in the 1980s, including Miranda, created by David Turner. In 1987 a committee met at the Functional Programming Languages and Computer Architecture conference in Portland, Oregon, to design a common language that would unify this research."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Haskell is a general-purpose programming language built on pure functional programming, where functions produce results without changing stored data, and lazy evaluation…",
+    "A pure function always returns the same result for the same inputs and never alters anything outside itself",
+    "Every expression in Haskell has a type that the compiler checks before the program runs"
+   ],
+   "narration": "Haskell is a general-purpose programming language built on pure functional programming, where functions produce results without changing stored data, and lazy evaluation, where expressions are not computed until their values are needed."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 01:13:27",
+  "tries": 0,
+  "noquiz": false
+ }
+}

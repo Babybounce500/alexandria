@@ -1,0 +1,148 @@
+{
+ "v": 1,
+ "id": "dinosaurs-and-prehistoric-life-borealopelta",
+ "title": "Borealopelta",
+ "hook": "A heavily armoured dinosaur found in an Alberta oil sand mine still shows its skin, spikes and colour after 110 million years.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "110 million years ago",
+     "label": "when the animal lived"
+    },
+    {
+     "value": "March 2011",
+     "label": "fossil found at Suncor Millennium Mine"
+    },
+    {
+     "value": "5.5 metres",
+     "label": "estimated length"
+    },
+    {
+     "value": "1.3 tonnes",
+     "label": "possible weight"
+    },
+    {
+     "value": "7,000 hours",
+     "label": "preparation time at Royal Tyrrell Museum"
+    },
+    {
+     "value": "25 metres",
+     "label": "depth below surface in marine sediment"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Discovery in an oil sand mine",
+   "bullets": [
+    {
+     "term": "Shawn Funk",
+     "text": "A heavy-equipment operator named Shawn Funk noticed a dark lump with a patterned surface while excavating bitumen-rich rock."
+    },
+    {
+     "term": "Suncor Millennium Mine",
+     "text": "The fossil was found in March 2011 at the Suncor Millennium Mine, north of Fort McMurray in Alberta."
+    },
+    {
+     "term": "Mark Mitchell",
+     "text": "The species name honours Mark Mitchell, the technician who did most of the preparation work."
+    }
+   ],
+   "src": "Discovery in an oil sand mine"
+  },
+  {
+   "type": "bullets",
+   "title": "What the body looked like",
+   "bullets": [
+    {
+     "term": "nodosaur",
+     "text": "Borealopelta was a nodosaur, an ankylosaur without a tail club."
+    },
+    {
+     "term": "osteoderms",
+     "text": "Its back carried rows of bony spikes and plates called osteoderms, while its belly was softer."
+    },
+    {
+     "term": "keratin sheaths",
+     "text": "The fossil preserves individual scales and the keratin sheaths that once covered the spikes."
+    }
+   ],
+   "src": "What the body looked like"
+  },
+  {
+   "type": "definition",
+   "title": "Colour and camouflage",
+   "term": "countershading",
+   "text": "A pattern with reddish-brown pigment on the upper body and a lighter shade underneath that helps animals blend into their surroundings by cancelling out shadows from sunlight.",
+   "src": "Colour and camouflage"
+  },
+  {
+   "type": "process",
+   "title": "How it lived and died",
+   "steps": [
+    {
+     "head": "Ate plants",
+     "text": "The animal ate low-growing plants, cropping ferns and cycads with a beak and grinding them with small teeth."
+    },
+    {
+     "head": "Floated to sea",
+     "text": "The carcass probably floated out to sea after death, bloated with gas, then sank and was buried."
+    },
+    {
+     "head": "Buried quickly",
+     "text": "The preservation suggests the animal died on its back or side and was buried quickly in fine sediment."
+    }
+   ],
+   "src": "How it lived and died"
+  },
+  {
+   "type": "bullets",
+   "title": "Why the fossil matters",
+   "bullets": [
+    {
+     "term": "skin and colour",
+     "text": "Borealopelta shows what the outside of an armoured dinosaur actually looked like, including the thickness of its armour."
+    },
+    {
+     "term": "Royal Tyrrell Museum",
+     "text": "It is displayed at the Royal Tyrrell Museum in Drumheller, Alberta."
+    },
+    {
+     "term": "industrial sites",
+     "text": "The find shows that industrial sites can yield scientifically important fossils when workers notice and report unusual rocks."
+    }
+   ],
+   "src": "Why the fossil matters"
+  },
+  {
+   "type": "quiz",
+   "question": "What does the reddish-brown pigment on the upper body and lighter shade underneath suggest about Borealopelta?",
+   "choices": [
+    "It used countershading for camouflage",
+    "It lived in deep water",
+    "It had a tail club",
+    "It ate only cycads"
+   ],
+   "answer": "The colour pattern is called countershading and helps animals blend into their surroundings by cancelling out shadows from sunlight.",
+   "src": "Colour and camouflage"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Borealopelta is a rare nodosaur fossil with skin, spikes and colour preserved.",
+    "It was found in an Alberta oil sand mine and prepared for over 7,000 hours.",
+    "Its countershading pattern reveals how an armoured dinosaur may have looked in life."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:14:24",
+  "tries": 1
+ }
+}

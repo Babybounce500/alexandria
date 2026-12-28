@@ -1,0 +1,27 @@
+{
+ "id": "musical-instruments-of-the-world-nose-flute",
+ "title": "Nose Flute",
+ "path": [
+  "Musical Instruments of the World",
+  "Winds",
+  "Nose Flute"
+ ],
+ "tier": "normal",
+ "markdown": "The nose flute is a wind instrument played by blowing through one nostril while the mouth acts as a resonance chamber. It has been documented in Polynesia, parts of Africa and among some Indigenous peoples of North America. Because the player uses breath from the nose rather than the mouth, its sound is usually soft and breathy, suited to quiet courtship or personal music rather than loud performance.\n\n## How the instrument works\n\nThe player closes one nostril and blows through the other into a short tube or directly against the edge of a hole. The mouth remains open and changes shape to amplify and colour the tone, so the oral cavity functions like the body of a guitar or the bell of a horn. A finger may cover or uncover a fingerhole to change the pitch. Since the nostrils supply only a small stream of air, the instrument cannot play loudly or for long phrases without a pause for breath.\n\n## Forms in Polynesia\n\nIn Hawaii the instrument is called the hano kahili or ohe hanu ihano. It is made from a single section of bamboo, with one blowing hole near the closed end and usually three fingerholes farther down. Players held it to one nostril and sang or hummed through the open mouth at the same time, blending voice and flute into one soft line. In Tonga the nose flute, known as the fangufangu, was made from bamboo and played at chiefly gatherings and during the night watch. Missionaries in the nineteenth century discouraged the instrument because they linked it to courtship and to pre-Christian custom, so surviving examples are now mostly found in museum collections.\n\n## African and American examples\n\nAmong the Igbo people of southeastern Nigeria, a nose flute made from a hollow stalk or tube has been used in storytelling and in quiet evening music. Players direct the breath through one nostril while the other is pressed shut with a finger, and the open mouth shapes the sound. In parts of North America, some Indigenous communities made nose flutes from bone, reed or wood, though written descriptions are sparse and much of the knowledge survives through oral tradition rather than through instruments that can be examined today. Because early collectors often failed to record how an instrument was played, some museum objects labelled as nose flutes may have been mouth flutes instead.\n\n## Why the nose matters\n\nBlowing through the nose limits volume and makes fast, loud music difficult, but it leaves the mouth free to hum, sing or shape vowels. That combination produces a sound that listeners often describe as intimate or melancholy. The instrument therefore fits private occasions such as love songs, lullabies or storytelling, rather than dances or ceremonies that need to carry across a crowd. Its rarity today comes partly from that quiet character and partly from the fact that missionaries and schoolteachers in several regions promoted louder Western instruments and discouraged local ones.\n\n## Modern survival\n\nThe nose flute survives mainly as a cultural demonstration and a novelty. Craftspeople in Hawaii and Tonga still make bamboo examples for visitors and for cultural festivals, and a few players teach the technique to younger learners. Plastic toy versions have appeared under names such as the Humanatone, but these are simplified and do not carry the older social meaning. Museums in Honolulu, Auckland and London hold nineteenth-century bamboo nose flutes collected during the colonial era, though the names of the original players are usually not recorded.",
+ "related": [
+  "Panpipes",
+  "Ocarina",
+  "Accordion",
+  "Harmonica",
+  "Sheng (Instrument)"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:37:34",
+ "gate_problems": []
+}

@@ -1,0 +1,25 @@
+{
+ "id": "languages-and-linguistics-french-grammar",
+ "title": "French Grammar",
+ "path": [
+  "Languages and Linguistics",
+  "French Grammar"
+ ],
+ "tier": "normal",
+ "markdown": "French grammar is the system of rules governing the French language, a Romance language descended from Latin and spoken today in France and many other countries. It covers how words change form, how they combine into sentences, and how meaning is built through word order, agreement and verb endings. French differs from English in its grammatical gender, its two-word negative construction and its many silent letters.\n\n## Nouns, articles and gender\n\nEvery French noun is masculine or feminine, a property called grammatical gender that has nothing to do with biological sex. A table is feminine, la table, while a book is masculine, le livre. The definite article changes accordingly: le for masculine singular, la for feminine singular, and les for plural nouns of either gender. Indefinite articles are un for masculine, une for feminine, and des for plural. Adjectives must agree in gender and number with the noun they modify, so un petit garçon becomes une petite fille. Most adjectives add an e in the feminine and an s in the plural, though some irregular forms exist.\n\n## Verbs and their endings\n\nFrench verbs are grouped into three conjugations according to their infinitive ending: -er, -ir and -re. The largest group, -er verbs, follows a regular pattern in which the ending changes with person and number: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. The second person singular and third person singular are pronounced identically even though they are spelled differently. Common verbs such as être, to have, and avoir, to be, are highly irregular and must be learned separately. Verbs are marked for tense, mood and aspect, with the present, imperfect, future and conditional among the most frequently used.\n\n## The two-part negative\n\nStandard French negation wraps the verb in two parts: ne before the verb and pas after it, as in je ne sais pas, I do not know. Other negative words follow the same pattern, such as ne...jamais, never, and ne...rien, nothing. In informal spoken French, the ne is often dropped, leaving only pas, but the full form remains the norm in writing and formal speech. Object pronouns come between ne and the verb, so je ne le vois pas means I do not see it. This two-part construction is one of the clearest differences between French and English, where a single word such as not or never carries the negation.\n\n## Word order and questions\n\nThe basic order in a French declarative sentence is subject-verb-object, as in Marie lit un livre, Marie reads a book. Yes-no questions can be formed by raising the intonation at the end of a statement, by inverting the subject and verb, as in lit-elle un livre?, or by placing est-ce que at the beginning. In inversion with a third-person singular verb ending in a vowel, a t is inserted for pronunciation, as in parle-t-il?. Object pronouns precede the conjugated verb, unlike English, where they follow it: je le vois, I see it. In compound tenses, the past participle agrees with a preceding direct object in gender and number when the auxiliary is avoir.\n\n## Where the rules came from\n\nFrench developed from Vulgar Latin spoken in Gaul after the Roman conquest, and much of its grammar, including gender and verb conjugation, descends from Latin. The first systematic French grammar was published in 1530, and the Académie française, founded in 1635, has since acted as an authority on usage, though its recommendations are not binding. Spoken French has simplified some written distinctions, such as the use of the passé simple, which survives mainly in literature. Regional varieties and overseas forms of French show differences in vocabulary and pronunciation while sharing the same core grammar.",
+ "related": [
+  "Latin Grammar",
+  "Spanish Grammar",
+  "English Grammar",
+  "French"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-28 01:07:10",
+ "gate_problems": []
+}

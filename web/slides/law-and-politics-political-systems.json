@@ -1,0 +1,154 @@
+{
+ "v": 1,
+ "id": "law-and-politics-political-systems",
+ "title": "Political Systems",
+ "hook": "Political systems are the institutions and rules through which societies make collective decisions and exercise authority.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Historical development",
+   "bullets": [
+    {
+     "term": "Athens",
+     "text": "In classical Athens, eligible citizens gathered in assemblies to debate and vote."
+    },
+    {
+     "term": "Roman Republic",
+     "text": "The Roman Republic introduced a mixed constitution with elected magistrates and a senate."
+    },
+    {
+     "term": "Peace of Westphalia",
+     "text": "The Peace of Westphalia in 1648 helped establish principles of territorial integrity."
+    }
+   ],
+   "narration": "In classical Athens, eligible citizens gathered in assemblies to debate and vote on legislation. The Roman Republic introduced a mixed constitution with elected magistrates and a senate. The Peace of Westphalia in 1648 helped establish principles of territorial integrity and non-intervention.",
+   "src": "Historical Development"
+  },
+  {
+   "type": "compare",
+   "title": "Classification by source of authority",
+   "columns": [
+    {
+     "head": "Monarchies",
+     "points": [
+      "Supreme authority is vested in a single ruler, usually hereditary.",
+      "Constitutional monarchies limit the monarch through a constitution."
+     ]
+    },
+    {
+     "head": "Republics",
+     "points": [
+      "Sovereignty rests with the people or their elected representatives.",
+      "Theocracies base political authority on religious doctrine instead."
+     ]
+    }
+   ],
+   "narration": "Political systems are classified by the source of governing authority. In monarchies, supreme authority is vested in a single ruler, usually hereditary. Republics vest sovereignty in the people or their elected representatives rather than in a hereditary ruler.",
+   "src": "Classification by Source of Authority"
+  },
+  {
+   "type": "list",
+   "title": "Classification by distribution of power",
+   "items": [
+    {
+     "label": "Unitary systems",
+     "text": "Concentrate sovereign authority in a single national government."
+    },
+    {
+     "label": "Federal systems",
+     "text": "Divide sovereignty between a central government and constituent states or provinces."
+    },
+    {
+     "label": "Confederal systems",
+     "text": "Loose unions of sovereign states with only expressly delegated powers."
+    }
+   ],
+   "narration": "Unitary systems concentrate sovereign authority in a single national government. Federal systems divide sovereignty between a central government and constituent states. Confederal systems are loose unions of sovereign states.",
+   "src": "Classification by Distribution of Power"
+  },
+  {
+   "type": "bullets",
+   "title": "Democratic and non-democratic systems",
+   "bullets": [
+    {
+     "term": "Direct democracy",
+     "text": "Direct democracy allows citizens to vote directly on laws and policies."
+    },
+    {
+     "term": "Representative democracy",
+     "text": "Representative democracy elects officials to make decisions for the electorate."
+    },
+    {
+     "term": "totalitarian systems",
+     "text": "Totalitarian systems seek to mobilize the entire population around an official ideology."
+    }
+   ],
+   "narration": "Direct democracy allows citizens to vote directly on laws and policies. Representative democracy elects officials to make decisions for the electorate. Totalitarian systems seek to mobilize the entire population around an official ideology.",
+   "src": "Democratic and Non-Democratic Systems"
+  },
+  {
+   "type": "list",
+   "title": "Institutions and processes",
+   "items": [
+    {
+     "label": "Legislatures",
+     "text": "Debate and pass laws, approve budgets, and oversee the executive."
+    },
+    {
+     "label": "Executives",
+     "text": "Implement laws, direct administration, and conduct foreign policy."
+    },
+    {
+     "label": "Judiciaries",
+     "text": "Interpret laws and resolve disputes."
+    }
+   ],
+   "narration": "Legislatures debate and pass laws, approve budgets, and oversee the executive. Executives implement laws and direct administration. Judiciaries interpret laws and resolve disputes, with constitutional courts reviewing legislation in some systems.",
+   "src": "Institutions and Processes"
+  },
+  {
+   "type": "bullets",
+   "title": "Contemporary challenges",
+   "bullets": [
+    {
+     "term": "democratic backsliding",
+     "text": "Some systems experience democratic backsliding as leaders weaken checks and balances."
+    },
+    {
+     "term": "European Union",
+     "text": "Supranational organizations such as the European Union create layered governance."
+    }
+   ],
+   "narration": "Modern political systems face pressures from globalization and climate change. Supranational organizations such as the European Union create layered governance. Some systems have experienced democratic backsliding, in which elected leaders weaken checks and balances.",
+   "src": "Contemporary Challenges"
+  },
+  {
+   "type": "quiz",
+   "question": "Which system divides sovereignty between a central government and regional states?",
+   "choices": [
+    "federal system",
+    "unitary system",
+    "confederal system"
+   ],
+   "answer": "Federal systems divide sovereignty between a central government and constituent states or provinces.",
+   "narration": "The article classifies political systems by how power is distributed. Federal systems divide sovereignty between a central government and constituent states, each with constitutionally protected powers. The correct option names this type.",
+   "src": "Classification by Distribution of Power"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Political systems structure how leaders are selected and laws are made.",
+    "Systems differ in the source of authority and the distribution of power.",
+    "Democratic accountability can weaken when checks and balances erode."
+   ],
+   "narration": "Political systems structure how leaders are selected, how laws are made, and how conflicts are resolved. Systems differ in their source of authority and in how power is distributed. Democratic accountability can weaken when checks and balances erode over time."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:48:09",
+  "tries": 1
+ }
+}

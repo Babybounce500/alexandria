@@ -1,0 +1,25 @@
+{
+ "id": "nanotechnology-and-advanced-materials-nanotechnology",
+ "title": "Nanotechnology",
+ "path": [
+  "Nanotechnology and Advanced Materials",
+  "Nanotechnology"
+ ],
+ "tier": "normal",
+ "markdown": "Nanotechnology is the design and use of materials and devices with at least one dimension between one and one hundred nanometres. A nanometre is one billionth of a metre, roughly the width of a few atoms. At this scale, materials can behave differently from the same substances in bulk form, and engineers exploit those changes in electronics, medicine and manufacturing.\n\n## Working at atomic scale\n\nOne nanometre is about the length that a fingernail grows in one second. A human hair is roughly eighty thousand to one hundred thousand nanometres wide. At this size, the surface of a particle makes up a large share of its atoms, so reactions happen faster and more completely than in larger pieces of the same material. Gold, for example, is chemically inactive in bulk but becomes reactive at nanometre size. Engineers build structures either by arranging individual atoms or by carving larger material down to nanometre dimensions.\n\n## Tools that see and move atoms\n\nThe scanning tunnelling microscope, invented in 1981, lets researchers image individual atoms by measuring a tiny electric current between a sharp tip and a surface. The atomic force microscope, developed soon after, uses a cantilever to feel surface forces and works on materials that do not conduct electricity. These instruments can also push atoms into place. In 1989, researchers arranged thirty-five xenon atoms to spell out the letters of a company logo, showing that precise placement was possible. Electron-beam lithography writes patterns on surfaces by scanning a focused beam of electrons across a light-sensitive coating.\n\n## Carbon tubes and medical particles\n\nCarbon nanotubes are sheets of carbon atoms rolled into cylinders about one nanometre across. Depending on how the sheet is rolled, a nanotube can conduct electricity like a metal or act like a semiconductor. They are also exceptionally strong for their weight. In medicine, nanoparticles are used to carry drugs through the bloodstream and release them near diseased tissue. Some cancer treatments use particles that accumulate in tumours because tumour blood vessels are leakier than healthy ones. Iron oxide nanoparticles can also improve contrast in magnetic resonance imaging scans.\n\n## Where nanotechnology appears\n\nComputer chips have been made with features measured in nanometres for decades, allowing billions of transistors on a single piece of silicon. Sunscreens often contain zinc oxide or titanium dioxide nanoparticles that block ultraviolet light while appearing transparent on skin. Stain-resistant clothing and coatings use nanometre-scale layers to repel water and dirt. In energy, nanotechnology appears in battery electrodes and in thin-film solar cells, where small structures increase the surface available for chemical reactions or light absorption.\n\n## Questions and concerns\n\nBecause nanoparticles can enter cells more easily than larger particles, their long-term effects in the body and the environment are not fully understood. Some studies have shown inflammation in the lungs of animals exposed to high doses of certain nanotubes, though results vary by material and dose. There is no agreed global definition of what counts as a manufactured nanomaterial, which makes regulation inconsistent. Speculative ideas about self-replicating machines remain outside current engineering capability, but they shape public debate more than laboratory work does.",
+ "related": [
+  "Electrical Engineering",
+  "Mechanical Engineering",
+  "Chemical Engineering",
+  "Civil Engineering",
+  "Aerospace Engineering",
+  "Robotics Engineering"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 22:30:13",
+ "gate_problems": []
+}

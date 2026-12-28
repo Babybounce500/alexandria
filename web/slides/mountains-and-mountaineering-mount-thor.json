@@ -1,0 +1,180 @@
+{
+ "v": 1,
+ "id": "mountains-and-mountaineering-mount-thor",
+ "title": "Mount Thor",
+ "hook": "Mount Thor's west face drops almost vertically for about 1,250 metres, making it one of the steepest rock cliffs on Earth.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1,250",
+     "label": "metres the west face drops almost vertically"
+    },
+    {
+     "value": "1,675",
+     "label": "metres above sea level for the summit"
+    },
+    {
+     "value": "46",
+     "label": "kilometres northeast to Pangnirtung"
+    },
+    {
+     "value": "19,000",
+     "label": "square kilometres covered by Auyuittuq National Park"
+    },
+    {
+     "value": "1965",
+     "label": "year of the first recorded ascent"
+    },
+    {
+     "value": "1985",
+     "label": "year the west face was first climbed"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Rock face and tundra",
+   "items": [
+    {
+     "label": "Rock type",
+     "text": "The cliff is made of granitic gneiss, a banded metamorphic rock."
+    },
+    {
+     "label": "Face height",
+     "text": "The west face plunges almost straight down for roughly 1,250 metres."
+    },
+    {
+     "label": "Overhang",
+     "text": "The face has an average overhang of about 15 degrees."
+    },
+    {
+     "label": "Tundra plants",
+     "text": "Low mosses, lichens and dwarf shrubs grow through a short summer."
+    },
+    {
+     "label": "Nearest community",
+     "text": "Pangnirtung lies about 46 kilometres to the northeast."
+    }
+   ],
+   "src": "Rock face and tundra"
+  },
+  {
+   "type": "bullets",
+   "title": "Weather and light",
+   "bullets": [
+    {
+     "term": "polar",
+     "text": "The climate is polar, with long winters and brief, cool summers."
+    },
+    {
+     "term": "sun",
+     "text": "From late May to late July the sun does not set, giving continuous daylight."
+    },
+    {
+     "term": "sun",
+     "text": "From late November to late January the sun does not rise."
+    },
+    {
+     "term": "winds",
+     "text": "Winds funnel through the fjords and can reach gale force on the exposed face."
+    }
+   ],
+   "src": "Weather and light"
+  },
+  {
+   "type": "timeline",
+   "title": "First climbs and later routes",
+   "events": [
+    {
+     "when": "1965",
+     "what": "First recorded ascent by an American team led by Richard Weber."
+    },
+    {
+     "when": "1985",
+     "what": "West face first climbed by a team including John Clarke and Ed Webster."
+    },
+    {
+     "when": "June and July",
+     "what": "Most attempts happen when daylight is longest and weather is most stable."
+    }
+   ],
+   "src": "First climbs and later routes"
+  },
+  {
+   "type": "process",
+   "title": "Protection and access",
+   "steps": [
+    {
+     "head": "Register",
+     "text": "Visitors must register with Parks Canada."
+    },
+    {
+     "head": "Fly in",
+     "text": "Climbers usually fly into the park by chartered aircraft."
+    },
+    {
+     "head": "Hike",
+     "text": "Climbers hike across tundra and glacial moraine to the base."
+    },
+    {
+     "head": "Travel with guides",
+     "text": "Visitors are expected to travel with local guides because of polar bears and sudden weather changes."
+    }
+   ],
+   "src": "Protection and access"
+  },
+  {
+   "type": "compare",
+   "title": "Names and meaning",
+   "columns": [
+    {
+     "head": "English name",
+     "points": [
+      "Named after Thor, the thunder god in Norse mythology.",
+      "Given by early European explorers and surveyors.",
+      "Appears on official maps and in climbing guidebooks."
+     ]
+    },
+    {
+     "head": "Inuktitut name",
+     "points": [
+      "Known as Qaisualuk, meaning very large bedrock.",
+      "Refers to the massive scale of the cliff.",
+      "Used locally."
+     ]
+    }
+   ],
+   "src": "Names and meaning"
+  },
+  {
+   "type": "quiz",
+   "question": "Why do most climbing attempts on Mount Thor happen in June and July?",
+   "choices": [
+    "Because the park is only open then",
+    "Because daylight is longest and weather is most stable",
+    "Because fixed ropes are installed then",
+    "Because polar bears are absent then"
+   ],
+   "answer": "Most attempts happen in June and July when daylight is longest and the weather is most stable.",
+   "src": "First climbs and later routes"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Mount Thor has one of the steepest rock cliffs on Earth, dropping about 1,250 metres.",
+    "The west face was first climbed in 1985 after an earlier ascent by another route in 1965.",
+    "Auyuittuq National Park protects the mountain, and access is remote with no roads to the base."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:51:34",
+  "tries": 1
+ }
+}

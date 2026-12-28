@@ -1,0 +1,26 @@
+{
+ "id": "advanced-aerospace-and-propulsion-electric-aircraft",
+ "title": "Electric aircraft",
+ "path": [
+  "Advanced Aerospace and Propulsion",
+  "Electric aircraft"
+ ],
+ "tier": "normal",
+ "markdown": "An electric aircraft is an aeroplane whose thrust comes from electric motors rather than from engines that burn fuel. The motors draw power from batteries, fuel cells, solar cells or a generator driven by a turbine. Because electric propulsion produces no exhaust at the aircraft, it offers a route to quieter and lower-emission flight, though the weight of stored energy still limits range.\n\n## Motors and power sources\n\nAn electric motor turns a shaft that drives a propeller or a fan inside a duct. Unlike a piston engine or jet, it has no combustion chamber and emits no exhaust gas. Batteries store energy as chemical potential and release it as current; lithium-ion cells are common because they pack more energy per kilogram than older types. A fuel cell combines hydrogen with oxygen from the air to make electricity, with water as the only by-product. Solar cells convert sunlight directly into current but supply too little power for most passenger flight. A hybrid aircraft pairs an electric motor with a small turbine that generates electricity, extending range beyond what batteries alone allow.\n\n## Early flights and modern prototypes\n\nThe first manned electric aircraft flew in the 1970s, using heavy nickel-cadmium batteries that gave only brief endurance. Solar Impulse 2, a Swiss single-seat aeroplane with solar cells on its wings, completed a circumnavigation of the globe in 2016, though it carried no passengers and flew slowly. In 2015 the Airbus E-Fan, a two-seat trainer with lithium-ion batteries, crossed the English Channel under electric power. Pipistrel’s Velis Electro became the first type-certified electric aeroplane when European regulators approved it in 2020; it is used for flight training and can fly for about an hour with reserves.\n\n## Urban air taxis and regional planes\n\nDozens of companies are developing electric vertical take-off and landing craft, known as eVTOL aircraft, intended to carry a few passengers across cities. Many use several small rotors or tilted propellers so they can lift off without a runway. Regional developers are converting existing nine- to nineteen-seat airframes to battery or hybrid-electric power for short routes. MagniX has tested electric motors on Cessna and De Havilland Canada aircraft, while Eviation’s Alice is a purpose-built nine-seat commuter designed for battery-electric flight. Certification by aviation authorities remains a slow process because every new power system must meet the same safety standards as conventional aircraft.\n\n## Weight, range and noise\n\nBatteries hold far less energy per kilogram than aviation fuel, so an electric aircraft must carry heavy power packs for a modest range. That weight penalty matters most on long flights, which is why early electric service is likely to cover trips under five hundred kilometres. Electric motors are efficient and quiet, which could allow aircraft to operate closer to homes and to use smaller airfields. Hydrogen fuel cells weigh less than batteries for the same energy, but hydrogen must be stored in heavy tanks at high pressure or very low temperature, and airports do not yet supply it widely.\n\n## What may replace conventional flight\n\nElectric aircraft are unlikely to replace jet airliners on intercontinental routes in the near future. They are better suited to training, short regional hops and urban shuttles. Sustainable aviation fuel and hydrogen combustion may serve longer routes, while electric propulsion handles the shortest ones. Progress depends on lighter batteries, cheaper hydrogen and new rules for pilot training and air traffic control.",
+ "related": [
+  "Electric motor",
+  "Battery electric vehicle",
+  "Hybrid-propellant rocket",
+  "Propfan",
+  "Supersonic transport"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-28 00:27:17",
+ "gate_problems": []
+}

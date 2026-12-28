@@ -1,0 +1,149 @@
+{
+ "v": 1,
+ "id": "music-mbira",
+ "title": "Mbira",
+ "hook": "The mbira is a lamellophone, an instrument whose sound comes from plucked metal tongues fixed to a board",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Mbira",
+   "text": "The mbira is a lamellophone, an instrument whose sound comes from plucked metal tongues fixed to a board",
+   "src": "",
+   "narration": "The mbira is a lamellophone, an instrument whose sound comes from plucked metal tongues fixed to a board. It is closely associated with the Shona people of Zimbabwe, where it is central to ceremony and to social music."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "lamellophone",
+     "text": "The mbira is a lamellophone, an instrument whose sound comes from plucked metal tongues fixed to a board"
+    },
+    {
+     "term": "Shona",
+     "text": "It is closely associated with the Shona people of Zimbabwe, where it is central to ceremony and to social music"
+    },
+    {
+     "term": "Players",
+     "text": "Players pluck the keys with their thumbs and forefingers, and the instrument is often placed inside a large gourd to amplify its…"
+    }
+   ],
+   "src": "",
+   "narration": "The mbira is a lamellophone, an instrument whose sound comes from plucked metal tongues fixed to a board. It is closely associated with the Shona people of Zimbabwe, where it is central to ceremony and to social music."
+  },
+  {
+   "type": "bullets",
+   "title": "The instrument and its sound",
+   "bullets": [
+    {
+     "term": "Shona",
+     "text": "The best-known Shona form, the mbira dzavadzimu, usually has twenty-two keys"
+    },
+    {
+     "term": "ancestors",
+     "text": "Its name means mbira of the ancestors, and it is also called the nhare mbira, meaning the iron mbira"
+    },
+    {
+     "term": "Zezuru Shona",
+     "text": "It belongs to the Zezuru Shona"
+    },
+    {
+     "term": "Other",
+     "text": "Other kinds, such as the mbira nyunga nyunga, are described in the literature as separate varieties"
+    }
+   ],
+   "src": "The instrument and its sound",
+   "narration": "The best-known Shona form, the mbira dzavadzimu, usually has twenty-two keys. Its name means mbira of the ancestors, and it is also called the nhare mbira, meaning the iron mbira."
+  },
+  {
+   "type": "bullets",
+   "title": "Tuning and the music played",
+   "bullets": [
+    {
+     "term": "Players",
+     "text": "Players learn pieces by ear, and each piece is built from a repeating cycle in which two or more parts interlock"
+    },
+    {
+     "term": "different",
+     "text": "The thumbs and fingers of the two hands play different lines that cross and answer each other…"
+    },
+    {
+     "term": "Because",
+     "text": "Because the instrument is quiet, it suits small gatherings, and in a group the sound of several mbiras playing at once gives…"
+    },
+    {
+     "term": "Different",
+     "text": "Different players and families may tune their instruments differently, and no single standard pitch is used everywhere"
+    }
+   ],
+   "src": "Tuning and the music played",
+   "narration": "Players learn pieces by ear, and each piece is built from a repeating cycle in which two or more parts interlock. The thumbs and fingers of the two hands play different lines that cross and answer each other, so that the music seems to change gradually without ever stopping."
+  },
+  {
+   "type": "bullets",
+   "title": "The instrument in ceremony",
+   "bullets": [
+    {
+     "term": "extended-family",
+     "text": "The mbira is central to the bira, an all-night ritual in which extended-family members call on ancestral spirits for guidance and intercession"
+    },
+    {
+     "term": "specialists",
+     "text": "At the core of the music is a group of specialists performing on at least two mbira dzavadzimu…"
+    },
+    {
+     "term": "Shona",
+     "text": "Shona communities hold such ceremonies to seek spiritual guidance in resolving serious problems that affect individuals, families or entire communities"
+    },
+    {
+     "term": "Participants",
+     "text": "Participants sing, clap and dance"
+    }
+   ],
+   "src": "The instrument in ceremony",
+   "narration": "The mbira is central to the bira, an all-night ritual in which extended-family members call on ancestral spirits for guidance and intercession. At the core of the music is a group of specialists performing on at least two mbira dzavadzimu, and it is believed that the music acts as a bridge between the spirit world and the physical world so that the ancestors can communicate."
+  },
+  {
+   "type": "bullets",
+   "title": "From village to stage",
+   "bullets": [
+    {
+     "term": "Music",
+     "text": "Music played on the mbira dzavadzimu became a source of nationalistic pride and came to indicate indigenous identity in the twentieth century"
+    },
+    {
+     "term": "Dumisani Maraire",
+     "text": "The Zimbabwean musician Dumisani Maraire brought mbira and marimba music to the American Pacific Northwest…"
+    },
+    {
+     "term": "Popular",
+     "text": "Popular musicians in Zimbabwe, among them Thomas Mapfumo, are known for adapting mbira patterns to electric guitars and drums"
+    },
+    {
+     "term": "commercialised",
+     "text": "The instrument has also been commercialised in the form of the kalimba, a simpler version with fewer keys that is sold widely…"
+    }
+   ],
+   "src": "From village to stage",
+   "narration": "Music played on the mbira dzavadzimu became a source of nationalistic pride and came to indicate indigenous identity in the twentieth century. The Zimbabwean musician Dumisani Maraire brought mbira and marimba music to the American Pacific Northwest, where he taught students who later became players and teachers themselves."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The mbira is a lamellophone, an instrument whose sound comes from plucked metal tongues fixed to a board",
+    "The best-known Shona form, the mbira dzavadzimu, usually has twenty-two keys",
+    "Players learn pieces by ear, and each piece is built from a repeating cycle in which two or more parts interlock"
+   ],
+   "narration": "The mbira is a lamellophone, an instrument whose sound comes from plucked metal tongues fixed to a board. It is closely associated with the Shona people of Zimbabwe, where it is central to ceremony and to social music."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:45",
+  "tries": 0,
+  "noquiz": true
+ }
+}

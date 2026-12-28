@@ -1,0 +1,28 @@
+{
+ "id": "toys-and-playthings-worry-doll",
+ "title": "Worry Doll",
+ "path": [
+  "Toys and Playthings",
+  "Dolls and Figures",
+  "Worry Doll"
+ ],
+ "tier": "normal",
+ "markdown": "A worry doll is a tiny handmade figure from Guatemala, traditionally no taller than a few centimetres, made to listen to a child’s troubles at night. The child tells each doll one worry, places the dolls under the pillow, and sleeps in the belief that the dolls carry the anxieties away by morning. The figures are dressed in scraps of woven cloth and are sold as souvenirs as well as used at home.\n\n## Making the figures\n\nArtisans build each doll around a short frame of wire or tightly wound scrap cloth. They wind thread around the frame to form the body, arms and legs, then cover the head with a tiny mask of fabric or painted cardboard. Clothing comes from scraps of Guatemalan woven textile, often the same bright stripes and geometric patterns used in traditional women’s blouses. A finished doll may stand only two or three centimetres high, small enough to fit several in a matchbox or a small cloth pouch. Because every piece is wound and sewn by hand, no two dolls are exactly alike, and a single artisan can make dozens in a day.\n\n## The story told about them\n\nThe usual account links the dolls to Maya communities in the Guatemalan highlands, especially around the city of Antigua and the towns near Lake Atitlán. Parents are said to have given children the figures so that night-time fears could be spoken aloud and then set aside. How old this bedtime custom is, and whether it existed before the twentieth century, is not established by early written records. Much of what is known comes from recent oral accounts and from goods made for visitors, so scholars treat the precise origin as uncertain rather than proven.\n\n## From bedside to market stall\n\nWorry dolls became widely known outside Guatemala as tourism grew in the second half of the twentieth century. Vendors in Antigua, Panajachel and Chichicastenango sell them in small wooden boxes, cloth bags or matchboxes, often with a printed card that repeats the bedtime ritual. A tourist may buy a set of six or twelve for a few dollars, while a child at home might keep just one or two under a pillow. The trade gives income to families and cooperatives, though the cheapest versions sold at stalls are sometimes assembled quickly from machine-made cloth rather than hand-woven material.\n\n## Similar small figures elsewhere\n\nOther cultures keep tiny figures meant to absorb trouble or grant comfort. The Japanese daruma is a round papier-mâché figure representing a Buddhist monk; an owner paints one eye when making a wish and the other when the wish comes true. The Akuaba of the Akan peoples in Ghana is a flat wooden figure carried by women hoping for children. Neither object is whispered to at night in the Guatemalan manner, but all three turn a small object into a container for private hopes. None of them replaced the worry doll, and none was replaced by it.\n\n## What the doll does and does not do\n\nThe worry doll works through speech and ritual rather than through any mechanical part. Naming a fear out loud can make it feel smaller, and placing the dolls away from the bed marks the end of the worrying time. Psychologists would describe this as a displacement of anxiety onto an object, not as a cure for a real problem. The dolls do not solve poverty, illness or danger, and no evidence shows that they remove worries by themselves. Their value lies in giving a child a way to speak and then to set the words aside until morning.",
+ "related": [
+  "Corn Husk Doll",
+  "Rag Doll",
+  "Doll",
+  "Daruma Doll",
+  "Kachina Doll",
+  "Akuaba",
+  "Matryoshka Doll",
+  "Kokeshi"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:21:59",
+ "gate_problems": []
+}

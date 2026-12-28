@@ -1,0 +1,176 @@
+{
+ "v": 1,
+ "id": "reptiles-and-amphibians-thorny-devil",
+ "title": "Thorny Devil",
+ "hook": "This small Australian lizard drinks water through its skin using microscopic grooves between its scales.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "15 to 20",
+     "label": "centimetres from snout to tail tip"
+    },
+    {
+     "value": "60 to 90",
+     "label": "grams adult weight"
+    },
+    {
+     "value": "three to ten",
+     "label": "eggs laid by females"
+    },
+    {
+     "value": "three to four",
+     "label": "months until eggs hatch"
+    },
+    {
+     "value": "several thousand",
+     "label": "ants eaten in a single meal"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Body and spines",
+   "bullets": [
+    {
+     "term": "spines",
+     "text": "Sharp conical spines cover the head, back, legs and tail."
+    },
+    {
+     "term": "false head",
+     "text": "A decoy on the neck is shown when the real head is tucked away."
+    },
+    {
+     "term": "colour",
+     "text": "Pale yellow, red and brown shift with temperature and soil."
+    },
+    {
+     "term": "channels",
+     "text": "Tiny channels run between the scales across the whole skin."
+    }
+   ],
+   "src": "Body and spines"
+  },
+  {
+   "type": "process",
+   "title": "Drinking through the skin",
+   "steps": [
+    {
+     "head": "Water lands",
+     "text": "Dew, rain or damp sand wets the skin."
+    },
+    {
+     "head": "Channels fill",
+     "text": "Water enters interscale channels by capillary action."
+    },
+    {
+     "head": "Moves to mouth",
+     "text": "Channels widen toward the mouth and transport water."
+    },
+    {
+     "head": "Swallowed",
+     "text": "The lizard drinks without opening its jaws."
+    }
+   ],
+   "src": "Drinking through the skin"
+  },
+  {
+   "type": "bullets",
+   "title": "Ants and movement",
+   "bullets": [
+    {
+     "term": "ants",
+     "text": "The lizard eats almost nothing but ants such as Iridomyrmex and Camponotus."
+    },
+    {
+     "term": "tongue",
+     "text": "A sticky tongue flicks to catch ants beside an ant trail."
+    },
+    {
+     "term": "movement",
+     "text": "Slow and jerky motion with pauses and a rocking gait confuses predators."
+    },
+    {
+     "term": "danger",
+     "text": "It freezes, puffs up its body, and may show the false head."
+    }
+   ],
+   "src": "Ants and movement"
+  },
+  {
+   "type": "bullets",
+   "title": "Life cycle and desert home",
+   "bullets": [
+    {
+     "term": "eggs",
+     "text": "Females lay three to ten eggs in a burrow beneath a shrub."
+    },
+    {
+     "term": "hatch",
+     "text": "Eggs hatch after about three to four months."
+    },
+    {
+     "term": "range",
+     "text": "Lives in Western Australia, the Northern Territory, South Australia and western Queensland."
+    },
+    {
+     "term": "enemies",
+     "text": "Goannas, snakes and birds of prey are enemies."
+    }
+   ],
+   "src": "Life cycle and desert home"
+  },
+  {
+   "type": "bullets",
+   "title": "People and the species",
+   "bullets": [
+    {
+     "term": "naturalists",
+     "text": "European naturalists first described the thorny devil in the nineteenth century."
+    },
+    {
+     "term": "Aboriginal peoples",
+     "text": "Western Desert peoples know the animal and have tracked it for generations."
+    },
+    {
+     "term": "permit",
+     "text": "Collecting from the wild requires a permit under Australian wildlife law."
+    },
+    {
+     "term": "recovery plan",
+     "text": "No formal recovery plan exists for the species."
+    }
+   ],
+   "src": "People and the species"
+  },
+  {
+   "type": "quiz",
+   "question": "How does the thorny devil get water into its mouth?",
+   "choices": [
+    "It laps water with its tongue",
+    "Water moves through skin channels by capillary action",
+    "It absorbs water from dry air",
+    "It drinks only from rain puddles"
+   ],
+   "answer": "Water landing on the skin enters interscale channels and is pulled by capillary action toward the mouth, where it is swallowed.",
+   "src": "Drinking through the skin"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The thorny devil is a spiny Australian lizard with a false head on its neck.",
+    "Microscopic skin channels let it drink water through its skin by capillary action.",
+    "It eats mainly ants, lays eggs in burrows, and lives across arid inland Australia."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:04:53",
+  "tries": 1
+ }
+}

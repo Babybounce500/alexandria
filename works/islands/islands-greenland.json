@@ -1,0 +1,27 @@
+{
+ "id": "islands-greenland",
+ "title": "Greenland",
+ "path": [
+  "Islands",
+  "Greenland"
+ ],
+ "tier": "normal",
+ "markdown": "Greenland is the world's largest island, lying between the Arctic Ocean and the North Atlantic Ocean, northeast of Canada. About four-fifths of its surface is covered by an ice sheet up to three kilometres thick, while its coasts are fjords, mountains and tundra. The island is an autonomous territory within the Kingdom of Denmark.\n\n## Ice sheet and coast\n\nThe Greenland ice sheet covers about 1.7 million square kilometres and reaches a thickness of about three kilometres at its highest point. It holds enough ice to raise global sea levels by roughly seven metres if it melted completely. Along the margins, glaciers flow through fjords and calve icebergs into the sea. The ice-free coastal strip is narrow, rocky and deeply indented, with fjords cutting far inland between steep mountains. The interior is a frozen plateau sloping gently toward the centre of the island.\n\n## Climate and seasons\n\nGreenland has an Arctic climate, with long, cold winters and short, cool summers. Coastal temperatures in the south sometimes rise above freezing in summer, while the interior remains well below zero for most of the year. Sea ice forms around much of the coast in winter and retreats in summer, though the timing and extent vary from year to year. The midnight sun shines continuously above the Arctic Circle in summer, and the northern lights are visible in winter darkness.\n\n## People and settlement\n\nAbout 56,000 people live in Greenland, most of them Inuit, and nearly all live along the ice-free coast. Nuuk, on the southwest coast, is the capital and largest town, with about 19,000 residents. Other towns include Sisimiut, Ilulissat and Qaqortoq. Settlements are connected by boat and aircraft, since there are no roads between towns. Fishing is the main industry, especially for shrimp and Greenland halibut, and hunting seals and whales remains part of coastal life.\n\n## History\n\nThe Inuit ancestors arrived from North America in several waves, the last around the thirteenth century. Norse settlers from Iceland established colonies in the southwest around the year 985 and disappeared by the fifteenth century, for reasons that scholars still debate. Denmark-Norway reasserted contact in the eighteenth century, and Greenland became a Danish colony in 1814. It joined the European Economic Community with Denmark in 1973 but left in 1985 over fishing rules. Greenland gained home rule in 1979 and self-government in 2009, while Denmark retains responsibility for foreign affairs and defence.\n\n## Ilulissat Icefjord\n\nIlulissat Icefjord on the west coast is where the Sermeq Kujalleq glacier meets Disko Bay. It is one of the fastest-moving glaciers in the world, advancing several kilometres per year and calving vast quantities of ice into the fjord. The icebergs drift out to sea and can reach the North Atlantic shipping lanes. The fjord has been studied for more than two centuries and is a protected area under international agreement. Visitors can see the glacier front from the town of Ilulissat and from boats on the water.",
+ "related": [
+  "Islands",
+  "Kerguelen Islands",
+  "Falkland Islands",
+  "Galápagos Islands",
+  "Bouvet Island",
+  "Macquarie Island"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/place",
+ "created": "2026-12-28 00:50:31",
+ "gate_problems": []
+}

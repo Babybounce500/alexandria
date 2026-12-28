@@ -1,0 +1,40 @@
+{
+ "id": "optical-illusions-and-perception-the-dress",
+ "title": "The Dress",
+ "path": [
+  "Optical Illusions and Perception",
+  "Colour, Light and Motion",
+  "The Dress"
+ ],
+ "tier": "normal",
+ "markdown": "The Dress was a photograph of a garment that divided viewers over whether it was blue and black or white and gold. It was posted online in February 2015 and quickly became a global example of how colour perception depends on assumptions about lighting. Vision scientists used it to study how the brain estimates colour under uncertain conditions.\n\n## The photograph\n\nThe image shows a sleeveless dress with a lace bodice and a full skirt, photographed indoors against a plain background. A woman from the island of Colonsay in Scotland took the picture on her phone before a wedding and posted it on Facebook, asking friends what colour they saw. Within days the photograph spread across Twitter, Tumblr and news sites, reaching millions of people who disagreed about its colours.\n\n## Why the colours changed\n\nThe photograph was taken in mixed lighting, so the camera sensor recorded colours that could be explained in more than one way. The human visual system normally discounts the colour of the light falling on an object, a process called colour constancy. Viewers who assumed the dress was lit by warm indoor light saw it as blue and black; those who assumed cool daylight saw it as white and gold. The ambiguity came from the lack of clear reference points in the frame.\n\n## Scientific studies\n\nResearchers surveyed thousands of viewers and found that the split was not random. People who described themselves as early risers were more likely to see white and gold, perhaps because their brains assumed daylight, while night owls more often saw blue and black. Laboratory experiments reproduced the effect by showing the same image against different backgrounds or by changing the surrounding colours. The Dress became one of the most studied single images in vision science.\n\n## Later discussion\n\nThe photograph was displayed in exhibitions and cited in textbooks as an example of perception rather than a trick of the camera. Some commentators framed the disagreement as a test of eyesight, but the difference lay in interpretation, not in visual acuity. The original dress was later confirmed by its manufacturer to be blue and black, though that fact did not settle how any individual viewer perceived the photograph.",
+ "related": [
+  "Checker Shadow Illusion",
+  "Colour constancy",
+  "Peripheral Drift Illusion",
+  "Wagon-Wheel Effect",
+  "Mach Bands",
+  "Pulfrich Effect",
+  "Benham's Top",
+  "Autokinetic Effect",
+  "Hermann Grid",
+  "Phi Phenomenon",
+  "Motion Aftereffect",
+  "Café Wall Illusion",
+  "Moon Illusion",
+  "Hollow-Face Illusion",
+  "Shepard Tables",
+  "Ames Room",
+  "Gestalt Psychology",
+  "Kanizsa Triangle",
+  "Size-Weight Illusion",
+  "Penrose Stairs"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/curiosity-legend",
+ "created": "2026-12-27 22:03:20",
+ "gate_problems": []
+}

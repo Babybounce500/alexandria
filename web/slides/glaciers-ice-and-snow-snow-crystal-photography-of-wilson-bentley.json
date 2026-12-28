@@ -1,0 +1,180 @@
+{
+ "v": 1,
+ "id": "glaciers-ice-and-snow-snow-crystal-photography-of-wilson-bentley",
+ "title": "Snow Crystal Photography of Wilson Bentley",
+ "hook": "A Vermont farmer became the first person to photograph individual snow crystals.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1865",
+     "label": "birth year of Wilson Bentley"
+    },
+    {
+     "value": "1931",
+     "label": "death year of Wilson Bentley"
+    },
+    {
+     "value": "Jericho",
+     "label": "Vermont town where he lived and worked"
+    },
+    {
+     "value": "five thousand",
+     "label": "snow crystal images he captured"
+    },
+    {
+     "value": "1885",
+     "label": "year of first successful snow crystal photograph"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "A farm boy with a microscope",
+   "bullets": [
+    {
+     "term": "Bentley",
+     "text": "He grew up on a farm in Jericho, Vermont."
+    },
+    {
+     "term": "microscope",
+     "text": "His mother gave him a microscope at fifteen."
+    },
+    {
+     "term": "1885",
+     "text": "At nineteen he made the first successful snow crystal photograph."
+    },
+    {
+     "term": "unheated room",
+     "text": "He worked there so breath and body heat would not melt specimens."
+    }
+   ],
+   "src": "A farm boy with a microscope"
+  },
+  {
+   "type": "process",
+   "title": "How he made the pictures",
+   "steps": [
+    {
+     "head": "Camera",
+     "text": "Glass plates coated with light-sensitive emulsion captured the image."
+    },
+    {
+     "head": "Exposure",
+     "text": "Each plate was exposed for only a few seconds."
+    },
+    {
+     "head": "Background",
+     "text": "Crystals were photographed against black velvet so ice showed in detail."
+    },
+    {
+     "head": "Notes",
+     "text": "He recorded temperature, humidity and crystal shape."
+    },
+    {
+     "head": "Refinement",
+     "text": "He warmed the camera slightly and used a feather to move crystals."
+    }
+   ],
+   "src": "How he made the pictures"
+  },
+  {
+   "type": "compare",
+   "title": "A book and a scientific debate",
+   "columns": [
+    {
+     "head": "Bentley",
+     "points": [
+      "No university training",
+      "Worked alone on his farm",
+      "Claimed no two crystals are alike"
+     ]
+    },
+    {
+     "head": "Humphreys",
+     "points": [
+      "Physicist",
+      "Explained how ice forms in clouds",
+      "Co-published Snow Crystals"
+     ]
+    }
+   ],
+   "src": "A book and a scientific debate"
+  },
+  {
+   "type": "bullets",
+   "title": "Fame and the end",
+   "bullets": [
+    {
+     "term": "prints",
+     "text": "He sold prints and postcards of his photographs."
+    },
+    {
+     "term": "magazines",
+     "text": "He wrote for Popular Mechanics and the Monthly Weather Review."
+    },
+    {
+     "term": "23 December 1931",
+     "text": "He walked six miles through a snowstorm and caught pneumonia."
+    },
+    {
+     "term": "Jericho Historical Society",
+     "text": "It received his photographic plates and notes."
+    }
+   ],
+   "src": "Fame and the end"
+  },
+  {
+   "type": "bullets",
+   "title": "What remains",
+   "bullets": [
+    {
+     "term": "Jericho Historical Society",
+     "text": "It maintains a collection of his work."
+    },
+    {
+     "term": "Smithsonian Institution",
+     "text": "It holds some of his original photographs."
+    },
+    {
+     "term": "textbooks",
+     "text": "His claim that every snow crystal is unique appears in school textbooks."
+    },
+    {
+     "term": "microscope",
+     "text": "His camera-on-microscope method anticipated later imaging techniques."
+    }
+   ],
+   "src": "What remains"
+  },
+  {
+   "type": "quiz",
+   "question": "Why did Bentley work in an unheated room?",
+   "choices": [
+    "To keep his camera warm",
+    "To prevent snow crystals from melting",
+    "To save fuel",
+    "To develop plates faster"
+   ],
+   "answer": "He worked in an unheated room so his breath and body heat would not melt the snow crystal specimens.",
+   "src": "A farm boy with a microscope"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Bentley was the first to photograph individual snow crystals.",
+    "His images and notes are kept by the Jericho Historical Society and the Smithsonian.",
+    "His idea that every snow crystal is unique lives on in books and decorations."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 20:04:01",
+  "tries": 2
+ }
+}

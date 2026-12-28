@@ -1,0 +1,133 @@
+{
+ "v": 1,
+ "id": "physics-classical-mechanics",
+ "title": "Classical Mechanics",
+ "hook": "Classical mechanics describes the motion of bodies under the action of forces, from projectiles to celestial bodies.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Key facts",
+   "facts": [
+    {
+     "value": "1687",
+     "label": "Year Newton published his three laws in the Principia"
+    },
+    {
+     "value": "Seventeenth",
+     "label": "Century when classical mechanics was developed primarily"
+    },
+    {
+     "value": "Eighteenth",
+     "label": "Century when Lagrange reformulated mechanics using least action"
+    }
+   ],
+   "narration": "Classical mechanics has clear dates. Isaac Newton formulated his three laws of motion in the Philosophiæ Naturalis Principia Mathematica, published in 1687. Joseph-Louis Lagrange reformulated mechanics in the eighteenth century."
+  },
+  {
+   "type": "list",
+   "title": "Newtonian mechanics",
+   "items": [
+    {
+     "label": "First law",
+     "text": "A body remains at rest or in uniform motion unless acted upon by a net external force."
+    },
+    {
+     "label": "Second law",
+     "text": "Force is the rate of change of momentum, commonly force equals mass times acceleration."
+    },
+    {
+     "label": "Third law",
+     "text": "For every action there is an equal and opposite reaction."
+    }
+   ],
+   "src": "Newtonian mechanics",
+   "narration": "Newtonian mechanics is built on three laws of motion formulated by Isaac Newton. The first law states that a body remains at rest or in uniform motion unless acted upon by a net external force. The third law states that for every action there is an equal and opposite reaction."
+  },
+  {
+   "type": "definition",
+   "title": "Lagrangian mechanics",
+   "term": "Lagrangian",
+   "text": "The difference between kinetic and potential energy, used to derive the equations of motion.",
+   "example": "This approach is useful for systems with constraints and generalized coordinates.",
+   "src": "Lagrangian mechanics",
+   "narration": "In the eighteenth century, Joseph-Louis Lagrange reformulated mechanics using the principle of least action. The Lagrangian is defined as the difference between kinetic and potential energy. This approach is especially useful for systems with constraints."
+  },
+  {
+   "type": "definition",
+   "title": "Hamiltonian mechanics",
+   "term": "Phase space",
+   "text": "The space of all possible positions and momenta of a system.",
+   "example": "Hamiltonian mechanics became essential for the later development of quantum mechanics.",
+   "src": "Hamiltonian mechanics",
+   "narration": "William Rowan Hamilton introduced another reformulation in the nineteenth century, based on total energy. This formulation emphasizes phase space, the space of all possible positions and momenta. It became essential for the later development of quantum mechanics."
+  },
+  {
+   "type": "bullets",
+   "title": "Kinematics and dynamics",
+   "bullets": [
+    {
+     "term": "Kinematics",
+     "text": "Kinematics describes motion in terms of position, velocity, and acceleration."
+    },
+    {
+     "term": "Dynamics",
+     "text": "Dynamics analyzes how forces and torques produce changes in momentum."
+    },
+    {
+     "term": "Conservation",
+     "text": "Energy conservation states that total mechanical energy remains constant for conservative forces."
+    }
+   ],
+   "src": "Kinematics and dynamics",
+   "narration": "Kinematics describes motion in terms of position, velocity, and acceleration without reference to forces. Dynamics adds the causes of motion. Energy conservation states that the total mechanical energy of an isolated system remains constant."
+  },
+  {
+   "type": "bullets",
+   "title": "Applications and limits",
+   "bullets": [
+    {
+     "term": "Orbits",
+     "text": "Celestial mechanics predicts planetary orbits."
+    },
+    {
+     "term": "Relativity",
+     "text": "Accuracy breaks down near the speed of light, where special relativity is required."
+    },
+    {
+     "term": "Quantum",
+     "text": "At atomic scales, quantum mechanics replaces deterministic trajectories."
+    }
+   ],
+   "src": "Applications and limits",
+   "narration": "Classical mechanics is applied in celestial mechanics to predict planetary orbits. Its accuracy breaks down at speeds approaching the speed of light. At atomic scales, quantum mechanics replaces deterministic trajectories with probabilistic descriptions."
+  },
+  {
+   "type": "quiz",
+   "question": "When does classical mechanics lose its accuracy?",
+   "answer": "Its accuracy breaks down at speeds approaching the speed of light and at atomic scales.",
+   "choices": [
+    "Near the speed of light and at atomic scales",
+    "For everyday objects at low speed",
+    "For planetary orbits"
+   ],
+   "src": "Applications and limits",
+   "narration": "Classical mechanics remains accurate for macroscopic motion within its domain. Its accuracy breaks down at speeds approaching the speed of light. At atomic scales, quantum mechanics replaces its deterministic trajectories."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Classical mechanics relates motion, force, mass, and energy.",
+    "Newton, Lagrange, and Hamilton gave three complementary formulations.",
+    "The theory is exact for macroscopic motion within its domain."
+   ],
+   "narration": "Classical mechanics is the branch of physics concerned with the motion of bodies under the action of forces. Newton, Lagrange, and Hamilton gave three complementary formulations. Within its domain, it remains an exact and predictive theory for macroscopic motion."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:15",
+  "tries": 1
+ }
+}

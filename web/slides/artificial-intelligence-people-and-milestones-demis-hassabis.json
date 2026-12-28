@@ -1,0 +1,225 @@
+{
+ "v": 1,
+ "id": "artificial-intelligence-people-and-milestones-demis-hassabis",
+ "title": "Demis Hassabis",
+ "hook": "Demis Hassabis is a British artificial intelligence researcher, neuroscientist, and entrepreneur, co-founder and chief executive officer of DeepMind, now part of Google DeepMind",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2024",
+     "label": "In he shared the Nobel Prize"
+    },
+    {
+     "value": "1976",
+     "label": "born in London in to a Greek Cypriot father"
+    },
+    {
+     "value": "1997",
+     "label": "College, Cambridge, graduating in , and later earned a"
+    },
+    {
+     "value": "17",
+     "label": "At the age of , Hassabis joined the game"
+    },
+    {
+     "value": "1998",
+     "label": "In he founded Elixir Studios, an"
+    }
+   ],
+   "narration": "Demis Hassabis is a British artificial intelligence researcher, neuroscientist, and entrepreneur, co-founder and chief executive officer of DeepMind, now part of Google DeepMind. He led the development of AlphaGo and AlphaFold, programs that achieved breakthroughs in the game of Go and in protein structure prediction."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Demis Hassabis",
+   "text": "Demis Hassabis is a British artificial intelligence researcher, neuroscientist, and entrepreneur, co-founder and chief executive officer of DeepMind, now part of Google DeepMind",
+   "src": "",
+   "narration": "Demis Hassabis is a British artificial intelligence researcher, neuroscientist, and entrepreneur, co-founder and chief executive officer of DeepMind, now part of Google DeepMind. He led the development of AlphaGo and AlphaFold, programs that achieved breakthroughs in the game of Go and in protein structure prediction."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "2024",
+     "what": "In 2024 he shared the Nobel Prize in Chemistry for the latter"
+    },
+    {
+     "when": "1976",
+     "what": "Hassabis was born in London in 1976 to a Greek Cypriot father and a mother from Singapore"
+    },
+    {
+     "when": "1997",
+     "what": "He studied computer science at Queens' College, Cambridge, graduating in 1997…"
+    },
+    {
+     "when": "1994",
+     "what": "At the age of 17, Hassabis joined the game developer Bullfrog Productions…"
+    },
+    {
+     "when": "1998",
+     "what": "In 1998 he founded Elixir Studios, an independent studio in London that released Republic: The Revolution (2003) and…"
+    },
+    {
+     "when": "2010",
+     "what": "Hassabis co-founded DeepMind Technologies in London in 2010 with Shane Legg and Mustafa Suleyman…"
+    }
+   ],
+   "narration": "Demis Hassabis is a British artificial intelligence researcher, neuroscientist, and entrepreneur, co-founder and chief executive officer of DeepMind, now part of Google DeepMind. He led the development of AlphaGo and AlphaFold, programs that achieved breakthroughs in the game of Go and in protein structure prediction."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Demis Hassabis",
+     "text": "Demis Hassabis is a British artificial intelligence researcher, neuroscientist, and entrepreneur, co-founder and chief executive officer of DeepMind…"
+    },
+    {
+     "term": "AlphaGo and AlphaFold",
+     "text": "He led the development of AlphaGo and AlphaFold, programs that achieved breakthroughs in the game of Go and in protein structure prediction"
+    },
+    {
+     "term": "Nobel Prize",
+     "text": "In 2024 he shared the Nobel Prize in Chemistry for the latter"
+    }
+   ],
+   "src": "",
+   "narration": "Demis Hassabis is a British artificial intelligence researcher, neuroscientist, and entrepreneur, co-founder and chief executive officer of DeepMind, now part of Google DeepMind. He led the development of AlphaGo and AlphaFold, programs that achieved breakthroughs in the game of Go and in protein structure prediction."
+  },
+  {
+   "type": "bullets",
+   "title": "Early life and education",
+   "bullets": [
+    {
+     "term": "Hassabis",
+     "text": "Hassabis was born in London in 1976 to a Greek Cypriot father and a mother from Singapore"
+    },
+    {
+     "term": "standard",
+     "text": "A chess prodigy, he reached master standard as a young teenager"
+    },
+    {
+     "term": "Queens' College",
+     "text": "He studied computer science at Queens' College, Cambridge, graduating in 1997, and later earned a PhD in cognitive neuroscience at University College…"
+    },
+    {
+     "term": "hippocampus",
+     "text": "His research there examined the role of the hippocampus in memory and in imagining future scenarios"
+    }
+   ],
+   "src": "Early life and education",
+   "narration": "Hassabis was born in London in 1976 to a Greek Cypriot father and a mother from Singapore. A chess prodigy, he reached master standard as a young teenager."
+  },
+  {
+   "type": "bullets",
+   "title": "Games industry",
+   "bullets": [
+    {
+     "term": "Hassabis",
+     "text": "At the age of 17, Hassabis joined the game developer Bullfrog Productions, where he worked on Theme Park (1994)"
+    },
+    {
+     "term": "Elixir Studios",
+     "text": "In 1998 he founded Elixir Studios, an independent studio in London that released Republic: The Revolution (2003) and Evil Genius (2004) before…"
+    },
+    {
+     "term": "intelligence",
+     "text": "His experience with game artificial intelligence shaped his later interest in learning systems"
+    }
+   ],
+   "src": "Games industry",
+   "narration": "At the age of 17, Hassabis joined the game developer Bullfrog Productions, where he worked on Theme Park (1994). In 1998 he founded Elixir Studios, an independent studio in London that released Republic: The Revolution (2003) and Evil Genius (2004) before it closed in 2005."
+  },
+  {
+   "type": "bullets",
+   "title": "DeepMind",
+   "bullets": [
+    {
+     "term": "Hassabis",
+     "text": "Hassabis co-founded DeepMind Technologies in London in 2010 with Shane Legg and Mustafa Suleyman, with the aim of building general-purpose artificial intelligence…"
+    },
+    {
+     "term": "Atari",
+     "text": "The company first drew wide attention with deep reinforcement learning agents that learned to play Atari 2600 games from raw pixels"
+    },
+    {
+     "term": "Google",
+     "text": "Google acquired DeepMind in 2014"
+    },
+    {
+     "term": "AlphaGo",
+     "text": "In October 2015 its AlphaGo program became the first to defeat a professional player, Fan Hui, at the full-sized game of Go…"
+    }
+   ],
+   "src": "DeepMind",
+   "narration": "Hassabis co-founded DeepMind Technologies in London in 2010 with Shane Legg and Mustafa Suleyman, with the aim of building general-purpose artificial intelligence by combining machine learning with insights from neuroscience."
+  },
+  {
+   "type": "bullets",
+   "title": "AlphaFold and Isomorphic Labs",
+   "bullets": [
+    {
+     "term": "AlphaFold",
+     "text": "AlphaFold 2, presented in 2020 at the CASP14 assessment of protein structure prediction, predicted structures with accuracy comparable to experimental methods for…"
+    },
+    {
+     "term": "DeepMind",
+     "text": "In 2021 DeepMind published the method and, with the European Bioinformatics Institute, released a database of predicted structures that was later expanded…"
+    },
+    {
+     "term": "Hassabis",
+     "text": "In 2021 Hassabis also founded Isomorphic Labs, a sister company within Alphabet that applies AI to drug discovery"
+    }
+   ],
+   "src": "AlphaFold and Isomorphic Labs",
+   "narration": "AlphaFold 2, presented in 2020 at the CASP14 assessment of protein structure prediction, predicted structures with accuracy comparable to experimental methods for many proteins. In 2021 DeepMind published the method and, with the European Bioinformatics Institute, released a database of predicted structures that was later expanded to cover hundreds of millions of proteins."
+  },
+  {
+   "type": "bullets",
+   "title": "Recognition",
+   "bullets": [
+    {
+     "term": "Hassabis",
+     "text": "Hassabis was elected a Fellow of the Royal Society in 2018, was appointed Commander of the Order of the British Empire (CBE)…"
+    },
+    {
+     "term": "Albert Lasker Basic Medical Research Award",
+     "text": "With John Jumper he received the Albert Lasker Basic Medical Research Award in 2023…"
+    },
+    {
+     "term": "AI",
+     "text": "He has argued that understanding the brain can help in building more capable AI and has called for international attention to the…"
+    }
+   ],
+   "src": "Recognition",
+   "narration": "Hassabis was elected a Fellow of the Royal Society in 2018, was appointed Commander of the Order of the British Empire (CBE) in 2017, and was knighted in 2024."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Hassabis was born in London in ____ to a Greek Cypriot father and a mother from Singapore.",
+   "answer": "1976 - Hassabis was born in London in 1976 to a Greek Cypriot father and a mother from Singapore",
+   "src": "Early life and education",
+   "narration": "Hassabis was born in London in 1976 to a Greek Cypriot father and a mother from Singapore. A chess prodigy, he reached master standard as a young teenager."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Demis Hassabis is a British artificial intelligence researcher, neuroscientist, and entrepreneur, co-founder and chief executive officer of DeepMind…",
+    "Hassabis was born in London in 1976 to a Greek Cypriot father and a mother from Singapore",
+    "At the age of 17, Hassabis joined the game developer Bullfrog Productions, where he worked on Theme Park (1994)"
+   ],
+   "narration": "Demis Hassabis is a British artificial intelligence researcher, neuroscientist, and entrepreneur, co-founder and chief executive officer of DeepMind, now part of Google DeepMind. He led the development of AlphaGo and AlphaFold, programs that achieved breakthroughs in the game of Go and in protein structure prediction."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:57",
+  "tries": 0
+ }
+}

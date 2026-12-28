@@ -1,0 +1,161 @@
+{
+ "v": 1,
+ "id": "mountains-and-mountaineering-table-mountain",
+ "title": "Table Mountain",
+ "hook": "A flat-topped mountain rises above Cape Town at Africa’s south-western tip.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1,085",
+     "label": "metres above sea level at the summit plateau"
+    },
+    {
+     "value": "three kilometres",
+     "label": "width of the sandstone plateau"
+    },
+    {
+     "value": "two thousand",
+     "label": "plant species occur on and around the mountain"
+    },
+    {
+     "value": "1503",
+     "label": "first recorded European ascent"
+    },
+    {
+     "value": "1929",
+     "label": "cableway opened"
+    },
+    {
+     "value": "1998",
+     "label": "mountain became part of the national park"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "The flat summit",
+   "bullets": [
+    {
+     "term": "plateau",
+     "text": "The summit is a nearly level sandstone plateau about three kilometres across."
+    },
+    {
+     "term": "cliffs",
+     "text": "Sheer cliffs edge the plateau and drop toward the city and the Atlantic coast."
+    },
+    {
+     "term": "Table Mountain Sandstone",
+     "text": "Hard, light-coloured sandstone forms the cap and rests on older shale and granite."
+    },
+    {
+     "term": "Devil’s Peak",
+     "text": "Devil’s Peak and Lion’s Head stand nearby as lower parts of the same sandstone formation."
+    }
+   ],
+   "src": "The flat summit"
+  },
+  {
+   "type": "definition",
+   "title": "Plants on the mountain",
+   "term": "fynbos",
+   "text": "A fire-adapted shrubland of the Cape Floral Region including proteas, ericas, restios and geophytes.",
+   "example": "The silver tree is one of the best-known examples.",
+   "src": "Plants on the mountain"
+  },
+  {
+   "type": "bullets",
+   "title": "People and the mountain",
+   "bullets": [
+    {
+     "term": "Hoerikwaggo",
+     "text": "Khoe and San peoples knew the mountain as Hoerikwaggo before European arrival."
+    },
+    {
+     "term": "António de Saldanha",
+     "text": "The Portuguese navigator made the first recorded European ascent in 1503."
+    },
+    {
+     "term": "Taboa do Cabo",
+     "text": "He named it Taboa do Cabo, meaning table of the cape."
+    },
+    {
+     "term": "Cape Town",
+     "text": "The Dutch East India Company established a refreshment station at the foot in 1652."
+    }
+   ],
+   "src": "People and the mountain"
+  },
+  {
+   "type": "process",
+   "title": "Reaching the top",
+   "steps": [
+    {
+     "head": "Cableway",
+     "text": "A cableway opened in 1929 from Tafelberg Road to the upper station near the summit."
+    },
+    {
+     "head": "New cabins",
+     "text": "Larger, rotating cabins replaced the original cars in 1997."
+    },
+    {
+     "head": "Footpaths",
+     "text": "Paths such as Platteklip Gorge and Skeleton Gorge climb the mountain."
+    },
+    {
+     "head": "Views",
+     "text": "The summit plateau offers views across the city, Table Bay, Robben Island and the Hottentots Holland Mountains."
+    }
+   ],
+   "src": "Reaching the top"
+  },
+  {
+   "type": "bullets",
+   "title": "Care and change",
+   "bullets": [
+    {
+     "term": "Table Mountain National Park",
+     "text": "The mountain became part of the park in 1998 under formal protection."
+    },
+    {
+     "term": "alien trees",
+     "text": "Pines and acacias spread into fynbos and consume more water than native shrubs."
+    },
+    {
+     "term": "fire",
+     "text": "A major fire in 2015 burned parts of the mountain and the University of Cape Town’s library collection."
+    }
+   ],
+   "src": "Care and change"
+  },
+  {
+   "type": "quiz",
+   "question": "Why do botanists treat the Cape Floral Region as one of the world’s six floral kingdoms?",
+   "choices": [
+    "Because it is very large",
+    "Because its plant life is distinct and found nowhere else",
+    "Because it has the most trees",
+    "Because it was named in 1998"
+   ],
+   "answer": "Its vegetation is so distinct that botanists treat it as one of the world’s six floral kingdoms despite its small size.",
+   "src": "Plants on the mountain"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Table Mountain is a flat sandstone summit overlooking Cape Town.",
+    "Its fynbos holds thousands of plant species found nowhere else.",
+    "People have used and protected the mountain for centuries."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:50:24",
+  "tries": 2
+ }
+}

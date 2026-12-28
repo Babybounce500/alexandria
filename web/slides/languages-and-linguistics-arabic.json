@@ -1,0 +1,197 @@
+{
+ "v": 1,
+ "id": "languages-and-linguistics-arabic",
+ "title": "Arabic",
+ "hook": "Arabic is a Semitic language spoken across North Africa and the Middle East, with a literary tradition extending back more than a millennium",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Arabic",
+   "text": "Arabic is a Semitic language spoken across North Africa and the Middle East, with a literary tradition extending back more than a millennium",
+   "src": "",
+   "narration": "Arabic is a Semitic language spoken across North Africa and the Middle East, with a literary tradition extending back more than a millennium. It exists in a diglossic situation, where Modern Standard Arabic is used in formal writing and broadcasting, while numerous regional spoken varieties serve as everyday vernaculars."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Arabic",
+     "text": "Arabic is a Semitic language spoken across North Africa and the Middle East, with a literary tradition extending back more than a…"
+    },
+    {
+     "term": "Modern Standard Arabic",
+     "text": "It exists in a diglossic situation, where Modern Standard Arabic is used in formal writing and broadcasting…"
+    },
+    {
+     "term": "Arabic",
+     "text": "Arabic is written from right to left using an abjad script derived from the Nabataean alphabet"
+    },
+    {
+     "term": "United Nations",
+     "text": "It is one of the official languages of the United Nations and serves as the liturgical language of Islam"
+    }
+   ],
+   "src": "",
+   "narration": "Arabic is a Semitic language spoken across North Africa and the Middle East, with a literary tradition extending back more than a millennium. It exists in a diglossic situation, where Modern Standard Arabic is used in formal writing and broadcasting, while numerous regional spoken varieties serve as everyday vernaculars."
+  },
+  {
+   "type": "bullets",
+   "title": "Historical development",
+   "bullets": [
+    {
+     "term": "Arabic",
+     "text": "Arabic belongs to the Central Semitic branch of the Afroasiatic language family"
+    },
+    {
+     "term": "Early",
+     "text": "Early inscriptions in Old Arabic appear in the Arabian Peninsula from the first millennium CE…"
+    },
+    {
+     "term": "Classical Arabic",
+     "text": "The emergence of Classical Arabic is closely associated with the Quran, revealed in the seventh century CE in the Hejaz region"
+    },
+    {
+     "term": "Following the Islamic",
+     "text": "Following the Islamic conquests, Arabic spread across the Middle East, North Africa, and parts of the Iberian Peninsula…"
+    }
+   ],
+   "src": "Historical development",
+   "narration": "Arabic belongs to the Central Semitic branch of the Afroasiatic language family. Early inscriptions in Old Arabic appear in the Arabian Peninsula from the first millennium CE, written in scripts such as Safaitic and Hismaic."
+  },
+  {
+   "type": "bullets",
+   "title": "Modern Standard Arabic and dialects",
+   "bullets": [
+    {
+     "term": "Modern Standard Arabic",
+     "text": "Modern Standard Arabic is the standardized literary form used in education, media, and official documents throughout the Arab world"
+    },
+    {
+     "term": "Classical Arabic",
+     "text": "It is based on Classical Arabic but has been modernized to accommodate contemporary terminology"
+    },
+    {
+     "term": "Spoken Arabic",
+     "text": "Spoken Arabic comprises numerous regional dialects, generally grouped into Egyptian, Levantine, Maghrebi, Gulf, and Mesopotamian varieties"
+    },
+    {
+     "term": "substantially",
+     "text": "These dialects differ substantially in pronunciation, vocabulary, and grammar, and in some cases are not mutually intelligible"
+    }
+   ],
+   "src": "Modern Standard Arabic and dialects",
+   "narration": "Modern Standard Arabic is the standardized literary form used in education, media, and official documents throughout the Arab world. It is based on Classical Arabic but has been modernized to accommodate contemporary terminology."
+  },
+  {
+   "type": "bullets",
+   "title": "Writing system",
+   "bullets": [
+    {
+     "term": "Arabic",
+     "text": "Arabic is written in a cursive abjad in which letters change shape depending on their position within a word"
+    },
+    {
+     "term": "Short",
+     "text": "Short vowels are typically not written, though they may be indicated by diacritical marks in religious texts, poetry, and materials for learners"
+    },
+    {
+     "term": "Nabataean Aramaic",
+     "text": "The script was adapted from the Nabataean Aramaic alphabet and has been modified for use with other languages, including Persian, Urdu, Pashto…"
+    },
+    {
+     "term": "Calligraphy",
+     "text": "Calligraphy developed into a major artistic tradition, with styles such as Kufic, Naskh, Thuluth, and Maghrebi used in manuscripts, architecture, and decoration"
+    }
+   ],
+   "src": "Writing system",
+   "narration": "Arabic is written in a cursive abjad in which letters change shape depending on their position within a word. Short vowels are typically not written, though they may be indicated by diacritical marks in religious texts, poetry, and materials for learners."
+  },
+  {
+   "type": "bullets",
+   "title": "Grammar and structure",
+   "bullets": [
+    {
+     "term": "Arabic",
+     "text": "Arabic is a root-and-pattern language, in which most words are derived from triliteral consonants combined with vowel patterns and affixes to express…"
+    },
+    {
+     "term": "Nouns",
+     "text": "Nouns are marked for definiteness, gender, number, and case, while verbs conjugate for person, gender, number, tense, aspect, and mood"
+    },
+    {
+     "term": "causative",
+     "text": "The language features a system of verbal stems that modify the basic meaning of a root, such as causative or reflexive forms"
+    },
+    {
+     "term": "Word",
+     "text": "Word order in Classical Arabic is commonly verb-subject-object, though Modern Standard Arabic and spoken varieties allow greater flexibility"
+    }
+   ],
+   "src": "Grammar and structure",
+   "narration": "Arabic is a root-and-pattern language, in which most words are derived from triliteral consonants combined with vowel patterns and affixes to express related meanings. Nouns are marked for definiteness, gender, number, and case, while verbs conjugate for person, gender, number, tense, aspect, and mood."
+  },
+  {
+   "type": "bullets",
+   "title": "Lexical influence",
+   "bullets": [
+    {
+     "term": "Arabic",
+     "text": "Arabic has contributed vocabulary to many languages through trade, conquest, and scholarly exchange"
+    },
+    {
+     "term": "Spanish and Portuguese",
+     "text": "Spanish and Portuguese contain numerous Arabic loanwords dating to the period of Al-Andalus, while Persian, Turkish, Swahili…"
+    },
+    {
+     "term": "European",
+     "text": "European languages borrowed Arabic words in fields such as astronomy, mathematics, chemistry, and philosophy…"
+    }
+   ],
+   "src": "Lexical influence",
+   "narration": "Arabic has contributed vocabulary to many languages through trade, conquest, and scholarly exchange. Spanish and Portuguese contain numerous Arabic loanwords dating to the period of Al-Andalus, while Persian, Turkish, Swahili, and Malay adopted Arabic terms through religious and administrative contact."
+  },
+  {
+   "type": "bullets",
+   "title": "Arabic in the contemporary world",
+   "bullets": [
+    {
+     "term": "Arabic",
+     "text": "Arabic is the official language of more than twenty countries and is spoken by hundreds of millions of people"
+    },
+    {
+     "term": "United Nations",
+     "text": "It is one of the six official languages of the United Nations"
+    },
+    {
+     "term": "Modern",
+     "text": "Modern efforts to standardize technical and scientific terminology are coordinated by academic institutions across the Arab world"
+    },
+    {
+     "term": "communication",
+     "text": "The language continues to evolve through media, literature, and digital communication, while the diglossic divide between formal and spoken forms remains a…"
+    }
+   ],
+   "src": "Arabic in the contemporary world",
+   "narration": "Arabic is the official language of more than twenty countries and is spoken by hundreds of millions of people. It is one of the six official languages of the United Nations."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Arabic is a Semitic language spoken across North Africa and the Middle East, with a literary tradition extending back more than a…",
+    "Arabic belongs to the Central Semitic branch of the Afroasiatic language family",
+    "Modern Standard Arabic is the standardized literary form used in education, media, and official documents throughout the Arab world"
+   ],
+   "narration": "Arabic is a Semitic language spoken across North Africa and the Middle East, with a literary tradition extending back more than a millennium. It exists in a diglossic situation, where Modern Standard Arabic is used in formal writing and broadcasting, while numerous regional spoken varieties serve as everyday vernaculars."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:41",
+  "tries": 0,
+  "noquiz": true
+ }
+}

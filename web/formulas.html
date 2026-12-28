@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a121c">
+<!-- NOINDEX: remove once the site is approved for release (see docs/SITE.md) -->
+<meta name="robots" content="noindex">
+<meta name="description" content="Alexandria Formula Library: curated formulas with worked examples, diagrams and self-tests across 16 subjects.">
+<title>Formula library · Alexandria</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a121c'/%3E%3Cpath d='M9 9h14L14 16l9 7H9' fill='none' stroke='%234fe3d0' stroke-width='2.500' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="netz.css">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="formulas.css">
+</head>
+<body class="fl-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" id="top">
+  <div class="top-in">
+    <a class="logo" href="../index.html#/" aria-label="Alexandria, home">
+      <svg viewBox="0 0 32 32" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="l-a" d="M16 3l11 6.5v13L16 29 5 22.500v-13z"/><path class="l-b" d="M11 21l5-11 5 11M13 17.500h6"/></svg>
+      <span>Alexandria</span>
+    </a>
+    <nav class="fl-nav" id="fl-nav" aria-label="Main navigation">
+      <a href="../index.html#/">Home</a>
+      <a href="../index.html#/domains">Domains</a>
+      <a href="netz.html">Network</a>
+      <a href="formulas.html" aria-current="page">Formulas</a>
+      <a href="../index.html#/search?q=">Search</a>
+    </nav>
+    <button id="theme" class="icon thema" type="button" aria-label="Switch to light theme" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="sonne"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M2 12h2M20 12h2M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"/></g><path class="mond" d="M21 13.200A8.500 8.500 0 1 1 10.800 3a6.800 6.800 0 0 0 10.200 10.200z"/></svg></button>
+    <button id="fl-burger" class="icon fl-burger" type="button" aria-label="Open navigation" aria-controls="fl-nav" aria-expanded="false"><span aria-hidden="true"></span></button>
+  </div>
+</header>
+<main id="main" class="fl" tabindex="-1">
+  <noscript>This page requires JavaScript.</noscript>
+  <div id="fl-listview">
+    <div class="fl-head">
+      <p class="augenbraue">Formula library</p>
+      <h1>Formula <span class="glow">library</span></h1>
+      <p class="fl-lead">Key formulas from 16 subjects with variables, worked examples, diagrams and self-tests. Press <kbd>/</kbd> to search.</p>
+    </div>
+    <p class="fl-note" role="note"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.500v.01"/></svg><span>AI-assisted collection, curated and checked, errors possible &ndash; please report. <a id="fl-report" href="#" rel="noopener noreferrer" target="_blank">Report an error on GitHub</a></span></p>
+
+    <div class="fl-bar" role="search">
+      <div class="fl-search">
+        <label for="fl-q" class="vh">Search formulas by title, tag or formula</label>
+        <input id="fl-q" type="search" placeholder="Search title, tag or formula" autocomplete="off" spellcheck="false">
+        <kbd aria-hidden="true">/</kbd>
+      </div>
+      <div class="fl-seg" role="group" aria-label="Difficulty" id="fl-diff"></div>
+      <button id="fl-favbtn" type="button" class="nz-btn" aria-pressed="false">&#9733; Favorites <span id="fl-favn">0</span></button>
+      <div class="fl-seg" role="group" aria-label="View" id="fl-viewseg">
+        <button type="button" id="fl-vcards" class="nz-btn" aria-pressed="true">Cards</button>
+        <button type="button" id="fl-vlist" class="nz-btn" aria-pressed="false">List</button>
+      </div>
+      <span id="fl-score" class="fl-score" title="Self-test score in this session" hidden></span>
+    </div>
+    <div id="fl-subjects" class="fl-chips" role="group" aria-label="Subject"></div>
+    <p id="fl-count" class="fl-count" role="status" aria-live="polite"></p>
+    <ul id="fl-results" class="fl-results" aria-label="Formulas"></ul>
+    <p id="fl-empty" class="fl-empty" hidden>No formulas match. <button type="button" id="fl-reset" class="nz-btn">Reset filters</button></p>
+  </div>
+  <div id="fl-detailview" hidden></div>
+  <p id="fl-live" class="vh" role="status" aria-live="polite"></p>
+</main>
+<footer class="fuss">
+  <a class="logo" href="../index.html#/"><span>Alexandria</span></a>
+  <p>AI-assisted collection of formulas, based on original course material. Curated and checked, but errors are possible. Formulas are rendered locally with KaTeX (MIT).</p>
+</footer>
+<script src="vendor/katex/katex.min.js"></script>
+<script src="formulas.js"></script>
+</body>
+</html>

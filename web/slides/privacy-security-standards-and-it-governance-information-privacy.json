@@ -1,0 +1,230 @@
+{
+ "v": 1,
+ "id": "privacy-security-standards-and-it-governance-information-privacy",
+ "title": "Information privacy",
+ "hook": "Information privacy is the right of a person to control how personal information about them is collected, used and shared",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1974",
+     "label": "the Privacy Act of , which limited how federal"
+    },
+    {
+     "value": "108",
+     "label": "Europe followed with Convention in 1981, the first binding"
+    },
+    {
+     "value": "2018",
+     "label": "Regulation, in force since , applies to any organisation"
+    },
+    {
+     "value": "2020",
+     "label": "Privacy Act, effective from , gives state residents the"
+    },
+    {
+     "value": "2023",
+     "label": "Protection Act, passed in , creates a data protection"
+    }
+   ],
+   "narration": "Information privacy is the right of a person to control how personal information about them is collected, used and shared. Personal information includes names, addresses, identification numbers, health records and online behaviour."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Information privacy",
+   "text": "Information privacy is the right of a person to control how personal information about them is collected, used and shared",
+   "src": "",
+   "narration": "Information privacy is the right of a person to control how personal information about them is collected, used and shared. Personal information includes names, addresses, identification numbers, health records and online behaviour."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1974",
+     "what": "The United States passed the Privacy Act of 1974, which limited how federal agencies could collect and disclose…"
+    },
+    {
+     "when": "2018",
+     "what": "The European Union's General Data Protection Regulation, in force since 2018, applies to any organisation handling information about…"
+    },
+    {
+     "when": "2020",
+     "what": "California's Consumer Privacy Act, effective from 2020, gives state residents the right to know what information a business…"
+    },
+    {
+     "when": "2023",
+     "what": "India's Digital Personal Data Protection Act, passed in 2023, creates a data protection board and sets rules for…"
+    }
+   ],
+   "narration": "Information privacy is the right of a person to control how personal information about them is collected, used and shared. Personal information includes names, addresses, identification numbers, health records and online behaviour."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Information",
+     "text": "Information privacy is the right of a person to control how personal information about them is collected, used and shared"
+    },
+    {
+     "term": "Personal",
+     "text": "Personal information includes names, addresses, identification numbers, health records and online behaviour"
+    },
+    {
+     "term": "organisations",
+     "text": "The right applies to information held by governments, companies and other organisations…"
+    }
+   ],
+   "src": "",
+   "narration": "Information privacy is the right of a person to control how personal information about them is collected, used and shared. Personal information includes names, addresses, identification numbers, health records and online behaviour."
+  },
+  {
+   "type": "bullets",
+   "title": "What counts as personal information",
+   "bullets": [
+    {
+     "term": "Personal",
+     "text": "Personal information is any detail that identifies a living person or could identify them when combined with other facts"
+    },
+    {
+     "term": "identification",
+     "text": "A name alone may not be enough, but a name paired with a date of birth or an identification number usually is"
+    },
+    {
+     "term": "Online",
+     "text": "Online identifiers such as an internet protocol address, a cookie identifier or a device serial number can also count…"
+    },
+    {
+     "term": "Information",
+     "text": "Information that has been stripped of direct identifiers may still be personal if re-identification remains possible"
+    }
+   ],
+   "src": "What counts as personal information",
+   "narration": "Personal information is any detail that identifies a living person or could identify them when combined with other facts. A name alone may not be enough, but a name paired with a date of birth or an identification number usually is."
+  },
+  {
+   "type": "bullets",
+   "title": "How control works in practice",
+   "bullets": [
+    {
+     "term": "Control",
+     "text": "Control begins with notice: an organisation tells a person what information it wants and why"
+    },
+    {
+     "term": "Consent",
+     "text": "Consent means the person agrees freely, without pressure, and can withdraw that agreement later"
+    },
+    {
+     "term": "Purpose",
+     "text": "Purpose limitation means the information may be used only for the reason it was collected…"
+    },
+    {
+     "term": "Data",
+     "text": "Data minimisation requires collecting no more than necessary"
+    }
+   ],
+   "src": "How control works in practice",
+   "narration": "Control begins with notice: an organisation tells a person what information it wants and why. Consent means the person agrees freely, without pressure, and can withdraw that agreement later."
+  },
+  {
+   "type": "bullets",
+   "title": "Where the idea came from",
+   "bullets": [
+    {
+     "term": "American",
+     "text": "The modern idea took shape in the late nineteenth century, when American lawyers Samuel Warren and Louis Brandeis argued that new technologies…"
+    },
+    {
+     "term": "governments",
+     "text": "In the 1970s, governments turned that principle into rules about records held by computers"
+    },
+    {
+     "term": "Privacy Act",
+     "text": "The United States passed the Privacy Act of 1974, which limited how federal agencies could collect and disclose personal information and gave…"
+    },
+    {
+     "term": "Convention",
+     "text": "The Council of Europe followed with Convention 108 in 1981, the first binding international treaty on data protection"
+    }
+   ],
+   "src": "Where the idea came from",
+   "narration": "The modern idea took shape in the late nineteenth century, when American lawyers Samuel Warren and Louis Brandeis argued that new technologies such as instant photography and newspapers threatened a person's right to be let alone."
+  },
+  {
+   "type": "bullets",
+   "title": "Real cases compared",
+   "bullets": [
+    {
+     "term": "EU",
+     "text": "The European Union's General Data Protection Regulation, in force since 2018, applies to any organisation handling information about people in the EU…"
+    },
+    {
+     "term": "California's Consumer Privacy Act",
+     "text": "California's Consumer Privacy Act, effective from 2020, gives state residents the right to know what information a business holds about them and…"
+    },
+    {
+     "term": "India's Digital Personal Data Protection Act",
+     "text": "India's Digital Personal Data Protection Act, passed in 2023, creates a data protection board and sets rules for both public and private…"
+    },
+    {
+     "term": "California",
+     "text": "The EU regime is broader in reach and stricter on consent, while the California law focuses on the sale of information and…"
+    }
+   ],
+   "src": "Real cases compared",
+   "narration": "The European Union's General Data Protection Regulation, in force since 2018, applies to any organisation handling information about people in the EU and allows fines of up to four per cent of global turnover."
+  },
+  {
+   "type": "bullets",
+   "title": "Criticism and open questions",
+   "bullets": [
+    {
+     "term": "Businesses",
+     "text": "Businesses say that differing rules across countries raise costs and make it hard to operate a single service worldwide"
+    },
+    {
+     "term": "Privacy",
+     "text": "Privacy advocates argue that consent notices are too long to read and that people rarely have a real choice when refusing means…"
+    },
+    {
+     "term": "information",
+     "text": "It is also unclear how the right applies to information about one person that reveals details about another…"
+    },
+    {
+     "term": "Artificial",
+     "text": "Artificial intelligence systems that infer sensitive traits from ordinary behaviour add another uncertainty, because the person never provided the information directly"
+    }
+   ],
+   "src": "Criticism and open questions",
+   "narration": "Businesses say that differing rules across countries raise costs and make it hard to operate a single service worldwide. Privacy advocates argue that consent notices are too long to read and that people rarely have a real choice when refusing means losing access to a service."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The United States passed the Privacy Act of ____, which limited how federal agencies could collect and disclose personal information and gave people a right to see and correct their own files.",
+   "answer": "1974 - The United States passed the Privacy Act of 1974, which limited how federal agencies could collect and disclose personal information and gave people a right to see and correct their…",
+   "src": "Where the idea came from",
+   "narration": "The modern idea took shape in the late nineteenth century, when American lawyers Samuel Warren and Louis Brandeis argued that new technologies such as instant photography and newspapers threatened a person's right to be let alone."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Information privacy is the right of a person to control how personal information about them is collected, used and shared",
+    "Personal information is any detail that identifies a living person or could identify them when combined with other facts",
+    "Control begins with notice: an organisation tells a person what information it wants and why"
+   ],
+   "narration": "Information privacy is the right of a person to control how personal information about them is collected, used and shared. Personal information includes names, addresses, identification numbers, health records and online behaviour."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 01:13:26",
+  "tries": 0,
+  "noquiz": false
+ }
+}

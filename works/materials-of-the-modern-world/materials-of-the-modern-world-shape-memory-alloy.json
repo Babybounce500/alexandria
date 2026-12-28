@@ -1,0 +1,25 @@
+{
+ "id": "materials-of-the-modern-world-shape-memory-alloy",
+ "title": "Shape-Memory Alloy",
+ "path": [
+  "Materials of the Modern World",
+  "Smart and Special",
+  "Shape-Memory Alloy"
+ ],
+ "tier": "normal",
+ "markdown": "A shape-memory alloy is a metal mixture that can be bent out of shape and then return to its original form when heated. The effect comes from a solid-state change inside the crystal structure, not from melting. Nickel-titanium alloys are the best known example, though copper-based alloys also show the behaviour. The material is used where a small, reliable movement is needed without motors or hinges.\n\n## Two crystal states\n\nAt lower temperatures the alloy sits in a phase called martensite, whose crystal lattice can be deformed easily by sliding one plane of atoms over another. When heated above a transition temperature, it changes into austenite, a more symmetric lattice that snaps back to the shape it had before the deformation. The change happens entirely in the solid state; the metal never melts. The exact temperature at which the switch occurs depends on the mix of metals and on how the alloy was treated after casting.\n\n## Training the metal\n\nBefore an alloy can remember anything, it must be taught its original shape. A manufacturer clamps the metal into the desired form, heats it to roughly 500 degrees Celsius, holds it there, and then cools it quickly. This heat treatment fixes the austenite phase so that the metal will return to that shape later. After training, the alloy can be bent, twisted or crushed at room temperature and will recover when warmed, often by little more than body heat or a modest electric current.\n\n## Nitinol in medicine\n\nNickel-titanium alloy, commonly called nitinol, is used in stents, the small tubes that hold narrowed blood vessels open. A stent is cooled and crimped onto a catheter, threaded through an artery to the blockage, and then warmed by body heat until it expands to its preset diameter. Orthodontic arch wires made from the same alloy apply a steady, gentle pressure to teeth as they warm in the mouth. Because nitinol resists corrosion and is tolerated by body tissue, it has become a standard material for implants.\n\n## Actuators without moving parts\n\nEngineers use shape-memory alloys as actuators in devices where ordinary motors would be too heavy or bulky. In some aircraft, alloy wires adjust the angle of small airfoils by contracting when an electric current heats them. Robotics researchers have built grippers and prosthetic fingers from alloy wires that shorten by several percent when activated. The metal can repeat the cycle many times, though repeated heating and cooling can gradually shift the transition temperature unless the alloy is carefully processed.\n\n## Limits and misunderstandings\n\nThe alloy does not remember every shape equally well; only the shape set during heat treatment is recovered reliably. It also works slowly compared with an electric motor, because heating and cooling take time, and it can fatigue after thousands of cycles. A common mistake is to call any bendable metal a shape-memory alloy; ordinary spring steel returns to shape at once without heating, while a paper clip stays bent. The effect is real but bounded by the physics of the solid-state transition.",
+ "related": [
+  "Metals and Alloys",
+  "Superalloy",
+  "Metal Fatigue",
+  "Semiconductor",
+  "Metamaterial"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 23:14:36",
+ "gate_problems": []
+}

@@ -1,0 +1,26 @@
+{
+ "id": "board-and-card-games-fanorona",
+ "title": "Fanorona",
+ "path": [
+  "Board and Card Games",
+  "Ancient and Traditional Boards",
+  "Fanorona"
+ ],
+ "tier": "normal",
+ "markdown": "Fanorona is a two-player board game from Madagascar in which twenty-two pieces per side move across a grid of lines and points. Its defining move is the capture: a piece either approaches an enemy line to take it or withdraws from it, and a single move can clear a whole row. The game is played on a board of five by nine points, with diagonal lines added in alternate squares.\n\n## The board and the pieces\n\nThe board has forty-five points arranged in five rows of nine, with diagonal connections in every second square. Each player controls twenty-two pieces, traditionally black and white, placed on all points except the centre point at the start. A move consists of shifting one piece to an adjacent point along a drawn line. If the move ends next to an opposing piece, capture may follow. The grid is small enough to draw on sand or scratch into wood, yet the lines create enough routes for long sequences.\n\n## Approach and withdrawal\n\nA capture happens in two ways. In approach, a piece moves onto a point directly beside an enemy piece and takes every opposing piece in that straight line beyond it. In withdrawal, a piece moves away from an enemy piece and takes the line behind it. A player may continue capturing with the same piece in the same turn whenever another line lies ahead, but must stop if no capture is available. A player who can capture must do so. Because one piece can remove many enemies in a single turn, the board can empty quickly.\n\n## History in Madagascar\n\nFanorona has been played in the central highlands of Madagascar for centuries, and oral tradition links it to the Merina kingdom. It was recorded by European visitors in the nineteenth century, who noted its importance at court and among soldiers. The name comes from the Malagasy language, though its exact root is uncertain. The game survived colonisation and remains taught in some Malagasy schools. Its long presence on the island makes it one of the better-documented traditional games of the Indian Ocean region.\n\n## Play and strategy\n\nPlayers alternate turns, and the game ends when one side has no pieces left or when neither can move. Because captures are compulsory, a player can force an opponent into a line of losses. Skilled players build chains in which one capture opens another, sometimes clearing half the board in one turn. The centre point is valuable because it connects more lines than edge points. Games between experts can last an hour or more, while a careless player can lose in minutes.\n\n## Variants and modern play\n\nTwo common forms are Fanorona-Telo, played on a smaller three-by-three board, and Fanorona-Tsivy, which uses the full board. The full game has been studied by computer scientists, who have calculated many endgame positions but have not solved the opening. Fanorona appears in Malagasy literature and is sometimes played in tournaments outside Madagascar. It shares the capture-by-contact idea with other hunt games, but its approach-and-withdrawal rule is unusual among traditional board games.",
+ "related": [
+  "Surakarta (Game)",
+  "Fox and Geese (Game)",
+  "Combinatorial Game Theory",
+  "Solved Game"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:36:26",
+ "gate_problems": []
+}

@@ -1,0 +1,199 @@
+{
+ "v": 1,
+ "id": "algorithms-and-data-structures-core-b-tree",
+ "title": "B-tree",
+ "hook": "A B-tree is a balanced search tree that stores keys in sorted order inside nodes that can hold many children",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "47",
+     "label": "To find number , the reader starts at"
+    },
+    {
+     "value": "10",
+     "label": "If the root holds , 30 and 90, then"
+    },
+    {
+     "value": "40",
+     "label": "That block might hold and 50, placing 47 between"
+    },
+    {
+     "value": "1972",
+     "label": "B-tree appeared in a paper by Rudolf Bayer and"
+    }
+   ],
+   "narration": "A B-tree is a balanced search tree that stores keys in sorted order inside nodes that can hold many children. It was designed so that reading or writing one node matches one disk block, keeping databases and file systems fast even when data far exceeds memory."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "B-tree",
+   "text": "A B-tree is a balanced search tree that stores keys in sorted order inside nodes that can hold many children",
+   "src": "",
+   "narration": "A B-tree is a balanced search tree that stores keys in sorted order inside nodes that can hold many children. It was designed so that reading or writing one node matches one disk block, keeping databases and file systems fast even when data far exceeds memory."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "B-tree",
+     "text": "A B-tree is a balanced search tree that stores keys in sorted order inside nodes that can hold many children"
+    },
+    {
+     "term": "databases",
+     "text": "It was designed so that reading or writing one node matches one disk block, keeping databases and file systems fast even when…"
+    },
+    {
+     "term": "Every",
+     "text": "Every path from the root to a leaf has the same length, so searches take a predictable number of steps"
+    }
+   ],
+   "src": "",
+   "narration": "A B-tree is a balanced search tree that stores keys in sorted order inside nodes that can hold many children. It was designed so that reading or writing one node matches one disk block, keeping databases and file systems fast even when data far exceeds memory."
+  },
+  {
+   "type": "bullets",
+   "title": "Shape and rules",
+   "bullets": [
+    {
+     "term": "Each",
+     "text": "Each node holds a sorted list of keys and one more child pointer than keys"
+    },
+    {
+     "term": "compares",
+     "text": "A search compares the target with the keys in a node and follows the single gap where the target belongs…"
+    },
+    {
+     "term": "All",
+     "text": "All leaves sit at the same depth, which prevents the long, skinny chains that slow down an ordinary binary search tree"
+    },
+    {
+     "term": "kilobytes",
+     "text": "A node is usually sized to fill one disk block, often four or eight kilobytes…"
+    }
+   ],
+   "src": "Shape and rules",
+   "narration": "Each node holds a sorted list of keys and one more child pointer than keys. A search compares the target with the keys in a node and follows the single gap where the target belongs, descending one level at a time."
+  },
+  {
+   "type": "bullets",
+   "title": "How a search works",
+   "bullets": [
+    {
+     "term": "Suppose",
+     "text": "Suppose a tree holds employee numbers and each node can contain up to three keys"
+    },
+    {
+     "term": "To",
+     "text": "To find number 47, the reader starts at the root"
+    },
+    {
+     "term": "If",
+     "text": "If the root holds 10, 30 and 90, then 47 lies between 30 and 90…"
+    },
+    {
+     "term": "That",
+     "text": "That block might hold 40 and 50, placing 47 between them, so the search follows the left gap again to a leaf…"
+    }
+   ],
+   "src": "How a search works",
+   "narration": "Suppose a tree holds employee numbers and each node can contain up to three keys. To find number 47, the reader starts at the root."
+  },
+  {
+   "type": "bullets",
+   "title": "Insertion and splitting",
+   "bullets": [
+    {
+     "term": "descends",
+     "text": "When a new key arrives, the tree descends to the proper leaf and inserts it in order"
+    },
+    {
+     "term": "If",
+     "text": "If the leaf already holds the maximum number of keys, it splits into two nodes and pushes the middle key up to…"
+    },
+    {
+     "term": "If",
+     "text": "If the parent is full, it splits too, and the splits can climb all the way to the root…"
+    },
+    {
+     "term": "guarantees",
+     "text": "This keeps every leaf at the same depth and guarantees that insertion never unbalances the tree"
+    }
+   ],
+   "src": "Insertion and splitting",
+   "narration": "When a new key arrives, the tree descends to the proper leaf and inserts it in order. If the leaf already holds the maximum number of keys, it splits into two nodes and pushes the middle key up to the parent."
+  },
+  {
+   "type": "bullets",
+   "title": "Where it is used",
+   "bullets": [
+    {
+     "term": "B-tree",
+     "text": "The original B-tree appeared in a 1972 paper by Rudolf Bayer and Edward McCreight at Boeing, written for random-access storage systems"
+    },
+    {
+     "term": "Modern",
+     "text": "Modern databases such as PostgreSQL and MySQL use B-tree variants for their default indexes, and file systems including NTFS…"
+    },
+    {
+     "term": "Because",
+     "text": "Because each node read is one block transfer, the structure remains efficient as tables grow from thousands to billions of rows"
+    }
+   ],
+   "src": "Where it is used",
+   "narration": "The original B-tree appeared in a 1972 paper by Rudolf Bayer and Edward McCreight at Boeing, written for random-access storage systems. Modern databases such as PostgreSQL and MySQL use B-tree variants for their default indexes, and file systems including NTFS, ext4 and Apple's APFS rely on B-trees to map file names to disk locations."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and relatives",
+   "bullets": [
+    {
+     "term": "B-tree",
+     "text": "A B-tree performs well for point lookups and range scans, but it costs more to maintain than a hash table when only…"
+    },
+    {
+     "term": "Every",
+     "text": "Every insertion may rewrite several blocks, which wears flash storage and slows writes under heavy load"
+    },
+    {
+     "term": "Variants",
+     "text": "Variants such as B+ trees store all data in the leaves and link them together, making sequential scans cheaper…"
+    },
+    {
+     "term": "Red",
+     "text": "Red–black trees and AVL trees keep balance in memory but are poor fits for block storage because each node holds only one…"
+    }
+   ],
+   "src": "Limits and relatives",
+   "narration": "A B-tree performs well for point lookups and range scans, but it costs more to maintain than a hash table when only exact matches are needed."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The original B-tree appeared in a ____ paper by Rudolf Bayer and Edward McCreight at Boeing, written for random-access storage systems.",
+   "answer": "1972 - The original B-tree appeared in a 1972 paper by Rudolf Bayer and Edward McCreight at Boeing, written for random-access storage systems",
+   "src": "Where it is used",
+   "narration": "The original B-tree appeared in a 1972 paper by Rudolf Bayer and Edward McCreight at Boeing, written for random-access storage systems. Modern databases such as PostgreSQL and MySQL use B-tree variants for their default indexes, and file systems including NTFS, ext4 and Apple's APFS rely on B-trees to map file names to disk locations."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A B-tree is a balanced search tree that stores keys in sorted order inside nodes that can hold many children",
+    "Each node holds a sorted list of keys and one more child pointer than keys",
+    "Suppose a tree holds employee numbers and each node can contain up to three keys"
+   ],
+   "narration": "A B-tree is a balanced search tree that stores keys in sorted order inside nodes that can hold many children. It was designed so that reading or writing one node matches one disk block, keeping databases and file systems fast even when data far exceeds memory."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 01:13:17",
+  "tries": 0,
+  "noquiz": false
+ }
+}

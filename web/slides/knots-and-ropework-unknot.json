@@ -1,0 +1,173 @@
+{
+ "v": 1,
+ "id": "knots-and-ropework-unknot",
+ "title": "Unknot",
+ "hook": "An unknot is a closed loop of string that can be pulled into a simple circle without cutting it or passing one strand through another",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Unknot",
+   "text": "An unknot is a closed loop of string that can be pulled into a simple circle without cutting it or passing one strand through another",
+   "src": "",
+   "narration": "An unknot is a closed loop of string that can be pulled into a simple circle without cutting it or passing one strand through another."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "without",
+     "text": "An unknot is a closed loop of string that can be pulled into a simple circle without cutting it or passing one…"
+    },
+    {
+     "term": "crossing",
+     "text": "It may look tangled, but every crossing can be removed by moving the strands around"
+    },
+    {
+     "term": "simplest",
+     "text": "In knot theory, it is the simplest knot and the starting point for deciding whether any loop is truly knotted"
+    }
+   ],
+   "src": "",
+   "narration": "An unknot is a closed loop of string that can be pulled into a simple circle without cutting it or passing one strand through another."
+  },
+  {
+   "type": "bullets",
+   "title": "What counts as an unknot",
+   "bullets": [
+    {
+     "term": "three-dimensional",
+     "text": "An unknot is any closed curve in three-dimensional space that can be deformed into a round circle without cutting the curve or…"
+    },
+    {
+     "term": "crossings",
+     "text": "A loop with no crossings at all is an unknot, but so is a loop that looks like a tangle if every…"
+    },
+    {
+     "term": "because",
+     "text": "A knot tied in an open piece of string does not count, because its ends are free and it can be untied…"
+    },
+    {
+     "term": "crossings",
+     "text": "The unknot is the trivial knot: it has no crossings that cannot be removed…"
+    }
+   ],
+   "src": "What counts as an unknot",
+   "narration": "An unknot is any closed curve in three-dimensional space that can be deformed into a round circle without cutting the curve or letting one strand pass through another."
+  },
+  {
+   "type": "bullets",
+   "title": "A worked example",
+   "bullets": [
+    {
+     "term": "Take",
+     "text": "Take a loop of string and tie what looks like an overhand knot, then join the two ends together so the loop…"
+    },
+    {
+     "term": "crossing",
+     "text": "The drawing now shows one crossing, but the strand can be lifted over the crossing and slid around until the loop lies…"
+    },
+    {
+     "term": "disguise",
+     "text": "This is an unknot in disguise"
+    },
+    {
+     "term": "Now",
+     "text": "Now take the same loop and tie a trefoil knot, then join the ends"
+    }
+   ],
+   "src": "A worked example",
+   "narration": "Take a loop of string and tie what looks like an overhand knot, then join the two ends together so the loop is closed. The drawing now shows one crossing, but the strand can be lifted over the crossing and slid around until the loop lies flat as a circle."
+  },
+  {
+   "type": "bullets",
+   "title": "Where the idea came from",
+   "bullets": [
+    {
+     "term": "Scottish",
+     "text": "The mathematical study of knots began in the 1860s, when the Scottish physicist Peter Guthrie Tait tried to classify knots as part…"
+    },
+    {
+     "term": "zero-crossing",
+     "text": "His tables listed knots by the number of crossings, starting with the unknot as the zero-crossing case"
+    },
+    {
+     "term": "classification",
+     "text": "The ether theory did not survive, but the classification did"
+    },
+    {
+     "term": "German",
+     "text": "In the 1920s the German mathematician Kurt Reidemeister proved that any two drawings of the same knot can be turned into each…"
+    }
+   ],
+   "src": "Where the idea came from",
+   "narration": "The mathematical study of knots began in the 1860s, when the Scottish physicist Peter Guthrie Tait tried to classify knots as part of an attempt to explain atoms as knotted vortices in the ether."
+  },
+  {
+   "type": "bullets",
+   "title": "Real cases compared",
+   "bullets": [
+    {
+     "term": "simplest",
+     "text": "The trefoil knot is the simplest true knot"
+    },
+    {
+     "term": "mirror-image",
+     "text": "It has three crossings and comes in two mirror-image forms that cannot be turned into each other without cutting"
+    },
+    {
+     "term": "figure-eight",
+     "text": "The figure-eight knot has four crossings and is its own mirror image"
+    },
+    {
+     "term": "Neither",
+     "text": "Neither can be reduced to a circle"
+    }
+   ],
+   "src": "Real cases compared",
+   "narration": "The trefoil knot is the simplest true knot. It has three crossings and comes in two mirror-image forms that cannot be turned into each other without cutting."
+  },
+  {
+   "type": "bullets",
+   "title": "Open questions and misunderstandings",
+   "bullets": [
+    {
+     "term": "misunderstanding",
+     "text": "A common misunderstanding is that any tangled loop can be untied by pulling at the ends"
+    },
+    {
+     "term": "because",
+     "text": "This works for an open rope but not for a closed loop, because the ends are joined"
+    },
+    {
+     "term": "Another",
+     "text": "Another is that a diagram with many crossings must be a true knot; complicated diagrams can still be unknots"
+    },
+    {
+     "term": "Deciding",
+     "text": "Deciding whether an arbitrary diagram is an unknot is possible in principle, but no simple rule works for every case"
+    }
+   ],
+   "src": "Open questions and misunderstandings",
+   "narration": "A common misunderstanding is that any tangled loop can be untied by pulling at the ends. This works for an open rope but not for a closed loop, because the ends are joined."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "An unknot is a closed loop of string that can be pulled into a simple circle without cutting it or passing one…",
+    "An unknot is any closed curve in three-dimensional space that can be deformed into a round circle without cutting the curve or…",
+    "Take a loop of string and tie what looks like an overhand knot, then join the two ends together so the loop…"
+   ],
+   "narration": "An unknot is a closed loop of string that can be pulled into a simple circle without cutting it or passing one strand through another."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:41",
+  "tries": 0,
+  "noquiz": true
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "id": "hair-body-art-and-adornment-braid",
+ "title": "Braid",
+ "path": [
+  "Hair, Body Art and Adornment",
+  "Hair and Beard",
+  "Braid"
+ ],
+ "tier": "normal",
+ "markdown": "A braid is a rope made by weaving three or more strands of hair over and under one another so that they lock together without knots. The oldest known images appear on Upper Palaeolithic figurines such as the Venus of Willendorf, carved about 28,000 years ago in what is now Austria. Braids have since served as everyday grooming, social signals and ceremonial dress across continents.\n\n## The hands at work\n\nThe worker divides a section of hair into strands and crosses them in a fixed order, pulling each strand tight before the next move. In a three-strand plait the left strand passes over the middle, then the right strand passes over the new middle, and the sequence repeats. Tension must stay even; loose strands make the braid slacken, while too much pull strains the scalp. A finished braid holds its shape because friction between the strands resists unravelling, and the end is usually secured with a small band or thread.\n\n## Patterns and what they say\n\nCornrows lie flat against the scalp, made by braiding close to the roots in straight or curved lines. Box braids use square sections and synthetic hair added for length. French braids gather new hair at each crossing, while Dutch braids cross the strands under instead of over, leaving a raised ridge. In many West African communities the pattern, parting and thickness once marked age, marital status or ethnic group, and the style could take several hours to complete.\n\n## From figurines to fashion\n\nVenus figurines from the Upper Palaeolithic show incised or modelled braids on the head, suggesting the style existed tens of thousands of years ago. Ancient Egyptian mummies retain braided hair, and Greek and Roman statues show braids pinned around the head. In medieval Europe noblewomen wore braids under veils, while in parts of Asia braids were bound with silk ribbons or metal ornaments. Knowledge passed from one generation to the next by demonstration rather than writing.\n\n## Risks and repair\n\nTight braiding worn for weeks can pull at the hair roots and cause traction alopecia, a gradual loss of hair along the hairline. Heavy extensions add weight that strains the scalp, and synthetic hair can irritate the skin. A braid left too long becomes matted at the roots, and removing it may break hairs. Loose strands can be re-braided, but a braid that has frayed near the end usually needs to be undone and started again.\n\n## Braids today\n\nBraids remain common in daily life and in salons, where stylists charge by the style and the length of hair. Cornrows and box braids are worn worldwide, sometimes as a statement of cultural identity. In the early 2020s some workplaces and schools still restrict braided styles, leading to legal disputes over discrimination. The basic act of crossing one strand over another has changed little since the first figurines were carved.",
+ "related": [
+  "Venus of Willendorf",
+  "Cornrows",
+  "Dreadlocks",
+  "Hair Jewellery",
+  "Afro",
+  "Barber's Pole"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/technique-craft",
+ "created": "2026-12-27 23:52:45",
+ "gate_problems": []
+}

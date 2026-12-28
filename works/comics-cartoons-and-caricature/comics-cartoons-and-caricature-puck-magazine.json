@@ -1,0 +1,25 @@
+{
+ "id": "comics-cartoons-and-caricature-puck-magazine",
+ "title": "Puck (Magazine)",
+ "path": [
+  "Comics, Cartoons and Caricature",
+  "Caricature and People",
+  "Puck (Magazine)"
+ ],
+ "tier": "normal",
+ "markdown": "Puck was an American humour magazine founded by Joseph Keppler in St. Louis in 1871 and moved to New York City in 1876. It published political cartoons, caricature and comic verse in English, German and later Yiddish, and it was one of the first American periodicals to print colour lithographs each week. Its masthead showed the Shakespearean sprite Puck with the motto \"What fools these mortals be!\"\n\n## From St. Louis to New York\n\nJoseph Keppler, an Austrian-born cartoonist who had worked for the Viennese comic paper Kikeriki, started Puck in St. Louis in December 1871. The first run failed after a year, and he moved to New York City, where he relaunched the magazine in 1876 with Adolph Schwarzmann as publisher. The German-language edition appeared first, and an English edition followed in 1877. A Yiddish edition ran from 1887 to 1902, making Puck one of the few mainstream American periodicals to publish in all three languages at once.\n\n## Colour printing and weekly cartoons\n\nPuck printed its cartoons in colour using lithography, a process in which an image is drawn on stone and transferred to paper with ink. Each weekly issue carried a full-colour centre spread and smaller coloured cartoons on the front and back covers. The artists included Joseph Keppler himself, James Albert Wales, Bernhard Gillam and Frederick Opper. Gillam's 1884 cartoon depicting James G. Blaine as the tattooed man helped damage Blaine's presidential campaign. The magazine also printed serial fiction, jokes and theatre reviews around the cartoons.\n\n## Targets in politics and society\n\nPuck attacked corruption in city and national politics, taking on Tammany Hall and its leader William M. Tweed, as well as presidents from Ulysses S. Grant to Grover Cleveland. It mocked social fashions, the cult of celebrity and the new rich of the Gilded Age. Its cartoons often used stock figures such as Uncle Sam, Columbia and the political boss, drawn with exaggerated features to make a point at a glance. The magazine generally supported the Democratic Party, though it criticised individual Democrats as freely as Republicans.\n\n## Readers and rivals\n\nAt its height in the 1880s and 1890s, Puck sold tens of thousands of copies each week and was read in parlours and clubrooms across the country. It competed with Judge, founded in 1881, and with Harper's Weekly, which also used political cartoons but in black and white. Puck's colour printing gave it a visual edge, though the cost of lithography kept its expenses high. The magazine was sold in 1914 and finally ceased publication in 1918, outlasted by cheaper black-and-white rivals and by changing tastes in humour.\n\n## Influence on cartooning\n\nPuck helped make the coloured political cartoon a regular feature of American magazines. Its artists trained later cartoonists, and its use of recurring national symbols shaped the visual language of editorial cartooning. The magazine's blend of high and low subjects—grand opera and prize fights, senators and street vendors—set a pattern for American humour periodicals that followed.",
+ "related": [
+  "Honore Daumier",
+  "Political Cartoon",
+  "Simplicissimus"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/work-text",
+ "created": "2026-12-27 23:51:15",
+ "gate_problems": []
+}

@@ -1,0 +1,26 @@
+{
+ "id": "comics-cartoons-and-caricature-emakimono",
+ "title": "Emakimono",
+ "path": [
+  "Comics, Cartoons and Caricature",
+  "Forms and Techniques",
+  "Emakimono"
+ ],
+ "tier": "normal",
+ "markdown": "Emakimono are Japanese narrative picture scrolls, usually painted on paper or silk and unrolled by hand from right to left. They flourished between the twelfth and fourteenth centuries and tell Buddhist, historical and romantic stories through images and short passages of text. Their sequence of scenes, read across time, makes them an early form of visual narrative.\n\n## Handscrolls and their parts\n\nAn emakimono consists of a long horizontal sheet joined to a wooden roller at each end. The left roller holds the scroll when it is closed, while the right roller takes up the sheet as the viewer unrolls it. Paintings are made with mineral pigments and ink, and calligraphic text appears between the pictures. A silk mounting protects the work, and a wooden box stores it when it is not being viewed. The format demands that the reader control the pace, revealing only a short section at a time.\n\n## How the story moves\n\nThe artist guides the eye from right to left, matching the direction of Japanese writing. Figures may appear more than once in the same scene to show the passage of time, and buildings are sometimes drawn without roofs so the viewer can see what happens inside. Text blocks explain the action or quote poems, while the pictures carry the emotional weight. Because the scroll is unrolled gradually, the reader experiences the story as a journey rather than as a single image.\n\n## Famous surviving examples\n\nThe Tale of Genji Scroll, painted in the twelfth century, illustrates scenes from Murasaki Shikibu’s novel about court life in Heian-period Japan. The Animals Frolicking scrolls, attributed to the monk Toba Sojo, show rabbits, monkeys and frogs imitating human priests and nobles, and their exaggerated gestures have been compared to later comics. The Siege of the Sanjo Palace scroll records a twelfth-century battle with sharp detail in armour, weapons and architecture. These works survive in museums and temple collections, though many original scrolls have been lost or cut into separate sections.\n\n## Making and viewing\n\nWorkshops produced emakimono for aristocratic and religious patrons, who viewed them in private gatherings. A host unrolled the scroll slowly while guests leaned in to inspect each passage. The format was expensive because it required fine materials and skilled painters and calligraphers. Unlike a wall painting, it could be rolled away and stored, which helped some examples survive fires and wars. The intimate scale meant the images were made for close inspection rather than for a large audience.\n\n## From scroll to page\n\nEmakimono declined as bound books and printed illustrations became common in later centuries. Their sequence of images, however, anticipates the panel-by-panel reading of manga and comics. Modern scholars have noted the shared device of repeating a figure to mark time, though there is no direct line from the medieval scroll to the modern comic strip. The scrolls remain objects of study for art historians and for anyone interested in how stories move across a surface.",
+ "related": [
+  "Manga",
+  "Bande Dessinée",
+  "Comics and Graphic Novels",
+  "Lianhuanhua"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:51:01",
+ "gate_problems": []
+}

@@ -1,0 +1,28 @@
+{
+ "id": "wine-beer-and-spirits-qvevri",
+ "title": "Qvevri",
+ "path": [
+  "Wine, Beer and Spirits",
+  "Wine",
+  "Qvevri"
+ ],
+ "tier": "normal",
+ "markdown": "A qvevri is a large egg-shaped clay vessel used in Georgia to ferment, store and age wine. Winemakers bury it in the ground so the surrounding earth keeps its temperature steady. The method is among the oldest continuous winemaking traditions in the world.\n\n## Shape and material\n\nA qvevri is made from local clay mixed with sand, lime and ash, then built in coils and fired until it is hard but still slightly porous. Its narrow mouth, rounded body and pointed base let it stand upright when sunk into the earth, with only the opening above floor level. The egg shape helps the lees, the spent yeast and grape solids, settle at the bottom rather than cling to the sides. Because clay breathes, a small amount of oxygen reaches the wine over months, softening its texture without spoiling it.\n\n## Fermenting with skins\n\nCrushed grapes, including skins, pips and stems, are poured into the qvevri, where they ferment with wild yeasts from the vineyard and the cellar. The vessel is sealed with a stone lid and often covered with earth or wax. White wines ferment on their skins for weeks or months, which gives them an amber colour, tannin and a savoury character. This extended contact is the defining feature of the method, and it produces what are often called amber wines. The buried vessel stays cool through summer and insulated through winter, so fermentation proceeds slowly and evenly.\n\n## History and survival\n\nClay vessels for wine have been found in Georgia dating back thousands of years, and the qvevri tradition has continued in villages across Kakheti, Imereti and other regions. During the Soviet period, industrial wineries favoured stainless steel tanks and large-scale production, and many families stopped using qvevri. In rural households the practice survived, often for home consumption rather than sale. Since the early 2000s, a new generation of Georgian winemakers has returned to qvevri, and UNESCO inscribed the ancient Georgian method of qvevri wine-making on its list of intangible cultural heritage in 2013.\n\n## Making and trade\n\nQvevri are still made by a small number of master potters, mainly in the villages of Vardisubani and Chailuri in eastern Georgia. A new vessel can take weeks to build and fire, and its size ranges from a few hundred litres to several thousand. Because each qvevri is heavy and fragile, it is usually installed where it will remain for decades. Wines made in qvevri are sold in Georgia and exported to Europe, North America and elsewhere, often labelled by grape variety such as rkatsiteli or saperavi. The method demands patience and cellar space, so it remains a niche rather than a mass-market technique.\n\n## Place in wine culture\n\nThe qvevri method links Georgian wine to the land in a literal sense: the vessel is buried in soil, the grapes come from nearby vineyards, and the fermentation relies on local microbes. It differs from barrel ageing, where wood adds flavour, and from stainless steel, which excludes air. In Georgian feasts, wine from qvevri is poured from horns or glasses and accompanied by toasts led by a tamada, a toastmaster. The tradition now influences winemakers in Italy, Slovenia, France and the United States who experiment with skin-contact white wines, though few use buried clay vessels.",
+ "related": [
+  "Polyphony of Georgia",
+  "Terroir",
+  "Clay Pot Cooking",
+  "Retsina",
+  "Tokaji",
+  "Vin Jaune"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:34:09",
+ "gate_problems": []
+}

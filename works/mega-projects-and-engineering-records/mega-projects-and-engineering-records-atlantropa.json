@@ -1,0 +1,47 @@
+{
+ "id": "mega-projects-and-engineering-records-atlantropa",
+ "title": "Atlantropa",
+ "path": [
+  "Mega-Projects and Engineering Records",
+  "Atlantropa"
+ ],
+ "tier": "normal",
+ "markdown": "Atlantropa was a 1920s plan to dam the Strait of Gibraltar, lower the Mediterranean Sea, and join Europe and Africa into one power and land bloc. The German architect Herman Sörgel promoted it from 1928 until his death in 1952. Engineers and planners treated it as a serious proposal, though it was never built.\n\n## Sörgel's design\n\nSörgel proposed a dam across the Strait of Gibraltar between Spain and Morocco, with hydroelectric turbines in its base. The Mediterranean would drop by up to 200 metres, exposing roughly 660,000 square kilometres of seabed for farms and new cities. A second dam across the Dardanelles would lower the Black Sea, and bridges and tunnels would link Sicily to Tunisia and Spain to Morocco. Sörgel calculated that the Gibraltar dam alone could generate enough electricity to supply much of western Europe.\n\n## The political argument\n\nSörgel presented Atlantropa as a peace project. He argued that binding Europe and Africa by shared energy, food and transport would make war between them impossible. He also said the scheme would create jobs during the economic crisis of the early 1930s and give Europe a new colonial role without new conquest. He published books, gave lectures and founded the Atlantropa Institute in Munich to keep the idea alive.\n\n## Why it failed\n\nThe plan required cooperation among countries with little trust for one another, including fascist Italy and colonial powers in North Africa. Lowering the Mediterranean would have flooded ports such as Venice and Genoa, destroyed fisheries, and altered rainfall across southern Europe and North Africa. No government ever approved construction. After the Second World War, European integration moved through smaller treaties, and nuclear power offered electricity without a dam the size of a sea.\n\n## Later reputation\n\nAtlantropa appears in histories of unbuilt architecture as an example of interwar techno-optimism. Its maps and drawings are shown in exhibitions about imagined futures. The scheme is sometimes cited in discussions of geoengineering because it proposed to change a whole sea, though modern engineers regard its scale and environmental effects as impossible to justify.",
+ "related": [
+  "Hoover Dam",
+  "Three Gorges Dam",
+  "Itaipu Dam",
+  "Oosterscheldekering",
+  "Maeslantkering",
+  "Malpasset Dam",
+  "St. Francis Dam",
+  "Vajont Dam",
+  "Great Man-Made River",
+  "South–North Water Transfer Project",
+  "Snowy Mountains Scheme",
+  "Trans-Alaska Pipeline System",
+  "Hong Kong–Zhuhai–Macau Bridge",
+  "Palm Jumeirah",
+  "Masdar City",
+  "Songdo",
+  "Bagger 288",
+  "Crawler-transporter",
+  "Kola Superdeep Borehole",
+  "MOSE",
+  "Eden Project",
+  "Vehicle Assembly Building",
+  "Grid Plan",
+  "Scaled Composites Stratolaunch"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/curiosity-legend",
+ "created": "2026-12-28 00:41:18",
+ "gate_problems": [
+  "zu kurz (345)"
+ ]
+}

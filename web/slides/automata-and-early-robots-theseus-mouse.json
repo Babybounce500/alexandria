@@ -1,0 +1,213 @@
+{
+ "v": 1,
+ "id": "automata-and-early-robots-theseus-mouse",
+ "title": "Theseus (Mouse)",
+ "hook": "Theseus was a remote-controlled mechanical mouse built by Claude Shannon at Bell Telephone Laboratories in 1950",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1950",
+     "label": "Bell Telephone Laboratories in"
+    },
+    {
+     "value": "1941",
+     "label": "Bell Telephone Laboratories from to 1956"
+    },
+    {
+     "value": "1948",
+     "label": "Theory of Communication in , founding information theory, and"
+    }
+   ],
+   "narration": "Theseus was a remote-controlled mechanical mouse built by Claude Shannon at Bell Telephone Laboratories in 1950. It could find its way through a maze by remembering which paths led to dead ends."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Theseus (Mouse)",
+   "text": "Theseus was a remote-controlled mechanical mouse built by Claude Shannon at Bell Telephone Laboratories in 1950",
+   "src": "",
+   "narration": "Theseus was a remote-controlled mechanical mouse built by Claude Shannon at Bell Telephone Laboratories in 1950. It could find its way through a maze by remembering which paths led to dead ends."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1950",
+     "what": "Theseus was a remote-controlled mechanical mouse built by Claude Shannon at Bell Telephone Laboratories in 1950"
+    },
+    {
+     "when": "1941",
+     "what": "Claude Shannon worked at Bell Telephone Laboratories from 1941 to 1956"
+    },
+    {
+     "when": "1948",
+     "what": "He had published A Mathematical Theory of Communication in 1948, founding information theory…"
+    }
+   ],
+   "narration": "Theseus was a remote-controlled mechanical mouse built by Claude Shannon at Bell Telephone Laboratories in 1950. It could find its way through a maze by remembering which paths led to dead ends."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Theseus",
+     "text": "Theseus was a remote-controlled mechanical mouse built by Claude Shannon at Bell Telephone Laboratories in 1950"
+    },
+    {
+     "term": "remembering",
+     "text": "It could find its way through a maze by remembering which paths led to dead ends"
+    },
+    {
+     "term": "accordingly",
+     "text": "The device was one of the earliest machines able to learn from experience and adjust its behaviour accordingly"
+    }
+   ],
+   "src": "",
+   "narration": "Theseus was a remote-controlled mechanical mouse built by Claude Shannon at Bell Telephone Laboratories in 1950. It could find its way through a maze by remembering which paths led to dead ends."
+  },
+  {
+   "type": "bullets",
+   "title": "The mouse and its maze",
+   "bullets": [
+    {
+     "term": "Theseus",
+     "text": "Theseus was about the size of a real mouse and ran on wheels driven by small electric motors"
+    },
+    {
+     "term": "electromagnets",
+     "text": "Its body contained electromagnets and relays that stored information about the maze"
+    },
+    {
+     "term": "corridors",
+     "text": "The maze itself was a board with corridors cut into it, and the walls carried metal contacts"
+    },
+    {
+     "term": "electrical",
+     "text": "As the mouse moved, its front whiskers touched the walls and closed electrical circuits…"
+    }
+   ],
+   "src": "The mouse and its maze",
+   "narration": "Theseus was about the size of a real mouse and ran on wheels driven by small electric motors. Its body contained electromagnets and relays that stored information about the maze."
+  },
+  {
+   "type": "bullets",
+   "title": "Learning without a program",
+   "bullets": [
+    {
+     "term": "Theseus",
+     "text": "Theseus did not follow a fixed set of instructions written in advance"
+    },
+    {
+     "term": "Instead",
+     "text": "Instead, its behaviour changed as it explored"
+    },
+    {
+     "term": "Each",
+     "text": "Each failed path altered the state of its relay memory, so the next run was different from the last"
+    },
+    {
+     "term": "executing",
+     "text": "This made it one of the earliest examples of a machine that learned by trial and error rather than by executing a…"
+    }
+   ],
+   "src": "Learning without a program",
+   "narration": "Theseus did not follow a fixed set of instructions written in advance. Instead, its behaviour changed as it explored. Each failed path altered the state of its relay memory, so the next run was different from the last."
+  },
+  {
+   "type": "bullets",
+   "title": "Shannon and the context",
+   "bullets": [
+    {
+     "term": "Claude Shannon",
+     "text": "Claude Shannon worked at Bell Telephone Laboratories from 1941 to 1956"
+    },
+    {
+     "term": "Mathematical Theory of Communication",
+     "text": "He had published A Mathematical Theory of Communication in 1948, founding information theory…"
+    },
+    {
+     "term": "Theseus",
+     "text": "Theseus grew out of his wider interest in machines that could mimic aspects of thought"
+    },
+    {
+     "term": "Theseus",
+     "text": "He built Theseus in his spare time at the laboratory, using parts available in the workshop"
+    }
+   ],
+   "src": "Shannon and the context",
+   "narration": "Claude Shannon worked at Bell Telephone Laboratories from 1941 to 1956. He had published A Mathematical Theory of Communication in 1948, founding information theory, and his master's thesis at MIT had shown how Boolean algebra could describe telephone switching circuits."
+  },
+  {
+   "type": "bullets",
+   "title": "What it could and could not do",
+   "bullets": [
+    {
+     "term": "Theseus",
+     "text": "Theseus could solve one maze and retain the solution until its memory was reset"
+    },
+    {
+     "term": "transfer",
+     "text": "It could not transfer what it learned to a new maze, nor could it plan a route before entering"
+    },
+    {
+     "term": "entrance",
+     "text": "Its speed was slow, and a human had to place it at the entrance and reset the relays between runs"
+    },
+    {
+     "term": "Bell Labs",
+     "text": "The device was a demonstration, not a product, and Bell Labs never manufactured it for sale"
+    }
+   ],
+   "src": "What it could and could not do",
+   "narration": "Theseus could solve one maze and retain the solution until its memory was reset. It could not transfer what it learned to a new maze, nor could it plan a route before entering."
+  },
+  {
+   "type": "bullets",
+   "title": "Later remembrance",
+   "bullets": [
+    {
+     "term": "Theseus",
+     "text": "Theseus is sometimes described as the first artificial creature to learn a maze, though earlier mechanical devices had solved mazes by fixed…"
+    },
+    {
+     "term": "contemporary",
+     "text": "The original mouse did not survive as a working artifact, and photographs and contemporary accounts are the main evidence of its behaviour"
+    },
+    {
+     "term": "remembered",
+     "text": "It is remembered today as a step toward machines that adapt rather than simply repeat"
+    }
+   ],
+   "src": "Later remembrance",
+   "narration": "Theseus is sometimes described as the first artificial creature to learn a maze, though earlier mechanical devices had solved mazes by fixed rules without remembering them."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Claude Shannon worked at Bell Telephone Laboratories from ____ to 1956.",
+   "answer": "1941 - Claude Shannon worked at Bell Telephone Laboratories from 1941 to 1956",
+   "src": "Shannon and the context",
+   "narration": "Claude Shannon worked at Bell Telephone Laboratories from 1941 to 1956. He had published A Mathematical Theory of Communication in 1948, founding information theory, and his master's thesis at MIT had shown how Boolean algebra could describe telephone switching circuits."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Theseus was a remote-controlled mechanical mouse built by Claude Shannon at Bell Telephone Laboratories in 1950",
+    "Theseus was about the size of a real mouse and ran on wheels driven by small electric motors",
+    "Theseus did not follow a fixed set of instructions written in advance"
+   ],
+   "narration": "Theseus was a remote-controlled mechanical mouse built by Claude Shannon at Bell Telephone Laboratories in 1950. It could find its way through a maze by remembering which paths led to dead ends."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:21",
+  "tries": 0
+ }
+}

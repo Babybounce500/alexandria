@@ -1,0 +1,157 @@
+{
+ "v": 1,
+ "id": "mathematics-geometry",
+ "title": "Geometry",
+ "hook": "Geometry studies the properties of space, and it is one of the oldest mathematical disciplines.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Key facts",
+   "facts": [
+    {
+     "value": "300 BCE",
+     "label": "Elements by Euclid was written around this time"
+    },
+    {
+     "value": "Seventeenth",
+     "label": "Century when Descartes and Fermat developed analytic geometry"
+    },
+    {
+     "value": "180",
+     "label": "Degrees, the sum of triangle angles in hyperbolic geometry is less than this"
+    }
+   ],
+   "narration": "Geometry has a long history, and the text gives some hard facts. Euclid wrote Elements around 300 BCE. Analytic geometry was developed independently by René Descartes and Pierre de Fermat in the seventeenth century."
+  },
+  {
+   "type": "definition",
+   "title": "Euclidean geometry",
+   "term": "Euclidean geometry",
+   "text": "The study of plane and solid figures based on the axioms and postulates formulated by the Greek mathematician Euclid.",
+   "example": "The Pythagorean theorem relates the sides of a right triangle.",
+   "src": "Euclidean geometry",
+   "narration": "Euclidean geometry is the study of plane and solid figures based on the axioms and postulates formulated by Euclid. It defines points, lines, planes, and angles. The Pythagorean theorem is one of its central results and relates the sides of a right triangle."
+  },
+  {
+   "type": "compare",
+   "title": "Two non-Euclidean geometries",
+   "columns": [
+    {
+     "head": "Hyperbolic",
+     "points": [
+      "Associated with Lobachevsky and Bolyai",
+      "Describes a space of negative curvature",
+      "Triangle angles sum to less than 180 degrees"
+     ]
+    },
+    {
+     "head": "Elliptic",
+     "points": [
+      "Developed within Riemann's framework",
+      "Describes a space of positive curvature",
+      "Triangle angles sum to more than 180 degrees"
+     ]
+    }
+   ],
+   "src": "Non-Euclidean geometry",
+   "narration": "Non-Euclidean geometry arises when the parallel postulate is replaced. Hyperbolic geometry is associated with Lobachevsky and Bolyai and describes a space of negative curvature. Elliptic geometry describes a space of positive curvature where no parallel lines exist."
+  },
+  {
+   "type": "bullets",
+   "title": "Analytic geometry",
+   "bullets": [
+    {
+     "term": "Coordinates",
+     "text": "Analytic geometry represents geometric figures using algebraic equations within a coordinate system."
+    },
+    {
+     "term": "Equations",
+     "text": "Lines, circles, and conic sections are described by polynomial equations."
+    },
+    {
+     "term": "Applied",
+     "text": "It forms the foundation for much of modern applied mathematics, physics, and engineering."
+    }
+   ],
+   "src": "Analytic geometry",
+   "narration": "Analytic geometry is also called coordinate geometry. It represents geometric figures using algebraic equations within a coordinate system. Lines, circles, and conic sections are described by polynomial equations, which links geometry with algebra."
+  },
+  {
+   "type": "bullets",
+   "title": "Differential geometry",
+   "bullets": [
+    {
+     "term": "Curvature",
+     "text": "Differential geometry examines properties such as curvature and geodesics."
+    },
+    {
+     "term": "Gauss",
+     "text": "Carl Friedrich Gauss made foundational contributions to the theory of surfaces."
+    },
+    {
+     "term": "Relativity",
+     "text": "It provides the mathematical language for Einstein's theory of general relativity."
+    }
+   ],
+   "src": "Differential geometry",
+   "narration": "Differential geometry applies techniques from calculus and linear algebra. It examines properties such as curvature and geodesics. Carl Friedrich Gauss made foundational contributions, and the field provides the language for Einstein's theory of general relativity."
+  },
+  {
+   "type": "definition",
+   "title": "Topology",
+   "term": "Topology",
+   "text": "A study of properties of space that are preserved under continuous deformations such as stretching and bending.",
+   "example": "Topology is sometimes described as rubber-sheet geometry.",
+   "src": "Topology",
+   "narration": "Topology is sometimes described as rubber-sheet geometry. It studies properties of space that are preserved under continuous deformations such as stretching and bending. Unlike metric geometry, topology does not depend on distance or angle measurements."
+  },
+  {
+   "type": "list",
+   "title": "Algebraic geometry",
+   "items": [
+    {
+     "label": "Varieties",
+     "text": "Solution sets of systems of polynomial equations are called algebraic varieties."
+    },
+    {
+     "label": "Fields",
+     "text": "Varieties are defined over fields such as the real numbers, complex numbers, or finite fields."
+    },
+    {
+     "label": "Developments",
+     "text": "Oscar Zariski, André Weil, and Alexander Grothendieck shaped the twentieth century field."
+    }
+   ],
+   "src": "Algebraic geometry",
+   "narration": "Algebraic geometry studies the geometric properties of solutions to systems of polynomial equations. These solution sets are called algebraic varieties. Major developments occurred in the twentieth century through the work of several mathematicians."
+  },
+  {
+   "type": "quiz",
+   "question": "What did Euclid's parallel postulate lead to when it was replaced?",
+   "answer": "Replacing the parallel postulate led to non-Euclidean geometry, with hyperbolic and elliptic forms.",
+   "choices": [
+    "Non-Euclidean geometry",
+    "Analytic geometry only",
+    "Topology only"
+   ],
+   "src": "Non-Euclidean geometry",
+   "narration": "Non-Euclidean geometry arises when the parallel postulate is replaced with an alternative assumption. Its forms include hyperbolic geometry and elliptic geometry. These discoveries showed that Euclidean space is not the only logically possible geometric structure."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Geometry concerns the shape, size, and relative position of figures.",
+    "Non-Euclidean and analytic geometry extended the classical Euclidean view.",
+    "Topology and algebraic geometry show how geometry links with algebra and space."
+   ],
+   "narration": "Geometry is a branch of mathematics concerned with the properties of space. The field grew from Euclidean work into non-Euclidean and analytic geometry. Topology and algebraic geometry extend these ideas further and link geometry with algebra."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:13",
+  "tries": 1
+ }
+}

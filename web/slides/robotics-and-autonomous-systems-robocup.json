@@ -1,0 +1,161 @@
+{
+ "v": 1,
+ "id": "robotics-and-autonomous-systems-robocup",
+ "title": "RoboCup",
+ "hook": "RoboCup is a robot football competition whose stated aim is a humanoid team that beats human world champions by 2050.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1997",
+     "label": "year RoboCup was founded"
+    },
+    {
+     "value": "2050",
+     "label": "target year for beating human world champions"
+    },
+    {
+     "value": "Nagoya",
+     "label": "location of the first competition"
+    }
+   ],
+   "narration": "RoboCup was founded in 1997. Its stated aim is that by 2050 autonomous humanoid robots will beat human world champions. The first competition was held in Nagoya, Japan."
+  },
+  {
+   "type": "timeline",
+   "title": "Origins and founding aims",
+   "events": [
+    {
+     "when": "1997",
+     "what": "Researchers organised the first competition in Nagoya, Japan"
+    },
+    {
+     "when": "1997",
+     "what": "Teams from more than a dozen countries took part"
+    },
+    {
+     "when": "2050",
+     "what": "The long-term goal is a team that defeats the latest FIFA World Cup winners"
+    }
+   ],
+   "src": "Origins and founding aims",
+   "narration": "RoboCup began in 1997 when researchers organised the first competition in Nagoya, Japan. Teams from more than a dozen countries took part. The long-term goal was announced from the start, aiming at FIFA World Cup winners by 2050."
+  },
+  {
+   "type": "list",
+   "title": "Leagues and robot designs",
+   "items": [
+    {
+     "label": "Standard Platform League",
+     "text": "Every team uses identical humanoid robots, so programming decides success."
+    },
+    {
+     "label": "Humanoid League",
+     "text": "Teams build their own bipedal robots that must get up after falling."
+    },
+    {
+     "label": "Small Size League",
+     "text": "Small wheeled robots move quickly over a tabletop field."
+    }
+   ],
+   "src": "Leagues and robot designs",
+   "narration": "The competition is divided into leagues that test different hardware and software problems. In the Standard Platform League every team uses identical humanoid robots. In the Humanoid League teams build their own bipedal robots."
+  },
+  {
+   "type": "process",
+   "title": "How a match works",
+   "steps": [
+    {
+     "head": "Autonomous play",
+     "text": "Robots play without remote control once the match begins."
+    },
+    {
+     "head": "Sensing",
+     "text": "Cameras or laser scanners locate the ball, teammates and opponents."
+    },
+    {
+     "head": "Communication",
+     "text": "Wireless links let teammates share information."
+    },
+    {
+     "head": "Referee",
+     "text": "A human referee can stop play for fouls or fallen robots."
+    }
+   ],
+   "src": "How a match works",
+   "narration": "Robots play without remote control once the match begins. Cameras or laser scanners locate the ball, teammates and opponents. Wireless communication lets teammates share information. A human referee can still stop play for fouls."
+  },
+  {
+   "type": "bullets",
+   "title": "Scientific results",
+   "bullets": [
+    {
+     "term": "computer vision",
+     "text": "RoboCup has produced advances in computer vision and real-time planning."
+    },
+    {
+     "term": "proceedings",
+     "text": "Teams publish code and methods in annual proceedings."
+    },
+    {
+     "term": "Robot Operating System",
+     "text": "Many teams use the Robot Operating System to manage sensor data."
+    }
+   ],
+   "src": "Scientific results",
+   "narration": "RoboCup has produced advances in computer vision, multi-agent coordination and real-time planning. Teams publish their code and methods in annual proceedings. Many teams use the Robot Operating System to manage sensor data."
+  },
+  {
+   "type": "compare",
+   "title": "The 2050 goal today",
+   "columns": [
+    {
+     "head": "Progress",
+     "points": [
+      "Humanoid robots still walk unsteadily",
+      "They struggle with bright sunlight and often miss the ball"
+     ]
+    },
+    {
+     "head": "Critics",
+     "points": [
+      "Say the goal is mainly a publicity device",
+      "Supporters say partial progress helps search and rescue"
+     ]
+    }
+   ],
+   "src": "The 2050 goal today",
+   "narration": "Progress has been slower than the founders expected. Humanoid robots still walk unsteadily and often miss the ball. Critics say the goal is mainly a publicity device, while supporters argue that partial progress improves robots."
+  },
+  {
+   "type": "quiz",
+   "question": "What is the stated 2050 goal of RoboCup?",
+   "choices": [
+    "A humanoid team beats human world champions",
+    "All matches are played in simulation",
+    "Robots replace human referees"
+   ],
+   "answer": "A team of autonomous humanoid robots should beat the human world champions under official football rules.",
+   "src": "The 2050 goal today",
+   "narration": "Think about the long-term aim of the competition. Autonomous humanoid robots should beat the human world champions under official football rules. The goal is a benchmark rather than a firm deadline."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "RoboCup is an international robotics competition where autonomous robots play football.",
+    "Matches test perception, coordination and decision-making in robots.",
+    "The 2050 goal remains a long-term benchmark for the field."
+   ],
+   "narration": "RoboCup is an international robotics competition where autonomous robots play football. Matches test perception, coordination and decision-making in robots. The 2050 goal remains a long-term benchmark for the field."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 01:18:56",
+  "tries": 1
+ }
+}

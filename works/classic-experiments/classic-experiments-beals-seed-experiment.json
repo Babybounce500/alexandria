@@ -1,0 +1,23 @@
+{
+ "id": "classic-experiments-beals-seed-experiment",
+ "title": "Beal's Seed Experiment",
+ "path": [
+  "Classic Experiments",
+  "Life Sciences",
+  "Beal's Seed Experiment"
+ ],
+ "tier": "normal",
+ "markdown": "Beal's Seed Experiment is one of the longest-running studies in biology. William James Beal buried twenty bottles of seeds at Michigan State University in 1879 to learn how long seeds can stay alive in soil. Bottles have been dug up at intervals ever since, and some seeds still germinate after more than 140 years underground.\n\n## The buried bottles\n\nBeal filled twenty narrow-necked glass bottles with a mixture of moist sand and seeds from twenty-one plant species, mostly common weeds such as common mullein, black mustard and redroot pigweed. He buried them mouth down in a row on the Michigan State campus so that rainwater could not collect inside. Each bottle held about a thousand seeds. He planned to dig up one bottle every five years, test which seeds could still sprout, and then rebury the rest. The experiment was meant to run for a century, but it has outlived that plan.\n\n## What the bottles showed\n\nWhen the first bottle was opened in 1884, most of the species still produced seedlings. By 1915, only a few kinds, including mullein and a goosefoot species, were still germinating. In the 1980 bottle, three species sprouted, including mullein and a species of Verbascum. The 2000 bottle yielded just one species, mullein, with about half its seeds still viable. In 2021 researchers opened another bottle and found that mullein seeds still germinated, along with a single seed of a different species that had not been seen in earlier openings. These results show that seed survival varies sharply between species and that some seeds can remain alive in soil for well over a century.\n\n## Why the timing changed\n\nThe original five-year schedule was abandoned after the early digs, and later openings were spaced farther apart. Bottles were opened in 1980, 2000 and 2021, roughly twenty years apart. The longer gaps were chosen partly because so few species remained alive that testing more often seemed unlikely to add much. The surviving bottles are now due to be opened at twenty-year intervals, with the next scheduled for 2041. The experiment has therefore lasted far longer than Beal intended, and its schedule has been shaped by what the earlier bottles revealed.\n\n## Care and criticism\n\nOpening a bottle exposes the remaining seeds to light, air and handling, so each dig is a one-time event that cannot be repeated on the same sample. Critics have noted that the bottles were not placed in a natural seed bank but in a specific soil and depth on a university campus, so the results may not apply to all fields or climates. The original records do not give exact counts for every species in every bottle, which makes precise comparisons difficult. When a species fails to appear, researchers cannot always tell whether its seeds died or simply failed to germinate under the test conditions used.\n\n## The experiment today\n\nThe study is still run by botanists at Michigan State University, and it is often cited as evidence that weed seeds can persist in soil for decades, which matters for farmers trying to clear fields. Modern teams have added genetic checks and careful controls for moisture and temperature during the germination tests. The remaining bottles are kept in a secret location on campus to prevent disturbance. When the last bottle is opened, the experiment will end, but its central finding—that some seeds outlive the person who buried them—will remain.",
+ "related": [
+  "Park Grass Experiment",
+  "E. coli Long-Term Evolution Experiment",
+  "Nigella Seed"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/science-method",
+ "created": "2026-12-27 21:58:00",
+ "gate_problems": []
+}

@@ -1,0 +1,165 @@
+{
+ "v": 1,
+ "id": "physics-fluid-dynamics",
+ "title": "Fluid Dynamics",
+ "hook": "Fluid dynamics studies the motion of liquids and gases and the forces acting upon them.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "Reynolds",
+     "label": "number comparing inertial forces to viscous forces"
+    },
+    {
+     "value": "Mach",
+     "label": "number comparing flow speed to the speed of sound"
+    },
+    {
+     "value": "Prandtl",
+     "label": "boundary layer concept introduced by Ludwig Prandtl"
+    }
+   ],
+   "narration": "The field is anchored by a few key ideas. The Reynolds number compares inertial forces to viscous forces. The Mach number compares flow speed to the speed of sound. Ludwig Prandtl introduced the boundary layer concept in the early twentieth century."
+  },
+  {
+   "type": "bullets",
+   "title": "Fundamental equations",
+   "bullets": [
+    {
+     "term": "conservation of mass, momentum, and energy",
+     "text": "The mathematical foundation of fluid dynamics."
+    },
+    {
+     "term": "Navier-Stokes equations",
+     "text": "Describe how the velocity field evolves in response to pressure, viscous forces, and body forces."
+    },
+    {
+     "term": "continuity equation",
+     "text": "Enforces mass conservation across the boundaries of a control volume."
+    }
+   ],
+   "src": "Fundamental equations",
+   "narration": "The mathematical foundation rests on the conservation of mass, momentum, and energy. For a Newtonian fluid, the Navier-Stokes equations describe how the velocity field evolves in response to pressure, viscous forces, and external body forces such as gravity. The continuity equation enforces mass conservation across a control volume."
+  },
+  {
+   "type": "compare",
+   "title": "Flow regimes and dimensionless numbers",
+   "columns": [
+    {
+     "head": "Laminar flow",
+     "points": [
+      "smooth, orderly motion with minimal mixing",
+      "fluid layers move parallel to one another"
+     ]
+    },
+    {
+     "head": "Turbulent flow",
+     "points": [
+      "chaotic fluctuations and eddies",
+      "enhanced momentum and heat transfer"
+     ]
+    }
+   ],
+   "src": "Flow regimes and dimensionless numbers",
+   "narration": "Fluid motion is commonly classified into regimes based on inertial and viscous effects. Laminar flow is characterized by smooth, orderly motion with minimal mixing. Turbulent flow involves chaotic fluctuations, eddies, and enhanced momentum and heat transfer. The Reynolds number predicts the transition between these regimes."
+  },
+  {
+   "type": "definition",
+   "title": "Viscous and inviscid flow",
+   "term": "Inviscid flow",
+   "text": "Neglects viscosity entirely and is governed by the Euler equations.",
+   "src": "Viscous and inviscid flow",
+   "narration": "Inviscid flow theory neglects viscosity entirely and is governed by the Euler equations. In many practical situations, viscous effects are confined to thin boundary layers adjacent to solid surfaces. Viscous flow must account for shear stresses and no-slip conditions at solid walls."
+  },
+  {
+   "type": "bullets",
+   "title": "Compressible flow",
+   "bullets": [
+    {
+     "term": "shock waves",
+     "text": "Normal and oblique shocks model abrupt changes in pressure, temperature, and density."
+    },
+    {
+     "term": "choking",
+     "text": "Choking in nozzles is a phenomenon absent in incompressible flow."
+    },
+    {
+     "term": "Mach number",
+     "text": "Determines whether compressibility can be ignored."
+    }
+   ],
+   "src": "Compressible flow",
+   "narration": "When fluid density changes significantly during motion, the flow is termed compressible. Compressible flow introduces shock waves, expansion fans, and choking in nozzles. The Mach number determines whether compressibility can be ignored. Applications include supersonic aircraft, rocket nozzles, and high-speed wind tunnels."
+  },
+  {
+   "type": "list",
+   "title": "Measurement and computational methods",
+   "items": [
+    {
+     "label": "Particle image velocimetry",
+     "text": "Tracks seeded tracer particles illuminated by laser sheets."
+    },
+    {
+     "label": "Hot-wire anemometry",
+     "text": "Measures velocity fluctuations using a heated wire whose resistance changes with cooling."
+    },
+    {
+     "label": "Computational fluid dynamics",
+     "text": "Solves the governing equations on discrete grids."
+    }
+   ],
+   "src": "Measurement and computational methods",
+   "narration": "Experimental fluid dynamics employs techniques to visualize and quantify flow fields. Particle image velocimetry tracks seeded tracer particles illuminated by laser sheets. Hot-wire anemometry measures velocity fluctuations using a heated wire. Computational fluid dynamics solves the governing equations on discrete grids."
+  },
+  {
+   "type": "bullets",
+   "title": "Applications",
+   "bullets": [
+    {
+     "term": "aerospace engineering",
+     "text": "Informs wing and fuselage shaping to manage lift, drag, and stability."
+    },
+    {
+     "term": "blood flow",
+     "text": "Biomedical researchers use fluid dynamics to model blood flow in arteries."
+    },
+    {
+     "term": "weather",
+     "text": "Meteorology and oceanography rely on fluid dynamic principles to predict weather patterns."
+    }
+   ],
+   "src": "Applications",
+   "narration": "Fluid dynamics underpins the design of systems across engineering and the natural sciences. In aerospace engineering, it informs wing and fuselage shaping to manage lift, drag, and stability. Biomedical researchers use it to model blood flow in arteries. Meteorology and oceanography rely on it to predict weather patterns and ocean circulation."
+  },
+  {
+   "type": "quiz",
+   "question": "The Reynolds number compares which two effects?",
+   "choices": [
+    "inertial forces and viscous forces",
+    "pressure and gravity",
+    "density and temperature"
+   ],
+   "answer": "Inertial forces and viscous forces.",
+   "src": "Flow regimes and dimensionless numbers",
+   "narration": "The Reynolds number compares inertial forces to viscous forces and helps predict the transition between laminar and turbulent flow. Laminar flow is smooth and orderly, while turbulent flow involves chaotic fluctuations. The question asks which two effects the Reynolds number compares."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "the Navier-Stokes equations describe how fluid velocity evolves under pressure and viscous forces",
+    "viscous effects are often confined to thin boundary layers near solid surfaces",
+    "compressible flow brings shock waves and choking in nozzles at high speeds"
+   ],
+   "narration": "Fluid dynamics is a branch of physics concerned with the motion of fluids, including liquids and gases. The Navier-Stokes equations describe how the velocity field of a fluid evolves. Viscous effects often stay confined to thin boundary layers near surfaces. Applications range from aerospace engineering to meteorology and oceanography."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:43",
+  "tries": 1
+ }
+}

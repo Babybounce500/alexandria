@@ -1,0 +1,27 @@
+{
+ "id": "film-history-and-classics-a-trip-to-the-moon",
+ "title": "A Trip to the Moon",
+ "path": [
+  "Film History and Classics",
+  "Silent Era",
+  "A Trip to the Moon"
+ ],
+ "tier": "normal",
+ "markdown": "A Trip to the Moon is a French silent film made by Georges Méliès and released in 1902. It runs about fourteen minutes and follows a group of astronomers who travel to the Moon, meet its inhabitants and return to Earth. The image of a rocket lodged in the Moon's eye is one of the best-known pictures in early cinema.\n\n## Making the film\n\nGeorges Méliès was a former stage magician who ran a studio in Montreuil, near Paris. He wrote, directed, photographed and starred in the film, playing Professor Barbenfouillis. The production cost ten thousand francs, a large sum for a short film at the time. Méliès built painted sets, sewed costumes and used stage machinery to create the Moon's surface and the Selenites who live there. The film was shot in 1902 and released through Méliès's Star Film Company.\n\n## The story on screen\n\nSix astronomers travel to the Moon inside a bullet-shaped capsule fired from a giant cannon. The capsule lands in the eye of the Moon's face. On the surface the astronomers sleep under the Earthrise, are captured by insect-like Selenites and escape back to their capsule. They push it over the edge of the Moon, fall through space and splash down in the ocean, where a ship rescues them. The film ends with a celebration and a statue of the astronomer.\n\n## Tricks and technique\n\nMéliès used stop substitution, in which the camera stops, an object or actor is changed, and filming restarts so that a person or thing appears to vanish or transform. He also used dissolves, painted backdrops and stage machinery. The Moon's face was a painted set piece, and the capsule's arrival in its eye was timed with a cut. These methods came from theatre and magic rather than from the camera alone.\n\n## Copies, colour and loss\n\nThe film was distributed in black-and-white prints and also in a hand-coloured version, with colours painted frame by frame. Unauthorised copies spread quickly in the United States, where Edison's company duplicated it without paying Méliès. A hand-coloured print was thought lost until a copy was found in Spain and restored in the early 2010s. The original negative does not survive.\n\n## Influence and reputation\n\nThe film was shown at fairs and music halls and helped establish narrative film as entertainment. Later filmmakers copied its trick shots and its sense of spectacle. It is often named among the first science-fiction films, though it belongs to a tradition of stage fantasy rather than to scientific prediction. Méliès went bankrupt in the 1910s, and his reputation was revived by film historians in the 1920s and 1930s.",
+ "related": [
+  "From the Earth to the Moon",
+  "The Great Train Robbery (1903 Film)",
+  "Battleship Potemkin",
+  "Nosferatu",
+  "Moon"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/work-text",
+ "created": "2026-12-27 23:49:31",
+ "gate_problems": []
+}

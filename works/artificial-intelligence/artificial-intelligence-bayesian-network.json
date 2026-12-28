@@ -1,0 +1,23 @@
+{
+ "id": "artificial-intelligence-bayesian-network",
+ "title": "Bayesian network",
+ "path": [
+  "Artificial Intelligence",
+  "Bayesian network"
+ ],
+ "tier": "normal",
+ "markdown": "A Bayesian network is a graphical model that represents uncertain knowledge as a set of variables and the probabilistic dependencies between them. Each node stands for a variable, and each arrow shows a direct influence from one variable to another. The model belongs to artificial intelligence and to the study of reasoning under uncertainty.\n\n## Variables and conditional probabilities\n\nA node can represent any quantity that takes different values, such as whether a patient has a disease, whether a sensor reports a fault, or whether a road is wet. Each node carries a conditional probability table that gives the chance of each value for that variable once the values of its parents are known. A node with no parents holds a prior probability, which states how likely each value is before any other information arrives. The arrows must not form a loop, so the graph is acyclic. This restriction keeps the calculations finite and lets the model be read as a sequence of causes and effects rather than a circle of mutual influence.\n\n## A worked example\n\nConsider three nodes: Rain, Sprinkler and Wet Grass. Rain and Sprinkler each have an arrow to Wet Grass, because both can make the grass wet. Rain has no parents, so it holds a prior probability such as a twenty percent chance of rain on any day. Sprinkler also holds a prior, perhaps a forty percent chance that it runs on a given day. Wet Grass holds a conditional table with four rows, one for each combination of Rain and Sprinkler. If neither is active, the chance of wet grass is near zero; if both are active, the chance is near one. Once an observer sees that the grass is wet, the network can update the probability that it rained, while taking into account that the sprinkler might explain the wetness instead.\n\n## Updating beliefs with evidence\n\nWhen evidence arrives at one node, the change spreads through the graph to connected nodes. If the grass is observed to be wet, the probability of rain rises, and the probability of the sprinkler running also rises. If it is then learned that it did rain, the probability that the sprinkler was on falls, because rain already explains the wet grass. This pattern is called explaining away: one cause reduces the need to invoke another. The calculations follow Bayes' rule, named after the eighteenth-century minister and statistician Thomas Bayes, which turns the probability of evidence given a cause into the probability of a cause given the evidence. Exact computation grows difficult as the graph becomes larger, so many systems use approximation methods that sample likely states rather than enumerating every possibility.\n\n## Where the models are used\n\nMedical diagnosis systems use Bayesian networks to combine symptoms, test results and patient history into probabilities for different diseases. A network for troubleshooting printers or engines starts from observed faults and ranks the most likely broken parts. In genetics, nodes represent genes and their interactions, and the network estimates the chance of inheriting a condition. Financial models use the same structure to assess credit risk from income, debt and payment history. Each application differs in the variables it chooses, but all share the same mechanics: encode dependencies once, then enter evidence and read off updated probabilities.\n\n## Limits and misunderstandings\n\nThe arrows in a Bayesian network do not always mean that one variable physically causes another; they mark statistical dependence, and a wrong arrow can produce misleading results. Building the conditional tables requires many probability estimates, which experts may disagree about or may not have at all. Learning the structure and the numbers from data is possible, but with many variables the number of possible graphs grows extremely fast. A Bayesian network is also not a neural network: it contains no layers of artificial neurons and no training by gradient descent. Its strength is transparent reasoning with uncertainty, not pattern recognition in images or sound.",
+ "related": [
+  "Semantic network",
+  "Graph database"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-28 01:04:50",
+ "gate_problems": []
+}

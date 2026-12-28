@@ -1,0 +1,27 @@
+{
+ "id": "privacy-security-standards-and-it-governance-general-data-protection-regulation",
+ "title": "General Data Protection Regulation",
+ "path": [
+  "Privacy, Security Standards and IT Governance",
+  "General Data Protection Regulation"
+ ],
+ "tier": "normal",
+ "markdown": "The General Data Protection Regulation is a European Union law that sets rules for how organisations collect, store and use personal data, meaning any information that identifies or could identify a living person. It took effect on 25 May 2018 and replaced the Data Protection Directive of 1995. The regulation applies to any organisation that processes data about people in the EU, regardless of where the organisation is based. Its stated aim is to give individuals control over their own data and to harmonise data protection across the member states.\n\n## Legal scope and obligations\n\nThe regulation applies to controllers, who decide why and how personal data is processed, and to processors, who act on their behalf. Controllers must have a lawful basis for processing, such as consent, a contract or a legitimate interest, and they must keep records of their activities. They must inform individuals about what data they hold and why. Organisations must appoint a data protection officer if their core activities involve large-scale monitoring or sensitive data, such as health records or information about criminal convictions. Public authorities are generally required to appoint one.\n\n## Rights of individuals\n\nPeople whose data is processed have several enforceable rights. They may ask for a copy of their data, request correction of inaccurate information, or demand erasure in certain circumstances, a provision often called the right to be forgotten. They may also object to processing for direct marketing and may receive their data in a commonly used format to move it to another service. Organisations must respond to such requests within one month, with a possible two-month extension for complex cases. If a request is refused, the organisation must explain why and tell the person how to complain to a supervisory authority.\n\n## Enforcement and penalties\n\nEach EU member state has an independent supervisory authority that can investigate complaints, order changes and impose fines. The European Data Protection Board coordinates guidance across the Union. Penalties can reach 20 million euros or four per cent of an organisation's total worldwide annual turnover, whichever is higher, for the most serious infringements. In 2021, Ireland's Data Protection Commission fined Amazon Europe Core 746 million euros over advertising practices. In 2023, Ireland fined Meta Platforms Ireland 1.2 billion euros for transferring Facebook users' data to the United States without adequate safeguards, one of the largest penalties issued under the regulation.\n\n## Transfers outside the EU\n\nPersonal data may be sent to countries outside the European Economic Area only if the European Commission has decided that the country offers an adequate level of protection, or if the exporter uses approved safeguards such as standard contractual clauses or binding corporate rules. The Court of Justice of the European Union struck down the EU-US Privacy Shield framework in July 2020 in the case brought by Maximilian Schrems against Facebook Ireland, ruling that United States surveillance law did not give EU citizens sufficient protection. Companies transferring data to the United States now rely on the EU-US Data Privacy Framework, adopted by the Commission in July 2023, or on contractual clauses supplemented by risk assessments.\n\n## Criticism and effect\n\nBusiness groups have said the regulation imposes heavy paperwork, particularly on small companies, and that some rules are unclear. Privacy advocates argue that enforcement has been uneven, with some member states acting faster than others. Since 2018, the regulation has influenced laws in other countries, including Brazil's Lei Geral de Proteção de Dados and similar statutes in India and California. It has also made privacy notices and cookie banners a routine part of online life across the European Union.",
+ "related": [
+  "Data Protection Law",
+  "Data Protection Directive",
+  "Personal data",
+  "Data anonymization",
+  "Data minimisation",
+  "Data broker"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/work-text",
+ "created": "2026-12-28 01:03:08",
+ "gate_problems": []
+}

@@ -1,0 +1,27 @@
+{
+ "id": "bicycles-and-cycling-velomobile",
+ "title": "Velomobile",
+ "path": [
+  "Bicycles and Cycling",
+  "Machines",
+  "Velomobile"
+ ],
+ "tier": "normal",
+ "markdown": "A velomobile is a human-powered vehicle enclosed in an aerodynamic shell, usually with three wheels and a recumbent seat. The rider pedals inside a fairing that cuts wind resistance, making it faster than an ordinary bicycle for the same effort. It belongs to the family of human-powered vehicles and is used mainly for commuting and touring.\n\n## Body, wheels and drive\n\nMost velomobiles have two wheels at the front and one at the rear, though some reverse the layout. The shell, often made of fibreglass or carbon fibre, covers the rider from head to toe and smooths the airflow around the body. A recumbent seat places the rider in a reclined position, with pedals ahead instead of below. Power reaches the wheels through a chain or belt drive, sometimes with a hub gear or derailleur. Steering works through handlebars linked to the front wheels, while brakes act on all three wheels in many models. The low centre of gravity helps stability, but the wide shell makes the vehicle awkward in narrow spaces.\n\n## From velocars to modern shells\n\nThe idea dates to the 1930s, when the French company Mochet built the Velocar, a faired three-wheeled bicycle that won races against conventional machines. After the Second World War, interest faded as cars became cheap. In the 1970s, Dutch and British enthusiasts revived the concept, building lightweight shells over standard bicycle frames. The Dutch company Leitra began series production in the 1980s, followed by German makers such as Quest and Italian firms including Milan. These later models used moulded composite bodies and multi-speed gearing. No single person invented the velomobile; it emerged through decades of experiments by small workshops and individual builders.\n\n## Building and buying one\n\nSmall firms still build most velomobiles by hand, laying fibreglass over a mould and fitting standard bicycle components. A new machine typically costs several thousand euros, putting it beyond the price of an ordinary bicycle but below that of a car. Some owners assemble kits themselves. Because production runs are small, spare parts can be hard to find, and waiting lists of several months are common. The vehicle suits people with long commutes who want protection from rain and wind, though loading groceries or luggage takes more effort than on a cargo bike.\n\n## Riding it\n\nThe fairing reduces drag so strongly that a fit rider can cruise at 30 to 40 kilometres per hour on flat roads, well above the speed of a road bicycle. The enclosed cabin keeps out rain and cold, but it also traps body heat, so riding in summer can be uncomfortable without vents. Visibility is limited by small windows or mirrors, and the low height makes the rider harder for car drivers to see. On hills, the extra weight of the shell cancels much of the aerodynamic gain, and the vehicle is slower than a racing bicycle uphill. In strong crosswinds, the broad body can push the machine sideways, which takes practice to manage.\n\n## Successors and relatives\n\nElectric assistance has been added to some models, giving a motor that helps on hills and into the wind. Cargo bikes carry more load but lack the fairing, while recumbent tricycles offer the same seating position without the shell. The velomobile remains a niche vehicle, used by enthusiasts rather than replacing the bicycle for most people.",
+ "related": [
+  "Fixed-Gear Bicycle",
+  "Safety Bicycle",
+  "Cycle Rickshaw",
+  "Tandem Bicycle",
+  "Mountain Bike",
+  "Cargo Bike",
+  "Velocipede"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:10:38",
+ "gate_problems": []
+}

@@ -1,0 +1,149 @@
+{
+ "v": 1,
+ "id": "islands-torcello",
+ "title": "Torcello",
+ "hook": "Torcello was once the religious centre of the northern lagoon before Venice grew larger.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "639",
+     "label": "year the island had a bishopric"
+    },
+    {
+     "value": "1111",
+     "label": "year the bishop's seat moved to Murano"
+    },
+    {
+     "value": "0.17",
+     "label": "square kilometres the island covers"
+    },
+    {
+     "value": "ten",
+     "label": "kilometres north-east of Venice"
+    },
+    {
+     "value": "dozen",
+     "label": "permanent residents in the early 2020s"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "From refuge to bishopric",
+   "events": [
+    {
+     "when": "fifth and sixth centuries",
+     "what": "people moved to Torcello to escape invading armies"
+    },
+    {
+     "when": "639",
+     "what": "the island had a bishopric"
+    },
+    {
+     "when": "1111",
+     "what": "the bishop's seat moved to Murano"
+    },
+    {
+     "when": "early 2020s",
+     "what": "about a dozen permanent residents lived on the island"
+    }
+   ],
+   "src": "From refuge to bishopric"
+  },
+  {
+   "type": "bullets",
+   "title": "The island today",
+   "bullets": [
+    {
+     "term": "Torcello",
+     "text": "Torcello covers about 0.17 square kilometres."
+    },
+    {
+     "term": "walkway",
+     "text": "A single paved walkway runs from the landing stage to the main square."
+    },
+    {
+     "term": "climate",
+     "text": "The climate is that of the northern Adriatic."
+    }
+   ],
+   "src": "The island today"
+  },
+  {
+   "type": "definition",
+   "title": "Santa Maria Assunta",
+   "term": "Santa Maria Assunta",
+   "text": "The cathedral was founded in 639 and rebuilt in its present form in the eleventh century.",
+   "example": "Its apse mosaic shows a standing Virgin and Child above a row of apostles.",
+   "src": "Santa Maria Assunta"
+  },
+  {
+   "type": "list",
+   "title": "Santa Fosca and the museum",
+   "items": [
+    {
+     "label": "Santa Fosca",
+     "text": "Built in the eleventh and twelfth centuries in honour of a martyr."
+    },
+    {
+     "label": "Attila's Chair",
+     "text": "A stone throne on the small square with no connection to the Hunnic ruler."
+    },
+    {
+     "label": "provincial museum",
+     "text": "Occupies two fourteenth-century palace buildings facing the square."
+    }
+   ],
+   "src": "Santa Fosca and the museum"
+  },
+  {
+   "type": "bullets",
+   "title": "Boats, birds and care",
+   "bullets": [
+    {
+     "term": "water bus",
+     "text": "Visitors arrive by water bus from Venice, Burano or Murano."
+    },
+    {
+     "term": "herons",
+     "text": "Birdlife includes herons and egrets in the marshes."
+    },
+    {
+     "term": "churches",
+     "text": "The churches are maintained by the local parish and the Italian state."
+    }
+   ],
+   "src": "Boats, birds and care"
+  },
+  {
+   "type": "quiz",
+   "question": "Why did Torcello gradually lose importance after the bishop's seat moved to Murano?",
+   "choices": [
+    "Because malaria and silting made it less healthy and harder to reach",
+    "Because the cathedral was destroyed by invading armies",
+    "Because the water bus stopped running from Venice",
+    "Because the provincial museum moved to Burano"
+   ],
+   "answer": "Malaria and the silting of the surrounding channels made the island less healthy and harder to reach, so most residents left over the following centuries.",
+   "src": "From refuge to bishopric"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Torcello was once the religious centre of the northern lagoon before Venice grew larger.",
+    "Its early medieval churches, Santa Maria Assunta and Santa Fosca, still stand on a quiet island.",
+    "Today only about a dozen permanent residents live there, reached by water bus."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:44:02",
+  "tries": 2
+ }
+}

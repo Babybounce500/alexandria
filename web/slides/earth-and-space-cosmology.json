@@ -1,0 +1,175 @@
+{
+ "v": 1,
+ "id": "earth-and-space-cosmology",
+ "title": "Cosmology",
+ "hook": "Cosmology studies the origin, evolution, structure, and eventual fate of the universe.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1929",
+     "label": "Edwin Hubble observed that galaxies are receding from Earth"
+    },
+    {
+     "value": "1965",
+     "label": "Arno Penzias and Robert Wilson discovered the cosmic microwave background"
+    },
+    {
+     "value": "Ptolemy",
+     "label": "Claudius Ptolemy proposed the geocentric model"
+    }
+   ],
+   "narration": "The facts below mark key moments in cosmology. In 1929, Edwin Hubble observed that galaxies are receding from Earth. In 1965, Arno Penzias and Robert Wilson discovered the cosmic microwave background radiation. Claudius Ptolemy championed the geocentric model for over a millennium."
+  },
+  {
+   "type": "bullets",
+   "title": "Historical development",
+   "bullets": [
+    {
+     "term": "Ptolemy",
+     "text": "The geocentric model of Claudius Ptolemy dominated Western thought for over a millennium."
+    },
+    {
+     "term": "Copernicus",
+     "text": "Nicolaus Copernicus proposed a heliocentric system in the sixteenth century."
+    },
+    {
+     "term": "Newton",
+     "text": "Isaac Newton provided the first physical framework for large-scale celestial motion."
+    },
+    {
+     "term": "Einstein",
+     "text": "Albert Einstein described gravity as the curvature of space-time."
+    }
+   ],
+   "src": "Historical development",
+   "narration": "The geocentric model of Claudius Ptolemy dominated Western thought for over a millennium. Nicolaus Copernicus proposed a heliocentric system in the sixteenth century. Isaac Newton provided the first physical framework for large-scale celestial motion. Albert Einstein described gravity as the curvature of space-time."
+  },
+  {
+   "type": "bullets",
+   "title": "The Big Bang model",
+   "bullets": [
+    {
+     "term": "cosmic inflation",
+     "text": "The early universe underwent a period of rapid expansion called cosmic inflation."
+    },
+    {
+     "term": "nucleosynthesis",
+     "text": "Within a few minutes, nucleosynthesis produced light elements such as hydrogen, helium, and lithium."
+    },
+    {
+     "term": "cosmic microwave background",
+     "text": "The cosmic microwave background radiation is interpreted as residual heat from this early phase."
+    }
+   ],
+   "src": "The Big Bang model",
+   "narration": "The early universe underwent a period of rapid expansion called cosmic inflation. Within a few minutes, nucleosynthesis produced light elements such as hydrogen, helium, and lithium. The cosmic microwave background radiation is interpreted as residual heat from this early phase. The model successfully predicts the observed abundances of light elements."
+  },
+  {
+   "type": "list",
+   "title": "Composition of the universe",
+   "items": [
+    {
+     "label": "Dark matter",
+     "text": "Dark matter does not emit, absorb, or reflect electromagnetic radiation."
+    },
+    {
+     "label": "Dark energy",
+     "text": "Dark energy is a hypothetical form of energy inferred from observations of distant supernovae."
+    },
+    {
+     "label": "Candidates",
+     "text": "Candidates for dark matter include weakly interacting massive particles and axions."
+    }
+   ],
+   "src": "Composition of the universe",
+   "narration": "Dark matter does not emit, absorb, or reflect electromagnetic radiation. Dark energy is a hypothetical form of energy inferred from observations of distant supernovae. Candidates for dark matter include weakly interacting massive particles and axions. Dark energy is often represented by the cosmological constant introduced by Einstein."
+  },
+  {
+   "type": "bullets",
+   "title": "Large-scale structure",
+   "bullets": [
+    {
+     "term": "cosmic web",
+     "text": "On the largest scales, matter is organized into a cosmic web of filaments, clusters, and voids."
+    },
+    {
+     "term": "redshift surveys",
+     "text": "The study of this structure relies on redshift surveys that map millions of galaxies."
+    },
+    {
+     "term": "temperature fluctuations",
+     "text": "Measurements of the cosmic microwave background reveal small temperature fluctuations."
+    }
+   ],
+   "src": "Large-scale structure",
+   "narration": "On the largest scales, matter is organized into a cosmic web of filaments, clusters, and voids. The study of this structure relies on redshift surveys that map millions of galaxies. Measurements of the cosmic microwave background reveal small temperature fluctuations. These variations seeded the formation of all later structures."
+  },
+  {
+   "type": "bullets",
+   "title": "Observational methods and theoretical tools",
+   "bullets": [
+    {
+     "term": "Type Ia supernovae",
+     "text": "Type Ia supernovae serve as standard candles for measuring cosmic distances."
+    },
+    {
+     "term": "Friedmann-Lemaître-Robertson-Walker",
+     "text": "The Friedmann-Lemaître-Robertson-Walker metric assumes that the universe is homogeneous and isotropic."
+    }
+   ],
+   "src": "Observational methods and theoretical tools",
+   "narration": "Type Ia supernovae serve as standard candles for measuring cosmic distances. The Friedmann-Lemaître-Robertson-Walker metric assumes that the universe is homogeneous and isotropic on large scales. Cosmologists use optical and radio telescopes, space-based observatories, and detectors for neutrinos and gravitational waves."
+  },
+  {
+   "type": "bullets",
+   "title": "Open questions",
+   "bullets": [
+    {
+     "term": "dark matter",
+     "text": "The nature of dark matter and dark energy is unknown."
+    },
+    {
+     "term": "cosmic inflation",
+     "text": "The initial conditions of the universe, including the mechanism of cosmic inflation, are not fully understood."
+    },
+    {
+     "term": "horizon problem",
+     "text": "The horizon problem, flatness problem, and monopole problem motivated inflationary theory."
+    }
+   ],
+   "src": "Open questions",
+   "narration": "The nature of dark matter and dark energy is unknown. The initial conditions of the universe, including the mechanism of cosmic inflation, are not fully understood. The horizon problem, flatness problem, and monopole problem motivated the development of inflationary theory. Current observations favor an accelerating expansion."
+  },
+  {
+   "type": "quiz",
+   "question": "The expansion of the universe is inferred to accelerate from observations of which objects?",
+   "choices": [
+    "distant supernovae",
+    "nearby planets",
+    "ocean tides"
+   ],
+   "answer": "Dark energy is inferred from observations of distant supernovae indicating that the expansion of the universe is accelerating.",
+   "src": "Composition of the universe",
+   "narration": "Dark energy is inferred from observations of distant supernovae indicating accelerating expansion. Type Ia supernovae also serve as standard candles for measuring cosmic distances. The ultimate fate of the universe depends on the properties of dark energy and the overall geometry of space-time."
+  },
+  {
+   "type": "summary",
+   "title": "Key takeaways",
+   "points": [
+    "Cosmology studies the origin, evolution, structure, and eventual fate of the universe.",
+    "Dark matter and dark energy account for the remainder of the energy density.",
+    "The Big Bang model describes a universe that began from an extremely hot, dense state."
+   ],
+   "narration": "Cosmology studies the origin, evolution, structure, and eventual fate of the universe. Dark matter and dark energy account for the remainder of the energy density. The Big Bang model describes a universe that began from an extremely hot, dense state. Observations of the cosmic microwave background support this picture."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:41",
+  "tries": 1
+ }
+}

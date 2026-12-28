@@ -1,0 +1,233 @@
+{
+ "v": 1,
+ "id": "frontier-physics-experiments-first-observation-of-gravitational-waves",
+ "title": "First observation of gravitational waves",
+ "hook": "On 14 September 2015, the Laser Interferometer Gravitational-Wave Observatory detected gravitational waves for the first time",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "14",
+     "label": "On September 2015, the Laser Interferometer"
+    },
+    {
+     "value": "1916",
+     "label": "Albert Einstein made in and opened a new way"
+    },
+    {
+     "value": "3,000",
+     "label": "were separated by about kilometres so that a genuine"
+    },
+    {
+     "value": "2002",
+     "label": "science runs began in without a detection"
+    },
+    {
+     "value": "12",
+     "label": "first observing run on September 2015"
+    }
+   ],
+   "narration": "On 14 September 2015, the Laser Interferometer Gravitational-Wave Observatory detected gravitational waves for the first time. The waves came from two black holes spiralling into each other about 1.3 billion light-years away, and they reached Earth as a passing ripple in space-time."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "First observation of gravitational waves",
+   "text": "On 14 September 2015, the Laser Interferometer Gravitational-Wave Observatory detected gravitational waves for the first time",
+   "src": "",
+   "narration": "On 14 September 2015, the Laser Interferometer Gravitational-Wave Observatory detected gravitational waves for the first time. The waves came from two black holes spiralling into each other about 1.3 billion light-years away, and they reached Earth as a passing ripple in space-time."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "2015",
+     "what": "On 14 September 2015, the Laser Interferometer Gravitational-Wave Observatory detected gravitational waves for the first time"
+    },
+    {
+     "when": "1916",
+     "what": "The observation confirmed a prediction Albert Einstein made in 1916 and opened a new way of studying the…"
+    },
+    {
+     "when": "2002",
+     "what": "Construction finished in the late 1990s, and initial science runs began in 2002 without a detection"
+    },
+    {
+     "when": "2016",
+     "what": "The collaboration announced the discovery on 11 February 2016, publishing the result in Physical Review Letters"
+    },
+    {
+     "when": "2017",
+     "what": "In 2017 the Nobel Prize in Physics went to Rainer Weiss, Barry Barish and Kip Thorne for decisive…"
+    }
+   ],
+   "narration": "On 14 September 2015, the Laser Interferometer Gravitational-Wave Observatory detected gravitational waves for the first time. The waves came from two black holes spiralling into each other about 1.3 billion light-years away, and they reached Earth as a passing ripple in space-time."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "September",
+     "text": "On 14 September 2015, the Laser Interferometer Gravitational-Wave Observatory detected gravitational waves for the first time"
+    },
+    {
+     "term": "light-years",
+     "text": "The waves came from two black holes spiralling into each other about 1.3 billion light-years away…"
+    },
+    {
+     "term": "Albert Einstein",
+     "text": "The observation confirmed a prediction Albert Einstein made in 1916 and opened a new way of studying the universe"
+    }
+   ],
+   "src": "",
+   "narration": "On 14 September 2015, the Laser Interferometer Gravitational-Wave Observatory detected gravitational waves for the first time. The waves came from two black holes spiralling into each other about 1.3 billion light-years away, and they reached Earth as a passing ripple in space-time."
+  },
+  {
+   "type": "bullets",
+   "title": "The long wait for a ripple",
+   "bullets": [
+    {
+     "term": "Einstein",
+     "text": "Einstein proposed gravitational waves in his general theory of relativity, describing them as distortions in space-time that travel at light speed"
+    },
+    {
+     "term": "mathematical",
+     "text": "For decades physicists debated whether they were real physical effects or mathematical artefacts"
+    },
+    {
+     "term": "Joseph Weber",
+     "text": "Joseph Weber built the first resonant-mass detectors in the 1960s, but his claimed detections were not confirmed"
+    },
+    {
+     "term": "Massachusetts Institute of Technology",
+     "text": "By the 1970s, researchers at the Massachusetts Institute of Technology and the California Institute of Technology began designing laser interferometers…"
+    }
+   ],
+   "src": "The long wait for a ripple",
+   "narration": "Einstein proposed gravitational waves in his general theory of relativity, describing them as distortions in space-time that travel at light speed. For decades physicists debated whether they were real physical effects or mathematical artefacts."
+  },
+  {
+   "type": "bullets",
+   "title": "Building two observatories",
+   "bullets": [
+    {
+     "term": "LIGO",
+     "text": "The National Science Foundation funded construction of two identical LIGO observatories, one near Hanford, Washington, and the other near Livingston, Louisiana"
+    },
+    {
+     "term": "Each",
+     "text": "Each had arms four kilometres long, enclosed in vacuum tubes to keep air from disturbing the laser beams"
+    },
+    {
+     "term": "3,000",
+     "text": "The sites were separated by about 3,000 kilometres so that a genuine wave would arrive at both detectors with a measurable delay…"
+    },
+    {
+     "term": "Construction",
+     "text": "Construction finished in the late 1990s, and initial science runs began in 2002 without a detection"
+    }
+   ],
+   "src": "Building two observatories",
+   "narration": "The National Science Foundation funded construction of two identical LIGO observatories, one near Hanford, Washington, and the other near Livingston, Louisiana. Each had arms four kilometres long, enclosed in vacuum tubes to keep air from disturbing the laser beams."
+  },
+  {
+   "type": "bullets",
+   "title": "The signal on 14 September 2015",
+   "bullets": [
+    {
+     "term": "Advanced LIGO",
+     "text": "An upgraded version called Advanced LIGO began its first observing run on 12 September 2015"
+    },
+    {
+     "term": "Coordinated Universal Time",
+     "text": "Two days later, at 09:50:45 Coordinated Universal Time, both detectors recorded a signal lasting about two-tenths of a second"
+    },
+    {
+     "term": "35",
+     "text": "The frequency rose from 35 to 250 hertz as the two black holes, estimated at about 29 and 36 times the mass…"
+    },
+    {
+     "term": "62",
+     "text": "The resulting black hole had about 62 solar masses, with roughly three solar masses radiated away as gravitational-wave energy"
+    }
+   ],
+   "src": "The signal on 14 September 2015",
+   "narration": "An upgraded version called Advanced LIGO began its first observing run on 12 September 2015. Two days later, at 09:50:45 Coordinated Universal Time, both detectors recorded a signal lasting about two-tenths of a second."
+  },
+  {
+   "type": "bullets",
+   "title": "Checking and announcing",
+   "bullets": [
+    {
+     "term": "Collaboration",
+     "text": "The LIGO Scientific Collaboration, involving more than a thousand researchers, spent months checking for instrumental faults and hidden injections…"
+    },
+    {
+     "term": "GW150914",
+     "text": "They concluded the event, later named GW150914, was genuine"
+    },
+    {
+     "term": "February",
+     "text": "The collaboration announced the discovery on 11 February 2016, publishing the result in Physical Review Letters"
+    },
+    {
+     "term": "410",
+     "text": "The detection was consistent with a merger at a luminosity distance of about 410 megaparsecs, with uncertainty in the exact figure"
+    }
+   ],
+   "src": "Checking and announcing",
+   "narration": "The LIGO Scientific Collaboration, involving more than a thousand researchers, spent months checking for instrumental faults and hidden injections, which are test signals secretly added to the data."
+  },
+  {
+   "type": "bullets",
+   "title": "What followed",
+   "bullets": [
+    {
+     "term": "gravitational-wave",
+     "text": "The observation marked the beginning of gravitational-wave astronomy"
+    },
+    {
+     "term": "Virgo",
+     "text": "Virgo, a detector near Pisa, Italy, joined later observing runs, and the network has since recorded dozens of mergers involving black holes…"
+    },
+    {
+     "term": "Nobel Prize",
+     "text": "In 2017 the Nobel Prize in Physics went to Rainer Weiss, Barry Barish and Kip Thorne for decisive contributions to LIGO and…"
+    },
+    {
+     "term": "telescopes",
+     "text": "The waves do not carry light, so they reveal objects and events that telescopes cannot see directly"
+    }
+   ],
+   "src": "What followed",
+   "narration": "The observation marked the beginning of gravitational-wave astronomy. Virgo, a detector near Pisa, Italy, joined later observing runs, and the network has since recorded dozens of mergers involving black holes and neutron stars."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Construction finished in the late 1990s, and initial science runs began in ____ without a detection.",
+   "answer": "2002 - Construction finished in the late 1990s, and initial science runs began in 2002 without a detection",
+   "src": "Building two observatories",
+   "narration": "The National Science Foundation funded construction of two identical LIGO observatories, one near Hanford, Washington, and the other near Livingston, Louisiana. Each had arms four kilometres long, enclosed in vacuum tubes to keep air from disturbing the laser beams."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "On 14 September 2015, the Laser Interferometer Gravitational-Wave Observatory detected gravitational waves for the first time",
+    "Einstein proposed gravitational waves in his general theory of relativity, describing them as distortions in space-time that travel at light speed",
+    "The National Science Foundation funded construction of two identical LIGO observatories, one near Hanford, Washington, and the other near Livingston, Louisiana"
+   ],
+   "narration": "On 14 September 2015, the Laser Interferometer Gravitational-Wave Observatory detected gravitational waves for the first time. The waves came from two black holes spiralling into each other about 1.3 billion light-years away, and they reached Earth as a passing ripple in space-time."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:06",
+  "tries": 0
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "v": 1,
+ "id": "planetary-science-and-astrobiology-perseverance-rover",
+ "title": "Perseverance (rover)",
+ "hook": "Perseverance is a NASA rover that landed on Mars in February 2021 to search for signs of ancient life and to collect rock samples for return to Earth",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2021",
+     "label": "on Mars in February to search for signs of"
+    },
+    {
+     "value": "18",
+     "label": "Perseverance touched down on February 2021 inside Jezero Crater"
+    },
+    {
+     "value": "Perseverance",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "Perseverance is a NASA rover that landed on Mars in February 2021 to search for signs of ancient life and to collect rock samples for return to Earth."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Perseverance (rover)",
+   "text": "Perseverance is a NASA rover that landed on Mars in February 2021 to search for signs of ancient life and to collect rock samples for return to Earth",
+   "src": "",
+   "narration": "Perseverance is a NASA rover that landed on Mars in February 2021 to search for signs of ancient life and to collect rock samples for return to Earth."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Perseverance",
+     "text": "Perseverance is a NASA rover that landed on Mars in February 2021 to search for signs of ancient life and to collect…"
+    },
+    {
+     "term": "Jezero Crater",
+     "text": "It operates in Jezero Crater, a basin that once held a lake and a river delta"
+    },
+    {
+     "term": "instruments",
+     "text": "The rover carries instruments that analyse chemistry, minerals and organic matter at close range"
+    }
+   ],
+   "src": "",
+   "narration": "Perseverance is a NASA rover that landed on Mars in February 2021 to search for signs of ancient life and to collect rock samples for return to Earth."
+  },
+  {
+   "type": "bullets",
+   "title": "Landing in Jezero Crater",
+   "bullets": [
+    {
+     "term": "Perseverance",
+     "text": "Perseverance touched down on 18 February 2021 inside Jezero Crater, a 45-kilometre-wide impact basin near the Martian equator"
+    },
+    {
+     "term": "Orbital",
+     "text": "Orbital images show a fan-shaped deposit where a river once flowed into a lake…"
+    },
+    {
+     "term": "rocket-powered",
+     "text": "The descent used a rocket-powered sky crane that lowered the rover on cables before flying away to crash at a safe distance"
+    },
+    {
+     "term": "Terrain-Relative Navigation",
+     "text": "A new navigation system called Terrain-Relative Navigation let the craft compare the ground below with stored maps and steer away from boulders…"
+    }
+   ],
+   "src": "Landing in Jezero Crater",
+   "narration": "Perseverance touched down on 18 February 2021 inside Jezero Crater, a 45-kilometre-wide impact basin near the Martian equator. Orbital images show a fan-shaped deposit where a river once flowed into a lake, making the site a promising place to look for fossilised microbes."
+  },
+  {
+   "type": "bullets",
+   "title": "Instruments and sample tubes",
+   "bullets": [
+    {
+     "term": "instruments",
+     "text": "The rover stands about two metres tall and carries seven instruments on its mast, body and robotic arm"
+    },
+    {
+     "term": "SuperCam",
+     "text": "A laser instrument named SuperCam vaporises tiny spots on rock from several metres away and reads the light given off to identify…"
+    },
+    {
+     "term": "RIMFAX",
+     "text": "Two cameras on the mast provide colour and zoom views, while a ground-penetrating radar called RIMFAX sends radio waves below the surface…"
+    },
+    {
+     "term": "finger-sized",
+     "text": "A drill on the arm cores cylinders of rock and seals them inside finger-sized titanium tubes"
+    }
+   ],
+   "src": "Instruments and sample tubes",
+   "narration": "The rover stands about two metres tall and carries seven instruments on its mast, body and robotic arm. A laser instrument named SuperCam vaporises tiny spots on rock from several metres away and reads the light given off to identify chemical elements."
+  },
+  {
+   "type": "bullets",
+   "title": "The helicopter and oxygen experiment",
+   "bullets": [
+    {
+     "term": "Perseverance",
+     "text": "Perseverance carried a small helicopter named Ingenuity to the surface beneath its belly"
+    },
+    {
+     "term": "Ingenuity",
+     "text": "Ingenuity made the first powered flight on another planet in April 2021 and flew dozens of times…"
+    },
+    {
+     "term": "MOXIE",
+     "text": "An instrument called MOXIE, mounted inside the rover, drew in Martian air and used electricity to split carbon dioxide into oxygen and…"
+    },
+    {
+     "term": "Mars",
+     "text": "It produced oxygen in small amounts across several runs, showing that future astronauts could make breathing air and rocket propellant on Mars…"
+    }
+   ],
+   "src": "The helicopter and oxygen experiment",
+   "narration": "Perseverance carried a small helicopter named Ingenuity to the surface beneath its belly. Ingenuity made the first powered flight on another planet in April 2021 and flew dozens of times, scouting terrain ahead of the rover and proving that flight works in Mars's thin carbon-dioxide atmosphere."
+  },
+  {
+   "type": "bullets",
+   "title": "Driving across an ancient lake bed",
+   "bullets": [
+    {
+     "term": "aluminium",
+     "text": "The rover drives on six aluminium wheels, each with its own motor, and can turn in place"
+    },
+    {
+     "term": "travelled",
+     "text": "It has travelled across the crater floor, where it found igneous rocks that suggest volcanic activity rather than only lake sediments"
+    },
+    {
+     "term": "fine-grained",
+     "text": "It then climbed toward the delta, where fine-grained mudstones could preserve traces of ancient life if microbes ever lived there"
+    },
+    {
+     "term": "autonomous",
+     "text": "The rover uses autonomous navigation to plot its own path around hazards, covering tens of metres in a day"
+    }
+   ],
+   "src": "Driving across an ancient lake bed",
+   "narration": "The rover drives on six aluminium wheels, each with its own motor, and can turn in place. It has travelled across the crater floor, where it found igneous rocks that suggest volcanic activity rather than only lake sediments."
+  },
+  {
+   "type": "bullets",
+   "title": "Samples waiting for return",
+   "bullets": [
+    {
+     "term": "NASA",
+     "text": "NASA plans to bring the sealed tubes back to Earth in a multi-step campaign called Mars sample return"
+    },
+    {
+     "term": "spacecraft",
+     "text": "A future lander would carry a small rocket to launch the samples into orbit, where another spacecraft would collect them and fly…"
+    },
+    {
+     "term": "No",
+     "text": "No date for the return mission is fixed, and the cost and design have been revised several times"
+    },
+    {
+     "term": "Until",
+     "text": "Until then, the tubes remain either on the rover or in depots on the surface"
+    }
+   ],
+   "src": "Samples waiting for return",
+   "narration": "NASA plans to bring the sealed tubes back to Earth in a multi-step campaign called Mars sample return. A future lander would carry a small rocket to launch the samples into orbit, where another spacecraft would collect them and fly them to Earth."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Perseverance touched down on 18 February ____ inside Jezero Crater, a 45-kilometre-wide impact basin near the Martian equator.",
+   "answer": "2021 - Perseverance touched down on 18 February 2021 inside Jezero Crater, a 45-kilometre-wide impact basin near the Martian equator",
+   "src": "Landing in Jezero Crater",
+   "narration": "Perseverance touched down on 18 February 2021 inside Jezero Crater, a 45-kilometre-wide impact basin near the Martian equator. Orbital images show a fan-shaped deposit where a river once flowed into a lake, making the site a promising place to look for fossilised microbes."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Perseverance is a NASA rover that landed on Mars in February 2021 to search for signs of ancient life and to collect…",
+    "Perseverance touched down on 18 February 2021 inside Jezero Crater, a 45-kilometre-wide impact basin near the Martian equator",
+    "The rover stands about two metres tall and carries seven instruments on its mast, body and robotic arm"
+   ],
+   "narration": "Perseverance is a NASA rover that landed on Mars in February 2021 to search for signs of ancient life and to collect rock samples for return to Earth."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:14",
+  "tries": 0
+ }
+}

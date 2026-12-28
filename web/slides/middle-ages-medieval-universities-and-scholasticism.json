@@ -1,0 +1,150 @@
+{
+ "v": 1,
+ "id": "middle-ages-medieval-universities-and-scholasticism",
+ "title": "Medieval Universities and Scholasticism",
+ "hook": "Medieval universities grew as corporations of students and masters, and their main method was scholasticism.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1348",
+     "label": "year Prague was founded as a university"
+    },
+    {
+     "value": "1365",
+     "label": "year Vienna was founded as a university"
+    },
+    {
+     "value": "1386",
+     "label": "year Heidelberg was founded as a university"
+    }
+   ],
+   "narration": "Universities appeared across Europe in the later Middle Ages. Prague was founded in 1348, Vienna in 1365, and Heidelberg in 1386. The dates show how the university model spread from its earlier centers such as Bologna, Paris, and Oxford."
+  },
+  {
+   "type": "bullets",
+   "title": "Origins of the universities",
+   "bullets": [
+    {
+     "term": "Bologna",
+     "text": "Bologna became renowned for the study of Roman law."
+    },
+    {
+     "term": "Paris",
+     "text": "Paris developed as a center of theology and the liberal arts."
+    },
+    {
+     "term": "universitas",
+     "text": "Universities were legally recognized as universitas, or corporations."
+    }
+   ],
+   "src": "Origins and institutional development",
+   "narration": "The earliest universities grew out of cathedral schools and informal gatherings of masters and students. Bologna became renowned for the study of Roman law, while Paris developed as a center of theology. Universities were legally recognized as universitas, which gave their members collective rights and privileges."
+  },
+  {
+   "type": "definition",
+   "title": "The scholastic method",
+   "term": "quaestio",
+   "text": "The quaestio was the typical scholastic exercise, in which a master posed a question, presented arguments on opposing sides, and offered a resolution.",
+   "src": "The scholastic method",
+   "narration": "Scholasticism was a method of learning based on close reading of authoritative texts and the use of logic. The quaestio was the typical scholastic exercise. A master posed a question, presented arguments on opposing sides, and offered a resolution."
+  },
+  {
+   "type": "process",
+   "title": "Degrees and the arts course",
+   "steps": [
+    {
+     "head": "arts course",
+     "text": "Students in the faculty of arts studied the seven liberal arts, typically for six years."
+    },
+    {
+     "head": "higher faculties",
+     "text": "Students could proceed to theology, law, or medicine."
+    },
+    {
+     "head": "degrees",
+     "text": "Degrees were awarded in stages: bachelor, licentiate, and master or doctor."
+    }
+   ],
+   "src": "Curriculum and degrees",
+   "narration": "Study at a medieval university followed a clear sequence. The faculty of arts taught the seven liberal arts, typically over six years. Students could then proceed to theology, law, or medicine, and degrees were awarded in stages."
+  },
+  {
+   "type": "bullets",
+   "title": "Major figures and texts",
+   "bullets": [
+    {
+     "term": "Sic et Non",
+     "text": "Peter Abelard authored the Sic et Non, which juxtaposed contradictory statements."
+    },
+    {
+     "term": "Summa Theologiae",
+     "text": "Thomas Aquinas produced the Summa Theologiae as a systematic synthesis."
+    },
+    {
+     "term": "Ockham",
+     "text": "William of Ockham is associated with the principle of parsimony in explanation."
+    }
+   ],
+   "src": "Major figures and texts",
+   "narration": "Several thinkers shaped scholastic learning. Peter Abelard authored the Sic et Non, which juxtaposed contradictory statements from authorities. Thomas Aquinas produced the Summa Theologiae, and William of Ockham is associated with the principle of parsimony."
+  },
+  {
+   "type": "callout",
+   "variant": "remember",
+   "text": "Tensions between townspeople and scholars occasionally erupted into violence, as in the Oxford and Paris town-and-gown conflicts.",
+   "src": "Universities and society",
+   "narration": "University life was embedded in urban settings and depended on bishops, civic authorities, and monarchs. Students lived in lodgings or halls under university statutes. Tensions between townspeople and scholars sometimes erupted into violence, as in the Oxford and Paris conflicts."
+  },
+  {
+   "type": "list",
+   "title": "Legacy in later centuries",
+   "items": [
+    {
+     "label": "Spread",
+     "text": "By the end of the Middle Ages, universities existed across much of Western and Central Europe."
+    },
+    {
+     "label": "Women",
+     "text": "Women were excluded from them."
+    },
+    {
+     "label": "Structure",
+     "text": "The university structure of faculties, degrees, and examinations persisted into the modern era."
+    }
+   ],
+   "src": "Legacy",
+   "narration": "By the end of the Middle Ages, universities existed across much of Western and Central Europe. The university structure of faculties, degrees, and examinations persisted into the modern era. Women were excluded from these institutions."
+  },
+  {
+   "type": "quiz",
+   "question": "What made medieval universities legally distinct as corporations?",
+   "choices": [
+    "collective rights and privileges granted by charters",
+    "royal palaces owned by masters",
+    "monastic vows taken by all students"
+   ],
+   "answer": "Universities were recognized as corporations, which gave their members collective rights and privileges.",
+   "src": "Origins and institutional development",
+   "narration": "This question tests how universities gained legal standing in the medieval world. Papal and imperial charters granted exemptions from local jurisdiction and the right to determine curricula. Universities were therefore recognized as corporations with collective rights and privileges."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Medieval universities grew as corporations of students and masters.",
+    "Scholasticism combined dialectical reasoning with close reading of authoritative texts.",
+    "The university structure of faculties and degrees persisted into the modern era."
+   ],
+   "narration": "Medieval universities and scholasticism shaped learning in Latin Christendom. Universities were corporations of students and masters, and scholasticism combined dialectical reasoning with the study of authoritative texts. The structure of faculties and degrees still shapes higher education today."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:45",
+  "tries": 1
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "v": 1,
+ "id": "dinosaurs-and-prehistoric-life-solnhofen-limestone",
+ "title": "Solnhofen Limestone",
+ "hook": "A Jurassic limestone from Bavaria preserves feathers, skin and early birds in extraordinary detail.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "150 million years ago",
+     "label": "when the limestone formed"
+    },
+    {
+     "value": "Bavaria",
+     "label": "southern Germany quarrying region"
+    },
+    {
+     "value": "Solnhofen",
+     "label": "main quarrying town"
+    },
+    {
+     "value": "Eichstätt",
+     "label": "town with museums and quarries"
+    },
+    {
+     "value": "1798",
+     "label": "year lithography was invented"
+    },
+    {
+     "value": "Eleven",
+     "label": "Archaeopteryx specimens known"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "A lagoon behind the reefs",
+   "bullets": [
+    {
+     "term": "lagoons",
+     "text": "Solnhofen sat in salty lagoons cut off from the open ocean by reefs and low islands."
+    },
+    {
+     "term": "oxygen",
+     "text": "The water at the bottom had little oxygen, so dead animals sank without being eaten."
+    },
+    {
+     "term": "carbonate mud",
+     "text": "Fine carbonate mud settled slowly over carcasses, preserving even soft tissues."
+    },
+    {
+     "term": "slabs",
+     "text": "The rock splits into thin, even slabs, pale yellow to grey in colour."
+    }
+   ],
+   "src": "A lagoon behind the reefs"
+  },
+  {
+   "type": "list",
+   "title": "Archaeopteryx and other fossils",
+   "items": [
+    {
+     "label": "Archaeopteryx",
+     "text": "Crow-sized creature with feathers, teeth, clawed fingers and a long bony tail."
+    },
+    {
+     "label": "Eleven specimens",
+     "text": "Known Archaeopteryx specimens, most from Solnhofen, document dinosaur to bird transition."
+    },
+    {
+     "label": "Other fossils",
+     "text": "Pterosaurs, small crocodiles, fish, dragonflies and shrimp have also been found."
+    },
+    {
+     "label": "Soft tissue",
+     "text": "Some fossils preserve skin, gills and even stomach contents."
+    }
+   ],
+   "src": "Archaeopteryx and other fossils"
+  },
+  {
+   "type": "process",
+   "title": "Quarrying and lithography",
+   "steps": [
+    {
+     "head": "Roman period",
+     "text": "People quarried Solnhofen stone for roofing and paving."
+    },
+    {
+     "head": "1798",
+     "text": "Alois Senefelder invented lithography using greasy crayon on stone."
+    },
+    {
+     "head": "Printing stone",
+     "text": "Solnhofen limestone supplied printing stone across Europe for much of the nineteenth century."
+    },
+    {
+     "head": "Fossil rescue",
+     "text": "Collectors worked alongside quarrymen and saved specimens from slabs destined for presses."
+    }
+   ],
+   "src": "Quarrying and lithography"
+  },
+  {
+   "type": "list",
+   "title": "The quarries today",
+   "items": [
+    {
+     "label": "Location",
+     "text": "Main quarries lie around Solnhofen and Eichstätt in the Altmühl valley."
+    },
+    {
+     "label": "Current use",
+     "text": "Some are worked for building stone and decorative slabs."
+    },
+    {
+     "label": "Visitors",
+     "text": "Others are open to researchers and paying visitors who may split slabs under supervision."
+    },
+    {
+     "label": "Museums",
+     "text": "The Bürgermeister-Müller Museum in Eichstätt and the Jura Museum on the Willibaldsburg hold local fossils."
+    },
+    {
+     "label": "Collecting",
+     "text": "Collecting is regulated, and important finds are expected to be offered to museums."
+    }
+   ],
+   "src": "The quarries today"
+  },
+  {
+   "type": "bullets",
+   "title": "Why the stone matters",
+   "bullets": [
+    {
+     "term": "ecosystem",
+     "text": "Solnhofen offers one of the clearest snapshots of a Jurassic ecosystem anywhere."
+    },
+    {
+     "term": "Archaeopteryx",
+     "text": "The specimens helped establish that birds evolved from small feathered dinosaurs."
+    },
+    {
+     "term": "printing",
+     "text": "The stone links geology to the history of printing through nineteenth-century image reproduction."
+    }
+   ],
+   "src": "Why the stone matters"
+  },
+  {
+   "type": "quiz",
+   "question": "Why did Solnhofen limestone preserve soft tissues such as feathers and skin so well?",
+   "choices": [
+    "The lagoon floor had little oxygen, so carcasses lay undisturbed until buried.",
+    "The stone was heated by volcanic activity, turning soft tissue into stone.",
+    "Collectors used chemicals to preserve feathers before burial.",
+    "The reefs protected the lagoon from all predators and scavengers."
+   ],
+   "answer": "The bottom water had little oxygen, so dead animals sank without being eaten or scattered, and fine carbonate mud buried them undisturbed.",
+   "src": "A lagoon behind the reefs"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Solnhofen Limestone formed about 150 million years ago in salty lagoons behind reefs.",
+    "Its fossils, including Archaeopteryx, show how Jurassic animals lived, flew and died.",
+    "The same stone was used for lithography and supplied printing stone across Europe in the nineteenth century."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:17:14",
+  "tries": 2
+ }
+}

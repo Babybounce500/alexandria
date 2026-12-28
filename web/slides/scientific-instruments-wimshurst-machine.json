@@ -1,0 +1,179 @@
+{
+ "v": 1,
+ "id": "scientific-instruments-wimshurst-machine",
+ "title": "Wimshurst Machine",
+ "hook": "The Wimshurst machine is an electrostatic generator that produces high-voltage sparks by rotating two insulating discs in opposite directions",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Wimshurst Machine",
+   "text": "The Wimshurst machine is an electrostatic generator that produces high-voltage sparks by rotating two insulating discs in opposite directions",
+   "src": "",
+   "narration": "The Wimshurst machine is an electrostatic generator that produces high-voltage sparks by rotating two insulating discs in opposite directions. It was built in Britain in the early 1880s by James Wimshurst, who improved on earlier influence machines."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "electrostatic",
+     "text": "The Wimshurst machine is an electrostatic generator that produces high-voltage sparks by rotating two insulating discs in opposite directions"
+    },
+    {
+     "term": "Britain",
+     "text": "It was built in Britain in the early 1880s by James Wimshurst, who improved on earlier influence machines"
+    },
+    {
+     "term": "counter-rotating",
+     "text": "Its defining feature is a pair of counter-rotating plates carrying metal sectors that separate electric charge by induction"
+    }
+   ],
+   "src": "",
+   "narration": "The Wimshurst machine is an electrostatic generator that produces high-voltage sparks by rotating two insulating discs in opposite directions. It was built in Britain in the early 1880s by James Wimshurst, who improved on earlier influence machines."
+  },
+  {
+   "type": "bullets",
+   "title": "How the discs separate charge",
+   "bullets": [
+    {
+     "term": "directions",
+     "text": "Two glass discs, each carrying thin metal sectors around its rim, spin in opposite directions"
+    },
+    {
+     "term": "Metal",
+     "text": "Metal brushes press against the sectors as they pass"
+    },
+    {
+     "term": "induction",
+     "text": "A sector moving past a brush acquires a small charge by induction, and the opposite sector on the other disc acquires the…"
+    },
+    {
+     "term": "Leyden",
+     "text": "The two discs carry these charges toward collecting combs, which transfer them to Leyden jars—glass vessels coated inside and out with metal…"
+    }
+   ],
+   "src": "How the discs separate charge",
+   "narration": "Two glass discs, each carrying thin metal sectors around its rim, spin in opposite directions. Metal brushes press against the sectors as they pass. A sector moving past a brush acquires a small charge by induction, and the opposite sector on the other disc acquires the opposite charge."
+  },
+  {
+   "type": "bullets",
+   "title": "James Wimshurst and the design of 1880",
+   "bullets": [
+    {
+     "term": "James Wimshurst",
+     "text": "James Wimshurst was a British engineer and marine surveyor who worked on electrical apparatus in his spare time"
+    },
+    {
+     "term": "Physical Society of London",
+     "text": "He described his double-disc influence machine in papers read before the Physical Society of London in 1882 and 1883"
+    },
+    {
+     "term": "Earlier",
+     "text": "Earlier influence machines, such as those of Wilhelm Holtz and August Toepler, used one rotating disc and one stationary plate…"
+    },
+    {
+     "term": "Wimshurst’s",
+     "text": "Wimshurst’s arrangement made both discs rotate, which gave a steadier output and simpler construction"
+    }
+   ],
+   "src": "James Wimshurst and the design of 1880",
+   "narration": "James Wimshurst was a British engineer and marine surveyor who worked on electrical apparatus in his spare time. He described his double-disc influence machine in papers read before the Physical Society of London in 1882 and 1883."
+  },
+  {
+   "type": "bullets",
+   "title": "What the machine could do",
+   "bullets": [
+    {
+     "term": "Wimshurst",
+     "text": "A typical Wimshurst machine produced sparks several centimetres long, corresponding to voltages of tens of thousands of volts…"
+    },
+    {
+     "term": "Leyden",
+     "text": "It could charge Leyden jars to the point where a discharge between the terminals produced a bright spark and a sharp crack"
+    },
+    {
+     "term": "Operators",
+     "text": "Operators used it to demonstrate electrostatic attraction and repulsion, to charge capacitors, to excite Geissler tubes—glass tubes containing rarefied gas that glow…"
+    },
+    {
+     "term": "Because",
+     "text": "Because its output was intermittent and unpredictable, it was never used to supply power for any practical task…"
+    }
+   ],
+   "src": "What the machine could do",
+   "narration": "A typical Wimshurst machine produced sparks several centimetres long, corresponding to voltages of tens of thousands of volts, though the current was minute. It could charge Leyden jars to the point where a discharge between the terminals produced a bright spark and a sharp crack."
+  },
+  {
+   "type": "bullets",
+   "title": "The machine in lecture rooms and laboratories",
+   "bullets": [
+    {
+     "term": "Wimshurst",
+     "text": "Wimshurst machines were made by instrument makers in London, Paris and Berlin and sold to schools…"
+    },
+    {
+     "term": "centimetres",
+     "text": "A well-built machine with discs of thirty centimetres or more could be operated by one person turning a crank while another observed…"
+    },
+    {
+     "term": "demonstrations",
+     "text": "They were common in physics lecture demonstrations because the sparks were visible and audible in a large room…"
+    },
+    {
+     "term": "Damp",
+     "text": "Damp air reduced its output, so laboratories kept the glass discs clean and dry, often warming the instrument before use"
+    }
+   ],
+   "src": "The machine in lecture rooms and laboratories",
+   "narration": "Wimshurst machines were made by instrument makers in London, Paris and Berlin and sold to schools, universities and private experimenters from the 1880s onward. A well-built machine with discs of thirty centimetres or more could be operated by one person turning a crank while another observed the spark gap."
+  },
+  {
+   "type": "bullets",
+   "title": "Successors and decline",
+   "bullets": [
+    {
+     "term": "electrostatic",
+     "text": "By the early twentieth century, electrostatic influence machines were being replaced for laboratory power by induction coils, transformers and rectifiers…"
+    },
+    {
+     "term": "instrument",
+     "text": "The Wimshurst machine remained in use as a teaching aid long after it had ceased to be a research instrument…"
+    },
+    {
+     "term": "Modern",
+     "text": "Modern electrostatic machines such as the Van de Graaff generator, developed in the 1920s, produce much higher voltages continuously by carrying charge…"
+    },
+    {
+     "term": "collections",
+     "text": "The Wimshurst machine survives today mainly in museum collections and in the hands of enthusiasts who rebuild it from glass…"
+    }
+   ],
+   "src": "Successors and decline",
+   "narration": "By the early twentieth century, electrostatic influence machines were being replaced for laboratory power by induction coils, transformers and rectifiers, which produced steadier and more controllable high voltages."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: He described his double-disc influence machine in papers read before the Physical Society of London in ____ and 1883.",
+   "answer": "1882 - He described his double-disc influence machine in papers read before the Physical Society of London in 1882 and 1883",
+   "src": "James Wimshurst and the design of 1880",
+   "narration": "James Wimshurst was a British engineer and marine surveyor who worked on electrical apparatus in his spare time. He described his double-disc influence machine in papers read before the Physical Society of London in 1882 and 1883."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Wimshurst machine is an electrostatic generator that produces high-voltage sparks by rotating two insulating discs in opposite directions",
+    "Two glass discs, each carrying thin metal sectors around its rim, spin in opposite directions",
+    "James Wimshurst was a British engineer and marine surveyor who worked on electrical apparatus in his spare time"
+   ],
+   "narration": "The Wimshurst machine is an electrostatic generator that produces high-voltage sparks by rotating two insulating discs in opposite directions. It was built in Britain in the early 1880s by James Wimshurst, who improved on earlier influence machines."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-27 21:46:03",
+  "tries": 3
+ }
+}

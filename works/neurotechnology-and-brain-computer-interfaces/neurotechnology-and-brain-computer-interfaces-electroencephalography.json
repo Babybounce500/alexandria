@@ -1,0 +1,24 @@
+{
+ "id": "neurotechnology-and-brain-computer-interfaces-electroencephalography",
+ "title": "Electroencephalography",
+ "path": [
+  "Neurotechnology and Brain-Computer Interfaces",
+  "Electroencephalography"
+ ],
+ "tier": "normal",
+ "markdown": "Electroencephalography records the electrical activity of the brain from sensors placed on the scalp. It measures voltage changes produced when large groups of neurons fire together, and it can follow those changes millisecond by millisecond. The method belongs to neurotechnology and is used to study sleep, epilepsy and brain-computer interfaces.\n\n## What the signal is\n\nNeurons communicate by moving charged particles across their membranes. When thousands of cells in the cortex fire at once, they create tiny electrical fields that spread through the skull and skin. An electroencephalograph amplifies these fields, which are measured in microvolts, millionths of a volt. The recording does not read individual thoughts or single cells; it captures the summed activity of many neurons beneath each electrode. Because the signal weakens as it passes through tissue, scalp recordings are blurred in space but precise in time.\n\n## How a recording is made\n\nThe person sits in a shielded room to block radio and electrical interference. A technician marks points on the head and attaches between sixteen and twenty-five electrodes, usually with a conductive gel that lowers resistance at the skin. Each electrode connects to an amplifier, and the amplified waves are stored as a continuous trace. A standard session lasts twenty to forty minutes, though sleep studies can run overnight. The technician may ask the person to open and close the eyes, breathe quickly, or watch a flashing light, because these tasks change the rhythm of the trace.\n\n## Reading the trace\n\nThe record is divided into frequency bands named with Greek letters. Delta waves, below four cycles per second, dominate deep sleep. Theta waves, four to eight cycles per second, appear in drowsiness. Alpha waves, eight to thirteen cycles per second, are strongest when a person rests with eyes closed. Beta waves, thirteen to thirty cycles per second, occur during active concentration. Spikes and sharp waves can mark epileptic activity. A neurologist inspects the trace for abnormal rhythms, asymmetries between the two sides of the head, and responses to the tasks given during the session.\n\n## History\n\nHans Berger, a German psychiatrist, made the first human recording in 1924. He used silver electrodes and a string galvanometer, an instrument sensitive enough to detect the faint voltage changes through the skull. He called the record an electroencephalogram and published his findings in 1929. Early machines recorded on paper moving under a pen; by the 1930s researchers had identified sleep stages and seizure patterns. Clinical use spread after the Second World War, and digital amplifiers replaced paper recorders from the 1970s onward.\n\n## Uses and limits\n\nDoctors use electroencephalography to confirm epilepsy, to monitor brain function during anesthesia, and to assess coma and brain death. Researchers pair it with brain-computer interfaces, where a person learns to move a cursor or spell letters by changing their own brain rhythms. The method cannot locate a signal precisely inside the brain, because the skull smears the electrical field. For deeper structures or sharper images, clinicians use magnetic resonance imaging or place electrodes directly on the brain surface, a procedure called electrocorticography.",
+ "related": [
+  "Brain mapping",
+  "Brain–computer interface",
+  "Event-related potential",
+  "Functional magnetic resonance imaging",
+  "Electrocorticography"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/science-method",
+ "created": "2026-12-27 22:32:07",
+ "gate_problems": []
+}

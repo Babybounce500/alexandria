@@ -1,0 +1,158 @@
+{
+ "v": 1,
+ "id": "marine-invertebrates-scaly-foot-gastropod",
+ "title": "Scaly-Foot Gastropod",
+ "hook": "A deep-sea snail builds its shell and foot scales from iron sulphide gathered from black smoker vents.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2001",
+     "label": "first collected year"
+    },
+    {
+     "value": "2015",
+     "label": "formally named year"
+    },
+    {
+     "value": "2019",
+     "label": "listed as endangered year"
+    },
+    {
+     "value": "2,400 to 2,900 metres",
+     "label": "living depth range"
+    },
+    {
+     "value": "Kairei, Solitaire, Longqi",
+     "label": "vent fields where found"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "A shell built from metal",
+   "bullets": [
+    {
+     "term": "shell",
+     "text": "The shell has three layers: iron sulphide minerals, organic material, and aragonite."
+    },
+    {
+     "term": "foot",
+     "text": "The foot carries hundreds of overlapping scales with iron sulphide coating over a soft core."
+    },
+    {
+     "term": "metal",
+     "text": "No other gastropod is known to use metal in its skeleton."
+    }
+   ],
+   "src": "A shell built from metal"
+  },
+  {
+   "type": "list",
+   "title": "Life at a black smoker",
+   "items": [
+    {
+     "label": "Kairei",
+     "text": "hydrothermal vent field on the Central Indian Ridge"
+    },
+    {
+     "label": "Solitaire",
+     "text": "hydrothermal vent field on the Central Indian Ridge"
+    },
+    {
+     "label": "Longqi",
+     "text": "hydrothermal vent field on the Southwest Indian Ridge"
+    }
+   ],
+   "src": "Life at a black smoker"
+  },
+  {
+   "type": "process",
+   "title": "Food made by bacteria",
+   "steps": [
+    {
+     "head": "Bacteria oxidise",
+     "text": "Symbiotic bacteria oxidise hydrogen sulphide from the vent fluid."
+    },
+    {
+     "head": "Energy becomes food",
+     "text": "The bacteria turn the energy into food for the snail."
+    },
+    {
+     "head": "Snail supplies",
+     "text": "The snail takes in oxygen and sulphide through its gills and supplies both to its bacterial partners."
+    }
+   ],
+   "src": "Food made by bacteria"
+  },
+  {
+   "type": "compare",
+   "title": "Enemies and armour",
+   "columns": [
+    {
+     "head": "Crab attack",
+     "points": [
+      "The main predator is a crab that crushes the shell with its claws."
+     ]
+    },
+    {
+     "head": "Shell defence",
+     "points": [
+      "The iron sulphide outer layer resists cracking and blunts the crab’s claws."
+     ]
+    },
+    {
+     "head": "Three-layer design",
+     "points": [
+      "It spreads force across the structure and stops cracks from running through."
+     ]
+    }
+   ],
+   "src": "Enemies and armour"
+  },
+  {
+   "type": "bullets",
+   "title": "Discovery and protection",
+   "bullets": [
+    {
+     "term": "endangered",
+     "text": "In 2019 it became the first deep-sea species listed as endangered because of deep-sea mining."
+    },
+    {
+     "term": "captive",
+     "text": "No captive population exists, and the species cannot be bred outside its vent environment."
+    }
+   ],
+   "src": "Discovery and protection"
+  },
+  {
+   "type": "quiz",
+   "question": "Why can the scaly-foot gastropod not survive away from hydrothermal vents?",
+   "choices": [
+    "It needs vent chemicals for its shell and bacterial food source",
+    "It is too small to live elsewhere",
+    "It is hunted by crabs everywhere",
+    "It cannot swim long distances"
+   ],
+   "answer": "The snail depends on vent fluid for iron and sulphur in its shell and scales, and its symbiotic bacteria need hydrogen sulphide from the vent to make food.",
+   "src": "Discovery and protection"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The scaly-foot gastropod is the only known gastropod that uses metal in its skeleton.",
+    "It lives only at a few Indian Ocean vent fields and relies on symbiotic bacteria for food.",
+    "Deep-sea mining threatens its tiny habitat, and it was listed as endangered in 2019."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:09:15",
+  "tries": 1
+ }
+}

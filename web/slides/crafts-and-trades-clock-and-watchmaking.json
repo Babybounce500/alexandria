@@ -1,0 +1,161 @@
+{
+ "v": 1,
+ "id": "crafts-and-trades-clock-and-watchmaking",
+ "title": "Clock and Watchmaking",
+ "hook": "Clock and watchmaking turned precise timekeeping into a craft that spread from church towers to pocket watches.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1656",
+     "label": "Christiaan Huygens built the first pendulum clock"
+    },
+    {
+     "value": "1850",
+     "label": "Waltham company in Massachusetts founded"
+    },
+    {
+     "value": "1969",
+     "label": "Seiko Astron introduced the quartz movement"
+    }
+   ],
+   "narration": "The facts on this slide mark important steps in timekeeping. Huygens had built the first pendulum clock in 1656. The Waltham company in Massachusetts was founded in 1850. The Seiko Astron of 1969 introduced the quartz movement."
+  },
+  {
+   "type": "bullets",
+   "title": "Early mechanical clocks",
+   "bullets": [
+    {
+     "term": "weight-driven",
+     "text": "These were weight-driven devices using verge and foliot escapements."
+    },
+    {
+     "term": "spring-driven",
+     "text": "By the fifteenth century, spring-driven mechanisms allowed smaller, tabletop clocks."
+    },
+    {
+     "term": "fusee",
+     "text": "The introduction of the fusee helped equalize the force of the unwinding mainspring."
+    }
+   ],
+   "src": "Early mechanical clocks",
+   "narration": "The earliest mechanical clocks appeared in Europe in the late thirteenth and fourteenth centuries. These were weight-driven devices that struck the hours. By the fifteenth century, spring-driven mechanisms allowed smaller clocks. The fusee helped equalize the force of the unwinding mainspring."
+  },
+  {
+   "type": "timeline",
+   "title": "The watch emerges",
+   "events": [
+    {
+     "when": "sixteenth century",
+     "what": "Portable watches develop, with Peter Henlein of Nuremberg often credited"
+    },
+    {
+     "when": "1656",
+     "what": "Christiaan Huygens builds the first pendulum clock"
+    },
+    {
+     "when": "around 1670",
+     "what": "The anchor escapement follows"
+    },
+    {
+     "when": "1670s",
+     "what": "The balance spring is introduced, with Robert Hooke involved"
+    }
+   ],
+   "src": "The watch emerges",
+   "narration": "Portable watches developed in the sixteenth century. Peter Henlein of Nuremberg is often credited as an early maker. The anchor escapement followed around 1670. The balance spring, which improved precision, was introduced in the 1670s."
+  },
+  {
+   "type": "bullets",
+   "title": "Precision and mass production",
+   "bullets": [
+    {
+     "term": "marine chronometers",
+     "text": "The eighteenth century saw the rise of marine chronometers."
+    },
+    {
+     "term": "interchangeable parts",
+     "text": "Waltham introduced interchangeable parts and machine-based production."
+    },
+    {
+     "term": "high-grade finishing",
+     "text": "Swiss makers emphasized high-grade finishing, complications, and export-oriented workshop networks."
+    }
+   ],
+   "src": "Precision and mass production",
+   "narration": "The eighteenth century saw the rise of marine chronometers, made to solve the problem of determining longitude at sea. In the nineteenth century, the Waltham company in Massachusetts introduced interchangeable parts. Swiss makers responded with high-grade finishing and export-oriented workshop networks."
+  },
+  {
+   "type": "bullets",
+   "title": "Materials and processes",
+   "bullets": [
+    {
+     "term": "gear wheels",
+     "text": "Key processes include cutting gear wheels and pivoting arbors in jewelled bearings."
+    },
+    {
+     "term": "escapement",
+     "text": "Escapement types have included the verge, anchor, detent, and lever escapement."
+    },
+    {
+     "term": "engine turning",
+     "text": "Decorative techniques such as engine turning have been applied to cases and dials."
+    }
+   ],
+   "src": "Materials and processes",
+   "narration": "Traditional movements are made primarily of brass and steel. Key processes include cutting gear wheels and pivoting arbors. Escapement types have included the verge, anchor, detent, and lever escapement. Decorative techniques such as engine turning have been applied to cases and dials."
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "The Seiko Astron of 1969 introduced the quartz movement, shifting the industry toward electronic timekeeping.",
+   "src": "Quartz and electronic timekeeping",
+   "narration": "The introduction of the quartz movement shifted the industry toward battery-powered electronic timekeeping. The Seiko Astron of 1969 was an important early example. A quartz crystal oscillator provides far greater accuracy than mechanical balances. The industry shifted, yet mechanical watches retained a market as luxury goods."
+  },
+  {
+   "type": "bullets",
+   "title": "Craft and institutions",
+   "bullets": [
+    {
+     "term": "apprenticeships",
+     "text": "Clock and watchmaking remains a regulated trade, with apprenticeships and certifications."
+    },
+    {
+     "term": "computer-aided design",
+     "text": "New manufacture increasingly relies on computer-aided design and automated machining."
+    },
+    {
+     "term": "horologists",
+     "text": "Museums and specialized schools continue to train horologists."
+    }
+   ],
+   "src": "Craft and institutions",
+   "narration": "Clock and watchmaking remains a regulated trade in many countries. Restoration of antique clocks requires knowledge of historical materials and obsolete mechanisms. New manufacture increasingly relies on computer-aided design and automated machining. Museums and specialized schools continue to train horologists."
+  },
+  {
+   "type": "quiz",
+   "question": "In many countries, what keeps traditional clockmaking skills alive?",
+   "answer": "The trade relies on apprenticeships, certifications, and professional guilds.",
+   "src": "Craft and institutions",
+   "narration": "In many countries, clock and watchmaking remains a regulated trade. The trade relies on apprenticeships, certifications, and professional guilds to preserve traditional skills. New manufacture increasingly relies on computer-aided design and automated machining."
+  },
+  {
+   "type": "summary",
+   "title": "Clock and watchmaking",
+   "points": [
+    "Clock precision grew from weight-driven towers to portable wristwatches.",
+    "The 1969 quartz movement shifted the trade toward electronic timekeeping.",
+    "Restoration and museums keep historical clock knowledge alive for future horologists."
+   ],
+   "narration": "Clock and watchmaking grew from weight-driven towers into precise portable timepieces. The 1969 quartz movement shifted the trade toward electronic timekeeping. Restoration and museums keep historical clock knowledge alive for future horologists."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:41",
+  "tries": 1
+ }
+}

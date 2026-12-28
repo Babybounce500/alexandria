@@ -1,0 +1,184 @@
+{
+ "v": 1,
+ "id": "glaciers-ice-and-snow-penitente-snow-formation",
+ "title": "Penitente (Snow Formation)",
+ "hook": "Sharp snow blades rise in rows on high mountain glaciers where sunlight turns snow directly into vapour.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "4,000",
+     "label": "metres above which penitentes mainly occur"
+    },
+    {
+     "value": "5,000",
+     "label": "metres where blades several metres high have been photographed"
+    },
+    {
+     "value": "several square kilometres",
+     "label": "area penitente fields can cover on one glacier tongue"
+    },
+    {
+     "value": "nineteenth century",
+     "label": "when early European travellers described penitentes"
+    },
+    {
+     "value": "twentieth century",
+     "label": "when systematic study began"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "How the blades grow",
+   "steps": [
+    {
+     "head": "Hollows form",
+     "text": "Small hollows appear in a snowfield."
+    },
+    {
+     "head": "Troughs deepen",
+     "text": "Sunlight warms hollow bottoms and snow sublimates faster."
+    },
+    {
+     "head": "Ridges narrow",
+     "text": "Neighbouring troughs widen and ridges between them narrow into blades."
+    },
+    {
+     "head": "Blades lean",
+     "text": "Blades lean toward the sun and steep faces catch more light."
+    },
+    {
+     "head": "Wind scours",
+     "text": "Wind removes loose snow between blades and the pattern persists."
+    }
+   ],
+   "src": "How the blades grow"
+  },
+  {
+   "type": "list",
+   "title": "Where they occur",
+   "items": [
+    {
+     "label": "Dry Andes",
+     "text": "Best-known fields lie in Argentina and Chile near Paso de Agua Negra and Aconcagua above 5,000 metres."
+    },
+    {
+     "label": "Tibetan Himalayas",
+     "text": "Similar formations reported on the high plateau, with thinner evidence and usually smaller blades."
+    },
+    {
+     "label": "Mount Kilimanjaro",
+     "text": "Similar formations reported, though evidence is thinner and blades are usually smaller."
+    },
+    {
+     "label": "Polar ice sheets",
+     "text": "Penitentes do not form because the sun stays low and air is too cold and moist."
+    },
+    {
+     "label": "Temperate glaciers",
+     "text": "Penitentes do not form where melting dominates."
+    }
+   ],
+   "src": "Where they occur"
+  },
+  {
+   "type": "process",
+   "title": "What they do to a glacier",
+   "steps": [
+    {
+     "head": "Debris traps",
+     "text": "Deep troughs trap dust, soot and pollen blown onto the glacier."
+    },
+    {
+     "head": "Dark debris warms",
+     "text": "Dark debris absorbs sunlight and warms the snow around it."
+    },
+    {
+     "head": "Uneven loss",
+     "text": "Melting concentrates in troughs while blade faces lose mass by sublimation."
+    },
+    {
+     "head": "Surface changes",
+     "text": "Surface roughness changes, altering wind movement and solar energy reflection."
+    },
+    {
+     "head": "Meltwater affected",
+     "text": "Spacing and height affect how much meltwater reaches streams below."
+    }
+   ],
+   "src": "What they do to a glacier"
+  },
+  {
+   "type": "timeline",
+   "title": "History and study",
+   "events": [
+    {
+     "when": "nineteenth century",
+     "what": "Early European travellers described penitentes in the Andes."
+    },
+    {
+     "when": "twentieth century",
+     "what": "Systematic study began with mapping of penitente fields in the Central Andes."
+    },
+    {
+     "when": "modern work",
+     "what": "Time-lapse photography and drone surveys track blade growth and decay over a melt season."
+    }
+   ],
+   "src": "History and study"
+  },
+  {
+   "type": "compare",
+   "title": "Misunderstandings",
+   "columns": [
+    {
+     "head": "Penitentes",
+     "points": [
+      "Require sunlight and sublimation",
+      "Form orderly sun-facing blades",
+      "Loss is directly to vapour in dry air"
+     ]
+    },
+    {
+     "head": "Sastrugi",
+     "points": [
+      "Shaped by wind alone",
+      "Usually smaller and more irregular",
+      "Found on polar plains and exposed ridges"
+     ]
+    }
+   ],
+   "src": "Misunderstandings"
+  },
+  {
+   "type": "quiz",
+   "question": "Why do penitentes not form on polar ice sheets?",
+   "choices": [
+    "The sun stays low and the air is too cold and moist",
+    "There is too much wind",
+    "The snow is too deep",
+    "The temperature is too warm"
+   ],
+   "answer": "Penitentes do not form on polar ice sheets because the sun stays low and the air is too cold and moist for rapid sublimation.",
+   "src": "Misunderstandings"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Penitentes are snow blades formed by sunlight and sublimation on high, dry glaciers.",
+    "They trap debris, change glacier roughness, and affect meltwater reaching streams.",
+    "They are often mistaken for sastrugi but need sunlight, not wind alone, to form."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 20:00:24",
+  "tries": 2
+ }
+}

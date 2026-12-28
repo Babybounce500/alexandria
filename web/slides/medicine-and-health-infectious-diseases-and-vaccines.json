@@ -1,0 +1,152 @@
+{
+ "v": 1,
+ "id": "medicine-and-health-infectious-diseases-and-vaccines",
+ "title": "Infectious Diseases and Vaccines",
+ "hook": "Vaccines are biological preparations that stimulate the immune system to recognize and combat specific pathogens.",
+ "slides": [
+  {
+   "type": "timeline",
+   "title": "Historical development",
+   "events": [
+    {
+     "when": "eighteenth century",
+     "what": "Edward Jenner demonstrated that inoculation with cowpox material could protect against smallpox."
+    },
+    {
+     "when": "nineteenth century",
+     "what": "Louis Pasteur developed vaccines for anthrax and rabies."
+    },
+    {
+     "when": "twentieth century",
+     "what": "Vaccines against diphtheria, tetanus, pertussis, polio, measles, mumps, and rubella were introduced."
+    },
+    {
+     "when": "1980",
+     "what": "The declaration of eradication marked a first for a human infectious disease."
+    }
+   ],
+   "src": "Historical development",
+   "narration": "Early efforts to prevent infectious disease relied on observation of natural immunity. Edward Jenner demonstrated that inoculation with cowpox material could protect against smallpox. Louis Pasteur developed vaccines for anthrax and rabies. The declaration of eradication in 1980 marked a first for a human infectious disease."
+  },
+  {
+   "type": "list",
+   "title": "Types of vaccines",
+   "items": [
+    {
+     "label": "Live attenuated vaccines",
+     "text": "Live attenuated vaccines contain weakened forms of the living pathogen, such as those for measles and mumps."
+    },
+    {
+     "label": "Inactivated or killed vaccines",
+     "text": "Inactivated or killed vaccines use pathogens destroyed by heat or chemicals."
+    },
+    {
+     "label": "Subunit vaccines",
+     "text": "Subunit vaccines include only specific pieces of the germ, such as proteins or capsular sugars."
+    },
+    {
+     "label": "Toxoid vaccines",
+     "text": "Toxoid vaccines use inactivated bacterial toxins, as in tetanus and diphtheria vaccines."
+    },
+    {
+     "label": "RNA vaccines",
+     "text": "RNA vaccines deliver genetic instructions that prompt human cells to produce a viral protein."
+    },
+    {
+     "label": "Viral vector vaccines",
+     "text": "Viral vector vaccines use a different, harmless virus to carry genetic material into cells."
+    }
+   ],
+   "src": "Types of vaccines",
+   "narration": "Vaccines are classified by the way the antigen is prepared. Live attenuated vaccines contain weakened forms of the living pathogen. Inactivated or killed vaccines use pathogens destroyed by heat or chemicals. Viral vector vaccines use a different, harmless virus to carry genetic material into cells."
+  },
+  {
+   "type": "bullets",
+   "title": "Immune response and herd immunity",
+   "bullets": [
+    {
+     "term": "vaccination",
+     "text": "Vaccination introduces an antigen that the immune system recognizes as foreign."
+    },
+    {
+     "term": "memory cells",
+     "text": "Upon later exposure, the immune system can respond more rapidly and effectively."
+    },
+    {
+     "term": "herd immunity",
+     "text": "When herd immunity is high, the spread of the pathogen is constrained for everyone."
+    }
+   ],
+   "src": "Immune response and herd immunity",
+   "narration": "Vaccination introduces an antigen that the immune system recognizes as foreign. Upon later exposure to the actual pathogen, the immune system can respond more rapidly. When a sufficiently high proportion of a population is immune, the spread of the pathogen is constrained. The threshold required varies by disease."
+  },
+  {
+   "type": "bullets",
+   "title": "Disease surveillance and control",
+   "bullets": [
+    {
+     "term": "surveillance",
+     "text": "Controlling infectious diseases involves surveillance, diagnosis, treatment, and prevention."
+    },
+    {
+     "term": "polymerase chain reaction",
+     "text": "Laboratory methods include culture, microscopy, antigen detection, and polymerase chain reaction tests."
+    },
+    {
+     "term": "vector control",
+     "text": "Vector control, such as mosquito reduction programs, targets diseases like malaria and dengue."
+    }
+   ],
+   "src": "Disease surveillance and control",
+   "narration": "Controlling infectious diseases involves surveillance, diagnosis, treatment, and prevention. Public health agencies monitor notifiable diseases and investigate outbreaks. Laboratory methods include culture and microscopy. Vector control targets diseases like malaria and dengue."
+  },
+  {
+   "type": "bullets",
+   "title": "Challenges and emerging issues",
+   "bullets": [
+    {
+     "term": "antimicrobial resistance",
+     "text": "Antimicrobial resistance complicates treatment of infections such as tuberculosis and gonorrhea."
+    },
+    {
+     "term": "vaccine hesitancy",
+     "text": "Vaccine hesitancy can reduce coverage and allow outbreaks of measles."
+    },
+    {
+     "term": "emerging infections",
+     "text": "Emerging infections, including Ebola virus disease and Zika virus, highlight the risk of pathogens jumping from animals to humans."
+    }
+   ],
+   "src": "Challenges and emerging issues",
+   "narration": "Antimicrobial resistance occurs when microbes evolve to withstand medications that once killed them. Vaccine hesitancy can reduce coverage and allow outbreaks of measles. Emerging infections highlight the risk of pathogens jumping from animals to humans. Research continues into universal vaccines and thermostable formulations."
+  },
+  {
+   "type": "quiz",
+   "question": "The text says herd immunity protects individuals who cannot be vaccinated, such as whom?",
+   "choices": [
+    "infants or immunocompromised people",
+    "pathogens only",
+    "healthcare workers only"
+   ],
+   "answer": "The answer is infants or immunocompromised people, who cannot be vaccinated.",
+   "src": "Immune response and herd immunity",
+   "narration": "When a sufficiently high proportion of a population is immune, the spread of the pathogen is constrained. Vaccines protect individuals who cannot be vaccinated, such as infants or immunocompromised people. The threshold required varies by disease. The answer depends on how contagious the pathogen is and how long immunity lasts."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Vaccines stimulate the immune system to recognize specific pathogens.",
+    "The declaration of eradication in 1980 marked the first elimination of a human infectious disease.",
+    "Research continues into universal vaccines and thermostable formulations."
+   ],
+   "narration": "Vaccines stimulate the immune system to recognize specific pathogens. The declaration of eradication in 1980 marked the first elimination of a human infectious disease. Research continues into universal vaccines and thermostable formulations that do not require refrigeration."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:42",
+  "tries": 1
+ }
+}

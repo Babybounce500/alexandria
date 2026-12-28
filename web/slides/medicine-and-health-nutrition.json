@@ -1,0 +1,160 @@
+{
+ "v": 1,
+ "id": "medicine-and-health-nutrition",
+ "title": "Nutrition",
+ "hook": "Nutrition is the biological process by which organisms obtain and use food to sustain life, growth, and reproduction.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Nutrients",
+   "bullets": [
+    {
+     "term": "macronutrients",
+     "text": "Macronutrients include carbohydrates, proteins, and fats, which supply energy."
+    },
+    {
+     "term": "micronutrients",
+     "text": "Micronutrients include vitamins and minerals, essential for enzyme function and immune response."
+    },
+    {
+     "term": "water",
+     "text": "Water is also classified as an essential nutrient, required for temperature regulation."
+    }
+   ],
+   "src": "Nutrients",
+   "narration": "Nutrients are chemical substances in food that provide energy, build body tissues, and regulate physiological processes. Macronutrients include carbohydrates, proteins, and fats. Micronutrients include vitamins and minerals. Water is also classified as an essential nutrient."
+  },
+  {
+   "type": "process",
+   "title": "Digestion and Absorption",
+   "steps": [
+    {
+     "head": "Digestion",
+     "text": "Digestion begins in the mouth and the stomach continues it through acid and enzymes."
+    },
+    {
+     "head": "Most nutrient absorption",
+     "text": "Most nutrient absorption occurs in the small intestine, where carbohydrates become simple sugars."
+    },
+    {
+     "head": "Vitamins and minerals",
+     "text": "Vitamins and minerals are absorbed through specific transport mechanisms in the intestinal lining."
+    },
+    {
+     "head": "Undigested material",
+     "text": "Undigested material passes into the large intestine, where water and electrolytes are reabsorbed."
+    }
+   ],
+   "src": "Digestion and Absorption",
+   "narration": "Digestion begins in the mouth, where mechanical chewing and salivary enzymes start breaking down food. Most nutrient absorption occurs in the small intestine. Vitamins and minerals are absorbed through specific transport mechanisms. Undigested material passes into the large intestine, where water and electrolytes are reabsorbed."
+  },
+  {
+   "type": "bullets",
+   "title": "Metabolism",
+   "bullets": [
+    {
+     "term": "catabolism",
+     "text": "Catabolism breaks down molecules such as glucose and fatty acids to release energy."
+    },
+    {
+     "term": "anabolism",
+     "text": "Anabolism uses energy to synthesize complex molecules, including proteins, glycogen, and fat."
+    },
+    {
+     "term": "basal metabolic rate",
+     "text": "Basal metabolic rate represents the energy expended at rest to maintain vital functions."
+    }
+   ],
+   "src": "Metabolism",
+   "narration": "Metabolism refers to the chemical reactions that convert nutrients into energy and cellular building blocks. Catabolism breaks down molecules such as glucose to release energy. Anabolism uses energy to synthesize complex molecules. Basal metabolic rate represents the energy expended at rest."
+  },
+  {
+   "type": "bullets",
+   "title": "Dietary Reference Intakes",
+   "bullets": [
+    {
+     "term": "recommended dietary allowances",
+     "text": "Dietary reference intakes include recommended dietary allowances, which represent average daily intake levels."
+    },
+    {
+     "term": "tolerable upper intake levels",
+     "text": "They also include tolerable upper intake levels, which indicate the maximum amount unlikely to cause adverse effects."
+    },
+    {
+     "term": "age and sex",
+     "text": "These values vary by age, sex, pregnancy status, and life stage."
+    }
+   ],
+   "src": "Dietary Reference Intakes",
+   "narration": "Dietary reference intakes are science-based values used to guide nutrient consumption. They include recommended dietary allowances, which represent average daily intake levels. They also include tolerable upper intake levels. These values vary by age, sex, pregnancy status, and life stage."
+  },
+  {
+   "type": "list",
+   "title": "Malnutrition",
+   "items": [
+    {
+     "label": "Undernutrition",
+     "text": "Undernutrition includes wasting, stunting, and micronutrient deficiencies such as iron-deficiency anemia."
+    },
+    {
+     "label": "Overnutrition",
+     "text": "Overnutrition involves excessive calorie intake and is associated with overweight and obesity."
+    },
+    {
+     "label": "Malnutrition",
+     "text": "Malnutrition can result from food insecurity, poor dietary choices, or digestive disorders."
+    }
+   ],
+   "src": "Malnutrition",
+   "narration": "Malnutrition refers to deficiencies, excesses, or imbalances in the intake of energy and nutrients. Undernutrition includes wasting, stunting, and micronutrient deficiencies. Overnutrition is associated with overweight and obesity, which increase the risk of type 2 diabetes. Malnutrition can result from food insecurity or poor dietary choices."
+  },
+  {
+   "type": "bullets",
+   "title": "Clinical Nutrition",
+   "bullets": [
+    {
+     "term": "therapeutic diets",
+     "text": "Clinical nutrition includes therapeutic diets for diabetes, kidney disease, and food allergies."
+    },
+    {
+     "term": "enteral and parenteral nutrition",
+     "text": "Clinical nutrition includes enteral and parenteral nutrition for patients who cannot consume food orally."
+    },
+    {
+     "term": "dietitians",
+     "text": "Registered dietitians and nutritionists assess nutritional status and develop feeding plans."
+    }
+   ],
+   "src": "Clinical Nutrition",
+   "narration": "Clinical nutrition applies nutritional science to the prevention and treatment of disease in medical settings. Clinical nutrition includes therapeutic diets for diabetes, kidney disease, and food allergies. Registered dietitians and nutritionists assess nutritional status, develop feeding plans, and monitor outcomes."
+  },
+  {
+   "type": "quiz",
+   "question": "Macronutrients include which three groups?",
+   "choices": [
+    "carbohydrates, proteins, and fats",
+    "vitamins and minerals",
+    "water and salt"
+   ],
+   "answer": "The groups are carbohydrates, proteins, and fats.",
+   "src": "Nutrients",
+   "narration": "Macronutrients are required in relatively large amounts. They supply energy measured in calories or kilojoules. Micronutrients are needed in smaller quantities. The three groups of macronutrients are carbohydrates, proteins, and fats."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Nutrition is the process by which organisms obtain and use food.",
+    "Digestion begins in the mouth, and most nutrient absorption occurs in the small intestine.",
+    "Malnutrition includes both undernutrition and overnutrition."
+   ],
+   "narration": "Nutrition is the biological process by which organisms obtain and use food. Digestion begins in the mouth, and most nutrient absorption occurs in the small intestine. Malnutrition includes both undernutrition and overnutrition, and both can affect health."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:43",
+  "tries": 1
+ }
+}

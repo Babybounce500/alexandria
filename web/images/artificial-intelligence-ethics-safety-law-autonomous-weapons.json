@@ -1,0 +1,57 @@
+{
+ "id": "artificial-intelligence-ethics-safety-law-autonomous-weapons",
+ "title": "Autonomous Weapons",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T17:26:10Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Lethal_autonomous_weapon",
+ "wikipediaTitle": "Lethal autonomous weapon",
+ "file": "File:Sloboda 2019 - defile 10 - Land Rover Defender i robot Miloš 06.jpg",
+ "w": 960,
+ "h": 640,
+ "license": "CC BY-SA 4.0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Sloboda_2019_-_defile_10_-_Land_Rover_Defender_i_robot_Milo%C5%A1_06.jpg/960px-Sloboda_2019_-_defile_10_-_Land_Rover_Defender_i_robot_Milo%C5%A1_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Sloboda_2019_-_defile_10_-_Land_Rover_Defender_i_robot_Milo%C5%A1_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+ "usageTerms": "Creative Commons Attribution-Share Alike 4.0",
+ "author": "Srđan Popović",
+ "credit": "Own work",
+ "description": "Serbian Land Rover Defender towing trailer with \"Miloš\" tracked combat robot on Sloboda 2019 military parade and exercise at \"Colonel-pilot Milenko Pavlović\" military airport.",
+ "date": "2019-10-19 12:45:50",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: Srđan Popović, CC BY-SA 4.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Sloboda_2019_-_defile_10_-_Land_Rover_Defender_i_robot_Milo%C5%A1_06.jpg",
+ "origW": 3456,
+ "origH": 2304,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:STM Kargu.png",
+   "w": 960,
+   "h": 536,
+   "license": "CC BY 4.0",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/69/STM_Kargu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/6/69/STM_Kargu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "usageTerms": "Creative Commons Attribution 4.0",
+   "author": "Armyinform.com.ua",
+   "credit": "armyinform.com",
+   "description": "Türkiye tarafında in üretilen taşınabilir döner kanatlı drone.",
+   "date": "2021-04-15",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: Armyinform.com.ua, CC BY 4.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:STM_Kargu.png",
+   "origW": 935,
+   "origH": 522,
+   "mime": "image/png"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Rally against SFPD killer robots 20221205-181712605.jpg",
+   "reason": "Restrictions: personality",
+   "license": "CC BY-SA 4.0"
+  }
+ ]
+}

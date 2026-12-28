@@ -1,0 +1,198 @@
+{
+ "v": 1,
+ "id": "longevity-and-biomedical-engineering-telomerase",
+ "title": "Telomerase",
+ "hook": "Telomerase is an enzyme that rebuilds telomeres, the repeated DNA sequences at the ends of chromosomes",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1984",
+     "label": "in Tetrahymena extracts in"
+    },
+    {
+     "value": "2009",
+     "label": "Jack Szostak shared the Nobel Prize in Physiology or"
+    },
+    {
+     "value": "Telomerase",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "Telomerase is an enzyme that rebuilds telomeres, the repeated DNA sequences at the ends of chromosomes. It adds DNA to chromosome tips that would otherwise shorten each time a cell divides."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Telomerase",
+   "text": "Telomerase is an enzyme that rebuilds telomeres, the repeated DNA sequences at the ends of chromosomes",
+   "src": "",
+   "narration": "Telomerase is an enzyme that rebuilds telomeres, the repeated DNA sequences at the ends of chromosomes. It adds DNA to chromosome tips that would otherwise shorten each time a cell divides."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Telomerase",
+     "text": "Telomerase is an enzyme that rebuilds telomeres, the repeated DNA sequences at the ends of chromosomes"
+    },
+    {
+     "term": "DNA",
+     "text": "It adds DNA to chromosome tips that would otherwise shorten each time a cell divides"
+    },
+    {
+     "term": "attention",
+     "text": "Its activity shapes how long cells can keep dividing and has drawn attention in ageing research and cancer medicine"
+    }
+   ],
+   "src": "",
+   "narration": "Telomerase is an enzyme that rebuilds telomeres, the repeated DNA sequences at the ends of chromosomes. It adds DNA to chromosome tips that would otherwise shorten each time a cell divides."
+  },
+  {
+   "type": "bullets",
+   "title": "What telomerase does",
+   "bullets": [
+    {
+     "term": "Telomerase",
+     "text": "Telomerase is a ribonucleoprotein enzyme, meaning it combines protein with an RNA molecule"
+    },
+    {
+     "term": "DNA",
+     "text": "The RNA carries a template sequence that matches the repeating DNA unit found at chromosome ends"
+    },
+    {
+     "term": "RNA",
+     "text": "The enzyme binds to a shortened telomere and uses its RNA template to add copies of that unit onto the DNA strand"
+    },
+    {
+     "term": "TTAGGG",
+     "text": "In humans the repeat is TTAGGG"
+    }
+   ],
+   "src": "What telomerase does",
+   "narration": "Telomerase is a ribonucleoprotein enzyme, meaning it combines protein with an RNA molecule. The RNA carries a template sequence that matches the repeating DNA unit found at chromosome ends."
+  },
+  {
+   "type": "bullets",
+   "title": "Why telomeres shorten",
+   "bullets": [
+    {
+     "term": "Each",
+     "text": "Each time a cell divides, its DNA must be copied so both daughter cells receive a complete set"
+    },
+    {
+     "term": "DNA",
+     "text": "The enzyme that copies DNA works in one direction and needs a starting point…"
+    },
+    {
+     "term": "telomeres",
+     "text": "As a result, telomeres grow shorter with each division"
+    },
+    {
+     "term": "dividing",
+     "text": "When they become too short, the cell stops dividing or dies"
+    }
+   ],
+   "src": "Why telomeres shorten",
+   "narration": "Each time a cell divides, its DNA must be copied so both daughter cells receive a complete set. The enzyme that copies DNA works in one direction and needs a starting point, so it cannot replicate the final segment of the lagging strand."
+  },
+  {
+   "type": "bullets",
+   "title": "Discovery and early work",
+   "bullets": [
+    {
+     "term": "Elizabeth Blackburn and Joseph Gall",
+     "text": "Elizabeth Blackburn and Joseph Gall first described telomeres in the late 1970s while studying the single-celled organism Tetrahymena"
+    },
+    {
+     "term": "Blackburn",
+     "text": "Blackburn then worked with Carol Greider, who identified telomerase as an enzyme in Tetrahymena extracts in 1984"
+    },
+    {
+     "term": "DNA",
+     "text": "Their work showed that telomerase could add telomeric repeats onto DNA in a test tube"
+    },
+    {
+     "term": "Blackburn",
+     "text": "Blackburn, Greider and Jack Szostak shared the 2009 Nobel Prize in Physiology or Medicine for discoveries concerning how telomeres and telomerase protect…"
+    }
+   ],
+   "src": "Discovery and early work",
+   "narration": "Elizabeth Blackburn and Joseph Gall first described telomeres in the late 1970s while studying the single-celled organism Tetrahymena. Blackburn then worked with Carol Greider, who identified telomerase as an enzyme in Tetrahymena extracts in 1984."
+  },
+  {
+   "type": "bullets",
+   "title": "Cancer and ageing",
+   "bullets": [
+    {
+     "term": "contributes",
+     "text": "Most cancer cells reactivate telomerase, which lets them divide without limit and contributes to tumour growth"
+    },
+    {
+     "term": "Researchers",
+     "text": "Researchers have investigated telomerase inhibitors as potential cancer treatments, though blocking the enzyme could also harm normal stem cells"
+    },
+    {
+     "term": "unusually",
+     "text": "In normal ageing, telomere length in blood cells tends to decline with age, and unusually short telomeres are linked to some inherited…"
+    },
+    {
+     "term": "Whether",
+     "text": "Whether telomere length alone determines maximum life span remains uncertain, because many other factors influence ageing and species with long telomeres do…"
+    }
+   ],
+   "src": "Cancer and ageing",
+   "narration": "Most cancer cells reactivate telomerase, which lets them divide without limit and contributes to tumour growth. Researchers have investigated telomerase inhibitors as potential cancer treatments, though blocking the enzyme could also harm normal stem cells."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and open questions",
+   "bullets": [
+    {
+     "term": "Telomerase",
+     "text": "Telomerase activity must be tightly controlled"
+    },
+    {
+     "term": "Too",
+     "text": "Too little can lead to tissue failure, while too much can support unchecked cell division"
+    },
+    {
+     "term": "Studies",
+     "text": "Studies in mice show that restoring telomerase in some tissues can improve function, but the same manipulation can increase cancer risk"
+    },
+    {
+     "term": "Human",
+     "text": "Human evidence does not show that simply raising telomerase extends life safely"
+    }
+   ],
+   "src": "Limits and open questions",
+   "narration": "Telomerase activity must be tightly controlled. Too little can lead to tissue failure, while too much can support unchecked cell division. Studies in mice show that restoring telomerase in some tissues can improve function, but the same manipulation can increase cancer risk."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Blackburn then worked with Carol Greider, who identified telomerase as an enzyme in Tetrahymena extracts in ____.",
+   "answer": "1984 - Blackburn then worked with Carol Greider, who identified telomerase as an enzyme in Tetrahymena extracts in 1984",
+   "src": "Discovery and early work",
+   "narration": "Elizabeth Blackburn and Joseph Gall first described telomeres in the late 1970s while studying the single-celled organism Tetrahymena. Blackburn then worked with Carol Greider, who identified telomerase as an enzyme in Tetrahymena extracts in 1984."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Telomerase is an enzyme that rebuilds telomeres, the repeated DNA sequences at the ends of chromosomes",
+    "Telomerase is a ribonucleoprotein enzyme, meaning it combines protein with an RNA molecule",
+    "Each time a cell divides, its DNA must be copied so both daughter cells receive a complete set"
+   ],
+   "narration": "Telomerase is an enzyme that rebuilds telomeres, the repeated DNA sequences at the ends of chromosomes. It adds DNA to chromosome tips that would otherwise shorten each time a cell divides."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:10",
+  "tries": 0
+ }
+}

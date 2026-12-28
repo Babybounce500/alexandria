@@ -1,0 +1,153 @@
+{
+ "v": 1,
+ "id": "languages-and-linguistics-latin-grammar",
+ "title": "Latin Grammar",
+ "hook": "Latin grammar is the system of word endings, word order and sentence construction used in the Latin language of ancient Rome",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Latin Grammar",
+   "text": "Latin grammar is the system of word endings, word order and sentence construction used in the Latin language of ancient Rome",
+   "src": "",
+   "narration": "Latin grammar is the system of word endings, word order and sentence construction used in the Latin language of ancient Rome. It dominated education and scholarship in western Europe for more than a thousand years."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Latin",
+     "text": "Latin grammar is the system of word endings, word order and sentence construction used in the Latin language of ancient Rome"
+    },
+    {
+     "term": "Europe",
+     "text": "It dominated education and scholarship in western Europe for more than a thousand years"
+    },
+    {
+     "term": "describe",
+     "text": "Its rules describe how nouns, verbs and other parts of speech change form to show their role in a sentence"
+    }
+   ],
+   "src": "",
+   "narration": "Latin grammar is the system of word endings, word order and sentence construction used in the Latin language of ancient Rome. It dominated education and scholarship in western Europe for more than a thousand years."
+  },
+  {
+   "type": "bullets",
+   "title": "Cases and noun endings",
+   "bullets": [
+    {
+     "term": "Latin",
+     "text": "Latin nouns change their endings to mark their grammatical function, a system called case"
+    },
+    {
+     "term": "nominative",
+     "text": "The nominative case marks the subject, as in puella cantat, meaning \"the girl sings.\" The accusative marks the direct object…"
+    },
+    {
+     "term": "Adjectives",
+     "text": "Adjectives must match the noun they describe in case, number and gender"
+    }
+   ],
+   "src": "Cases and noun endings",
+   "narration": "Latin nouns change their endings to mark their grammatical function, a system called case. Adjectives must match the noun they describe in case, number and gender."
+  },
+  {
+   "type": "bullets",
+   "title": "Verbs and their forms",
+   "bullets": [
+    {
+     "term": "Latin",
+     "text": "Latin verbs carry endings that show person, number, tense, mood and voice"
+    },
+    {
+     "term": "singular",
+     "text": "The first person singular present active of amare, \"to love,\" is amo, \"I love,\" while amamus means \"we love.\" The perfect tense…"
+    }
+   ],
+   "src": "Verbs and their forms",
+   "narration": "Latin verbs carry endings that show person, number, tense, mood and voice. Verbs and their forms. Latin. singular. The first person singular present active of amare, \"to love,\" is amo, \"I love,\" while amamus means \"we love.\" The perfect tense…."
+  },
+  {
+   "type": "bullets",
+   "title": "Agreement and syntax",
+   "bullets": [
+    {
+     "term": "Latin",
+     "text": "Latin grammar depends heavily on agreement"
+    },
+    {
+     "term": "nominative",
+     "text": "An adjective must match its noun in gender, number and case, so bonus puer means \"the good boy\" in the nominative singular…"
+    },
+    {
+     "term": "Relative",
+     "text": "Relative pronouns agree with their antecedents in gender and number but take their case from their own clause…"
+    },
+    {
+     "term": "subject",
+     "text": "A subject pronoun is often omitted when the verb ending makes it clear, so venio alone means \"I come.\""
+    }
+   ],
+   "src": "Agreement and syntax",
+   "narration": "Latin grammar depends heavily on agreement. An adjective must match its noun in gender, number and case, so bonus puer means \"the good boy\" in the nominative singular, while boni pueri means \"the good boys\" in the nominative plural."
+  },
+  {
+   "type": "bullets",
+   "title": "Participles and infinitives",
+   "bullets": [
+    {
+     "term": "Latin",
+     "text": "Latin uses participles, verb forms that work like adjectives, to pack meaning into a single word"
+    },
+    {
+     "term": "participle",
+     "text": "The present active participle amans means \"loving,\" while the perfect passive participle amatus means \"loved\" or \"having been loved.\" The future active…"
+    }
+   ],
+   "src": "Participles and infinitives",
+   "narration": "Latin uses participles, verb forms that work like adjectives, to pack meaning into a single word. Participles and infinitives. Latin. participle. The present active participle amans means \"loving,\" while the perfect passive participle amatus means \"loved\" or \"having been loved.\" The future active…."
+  },
+  {
+   "type": "bullets",
+   "title": "From Rome to the schools",
+   "bullets": [
+    {
+     "term": "Latin",
+     "text": "Latin grammar was first described in detail by Roman teachers such as Donatus in the fourth century and Priscian in the sixth…"
+    },
+    {
+     "term": "monasteries",
+     "text": "Their works became standard textbooks in medieval monasteries and cathedral schools, where students learned to parse sentences by identifying each word's case…"
+    },
+    {
+     "term": "Renaissance",
+     "text": "Renaissance humanists such as Erasmus refined the description of classical Latin, distinguishing it from the medieval Latin used in church and administration"
+    },
+    {
+     "term": "English",
+     "text": "The tradition shaped the grammar teaching of English, French and Spanish well into the nineteenth century, and its terms—nominative, accusative, indicative…"
+    }
+   ],
+   "src": "From Rome to the schools",
+   "narration": "Latin grammar was first described in detail by Roman teachers such as Donatus in the fourth century and Priscian in the sixth century. Their works became standard textbooks in medieval monasteries and cathedral schools, where students learned to parse sentences by identifying each word's case, mood and tense."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Latin grammar is the system of word endings, word order and sentence construction used in the Latin language of ancient Rome",
+    "Latin nouns change their endings to mark their grammatical function, a system called case",
+    "Latin verbs carry endings that show person, number, tense, mood and voice"
+   ],
+   "narration": "Latin grammar is the system of word endings, word order and sentence construction used in the Latin language of ancient Rome. It dominated education and scholarship in western Europe for more than a thousand years."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 01:13:24",
+  "tries": 0,
+  "noquiz": true
+ }
+}

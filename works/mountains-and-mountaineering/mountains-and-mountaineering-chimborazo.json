@@ -1,0 +1,25 @@
+{
+ "id": "mountains-and-mountaineering-chimborazo",
+ "title": "Chimborazo",
+ "path": [
+  "Mountains and Mountaineering",
+  "Peaks and Ranges",
+  "Chimborazo"
+ ],
+ "tier": "normal",
+ "markdown": "Chimborazo is a dormant stratovolcano in the Andes of central Ecuador, rising above the city of Riobamba. Its summit is the farthest point on Earth's surface from the centre of the planet because the equatorial bulge lifts it farther outward than higher peaks nearer the poles. The mountain stands about 6,263 metres above sea level.\n\n## A volcano of the Cordillera Occidental\n\nChimborazo belongs to the Cordillera Occidental, the western chain of the Ecuadorian Andes. It is a stratovolcano built from layers of lava, ash and volcanic rock, and its last eruption is thought to have occurred more than a thousand years ago. The mountain is covered by glaciers on its upper slopes, which feed rivers flowing toward both the Pacific and the Amazon basins. Its summit crater is partly filled with ice, and the peak is often hidden by cloud.\n\n## The point farthest from Earth's centre\n\nEarth is not a perfect sphere but bulges at the equator, so sea level at the equator lies farther from the centre than sea level at the poles. Chimborazo stands almost on the equator, while Mount Everest lies about 28 degrees north. Although Everest is higher above sea level by roughly 2,600 metres, Chimborazo's summit is about 2,100 metres farther from Earth's centre than Everest's. This makes it the closest point on land to outer space.\n\n## Climbing and local life\n\nEuropean climbers first reached the summit in 1880, when Edward Whymper and two Italian guides completed the ascent after earlier attempts failed. Indigenous guides had long used the lower slopes, and the mountain remains important to nearby communities. The glaciers supply water for farming and drinking in the dry season, though they have been shrinking as temperatures rise.\n\n## Protection and change\n\nChimborazo lies within the Chimborazo Wildlife Reserve, created in 1987 to protect the high Andean páramo ecosystem and its vicuñas, wild relatives of the llama. The reserve covers about 58,000 hectares and includes several other snow-capped peaks. Access to the mountain is controlled through a refuge at about 4,800 metres, and climbing routes cross crevassed ice that requires ropes and crampons.",
+ "related": [
+  "Mount Everest",
+  "Aconcagua",
+  "Mount Kenya",
+  "Kilimanjaro",
+  "Earth and Space"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/place",
+ "created": "2026-12-27 19:49:14",
+ "gate_problems": []
+}

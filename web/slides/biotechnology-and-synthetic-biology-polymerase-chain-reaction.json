@@ -1,0 +1,218 @@
+{
+ "v": 1,
+ "id": "biotechnology-and-synthetic-biology-polymerase-chain-reaction",
+ "title": "Polymerase chain reaction",
+ "hook": "Polymerase chain reaction is a laboratory method that copies a chosen segment of DNA millions of times",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1983",
+     "label": "Corporation in California in"
+    },
+    {
+     "value": "1985",
+     "label": "published papers appeared in and 1986"
+    },
+    {
+     "value": "1993",
+     "label": "Prize in Chemistry in , shared with Michael Smith"
+    }
+   ],
+   "narration": "Polymerase chain reaction is a laboratory method that copies a chosen segment of DNA millions of times. It was invented by Kary Mullis at Cetus Corporation in California in 1983."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Polymerase chain reaction",
+   "text": "Polymerase chain reaction is a laboratory method that copies a chosen segment of DNA millions of times",
+   "src": "",
+   "narration": "Polymerase chain reaction is a laboratory method that copies a chosen segment of DNA millions of times. It was invented by Kary Mullis at Cetus Corporation in California in 1983."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1983",
+     "what": "It was invented by Kary Mullis at Cetus Corporation in California in 1983"
+    },
+    {
+     "when": "1985",
+     "what": "The first published papers appeared in 1985 and 1986"
+    },
+    {
+     "when": "1993",
+     "what": "Mullis received the Nobel Prize in Chemistry in 1993, shared with Michael Smith for work on site-directed mutagenesis"
+    }
+   ],
+   "narration": "Polymerase chain reaction is a laboratory method that copies a chosen segment of DNA millions of times. It was invented by Kary Mullis at Cetus Corporation in California in 1983."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Polymerase",
+     "text": "Polymerase chain reaction is a laboratory method that copies a chosen segment of DNA millions of times"
+    },
+    {
+     "term": "Kary Mullis",
+     "text": "It was invented by Kary Mullis at Cetus Corporation in California in 1983"
+    },
+    {
+     "term": "DNA",
+     "text": "The technique amplifies a target sequence by repeatedly heating and cooling a mixture of DNA, short primers, nucleotides and a heat-stable enzyme"
+    }
+   ],
+   "src": "",
+   "narration": "Polymerase chain reaction is a laboratory method that copies a chosen segment of DNA millions of times. It was invented by Kary Mullis at Cetus Corporation in California in 1983."
+  },
+  {
+   "type": "bullets",
+   "title": "How the cycle works",
+   "bullets": [
+    {
+     "term": "Each",
+     "text": "Each cycle has three steps"
+    },
+    {
+     "term": "First",
+     "text": "First the mixture is heated to about ninety-four degrees Celsius, which separates the two strands of the DNA double helix"
+    },
+    {
+     "term": "Celsius",
+     "text": "It is then cooled to roughly fifty-four degrees Celsius so that two short pieces of DNA called primers attach to the ends…"
+    },
+    {
+     "term": "Finally",
+     "text": "Finally the temperature rises to about seventy-two degrees Celsius, where a heat-stable DNA polymerase builds new strands from the primers using free…"
+    }
+   ],
+   "src": "How the cycle works",
+   "narration": "Each cycle has three steps. First the mixture is heated to about ninety-four degrees Celsius, which separates the two strands of the DNA double helix."
+  },
+  {
+   "type": "bullets",
+   "title": "Materials and tools",
+   "bullets": [
+    {
+     "term": "DNA",
+     "text": "The reaction needs a DNA template containing the target sequence, two primers designed to match the sequences flanking it…"
+    },
+    {
+     "term": "Taq",
+     "text": "The enzyme most often used is Taq polymerase, isolated from the bacterium Thermus aquaticus…"
+    },
+    {
+     "term": "measures",
+     "text": "A thermal cycler heats and cools the tube through dozens of cycles, and a pipette measures the tiny volumes…"
+    },
+    {
+     "term": "DNA",
+     "text": "The results are usually checked by gel electrophoresis, which separates DNA fragments by size so the amplified band can be seen under…"
+    }
+   ],
+   "src": "Materials and tools",
+   "narration": "The reaction needs a DNA template containing the target sequence, two primers designed to match the sequences flanking it, the four nucleotide building blocks, a buffer that keeps the chemistry stable, magnesium ions and a heat-stable DNA polymerase."
+  },
+  {
+   "type": "bullets",
+   "title": "Origins and spread",
+   "bullets": [
+    {
+     "term": "Kary Mullis",
+     "text": "Kary Mullis conceived the method while driving on a California highway in 1983, and Cetus Corporation patented it soon after"
+    },
+    {
+     "term": "1985",
+     "text": "The first published papers appeared in 1985 and 1986"
+    },
+    {
+     "term": "DNA",
+     "text": "The technique spread quickly because it made it possible to work with DNA from a single hair…"
+    },
+    {
+     "term": "Mullis",
+     "text": "Mullis received the Nobel Prize in Chemistry in 1993, shared with Michael Smith for work on site-directed mutagenesis"
+    }
+   ],
+   "src": "Origins and spread",
+   "narration": "Kary Mullis conceived the method while driving on a California highway in 1983, and Cetus Corporation patented it soon after. The first published papers appeared in 1985 and 1986."
+  },
+  {
+   "type": "bullets",
+   "title": "Variants and what they show",
+   "bullets": [
+    {
+     "term": "Reverse",
+     "text": "Reverse transcription polymerase chain reaction starts with RNA, converting it into complementary DNA before amplification…"
+    },
+    {
+     "term": "Quantitative",
+     "text": "Quantitative polymerase chain reaction measures the amount of DNA as it accumulates, using fluorescent dyes or probes…"
+    },
+    {
+     "term": "Nested",
+     "text": "Nested polymerase chain reaction uses a second pair of primers inside the first product to increase sensitivity…"
+    },
+    {
+     "term": "Multiplex",
+     "text": "Multiplex polymerase chain reaction amplifies several targets at once with different primer pairs…"
+    }
+   ],
+   "src": "Variants and what they show",
+   "narration": "Reverse transcription polymerase chain reaction starts with RNA, converting it into complementary DNA before amplification, so it can detect active genes or RNA viruses such as SARS-CoV-2."
+  },
+  {
+   "type": "bullets",
+   "title": "Faults, dangers and present use",
+   "bullets": [
+    {
+     "term": "Contamination",
+     "text": "Contamination is the main fault: a single molecule of earlier product can be amplified and produce a false positive…"
+    },
+    {
+     "term": "Errors",
+     "text": "Errors by the polymerase can introduce mutations, especially after many cycles, and inhibitors in blood or soil can stop the reaction"
+    },
+    {
+     "term": "chemicals",
+     "text": "The chemicals are generally low risk, though ethidium bromide, once common for staining gels, is a mutagen and requires careful disposal"
+    },
+    {
+     "term": "DNA",
+     "text": "As of the early 2020s the method is used in medical diagnostics, forensic DNA profiling, paternity testing…"
+    }
+   ],
+   "src": "Faults, dangers and present use",
+   "narration": "Contamination is the main fault: a single molecule of earlier product can be amplified and produce a false positive, so laboratories separate preparation areas and use filter tips."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Kary Mullis conceived the method while driving on a California highway in ____, and Cetus Corporation patented it soon after.",
+   "answer": "1983 - Kary Mullis conceived the method while driving on a California highway in 1983, and Cetus Corporation patented it soon after",
+   "src": "Origins and spread",
+   "narration": "Kary Mullis conceived the method while driving on a California highway in 1983, and Cetus Corporation patented it soon after. The first published papers appeared in 1985 and 1986."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Polymerase chain reaction is a laboratory method that copies a chosen segment of DNA millions of times",
+    "Each cycle has three steps",
+    "The reaction needs a DNA template containing the target sequence, two primers designed to match the sequences flanking it…"
+   ],
+   "narration": "Polymerase chain reaction is a laboratory method that copies a chosen segment of DNA millions of times. It was invented by Kary Mullis at Cetus Corporation in California in 1983."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:31",
+  "tries": 0,
+  "noquiz": false
+ }
+}

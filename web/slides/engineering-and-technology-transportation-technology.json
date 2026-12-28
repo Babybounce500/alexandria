@@ -1,0 +1,162 @@
+{
+ "v": 1,
+ "id": "engineering-and-technology-transportation-technology",
+ "title": "Transportation Technology",
+ "hook": "Transportation technology moves people and goods across land, water, air, and space using vehicles, infrastructure, and networks.",
+ "slides": [
+  {
+   "type": "list",
+   "title": "Land transportation",
+   "items": [
+    {
+     "label": "Road vehicles",
+     "text": "Bicycles, automobiles, buses, and trucks powered by engines, electric motors, or hybrid systems."
+    },
+    {
+     "label": "Rail transportation",
+     "text": "Locomotives and rolling stock moving along fixed tracks."
+    },
+    {
+     "label": "High-speed rail",
+     "text": "Uses dedicated track geometry, aerodynamic designs, and electrified power supply."
+    }
+   ],
+   "src": "Land Transportation",
+   "narration": "Land transportation centers on vehicles that operate on roads and railways. Road vehicles include bicycles, automobiles, buses, and trucks. Rail transportation relies on locomotives and rolling stock moving along fixed tracks. High-speed rail uses dedicated track geometry and electrified power supply."
+  },
+  {
+   "type": "compare",
+   "title": "Water transportation",
+   "columns": [
+    {
+     "head": "Hull designs",
+     "points": [
+      "Displacement hulls push water aside for cargo ships and tankers",
+      "Planing hulls lift at speed for smaller craft"
+     ]
+    },
+    {
+     "head": "Containerization",
+     "points": [
+      "Standardized cargo handling through intermodal containers",
+      "Containers move between ships, trains, and trucks"
+     ]
+    }
+   ],
+   "src": "Water Transportation",
+   "narration": "Water transportation covers vessels and port infrastructure on rivers, lakes, coastal routes, and oceans. Displacement hulls push water aside for cargo ships and tankers. Containerization standardized cargo handling through intermodal containers that move between ships, trains, and trucks."
+  },
+  {
+   "type": "bullets",
+   "title": "Air transportation",
+   "bullets": [
+    {
+     "term": "Fixed-wing aircraft",
+     "text": "Use wings, fuselages, empennages, and propulsion systems such as turbofans."
+    },
+    {
+     "term": "Rotorcraft",
+     "text": "Including helicopters, generate lift through rotating blades."
+    },
+    {
+     "term": "Lighter-than-air craft",
+     "text": "Such as balloons and airships rely on buoyant gases."
+    }
+   ],
+   "src": "Air Transportation",
+   "narration": "Air transportation involves aircraft that generate lift through aerodynamic surfaces or buoyancy. Fixed-wing aircraft use wings, fuselages, and propulsion systems such as turbofans. Rotorcraft, including helicopters, generate lift through rotating blades."
+  },
+  {
+   "type": "bullets",
+   "title": "Space transportation",
+   "bullets": [
+    {
+     "term": "Launch vehicles",
+     "text": "Use staged propulsion to overcome gravity and atmospheric drag."
+    },
+    {
+     "term": "Propellants",
+     "text": "May be liquid, solid, or hybrid, combusted in engines that produce thrust."
+    },
+    {
+     "term": "Spacecraft",
+     "text": "Include satellites, crewed capsules, space stations, and planetary probes."
+    }
+   ],
+   "src": "Space Transportation",
+   "narration": "Space transportation comprises launch vehicles, spacecraft, orbital systems, and ground support facilities. Launch vehicles use staged propulsion to overcome gravity and atmospheric drag. Spacecraft include satellites, crewed capsules, space stations, and planetary probes."
+  },
+  {
+   "type": "list",
+   "title": "Infrastructure and networks",
+   "items": [
+    {
+     "label": "Roads",
+     "text": "Pavement layers, drainage, signage, and lighting."
+    },
+    {
+     "label": "Railways",
+     "text": "Track, bridges, tunnels, stations, and signaling equipment."
+    },
+    {
+     "label": "Ports",
+     "text": "Berths, breakwaters, cargo-handling equipment, and customs facilities."
+    },
+    {
+     "label": "Airports",
+     "text": "Runways, terminal buildings, fuel farms, and navigational aids."
+    }
+   ],
+   "src": "Infrastructure and Networks",
+   "narration": "Transportation infrastructure consists of the fixed works that enable vehicle operation. Roads require pavement layers, drainage, signage, and lighting. Railways need track, bridges, tunnels, and stations. Ports provide berths, breakwaters, and cargo-handling equipment."
+  },
+  {
+   "type": "bullets",
+   "title": "Energy, propulsion, and emerging systems",
+   "bullets": [
+    {
+     "term": "Propulsion technology",
+     "text": "Converts stored energy into motion through engines or electric motors."
+    },
+    {
+     "term": "Emerging research",
+     "text": "Examines hydrogen propulsion, magnetic levitation, and hyperloop concepts."
+    },
+    {
+     "term": "Environmental engineering",
+     "text": "Addresses emissions, noise, and energy consumption."
+    }
+   ],
+   "src": "Energy, Propulsion, and Emerging Systems",
+   "narration": "Propulsion technology converts stored energy into motion. Emerging research examines hydrogen propulsion, magnetic levitation, and hyperloop concepts. Environmental engineering within transportation addresses emissions, noise, and energy consumption."
+  },
+  {
+   "type": "quiz",
+   "question": "What do transportation networks link?",
+   "choices": [
+    "Fixed nodes into systems for passengers and freight",
+    "Only vehicles",
+    "Only ports"
+   ],
+   "answer": "Networks link these nodes into systems for passengers and freight.",
+   "src": "Infrastructure and Networks",
+   "narration": "Networks link fixed nodes into systems for passengers and freight. Traffic management uses signals, variable message signs, and congestion pricing. Logistics coordinates warehousing, inventory, and last-mile delivery across the network."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Transportation technology moves people and goods across land, water, air, and space.",
+    "Vehicles, infrastructure, and networks work together as one transport system.",
+    "Contemporary development emphasizes efficiency, safety, automation, and reduced environmental impacts."
+   ],
+   "narration": "Transportation technology moves people and goods across land, water, air, and space. Its vehicles, infrastructure, and networks work together as one system. Contemporary development emphasizes efficiency, safety, automation, and the reduction of environmental impacts."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:48:08",
+  "tries": 1
+ }
+}

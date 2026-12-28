@@ -1,0 +1,173 @@
+{
+ "v": 1,
+ "id": "longevity-and-biomedical-engineering-ageing",
+ "title": "Ageing",
+ "hook": "Ageing is the gradual decline of biological function over time, seen in most living things from yeast to humans",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Ageing",
+   "text": "Ageing is the gradual decline of biological function over time, seen in most living things from yeast to humans",
+   "src": "",
+   "narration": "Ageing is the gradual decline of biological function over time, seen in most living things from yeast to humans. It is not a single disease but a set of changes that make cells, tissues and whole bodies less able to repair damage and resist illness."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Ageing",
+     "text": "Ageing is the gradual decline of biological function over time, seen in most living things from yeast to humans"
+    },
+    {
+     "term": "disease",
+     "text": "It is not a single disease but a set of changes that make cells, tissues and whole bodies less able to repair…"
+    },
+    {
+     "term": "adulthood",
+     "text": "The risk of death rises steadily after early adulthood in many species"
+    }
+   ],
+   "src": "",
+   "narration": "Ageing is the gradual decline of biological function over time, seen in most living things from yeast to humans. It is not a single disease but a set of changes that make cells, tissues and whole bodies less able to repair damage and resist illness."
+  },
+  {
+   "type": "bullets",
+   "title": "What happens inside cells",
+   "bullets": [
+    {
+     "term": "Cells",
+     "text": "Cells accumulate damage to DNA, proteins and other molecules as years pass"
+    },
+    {
+     "term": "Telomeres",
+     "text": "Telomeres, the protective caps on the ends of chromosomes, shorten each time a cell divides…"
+    },
+    {
+     "term": "Mitochondria",
+     "text": "Mitochondria, the structures that supply energy to cells, become less efficient and release more harmful by-products"
+    },
+    {
+     "term": "Proteins",
+     "text": "Proteins can fold incorrectly and clump together, a change linked to several disorders of the brain"
+    }
+   ],
+   "src": "What happens inside cells",
+   "narration": "Cells accumulate damage to DNA, proteins and other molecules as years pass. Telomeres, the protective caps on the ends of chromosomes, shorten each time a cell divides, and when they become too short the cell stops dividing or dies."
+  },
+  {
+   "type": "bullets",
+   "title": "How bodies and organs change",
+   "bullets": [
+    {
+     "term": "circulatory",
+     "text": "The heart’s walls thicken and blood vessels stiffen, so the circulatory system works harder to move blood around the body"
+    },
+    {
+     "term": "Lung",
+     "text": "Lung tissue loses elasticity, reducing the amount of oxygen taken in with each breath"
+    },
+    {
+     "term": "Muscle",
+     "text": "Muscle mass begins to fall in many people during middle age, while bone becomes less dense and more likely to break"
+    },
+    {
+     "term": "infection",
+     "text": "The immune system produces fewer new cells and responds more slowly to infection…"
+    }
+   ],
+   "src": "How bodies and organs change",
+   "narration": "The heart’s walls thicken and blood vessels stiffen, so the circulatory system works harder to move blood around the body. Lung tissue loses elasticity, reducing the amount of oxygen taken in with each breath."
+  },
+  {
+   "type": "bullets",
+   "title": "Why ageing happens",
+   "bullets": [
+    {
+     "term": "Evolutionary",
+     "text": "Evolutionary biologists argue that natural selection acts strongly on the young because they must survive to reproduce, but weakly on the old"
+    },
+    {
+     "term": "Mutations",
+     "text": "Mutations that cause harm late in life can therefore persist if they do not affect reproduction"
+    },
+    {
+     "term": "antagonistic",
+     "text": "Some genes that help early development may also cause problems in old age, a trade-off known as antagonistic pleiotropy"
+    },
+    {
+     "term": "Another",
+     "text": "Another idea is that bodies invest limited energy in growth and reproduction rather than in perfect repair, so damage builds up"
+    }
+   ],
+   "src": "Why ageing happens",
+   "narration": "Evolutionary biologists argue that natural selection acts strongly on the young because they must survive to reproduce, but weakly on the old. Mutations that cause harm late in life can therefore persist if they do not affect reproduction."
+  },
+  {
+   "type": "bullets",
+   "title": "Measuring age in different ways",
+   "bullets": [
+    {
+     "term": "Chronological",
+     "text": "Chronological age is simply the time since birth, counted in years"
+    },
+    {
+     "term": "Biological",
+     "text": "Biological age describes how well the body is working and can differ from chronological age by decades"
+    },
+    {
+     "term": "Researchers",
+     "text": "Researchers estimate biological age using markers such as blood pressure, lung function, inflammation levels and chemical changes to DNA called epigenetic clocks"
+    },
+    {
+     "term": "chronological",
+     "text": "Two people of the same chronological age can have very different risks of frailty and disease"
+    }
+   ],
+   "src": "Measuring age in different ways",
+   "narration": "Chronological age is simply the time since birth, counted in years. Biological age describes how well the body is working and can differ from chronological age by decades."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits, debates and misunderstandings",
+   "bullets": [
+    {
+     "term": "Ageing",
+     "text": "Ageing is not the same as disease, although the two often overlap"
+    },
+    {
+     "term": "Not",
+     "text": "Not every older person becomes frail, and not every change with age is inevitable or reversible"
+    },
+    {
+     "term": "Claims",
+     "text": "Claims that a particular supplement or treatment can stop ageing are not supported by strong evidence in humans"
+    },
+    {
+     "term": "Calorie",
+     "text": "Calorie restriction extends lifespan in some laboratory animals, but its effects in people remain uncertain"
+    }
+   ],
+   "src": "Limits, debates and misunderstandings",
+   "narration": "Ageing is not the same as disease, although the two often overlap. Not every older person becomes frail, and not every change with age is inevitable or reversible."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Ageing is the gradual decline of biological function over time, seen in most living things from yeast to humans",
+    "Cells accumulate damage to DNA, proteins and other molecules as years pass",
+    "The heart’s walls thicken and blood vessels stiffen, so the circulatory system works harder to move blood around the body"
+   ],
+   "narration": "Ageing is the gradual decline of biological function over time, seen in most living things from yeast to humans. It is not a single disease but a set of changes that make cells, tissues and whole bodies less able to repair damage and resist illness."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:43",
+  "tries": 0,
+  "noquiz": true
+ }
+}

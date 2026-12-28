@@ -1,0 +1,169 @@
+{
+ "v": 1,
+ "id": "medieval-and-ancient-technology-medieval-bridges-and-cathedrals",
+ "title": "Medieval Bridges and Cathedrals",
+ "hook": "Medieval bridges and cathedrals were among the most ambitious construction projects undertaken in Europe.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Medieval bridges and cathedrals in brief",
+   "facts": [
+    {
+     "value": "1163",
+     "label": "Notre-Dame de Paris begun in 1163"
+    },
+    {
+     "value": "1209",
+     "label": "Old London Bridge completed in 1209"
+    },
+    {
+     "value": "1345",
+     "label": "Ponte Vecchio in Florence rebuilt in 1345"
+    },
+    {
+     "value": "1880",
+     "label": "Cologne Cathedral completed only in 1880"
+    }
+   ],
+   "narration": "Medieval bridges and cathedrals show how much skill builders had. Old London Bridge was completed in 1209 and lined with houses and shops. The Ponte Vecchio in Florence was rebuilt in 1345. Notre-Dame de Paris was begun in 1163, and Cologne Cathedral was completed only in 1880."
+  },
+  {
+   "type": "bullets",
+   "title": "Bridge engineering",
+   "bullets": [
+    {
+     "term": "cofferdams",
+     "text": "Piers were often constructed using cofferdams, watertight enclosures for dry work."
+    },
+    {
+     "term": "Timber centering",
+     "text": "Timber centering held the voussoirs in place until the keystone was inserted."
+    },
+    {
+     "term": "Cutwaters",
+     "text": "Cutwaters deflected river currents and debris to reduce erosion."
+    }
+   ],
+   "src": "Bridge engineering",
+   "narration": "Medieval bridges were typically built as multi-span stone arches supported by piers set into riverbeds. Timber centering held the voussoirs in place until the keystone was inserted. Cutwaters deflected river currents and debris to reduce erosion on the upstream side of the piers."
+  },
+  {
+   "type": "compare",
+   "title": "Cathedral architecture",
+   "columns": [
+    {
+     "head": "Romanesque",
+     "points": [
+      "thick walls, rounded arches, and small windows",
+      "the style that came before Gothic"
+     ]
+    },
+    {
+     "head": "Gothic",
+     "points": [
+      "pointed arches, ribbed vaults, and flying buttresses",
+      "emphasized height and light"
+     ]
+    }
+   ],
+   "src": "Cathedral architecture",
+   "narration": "Medieval cathedrals evolved from the Romanesque style to the Gothic style. Romanesque cathedrals had thick walls, rounded arches, and small windows. Gothic cathedrals relied on pointed arches, ribbed vaults, and flying buttresses to transfer the weight of stone roofs outward."
+  },
+  {
+   "type": "process",
+   "title": "Materials and construction processes",
+   "steps": [
+    {
+     "head": "Stone",
+     "text": "Stone was quarried locally and transported by river or ox-drawn cart."
+    },
+    {
+     "head": "Mortar",
+     "text": "Mortar made from lime, sand, and water bonded the masonry units."
+    },
+    {
+     "head": "Master masons",
+     "text": "They directed the cutting and laying of stone while carpenters fabricated centering."
+    }
+   ],
+   "src": "Materials and construction processes",
+   "narration": "Stone was the primary material for both bridges and cathedrals. Mortar made from lime, sand, and water bonded the masonry units. Master masons directed the cutting and laying of stone, while carpenters fabricated centering, scaffolding, and roof structures."
+  },
+  {
+   "type": "bullets",
+   "title": "Structural innovations",
+   "bullets": [
+    {
+     "term": "flying buttress",
+     "text": "The flying buttress absorbed lateral thrust from high vaults."
+    },
+    {
+     "term": "Pinnacles",
+     "text": "Pinnacles added weight to buttress tops, increasing their resistance to overturning."
+    },
+    {
+     "term": "wider spans",
+     "text": "In bridge construction, wider spans reduced the number of piers."
+    }
+   ],
+   "src": "Structural innovations",
+   "narration": "The flying buttress represented a major advance in cathedral engineering. It absorbed lateral thrust from high vaults and permitted large windows. Pinnacles added weight to buttress tops, increasing their resistance to overturning."
+  },
+  {
+   "type": "list",
+   "title": "Social and economic role",
+   "items": [
+    {
+     "label": "Cathedrals",
+     "text": "served as seats of bishops and centers of pilgrimage."
+    },
+    {
+     "label": "Bridges",
+     "text": "facilitated trade, military movement, and pilgrimage routes."
+    },
+    {
+     "label": "Repairs",
+     "text": "were funded by indulgences, donations, or municipal taxes."
+    }
+   ],
+   "src": "Social and economic role",
+   "narration": "Cathedrals served as seats of bishops, centers of pilgrimage, and focal points of urban life. Bridges facilitated trade, military movement, and pilgrimage routes. Repairs were funded by indulgences, donations, or municipal taxes."
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "Many medieval bridges and cathedrals survive today, though some have been altered by later restorations.",
+   "src": "Preservation and legacy",
+   "narration": "Many medieval bridges and cathedrals survive today, though some have been altered by later restorations, wars, or natural disasters. Modern conservation efforts focus on stabilizing masonry and managing water infiltration. These structures remain key evidence of medieval technological achievement."
+  },
+  {
+   "type": "quiz",
+   "question": "Which structural feature absorbed lateral thrust from high vaults in cathedrals?",
+   "choices": [
+    "The flying buttress",
+    "Timber centering",
+    "Cutwaters",
+    "Pinnacles"
+   ],
+   "answer": "The flying buttress absorbed lateral thrust from high vaults and permitted large clerestory windows.",
+   "src": "Structural innovations",
+   "narration": "The question asks which structural feature absorbed lateral thrust from high vaults. The flying buttress represented a major advance in cathedral engineering. Cutwaters, by contrast, belonged to the piers of bridges and deflected river currents."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Medieval builders combined stone, timber, and iron with organized workshops.",
+    "The flying buttress allowed large clerestory windows in cathedrals.",
+    "Many medieval bridges and cathedrals still survive today."
+   ],
+   "narration": "Medieval builders combined stone, timber, and iron with organized workshops. The flying buttress allowed large clerestory windows in cathedrals. Many medieval bridges and cathedrals still survive today, which shows the organizational capacity of pre-industrial societies."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:14",
+  "tries": 1
+ }
+}

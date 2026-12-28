@@ -1,0 +1,26 @@
+{
+ "id": "lighthouses-and-harbours-lighthouse-of-alexandria",
+ "title": "Lighthouse of Alexandria",
+ "path": [
+  "Lighthouses and Harbours",
+  "Lighthouses",
+  "Lighthouse of Alexandria"
+ ],
+ "tier": "normal",
+ "markdown": "The Lighthouse of Alexandria was a stone tower built on the island of Pharos in the third century BCE to guide ships into the harbour of Alexandria, Egypt. It stood about one hundred metres tall and gave its name to the word lighthouse in several languages. Ancient writers counted it among the wonders of the world.\n\n## The site and the commission\n\nPtolemy I Soter, one of Alexander the Great's generals, founded Alexandria on the Mediterranean coast of Egypt after Alexander's death in 323 BCE. The city had two harbours separated by the Heptastadion, a causeway linking the mainland to Pharos. Ptolemy ordered the tower to warn mariners of the shallow waters and shifting sands around the island. Construction began under his son Ptolemy II Philadelphus, probably around 280 BCE. The architect was Sostratus of Cnidus, whose name was said to have been carved beneath plaster bearing the king's name.\n\n## Shape and materials\n\nThe tower rose in three stages: a square base, an octagonal middle section and a cylindrical top. It was built of large blocks of light-coloured stone set with molten lead to bind them against the sea wind. A broad ramp wound up the inside of the base so that pack animals could carry fuel to the upper levels. At the summit a fire burned at night, and by day a polished bronze mirror reflected sunlight far out to sea. Ancient accounts say the light could be seen dozens of kilometres away, though the exact distance cannot be checked.\n\n## What it did and how it was seen\n\nShips entering the Great Harbour used the tower as a fixed point to steer past the reefs and into the sheltered water beside the city. The harbour also held the Heptastadion, which forced traffic through a narrow channel where the light was most useful. Because the tower stood on an island, it also marked Alexandria itself for sailors approaching from the open sea. Greek and Roman writers described it as the tallest human-made structure in the world after the Great Pyramid. The Greek word Pharos passed into several languages as the term for a lighthouse.\n\n## Decay and disappearance\n\nEarthquakes damaged the tower in the centuries after its completion, and repairs were recorded in the late antique period. By the fourteenth century the upper sections had fallen, and the remaining stump was used as a watchtower. In 1480 the Mamluk sultan Qaitbay built a fortress on the site using stone from the ruins. Divers have found large stone blocks and statues in the water nearby, and some scholars link them to the lighthouse, though the identification is not certain. No detailed contemporary drawing of the tower survives.",
+ "related": [
+  "Tower of Hercules",
+  "Cordouan Lighthouse",
+  "Eddystone Lighthouse",
+  "Bell Rock Lighthouse",
+  "Ancient Greek",
+  "Ancient Science and Medicine"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 22:09:32",
+ "gate_problems": []
+}

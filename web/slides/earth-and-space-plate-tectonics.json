@@ -1,0 +1,159 @@
+{
+ "v": 1,
+ "id": "earth-and-space-plate-tectonics",
+ "title": "Plate Tectonics",
+ "hook": "Plate tectonics describes how the large plates of the lithosphere move over time.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1912",
+     "label": "Alfred Wegener proposed continental drift in 1912"
+    },
+    {
+     "value": "1965",
+     "label": "The theory was formally synthesized between 1965 and 1968"
+    },
+    {
+     "value": "Pangaea",
+     "label": "Wegener called the single supercontinent Pangaea"
+    }
+   ],
+   "narration": "The facts below trace the history of this theory. In 1912, Alfred Wegener proposed continental drift. The theory was formally synthesized between 1965 and 1968. Wegener called the single supercontinent Pangaea."
+  },
+  {
+   "type": "bullets",
+   "title": "Historical Development",
+   "bullets": [
+    {
+     "term": "Wegener",
+     "text": "Alfred Wegener proposed continental drift in 1912, suggesting a single supercontinent called Pangaea."
+    },
+    {
+     "term": "Harry Hess",
+     "text": "Harry Hess proposed seafloor spreading in the early 1960s."
+    },
+    {
+     "term": "J. Tuzo Wilson",
+     "text": "J. Tuzo Wilson, Dan McKenzie, Robert Parker, and Xavier Le Pichon synthesized the theory."
+    }
+   ],
+   "src": "Historical Development",
+   "narration": "Alfred Wegener proposed continental drift in 1912, suggesting a single supercontinent called Pangaea. Harry Hess proposed seafloor spreading in the early 1960s. J. Tuzo Wilson, Dan McKenzie, Robert Parker, and Xavier Le Pichon formally synthesized the theory between 1965 and 1968. The work described the surface of Earth as a mosaic of rigid plates."
+  },
+  {
+   "type": "bullets",
+   "title": "Plate Boundaries and Motion",
+   "bullets": [
+    {
+     "term": "divergent boundaries",
+     "text": "At divergent boundaries, plates move apart, allowing magma to rise and create new crust."
+    },
+    {
+     "term": "convergent boundaries",
+     "text": "At convergent boundaries, plates move toward one another."
+    },
+    {
+     "term": "transform boundaries",
+     "text": "At transform boundaries, plates slide horizontally past one another along faults."
+    },
+    {
+     "term": "San Andreas Fault",
+     "text": "The San Andreas Fault in California is an example of a transform boundary."
+    }
+   ],
+   "src": "Plate Boundaries and Motion",
+   "narration": "At divergent boundaries, plates move apart, allowing magma to rise and create new crust. At convergent boundaries, plates move toward one another. At transform boundaries, plates slide horizontally past one another along faults. The San Andreas Fault in California is an example."
+  },
+  {
+   "type": "list",
+   "title": "Major and Minor Plates",
+   "items": [
+    {
+     "label": "Pacific Plate",
+     "text": "The Pacific Plate is almost entirely oceanic and is bounded largely by subduction zones."
+    },
+    {
+     "label": "Ring of Fire",
+     "text": "The Pacific Plate forms the seismically active region known as the Ring of Fire."
+    },
+    {
+     "label": "Nazca",
+     "text": "Numerous smaller plates, such as the Nazca, Philippine Sea, Cocos, and Arabian plates, also exist."
+    }
+   ],
+   "src": "Major and Minor Plates",
+   "narration": "The Pacific Plate is almost entirely oceanic and is bounded largely by subduction zones. The Pacific Plate forms the seismically active region known as the Ring of Fire. Numerous smaller plates, such as the Nazca, Philippine Sea, Cocos, and Arabian plates, also exist. Plate boundaries are not always simple lines."
+  },
+  {
+   "type": "bullets",
+   "title": "Geological Consequences",
+   "bullets": [
+    {
+     "term": "Himalayas",
+     "text": "The Himalayas formed from the ongoing collision of the Indian Plate with the Eurasian Plate."
+    },
+    {
+     "term": "Wilson Cycle",
+     "text": "Over hundreds of millions of years, supercontinents assemble and break apart in the Wilson Cycle."
+    },
+    {
+     "term": "ocean trenches",
+     "text": "Convergent boundaries produce deep ocean trenches and volcanic arcs."
+    }
+   ],
+   "src": "Geological Consequences",
+   "narration": "The Himalayas formed from the ongoing collision of the Indian Plate with the Eurasian Plate. Convergent boundaries produce deep ocean trenches and volcanic arcs. Over hundreds of millions of years, supercontinents assemble and break apart in the Wilson Cycle. Subduction recycles carbon-bearing rocks into the mantle."
+  },
+  {
+   "type": "bullets",
+   "title": "Evidence Supporting the Theory",
+   "bullets": [
+    {
+     "term": "Seafloor magnetic anomalies",
+     "text": "Seafloor magnetic anomalies form symmetrical patterns on either side of mid-ocean ridges."
+    },
+    {
+     "term": "Global Positioning System",
+     "text": "Global Positioning System measurements directly observe plate motions."
+    },
+    {
+     "term": "Pangaea",
+     "text": "Paleomagnetic records match reconstructions of past supercontinents, including Pangaea and Rodinia."
+    }
+   ],
+   "src": "Evidence Supporting the Theory",
+   "narration": "Seafloor magnetic anomalies form symmetrical patterns on either side of mid-ocean ridges. Earthquake and volcanic activity are concentrated along plate boundaries. Global Positioning System measurements directly observe plate motions. Paleomagnetic records match reconstructions of past supercontinents, including Pangaea and Rodinia."
+  },
+  {
+   "type": "quiz",
+   "question": "At which boundary type does magma rise to create new crust?",
+   "choices": [
+    "divergent boundaries",
+    "convergent boundaries",
+    "transform boundaries"
+   ],
+   "answer": "At divergent boundaries, plates move apart, allowing magma to rise and create new crust.",
+   "src": "Plate Boundaries and Motion",
+   "narration": "At divergent boundaries, plates move apart, allowing magma to rise and create new crust. The primary example is the mid-ocean ridge system in ocean basins. At transform boundaries, plates slide horizontally past one another along faults."
+  },
+  {
+   "type": "summary",
+   "title": "Key takeaways",
+   "points": [
+    "Plate tectonics describes the large-scale motion of the lithosphere.",
+    "Interactions at plate boundaries generate most earthquakes, volcanic activity, and mountain building.",
+    "Seafloor spreading and continental drift were unified into one framework."
+   ],
+   "narration": "Plate tectonics describes the large-scale motion of the lithosphere. Interactions at plate boundaries generate most earthquakes, volcanic activity, and mountain building. Seafloor spreading and continental drift were unified into one framework. The theory explains the dynamic surface of Earth."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:42",
+  "tries": 1
+ }
+}

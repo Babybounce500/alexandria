@@ -1,0 +1,174 @@
+{
+ "v": 1,
+ "id": "fusion-and-advanced-energy-tokamak",
+ "title": "Tokamak",
+ "hook": "A tokamak is a doughnut-shaped device that uses powerful magnetic fields to hold a hot gas of hydrogen isotopes so that they fuse and release energy",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1968",
+     "label": "than other machines in , and British and American"
+    },
+    {
+     "value": "16",
+     "label": "Torus in England produced megawatts of fusion power in"
+    },
+    {
+     "value": "500",
+     "label": "tokamak designed to produce megawatts of fusion power from"
+    }
+   ],
+   "narration": "A tokamak is a doughnut-shaped device that uses powerful magnetic fields to hold a hot gas of hydrogen isotopes so that they fuse and release energy."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Tokamak",
+   "text": "A tokamak is a doughnut-shaped device that uses powerful magnetic fields to hold a hot gas of hydrogen isotopes so that they fuse and release energy",
+   "src": "",
+   "narration": "A tokamak is a doughnut-shaped device that uses powerful magnetic fields to hold a hot gas of hydrogen isotopes so that they fuse and release energy."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "doughnut-shaped",
+     "text": "A tokamak is a doughnut-shaped device that uses powerful magnetic fields to hold a hot gas of hydrogen isotopes so that they…"
+    },
+    {
+     "term": "Russian",
+     "text": "The name comes from Russian words meaning toroidal chamber with magnetic coils"
+    },
+    {
+     "term": "controlled",
+     "text": "It is the most studied design for controlled nuclear fusion, the process that powers stars"
+    }
+   ],
+   "src": "",
+   "narration": "A tokamak is a doughnut-shaped device that uses powerful magnetic fields to hold a hot gas of hydrogen isotopes so that they fuse and release energy."
+  },
+  {
+   "type": "bullets",
+   "title": "How the plasma is held",
+   "bullets": [
+    {
+     "term": "Inside",
+     "text": "Inside the vacuum vessel, hydrogen gas is heated until electrons separate from atomic nuclei, forming plasma"
+    },
+    {
+     "term": "electric",
+     "text": "A strong electric current driven through the plasma creates one magnetic field, while external coils create others"
+    },
+    {
+     "term": "Together",
+     "text": "Together they twist the field lines into nested surfaces that keep the charged particles away from the walls"
+    },
+    {
+     "term": "If",
+     "text": "If the plasma touches the wall it cools instantly and the reaction stops"
+    }
+   ],
+   "src": "How the plasma is held",
+   "narration": "Inside the vacuum vessel, hydrogen gas is heated until electrons separate from atomic nuclei, forming plasma. A strong electric current driven through the plasma creates one magnetic field, while external coils create others."
+  },
+  {
+   "type": "bullets",
+   "title": "Heating the fuel",
+   "bullets": [
+    {
+     "term": "Ohmic",
+     "text": "Ohmic heating from the plasma current alone cannot reach fusion temperatures, so tokamaks add energy with neutral beam injection and radiofrequency waves"
+    },
+    {
+     "term": "Deuterium",
+     "text": "Deuterium and tritium, two isotopes of hydrogen, are the usual fuel"
+    },
+    {
+     "term": "carrying",
+     "text": "When they fuse they form helium and release a neutron carrying most of the energy"
+    },
+    {
+     "term": "surrounding",
+     "text": "The neutron escapes the magnetic field and strikes a surrounding blanket, where its energy becomes heat"
+    }
+   ],
+   "src": "Heating the fuel",
+   "narration": "Ohmic heating from the plasma current alone cannot reach fusion temperatures, so tokamaks add energy with neutral beam injection and radiofrequency waves. Deuterium and tritium, two isotopes of hydrogen, are the usual fuel."
+  },
+  {
+   "type": "bullets",
+   "title": "From Soviet labs to international projects",
+   "bullets": [
+    {
+     "term": "Andrei Sakharov and Igor Tamm",
+     "text": "The tokamak concept was developed by Andrei Sakharov and Igor Tamm in the Soviet Union in the early 1950s"
+    },
+    {
+     "term": "Moscow",
+     "text": "The T-3 tokamak in Moscow showed much better plasma confinement than other machines in 1968…"
+    },
+    {
+     "term": "That",
+     "text": "That success made the tokamak the leading fusion approach"
+    },
+    {
+     "term": "England",
+     "text": "The Joint European Torus in England produced 16 megawatts of fusion power in 1997, a record for its time"
+    }
+   ],
+   "src": "From Soviet labs to international projects",
+   "narration": "The tokamak concept was developed by Andrei Sakharov and Igor Tamm in the Soviet Union in the early 1950s. The T-3 tokamak in Moscow showed much better plasma confinement than other machines in 1968, and British and American teams confirmed the results."
+  },
+  {
+   "type": "bullets",
+   "title": "ITER and what comes next",
+   "bullets": [
+    {
+     "term": "ITER",
+     "text": "ITER, under construction in southern France, is an international tokamak designed to produce 500 megawatts of fusion power from 50 megawatts of…"
+    },
+    {
+     "term": "superconducting",
+     "text": "It will test burning plasma, superconducting magnets and remote maintenance"
+    },
+    {
+     "term": "Smaller",
+     "text": "Smaller spherical tokamaks, such as the UK's MAST Upgrade, place the magnets closer to the plasma and aim for a more compact…"
+    },
+    {
+     "term": "No",
+     "text": "No tokamak has yet produced more power than it consumes"
+    }
+   ],
+   "src": "ITER and what comes next",
+   "narration": "ITER, under construction in southern France, is an international tokamak designed to produce 500 megawatts of fusion power from 50 megawatts of heating input. It will test burning plasma, superconducting magnets and remote maintenance."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The T-3 tokamak in Moscow showed much better plasma confinement than other machines in ____, and British and American teams confirmed the results.",
+   "answer": "1968 - The T-3 tokamak in Moscow showed much better plasma confinement than other machines in 1968, and British and American teams confirmed the results",
+   "src": "From Soviet labs to international projects",
+   "narration": "The tokamak concept was developed by Andrei Sakharov and Igor Tamm in the Soviet Union in the early 1950s. The T-3 tokamak in Moscow showed much better plasma confinement than other machines in 1968, and British and American teams confirmed the results."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A tokamak is a doughnut-shaped device that uses powerful magnetic fields to hold a hot gas of hydrogen isotopes so that they…",
+    "Inside the vacuum vessel, hydrogen gas is heated until electrons separate from atomic nuclei, forming plasma",
+    "Ohmic heating from the plasma current alone cannot reach fusion temperatures, so tokamaks add energy with neutral beam injection and radiofrequency waves"
+   ],
+   "narration": "A tokamak is a doughnut-shaped device that uses powerful magnetic fields to hold a hot gas of hydrogen isotopes so that they fuse and release energy."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:07",
+  "tries": 0
+ }
+}

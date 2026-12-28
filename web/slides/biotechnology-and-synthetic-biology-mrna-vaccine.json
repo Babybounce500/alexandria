@@ -1,0 +1,221 @@
+{
+ "v": 1,
+ "id": "biotechnology-and-synthetic-biology-mrna-vaccine",
+ "title": "MRNA vaccine",
+ "hook": "An mRNA vaccine delivers strands of messenger RNA that instruct human cells to make a piece of a pathogen, such as a viral spike protein…",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "19",
+     "label": "appeared during the COVID- pandemic"
+    },
+    {
+     "value": "2005",
+     "label": "Drew Weissman showed in that swapping one chemical building"
+    },
+    {
+     "value": "2020",
+     "label": "received full approval before"
+    },
+    {
+     "value": "2021",
+     "label": "were administered worldwide in and 2022, making this the"
+    }
+   ],
+   "narration": "An mRNA vaccine delivers strands of messenger RNA that instruct human cells to make a piece of a pathogen, such as a viral spike protein, so the immune system learns to recognize it."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "MRNA vaccine",
+   "text": "An mRNA vaccine delivers strands of messenger RNA that instruct human cells to make a piece of a pathogen, such as a viral spike protein…",
+   "src": "",
+   "narration": "An mRNA vaccine delivers strands of messenger RNA that instruct human cells to make a piece of a pathogen, such as a viral spike protein, so the immune system learns to recognize it."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "2005",
+     "what": "Katalin Karikó and Drew Weissman showed in 2005 that swapping one chemical building block in the RNA…"
+    },
+    {
+     "when": "2020",
+     "what": "These two changes made mRNA vaccines practical, though no mRNA product had received full approval before 2020"
+    },
+    {
+     "when": "2021",
+     "what": "Billions of doses were administered worldwide in 2021 and 2022, making this the fastest deployment of a new…"
+    }
+   ],
+   "narration": "An mRNA vaccine delivers strands of messenger RNA that instruct human cells to make a piece of a pathogen, such as a viral spike protein, so the immune system learns to recognize it."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "RNA",
+     "text": "An mRNA vaccine delivers strands of messenger RNA that instruct human cells to make a piece of a pathogen…"
+    },
+    {
+     "term": "COVID-19",
+     "text": "The first widely used versions appeared during the COVID-19 pandemic"
+    },
+    {
+     "term": "instructions",
+     "text": "Unlike older vaccines that inject a weakened virus or a purified protein, this technology supplies only the genetic instructions for one target"
+    }
+   ],
+   "src": "",
+   "narration": "An mRNA vaccine delivers strands of messenger RNA that instruct human cells to make a piece of a pathogen, such as a viral spike protein, so the immune system learns to recognize it."
+  },
+  {
+   "type": "bullets",
+   "title": "How the message reaches cells",
+   "bullets": [
+    {
+     "term": "Messenger RNA",
+     "text": "Messenger RNA is a short-lived molecule that carries instructions from DNA to the cell’s protein-making machinery"
+    },
+    {
+     "term": "nanoparticles",
+     "text": "A vaccine packages synthetic mRNA inside tiny lipid nanoparticles, which are fatty bubbles that protect the molecule from enzymes in the bloodstream…"
+    },
+    {
+     "term": "Once",
+     "text": "Once inside, ribosomes read the mRNA and build the encoded protein, such as the spike protein of SARS-CoV-2"
+    },
+    {
+     "term": "antibodies",
+     "text": "The immune system then produces antibodies and T cells against that protein"
+    }
+   ],
+   "src": "How the message reaches cells",
+   "narration": "Messenger RNA is a short-lived molecule that carries instructions from DNA to the cell’s protein-making machinery. A vaccine packages synthetic mRNA inside tiny lipid nanoparticles, which are fatty bubbles that protect the molecule from enzymes in the bloodstream and help it enter cells."
+  },
+  {
+   "type": "bullets",
+   "title": "From fragile molecule to usable medicine",
+   "bullets": [
+    {
+     "term": "Researchers",
+     "text": "Researchers studied mRNA as a possible drug from the 1990s, but early experiments failed because the body destroyed unprotected mRNA almost immediately…"
+    },
+    {
+     "term": "Katalin Karikó and Drew Weissman",
+     "text": "Katalin Karikó and Drew Weissman showed in 2005 that swapping one chemical building block in the RNA, pseudouridine for uridine…"
+    },
+    {
+     "term": "Around",
+     "text": "Around the same time, scientists developed ionizable lipids that form stable particles and release their cargo inside cells"
+    },
+    {
+     "term": "2020",
+     "text": "These two changes made mRNA vaccines practical, though no mRNA product had received full approval before 2020"
+    }
+   ],
+   "src": "From fragile molecule to usable medicine",
+   "narration": "Researchers studied mRNA as a possible drug from the 1990s, but early experiments failed because the body destroyed unprotected mRNA almost immediately and often reacted with inflammation."
+  },
+  {
+   "type": "bullets",
+   "title": "The pandemic test",
+   "bullets": [
+    {
+     "term": "Pfizer and BioNTech",
+     "text": "The first authorized mRNA vaccines were made by Pfizer and BioNTech, and by Moderna…"
+    },
+    {
+     "term": "Large",
+     "text": "Large trials in 2020 showed about 95 percent efficacy against symptomatic COVID-19 for the Pfizer-BioNTech product and about 94 percent for the…"
+    },
+    {
+     "term": "Pfizer-BioNTech",
+     "text": "Both required two doses, given weeks apart, and both needed cold storage, with the Pfizer-BioNTech vaccine initially requiring ultra-low temperatures"
+    },
+    {
+     "term": "Billions",
+     "text": "Billions of doses were administered worldwide in 2021 and 2022, making this the fastest deployment of a new vaccine platform in history"
+    }
+   ],
+   "src": "The pandemic test",
+   "narration": "The first authorized mRNA vaccines were made by Pfizer and BioNTech, and by Moderna, both using mRNA that encodes the spike protein of SARS-CoV-2. Large trials in 2020 showed about 95 percent efficacy against symptomatic COVID-19 for the Pfizer-BioNTech product and about 94 percent for the Moderna product."
+  },
+  {
+   "type": "bullets",
+   "title": "What the platform can target next",
+   "bullets": [
+    {
+     "term": "Because",
+     "text": "Because researchers only need the genetic sequence of a target protein, mRNA vaccines can be redesigned faster than conventional vaccines"
+    },
+    {
+     "term": "Scientists",
+     "text": "Scientists are testing candidates against influenza, respiratory syncytial virus, cytomegalovirus and certain cancers…"
+    },
+    {
+     "term": "advantage",
+     "text": "One advantage is that multiple mRNAs can be combined in a single shot"
+    },
+    {
+     "term": "protection",
+     "text": "A remaining challenge is that protection against infection can wane within months, although protection against severe disease tends to last longer"
+    }
+   ],
+   "src": "What the platform can target next",
+   "narration": "Because researchers only need the genetic sequence of a target protein, mRNA vaccines can be redesigned faster than conventional vaccines. Scientists are testing candidates against influenza, respiratory syncytial virus, cytomegalovirus and certain cancers, in which the vaccine would instruct cells to make proteins found on tumor cells."
+  },
+  {
+   "type": "bullets",
+   "title": "Manufacturing and access",
+   "bullets": [
+    {
+     "term": "Making",
+     "text": "Making an mRNA vaccine does not require growing viruses in eggs or cells, which shortens production time"
+    },
+    {
+     "term": "DNA",
+     "text": "The key steps are synthesizing a DNA template, using enzymes to transcribe it into mRNA, purifying the molecule…"
+    },
+    {
+     "term": "Facilities",
+     "text": "Facilities were built in Europe, North America and Asia during the pandemic, but many low-income countries still depended on imports…"
+    },
+    {
+     "term": "Regulators",
+     "text": "Regulators now treat the platform as established, which may speed approval of future mRNA vaccines"
+    }
+   ],
+   "src": "Manufacturing and access",
+   "narration": "Making an mRNA vaccine does not require growing viruses in eggs or cells, which shortens production time. The key steps are synthesizing a DNA template, using enzymes to transcribe it into mRNA, purifying the molecule, and enclosing it in lipid nanoparticles."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Katalin Karikó and Drew Weissman showed in ____ that swapping one chemical building block in the RNA, pseudouridine for uridine, reduced that inflammatory response.",
+   "answer": "2005 - Katalin Karikó and Drew Weissman showed in 2005 that swapping one chemical building block in the RNA, pseudouridine for uridine, reduced that inflammatory response",
+   "src": "From fragile molecule to usable medicine",
+   "narration": "Researchers studied mRNA as a possible drug from the 1990s, but early experiments failed because the body destroyed unprotected mRNA almost immediately and often reacted with inflammation."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "An mRNA vaccine delivers strands of messenger RNA that instruct human cells to make a piece of a pathogen…",
+    "Messenger RNA is a short-lived molecule that carries instructions from DNA to the cell’s protein-making machinery",
+    "Researchers studied mRNA as a possible drug from the 1990s, but early experiments failed because the body destroyed unprotected mRNA almost immediately…"
+   ],
+   "narration": "An mRNA vaccine delivers strands of messenger RNA that instruct human cells to make a piece of a pathogen, such as a viral spike protein, so the immune system learns to recognize it."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:58",
+  "tries": 0
+ }
+}

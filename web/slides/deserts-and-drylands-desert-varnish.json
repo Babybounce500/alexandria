@@ -1,0 +1,184 @@
+{
+ "v": 1,
+ "id": "deserts-and-drylands-desert-varnish",
+ "title": "Desert Varnish",
+ "hook": "A thin dark stain on desert rocks records tens of thousands of years of exposure and may hint at life on Mars.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "few hundred micrometres",
+     "label": "maximum thickness over thousands of years"
+    },
+    {
+     "value": "clay minerals and iron and manganese oxides",
+     "label": "main components fixed by microbial activity"
+    },
+    {
+     "value": "less than one micrometre per thousand years",
+     "label": "estimated growth rate"
+    },
+    {
+     "value": "Mojave Desert",
+     "label": "United States location with varnished volcanic rocks and sandstone"
+    },
+    {
+     "value": "Negev Desert",
+     "label": "Israel location among the driest places on Earth"
+    },
+    {
+     "value": "Atacama Desert",
+     "label": "Chile location among the driest places on Earth"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "What the coating is made of",
+   "items": [
+    {
+     "label": "Clay particles",
+     "text": "Blown in by wind and bound by iron and manganese oxides."
+    },
+    {
+     "label": "Manganese-rich varnish",
+     "text": "Looks black."
+    },
+    {
+     "label": "Iron-rich varnish",
+     "text": "Is reddish brown."
+    },
+    {
+     "label": "Trace elements",
+     "text": "Barium and lead accumulate from dust and rainwater."
+    }
+   ],
+   "src": "What the coating is made of"
+  },
+  {
+   "type": "process",
+   "title": "How it grows",
+   "steps": [
+    {
+     "head": "Wind deposits clay",
+     "text": "Fine clay settles on a rock surface."
+    },
+    {
+     "head": "Dew and rain moisten dust",
+     "text": "Microbes oxidise manganese and iron dissolved in the water."
+    },
+    {
+     "head": "Mineral sheaths form",
+     "text": "Microbes leave sheaths that trap more clay from the next dust storm."
+    },
+    {
+     "head": "Laminated coating builds",
+     "text": "Each layer records a period of wetting and drying over centuries."
+    }
+   ],
+   "src": "How it grows"
+  },
+  {
+   "type": "list",
+   "title": "Where it appears",
+   "items": [
+    {
+     "label": "Mojave Desert",
+     "text": "United States; coats volcanic rocks and sandstone on boulders and cliff faces."
+    },
+    {
+     "label": "Negev Desert",
+     "text": "Israel; among the driest places on Earth."
+    },
+    {
+     "label": "Atacama Desert",
+     "text": "Chile; among the driest places on Earth."
+    },
+    {
+     "label": "Sahara",
+     "text": "Varnished rocks occur on plateau surfaces that have not moved for long periods."
+    }
+   ],
+   "src": "Where it appears"
+  },
+  {
+   "type": "process",
+   "title": "Reading time from the stain",
+   "steps": [
+    {
+     "head": "Carving removes coating",
+     "text": "Lighter rock beneath is exposed."
+    },
+    {
+     "head": "New varnish grows",
+     "text": "Varnish begins to grow over the engraved lines."
+    },
+    {
+     "head": "Compare thickness",
+     "text": "Researchers estimate how long ago the mark was made."
+    },
+    {
+     "head": "Coso Range example",
+     "text": "Varnish measurements helped place rock art within the last few thousand years."
+    }
+   ],
+   "src": "Reading time from the stain"
+  },
+  {
+   "type": "compare",
+   "title": "Debates about its origin",
+   "columns": [
+    {
+     "head": "Biological view",
+     "points": [
+      "Bacteria and fungi within varnish.",
+      "Mineral sheaths create manganese-rich layers."
+     ]
+    },
+    {
+     "head": "Non-biological view",
+     "points": [
+      "Some varnish-like films form through purely chemical reactions.",
+      "No microbes needed in the laboratory."
+     ]
+    }
+   ],
+   "src": "Debates about its origin"
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "Desert varnish has been proposed as a sign of life on Mars, where similar dark coatings have been seen on rocks.",
+   "src": "Debates about its origin"
+  },
+  {
+   "type": "quiz",
+   "question": "Why can desert varnish help estimate when a petroglyph was made?",
+   "choices": [
+    "New varnish grows over the engraved lines after the coating is removed.",
+    "The carving adds manganese to the rock surface.",
+    "Petroglyphs are always older than the surrounding varnish.",
+    "Radiocarbon dating is more precise than varnish measurements."
+   ],
+   "answer": "When a carver removes the dark coating, new varnish begins to grow over the engraved lines, so comparing thickness inside and outside the carving estimates how long ago the mark was made.",
+   "src": "Reading time from the stain"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Desert varnish is a thin dark coating of clay, iron and manganese oxides on arid rock surfaces.",
+    "It grows extremely slowly as microbes trap dust in layers over thousands of years.",
+    "Archaeologists use its thickness to date rock engravings, and its origin may relate to signs of life on Mars."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:56:12",
+  "tries": 1
+ }
+}

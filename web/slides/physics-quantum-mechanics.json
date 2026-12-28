@@ -1,0 +1,193 @@
+{
+ "v": 1,
+ "id": "physics-quantum-mechanics",
+ "title": "Quantum Mechanics",
+ "hook": "Quantum mechanics describes the behavior of matter and energy at atomic and subatomic scales.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Key facts",
+   "facts": [
+    {
+     "value": "1900",
+     "label": "Year Planck worked on black-body radiation and proposed discrete quanta"
+    },
+    {
+     "value": "1905",
+     "label": "Year Einstein explained the photoelectric effect through light quanta"
+    },
+    {
+     "value": "1913",
+     "label": "Year Niels Bohr introduced a quantized model of the hydrogen atom"
+    }
+   ],
+   "narration": "Quantum mechanics has clear early milestones. Max Planck worked on black-body radiation in 1900. Albert Einstein explained the photoelectric effect in 1905, and Niels Bohr introduced a quantized model of the hydrogen atom in 1913."
+  },
+  {
+   "type": "timeline",
+   "title": "Historical development",
+   "events": [
+    {
+     "when": "1900",
+     "what": "Planck proposed that electromagnetic energy is emitted in discrete quanta"
+    },
+    {
+     "when": "1913",
+     "what": "Bohr introduced a quantized model of the hydrogen atom"
+    },
+    {
+     "when": "1926",
+     "what": "Schrödinger formulated wave mechanics"
+    }
+   ],
+   "src": "Historical development",
+   "narration": "The origins of quantum mechanics trace to Max Planck's work on black-body radiation in 1900. Niels Bohr introduced a quantized model of the hydrogen atom in 1913. Erwin Schrödinger formulated wave mechanics in 1926."
+  },
+  {
+   "type": "definition",
+   "title": "Core principles",
+   "term": "Wave function",
+   "text": "A mathematical object that encodes the probabilities of possible measurement outcomes for a system.",
+   "example": "Superposition lets a system exist in a linear combination of multiple states.",
+   "src": "Core principles",
+   "narration": "A central feature of quantum mechanics is the wave function. It encodes the probabilities of possible measurement outcomes for a system. The Schrödinger equation governs the time evolution of this wave function in non-relativistic quantum mechanics."
+  },
+  {
+   "type": "list",
+   "title": "Uncertainty and entanglement",
+   "items": [
+    {
+     "label": "Uncertainty",
+     "text": "Pairs of properties such as position and momentum cannot both be precisely known."
+    },
+    {
+     "label": "Superposition",
+     "text": "A system can exist in a linear combination of multiple states until measured."
+    },
+    {
+     "label": "Entanglement",
+     "text": "The state of each particle cannot be described independently of the others."
+    }
+   ],
+   "src": "Core principles",
+   "narration": "The Heisenberg uncertainty principle states that certain pairs of properties cannot both be precisely known simultaneously. Superposition means a quantum system can exist in a linear combination of multiple states. Entanglement describes correlations between particles that remain even when separated."
+  },
+  {
+   "type": "compare",
+   "title": "Two early formulations",
+   "columns": [
+    {
+     "head": "Matrix mechanics",
+     "points": [
+      "Uses infinite-dimensional arrays to represent observables and states",
+      "Developed by Heisenberg in 1925"
+     ]
+    },
+    {
+     "head": "Wave mechanics",
+     "points": [
+      "Uses functions of position or momentum",
+      "Formulated by Schrödinger in 1926"
+     ]
+    }
+   ],
+   "src": "Mathematical formulation",
+   "narration": "Two major equivalent formulations emerged in the 1920s. Matrix mechanics uses infinite-dimensional arrays to represent observables and states. Wave mechanics uses functions of position or momentum."
+  },
+  {
+   "type": "bullets",
+   "title": "Interpretations",
+   "bullets": [
+    {
+     "term": "Copenhagen",
+     "text": "The Copenhagen interpretation holds that measurement irreversibly collapses the wave function."
+    },
+    {
+     "term": "Many-worlds",
+     "text": "It denies wave function collapse and posits branching, non-communicating universes."
+    },
+    {
+     "term": "Pilot-wave",
+     "text": "Particles have definite positions guided by a wave function, making the theory non-local."
+    }
+   ],
+   "src": "Interpretations",
+   "narration": "The Copenhagen interpretation holds that the wave function is a tool for calculating probabilities. Measurement irreversibly collapses it into a definite state. Alternative interpretations include the many-worlds interpretation and pilot-wave theory."
+  },
+  {
+   "type": "list",
+   "title": "Applications",
+   "items": [
+    {
+     "label": "Technology",
+     "text": "The transistor, the laser, and the semiconductor diode rely on quantum behavior in solids."
+    },
+    {
+     "label": "Imaging",
+     "text": "Magnetic resonance imaging uses nuclear magnetic resonance."
+    },
+    {
+     "label": "Superconductivity",
+     "text": "Superconductivity and superfluidity are macroscopic quantum effects."
+    }
+   ],
+   "src": "Applications",
+   "narration": "Quantum mechanics enables the design and operation of numerous technologies. The transistor, the laser, and the semiconductor diode all rely on quantum behavior in solids. Magnetic resonance imaging uses nuclear magnetic resonance."
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "The double-slit experiment shows interference patterns even when particles are sent one at a time.",
+   "src": "Experimental verification",
+   "narration": "Key experiments have confirmed quantum predictions. The double-slit experiment demonstrates wave-particle duality. It shows interference patterns even when particles are sent one at a time."
+  },
+  {
+   "type": "bullets",
+   "title": "Experimental verification",
+   "bullets": [
+    {
+     "term": "Stern-Gerlach",
+     "text": "This experiment revealed spatial quantization of angular momentum."
+    },
+    {
+     "term": "Bell tests",
+     "text": "They ruled out local hidden-variable explanations for entanglement correlations."
+    },
+    {
+     "term": "Tunneling",
+     "text": "Quantum tunneling is routinely observed in scanning tunneling microscopes."
+    }
+   ],
+   "src": "Experimental verification",
+   "narration": "The Stern-Gerlach experiment revealed spatial quantization of angular momentum. Bell test experiments have ruled out local hidden-variable explanations for entanglement correlations. Quantum tunneling is routinely observed in scanning tunneling microscopes."
+  },
+  {
+   "type": "quiz",
+   "question": "What does the wave function encode?",
+   "answer": "The wave function encodes the probabilities of possible measurement outcomes for a system.",
+   "choices": [
+    "Probabilities of measurement outcomes",
+    "The exact position of every particle",
+    "The mass of the system"
+   ],
+   "src": "Core principles",
+   "narration": "A central feature of quantum mechanics is the wave function. It encodes the probabilities of possible measurement outcomes for a system. Physical quantities are represented by operators, and their measurement results correspond to eigenvalues."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Quantum mechanics explains phenomena that classical mechanics could not.",
+    "Quantization, superposition, and probability define its core principles.",
+    "Quantum mechanics underpins modern chemistry, electronics, and computing."
+   ],
+   "narration": "Quantum mechanics is a fundamental theory in physics that describes the behavior of matter and energy at atomic scales. Quantization, superposition, and probability define its core principles. Quantum mechanics underpins modern chemistry, electronics, and computing."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:15",
+  "tries": 1
+ }
+}

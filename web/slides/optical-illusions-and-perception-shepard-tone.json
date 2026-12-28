@@ -1,0 +1,202 @@
+{
+ "v": 1,
+ "id": "optical-illusions-and-perception-shepard-tone",
+ "title": "Shepard Tone",
+ "hook": "A Shepard tone is an auditory illusion in which a sound seems to climb in pitch without ever reaching a higher note",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1964",
+     "label": "scientist Roger Shepard in"
+    },
+    {
+     "value": "2017",
+     "label": "for Dunkirk, released in , to make the music"
+    },
+    {
+     "value": "Shepard",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "A Shepard tone is an auditory illusion in which a sound seems to climb in pitch without ever reaching a higher note. It was described by the American cognitive scientist Roger Shepard in 1964."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Shepard Tone",
+   "text": "A Shepard tone is an auditory illusion in which a sound seems to climb in pitch without ever reaching a higher note",
+   "src": "",
+   "narration": "A Shepard tone is an auditory illusion in which a sound seems to climb in pitch without ever reaching a higher note. It was described by the American cognitive scientist Roger Shepard in 1964."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Shepard",
+     "text": "A Shepard tone is an auditory illusion in which a sound seems to climb in pitch without ever reaching a higher note"
+    },
+    {
+     "term": "American",
+     "text": "It was described by the American cognitive scientist Roger Shepard in 1964"
+    },
+    {
+     "term": "loudness",
+     "text": "The effect is built from several sine waves spaced an octave apart, with their loudness shaped so that the highest and lowest…"
+    },
+    {
+     "term": "Listeners",
+     "text": "Listeners hear a tone that rises endlessly, like a staircase that loops back on itself"
+    }
+   ],
+   "src": "",
+   "narration": "A Shepard tone is an auditory illusion in which a sound seems to climb in pitch without ever reaching a higher note. It was described by the American cognitive scientist Roger Shepard in 1964."
+  },
+  {
+   "type": "bullets",
+   "title": "How the sound is built",
+   "bullets": [
+    {
+     "term": "Shepard",
+     "text": "A single Shepard tone combines many sine waves, each one an octave above or below its neighbour"
+    },
+    {
+     "term": "loudest",
+     "text": "The loudest waves sit in the middle of the range, while those at the top and bottom are quieter"
+    },
+    {
+     "term": "",
+     "text": "As the whole set shifts upward, a new low tone fades in at the bottom while an old high tone fades out…"
+    },
+    {
+     "term": "Because",
+     "text": "Because the ear follows the strong middle components, the pitch appears to keep climbing even though the pattern repeats"
+    }
+   ],
+   "src": "How the sound is built",
+   "narration": "A single Shepard tone combines many sine waves, each one an octave above or below its neighbour. The loudest waves sit in the middle of the range, while those at the top and bottom are quieter."
+  },
+  {
+   "type": "bullets",
+   "title": "A musical example",
+   "bullets": [
+    {
+     "term": "Composer Jean-Claude Risset",
+     "text": "Composer Jean-Claude Risset used the principle to write a glissando that seems to slide continuously upward through several octaves without ever arriving…"
+    },
+    {
+     "term": "overlapping",
+     "text": "He built each note from overlapping tones an octave apart, with amplitudes rising and falling like a bell curve across the frequency…"
+    },
+    {
+     "term": "Listeners",
+     "text": "Listeners hear a smooth climb that has no ceiling"
+    },
+    {
+     "term": "loudness",
+     "text": "The effect works best when the tones are played without vibrato and with steady loudness…"
+    }
+   ],
+   "src": "A musical example",
+   "narration": "Composer Jean-Claude Risset used the principle to write a glissando that seems to slide continuously upward through several octaves without ever arriving at a higher pitch."
+  },
+  {
+   "type": "bullets",
+   "title": "Where it is heard",
+   "bullets": [
+    {
+     "term": "soundtracks",
+     "text": "The illusion appears in film scores and video game soundtracks whenever a scene needs mounting tension without resolution"
+    },
+    {
+     "term": "Christopher Nolan",
+     "text": "Christopher Nolan used Shepard tones in the soundtrack for Dunkirk, released in 2017…"
+    },
+    {
+     "term": "Sound",
+     "text": "Sound designers also use it in racing games so that engine noise seems to rise in pitch even when the car is…"
+    },
+    {
+     "term": "continual",
+     "text": "In each case the ear receives a cue of continual increase while the acoustic pattern stays within a fixed range"
+    }
+   ],
+   "src": "Where it is heard",
+   "narration": "The illusion appears in film scores and video game soundtracks whenever a scene needs mounting tension without resolution. Christopher Nolan used Shepard tones in the soundtrack for Dunkirk, released in 2017, to make the music feel as though it were constantly accelerating."
+  },
+  {
+   "type": "bullets",
+   "title": "Why the ear is fooled",
+   "bullets": [
+    {
+     "term": "Pitch",
+     "text": "Pitch perception relies on the pattern of harmonics rather than on a single absolute frequency"
+    },
+    {
+     "term": "octave-related",
+     "text": "When several octave-related components shift together, the auditory system cannot tell whether the whole set has moved up or whether one component…"
+    },
+    {
+     "term": "interprets",
+     "text": "The brain settles on the strongest middle tones and interprets their motion as a continuing rise"
+    },
+    {
+     "term": "individual",
+     "text": "The illusion breaks down if the listener hears the individual components separately or if the transition between cycles is too abrupt"
+    }
+   ],
+   "src": "Why the ear is fooled",
+   "narration": "Pitch perception relies on the pattern of harmonics rather than on a single absolute frequency. When several octave-related components shift together, the auditory system cannot tell whether the whole set has moved up or whether one component has dropped out and another has entered."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and misunderstandings",
+   "bullets": [
+    {
+     "term": "Shepard",
+     "text": "A Shepard tone does not actually produce an infinitely high pitch; it cycles through a fixed set of frequencies"
+    },
+    {
+     "term": "components",
+     "text": "The effect also depends on the listener hearing the components as one fused tone rather than as separate notes"
+    },
+    {
+     "term": "perceive",
+     "text": "Some people perceive the rise less strongly than others, and the illusion can fail when the tones are very short or when…"
+    },
+    {
+     "term": "Diana Deutsch",
+     "text": "It is not the same as the tritone paradox, another pitch illusion studied by Diana Deutsch…"
+    }
+   ],
+   "src": "Limits and misunderstandings",
+   "narration": "A Shepard tone does not actually produce an infinitely high pitch; it cycles through a fixed set of frequencies. The effect also depends on the listener hearing the components as one fused tone rather than as separate notes."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Christopher Nolan used Shepard tones in the soundtrack for Dunkirk, released in ____, to make the music feel as though it were constantly accelerating.",
+   "answer": "2017 - Christopher Nolan used Shepard tones in the soundtrack for Dunkirk, released in 2017, to make the music feel as though it were constantly accelerating",
+   "src": "Where it is heard",
+   "narration": "The illusion appears in film scores and video game soundtracks whenever a scene needs mounting tension without resolution. Christopher Nolan used Shepard tones in the soundtrack for Dunkirk, released in 2017, to make the music feel as though it were constantly accelerating."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A Shepard tone is an auditory illusion in which a sound seems to climb in pitch without ever reaching a higher note",
+    "A single Shepard tone combines many sine waves, each one an octave above or below its neighbour",
+    "Composer Jean-Claude Risset used the principle to write a glissando that seems to slide continuously upward through several octaves without ever arriving…"
+   ],
+   "narration": "A Shepard tone is an auditory illusion in which a sound seems to climb in pitch without ever reaching a higher note. It was described by the American cognitive scientist Roger Shepard in 1964."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:18",
+  "tries": 0
+ }
+}

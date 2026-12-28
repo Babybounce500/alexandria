@@ -1,0 +1,24 @@
+{
+ "id": "classic-experiments-e-coli-long-term-evolution-experiment",
+ "title": "E. coli Long-Term Evolution Experiment",
+ "path": [
+  "Classic Experiments",
+  "Life Sciences",
+  "E. coli Long-Term Evolution Experiment"
+ ],
+ "tier": "normal",
+ "markdown": "The E. coli Long-Term Evolution Experiment watches bacteria change over thousands of generations. Begun in 1988 by Richard Lenski at Michigan State University, it follows twelve populations descended from a single strain of Escherichia coli, a common gut bacterium. Each population grows in a flask of sugar broth and is transferred daily to fresh medium. It is one of the longest direct observations of evolution in action.\n\n## Twelve flasks, one ancestor\n\nLenski started all twelve populations from one clone of Escherichia coli, so every bacterium shared the same genome at the outset. Each day about one percent of each culture is moved into a flask with fresh glucose-limited medium, producing roughly six to seven generations per day. By 2016 the lines had passed 65,000 generations. Because the populations are frozen every 500 generations, scientists can thaw an ancestor and compete it directly against its descendants. This frozen fossil record lets researchers measure fitness changes precisely rather than infer them from living strains alone.\n\n## Fitness rises and slows\n\nAll twelve populations grew faster over time, but the rate of improvement slowed as generations accumulated. The pattern fits a power-law model, meaning gains were large early on and smaller later. By 2016 some populations had roughly doubled their growth rate compared with the ancestor. Whole-genome sequencing showed that most beneficial mutations hit the same genes across populations, yet the exact DNA changes differed. This indicates that evolution is repeatable at the level of genes but not always at the level of individual mutations.\n\n## The citrate surprise\n\nAround generation 31,500, one population, Ara-3, evolved the ability to use citrate, a chemical in the broth that E. coli normally cannot consume in oxygen-rich conditions. The change required more than one mutation: an early potentiating mutation made the later citrate-using mutation possible. When researchers replayed evolution from frozen ancestors, only some replays produced citrate users, showing that history and chance matter. The new trait opened a new food source and caused the population to grow much larger.\n\n## What the experiment shows and what it does not\n\nThe work demonstrates that adaptation can be observed directly, that beneficial mutations arise spontaneously, and that complex traits can evolve through multiple steps. It does not show the origin of a new species, since all lines remain Escherichia coli, nor does it mimic natural conditions, because the flasks are uniform and predators are absent. Critics have asked whether the citrate trait is truly new, but genetic evidence confirms a novel regulatory change that switched on an existing transporter under oxygen.\n\n## Still running\n\nThe experiment continues at Michigan State University, now under Lenski and colleagues, and remains one of the longest-running evolution studies. It has inspired similar microbial evolution experiments elsewhere, though few match its length or its frozen-sample archive. The results are used to test theories about repeatability, contingency and the limits of adaptation.",
+ "related": [
+  "Miller-Urey Experiment",
+  "Meselson-Stahl Experiment",
+  "Beal's Seed Experiment",
+  "Classic Experiments"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/science-method",
+ "created": "2026-12-27 21:57:52",
+ "gate_problems": []
+}

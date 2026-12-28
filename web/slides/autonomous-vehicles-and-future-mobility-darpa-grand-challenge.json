@@ -1,0 +1,165 @@
+{
+ "v": 1,
+ "id": "autonomous-vehicles-and-future-mobility-darpa-grand-challenge",
+ "title": "DARPA Grand Challenge",
+ "hook": "In 2005 Stanford's robot car Stanley completed the desert course, showing that a car could drive long distances without a person.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2004",
+     "label": "Year the first Grand Challenge race took place across the Mojave Desert"
+    },
+    {
+     "value": "142",
+     "label": "Miles of the 2004 course, from Barstow to Primm"
+    },
+    {
+     "value": "132",
+     "label": "Miles of the new 2005 course through the desert near Primm"
+    },
+    {
+     "value": "Five",
+     "label": "Vehicles that finished the 2005 course within the ten-hour limit"
+    }
+   ],
+   "narration": "The first Grand Challenge race took place in 2004 across the Mojave Desert. The 2004 course ran about 142 miles. The 2005 course covered 132 miles. Five vehicles finished the 2005 course within the ten-hour limit."
+  },
+  {
+   "type": "bullets",
+   "title": "The prize and the rules",
+   "bullets": [
+    {
+     "term": "million dollars",
+     "text": "DARPA offered a million dollars to any team whose vehicle could drive itself across desert terrain."
+    },
+    {
+     "term": "miles",
+     "text": "The 2004 course ran about 142 miles from Barstow, California, to Primm, Nevada."
+    },
+    {
+     "term": "ten hours",
+     "text": "The rules required no human driver, no remote control, and completion within ten hours."
+    }
+   ],
+   "src": "The prize and the rules",
+   "narration": "DARPA offered a million dollars to any team whose vehicle could drive itself across desert terrain. The 2004 course ran about 142 miles from Barstow, California, to Primm, Nevada. The rules required no human driver, no remote control, and completion within ten hours. Fifteen teams qualified for the race."
+  },
+  {
+   "type": "bullets",
+   "title": "The 2004 race",
+   "bullets": [
+    {
+     "term": "Sandstorm",
+     "text": "Sandstorm led for much of the early course but stopped after about seven miles."
+    },
+    {
+     "term": "sensors",
+     "text": "Most vehicles failed because their sensors could not tell rocks from shadows."
+    },
+    {
+     "term": "finisher",
+     "text": "The race ended without a finisher."
+    }
+   ],
+   "src": "The 2004 race",
+   "narration": "Carnegie Mellon University entered two modified Humvees. Sandstorm led for much of the early course, but it stopped after about seven miles. Most vehicles failed within the first few miles, because their sensors could not tell rocks from shadows. The race ended without a finisher."
+  },
+  {
+   "type": "list",
+   "title": "The 2005 race",
+   "items": [
+    {
+     "label": "Prize",
+     "text": "DARPA raised the prize to two million dollars."
+    },
+    {
+     "label": "Course",
+     "text": "A new 132-mile course was revealed only hours before the start on 8 October 2005."
+    },
+    {
+     "label": "Stanley",
+     "text": "Stanford's Stanley, a modified Volkswagen Touareg, won with a time of six hours and fifty-three minutes."
+    },
+    {
+     "label": "Finishers",
+     "text": "Five vehicles finished the course within the ten-hour limit."
+    }
+   ],
+   "src": "The 2005 race",
+   "narration": "DARPA raised the prize to two million dollars for the 2005 race. A new 132-mile course was revealed only hours before the start on 8 October 2005. Stanford's Stanley, a modified Volkswagen Touareg, won with a time of six hours and fifty-three minutes. Five vehicles finished within the ten-hour limit."
+  },
+  {
+   "type": "compare",
+   "title": "Technology behind the winners",
+   "columns": [
+    {
+     "head": "Stanley",
+     "points": [
+      "Combined detailed maps with sensor data to choose drivable ground",
+      "Used laser rangefinders, radar and GPS"
+     ]
+    },
+    {
+     "head": "Carnegie Mellon",
+     "points": [
+      "Relied heavily on laser scans and terrain modelling"
+     ]
+    },
+    {
+     "head": "Unpaved roads",
+     "points": [
+      "Off-the-shelf sensors and fast computers could replace a human driver"
+     ]
+    }
+   ],
+   "src": "Technology behind the winners",
+   "narration": "Stanley combined detailed maps with sensor data to choose drivable ground. Carnegie Mellon's vehicles relied heavily on laser scans and terrain modelling. Off-the-shelf sensors and fast computers could replace a human driver on unpaved roads. Teams also had to solve navigation without GPS signals in narrow canyons."
+  },
+  {
+   "type": "bullets",
+   "title": "What followed",
+   "bullets": [
+    {
+     "term": "Urban Challenge",
+     "text": "The success led DARPA to run the Urban Challenge in 2007."
+    },
+    {
+     "term": "Google",
+     "text": "Several Stanford and Carnegie Mellon researchers later joined Google's self-driving car project."
+    },
+    {
+     "term": "Lidar",
+     "text": "Lidar, computer vision and probabilistic robotics became standard parts of prototypes."
+    }
+   ],
+   "src": "What followed",
+   "narration": "The success led DARPA to run the Urban Challenge in 2007. Several Stanford and Carnegie Mellon researchers later joined Google's self-driving car project. Lidar, computer vision and probabilistic robotics became standard parts of autonomous vehicle prototypes. The competition moved self-driving cars toward an engineering goal."
+  },
+  {
+   "type": "quiz",
+   "question": "What did Stanley's completion of the 2005 course prove?",
+   "answer": "That robot cars could navigate long distances without human control.",
+   "src": "The 2005 race",
+   "narration": "Think about what the 2005 result showed. Stanley completed the desert course with no human in control. That proved robot cars could navigate long distances without human control, so the idea was no longer only theoretical."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The DARPA Grand Challenge tested fully autonomous ground vehicles in the Mojave Desert.",
+    "No vehicle finished in 2004, but Stanley completed the 2005 course.",
+    "The races moved self-driving cars toward an engineering goal."
+   ],
+   "narration": "The DARPA Grand Challenge tested fully autonomous ground vehicles in the Mojave Desert. No vehicle finished in 2004, but Stanley completed the 2005 course. The races moved self-driving cars toward an engineering goal."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 01:09:44",
+  "tries": 1
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "digital-infrastructure-5g",
+ "title": "5G",
+ "path": [
+  "Digital Infrastructure",
+  "5G"
+ ],
+ "tier": "normal",
+ "markdown": "5G is the fifth generation of mobile network technology, introduced from 2019 onward as the successor to 4G LTE. It uses radio waves to connect phones, sensors and other devices to the internet through base stations linked to a core network. The standard aims for faster data, lower delay and many more connected devices at once.\n\n## Radio bands and reach\n\n5G operates across three broad ranges of radio spectrum. Low-band frequencies below one gigahertz travel long distances and pass through walls easily, but they carry data at speeds only modestly above 4G. Mid-band spectrum, roughly between one and six gigahertz, offers the main balance of coverage and capacity in most early networks. Millimetre-wave bands above 24 gigahertz can carry very high data over short distances, but their signals are blocked by walls, foliage and even rain, so they need many small antennas mounted on streetlights and buildings. A single millimetre-wave cell may cover only a few hundred metres, while a low-band cell can reach several kilometres.\n\n## How a call moves through the network\n\nA phone sends a radio signal to the nearest base station, which converts it into digital data and forwards it through fibre or microwave links to the core network. The core checks the subscriber's identity, routes the data to its destination and hands the connection to another base station as the user moves. In 5G, parts of the core run as software on general-purpose servers instead of dedicated hardware, a method called network function virtualization. Operators can also split one physical network into several virtual slices, each tuned for a different purpose, such as a factory's robots or a stadium's video streams. Latency, the delay between sending and receiving, can fall below ten milliseconds in ideal conditions.\n\n## Real networks and devices\n\nSouth Korea launched nationwide 5G services in April 2019, with SK Telecom, KT and LG Uplus among the first operators, and by late 2022 more than 90 percent of the population had access. In the United States, Verizon began millimetre-wave service in parts of Chicago and Minneapolis in 2019, while T-Mobile built a low-band network covering most of the country using spectrum at 600 megahertz. Early 5G phones, such as the Samsung Galaxy S10 5G and the iPhone 12, required new modem chips and extra antennas because millimetre-wave signals cannot penetrate a user's hand easily. Fixed wireless access, where a home router receives 5G instead of a cable or fibre line, became an early use case in suburbs where laying fibre was expensive.\n\n## What 5G replaces and what it does not\n\n5G replaced 4G LTE as the newest mobile generation, but the two networks often run side by side. Many 5G phones connect to a 4G core for signalling while using 5G radio for data, an arrangement called non-standalone mode. Standalone 5G, with its own core network, supports features such as network slicing and ultra-reliable low-latency communication, but it was still uncommon in early deployments. 5G does not replace Wi-Fi in homes and offices, nor does it connect directly to satellites in most consumer handsets. It also does not mean every tower is new; many sites are 4G towers upgraded with new radios and software.\n\n## Questions and misunderstandings\n\nPeak speeds advertised by operators are measured under ideal laboratory conditions and are rarely reached on a busy street. Real-world performance depends on spectrum holdings, the density of base stations and how many users share a cell. Health concerns have focused on millimetre-wave radiation, but these waves are non-ionising, meaning they do not break chemical bonds in DNA, and international exposure limits apply to 5G as they did to earlier mobile generations. Conspiracy claims linking 5G to the spread of COVID-19 have no scientific basis. Open questions include how quickly standalone networks will spread, whether millimetre-wave coverage will ever be economical outside dense cities, and how much energy the denser network will consume compared with 4G.",
+ "related": [
+  "Network function virtualization",
+  "Content delivery network",
+  "Passive optical network",
+  "Network congestion",
+  "Network security",
+  "Network forensics"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-28 00:33:49",
+ "gate_problems": []
+}

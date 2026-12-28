@@ -1,0 +1,160 @@
+{
+ "v": 1,
+ "id": "moons-asteroids-and-comets-haumea",
+ "title": "Haumea",
+ "hook": "Haumea is a dwarf planet in the Kuiper Belt that spins once every four hours and is stretched into an egg-like shape.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "136108",
+     "label": "minor-planet number"
+    },
+    {
+     "value": "2008",
+     "label": "year IAU accepted the name Haumea"
+    },
+    {
+     "value": "3.9",
+     "label": "hours for one rotation"
+    },
+    {
+     "value": "1,960",
+     "label": "kilometres along its longest axis"
+    },
+    {
+     "value": "43",
+     "label": "astronomical units average distance from the Sun"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Discovery and naming",
+   "bullets": [
+    {
+     "term": "Haumea",
+     "text": "A team led by José Luis Ortiz Moreno reported Haumea in 2003 at the Sierra Nevada Observatory in Spain."
+    },
+    {
+     "term": "Michael Brown",
+     "text": "A team led by Michael Brown at the California Institute of Technology independently observed it in 2004."
+    },
+    {
+     "term": "IAU",
+     "text": "The International Astronomical Union accepted the name Haumea in 2008 after the Hawaiian goddess of fertility and childbirth."
+    },
+    {
+     "term": "moons",
+     "text": "Its two moons were named Hiʻiaka and Namaka after two of her children."
+    }
+   ],
+   "src": "Discovery and naming"
+  },
+  {
+   "type": "bullets",
+   "title": "Shape and spin",
+   "bullets": [
+    {
+     "term": "rotation",
+     "text": "Haumea completes one rotation in about 3.9 hours, among the shortest periods of any object larger than 100 kilometres."
+    },
+    {
+     "term": "triaxial ellipsoid",
+     "text": "That rapid spin stretches it into a triaxial ellipsoid, with its longest axis roughly twice its shortest."
+    },
+    {
+     "term": "crystalline water ice",
+     "text": "Its surface is dominated by crystalline water ice, which is unusual because radiation in the outer Solar System normally turns ice amorphous over time."
+    }
+   ],
+   "src": "Shape and spin"
+  },
+  {
+   "type": "list",
+   "title": "Moons and ring",
+   "items": [
+    {
+     "label": "Hiʻiaka",
+     "text": "The larger moon, about 320 kilometres across and orbits every 49 days."
+    },
+    {
+     "label": "Namaka",
+     "text": "Smaller, about 170 kilometres across, follows a highly elliptical orbit that brings it close to Hiʻiaka."
+    },
+    {
+     "label": "ring",
+     "text": "Detected in 2017 during a stellar occultation, about 70 kilometres wide and orbiting roughly 2,287 kilometres from the body's centre."
+    }
+   ],
+   "src": "Moons and ring"
+  },
+  {
+   "type": "bullets",
+   "title": "Family and origin",
+   "bullets": [
+    {
+     "term": "collisional family",
+     "text": "Haumea is the largest member of a collisional family of Kuiper Belt objects that share similar orbits and icy surfaces."
+    },
+    {
+     "term": "impact",
+     "text": "These bodies are probably fragments from an impact on Haumea billions of years ago."
+    },
+    {
+     "term": "rocky interior",
+     "text": "Haumea itself is dense for an icy body, suggesting a rocky interior beneath its ice shell."
+    }
+   ],
+   "src": "Family and origin"
+  },
+  {
+   "type": "bullets",
+   "title": "Observation and status",
+   "bullets": [
+    {
+     "term": "orbit",
+     "text": "Haumea orbits the Sun at an average distance of about 43 astronomical units, taking roughly 284 years to complete one orbit."
+    },
+    {
+     "term": "dwarf planet",
+     "text": "The IAU classifies it as a dwarf planet because it has enough mass to be nearly round in hydrostatic equilibrium."
+    },
+    {
+     "term": "spacecraft",
+     "text": "No spacecraft has visited it."
+    }
+   ],
+   "src": "Observation and status"
+  },
+  {
+   "type": "quiz",
+   "question": "Why does the IAU classify Haumea as a dwarf planet even though it is not round?",
+   "choices": [
+    "Because it orbits the Sun",
+    "Because it has enough mass to be nearly round in hydrostatic equilibrium",
+    "Because it has moons and a ring",
+    "Because it is in the Kuiper Belt"
+   ],
+   "answer": "The IAU classifies it as a dwarf planet because it has enough mass to be nearly round in hydrostatic equilibrium, although its rapid spin means it is not actually round.",
+   "src": "Observation and status"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Haumea is a fast-spinning dwarf planet in the Kuiper Belt with an elongated, egg-like shape.",
+    "It has two moons, Hiʻiaka and Namaka, and a narrow ring detected in 2017.",
+    "It leads a collisional family of icy Kuiper Belt objects probably formed by an ancient impact."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 20:10:05",
+  "tries": 1
+ }
+}

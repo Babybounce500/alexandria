@@ -1,0 +1,28 @@
+{
+ "id": "headwear-and-footwear-concealed-shoes",
+ "title": "Concealed Shoes",
+ "path": [
+  "Headwear and Footwear",
+  "Shoes",
+  "Concealed Shoes"
+ ],
+ "tier": "normal",
+ "markdown": "Concealed shoes are old shoes deliberately hidden inside the structure of a building, most often beneath floors, behind walls or above ceilings. The practice is recorded mainly in Britain, North America and parts of Europe from the sixteenth century onward. Scholars regard it as a folk custom rather than a formal religious rite, and its exact purpose remains uncertain.\n\n## What was hidden and where\n\nThe objects are usually single shoes rather than pairs, and they are often worn or damaged. They appear beneath floorboards, inside wall cavities, above door lintels, under staircases and in roof spaces. A child's shoe found behind a wall in Northampton, England, dates to the seventeenth century, while a woman's shoe recovered from a house in Virginia, United States, belongs to the eighteenth century. Shoemakers' workshops sometimes left scraps of leather in the same places, which suggests that builders may have used whatever footwear lay to hand rather than choosing a particular pair.\n\n## What people said it was for\n\nContemporary explanations are rare, so later writers have offered several readings. Some treat the shoe as a substitute sacrifice, standing in for a living person or animal once walled up to protect a house. Others see it as a charm against witches, fire or ill luck, drawing on the old belief that shoes absorb the shape and spirit of their wearer. A third view treats concealment as a housewarming gift or a builder's token marking the completion of work. None of these readings rests on a near-contemporary account, and regional differences may mean that more than one motive existed.\n\n## Recorded finds\n\nThe Northampton Museum and Art Gallery keeps a concealed shoe index that lists more than two thousand examples, most of them from Britain. A shoe hidden in a wall at the George Inn in Southwark, London, was reported in the nineteenth century. In the United States, a shoe was found during repairs at the House of the Seven Gables in Salem, Massachusetts, a building associated with the seventeenth-century writer Nathaniel Hawthorne. Finds have also been recorded in Australia and New Zealand, usually in timber-framed houses of the nineteenth century. Because most discoveries happen during demolition or renovation, the true number of hidden shoes is unknown.\n\n## How scholars explain it\n\nFolklorists note that shoes were personal objects, moulded to a foot and often kept long after they were no longer worn. Hiding one in a house may therefore have been a way of fixing a person's presence to a place, or of marking a boundary between inside and outside. The custom appears alongside other building deposits, such as horse skulls beneath floors and witch bottles in walls, which points to a wider tradition of concealing objects during construction. No single explanation covers every case, and the meaning may have changed between the sixteenth and nineteenth centuries.\n\n## From old custom to museum object\n\nInterest in concealed shoes grew in the twentieth century as old buildings were restored and recorded. The Northampton index began in the 1960s, and local history societies now log finds made by builders and householders. Museums display the shoes alongside other domestic relics, while folklore books repeat them as evidence of everyday superstition. The practice itself has not survived into modern construction, but the finds continue to turn up whenever old walls are opened.",
+ "related": [
+  "Lotus Shoes",
+  "Areni-1 Shoe",
+  "Boot",
+  "Espadrille",
+  "Opanak",
+  "Mukluk"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/curiosity-legend",
+ "created": "2026-12-27 23:52:49",
+ "gate_problems": []
+}

@@ -1,0 +1,25 @@
+{
+ "id": "rivers-lakes-and-wetlands-lake-natron",
+ "title": "Lake Natron",
+ "path": [
+  "Rivers, Lakes and Wetlands",
+  "Lakes",
+  "Lake Natron"
+ ],
+ "tier": "normal",
+ "markdown": "Lake Natron is a shallow alkaline lake in northern Tanzania, close to the Kenyan border and south of the active volcano Ol Doinyo Lengai. Its water is rich in sodium carbonate and other minerals washed down from volcanic rock, giving it a pH that can exceed twelve. The lake is one of the most important breeding sites for lesser flamingos in East Africa.\n\n## Water and chemistry\n\nThe lake lies at about six hundred metres above sea level in the Gregory Rift, a branch of the East African Rift System. It is fed mainly by the Southern Ewaso Ng'iro River and by mineral-rich hot springs, and it has no outlet. Water leaves only through evaporation, which concentrates dissolved salts and leaves a crust of trona and natron around the shore. During the dry season the lake can shrink to less than a metre deep, while the rainy season spreads it across roughly one thousand square kilometres. The pH often reaches ten or higher, and surface temperatures can climb above forty degrees Celsius.\n\n## Why flamingos come here\n\nThe harsh chemistry keeps most predators away, making the lake a safe nursery for lesser flamingos. The birds build cone-shaped nests of mud on small islands that form when the water level falls. They feed on cyanobacteria that thrive in the alkaline water, and these organisms give the flamingos their pink colour. Breeding depends on the right water level: too high and the nests flood, too low and hyenas can reach the islands. The lake regularly supports more than a million lesser flamingos, though counts vary sharply from year to year.\n\n## The soda ash plan\n\nIn the mid-2000s an Indian company proposed building a soda ash plant on the lake shore to extract sodium carbonate for glass and detergent manufacture. The plan would have drawn water from the lake and built housing and a railway for workers. Conservation groups warned that any change in water level or chemistry could destroy the flamingo breeding grounds, and the Tanzanian government shelved the project. No large industrial plant operates on the lake as of the early 2020s.\n\n## The village and the volcano\n\nThe nearest settlement is the Maasai village of Ngare Sero, where people herd cattle and goats and guide visitors to the lake and to waterfalls in the nearby gorge. Ol Doinyo Lengai, about twenty kilometres south, is the world's only active volcano known to erupt natrocarbonatite lava, which is unusually cool and black when fresh. Ash from its eruptions has washed into the lake and helped shape its mineral content. The Maasai name for the volcano means Mountain of God.\n\n## Protection and use\n\nLake Natron falls within a Ramsar wetland of international importance, designated in 2001, and it is part of the Ngorongoro Conservation Area's wider management zone. Local communities graze livestock around the shore and collect salt in small quantities. Tourism brings visitors to see flamingos and to climb Ol Doinyo Lengai, but the lake has no large hotels or paved roads along most of its edge. The main pressures remain water abstraction upstream, climate shifts that change rainfall, and any future mining proposal.",
+ "related": [
+  "Lake Hillier",
+  "Lake Nyos Disaster",
+  "Pitch Lake",
+  "Playa (Dry Lake)",
+  "Volcano Island in Taal Lake"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/place",
+ "created": "2026-12-27 19:47:19",
+ "gate_problems": []
+}

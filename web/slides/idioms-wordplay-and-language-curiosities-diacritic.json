@@ -1,0 +1,173 @@
+{
+ "v": 1,
+ "id": "idioms-wordplay-and-language-curiosities-diacritic",
+ "title": "Diacritic",
+ "hook": "A diacritic is a small mark added to a letter to change its sound, stress or meaning",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Diacritic",
+   "text": "A diacritic is a small mark added to a letter to change its sound, stress or meaning",
+   "src": "",
+   "narration": "A diacritic is a small mark added to a letter to change its sound, stress or meaning. Examples include the acute accent in café, the tilde in señor and the umlaut in über."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "diacritic",
+     "text": "A diacritic is a small mark added to a letter to change its sound, stress or meaning"
+    },
+    {
+     "term": "Examples",
+     "text": "Examples include the acute accent in café, the tilde in señor and the umlaut in über"
+    },
+    {
+     "term": "distinguish",
+     "text": "These signs belong to writing systems rather than to speech itself, and they can distinguish words that otherwise look identical"
+    }
+   ],
+   "src": "",
+   "narration": "A diacritic is a small mark added to a letter to change its sound, stress or meaning. Examples include the acute accent in café, the tilde in señor and the umlaut in über."
+  },
+  {
+   "type": "bullets",
+   "title": "What diacritics do",
+   "bullets": [
+    {
+     "term": "Diacritics",
+     "text": "Diacritics change how a letter is read or how a word is understood"
+    },
+    {
+     "term": "French",
+     "text": "The acute accent on the French e in café signals an open vowel sound…"
+    },
+    {
+     "term": "separate",
+     "text": "In Spanish, the tilde turns n into ñ, a separate letter with its own sound"
+    },
+    {
+     "term": "otherwise",
+     "text": "The cedilla in français makes the c soft before a vowel where it would otherwise be hard"
+    }
+   ],
+   "src": "What diacritics do",
+   "narration": "Diacritics change how a letter is read or how a word is understood. The acute accent on the French e in café signals an open vowel sound, while the grave accent in père marks a different vowel quality."
+  },
+  {
+   "type": "bullets",
+   "title": "Where the marks came from",
+   "bullets": [
+    {
+     "term": "diacritics",
+     "text": "Many diacritics began as tools for reading sacred texts accurately"
+    },
+    {
+     "term": "Masoretes",
+     "text": "Masoretes in Tiberias added vowel points and accents to Hebrew manuscripts between the sixth and tenth centuries so that the pronunciation of…"
+    },
+    {
+     "term": "Greek",
+     "text": "Greek scholars in Alexandria developed accents and breathing marks in the Hellenistic period to help readers with pitch and word beginnings"
+    },
+    {
+     "term": "Medieval",
+     "text": "Medieval scribes in western Europe adapted some of these signs for Latin, using the acute and grave accents to mark vowel length…"
+    }
+   ],
+   "src": "Where the marks came from",
+   "narration": "Many diacritics began as tools for reading sacred texts accurately. Masoretes in Tiberias added vowel points and accents to Hebrew manuscripts between the sixth and tenth centuries so that the pronunciation of the Bible would not be lost."
+  },
+  {
+   "type": "bullets",
+   "title": "How printers and typewriters handled them",
+   "bullets": [
+    {
+     "term": "Early",
+     "text": "Early movable type had to cast each accented letter as a separate block, which raised the cost of fonts"
+    },
+    {
+     "term": "typewriters",
+     "text": "Later typewriters solved the problem with dead keys: a key that printed no character but shifted the carriage so the next key…"
+    },
+    {
+     "term": "French",
+     "text": "On a French keyboard, pressing the circumflex key and then e produces ê"
+    },
+    {
+     "term": "Computer",
+     "text": "Computer keyboards followed the same idea, though early character sets such as ASCII left out most diacritics entirely"
+    }
+   ],
+   "src": "How printers and typewriters handled them",
+   "narration": "Early movable type had to cast each accented letter as a separate block, which raised the cost of fonts. Later typewriters solved the problem with dead keys: a key that printed no character but shifted the carriage so the next key struck the same space."
+  },
+  {
+   "type": "bullets",
+   "title": "Real cases where the mark matters",
+   "bullets": [
+    {
+     "term": "difference",
+     "text": "In French, the words ou means or and où means where; the grave accent is the only difference"
+    },
+    {
+     "term": "Spanish",
+     "text": "In Spanish, sí means yes and si means if, while tú means you and tu means your"
+    },
+    {
+     "term": "Mutter",
+     "text": "In German, the umlaut changes both sound and grammar: Mutter means mother, while Mütter means mothers"
+    },
+    {
+     "term": "Vietnamese",
+     "text": "In Vietnamese, the word ma can mean ghost, grave, cheek, rice seedling or tomb depending on tone and diacritic"
+    }
+   ],
+   "src": "Real cases where the mark matters",
+   "narration": "In French, the words ou means or and où means where; the grave accent is the only difference. In Spanish, sí means yes and si means if, while tú means you and tu means your."
+  },
+  {
+   "type": "bullets",
+   "title": "Why the marks are dropped and what happens next",
+   "bullets": [
+    {
+     "term": "Diacritics",
+     "text": "Diacritics disappear when typewriters, email addresses or domain names do not support them"
+    },
+    {
+     "term": "French",
+     "text": "French newspapers sometimes drop accents in headlines, and English writers routinely write resume instead of résumé"
+    },
+    {
+     "term": "qualifications",
+     "text": "The result is usually harmless in context, but it can blur real distinctions: résumé means a summary of qualifications…"
+    },
+    {
+     "term": "diacritics",
+     "text": "Some languages have dropped diacritics in official spelling reforms, while others have added them to represent sounds that the basic alphabet cannot…"
+    }
+   ],
+   "src": "Why the marks are dropped and what happens next",
+   "narration": "Diacritics disappear when typewriters, email addresses or domain names do not support them. French newspapers sometimes drop accents in headlines, and English writers routinely write resume instead of résumé."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A diacritic is a small mark added to a letter to change its sound, stress or meaning",
+    "Diacritics change how a letter is read or how a word is understood",
+    "Many diacritics began as tools for reading sacred texts accurately"
+   ],
+   "narration": "A diacritic is a small mark added to a letter to change its sound, stress or meaning. Examples include the acute accent in café, the tilde in señor and the umlaut in über."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:40",
+  "tries": 0,
+  "noquiz": true
+ }
+}

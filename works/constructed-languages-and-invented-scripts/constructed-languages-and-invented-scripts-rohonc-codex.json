@@ -1,0 +1,32 @@
+{
+ "id": "constructed-languages-and-invented-scripts-rohonc-codex",
+ "title": "Rohonc Codex",
+ "path": [
+  "Constructed Languages and Invented Scripts",
+  "Scripts",
+  "Rohonc Codex"
+ ],
+ "tier": "normal",
+ "markdown": "The Rohonc Codex is an undeciphered manuscript of unknown origin, written in an invented script and illustrated with hand-drawn pictures. It is kept in the Hungarian Academy of Sciences in Budapest and dates from at least the early nineteenth century. Scholars regard it as either an elaborate hoax or a genuine but lost writing system.\n\n## Appearance and contents\n\nThe codex contains 448 pages of text written from right to left in a script of roughly two hundred distinct signs. The pages are interleaved with eighty-seven coloured illustrations showing battles, religious ceremonies and scenes of daily life. The paper bears a watermark that scholars date to the late eighteenth century. The text is arranged in rows of varying length, with no clear word divisions or punctuation.\n\n## Known history\n\nThe book entered the library of the Hungarian count Gusztáv Batthyány before his death in 1838. His widow donated the family library to the Hungarian Academy of Sciences in 1839, where the codex has remained ever since. Nothing is known about who wrote it, when it was written, or how it reached Batthyány. The first scholarly description appeared in 1840, when the academy's librarian listed it among the manuscripts received.\n\n## Decipherment attempts\n\nScholars have proposed many readings, including Hungarian, Old Bulgarian, Dacian, Sanskrit and a constructed language. The Hungarian scholar Károly Schfarb claimed in 1840 that the text was a religious work written in a variant of the Hungarian runic script, but he offered no consistent key. Later researchers noted that the sign frequencies do not match any known natural language, while the repetition of certain sign groups suggests either a cipher or an invented script. No proposed translation has gained acceptance.\n\n## Physical evidence\n\nThe watermark on the paper includes an anchor and a crown, a device used by paper makers in the late eighteenth century. Radiocarbon dating has not been published, and the manuscript has never undergone a full material analysis. The illustrations show European clothing and weapons, which points to a European origin, but the style is not tied to any particular workshop. The codex is written in ink on paper, not parchment, and the binding is not original.\n\n## Why it remains unsolved\n\nThe codex is too short for statistical decipherment without a known language or a bilingual text, and no Rosetta Stone exists for its script. Some researchers believe it is a nineteenth-century hoax created to deceive collectors, while others treat it as a private invented language that died with its author. Until new material evidence appears, the manuscript will remain unread.",
+ "related": [
+  "Codex",
+  "Codex Gigas",
+  "Codex Cumanicus",
+  "Deseret Alphabet",
+  "Tengwar",
+  "Sequoyah",
+  "Pollard Script",
+  "Mandombe Script",
+  "Pahawh Hmong",
+  "Vinodol Codex"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/curiosity-legend",
+ "created": "2026-12-28 00:00:17",
+ "gate_problems": []
+}

@@ -1,0 +1,24 @@
+{
+ "id": "scientific-instruments-wimshurst-machine",
+ "title": "Wimshurst Machine",
+ "path": [
+  "Scientific Instruments",
+  "Laboratory",
+  "Wimshurst Machine"
+ ],
+ "tier": "normal",
+ "markdown": "The Wimshurst machine is an electrostatic generator that produces high-voltage sparks by rotating two insulating discs in opposite directions. It was built in Britain in the early 1880s by James Wimshurst, who improved on earlier influence machines. Its defining feature is a pair of counter-rotating plates carrying metal sectors that separate electric charge by induction.\n\n## How the discs separate charge\n\nTwo glass discs, each carrying thin metal sectors around its rim, spin in opposite directions. Metal brushes press against the sectors as they pass. A sector moving past a brush acquires a small charge by induction, and the opposite sector on the other disc acquires the opposite charge. The two discs carry these charges toward collecting combs, which transfer them to Leyden jars—glass vessels coated inside and out with metal foil that store the charge. When the voltage between the two terminals rises enough, the air breaks down and a spark jumps across the gap. The machine needs no friction or rubbing; charge separation happens entirely by electrostatic influence as the discs turn.\n\n## James Wimshurst and the design of 1880\n\nJames Wimshurst was a British engineer and marine surveyor who worked on electrical apparatus in his spare time. He described his double-disc influence machine in papers read before the Physical Society of London in 1882 and 1883. Earlier influence machines, such as those of Wilhelm Holtz and August Toepler, used one rotating disc and one stationary plate, or required careful adjustment of inductors. Wimshurst’s arrangement made both discs rotate, which gave a steadier output and simpler construction. He did not invent the influence machine, nor was he the first to store charge in Leyden jars; his contribution was a practical, self-exciting form that could be built and operated reliably.\n\n## What the machine could do\n\nA typical Wimshurst machine produced sparks several centimetres long, corresponding to voltages of tens of thousands of volts, though the current was minute. It could charge Leyden jars to the point where a discharge between the terminals produced a bright spark and a sharp crack. Operators used it to demonstrate electrostatic attraction and repulsion, to charge capacitors, to excite Geissler tubes—glass tubes containing rarefied gas that glow when a high voltage is applied—and to study the behaviour of sparks in air. Because its output was intermittent and unpredictable, it was never used to supply power for any practical task; its role was demonstration and laboratory experiment.\n\n## The machine in lecture rooms and laboratories\n\nWimshurst machines were made by instrument makers in London, Paris and Berlin and sold to schools, universities and private experimenters from the 1880s onward. A well-built machine with discs of thirty centimetres or more could be operated by one person turning a crank while another observed the spark gap. They were common in physics lecture demonstrations because the sparks were visible and audible in a large room, and because the machine worked in dry weather without batteries. Damp air reduced its output, so laboratories kept the glass discs clean and dry, often warming the instrument before use. The machine required no fuel or mains electricity, only mechanical work from the operator’s hand.\n\n## Successors and decline\n\nBy the early twentieth century, electrostatic influence machines were being replaced for laboratory power by induction coils, transformers and rectifiers, which produced steadier and more controllable high voltages. The Wimshurst machine remained in use as a teaching aid long after it had ceased to be a research instrument, because it made the principles of charge separation visible in a way that a sealed transformer could not. Modern electrostatic machines such as the Van de Graaff generator, developed in the 1920s, produce much higher voltages continuously by carrying charge on a moving belt, and they superseded influence machines for serious high-voltage work. The Wimshurst machine survives today mainly in museum collections and in the hands of enthusiasts who rebuild it from glass, brass and wood.",
+ "related": [
+  "Kipp's Apparatus",
+  "Vacuum Pump",
+  "Bunsen Burner",
+  "Mass Spectrometry"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 21:44:33",
+ "gate_problems": []
+}

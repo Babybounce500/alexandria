@@ -1,0 +1,27 @@
+{
+ "id": "robotics-and-autonomous-systems-humanoid-robot",
+ "title": "Humanoid robot",
+ "path": [
+  "Robotics and Autonomous Systems",
+  "Humanoid robot"
+ ],
+ "tier": "normal",
+ "markdown": "A humanoid robot is a machine built with a human-like body plan, usually a head, torso, two arms and two legs, designed to move and act in spaces made for people. The idea reaches back to mechanical figures of the eighteenth century, but working examples appeared only after motors, sensors and computers became small enough to carry. Today humanoid robots are used in research, logistics, entertainment and some service roles.\n\n## Body plan and balance\n\nA humanoid robot copies the human skeleton with rigid links joined by motorised joints, most often at the neck, shoulders, elbows, hips, knees and ankles. Each joint is an actuator that turns electrical power into rotation, and a gearbox gives it enough force to lift or push. The torso carries batteries and computers, while cameras, microphones and force sensors sit in the head and limbs. Because the machine stands on two feet, its centre of mass must stay above its support polygon, the area between its feet on the ground. If the centre of mass moves outside that area, the robot tips, so control software constantly shifts weight or takes a corrective step.\n\n## Walking and moving\n\nWalking is a controlled fall. The robot swings one leg forward while keeping its mass over the standing foot, then transfers weight and repeats. Early machines used stiff, pre-programmed steps and consumed much power. Modern designs use models of human gait and adjust foot placement in real time from force sensors in the ankles and cameras that scan the floor. Some robots can climb stairs, step over obstacles and recover from pushes. Running is harder still, because both feet leave the ground and the machine must absorb landing forces without damage.\n\n## Seeing, touching and deciding\n\nCameras and lidar give the robot a map of its surroundings, while microphones capture speech and force sensors in the hands tell it how hard it is gripping an object. Software turns camera images into recognised objects, faces or gestures, and a planner decides which joint motions will reach a goal without colliding with furniture or people. Learning from demonstration lets a human guide the robot’s arms through a task, such as folding a towel, so the machine can repeat it. Reinforcement learning from human feedback refines those motions by rewarding successful attempts and penalising errors.\n\n## From automata to working machines\n\nEighteenth-century clockwork figures could write or play music, but they had no sensors or independent power. In the 1970s Waseda University in Japan built WABOT-1, one of the first full-size humanoid robots able to walk and grip objects. Honda’s P-series in the 1990s and ASIMO, shown in 2000, proved that a robot could walk on two legs, climb stairs and recognise faces. Boston Dynamics’ Atlas, developed from the early 2010s, can run, jump and perform backflips. Tesla’s Optimus, unveiled in 2022, is intended for factory and warehouse tasks. Patents, laboratory prototypes and commercial products are different stages, and most current humanoid robots remain expensive research machines rather than household helpers.\n\n## Where they are used\n\nHumanoid robots work where human tools and spaces already exist. In car factories they carry parts between stations designed for human hands. In warehouses they pick items from shelves and load carts. In hospitals and hotels they guide visitors or deliver small items. In research labs they test theories of human movement and social interaction. Their human shape lets them use ladders, door handles and controls without redesigning the workplace, but legs cost more energy than wheels and arms cost more than fixed grippers. Wheeled robots and single-purpose industrial arms remain cheaper for many jobs, so the humanoid form is chosen when versatility matters more than cost.",
+ "related": [
+  "Legged robot",
+  "Robot ethics",
+  "Robot kinematics",
+  "Robot Operating System",
+  "Industrial robot",
+  "Exoskeleton (human)",
+  "Human Hand",
+  "Human Anatomy"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 22:19:19",
+ "gate_problems": []
+}

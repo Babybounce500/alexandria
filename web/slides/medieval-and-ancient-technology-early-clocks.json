@@ -1,0 +1,169 @@
+{
+ "v": 1,
+ "id": "medieval-and-ancient-technology-early-clocks",
+ "title": "Early Clocks",
+ "hook": "Early clocks used shadows, flowing water, burning incense, and falling sand to measure time.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Early clocks in brief",
+   "facts": [
+    {
+     "value": "725",
+     "label": "Yi Xing built water-driven escapements in China"
+    },
+    {
+     "value": "1094",
+     "label": "Su Song built a clock tower in Kaifeng"
+    },
+    {
+     "value": "1364",
+     "label": "Giovanni de Dondi built an astronomical clock"
+    },
+    {
+     "value": "1386",
+     "label": "Salisbury Cathedral clock dates from 1386"
+    }
+   ],
+   "narration": "These dates show how early clocks developed over many centuries. Yi Xing built water-driven escapements in China in 725, and the clock tower of Su Song in Kaifeng was built around 1094. Giovanni de Dondi built an astronomical clock in 1364, and the clock of Salisbury Cathedral dates from 1386."
+  },
+  {
+   "type": "definition",
+   "title": "Sundials",
+   "term": "Sundials",
+   "text": "Sundials measure time by the position of a shadow cast by a gnomon onto a marked surface.",
+   "example": "The earliest known examples date to ancient Egypt around 1500 BCE.",
+   "src": "Sundials",
+   "narration": "Sundials measure time by the position of a shadow cast by a gnomon onto a marked surface. The earliest known examples date to ancient Egypt around 1500 BCE. Because sundials depend on direct sunlight, they cannot function at night or under heavy cloud cover."
+  },
+  {
+   "type": "bullets",
+   "title": "Water clocks",
+   "bullets": [
+    {
+     "term": "clepsydrae",
+     "text": "Water clocks, or clepsydrae, measure time by the regulated flow of water."
+    },
+    {
+     "term": "Ctesibius",
+     "text": "Ctesibius of Alexandria developed complex water clocks with gears and automata."
+    },
+    {
+     "term": "Su Song",
+     "text": "The tower of Su Song combined a water-driven armillary sphere with a striking mechanism."
+    }
+   ],
+   "src": "Water clocks",
+   "narration": "Water clocks, or clepsydrae, measure time by the regulated flow of water into or out of a vessel. Egyptian examples appear as early as the 16th century BCE, often used to measure night hours. Ctesibius of Alexandria developed complex water clocks with gears and automata to display the passage of hours more precisely."
+  },
+  {
+   "type": "compare",
+   "title": "Incense and candle clocks",
+   "columns": [
+    {
+     "head": "Incense clocks",
+     "points": [
+      "burning incense sticks or coils marked at intervals",
+      "used in China and Japan, especially in Buddhist temples",
+      "produce little light and can burn indoors"
+     ]
+    },
+    {
+     "head": "Candle clocks",
+     "points": [
+      "candles with marked bands indicate elapsed time",
+      "King Alfred the Great of Wessex is associated with them in later tradition",
+      "sensitive to drafts, humidity, and fuel composition"
+     ]
+    }
+   ],
+   "src": "Incense and candle clocks",
+   "narration": "Incense and candle clocks used steady burning to mark time. Incense clocks were used in China and Japan, particularly in Buddhist temples. Candle clocks used candles with marked bands, and King Alfred the Great of Wessex is associated with them in later tradition, though that attribution is uncertain."
+  },
+  {
+   "type": "bullets",
+   "title": "Hourglasses",
+   "bullets": [
+    {
+     "term": "Hourglasses",
+     "text": "Hourglasses measure time by the flow of sand through a narrow neck."
+    },
+    {
+     "term": "Europe",
+     "text": "Reliable evidence for their use in Europe appears in the 14th century."
+    },
+    {
+     "term": "ships",
+     "text": "They became especially valuable aboard ships, where motion made water clocks impractical."
+    }
+   ],
+   "src": "Hourglasses",
+   "narration": "Hourglasses measure time by the flow of sand through a narrow neck connecting two glass bulbs. Reliable evidence for their use in Europe appears in the 14th century. They became especially valuable aboard ships, where the motion of a vessel made water clocks impractical."
+  },
+  {
+   "type": "list",
+   "title": "Astronomical and water-driven towers",
+   "items": [
+    {
+     "label": "Su Song",
+     "text": "built a clock tower in Kaifeng around 1094 driven by a waterwheel."
+    },
+    {
+     "label": "Islamic engineers",
+     "text": "described elaborate water clocks with moving figures and falcons."
+    }
+   ],
+   "src": "Astronomical and water-driven towers",
+   "narration": "Monumental water-driven clocks were built as public and astronomical instruments in several medieval cultures. Su Song built a clock tower in Kaifeng around 1094 driven by a waterwheel. Islamic engineers described elaborate water clocks with moving figures and falcons, combining timekeeping with astronomical modeling."
+  },
+  {
+   "type": "timeline",
+   "title": "Transition to mechanical clocks",
+   "events": [
+    {
+     "when": "725",
+     "what": "Yi Xing built water-driven escapements in China"
+    },
+    {
+     "when": "1364",
+     "what": "Giovanni de Dondi built an astronomical clock using weights and gears"
+    },
+    {
+     "when": "1386",
+     "what": "The clock of Salisbury Cathedral was regulated by a verge and foliot escapement"
+    }
+   ],
+   "src": "Transition to mechanical clocks",
+   "narration": "Water-driven escapements had already been built in China by 725. Giovanni de Dondi built an astronomical clock in 1364 that used weights and gears. The clock of Salisbury Cathedral dates from 1386 and was regulated by a verge and foliot escapement."
+  },
+  {
+   "type": "quiz",
+   "question": "Why were hourglasses especially valuable aboard ships?",
+   "choices": [
+    "Because the motion of a vessel made water clocks impractical",
+    "Because they needed sunlight to work",
+    "Because they burned fuel on deck",
+    "Because they showed the hour of the day exactly"
+   ],
+   "answer": "The motion of a vessel made water clocks impractical, so a sandglass could mark watches.",
+   "src": "Transition to mechanical clocks",
+   "narration": "The question asks why hourglasses mattered on ships. Hourglasses measure time by the flow of sand through a narrow neck. Aboard ships, the motion of a vessel made water clocks impractical, so sandglasses were valuable."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Early clocks measured elapsed time with shadows, flowing water, burning fuel, and sand.",
+    "Mechanical clocks gradually replaced water clocks and sundials for civic timekeeping.",
+    "Sundials still helped set and check mechanical clocks well into the modern period."
+   ],
+   "narration": "Early clocks relied on natural processes such as shadows, water, burning fuel, and falling sand. Over the following centuries, mechanical clocks gradually replaced water clocks and sundials. Sundials continued to be used to set and check mechanical clocks well into the modern period."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:14",
+  "tries": 1
+ }
+}

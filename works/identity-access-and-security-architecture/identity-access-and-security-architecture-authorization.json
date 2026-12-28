@@ -1,0 +1,29 @@
+{
+ "id": "identity-access-and-security-architecture-authorization",
+ "title": "Authorization",
+ "path": [
+  "Identity, Access and Security Architecture",
+  "Authorization"
+ ],
+ "tier": "normal",
+ "markdown": "Authorization is the process of deciding what an authenticated person or system may do within a computer system. Authentication proves who someone is; authorization determines what that someone may access or change. A bank teller may view account balances but not approve a loan, while a loan officer may do both. The distinction matters because it separates identity from permission.\n\n## Subjects, objects and actions\n\nAuthorization answers three questions: who is asking, what do they want, and what are they asking about. The person or program making the request is the subject. The file, database row, printer or network service is the object. The request itself is an action such as read, write, execute or delete. A policy maps combinations of subject, object and action to a decision of allow or deny. A hospital record system might let a nurse read a patient's medication list but not edit the diagnosis, while a senior doctor may do both. These rules are stored separately from the application code so that changing who may do what does not require rewriting the program.\n\n## Discretionary and mandatory control\n\nDiscretionary access control lets the owner of an object decide who may use it. A user who creates a document in a shared folder can grant colleagues permission to read or edit it. This model is common in desktop operating systems and file-sharing services. Mandatory access control removes that choice from the user. A central policy assigns clearance levels to subjects and sensitivity labels to objects, and the system enforces them. A military network might mark a document as secret and allow only subjects with secret clearance to open it. The two models are not mutually exclusive; many systems apply mandatory rules at the operating-system level and discretionary rules within applications.\n\n## Role-based and attribute-based control\n\nRole-based access control assigns permissions to job functions rather than individuals. A new accountant joins the finance role and immediately inherits the ability to post invoices and run monthly reports; when they move to procurement, their old permissions are removed. This reduces the work of managing accounts one by one. Attribute-based access control decides from characteristics such as department, location, time of day and device security status. A policy might allow an engineer to modify source code only from a managed laptop during business hours and only while connected to the corporate network. Attribute-based systems are more expressive but harder to audit, because a single request may depend on many attributes at once.\n\n## Where authorization is enforced\n\nA reference monitor is the component that checks every access request against the policy before allowing it. It sits inside an operating system kernel, a database engine or a web application framework. If the check fails, the request is rejected and often logged. Access-control lists attach permissions directly to objects, listing which subjects may perform which actions. Capability-based security instead gives the subject an unforgeable token that itself grants the right to use an object; possession of the token is the authorization. Systems that mix models often use role-based rules to decide which capabilities to issue, then rely on the reference monitor to enforce them at the moment of access.\n\n## Failures and open questions\n\nAuthorization failures usually appear as excessive permission or missing permission. Excessive permission lets a user read or change data they should not touch, as when a temporary contractor retains access after their contract ends. Missing permission blocks legitimate work, as when a clinician cannot open a patient's record during an emergency. The principle of least privilege says each subject should receive only the permissions needed for the task, but deciding what is needed is difficult and changes over time. Privileged access management tools try to limit powerful accounts by issuing time-limited credentials and recording their use. Researchers continue to debate how to express policies clearly enough that administrators cannot misconfigure them, and how to prove that a running system enforces the policy it claims to have.",
+ "related": [
+  "Capability-based security",
+  "Reference monitor",
+  "Mandatory access control",
+  "Discretionary access control",
+  "Access-control list",
+  "Attribute-based access control",
+  "Privileged access management",
+  "Authentication"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-28 01:00:50",
+ "gate_problems": []
+}

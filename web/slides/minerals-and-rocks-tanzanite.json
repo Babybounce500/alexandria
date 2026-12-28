@@ -1,0 +1,157 @@
+{
+ "v": 1,
+ "id": "minerals-and-rocks-tanzanite",
+ "title": "Tanzanite",
+ "hook": "Tanzanite comes from one small mining area near Mount Kilimanjaro in northern Tanzania and nowhere else in commercial quantity.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1960s",
+     "label": "stone first reached gem markets"
+    },
+    {
+     "value": "1967",
+     "label": "prospector registered claims"
+    },
+    {
+     "value": "500 to 600",
+     "label": "heating temperature in degrees Celsius"
+    },
+    {
+     "value": "6 to 7",
+     "label": "Mohs scale hardness rating"
+    },
+    {
+     "value": "ten",
+     "label": "carats above which stones are uncommon"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Discovery and naming",
+   "bullets": [
+    {
+     "term": "Maasai herders",
+     "text": "Maasai herders found blue crystals in the Merelani Hills south-west of Mount Kilimanjaro."
+    },
+    {
+     "term": "1967",
+     "text": "A prospector registered claims in 1967."
+    },
+    {
+     "term": "Tiffany & Co.",
+     "text": "Tiffany & Co. named it tanzanite after its country of origin."
+    },
+    {
+     "term": "sapphire",
+     "text": "The company promoted it as a rival to sapphire."
+    }
+   ],
+   "src": "Discovery and naming"
+  },
+  {
+   "type": "definition",
+   "title": "Colour and crystal form",
+   "term": "pleochroism",
+   "text": "The same stone can look blue from one angle and reddish-violet from another.",
+   "example": "Colour ranges from deep blue through violet to purple.",
+   "src": "Colour and crystal form"
+  },
+  {
+   "type": "process",
+   "title": "Mining and geology",
+   "steps": [
+    {
+     "head": "Deposit setting",
+     "text": "Tanzanite occurs in veins and pockets in metamorphic rocks."
+    },
+    {
+     "head": "Mining method",
+     "text": "Miners sink shafts by hand and follow narrow seams."
+    },
+    {
+     "head": "Risks",
+     "text": "Flooding, collapses and disputes over concession boundaries interrupt output."
+    },
+    {
+     "head": "Outlook",
+     "text": "All known material comes from a few square kilometres, so exhaustion is possible."
+    }
+   ],
+   "src": "Mining and geology"
+  },
+  {
+   "type": "bullets",
+   "title": "Trade and treatment",
+   "bullets": [
+    {
+     "term": "heating",
+     "text": "Almost all tanzanite on the market has been heated."
+    },
+    {
+     "term": "laboratory testing",
+     "text": "Untreated stones are difficult to identify without laboratory testing."
+    },
+    {
+     "term": "Mohs scale",
+     "text": "The stone rates 6 to 7 on the Mohs scale of hardness."
+    },
+    {
+     "term": "steam or ultrasound",
+     "text": "It should not be cleaned with steam or ultrasound."
+    }
+   ],
+   "src": "Trade and treatment"
+  },
+  {
+   "type": "timeline",
+   "title": "Protection and outlook",
+   "events": [
+    {
+     "when": "2010",
+     "what": "Government allocated specific blocks to large and small operators."
+    },
+    {
+     "when": "2017",
+     "what": "Government built a trading wall around the mining area with a single controlled gate."
+    },
+    {
+     "when": "2020",
+     "what": "Decree required all rough tanzanite to be cut and polished in Tanzania before export."
+    }
+   ],
+   "src": "Protection and outlook"
+  },
+  {
+   "type": "quiz",
+   "question": "Why are untreated blue tanzanite stones rare and more expensive?",
+   "choices": [
+    "Most rough material is brownish before treatment",
+    "They are found only in rings",
+    "They rate 10 on the Mohs scale",
+    "They come from many countries"
+   ],
+   "answer": "Most rough material is brownish before treatment, and heating removes the brownish tones to stabilise the blue-violet colour.",
+   "src": "Trade and treatment"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Tanzanite comes from one small area near Mount Kilimanjaro in Tanzania.",
+    "Heating to about 500 to 600 degrees Celsius removes brownish tones and stabilises the colour.",
+    "Tanzanian governments have used blocks, walls and decrees to control mining and export."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:32:30",
+  "tries": 2
+ }
+}

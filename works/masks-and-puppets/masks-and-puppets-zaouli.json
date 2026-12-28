@@ -1,0 +1,28 @@
+{
+ "id": "masks-and-puppets-zaouli",
+ "title": "Zaouli",
+ "path": [
+  "Masks and Puppets",
+  "Masks",
+  "Zaouli"
+ ],
+ "tier": "normal",
+ "markdown": "Zaouli is a masked dance performed by the Guro people of central Ivory Coast. A male dancer wearing a carved wooden mask and a bright costume moves with rapid footwork to drumming and singing. The dance is performed at village celebrations, funerals and public festivals, and it is recognised by UNESCO as intangible cultural heritage.\n\n## The mask and its meaning\n\nThe Zaouli mask is carved from wood and painted in strong colours, with a high forehead, narrow eyes and a small mouth. It represents a young woman named Djela Lou Zaouli, said to have been so beautiful that she inspired the dance. The mask has a flat top and a face that looks calm while the body beneath it moves quickly. Guro carvers shape each mask by hand, and the finished object is treated with care between performances. The mask is not worn by women; only men dance in it.\n\n## How the dance is performed\n\nA Zaouli performance begins with drumming and singing by a group of men. The masked dancer enters and moves with fast, small steps, keeping his upper body almost still while his feet strike the ground in quick rhythms. He may spin, jump and change direction without breaking the beat. The drummers follow his movements, speeding up or slowing down as he does. A performance can last from a few minutes to more than an hour, depending on the occasion and the energy of the dancer. Spectators form a circle around him, clapping and calling out.\n\n## When and why it is danced\n\nZaouli is danced at funerals to honour the dead, at weddings and naming ceremonies, and during village festivals. It also appears at national cultural events and for visitors from outside the region. Participants say the dance brings the community together and shows respect for ancestors. Some performers describe it as a way to display skill, strength and endurance. Because the dance demands intense physical effort, dancers train for years before appearing in public.\n\n## History and present day\n\nThe dance became widely known in the mid-twentieth century, though its roots among the Guro are older. During the colonial period, French administrators recorded Guro masks and dances, and after independence the Ivorian government promoted Zaouli as a national art form. In 2017 UNESCO added it to its list of intangible cultural heritage in need of safeguarding. Today, dance troupes travel between villages and cities, and some young people learn Zaouli in schools and cultural centres. The mask remains a symbol of Guro identity, even as the settings in which it appears have changed.",
+ "related": [
+  "Chhau Dance",
+  "Cham Dance",
+  "Gelede",
+  "Egungun",
+  "Barong Dance",
+  "Swabian-Alemannic Fastnacht"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/culture-practice",
+ "created": "2026-12-27 23:51:26",
+ "gate_problems": []
+}

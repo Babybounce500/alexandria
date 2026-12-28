@@ -1,0 +1,36 @@
+{
+ "id": "artificial-intelligence-people-and-milestones-alphago",
+ "title": "AlphaGo",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T17:33:02Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/AlphaGo",
+ "wikipediaTitle": "AlphaGo",
+ "file": "File:AlphaGo computer rack.jpg",
+ "w": 960,
+ "h": 723,
+ "license": "CC0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/AlphaGo_computer_rack.jpg/960px-AlphaGo_computer_rack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/b/b3/AlphaGo_computer_rack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+ "usageTerms": "Creative Commons Zero, Public Domain Dedication",
+ "author": "Immigrant laborer",
+ "credit": "Own work",
+ "description": "Decommissioned AlphaGo backend rack",
+ "date": "2025-01-06 11:50:37",
+ "attributionRequired": "false",
+ "attributionText": "Foto/Bild: Immigrant laborer, CC0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:AlphaGo_computer_rack.jpg",
+ "origW": 4080,
+ "origH": 3072,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": null,
+ "more": [],
+ "rejected": [
+  {
+   "file": "File:GO game.png",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY-SA 3.0"
+  }
+ ]
+}

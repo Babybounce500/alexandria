@@ -1,0 +1,164 @@
+{
+ "v": 1,
+ "id": "engineering-and-technology",
+ "title": "Engineering and Technology",
+ "hook": "Engineering and technology shape the tools, machines, systems, and structures that influence everyday life.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Historical development",
+   "bullets": [
+    {
+     "term": "river valley civilizations",
+     "text": "Early engineering emerged in ancient river valley civilizations with irrigation canals and defensive walls."
+    },
+    {
+     "term": "mechanized production",
+     "text": "The period from the eighteenth to the nineteenth century saw the rise of mechanized production and steam power."
+    },
+    {
+     "term": "digital computing",
+     "text": "The twentieth century introduced electrical grids, aviation, radio, and digital computing."
+    }
+   ],
+   "src": "Historical development",
+   "narration": "Early engineering emerged in ancient river valley civilizations. During the medieval period, waterwheels, windmills, and mechanical clocks spread across Europe. The period from the eighteenth to the nineteenth century saw the rise of mechanized production. The twentieth century introduced electrical grids and digital computing."
+  },
+  {
+   "type": "list",
+   "title": "Major disciplines",
+   "items": [
+    {
+     "label": "Civil engineering",
+     "text": "Civil engineering concerns the planning and construction of infrastructure such as roads, dams, and tunnels."
+    },
+    {
+     "label": "Mechanical engineering",
+     "text": "Mechanical engineering deals with machines, engines, and mechanical systems."
+    },
+    {
+     "label": "Electrical engineering",
+     "text": "Electrical engineering covers the generation, transmission, and application of electric power and signals."
+    },
+    {
+     "label": "Chemical engineering",
+     "text": "Chemical engineering applies chemistry, physics, and mathematics to processes that transform raw materials."
+    }
+   ],
+   "src": "Major disciplines",
+   "narration": "Civil engineering concerns the planning and construction of infrastructure such as roads, dams, and tunnels. Mechanical engineering deals with machines, engines, and mechanical systems. Electrical engineering covers the generation and transmission of electric power. Chemical engineering applies chemistry to transform raw materials into products."
+  },
+  {
+   "type": "process",
+   "title": "Materials and processes",
+   "steps": [
+    {
+     "head": "Metals",
+     "text": "Metals including iron, steel, aluminum, copper, and titanium are extracted from ores through smelting."
+    },
+    {
+     "head": "Polymers",
+     "text": "Polymers are synthesized from petrochemical feedstocks and formed through extrusion or molding."
+    },
+    {
+     "head": "Ceramics and glasses",
+     "text": "Ceramics and glasses are produced from silicates and other inorganic compounds through firing or melting."
+    },
+    {
+     "head": "Quality control",
+     "text": "Quality control uses measurement, testing, and inspection to verify that parts meet tolerances."
+    }
+   ],
+   "src": "Materials and processes",
+   "narration": "Engineering relies on the selection and processing of materials suited to required properties. Metals including iron, steel, aluminum, copper, and titanium are extracted from ores through smelting. Polymers are synthesized from petrochemical feedstocks. Quality control uses measurement, testing, and inspection to verify parts."
+  },
+  {
+   "type": "bullets",
+   "title": "Design and analysis",
+   "bullets": [
+    {
+     "term": "engineering design",
+     "text": "Engineering design follows a sequence of defining requirements, generating concepts, modeling, and prototyping."
+    },
+    {
+     "term": "computer-aided design",
+     "text": "Computer-aided design software produces geometric models of a system."
+    },
+    {
+     "term": "simulation",
+     "text": "Simulation programs analyze structural stress, heat transfer, fluid flow, and electromagnetic fields."
+    }
+   ],
+   "src": "Design and analysis",
+   "narration": "Engineering design follows a sequence that typically includes defining requirements, generating concepts, and testing. Computer-aided design software produces geometric models. Simulation programs analyze structural stress, heat transfer, and fluid flow. Computational tools have become central to modern engineering."
+  },
+  {
+   "type": "bullets",
+   "title": "Technology systems",
+   "bullets": [
+    {
+     "term": "socio-technical systems",
+     "text": "Technology extends beyond artifacts to socio-technical systems such as electrical power grids."
+    },
+    {
+     "term": "reliability",
+     "text": "Reliability, safety, maintenance, and scalability are central concerns in operating these systems."
+    },
+    {
+     "term": "life-cycle assessment",
+     "text": "Life-cycle assessment and risk analysis are used to evaluate alternatives and guide decisions."
+    }
+   ],
+   "src": "Technology systems",
+   "narration": "Technology extends beyond individual artifacts to include socio-technical systems such as electrical power grids. These systems integrate hardware, software, procedures, organizations, and users. Reliability, safety, maintenance, and scalability are central concerns. Life-cycle assessment and risk analysis help evaluate alternatives."
+  },
+  {
+   "type": "bullets",
+   "title": "Education and practice",
+   "bullets": [
+    {
+     "term": "registration",
+     "text": "In many countries, engineers must obtain registration or licensure to offer services directly to the public."
+    },
+    {
+     "term": "professional organizations",
+     "text": "Professional organizations establish standards, codes of ethics, and continuing education requirements."
+    },
+    {
+     "term": "collaboration",
+     "text": "Engineers work in industry, government, consulting firms, research institutions, and academia."
+    }
+   ],
+   "src": "Education and practice",
+   "narration": "Engineering education combines mathematics, natural sciences, engineering science, design, and professional practice. In many countries, engineers must obtain registration or licensure. Professional organizations establish standards and codes of ethics. Engineers work in industry, government, consulting firms, and academia."
+  },
+  {
+   "type": "quiz",
+   "question": "Mechanical engineering deals with what?",
+   "choices": [
+    "machines, engines, and mechanical systems",
+    "radio broadcasting",
+    "bridge foundations only"
+   ],
+   "answer": "Machines, engines, and mechanical systems.",
+   "src": "Major disciplines",
+   "narration": "Mechanical engineering deals with machines, engines, and mechanical systems. Civil engineering concerns infrastructure such as roads and dams. Electrical engineering covers electric power and signals. The disciplines address different kinds of systems."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Engineering and technology shape tools, machines, systems, and structures.",
+    "Engineering applies scientific principles and mathematical methods to solve practical problems.",
+    "Design, analysis, and iteration guide engineering practice."
+   ],
+   "narration": "Engineering and technology shape tools, machines, systems, and structures. Engineering applies scientific principles and mathematical methods to solve practical problems. Design, analysis, and iteration guide engineering practice."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:48:08",
+  "tries": 1
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "v": 1,
+ "id": "antiquity-ancient-science-and-medicine",
+ "title": "Ancient Science and Medicine",
+ "hook": "Early civilizations studied nature and treated disease with observation, written records, and institutions.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Mesopotamian and Egyptian foundations",
+   "bullets": [
+    {
+     "term": "Clay tablets",
+     "text": "Scribes recorded astronomical observations on clay tablets as early as the second millennium BCE."
+    },
+    {
+     "term": "Base-60",
+     "text": "Babylonian mathematics employed a sexagesimal base-60 system."
+    },
+    {
+     "term": "Papyri",
+     "text": "The Edwin Smith Papyrus presents surgical cases with anatomical observations."
+    }
+   ],
+   "src": "Mesopotamian and Egyptian Foundations",
+   "narration": "In Mesopotamia, scribes recorded astronomical observations on clay tablets. Babylonian mathematics employed a sexagesimal base-60 system. Egyptian medicine is documented in papyri such as the Edwin Smith Papyrus, which presents surgical cases with anatomical observations."
+  },
+  {
+   "type": "definition",
+   "title": "Hippocratic medicine",
+   "term": "Hippocratic Corpus",
+   "text": "Texts on prognosis, fractures, and epidemics that introduced the idea that disease could have natural causes.",
+   "src": "Greek Natural Philosophy and Medicine",
+   "narration": "In the fifth century BCE, Hippocrates of Kos and his followers established medicine as a distinct craft. The Hippocratic Corpus includes texts on prognosis, fractures, and epidemics. It introduced the idea that disease could have natural causes rather than divine will alone."
+  },
+  {
+   "type": "list",
+   "title": "Greek science after Hippocrates",
+   "items": [
+    {
+     "label": "Aristotle",
+     "text": "Systematized biology through dissection and classification of animals in the fourth century BCE."
+    },
+    {
+     "label": "Euclid",
+     "text": "Advanced geometry in Alexandria, alongside Archimedes in Syracuse."
+    },
+    {
+     "label": "Ptolemy",
+     "text": "The Almagest set out the geocentric model in the second century CE."
+    }
+   ],
+   "src": "Greek Natural Philosophy and Medicine",
+   "narration": "Aristotle systematized biology through dissection and classification of animals. Hellenistic scholars advanced geometry and mechanics, among them Euclid in Alexandria and Archimedes in Syracuse. Ptolemy's Almagest, from the second century CE, set out the geocentric model that remained standard for well over a millennium."
+  },
+  {
+   "type": "process",
+   "title": "Roman practical science",
+   "steps": [
+    {
+     "head": "Vitruvius",
+     "text": "Documented construction, hydraulics, and surveying in De architectura."
+    },
+    {
+     "head": "Roman engineers",
+     "text": "Built aqueducts, roads, bridges, and public baths using concrete and arches."
+    },
+    {
+     "head": "Galen",
+     "text": "Synthesized earlier medical knowledge with his own anatomical studies of animals."
+    }
+   ],
+   "src": "Roman Engineering and Practical Science",
+   "narration": "Roman science was largely practical, focusing on architecture, civil engineering, agriculture, and military technology. Vitruvius documented principles of construction in De architectura. Galen of Pergamum synthesized earlier medical knowledge with his own anatomical studies of animals."
+  },
+  {
+   "type": "list",
+   "title": "Indian and Chinese traditions",
+   "items": [
+    {
+     "label": "Aryabhata",
+     "text": "Calculated the length of the solar year and proposed that the Earth rotates."
+    },
+    {
+     "label": "Charaka Samhita",
+     "text": "Described internal medicine, surgery, obstetrics, and hundreds of medicinal plants."
+    },
+    {
+     "label": "Huangdi Neijing",
+     "text": "Recorded Chinese medicine built on qi, yin and yang, and the five phases."
+    }
+   ],
+   "src": "Indian and Chinese Traditions",
+   "narration": "In ancient India, astronomers such as Aryabhata calculated the length of the solar year. Indian medicine was codified in texts such as the Charaka Samhita. Traditional Chinese medicine, as recorded in the Huangdi Neijing, organized health around concepts of qi, yin and yang, and the five phases."
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "Sushruta is traditionally associated with surgical techniques including rhinoplasty and cataract couching.",
+   "src": "Indian and Chinese Traditions",
+   "narration": "Sushruta is traditionally associated with surgical techniques that were practiced in ancient India. The text names rhinoplasty and cataract couching as examples. These techniques show how advanced surgery could be long before modern medicine."
+  },
+  {
+   "type": "bullets",
+   "title": "Methods and transmission",
+   "bullets": [
+    {
+     "term": "Observation",
+     "text": "Ancient science relied on observation, measurement, and classification."
+    },
+    {
+     "term": "Libraries",
+     "text": "Centers such as the Library of Alexandria facilitated the collection of earlier works."
+    },
+    {
+     "term": "Translation",
+     "text": "Greek medical texts were translated into Syriac and Arabic."
+    }
+   ],
+   "src": "Methods and Transmission",
+   "narration": "Ancient science relied on observation, measurement, classification, and textual transmission. Centers such as the Library of Alexandria facilitated the collection and commentary of earlier works. Greek medical texts were translated into Syriac and Arabic, carrying knowledge across regions."
+  },
+  {
+   "type": "quiz",
+   "question": "What did the Hippocratic Corpus introduce about disease?",
+   "choices": [
+    "Disease had only divine causes",
+    "Disease could have natural causes",
+    "Disease could not be treated"
+   ],
+   "answer": "The Hippocratic Corpus introduced the idea that disease could have natural causes.",
+   "src": "Greek Natural Philosophy and Medicine",
+   "narration": "This quiz checks your understanding of early medical thinking. The Hippocratic Corpus includes texts on prognosis, fractures, and epidemics. Its central idea was that disease could have natural causes rather than divine will alone."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Ancient science combined observation, written records, and institutional practice.",
+    "Greek, Roman, Indian, and Chinese traditions each developed distinct empirical knowledge.",
+    "Trade and conquest carried these ideas across regions and into later periods."
+   ],
+   "narration": "Ancient science combined observation, written records, and institutional practice. Greek, Roman, Indian, and Chinese traditions each developed distinct empirical knowledge. Trade and conquest carried these ideas across regions and into later periods."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:15:54",
+  "tries": 1
+ }
+}

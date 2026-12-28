@@ -1,0 +1,161 @@
+{
+ "v": 1,
+ "id": "middle-ages-medieval-warfare-and-castles",
+ "title": "Medieval Warfare and Castles",
+ "hook": "Castles were fortified homes of lords, and their design drove a constant race with siege technology.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1346",
+     "label": "year of the English victory at Crécy"
+    },
+    {
+     "value": "1415",
+     "label": "year of the English victory at Agincourt"
+    },
+    {
+     "value": "1453",
+     "label": "year of the Ottoman siege of Constantinople"
+    }
+   ],
+   "narration": "A few dates mark turning points in the medieval military story. English forces won at Crécy in 1346 and at Agincourt in 1415. In 1453, the Ottoman siege of Constantinople showed how large bombards could breach old walls."
+  },
+  {
+   "type": "bullets",
+   "title": "Fortification and castle design",
+   "bullets": [
+    {
+     "term": "motte-and-bailey",
+     "text": "Early medieval fortifications often took the form of motte-and-bailey castles on raised mounds."
+    },
+    {
+     "term": "portcullises",
+     "text": "Stone castles incorporated gatehouses with portcullises and murder holes."
+    },
+    {
+     "term": "keep",
+     "text": "The keep, or donjon, functioned as the last line of defense."
+    }
+   ],
+   "src": "Fortification and castle design",
+   "narration": "Early castles were often motte-and-bailey designs built from timber and earth. Stone castles later added gatehouses with portcullises and murder holes. The keep, or donjon, functioned as the last line of defense and often held the lord's private chambers."
+  },
+  {
+   "type": "process",
+   "title": "Siege warfare",
+   "steps": [
+    {
+     "head": "siege towers",
+     "text": "Besiegers constructed wooden siege towers to let troops scale walls."
+    },
+    {
+     "head": "battering rams",
+     "text": "Battering rams were deployed against gates."
+    },
+    {
+     "head": "mining",
+     "text": "Mining operations dug tunnels beneath walls to collapse them."
+    },
+    {
+     "head": "defenders",
+     "text": "Defenders dropped boiling liquids and hot sand onto attackers below."
+    }
+   ],
+   "src": "Siege warfare",
+   "narration": "Sieges often lasted weeks or months, and attackers used many methods. Besiegers constructed wooden siege towers and deployed battering rams against gates. Defenders dropped boiling liquids and hot sand from battlements onto attackers below."
+  },
+  {
+   "type": "compare",
+   "title": "Military organization",
+   "columns": [
+    {
+     "head": "knights",
+     "points": [
+      "mail hauberk, later supplemented by plate armor",
+      "mounted shock cavalry"
+     ]
+    },
+    {
+     "head": "infantry",
+     "points": [
+      "spearmen, crossbowmen, and longbowmen",
+      "polearms such as the halberd and pike"
+     ]
+    }
+   ],
+   "src": "Military organization and combat",
+   "narration": "Medieval armies were typically raised through feudal obligations. A knight's core equipment included a mail hauberk, later supplemented by plate armor, along with a lance and sword. Other troops included spearmen, crossbowmen, and longbowmen."
+  },
+  {
+   "type": "bullets",
+   "title": "Castles as administrative centers",
+   "bullets": [
+    {
+     "term": "justice",
+     "text": "Lords administered justice, collected taxes, and managed agricultural estates from the castle hall."
+    },
+    {
+     "term": "tolls",
+     "text": "Castles often controlled nearby markets, mills, and roads, allowing owners to extract tolls."
+    },
+    {
+     "term": "Great halls",
+     "text": "Great halls hosted feasts, legal proceedings, and diplomatic receptions."
+    }
+   ],
+   "src": "Castles as centers of administration",
+   "narration": "Castles functioned as hubs of local government and economic activity. Lords administered justice, collected taxes, and managed estates from the castle hall. Great halls hosted feasts and legal proceedings, while castles often controlled nearby markets."
+  },
+  {
+   "type": "process",
+   "title": "Decline of the castle",
+   "steps": [
+    {
+     "head": "cannon",
+     "text": "The widespread adoption of cannon rendered many traditional castle designs obsolete."
+    },
+    {
+     "head": "trace italienne",
+     "text": "Engineers developed trace italienne fortifications with low, sloping walls."
+    },
+    {
+     "head": "slighting",
+     "text": "Some castles were slighted to prevent their use by opposing forces."
+    }
+   ],
+   "src": "Decline of the medieval castle",
+   "narration": "The decline of the castle followed a clear chain of changes. The widespread adoption of cannon rendered many traditional castle designs obsolete. Engineers then developed trace italienne fortifications, while some castles were slighted to prevent their use by opposing forces."
+  },
+  {
+   "type": "quiz",
+   "question": "What gradually undermined the effectiveness of high, thin castle walls?",
+   "choices": [
+    "gunpowder artillery",
+    "feudal obligations",
+    "plate armor"
+   ],
+   "answer": "The introduction of gunpowder artillery gradually undermined the effectiveness of high, thin castle walls.",
+   "src": "Siege warfare",
+   "narration": "This question checks how artillery changed fortification design. The introduction of gunpowder artillery gradually weakened high, thin castle walls in the late medieval period. Thicker, lower fortifications were then developed to absorb cannon fire."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Medieval castles were homes, administrative centers, and military strongholds at once.",
+    "Siege warfare and fortification drove continuous innovation on both sides.",
+    "The rise of cannon made high, thin walls less effective than before."
+   ],
+   "narration": "Medieval castles were homes, administrative centers, and military strongholds at once. Siege warfare and fortification drove continuous innovation on both sides. The rise of cannon eventually made high, thin walls less effective than before."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:46",
+  "tries": 1
+ }
+}

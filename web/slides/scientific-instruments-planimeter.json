@@ -1,0 +1,165 @@
+{
+ "v": 1,
+ "id": "scientific-instruments-planimeter",
+ "title": "Planimeter",
+ "hook": "A hand-held planimeter measures the area of an irregular shape simply by tracing its boundary.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1814",
+     "label": "Johann Martin Hermann described the principle"
+    },
+    {
+     "value": "1836",
+     "label": "Kaspar Wetli produced an early model"
+    },
+    {
+     "value": "1854",
+     "label": "Jakob Amsler-Laffon published his polar planimeter"
+    },
+    {
+     "value": "1980s",
+     "label": "Electronic digitizers took over most planimeter work"
+    }
+   ],
+   "narration": "This slide gives key dates from the article. Hermann described the principle in 1814. Wetli produced an early model around 1836. Amsler-Laffon published his polar planimeter in 1854. Electronic digitizers took over most planimeter work from the 1980s onward."
+  },
+  {
+   "type": "definition",
+   "title": "How tracing becomes area",
+   "term": "planimeter",
+   "text": "A hand-held instrument that measures the area of an irregular plane figure by tracing its boundary.",
+   "example": "Green's theorem relates a line integral around a closed curve to the area it encloses.",
+   "src": "How tracing becomes area",
+   "narration": "A planimeter is a hand-held instrument that measures the area of an irregular plane figure by tracing its boundary. The mathematics behind it is Green's theorem, which relates a line integral around a closed curve to the area it encloses."
+  },
+  {
+   "type": "timeline",
+   "title": "From theory to brass",
+   "events": [
+    {
+     "when": "1814",
+     "what": "Johann Martin Hermann described the principle but did not build a working instrument"
+    },
+    {
+     "when": "around 1836",
+     "what": "Kaspar Wetli produced an early model"
+    },
+    {
+     "when": "1854",
+     "what": "Jakob Amsler-Laffon published his polar planimeter"
+    }
+   ],
+   "src": "From theory to brass",
+   "narration": "Johann Martin Hermann described the principle in 1814 but did not build a working instrument. Kaspar Wetli produced an early model around 1836. Jakob Amsler-Laffon published his polar planimeter in 1854, and its compact reliable design quickly replaced earlier clumsier devices."
+  },
+  {
+   "type": "list",
+   "title": "Making and using the instrument",
+   "items": [
+    {
+     "label": "Materials",
+     "text": "Workshops in Switzerland, Germany, Britain and the United States made planimeters from brass and steel."
+    },
+    {
+     "label": "Surveyors",
+     "text": "Surveyors used them to calculate the area of estates from maps."
+    },
+    {
+     "label": "Engineers",
+     "text": "Engineers used them to find the area of indicator diagrams from steam engines."
+    },
+    {
+     "label": "Benefit",
+     "text": "A skilled operator could trace a boundary in a few minutes and read the area without further arithmetic."
+    }
+   ],
+   "src": "Making and using the instrument",
+   "narration": "Workshops in Switzerland, Germany, Britain and the United States made planimeters from brass and steel, often fitted with a magnifying lens over the dial. Surveyors used them to calculate the area of estates from maps, and engineers used them to find the area of indicator diagrams from steam engines."
+  },
+  {
+   "type": "compare",
+   "title": "Kinds of planimeter",
+   "columns": [
+    {
+     "head": "Polar",
+     "points": [
+      "Fixed point outside the shape",
+      "Measures figures of almost any size by moving the anchor"
+     ]
+    },
+    {
+     "head": "Linear",
+     "points": [
+      "Moves along a straight track",
+      "Suits long strips such as railway profiles"
+     ]
+    },
+    {
+     "head": "Rolling",
+     "points": [
+      "Runs on small wheels",
+      "Convenient for maps laid flat on a table"
+     ]
+    }
+   ],
+   "src": "Kinds of planimeter",
+   "narration": "The polar planimeter has its fixed point outside the shape and measures figures of almost any size by moving the anchor. The linear planimeter moves along a straight track and suits long strips such as railway profiles. The rolling planimeter runs on small wheels and is convenient for maps laid flat on a table."
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "Digital versions appeared in the late twentieth century, using optical encoders instead of a dial, but they still trace a boundary to find an area.",
+   "src": "Kinds of planimeter",
+   "narration": "Digital versions appeared in the late twentieth century, using optical encoders instead of a dial, but they still trace a boundary to find an area."
+  },
+  {
+   "type": "bullets",
+   "title": "What replaced it",
+   "bullets": [
+    {
+     "term": "Electronic digitizers",
+     "text": "Electronic digitizers and computer-aided drawing programs took over most planimeter work from the 1980s onward."
+    },
+    {
+     "term": "Planimeters",
+     "text": "Planimeters remain in use where old maps exist only on paper and where no computer is at hand."
+    }
+   ],
+   "src": "What replaced it",
+   "narration": "Electronic digitizers and computer-aided drawing programs took over most planimeter work from the 1980s onward. Planimeters remain in use where old maps exist only on paper and where no computer is at hand, but they are no longer standard equipment in surveying offices."
+  },
+  {
+   "type": "quiz",
+   "question": "Why did the planimeter become common in offices that handled maps and drawings?",
+   "choices": [
+    "It cost far less than hiring a calculator to work through coordinates",
+    "It was the only instrument made of brass and steel",
+    "It could measure distance travelled rather than area",
+    "It required no skilled operator"
+   ],
+   "answer": "Because the instrument cost far less than hiring a calculator to work through coordinates, it became common in offices that handled maps and drawings.",
+   "src": "Making and using the instrument",
+   "narration": "This question asks why the planimeter became common in offices that handled maps and drawings. The article says it cost far less than hiring a calculator to work through coordinates, and a skilled operator could trace a boundary in a few minutes and read the area without further arithmetic."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A planimeter measures area by tracing a boundary and reading a dial.",
+    "Jakob Amsler-Laffon published the polar planimeter in 1854.",
+    "Electronic digitizers and computer-aided drawing replaced most planimeter work from the 1980s onward."
+   ],
+   "narration": "A planimeter measures the area of an irregular plane figure by tracing its boundary. Jakob Amsler-Laffon published his polar planimeter in 1854. Electronic digitizers and computer-aided drawing programs took over most planimeter work from the 1980s onward."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 21:39:30",
+  "tries": 2
+ }
+}

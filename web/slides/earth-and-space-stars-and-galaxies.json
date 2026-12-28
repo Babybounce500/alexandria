@@ -1,0 +1,176 @@
+{
+ "v": 1,
+ "id": "earth-and-space-stars-and-galaxies",
+ "title": "Stars and Galaxies",
+ "hook": "Stars and galaxies are the fundamental luminous structures of the observable universe.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "Milky Way",
+     "label": "The Milky Way is the galaxy that contains the Solar System"
+    },
+    {
+     "value": "G",
+     "label": "The Sun is a G-type main-sequence star"
+    },
+    {
+     "value": "fifty",
+     "label": "The Local Group contains more than fifty galaxies"
+    }
+   ],
+   "narration": "The facts below place the Sun in context. The Sun is the nearest star to Earth. The Milky Way is the galaxy that contains the Solar System. The Milky Way belongs to the Local Group, which contains more than fifty galaxies."
+  },
+  {
+   "type": "bullets",
+   "title": "Stellar structure and evolution",
+   "bullets": [
+    {
+     "term": "main sequence",
+     "text": "A star forms when a region of a molecular cloud collapses under its own gravity."
+    },
+    {
+     "term": "red giant",
+     "text": "After core hydrogen is depleted, the core contracts and heats while outer layers expand."
+    },
+    {
+     "term": "white dwarfs",
+     "text": "Stars like the Sun eventually form planetary nebulae, leaving behind white dwarfs."
+    }
+   ],
+   "src": "Stellar structure and evolution",
+   "narration": "A star forms when a region of a molecular cloud collapses under its own gravity. Low-mass stars can remain on the main sequence for tens of billions of years. After core hydrogen is depleted, the core contracts and heats. Stars like the Sun eventually form planetary nebulae, leaving behind white dwarfs."
+  },
+  {
+   "type": "bullets",
+   "title": "Classification and the Hertzsprung-Russell diagram",
+   "bullets": [
+    {
+     "term": "Morgan-Keenan system",
+     "text": "Stars are classified spectrally using the Morgan-Keenan system."
+    },
+    {
+     "term": "Hertzsprung-Russell diagram",
+     "text": "The Hertzsprung-Russell diagram plots stellar luminosity against surface temperature."
+    },
+    {
+     "term": "main sequence",
+     "text": "Most stars lie along a diagonal band called the main sequence."
+    }
+   ],
+   "src": "Classification and the Hertzsprung-Russell diagram",
+   "narration": "Stars are classified spectrally using the Morgan-Keenan system. The Hertzsprung-Russell diagram plots stellar luminosity against surface temperature. Most stars lie along a diagonal band called the main sequence. The Sun is a G-type main-sequence star."
+  },
+  {
+   "type": "compare",
+   "title": "Galaxy types and morphology",
+   "columns": [
+    {
+     "head": "Elliptical",
+     "points": [
+      "Elliptical galaxies contain mostly older stars with little interstellar gas."
+     ]
+    },
+    {
+     "head": "Spiral",
+     "points": [
+      "Spiral galaxies consist of a flat rotating disk with spiral arms.",
+      "The arms are sites of active star formation."
+     ]
+    }
+   ],
+   "src": "Galaxy types and morphology",
+   "narration": "Elliptical galaxies contain mostly older stars with little interstellar gas. Spiral galaxies consist of a flat rotating disk with spiral arms. The arms are sites of active star formation. The Milky Way is a barred spiral galaxy."
+  },
+  {
+   "type": "bullets",
+   "title": "Galactic structure and contents",
+   "bullets": [
+    {
+     "term": "interstellar medium",
+     "text": "The interstellar medium consists of gas, mostly hydrogen and helium, and dust grains."
+    },
+    {
+     "term": "giant molecular clouds",
+     "text": "Star formation occurs in giant molecular clouds where gravity overcomes thermal pressure."
+    },
+    {
+     "term": "dark matter",
+     "text": "Dark matter halos extend far beyond the visible edges of galaxies and dominate their total mass."
+    }
+   ],
+   "src": "Galactic structure and contents",
+   "narration": "The interstellar medium consists of gas, mostly hydrogen and helium, and dust grains. Star formation occurs in giant molecular clouds where gravity overcomes thermal pressure. Dark matter halos extend far beyond the visible edges of galaxies. Dark matter dominates their total mass."
+  },
+  {
+   "type": "bullets",
+   "title": "Groups, clusters, and large-scale structure",
+   "bullets": [
+    {
+     "term": "Local Group",
+     "text": "The Milky Way belongs to the Local Group, a collection of more than fifty galaxies."
+    },
+    {
+     "term": "galaxy clusters",
+     "text": "Galaxy clusters can contain hundreds or thousands of galaxies bound by gravity."
+    },
+    {
+     "term": "Supermassive black holes",
+     "text": "Supermassive black holes reside at the centers of most massive galaxies."
+    }
+   ],
+   "src": "Groups, clusters, and large-scale structure",
+   "narration": "The Milky Way belongs to the Local Group, a collection of more than fifty galaxies. Galaxy clusters can contain hundreds or thousands of galaxies bound by gravity. Supermassive black holes reside at the centers of most massive galaxies. Their activity can influence the evolution of their host galaxies."
+  },
+  {
+   "type": "list",
+   "title": "Observation and measurement",
+   "items": [
+    {
+     "label": "Optical telescopes",
+     "text": "Optical telescopes record visible light, while radio telescopes map cold hydrogen gas."
+    },
+    {
+     "label": "Cepheid",
+     "text": "Cepheid variable stars are standard candles for distant objects."
+    },
+    {
+     "label": "Spectroscopy",
+     "text": "Spectroscopy reveals the chemical composition, temperature, and radial velocity of stars."
+    }
+   ],
+   "src": "Observation and measurement",
+   "narration": "Optical telescopes record visible light, while radio telescopes map cold hydrogen gas. Cepheid variable stars are standard candles for distant objects. Spectroscopy reveals the chemical composition, temperature, and radial velocity of stars. The redshift of distant galaxies indicates that they are receding from Earth."
+  },
+  {
+   "type": "quiz",
+   "question": "The Sun belongs to which spectral type?",
+   "choices": [
+    "G-type",
+    "M-type",
+    "O-type"
+   ],
+   "answer": "The Sun is a G-type main-sequence star.",
+   "src": "Classification and the Hertzsprung-Russell diagram",
+   "narration": "The spectral types run from hottest to coolest as O, B, A, F, G, K, and M. The Sun is a G-type main-sequence star. Luminosity classes distinguish supergiants, giants, and main-sequence dwarfs."
+  },
+  {
+   "type": "summary",
+   "title": "Key takeaways",
+   "points": [
+    "Stars are massive spheres of plasma in which nuclear fusion converts hydrogen into helium.",
+    "Galaxies are gravitationally bound systems containing stars, gas, dust, and dark matter.",
+    "The redshift of distant galaxies underpins modern cosmology."
+   ],
+   "narration": "Stars are massive spheres of plasma in which nuclear fusion converts hydrogen into helium. Galaxies are gravitationally bound systems containing stars, gas, dust, and dark matter. The redshift of distant galaxies underpins modern cosmology. The Milky Way is the galaxy that contains the Solar System."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:42",
+  "tries": 1
+ }
+}

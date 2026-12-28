@@ -1,0 +1,231 @@
+{
+ "v": 1,
+ "id": "antiquity-alexander-the-great",
+ "title": "Alexander the Great",
+ "hook": "Alexander III of Macedon, known as Alexander the Great, lived from 356 to 323 BCE",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "356",
+     "label": "the Great, lived from to 323 BCE"
+    },
+    {
+     "value": "336",
+     "label": "king of Macedon in BCE and conquered the Persian"
+    },
+    {
+     "value": "338",
+     "label": "Battle of Chaeronea in BCE, where Philip defeated Athens"
+    },
+    {
+     "value": "334",
+     "label": "into Asia Minor in BCE with an army of"
+    },
+    {
+     "value": "333",
+     "label": "In BCE he met King Darius"
+    }
+   ],
+   "narration": "Alexander III of Macedon, known as Alexander the Great, lived from 356 to 323 BCE. He became king of Macedon in 336 BCE and conquered the Persian Empire, extending his rule from Greece to the Indus River."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Alexander the Great",
+   "text": "Alexander III of Macedon, known as Alexander the Great, lived from 356 to 323 BCE",
+   "src": "",
+   "narration": "Alexander III of Macedon, known as Alexander the Great, lived from 356 to 323 BCE. He became king of Macedon in 336 BCE and conquered the Persian Empire, extending his rule from Greece to the Indus River."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "336 BCE",
+     "what": "He became king of Macedon in 336 BCE and conquered the Persian Empire…"
+    },
+    {
+     "when": "338 BCE",
+     "what": "Alexander commanded cavalry at the Battle of Chaeronea in 338 BCE, where Philip defeated Athens and Thebes"
+    },
+    {
+     "when": "334 BCE",
+     "what": "Alexander crossed into Asia Minor in 334 BCE with an army of roughly thirty thousand infantry and five…"
+    },
+    {
+     "when": "333 BCE",
+     "what": "In 333 BCE he met King Darius III at Issus in modern Turkey and won a decisive victory…"
+    },
+    {
+     "when": "332 BCE",
+     "what": "He then marched south along the Levant, taking Tyre after a seven-month siege in 332 BCE and entering…"
+    },
+    {
+     "when": "331 BCE",
+     "what": "In 331 BCE he defeated Darius again at Gaugamela, near modern Mosul in Iraq"
+    }
+   ],
+   "narration": "Alexander III of Macedon, known as Alexander the Great, lived from 356 to 323 BCE. He became king of Macedon in 336 BCE and conquered the Persian Empire, extending his rule from Greece to the Indus River."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Alexander III of Macedon",
+     "text": "Alexander III of Macedon, known as Alexander the Great, lived from 356 to 323 BCE"
+    },
+    {
+     "term": "Macedon",
+     "text": "He became king of Macedon in 336 BCE and conquered the Persian Empire, extending his rule from Greece to the Indus River"
+    },
+    {
+     "term": "Greek",
+     "text": "His campaigns spread Greek language and culture across the Near East and Central Asia"
+    }
+   ],
+   "src": "",
+   "narration": "Alexander III of Macedon, known as Alexander the Great, lived from 356 to 323 BCE. He became king of Macedon in 336 BCE and conquered the Persian Empire, extending his rule from Greece to the Indus River."
+  },
+  {
+   "type": "bullets",
+   "title": "A Macedonian education",
+   "bullets": [
+    {
+     "term": "Alexander",
+     "text": "Alexander was born at Pella, the capital of Macedon, to King Philip II and Olympias"
+    },
+    {
+     "term": "Philip",
+     "text": "Philip hired Aristotle to tutor the boy from about age thirteen, giving him a grounding in Greek literature, medicine and natural philosophy"
+    },
+    {
+     "term": "Macedon",
+     "text": "Macedon was then a kingdom on the northern fringe of the Greek world, with a powerful cavalry and a phalanx of infantry…"
+    },
+    {
+     "term": "Philip",
+     "text": "Philip had already united most of mainland Greece under Macedonian leadership through war and diplomacy"
+    }
+   ],
+   "src": "A Macedonian education",
+   "narration": "Alexander was born at Pella, the capital of Macedon, to King Philip II and Olympias. Philip hired Aristotle to tutor the boy from about age thirteen, giving him a grounding in Greek literature, medicine and natural philosophy."
+  },
+  {
+   "type": "bullets",
+   "title": "Conquest of Persia",
+   "bullets": [
+    {
+     "term": "Alexander",
+     "text": "Alexander crossed into Asia Minor in 334 BCE with an army of roughly thirty thousand infantry and five thousand cavalry"
+    },
+    {
+     "term": "Persian",
+     "text": "At the Granicus River he defeated Persian satraps and won control of the western coast"
+    },
+    {
+     "term": "BCE",
+     "text": "In 333 BCE he met King Darius III at Issus in modern Turkey and won a decisive victory, capturing Darius's family"
+    },
+    {
+     "term": "Levant",
+     "text": "He then marched south along the Levant, taking Tyre after a seven-month siege in 332 BCE and entering Egypt…"
+    }
+   ],
+   "src": "Conquest of Persia",
+   "narration": "Alexander crossed into Asia Minor in 334 BCE with an army of roughly thirty thousand infantry and five thousand cavalry. At the Granicus River he defeated Persian satraps and won control of the western coast."
+  },
+  {
+   "type": "bullets",
+   "title": "East to the Indus",
+   "bullets": [
+    {
+     "term": "Persia",
+     "text": "After securing Persia, Alexander pushed into Central Asia, founding cities and fighting guerrilla campaigns in Sogdiana and Bactria"
+    },
+    {
+     "term": "Roxana",
+     "text": "He married Roxana, daughter of a local noble, and adopted some Persian court customs, which caused friction with his Macedonian officers"
+    },
+    {
+     "term": "BCE",
+     "text": "In 326 BCE he crossed into the Punjab and defeated King Porus at the Hydaspes River…"
+    },
+    {
+     "term": "Hyphasis River",
+     "text": "His troops refused to march farther east at the Hyphasis River, so Alexander turned back"
+    }
+   ],
+   "src": "East to the Indus",
+   "narration": "After securing Persia, Alexander pushed into Central Asia, founding cities and fighting guerrilla campaigns in Sogdiana and Bactria. He married Roxana, daughter of a local noble, and adopted some Persian court customs, which caused friction with his Macedonian officers."
+  },
+  {
+   "type": "bullets",
+   "title": "Officers and rivals",
+   "bullets": [
+    {
+     "term": "Alexander's",
+     "text": "Alexander's generals, known as the Companions, included Ptolemy, Seleucus, Antigonus and Craterus"
+    },
+    {
+     "term": "Hephaestion",
+     "text": "Hephaestion was his closest friend and second in command until his death in 324 BCE"
+    },
+    {
+     "term": "Parmenion",
+     "text": "Parmenion, an older general who had served Philip, was executed in 330 BCE after his son Philotas was convicted of conspiracy"
+    },
+    {
+     "term": "Wars",
+     "text": "After Alexander's death, his officers fought the Wars of the Diadochi and divided the empire into kingdoms"
+    }
+   ],
+   "src": "Officers and rivals",
+   "narration": "Alexander's generals, known as the Companions, included Ptolemy, Seleucus, Antigonus and Craterus. Hephaestion was his closest friend and second in command until his death in 324 BCE."
+  },
+  {
+   "type": "bullets",
+   "title": "Memory and doubt",
+   "bullets": [
+    {
+     "term": "Contemporary",
+     "text": "Contemporary writers such as Callisthenes accompanied the army, but their accounts do not survive"
+    },
+    {
+     "term": "Arrian",
+     "text": "Later historians, including Arrian, Plutarch and Diodorus, wrote from sources that are now lost and often disagree"
+    },
+    {
+     "term": "Stories",
+     "text": "Stories that Alexander wept because there were no more worlds to conquer, or that he sought immortality…"
+    },
+    {
+     "term": "Alexandria",
+     "text": "His body was embalmed and taken to Alexandria, where its tomb became a shrine, though its exact location is unknown"
+    }
+   ],
+   "src": "Memory and doubt",
+   "narration": "Contemporary writers such as Callisthenes accompanied the army, but their accounts do not survive. Later historians, including Arrian, Plutarch and Diodorus, wrote from sources that are now lost and often disagree."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Alexander III of Macedon, known as Alexander the Great, lived from 356 to 323 BCE",
+    "Alexander was born at Pella, the capital of Macedon, to King Philip II and Olympias",
+    "Alexander crossed into Asia Minor in 334 BCE with an army of roughly thirty thousand infantry and five thousand cavalry"
+   ],
+   "narration": "Alexander III of Macedon, known as Alexander the Great, lived from 356 to 323 BCE. He became king of Macedon in 336 BCE and conquered the Persian Empire, extending his rule from Greece to the Indus River."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:51:38",
+  "tries": 0,
+  "noquiz": true
+ }
+}

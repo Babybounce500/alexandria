@@ -1,0 +1,27 @@
+{
+ "id": "artificial-intelligence-language-models-in-context-learning",
+ "title": "In-Context Learning",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T17:03:12Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Prompt_engineering",
+ "wikipediaTitle": "Prompt engineering",
+ "status": "rejected",
+ "rejected": [
+  {
+   "file": "File:Algorithmically-generated landscape artwork of forest with Shinto shrine.png",
+   "reason": "Restrictions: ai",
+   "license": "Public domain"
+  },
+  {
+   "file": "File:Algorithmically-generated landscape artwork of forest with Shinto shrine using negative prompt for green trees.png",
+   "reason": "Restrictions: ai",
+   "license": "Public domain"
+  },
+  {
+   "file": "File:Algorithmically-generated landscape artwork of forest with Shinto shrine using negative prompt for round stones.png",
+   "reason": "Restrictions: ai",
+   "license": "Public domain"
+  }
+ ],
+ "note": ""
+}

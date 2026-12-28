@@ -1,0 +1,12 @@
+.changelog{max-width:1000px;margin:0 auto;padding:32px 20px 56px}
+.changelog-head{margin:12px 0 26px}
+.changelog-head h1{font-size:clamp(32px,5vw,54px);margin:6px 0 12px}
+.changelog-head p{max-width:760px;line-height:1.6}
+.changelog-list{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.changelog-item{display:grid;grid-template-columns:110px minmax(0,1fr);gap:4px 18px;padding:16px 18px;background:var(--karte);border:1px solid var(--linie);border-radius:var(--r-gross)}
+.changelog-date{grid-row:1 / span 2;color:var(--akzent-hell);font:700 13px var(--display);letter-spacing:.04em}
+.changelog-title{font-size:18px;font-weight:700;color:var(--text);text-decoration:none;overflow-wrap:anywhere}
+.changelog-title:hover{color:var(--akzent-hell);text-decoration:underline}
+.changelog-item .meta{grid-column:2;line-height:1.5}
+.changelog-page .notice{margin-top:20px}
+@media(max-width:600px){.changelog{padding:22px 14px 40px}.changelog-item{grid-template-columns:1fr;gap:6px}.changelog-date{grid-row:auto}.changelog-item .meta{grid-column:1}.changelog-head h1{font-size:36px}}

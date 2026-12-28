@@ -1,0 +1,179 @@
+{
+ "v": 1,
+ "id": "biology-and-nature-mycology",
+ "title": "Mycology",
+ "hook": "Mycology is the branch of biology that studies fungi and their uses for medicine and food.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1729",
+     "label": "Pier Antonio Micheli published Nova Plantarum Genera"
+    },
+    {
+     "value": "Fries",
+     "label": "Elias Magnus Fries developed a classification system for fungi"
+    },
+    {
+     "value": "Ascomycota",
+     "label": "Ascomycota is one of the major phyla of fungi"
+    }
+   ],
+   "narration": "The facts below anchor the history of mycology. Pier Antonio Micheli published Nova Plantarum Genera in 1729. Elias Magnus Fries developed a classification system for fungi in the early nineteenth century. Ascomycota is one of the major phyla of fungi."
+  },
+  {
+   "type": "bullets",
+   "title": "Key people in mycology history",
+   "bullets": [
+    {
+     "term": "Theophrastus",
+     "text": "Theophrastus, a student of Aristotle, classified mushrooms as plants in the fourth century BCE."
+    },
+    {
+     "term": "Micheli",
+     "text": "Pier Antonio Micheli published Nova Plantarum Genera in 1729."
+    },
+    {
+     "term": "Fries",
+     "text": "Elias Magnus Fries, often called the founder of modern mycology, developed a classification system."
+    }
+   ],
+   "src": "History",
+   "narration": "The use of fungi by humans predates written history. Theophrastus, a student of Aristotle, classified mushrooms as plants in the fourth century BCE. Pier Antonio Micheli published Nova Plantarum Genera in 1729. Elias Magnus Fries, often called the founder of modern mycology, developed a classification system."
+  },
+  {
+   "type": "bullets",
+   "title": "Biology and Classification",
+   "bullets": [
+    {
+     "term": "hyphae",
+     "text": "Fungi may be multicellular, forming networks of thread-like structures called hyphae."
+    },
+    {
+     "term": "mycelium",
+     "text": "A mass of hyphae is known as a mycelium."
+    },
+    {
+     "term": "chitin",
+     "text": "The cell walls of fungi contain chitin, a polymer also found in the exoskeletons of arthropods."
+    },
+    {
+     "term": "spores",
+     "text": "Fungi reproduce through spores, which may be produced sexually or asexually."
+    }
+   ],
+   "src": "Biology and Classification",
+   "narration": "Fungi may be multicellular, forming networks of thread-like structures called hyphae. A mass of hyphae is known as a mycelium. The cell walls of fungi contain chitin, a polymer also found in the exoskeletons of arthropods. Fungi reproduce through spores, which may be produced sexually or asexually."
+  },
+  {
+   "type": "bullets",
+   "title": "Ecological Roles",
+   "bullets": [
+    {
+     "term": "Saprotrophic fungi",
+     "text": "Saprotrophic fungi break down dead organic matter, recycling carbon and nutrients in soils."
+    },
+    {
+     "term": "Mycorrhizal fungi",
+     "text": "Mycorrhizal fungi form symbiotic associations with plant roots, enhancing water and mineral uptake."
+    },
+    {
+     "term": "Lichens",
+     "text": "Lichens represent a stable association between a fungus and a photosynthetic partner."
+    }
+   ],
+   "src": "Ecological Roles",
+   "narration": "Saprotrophic fungi break down dead organic matter, recycling carbon and nutrients in soils. Mycorrhizal fungi form symbiotic associations with plant roots, enhancing water and mineral uptake. Lichens represent a stable association between a fungus and a photosynthetic partner. Fungi play essential roles in ecosystems as decomposers, mutualists, and parasites."
+  },
+  {
+   "type": "list",
+   "title": "Applied Mycology",
+   "items": [
+    {
+     "label": "Yeasts",
+     "text": "Yeasts are used in baking, brewing, and winemaking."
+    },
+    {
+     "label": "Penicillium",
+     "text": "The antibiotic penicillin was derived from Penicillium mold."
+    },
+    {
+     "label": "Agaricus",
+     "text": "Edible mushrooms, including species of Agaricus, Lentinula, and Pleurotus, are cultivated worldwide."
+    }
+   ],
+   "src": "Applied Mycology",
+   "narration": "Yeasts are used in baking, brewing, and winemaking. The antibiotic penicillin was derived from Penicillium mold. Edible mushrooms, including species of Agaricus, Lentinula, and Pleurotus, are cultivated worldwide. Some fungi produce mycotoxins that can contaminate food crops."
+  },
+  {
+   "type": "bullets",
+   "title": "Medical Mycology",
+   "bullets": [
+    {
+     "term": "Candida",
+     "text": "Candida and Aspergillus species primarily affect individuals with weakened immune systems."
+    },
+    {
+     "term": "Aspergillus",
+     "text": "Aspergillus species are opportunistic fungal pathogens."
+    },
+    {
+     "term": "HIV/AIDS",
+     "text": "The incidence of serious fungal infections has increased with the rise of HIV/AIDS."
+    }
+   ],
+   "src": "Medical Mycology",
+   "narration": "Candida and Aspergillus species primarily affect individuals with weakened immune systems. Aspergillus species are opportunistic fungal pathogens. The incidence of serious fungal infections has increased with the rise of HIV/AIDS. Diagnosis involves microscopy, culture, and molecular testing."
+  },
+  {
+   "type": "bullets",
+   "title": "Research Methods",
+   "bullets": [
+    {
+     "term": "Microscopic examination",
+     "text": "Microscopic examination reveals spore size, shape, and ornamentation."
+    },
+    {
+     "term": "Culture methods",
+     "text": "Culture methods isolate fungi on artificial media for identification."
+    },
+    {
+     "term": "DNA barcoding",
+     "text": "Molecular methods, including polymerase chain reaction and DNA barcoding, identify species."
+    }
+   ],
+   "src": "Research Methods",
+   "narration": "Microscopic examination reveals spore size, shape, and ornamentation, as well as hyphal structures. Culture methods isolate fungi on artificial media for identification. Molecular methods, including polymerase chain reaction and DNA barcoding, identify species. Preserved specimens are stored in herbaria or culture collections."
+  },
+  {
+   "type": "quiz",
+   "question": "The antibiotic penicillin was derived from which fungal genus?",
+   "choices": [
+    "Penicillium",
+    "Candida",
+    "Lentinula"
+   ],
+   "answer": "The antibiotic penicillin was derived from Penicillium mold.",
+   "src": "Applied Mycology",
+   "narration": "The antibiotic penicillin was derived from Penicillium mold. Yeasts are used in baking, brewing, and winemaking. Edible mushrooms, including species of Agaricus, are cultivated worldwide."
+  },
+  {
+   "type": "summary",
+   "title": "Key takeaways",
+   "points": [
+    "Mycology studies fungi, which are classified in their own kingdom.",
+    "Fungi act as decomposers, mutualists, and parasites in ecosystems.",
+    "Culture methods, microscopy, and DNA barcoding help identify species."
+   ],
+   "narration": "Mycology studies fungi, which are classified in their own kingdom. Fungi act as decomposers, mutualists, and parasites in ecosystems. Culture methods, microscopy, and DNA barcoding help identify species. Fungi also supply medicine, food, and industrial products."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:39",
+  "tries": 1
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "v": 1,
+ "id": "middle-ages-medieval-agriculture",
+ "title": "Medieval Agriculture",
+ "hook": "Medieval farming shaped villages, manors, and daily labor, and new tools changed how fields were worked.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "The open-field system",
+   "bullets": [
+    {
+     "term": "strips",
+     "text": "Each field was split into long, narrow strips held by individual peasants."
+    },
+    {
+     "term": "fallow",
+     "text": "A typical village might have two or three such fields, with one left fallow each year."
+    },
+    {
+     "term": "Common pasture",
+     "text": "Common pasture and woodland surrounded the arable strips."
+    }
+   ],
+   "src": "The open-field system",
+   "narration": "In much of western and central Europe, arable land was divided into large open fields. Each field was split into long, narrow strips held by individual peasants. Common pasture and woodland surrounded the strips, and villagers held collective rights to graze animals."
+  },
+  {
+   "type": "definition",
+   "title": "The manorial system",
+   "term": "manor",
+   "text": "The manor was an estate controlled by a lord who held legal authority over the land.",
+   "src": "The manorial system",
+   "narration": "Most peasants lived on manors, estates controlled by a lord with legal authority over the land. Tenants owed labor services on the demesne during ploughing and harvest seasons. Manorial courts enforced agricultural customs and settled conflicts over boundaries and grazing rights."
+  },
+  {
+   "type": "list",
+   "title": "Crops and livestock",
+   "items": [
+    {
+     "label": "wheat",
+     "text": "The staple grain across most of medieval Europe was bread wheat."
+    },
+    {
+     "label": "legumes",
+     "text": "Legumes such as peas and beans provided protein and restored nitrogen to the soil."
+    },
+    {
+     "label": "sheep",
+     "text": "Sheep farming became especially important in England and parts of Spain for wool."
+    }
+   ],
+   "src": "Crops and livestock",
+   "narration": "The staple grain across most of medieval Europe was bread wheat. Legumes such as peas and beans provided protein and restored nitrogen to the soil. Sheep farming became especially important in England and parts of Spain, supplying wool for export."
+  },
+  {
+   "type": "process",
+   "title": "Technology and tools",
+   "steps": [
+    {
+     "head": "mouldboard plough",
+     "text": "The heavy mouldboard plough turned the dense soils of northern Europe effectively."
+    },
+    {
+     "head": "cooperative farming",
+     "text": "Because the plough needed teams of oxen, households often shared them."
+    },
+    {
+     "head": "horse collar",
+     "text": "The horse collar later increased the speed of ploughing and carting."
+    }
+   ],
+   "src": "Technology and tools",
+   "narration": "Farm technology changed how land was worked. The heavy mouldboard plough turned the dense soils of northern Europe effectively. Because it needed teams of oxen shared among households, it encouraged cooperative farming. The horse collar later increased the speed of ploughing and carting."
+  },
+  {
+   "type": "compare",
+   "title": "Crop rotation",
+   "columns": [
+    {
+     "head": "two-field system",
+     "points": [
+      "half the arable land sown each year",
+      "half left fallow"
+     ]
+    },
+    {
+     "head": "three-field system",
+     "points": [
+      "one field planted with winter grain",
+      "one with spring grain or legumes",
+      "one left fallow"
+     ]
+    }
+   ],
+   "src": "Crop rotation and soil management",
+   "narration": "Crop rotation changed how much land was in use. In the two-field system, half the arable land was sown each year and half left fallow. The three-field system spread from the eighth century, so two-thirds of the land was productive each year."
+  },
+  {
+   "type": "definition",
+   "title": "Contemporary knowledge",
+   "term": "English Husbandry",
+   "text": "The treatise English Husbandry, attributed to Walter of Henley, advised landowners on costs and returns.",
+   "src": "Contemporary knowledge",
+   "narration": "Agricultural practice was recorded in manorial accounts and in treatises. The treatise English Husbandry, attributed to Walter of Henley, advised landowners on costs and returns. The warm climate of the central Middle Ages favoured expansion onto marginal land."
+  },
+  {
+   "type": "process",
+   "title": "The agricultural year",
+   "steps": [
+    {
+     "head": "autumn",
+     "text": "Ploughing began in autumn for winter crops."
+    },
+    {
+     "head": "summer",
+     "text": "Weeding occupied the summer months."
+    },
+    {
+     "head": "harvest",
+     "text": "The harvest required the labor of the entire village, including women and children."
+    }
+   ],
+   "src": "Seasonal labor and the agricultural year",
+   "narration": "The agricultural year followed a fixed sequence of tasks. Ploughing began in autumn for winter crops, and weeding occupied the summer months. The harvest required the labor of the entire village, including women and children."
+  },
+  {
+   "type": "quiz",
+   "question": "Why did the three-field system help sustain larger populations?",
+   "choices": [
+    "it kept more land productive each year",
+    "it removed the need for manure",
+    "it ended the open-field system"
+   ],
+   "answer": "This rotation meant that two-thirds of the land was productive each year, and legumes helped replenish soil nutrients.",
+   "src": "Crop rotation and soil management",
+   "narration": "This question tests the logic of the three-field system. One field was planted with winter grain, another with spring grain or legumes, and the third was left fallow. The rotation meant that legumes helped replenish soil nutrients."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Medieval agriculture was the dominant economic activity of Europe.",
+    "Open fields and the manorial system organized village labor and land.",
+    "Technological changes such as the heavy plough gradually increased productivity."
+   ],
+   "narration": "Medieval agriculture shaped settlement patterns, social hierarchies, and the rhythm of daily life. Open fields and the manorial system organized village labor. Technological changes such as the heavy plough and the three-field system gradually increased productivity."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:44",
+  "tries": 1
+ }
+}

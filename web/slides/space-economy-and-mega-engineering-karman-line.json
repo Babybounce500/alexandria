@@ -1,0 +1,225 @@
+{
+ "v": 1,
+ "id": "space-economy-and-mega-engineering-karman-line",
+ "title": "Kármán line",
+ "hook": "The Kármán line is the conventional boundary between Earth’s atmosphere and outer space, set at an altitude of 100 kilometres above sea level",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "100 kilometres",
+     "label": "at an altitude of above sea level"
+    },
+    {
+     "value": "80 kilometres",
+     "label": "NASA have historically used , or 50 miles, as"
+    },
+    {
+     "value": "12",
+     "label": "far higher altitude on April 1961"
+    },
+    {
+     "value": "2004",
+     "label": "In , SpaceShipOne, built by Scaled"
+    },
+    {
+     "value": "1967",
+     "label": "Outer Space Treaty of declares that outer space is"
+    }
+   ],
+   "narration": "The Kármán line is the conventional boundary between Earth’s atmosphere and outer space, set at an altitude of 100 kilometres above sea level. It marks the height at which an aircraft would need to travel at orbital speed to generate enough lift to stay aloft."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Kármán line",
+   "text": "The Kármán line is the conventional boundary between Earth’s atmosphere and outer space, set at an altitude of 100 kilometres above sea level",
+   "src": "",
+   "narration": "The Kármán line is the conventional boundary between Earth’s atmosphere and outer space, set at an altitude of 100 kilometres above sea level. It marks the height at which an aircraft would need to travel at orbital speed to generate enough lift to stay aloft."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1961",
+     "what": "Yuri Gagarin had orbited at far higher altitude on 12 April 1961"
+    },
+    {
+     "when": "2004",
+     "what": "In 2004, SpaceShipOne, built by Scaled Composites, crossed the line three times in a two-week period to win…"
+    },
+    {
+     "when": "1967",
+     "what": "The Outer Space Treaty of 1967 declares that outer space is not subject to national appropriation…"
+    }
+   ],
+   "narration": "The Kármán line is the conventional boundary between Earth’s atmosphere and outer space, set at an altitude of 100 kilometres above sea level. It marks the height at which an aircraft would need to travel at orbital speed to generate enough lift to stay aloft."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Earth’s",
+     "text": "The Kármán line is the conventional boundary between Earth’s atmosphere and outer space…"
+    },
+    {
+     "term": "aircraft",
+     "text": "It marks the height at which an aircraft would need to travel at orbital speed to generate enough lift to stay aloft"
+    },
+    {
+     "term": "organisations",
+     "text": "The line is used by several organisations to decide whether a flight counts as a spaceflight"
+    }
+   ],
+   "src": "",
+   "narration": "The Kármán line is the conventional boundary between Earth’s atmosphere and outer space, set at an altitude of 100 kilometres above sea level. It marks the height at which an aircraft would need to travel at orbital speed to generate enough lift to stay aloft."
+  },
+  {
+   "type": "bullets",
+   "title": "Where the number comes from",
+   "bullets": [
+    {
+     "term": "Theodore",
+     "text": "The figure traces to Theodore von Kármán, a Hungarian-American aerospace engineer who helped found the Jet Propulsion Laboratory in California"
+    },
+    {
+     "term": "100 kilometres",
+     "text": "In the 1950s he calculated that at roughly 100 kilometres the air becomes too thin for conventional wings to support an aircraft…"
+    },
+    {
+     "term": "estimate",
+     "text": "He did not himself propose a legal border, but later writers turned his estimate into a round number"
+    },
+    {
+     "term": "100 kilometres",
+     "text": "The Fédération Aéronautique Internationale, the world governing body for aeronautical records, adopted 100 kilometres as the edge of space"
+    }
+   ],
+   "src": "Where the number comes from",
+   "narration": "The figure traces to Theodore von Kármán, a Hungarian-American aerospace engineer who helped found the Jet Propulsion Laboratory in California. In the 1950s he calculated that at roughly 100 kilometres the air becomes too thin for conventional wings to support an aircraft unless it flies fast enough to enter orbit."
+  },
+  {
+   "type": "bullets",
+   "title": "Why aircraft cannot stay up there",
+   "bullets": [
+    {
+     "term": "Lift",
+     "text": "Lift depends on air density, speed, wing area and the angle at which a wing meets the airflow"
+    },
+    {
+     "term": "aircraft",
+     "text": "As an aircraft climbs, the air thins, so it must fly faster to produce the same lift"
+    },
+    {
+     "term": "100 kilometres",
+     "text": "At about 100 kilometres the required speed matches orbital velocity, roughly 7.8 kilometres per second"
+    },
+    {
+     "term": "Earth",
+     "text": "At that point the craft is no longer flying in the aerodynamic sense; it is falling around the Earth"
+    }
+   ],
+   "src": "Why aircraft cannot stay up there",
+   "narration": "Lift depends on air density, speed, wing area and the angle at which a wing meets the airflow. As an aircraft climbs, the air thins, so it must fly faster to produce the same lift."
+  },
+  {
+   "type": "bullets",
+   "title": "Who has crossed it",
+   "bullets": [
+    {
+     "term": "Alan Shepard",
+     "text": "Alan Shepard flew above 100 kilometres on 5 May 1961 aboard Freedom 7, making him the first American in space by the…"
+    },
+    {
+     "term": "Yuri Gagarin",
+     "text": "Yuri Gagarin had orbited at far higher altitude on 12 April 1961"
+    },
+    {
+     "term": "SpaceShipOne",
+     "text": "In 2004, SpaceShipOne, built by Scaled Composites, crossed the line three times in a two-week period to win the Ansari X Prize"
+    },
+    {
+     "term": "More",
+     "text": "More recently, Blue Origin’s New Shepard capsule flies passengers above 100 kilometres, while Virgin Galactic’s SpaceShipTwo reaches about 80 to 90 kilometres…"
+    }
+   ],
+   "src": "Who has crossed it",
+   "narration": "Alan Shepard flew above 100 kilometres on 5 May 1961 aboard Freedom 7, making him the first American in space by the international definition. Yuri Gagarin had orbited at far higher altitude on 12 April 1961."
+  },
+  {
+   "type": "bullets",
+   "title": "Law, records and disputes",
+   "bullets": [
+    {
+     "term": "No",
+     "text": "No international treaty fixes the boundary of space"
+    },
+    {
+     "term": "1967",
+     "text": "The Outer Space Treaty of 1967 declares that outer space is not subject to national appropriation…"
+    },
+    {
+     "term": "That",
+     "text": "That ambiguity matters for the Fédération Aéronautique Internationale, which certifies aerospace records and recognises flights above 100 kilometres as spaceflights"
+    },
+    {
+     "term": "spaceports",
+     "text": "It also matters for insurance, taxation and the licensing of spaceports"
+    }
+   ],
+   "src": "Law, records and disputes",
+   "narration": "No international treaty fixes the boundary of space. The Outer Space Treaty of 1967 declares that outer space is not subject to national appropriation, but it never says where airspace ends and space begins."
+  },
+  {
+   "type": "bullets",
+   "title": "What the line does not mean",
+   "bullets": [
+    {
+     "term": "Crossing",
+     "text": "Crossing 100 kilometres does not mean leaving the atmosphere behind"
+    },
+    {
+     "term": "400 kilometres",
+     "text": "The International Space Station orbits at about 400 kilometres and still experiences slight atmospheric drag, requiring regular boosts to maintain its altitude"
+    },
+    {
+     "term": "Auroras",
+     "text": "Auroras occur between roughly 100 and 300 kilometres, and some satellites operate below 200 kilometres for short missions"
+    },
+    {
+     "term": "convention",
+     "text": "The line is therefore a practical convention, not a physical wall"
+    }
+   ],
+   "src": "What the line does not mean",
+   "narration": "Crossing 100 kilometres does not mean leaving the atmosphere behind. The International Space Station orbits at about 400 kilometres and still experiences slight atmospheric drag, requiring regular boosts to maintain its altitude."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Alan Shepard flew above 100 kilometres on 5 May ____ aboard Freedom 7, making him the first American in space by the international definition.",
+   "answer": "1961 - Alan Shepard flew above 100 kilometres on 5 May 1961 aboard Freedom 7, making him the first American in space by the international definition",
+   "src": "Who has crossed it",
+   "narration": "Alan Shepard flew above 100 kilometres on 5 May 1961 aboard Freedom 7, making him the first American in space by the international definition. Yuri Gagarin had orbited at far higher altitude on 12 April 1961."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Kármán line is the conventional boundary between Earth’s atmosphere and outer space…",
+    "The figure traces to Theodore von Kármán, a Hungarian-American aerospace engineer who helped found the Jet Propulsion Laboratory in California",
+    "Lift depends on air density, speed, wing area and the angle at which a wing meets the airflow"
+   ],
+   "narration": "The Kármán line is the conventional boundary between Earth’s atmosphere and outer space, set at an altitude of 100 kilometres above sea level. It marks the height at which an aircraft would need to travel at orbital speed to generate enough lift to stay aloft."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:20",
+  "tries": 0
+ }
+}

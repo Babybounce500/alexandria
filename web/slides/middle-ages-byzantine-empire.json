@@ -1,0 +1,170 @@
+{
+ "v": 1,
+ "id": "middle-ages-byzantine-empire",
+ "title": "Byzantine Empire",
+ "hook": "The Byzantine Empire carried Roman traditions in the East for nearly a thousand years, ending with Constantinople in 1453.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "330",
+     "label": "Constantine refounded Byzantium as Constantinople in 330"
+    },
+    {
+     "value": "537",
+     "label": "Hagia Sophia in Constantinople was completed in 537"
+    },
+    {
+     "value": "1453",
+     "label": "Ottoman conquest of Constantinople ended the Byzantine Empire in 1453"
+    }
+   ],
+   "narration": "The Byzantine Empire was the continuation of the Roman Empire in its eastern provinces. Constantine refounded the city of Byzantium as Constantinople in 330. Hagia Sophia was completed in 537, and Ottoman forces captured the city in 1453."
+  },
+  {
+   "type": "definition",
+   "title": "Origins and foundation",
+   "term": "Constantinople",
+   "text": "The eastern imperial capital, refounded on the Bosporus in 330 and strategically placed between Europe and Asia.",
+   "src": "Origins and foundation",
+   "narration": "Constantine refounded the city of Byzantium on the Bosporus as Constantinople in 330. The new residence was strategically positioned between Europe and Asia. The eastern empire kept a centralized bureaucracy, a professional army, and substantial tax revenues."
+  },
+  {
+   "type": "timeline",
+   "title": "Justinian and expansion",
+   "events": [
+    {
+     "when": "527",
+     "what": "Justinian I began his reign"
+    },
+    {
+     "when": "537",
+     "what": "Hagia Sophia was completed in Constantinople"
+    },
+    {
+     "when": "565",
+     "what": "Justinian's reign ended after the greatest territorial extent since the division"
+    }
+   ],
+   "src": "Justinian and territorial expansion",
+   "narration": "The reign of Justinian I from 527 to 565 marked the empire's greatest territorial extent since the division. His generals reconquered North Africa from the Vandals and Italy from the Ostrogoths. Hagia Sophia, completed in 537, became the principal cathedral of the empire."
+  },
+  {
+   "type": "bullets",
+   "title": "State, religion, and society",
+   "bullets": [
+    {
+     "term": "Caesaropapism",
+     "text": "The emperor presided over both church and state in a system often described as caesaropapism."
+    },
+    {
+     "term": "Greek",
+     "text": "Greek replaced Latin as the dominant administrative language during the reign of Heraclius."
+    },
+    {
+     "term": "Peasants",
+     "text": "A large peasant population formed the tax base of the empire."
+    }
+   ],
+   "src": "State, religion, and society",
+   "narration": "Byzantine governance combined Roman administrative structures with a sacralized conception of imperial authority. The emperor presided over both church and state. Greek replaced Latin as the dominant administrative language during the reign of Heraclius in the seventh century."
+  },
+  {
+   "type": "process",
+   "title": "Crises and reorganization",
+   "steps": [
+    {
+     "head": "Arab expansion",
+     "text": "Arab Muslim forces seized Syria, Egypt, and North Africa in the seventh century."
+    },
+    {
+     "head": "Thematic system",
+     "text": "Territory was divided into military provinces where soldiers held land for service."
+    },
+    {
+     "head": "Iconoclasm",
+     "text": "The Iconoclastic controversy divided the empire over the religious use of images."
+    }
+   ],
+   "src": "Crises and transformations",
+   "narration": "The seventh century brought severe challenges. Arab Muslim forces seized Syria, Egypt, and North Africa. The empire responded with the thematic system, and the Iconoclastic controversy divided it over the religious use of images."
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "Basil II, who reigned from 976 to 1025, left a full treasury.",
+   "src": "Crises and transformations",
+   "narration": "Basil II reigned from 976 to 1025 and defeated the Bulgarians. He left a full treasury. The empire reached a new peak under his rule."
+  },
+  {
+   "type": "list",
+   "title": "Culture and legacy",
+   "items": [
+    {
+     "label": "Manuscripts",
+     "text": "Monasteries and imperial scriptoria copied classical Greek texts and Roman law."
+    },
+    {
+     "label": "Art",
+     "text": "Mosaics, icons, and domed church architecture influenced the Slavic world and Italy."
+    },
+    {
+     "label": "Inheritance",
+     "text": "Legal codes and religious traditions passed to the Ottoman Empire and Orthodox states."
+    }
+   ],
+   "src": "Culture and legacy",
+   "narration": "Byzantine culture preserved and transmitted classical Greek texts, Roman law, and Christian theology. Monasteries and imperial scriptoria copied manuscripts. Byzantine art, characterized by mosaics and icons, influenced the Slavic world, the Caucasus, and Italy."
+  },
+  {
+   "type": "timeline",
+   "title": "Fall of the empire",
+   "events": [
+    {
+     "when": "1071",
+     "what": "The Battle of Manzikert brought pressure from the Seljuk Turks"
+    },
+    {
+     "when": "1204",
+     "what": "The Fourth Crusade captured and sacked Constantinople"
+    },
+    {
+     "when": "1453",
+     "what": "Ottoman forces under Mehmed II captured Constantinople"
+    }
+   ],
+   "src": "Fall and aftermath",
+   "narration": "In its final centuries, the empire faced pressure from the Seljuk Turks after the Battle of Manzikert in 1071. The Fourth Crusade captured and sacked Constantinople in 1204. Ottoman forces under Mehmed II captured the city on 29 May 1453, ending the Byzantine Empire."
+  },
+  {
+   "type": "quiz",
+   "question": "What did the Fourth Crusade do to Constantinople in 1204?",
+   "choices": [
+    "It captured and sacked the city",
+    "It founded the city",
+    "It moved the capital to a city in Italy"
+   ],
+   "answer": "The Fourth Crusade captured and sacked Constantinople in 1204.",
+   "src": "Fall and aftermath",
+   "narration": "This quiz checks a key turning point in Byzantine history. The Fourth Crusade captured and sacked Constantinople in 1204. The event weakened the empire before its final fall."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Byzantine Empire preserved Roman law, Greek culture, and Orthodox Christianity.",
+    "Crises and reorganization kept the empire alive through the seventh and eighth centuries.",
+    "The fall of Constantinople in 1453 scattered Greek scholars into western Europe."
+   ],
+   "narration": "The Byzantine Empire preserved Roman law, Greek culture, and Orthodox Christianity. Crises and reorganization kept the empire alive through the seventh and eighth centuries. The fall of Constantinople in 1453 scattered Greek scholars into western Europe."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:43",
+  "tries": 1
+ }
+}

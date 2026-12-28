@@ -1,0 +1,167 @@
+{
+ "v": 1,
+ "id": "antiquity-daily-life-in-antiquity",
+ "title": "Daily Life in Antiquity",
+ "hook": "Ordinary people in ancient cities lived with narrow streets, shared fountains, bread, and household shrines.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Housing and urban space",
+   "bullets": [
+    {
+     "term": "Insulae",
+     "text": "Urban dwellers often lived in insulae, apartment buildings of brick, timber, and concrete."
+    },
+    {
+     "term": "Domus",
+     "text": "Wealthier citizens occupied single-story domus arranged around an atrium."
+    },
+    {
+     "term": "Water",
+     "text": "Water came from public fountains, wells, or aqueducts and lead pipes."
+    }
+   ],
+   "src": "Housing and urban space",
+   "narration": "Most ancient cities were densely built, with narrow streets and multi-story residential blocks. Urban dwellers in the Greco-Roman world often lived in insulae, while wealthier citizens occupied single-story domus. Water was obtained from public fountains, wells, or aqueducts and lead pipes."
+  },
+  {
+   "type": "list",
+   "title": "Food and diet",
+   "items": [
+    {
+     "label": "Bread",
+     "text": "Bread made from barley or wheat was the primary food for most people."
+    },
+    {
+     "label": "Wine",
+     "text": "Wine was typically diluted with water before drinking."
+    },
+    {
+     "label": "Garum",
+     "text": "A fermented fish sauce that was widely traded in the Roman Mediterranean."
+    }
+   ],
+   "src": "Food and diet",
+   "narration": "The staple diet across much of antiquity centered on cereals, legumes, olives, and wine. Bread made from barley or wheat was the primary food for most people. Garum, a fermented fish sauce, was widely traded in the Roman Mediterranean."
+  },
+  {
+   "type": "process",
+   "title": "Labor in ancient economies",
+   "steps": [
+    {
+     "head": "Farming",
+     "text": "Agriculture employed the majority of the population on smallholdings or estates."
+    },
+    {
+     "head": "Workshops",
+     "text": "Craft production occurred in workshops attached to homes or in urban premises."
+    },
+    {
+     "head": "Trade",
+     "text": "Merchants transported wine, oil, grain, textiles, and luxury items."
+    }
+   ],
+   "src": "Labor and economic life",
+   "narration": "Agriculture employed the majority of the population. Craft production occurred in workshops attached to homes or in separate urban premises. Trade moved goods across land and sea routes, with merchants transporting wine, oil, grain, and textiles."
+  },
+  {
+   "type": "compare",
+   "title": "Household and women's roles",
+   "columns": [
+    {
+     "head": "Legal authority",
+     "points": [
+      "The male head of household controlled property",
+      "Marriage typically involved arrangements between families",
+      "Enslaved people held subordinate legal positions"
+     ]
+    },
+    {
+     "head": "Women's roles",
+     "points": [
+      "Centered on childbearing and household management",
+      "Textile production was a common role",
+      "Evidence shows women owning property and running businesses"
+     ]
+    }
+   ],
+   "src": "Family, gender, and social status",
+   "narration": "The household was the fundamental social and economic unit. Legal authority often rested with the male head of household. Women's roles centered on childbearing and household management, though evidence also shows women owning property and running businesses."
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "Pompeii and Herculaneum were buried by the eruption of Vesuvius in 79 CE.",
+   "src": "Religion and daily ritual",
+   "narration": "Pompeii and Herculaneum were buried by the eruption of Vesuvius in 79 CE. Such sites preserve everyday objects and buildings. Such sites are among the most informative sources for ordinary life in antiquity."
+  },
+  {
+   "type": "bullets",
+   "title": "Religion in daily life",
+   "bullets": [
+    {
+     "term": "Shrines",
+     "text": "Households maintained shrines to ancestral spirits or domestic deities."
+    },
+    {
+     "term": "Festivals",
+     "text": "Public festivals involved processions, sacrifices, and communal meals."
+    },
+    {
+     "term": "Amulets",
+     "text": "Divination, omens, and amulets were used to seek protection."
+    }
+   ],
+   "src": "Religion and daily ritual",
+   "narration": "Religious practice was integrated into everyday life rather than confined to formal temples. Households maintained shrines to ancestral spirits or domestic deities. Public festivals involved processions, sacrifices, and communal meals, while amulets were used to seek protection."
+  },
+  {
+   "type": "list",
+   "title": "Clothing and hygiene",
+   "items": [
+    {
+     "label": "Tunic",
+     "text": "A basic garment for both sexes in the Greco-Roman world."
+    },
+    {
+     "label": "Public baths",
+     "text": "A prominent feature of Roman urban life with heated rooms and cold plunges."
+    },
+    {
+     "label": "Grooming",
+     "text": "Oils, strigils, and perfumes were used for cleansing and grooming."
+    }
+   ],
+   "src": "Clothing, hygiene, and personal appearance",
+   "narration": "Clothing in antiquity was generally simple in cut but varied in material and decoration by status. The tunic was a basic garment for both sexes. Public baths were a prominent feature of Roman urban life, and oils, strigils, and perfumes were used for cleansing and grooming."
+  },
+  {
+   "type": "quiz",
+   "question": "Why are Vindolanda and Deir el-Medina valuable sources for daily life?",
+   "choices": [
+    "They preserve everyday letters, wages, and disputes",
+    "They describe only royal ceremonies",
+    "They contain no written text"
+   ],
+   "answer": "The Vindolanda tablets and Deir el-Medina ostraca record everyday letters, wages, and disputes.",
+   "src": "Housing and urban space",
+   "narration": "This quiz checks your understanding of the sources used for daily life. The Vindolanda writing tablets include everyday letters and a birthday invitation. The ostraca from Deir el-Medina record wages, disputes, and a strike."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Ordinary life in antiquity was shaped by housing, food, labor, and family.",
+    "Religion was woven into households, festivals, and burial customs.",
+    "Evidence from sites like Pompeii reveals routines that elite texts often ignore."
+   ],
+   "narration": "Ordinary life in antiquity was shaped by housing, food, labor, and family. Religion was woven into households, festivals, and burial customs. Evidence from sites like Pompeii reveals routines that elite texts often ignore."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:15:55",
+  "tries": 1
+ }
+}

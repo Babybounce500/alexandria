@@ -1,0 +1,173 @@
+{
+ "v": 1,
+ "id": "nanotechnology-and-advanced-materials-metal-organic-framework",
+ "title": "Metal–organic framework",
+ "hook": "A metal–organic framework is a crystalline material built from metal ions or clusters joined by organic molecules called linkers",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Metal–organic framework",
+   "text": "A metal–organic framework is a crystalline material built from metal ions or clusters joined by organic molecules called linkers",
+   "src": "",
+   "narration": "A metal–organic framework is a crystalline material built from metal ions or clusters joined by organic molecules called linkers. The result is a network of repeating cages and channels with an internal surface area that can exceed that of a football field in a single gram."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "crystalline",
+     "text": "A metal–organic framework is a crystalline material built from metal ions or clusters joined by organic molecules called linkers"
+    },
+    {
+     "term": "repeating",
+     "text": "The result is a network of repeating cages and channels with an internal surface area that can exceed that of a football…"
+    },
+    {
+     "term": "separating",
+     "text": "These materials belong to the field of porous solids and are studied for storing gases, separating mixtures and speeding up chemical reactions"
+    }
+   ],
+   "src": "",
+   "narration": "A metal–organic framework is a crystalline material built from metal ions or clusters joined by organic molecules called linkers. The result is a network of repeating cages and channels with an internal surface area that can exceed that of a football field in a single gram."
+  },
+  {
+   "type": "bullets",
+   "title": "How the structure holds together",
+   "bullets": [
+    {
+     "term": "Metal",
+     "text": "Metal ions act as fixed points, while organic linkers bridge between them like rods"
+    },
+    {
+     "term": "Because",
+     "text": "Because each metal ion accepts bonds in set directions and each linker has a fixed length and angle…"
+    },
+    {
+     "term": "Zinc",
+     "text": "Zinc ions paired with carboxylate linkers form one of the earliest and most studied examples, known as MOF-5"
+    },
+    {
+     "term": "molecules",
+     "text": "The pores can be empty or filled with solvent molecules that are later removed by heating under vacuum"
+    }
+   ],
+   "src": "How the structure holds together",
+   "narration": "Metal ions act as fixed points, while organic linkers bridge between them like rods. Because each metal ion accepts bonds in set directions and each linker has a fixed length and angle, the pieces assemble into an ordered crystal with pores of a chosen size."
+  },
+  {
+   "type": "bullets",
+   "title": "A worked example of gas storage",
+   "bullets": [
+    {
+     "term": "Hydrogen",
+     "text": "Hydrogen molecules are small and light, so storing enough of them in a tank takes high pressure or very low temperature"
+    },
+    {
+     "term": "attachment",
+     "text": "In a metal–organic framework, hydrogen can cling to the internal walls at much lower pressure because the large surface offers many attachment…"
+    },
+    {
+     "term": "benzene-dicarboxylate",
+     "text": "One framework using copper clusters and benzene-dicarboxylate linkers was reported to take up hydrogen at seventy-seven kelvin, the temperature of liquid nitrogen"
+    },
+    {
+     "term": "framework",
+     "text": "When the pressure is released, the hydrogen leaves the framework and can be fed to a fuel cell"
+    }
+   ],
+   "src": "A worked example of gas storage",
+   "narration": "Hydrogen molecules are small and light, so storing enough of them in a tank takes high pressure or very low temperature. In a metal–organic framework, hydrogen can cling to the internal walls at much lower pressure because the large surface offers many attachment points."
+  },
+  {
+   "type": "bullets",
+   "title": "Where the idea came from",
+   "bullets": [
+    {
+     "term": "Chemists",
+     "text": "Chemists began assembling these networks deliberately in the 1990s, building on older coordination compounds in which metal ions bind organic molecules"
+    },
+    {
+     "term": "Omar Yaghi",
+     "text": "Omar Yaghi and his co-workers are widely credited with shaping the field by showing that metal ions and linkers could be combined…"
+    },
+    {
+     "term": "Earlier",
+     "text": "Earlier porous solids such as zeolites are made from aluminium, silicon and oxygen…"
+    },
+    {
+     "term": "Metal",
+     "text": "Metal–organic frameworks offered a wider choice of chemistry because both the metal and the organic part can be changed"
+    }
+   ],
+   "src": "Where the idea came from",
+   "narration": "Chemists began assembling these networks deliberately in the 1990s, building on older coordination compounds in which metal ions bind organic molecules. Omar Yaghi and his co-workers are widely credited with shaping the field by showing that metal ions and linkers could be combined predictably to make permanent, porous crystals."
+  },
+  {
+   "type": "bullets",
+   "title": "Real materials and what they do",
+   "bullets": [
+    {
+     "term": "MOF-5",
+     "text": "MOF-5, made from zinc oxide and terephthalic acid, became a benchmark because its structure is simple and its surface area is exceptionally…"
+    },
+    {
+     "term": "HKUST-1",
+     "text": "HKUST-1, built from copper ions and benzene-1,3,5-tricarboxylate, has open metal sites that bind gases strongly and has been tested for methane storage"
+    },
+    {
+     "term": "UiO-66",
+     "text": "UiO-66, built from zirconium clusters, resists water and heat better than many earlier frameworks, which makes it more practical for industrial use"
+    },
+    {
+     "term": "frameworks",
+     "text": "Some frameworks change shape when a particular molecule enters, an effect called flexible or breathing behaviour…"
+    }
+   ],
+   "src": "Real materials and what they do",
+   "narration": "MOF-5, made from zinc oxide and terephthalic acid, became a benchmark because its structure is simple and its surface area is exceptionally high. HKUST-1, built from copper ions and benzene-1,3,5-tricarboxylate, has open metal sites that bind gases strongly and has been tested for methane storage."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and open questions",
+   "bullets": [
+    {
+     "term": "frameworks",
+     "text": "Many metal–organic frameworks collapse in humid air or lose their porosity when heated, so their use outside the laboratory is still limited"
+    },
+    {
+     "term": "Producing",
+     "text": "Producing them in kilogram quantities costs more than making activated carbon or zeolites, and some linkers are expensive or difficult to purify"
+    },
+    {
+     "term": "Researchers",
+     "text": "Researchers also disagree on how to measure the true internal surface area, because gas molecules may not reach every pore at every…"
+    },
+    {
+     "term": "Whether",
+     "text": "Whether these materials can replace established absorbents in large-scale carbon capture or hydrogen storage remains an open question…"
+    }
+   ],
+   "src": "Limits and open questions",
+   "narration": "Many metal–organic frameworks collapse in humid air or lose their porosity when heated, so their use outside the laboratory is still limited. Producing them in kilogram quantities costs more than making activated carbon or zeolites, and some linkers are expensive or difficult to purify."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A metal–organic framework is a crystalline material built from metal ions or clusters joined by organic molecules called linkers",
+    "Metal ions act as fixed points, while organic linkers bridge between them like rods",
+    "Hydrogen molecules are small and light, so storing enough of them in a tank takes high pressure or very low temperature"
+   ],
+   "narration": "A metal–organic framework is a crystalline material built from metal ions or clusters joined by organic molecules called linkers. The result is a network of repeating cages and channels with an internal surface area that can exceed that of a football field in a single gram."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:47",
+  "tries": 0,
+  "noquiz": true
+ }
+}

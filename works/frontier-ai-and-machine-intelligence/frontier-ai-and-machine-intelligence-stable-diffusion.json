@@ -1,0 +1,24 @@
+{
+ "id": "frontier-ai-and-machine-intelligence-stable-diffusion",
+ "title": "Stable Diffusion",
+ "path": [
+  "Frontier AI and Machine Intelligence",
+  "Stable Diffusion"
+ ],
+ "tier": "normal",
+ "markdown": "Stable Diffusion is an open text-to-image diffusion model that turns written descriptions into pictures. It was released in 2022 by Stability AI in collaboration with researchers from Ludwig Maximilian University of Munich and Runway. The model runs on consumer hardware and generates images by reversing a process that adds random noise to pictures.\n\n## How diffusion creates an image\n\nThe model starts with a field of random visual noise and gradually removes it until a coherent picture emerges. During training, the system learned to predict the noise added to real images at each step, so it can subtract that noise in reverse. A text prompt steers this denoising through a frozen language model that converts words into numerical vectors. The image is built in a compressed latent space rather than on the full pixel grid, which makes each step faster. A variational autoencoder then decodes the final latent representation into a visible image. The number of denoising steps trades speed for detail, while a guidance scale controls how closely the result follows the prompt.\n\n## Training data and architecture\n\nStable Diffusion was trained on billions of image-text pairs gathered from the web, including collections such as LAION-5B. The underlying architecture combines a variational autoencoder, a text encoder based on CLIP, and a denoising U-Net network. Version 1.4 used roughly 1.45 billion parameters, while later versions such as Stable Diffusion XL increased the scale. The weights were released under an open licence, allowing anyone to download, modify and run the model locally. Because the training images were scraped without explicit consent from many creators, the release prompted lawsuits and debate over copyright and data rights.\n\n## Releases and community use\n\nStability AI launched the first public version in August 2022, followed by version 1.5 and Stable Diffusion XL in 2023. The open release spawned thousands of fine-tuned variants on repositories such as Hugging Face and Civitai, where users share models specialised for anime, photorealism or particular artists. Plugins for image editing software and interfaces such as Automatic1111 made the model accessible without coding. The same weights also powered commercial services that charge for image generation, creating tension between open distribution and paid access.\n\n## What it changed\n\nThe model lowered the cost of producing custom illustrations, concept art and synthetic portraits, and it was adopted by game studios, advertisers and individual creators. It also raised concerns about deepfakes, non-consensual imagery and the displacement of illustrators. Some platforms banned AI-generated images, while others required disclosure. Courts in several jurisdictions began hearing cases about whether training on copyrighted images constitutes infringement or fair use, with no settled answer as of the early 2020s.\n\n## Successors and related systems\n\nNewer diffusion models such as Midjourney, DALL-E 3 and Flux compete on image quality and prompt adherence, while video models such as Sora extend the same principle to moving frames. Open-source efforts continue with smaller, faster variants designed for phones and laptops. Stable Diffusion remains a reference point because its weights are publicly available, unlike many leading models that are offered only through an application programming interface.",
+ "related": [
+  "Text-to-Image Models",
+  "Diffusion Models",
+  "Foundation model",
+  "Open-Source Software",
+  "Large Language Model"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 22:17:30",
+ "gate_problems": []
+}

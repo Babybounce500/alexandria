@@ -1,0 +1,147 @@
+{
+ "v": 1,
+ "id": "crafts-and-trades-carpentry-and-woodworking-hand-tools-for-wood",
+ "title": "Hand Tools for Wood",
+ "hook": "Hand tools for wood are operated by hand power rather than electricity, and they still matter in fine furniture making.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Cutting tools",
+   "src": "Cutting tools",
+   "bullets": [
+    {
+     "term": "crosscut saw",
+     "text": "A crosscut saw is designed to sever wood fibers across the grain."
+    },
+    {
+     "term": "Backsaws",
+     "text": "Backsaws have a rigid metal spine along the back of the blade."
+    },
+    {
+     "term": "Chisels",
+     "text": "Chisels consist of a steel blade with a sharpened bevel attached to a handle."
+    }
+   ],
+   "narration": "Saws are among the most fundamental hand tools for wood. A crosscut saw is designed to sever wood fibers across the grain, while a rip saw cuts parallel to the grain. Chisels consist of a steel blade with a sharpened bevel attached to a handle, used to pare away wood or clean out joints."
+  },
+  {
+   "type": "definition",
+   "title": "Shaping and smoothing tools",
+   "src": "Shaping and smoothing tools",
+   "term": "Planes",
+   "text": "Planes shave thin layers from a wood surface to flatten, straighten, or smooth it.",
+   "example": "A jack plane is used for initial stock removal and rough leveling.",
+   "narration": "Planes shave thin layers from a wood surface to flatten, straighten, or smooth it. The iron-bodied bench plane with an adjustable blade became the standard form in the nineteenth century. A jack plane is used for initial stock removal, while a smoothing plane produces a fine final surface."
+  },
+  {
+   "type": "bullets",
+   "title": "Boring and drilling tools",
+   "src": "Boring and drilling tools",
+   "bullets": [
+    {
+     "term": "brace and bit",
+     "text": "The brace and bit is a hand-powered drilling tool with a U-shaped crank."
+    },
+    {
+     "term": "Forstner bits",
+     "text": "Forstner bits cut flat-bottomed holes."
+    },
+    {
+     "term": "countersink bit",
+     "text": "A countersink bit creates a conical recess for the screw head."
+    }
+   ],
+   "narration": "The brace and bit is a hand-powered drilling tool with a U-shaped crank that rotates a drill bit. Auger bits, with a screw point, suit deep and relatively large holes. A countersink bit creates a conical recess so that a screw head sits flush with the wood surface."
+  },
+  {
+   "type": "compare",
+   "title": "Marking and measuring tools",
+   "src": "Marking and measuring tools",
+   "columns": [
+    {
+     "head": "Marking gauge",
+     "points": [
+      "It scribes a line parallel to an edge using a fence and a sharp point",
+      "A mortise gauge has two points for the parallel walls of a mortise"
+     ]
+    },
+    {
+     "head": "Marking knife",
+     "points": [
+      "A marking knife cuts a precise line across wood fibers",
+      "It is more accurate than a pencil for joinery"
+     ]
+    }
+   ],
+   "narration": "Accurate layout precedes cutting. A marking gauge scribes a line parallel to an edge using a fence and a sharp point. A marking knife cuts a precise line across wood fibers, which is more accurate than a pencil for joinery."
+  },
+  {
+   "type": "bullets",
+   "title": "Holding and assembly tools",
+   "src": "Holding and assembly tools",
+   "bullets": [
+    {
+     "term": "bench vise",
+     "text": "A bench vise, mounted to a woodworking bench, holds workpieces steady."
+    },
+    {
+     "term": "Clamps",
+     "text": "Clamps apply pressure to glue joints."
+    },
+    {
+     "term": "mallet",
+     "text": "A mallet drives chisels and assembles joints without marring the wood."
+    }
+   ],
+   "narration": "A bench vise, mounted to a woodworking bench, holds workpieces steady during sawing, planing, or chiseling. Clamps apply pressure to glue joints, and bar clamps and pipe clamps span wide assemblies such as tabletops. A mallet drives chisels and assembles joints without marring the wood."
+  },
+  {
+   "type": "bullets",
+   "title": "Maintenance and sharpening",
+   "src": "Maintenance and sharpening",
+   "bullets": [
+    {
+     "term": "Whetstones",
+     "text": "Whetstones are used with water or oil to hone bevels."
+    },
+    {
+     "term": "grinding wheel",
+     "text": "A grinding wheel reshapes damaged edges before finer honing."
+    },
+    {
+     "term": "strop",
+     "text": "A strop polishes the edge to a fine finish."
+    }
+   ],
+   "narration": "Cutting tools require regular sharpening to remain effective and safe. Whetstones are used with water or oil to hone bevels. A grinding wheel reshapes damaged edges before finer honing, and a strop polishes the edge to a fine finish."
+  },
+  {
+   "type": "quiz",
+   "question": "The article says a crosscut saw cuts in which direction?",
+   "choices": [
+    "across the grain",
+    "parallel to the grain",
+    "along the bevel"
+   ],
+   "answer": "The answer is across the grain, because a crosscut saw severs wood fibers.",
+   "src": "Cutting tools",
+   "narration": "This question checks the difference between the two main saws. A crosscut saw severs the wood fibers across the grain. A rip saw does the opposite and cuts parallel to the grain."
+  },
+  {
+   "type": "summary",
+   "title": "Hand Tools for Wood",
+   "points": [
+    "The right tool depends on a sharp edge and careful layout.",
+    "Accurate marking precedes every cut.",
+    "A sharp edge is kept effective and safe by regular sharpening."
+   ],
+   "narration": "Hand tools for wood are operated by hand power rather than electricity. Accurate layout precedes cutting, and a sharp edge is kept effective by regular sharpening. Their use remains central to fine furniture making, restoration work, and traditional building crafts."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:40",
+  "tries": 1
+ }
+}

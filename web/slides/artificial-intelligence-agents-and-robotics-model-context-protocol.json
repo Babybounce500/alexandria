@@ -1,0 +1,143 @@
+{
+ "v": 1,
+ "id": "artificial-intelligence-agents-and-robotics-model-context-protocol",
+ "title": "Model Context Protocol",
+ "hook": "The Model Context Protocol is an open standard for connecting AI models to external data sources and tools.",
+ "slides": [
+  {
+   "type": "process",
+   "title": "Architecture",
+   "src": "Architecture",
+   "steps": [
+    {
+     "head": "clients",
+     "text": "AI applications act as clients and initiate connections to servers."
+    },
+    {
+     "head": "servers",
+     "text": "Each server advertises its capabilities through a discovery mechanism."
+    },
+    {
+     "head": "messages",
+     "text": "Messages are exchanged as JSON-RPC 2.0 over a transport."
+    }
+   ],
+   "narration": "The protocol follows a client-server model. AI applications act as clients and initiate connections to servers. Each server advertises its capabilities through a discovery mechanism. Messages are exchanged as JSON-RPC 2.0 over a transport, either standard input and output or HTTP-based connections."
+  },
+  {
+   "type": "list",
+   "title": "Core Capabilities",
+   "src": "Core Capabilities",
+   "items": [
+    {
+     "label": "resource access",
+     "text": "clients retrieve files, text passages or structured records."
+    },
+    {
+     "label": "tool invocation",
+     "text": "functions exposed by servers, such as querying a database."
+    },
+    {
+     "label": "prompt templates",
+     "text": "predefined instructions or few-shot examples that guide use of data."
+    }
+   ],
+   "narration": "Model Context Protocol supports three primary categories of interaction. The first is resource access, where clients retrieve files or structured records. The second is tool invocation, where models call functions exposed by servers. The third is prompt templates that guide how the model uses particular data."
+  },
+  {
+   "type": "bullets",
+   "title": "Adoption and Ecosystem",
+   "src": "Adoption and Ecosystem",
+   "bullets": [
+    {
+     "term": "adoption",
+     "text": "Many AI application developers adopted the protocol after its release."
+    },
+    {
+     "term": "reference implementations",
+     "text": "Anthropic published reference implementations and client libraries."
+    },
+    {
+     "term": "open project",
+     "text": "The specification is maintained as an open project with versioned releases."
+    }
+   ],
+   "narration": "Following its release, the protocol was adopted by many AI application developers. Anthropic published reference implementations and client libraries for common programming languages. The specification is maintained as an open project with versioned releases."
+  },
+  {
+   "type": "compare",
+   "title": "Comparison with Prior Approaches",
+   "src": "Comparison with Prior Approaches",
+   "columns": [
+    {
+     "head": "Prior Approaches",
+     "points": [
+      "Before standardized protocols, integrations needed custom glue code."
+     ]
+    },
+    {
+     "head": "Model Context Protocol",
+     "points": [
+      "aims to replace point-to-point integrations with a single interface."
+     ]
+    }
+   ],
+   "narration": "Before standardized protocols, connecting models to external data required custom glue code. Model Context Protocol aims to replace these point-to-point integrations with a single interface. The protocol is a transport and description layer rather than a retrieval method."
+  },
+  {
+   "type": "bullets",
+   "title": "Limitations and Considerations",
+   "src": "Limitations and Considerations",
+   "bullets": [
+    {
+     "term": "prompt injection",
+     "text": "A malicious or compromised server can attempt prompt injection."
+    },
+    {
+     "term": "security",
+     "text": "Security depends on server implementations and permissions granted by users."
+    },
+    {
+     "term": "data governance",
+     "text": "governance of data remains the responsibility of deploying organizations."
+    }
+   ],
+   "narration": "The protocol does not guarantee the accuracy of information provided by servers. Security is a recurring concern. A malicious or compromised server can attempt prompt injection. Governance of data remains the responsibility of the organizations deploying the protocol."
+  },
+  {
+   "type": "callout",
+   "variant": "remember",
+   "text": "Large tool lists and large responses consume context window space and add cost and latency.",
+   "src": "Limitations and Considerations",
+   "narration": "Large tool lists and large responses use up space in the context window. They also add cost and latency. This is a practical limit to keep in mind when connecting many servers to one model."
+  },
+  {
+   "type": "quiz",
+   "question": "Anthropic introduced which protocol in late 2024?",
+   "choices": [
+    "Model Context Protocol",
+    "JSON-RPC",
+    "OAuth"
+   ],
+   "answer": "Model Context Protocol was introduced by Anthropic in late 2024.",
+   "src": "Architecture",
+   "narration": "Anthropic introduced the Model Context Protocol in late 2024. It defines a common interface through which AI assistants can retrieve information from repositories, databases and applications."
+  },
+  {
+   "type": "summary",
+   "title": "Model Context Protocol",
+   "points": [
+    "The Model Context Protocol connects AI models to external data sources and tools.",
+    "A single interface replaces point-to-point integrations with custom glue code.",
+    "Security and governance depend on server implementations and the organizations deploying it."
+   ],
+   "narration": "To sum up, the Model Context Protocol connects AI models to external data sources and tools. A single interface replaces point-to-point integrations with custom glue code. Security and governance depend on server implementations and the organizations deploying it."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:10:17",
+  "tries": 1
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "v": 1,
+ "id": "deserts-and-drylands-namib-desert-beetle",
+ "title": "Namib Desert Beetle",
+ "hook": "A tiny black beetle in the Namib Desert drinks fog by standing on its head and letting droplets roll down its back.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "one centimetre",
+     "label": "beetle length"
+    },
+    {
+     "value": "Namibia and southern Angola",
+     "label": "where it lives"
+    },
+    {
+     "value": "fog",
+     "label": "main source of moisture"
+    },
+    {
+     "value": "Atlantic Ocean",
+     "label": "fog blows in from"
+    },
+    {
+     "value": "one hundred kilometres",
+     "label": "fog can reach inland"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "A beetle built for fog",
+   "bullets": [
+    {
+     "term": "elytron",
+     "text": "A hard black shell covers each wing case."
+    },
+    {
+     "term": "bumps",
+     "text": "Raised bumps attract water while waxy troughs repel it."
+    },
+    {
+     "term": "fog",
+     "text": "Droplets cling to bumps and grow heavy enough to roll."
+    },
+    {
+     "term": "beetle",
+     "text": "It stands on its head facing into the breeze."
+    }
+   ],
+   "src": "A beetle built for fog"
+  },
+  {
+   "type": "process",
+   "title": "How the water reaches its mouth",
+   "steps": [
+    {
+     "head": "Droplet grows",
+     "text": "Fog droplets cling to bumps until a few millimetres across."
+    },
+    {
+     "head": "Slides down",
+     "text": "Droplet moves down a waxy channel toward the mouthparts."
+    },
+    {
+     "head": "Beetle drinks",
+     "text": "Water reaches the beetle’s mouthparts from the channel."
+    }
+   ],
+   "src": "How the water reaches its mouth"
+  },
+  {
+   "type": "bullets",
+   "title": "Life on the dunes",
+   "bullets": [
+    {
+     "term": "detritus",
+     "text": "It feeds on detritus blown onto the dunes."
+    },
+    {
+     "term": "night",
+     "text": "It is active mainly at night when fog is likely."
+    },
+    {
+     "term": "Predators",
+     "text": "Lizards and other arthropods hunt it on the sand."
+    },
+    {
+     "term": "eggs",
+     "text": "Little is published about its eggs or larvae."
+    }
+   ],
+   "src": "Life on the dunes"
+  },
+  {
+   "type": "timeline",
+   "title": "Fog in the Namib",
+   "events": [
+    {
+     "when": "night or early morning",
+     "what": "Fog blows in from the cold Atlantic Ocean."
+    },
+    {
+     "when": "offshore",
+     "what": "Cold air meets warmer air and fog forms."
+    },
+    {
+     "when": "inland",
+     "what": "Fog drifts more than one hundred kilometres from the coast."
+    }
+   ],
+   "src": "Fog in the Namib"
+  },
+  {
+   "type": "compare",
+   "title": "Copies and caution",
+   "columns": [
+    {
+     "head": "Inspired materials",
+     "points": [
+      "Shell inspired coatings for tents and roofs.",
+      "No product is yet in wide use."
+     ]
+    },
+    {
+     "head": "Claims and survival",
+     "points": [
+      "Claims about water gathered vary widely.",
+      "Survival depends on continued coastal fog."
+     ]
+    }
+   ],
+   "src": "Copies and caution"
+  },
+  {
+   "type": "quiz",
+   "question": "Why does the beetle stand on its head facing into the breeze?",
+   "choices": [
+    "To catch fog droplets on its back",
+    "To cool its body in the sun",
+    "To find detritus on the sand",
+    "To escape from lizards"
+   ],
+   "answer": "It stands on its head facing into the breeze so wind-driven fog passes over its shell and droplets roll toward its mouth.",
+   "src": "How the water reaches its mouth"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The beetle collects drinking water from fog using bumps and troughs on its back.",
+    "It lives on Namib dunes and feeds on detritus blown onto the sand.",
+    "Its shell has inspired water-gathering materials, but none are in wide use yet."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:57:35",
+  "tries": 1
+ }
+}

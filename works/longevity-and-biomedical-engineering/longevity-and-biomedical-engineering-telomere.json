@@ -1,0 +1,27 @@
+{
+ "id": "longevity-and-biomedical-engineering-telomere",
+ "title": "Telomere",
+ "path": [
+  "Longevity and Biomedical Engineering",
+  "Telomere"
+ ],
+ "tier": "normal",
+ "markdown": "Telomeres are repeating DNA sequences at the ends of linear chromosomes that protect genetic material during cell division. They shorten each time a cell divides, acting as a molecular clock that limits how many times a cell can reproduce. This link between telomere length and cell ageing makes them central to research on ageing and disease.\n\n## Structure and function\n\nTelomeres consist of short DNA sequences repeated many times. In humans the repeating unit is TTAGGG, and the strand runs thousands of repeats long. A protein complex called shelterin binds to these repeats and folds the end back into a loop called a t-loop, hiding the chromosome tip from the cell's repair machinery. Without this cap, the cell would mistake the end for a broken strand and try to fuse it to another chromosome. Telomeres therefore keep each chromosome separate and stable through repeated divisions.\n\n## Shortening with division\n\nWhen a cell copies its DNA before dividing, the enzyme that builds the new strand cannot finish the very end of the lagging strand. This is known as the end-replication problem, and it removes a small number of repeats with every division. Human telomeres start at roughly 10 to 15 kilobases in early life and fall by about 50 to 100 base pairs per division in many cell types. When they become too short, the cell stops dividing and enters senescence, or dies. Cells that divide often, such as skin and blood cells, show this limit most clearly.\n\n## Telomerase and immortal cells\n\nTelomerase is an enzyme that adds telomeric repeats back onto chromosome ends, counteracting shortening. It contains an RNA template that matches the telomere sequence and a protein subunit that builds DNA. Telomerase is active in embryonic cells and in stem cells, but it is switched off in most adult body tissues. Cancer cells often reactivate telomerase, allowing them to divide without limit. Some cancers instead use a recombination-based mechanism called ALT to maintain telomeres without telomerase.\n\n## Telomeres and ageing\n\nStudies have found that people with shorter telomeres in white blood cells tend to have higher risks of cardiovascular disease and some conditions linked to ageing. Rare inherited disorders caused by telomerase gene mutations, such as dyskeratosis congenita, produce premature ageing symptoms including bone marrow failure and lung scarring. Whether telomere shortening drives ageing in the whole body, or simply marks it, remains debated. Lifestyle factors such as smoking and chronic stress have been associated with faster shortening, though the size of the effect varies between studies.\n\n## Measuring telomeres\n\nResearchers measure telomere length by extracting DNA from blood or tissue and comparing the telomere signal to a single-copy gene. The most common method is quantitative PCR, which reports a relative ratio rather than an exact number of bases. Other techniques, such as Southern blotting and single telomere length analysis, give more detail but require more DNA and take longer. Results can differ between laboratories and between cell types, so telomere length is not yet used as a routine clinical test for ageing.",
+ "related": [
+  "Ageing",
+  "Cell Biology",
+  "Senescence",
+  "Senolytic",
+  "Jeanne Calment",
+  "Aubrey de Grey"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/science-method",
+ "created": "2026-12-28 00:30:01",
+ "gate_problems": []
+}

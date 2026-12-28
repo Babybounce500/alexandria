@@ -1,0 +1,26 @@
+{
+ "id": "board-and-card-games-bagh-chal",
+ "title": "Bagh-Chal",
+ "path": [
+  "Board and Card Games",
+  "Ancient and Traditional Boards",
+  "Bagh-Chal"
+ ],
+ "tier": "normal",
+ "markdown": "Bagh-chal is a two-player board game from Nepal in which four tigers hunt twenty goats across a grid of lines. One side moves the tigers, trying to capture goats by jumping over them, while the other side moves the goats to block the tigers' paths. The name means \"tiger's move\" in Nepali, and the game is still played in villages and towns across the country.\n\n## The board and the pieces\n\nThe board is drawn as a five-by-five grid of points joined by horizontal, vertical and diagonal lines, with four diagonal lines crossing from corner to corner. Players use twenty small stones or seeds for the goats and four larger pieces for the tigers, often coins or pebbles of a different colour. At the start, the four tigers sit on the four corner points of the board, while all twenty goats wait off the board to be entered one by one. The goat player moves first, placing a goat on any empty point, and the tiger player then moves a tiger along a line to an adjacent empty point.\n\n## How the game is played\n\nOnce all twenty goats are on the board, the goat player moves one goat per turn to an adjacent empty point along a line. A tiger captures a goat by jumping over it to the empty point immediately beyond, exactly as in draughts, and only one capture may be made in a single move. Tigers may not jump over other tigers, and goats may not jump at all. The goat side wins if it blocks every tiger so that none can move; the tiger side wins if it captures enough goats that the remaining goats cannot surround and immobilise all four tigers. Captured goats are removed from the board and do not return.\n\n## Where it is played\n\nBagh-chal is played across Nepal, especially in the hills and the Kathmandu Valley, and boards are often scratched into stone or earth rather than made from wood. It belongs to the same family of hunt games as fox and geese, in which a small number of powerful pieces chase a larger number of weaker pieces that win by crowding them in. Older Nepali players often teach children by drawing the grid with chalk on a courtyard floor, and the game needs no manufactured set, which helps explain why it has survived without commercial production. Related hunt games appear in South Asia under other names, but the twenty-against-four arrangement is the form most closely tied to Nepal.\n\n## What the game shows\n\nThe game models a real imbalance: four strong predators against many weak prey, where the prey win not by killing but by cooperation and crowding. Goats must advance carefully, since a tiger can capture any goat that stands next to an empty landing point, while tigers must force open lines before the goats complete a wall. Because the goat side moves first and has more pieces, beginners often assume it has the advantage, but experienced tiger players can pick off isolated goats one by one. The game ends when one side has no legal move or too few pieces to continue, and draws are rare.",
+ "related": [
+  "Fox and Geese (Game)",
+  "Alquerque",
+  "Fanorona",
+  "Surakarta (Game)"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:36:35",
+ "gate_problems": []
+}

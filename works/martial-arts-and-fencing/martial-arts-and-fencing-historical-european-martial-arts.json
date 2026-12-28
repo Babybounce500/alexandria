@@ -1,0 +1,27 @@
+{
+ "id": "martial-arts-and-fencing-historical-european-martial-arts",
+ "title": "Historical European Martial Arts",
+ "path": [
+  "Martial Arts and Fencing",
+  "Fencing and Ideas",
+  "Historical European Martial Arts"
+ ],
+ "tier": "normal",
+ "markdown": "Historical European martial arts are combat systems from Europe whose techniques survive mainly in written and illustrated manuals, rather than in an unbroken line of teaching. Practitioners study these sources to reconstruct how people fought with swords, polearms, daggers and unarmed grappling between the late Middle Ages and the early modern period. The term distinguishes the field from modern sport fencing and from Asian martial arts, though both share the idea of codified combat.\n\n## The manuals as sources\n\nThe surviving texts are called fechtbücher, a German word meaning fight books. One of the earliest is Royal Armouries Ms. I.33, a Latin and German manuscript from around 1300 that teaches sword and buckler combat with paired illustrations of guards, strikes and counters. Later masters such as Johannes Liechtenauer in the fourteenth century and Fiore dei Liberi in the fifteenth wrote verses and pictures describing longsword, spear, dagger and armoured fighting. These manuals were made for students and patrons, not for modern readers, so they assume knowledge that is now missing. Reconstructing them means comparing images with the text, testing movements with safe weapons, and deciding which details matter.\n\n## A worked example: the master cut\n\nA longsword lesson from the German tradition often begins with the oberhau, a descending strike from the right shoulder. The attacker steps forward with the left foot, turns the hips, and brings the blade down along a diagonal line toward the opponent's head or shoulder. The defender may parry with the strong part of the blade near the hilt, then riposte with a thrust to the face or chest. The manuals describe this exchange in short verses, but they do not say how hard to strike or how far to step. Modern students fill those gaps by drilling the sequence repeatedly with blunt steel, watching whether the parry actually covers the line and whether the riposte lands without leaving the attacker exposed.\n\n## From revival to clubs\n\nInterest in the old manuals revived in the late twentieth century, when scholars and fencers began transcribing and translating texts that had sat in libraries for centuries. Groups formed in cities across Europe and North America to practise the reconstructed techniques, first with wooden wasters and later with steel simulators designed to bend safely. Events now include tournaments judged on hits and form, as well as academic symposia on manuscript interpretation. The revival differs from historical re-enactment because its goal is to recover a fighting method, not to recreate a period costume or battle.\n\n## Three schools compared\n\nThe German school, associated with Liechtenauer, emphasises windings, where fighters bind blades and work for leverage from the bind, and it treats the longsword as the central weapon. The Italian school, represented by Fiore dei Liberi and later by Achille Marozzo, organises teaching by weapon pairs and gives equal weight to spear, pollaxe and dagger alongside the sword. The Spanish tradition known as destreza, developed by Jerónimo Sánchez de Carranza in the sixteenth century, adds geometry and circles to footwork, presenting fencing as a mathematical art. All three used manuals, but they differ in how much they rely on verse, diagrams and formal theory.\n\n## Criticism and open questions\n\nCritics note that no manual records the speed, force or intent of a real fight, so every reconstruction involves guesswork. Some techniques may have been stage combat or judicial duel display rather than battlefield practice, and the manuscripts were written for a small elite, not for common soldiers. Safety rules in modern tournaments also change the art, because thrusts to the throat or strikes with the hilt are banned or limited. Scholars still debate whether a single master's text represents a widespread system or one teacher's personal method, and how much of the original oral instruction has been lost.",
+ "related": [
+  "Martial Arts and Fencing",
+  "Royal Armouries Ms. I.33",
+  "Academic Fencing",
+  "Kata",
+  "Marquess of Queensberry Rules"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 23:56:34",
+ "gate_problems": []
+}

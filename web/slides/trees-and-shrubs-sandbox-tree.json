@@ -1,0 +1,174 @@
+{
+ "v": 1,
+ "id": "trees-and-shrubs-sandbox-tree",
+ "title": "Sandbox Tree",
+ "hook": "A tree whose fruit dries in the sun until it explodes, flinging seeds across the forest floor with a loud crack.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "30 metres",
+     "label": "maximum height of the tree"
+    },
+    {
+     "value": "half a metre",
+     "label": "maximum trunk thickness"
+    },
+    {
+     "value": "five centimetres",
+     "label": "width of the woody capsule"
+    },
+    {
+     "value": "15 metres",
+     "label": "distance seeds are thrown"
+    },
+    {
+     "value": "Florida to Brazil",
+     "label": "native range across the Americas"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Appearance and growth",
+   "bullets": [
+    {
+     "term": "height",
+     "text": "The tree can reach about 30 metres in height."
+    },
+    {
+     "term": "spines",
+     "text": "Dark conical spines cover the bark and deter animals from climbing."
+    },
+    {
+     "term": "leaves",
+     "text": "The leaves are broad, heart-shaped and arranged alternately."
+    },
+    {
+     "term": "fruit",
+     "text": "The fruit is a woody capsule about five centimetres across."
+    }
+   ],
+   "src": "Appearance and growth"
+  },
+  {
+   "type": "process",
+   "title": "How the fruit bursts",
+   "steps": [
+    {
+     "head": "Drying",
+     "text": "Woody walls lose moisture and contract."
+    },
+    {
+     "head": "Tension",
+     "text": "Segments pull against one another until the capsule fractures."
+    },
+    {
+     "head": "Bursting",
+     "text": "The capsule splits explosively along its seams."
+    },
+    {
+     "head": "Dispersal",
+     "text": "Seeds are thrown as far as 15 metres from the parent tree."
+    }
+   ],
+   "src": "How the fruit bursts"
+  },
+  {
+   "type": "bullets",
+   "title": "Habitat and neighbours",
+   "bullets": [
+    {
+     "term": "habitat",
+     "text": "The tree grows in tropical lowland forests near rivers and clearings."
+    },
+    {
+     "term": "range",
+     "text": "It is found from southern Florida and Mexico to northern South America and the Caribbean."
+    },
+    {
+     "term": "neighbours",
+     "text": "Ants carry seeds, while agoutis and rodents may eat them."
+    },
+    {
+     "term": "limits",
+     "text": "The tree does not tolerate prolonged flooding or cold."
+    }
+   ],
+   "src": "Habitat and neighbours"
+  },
+  {
+   "type": "bullets",
+   "title": "People and the tree",
+   "bullets": [
+    {
+     "term": "sap",
+     "text": "Indigenous peoples used the sap to coat arrow tips and stun fish."
+    },
+    {
+     "term": "wood",
+     "text": "The wood has been carved for light objects such as boxes."
+    },
+    {
+     "term": "name",
+     "text": "The name comes from filling hollowed fruit with sand to blot wet ink."
+    },
+    {
+     "term": "danger",
+     "text": "The sap causes severe irritation and ingestion can be fatal."
+    }
+   ],
+   "src": "People and the tree"
+  },
+  {
+   "type": "compare",
+   "title": "Names and confusion",
+   "columns": [
+    {
+     "head": "Sandbox tree",
+     "points": [
+      "Fruit bursts explosively",
+      "Name crepitans means crackling"
+     ]
+    },
+    {
+     "head": "Cannonball tree",
+     "points": [
+      "Fruits fall intact",
+      "Does not explode"
+     ]
+    }
+   ],
+   "src": "Names and confusion"
+  },
+  {
+   "type": "quiz",
+   "question": "What causes the sandbox tree fruit to burst open?",
+   "choices": [
+    "Heat from the sun",
+    "Drying and contracting woody walls",
+    "Animals breaking the capsule",
+    "Flame inside the fruit"
+   ],
+   "answer": "The fruit bursts because its woody walls lose moisture and contract, creating tension until the capsule fractures along its seams.",
+   "src": "How the fruit bursts"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The sandbox tree grows tall with spiny bark and explosive fruit.",
+    "Its drying capsule throws seeds up to 15 metres away.",
+    "Every part of the tree contains poisonous sap."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:19:39",
+  "tries": 1
+ }
+}

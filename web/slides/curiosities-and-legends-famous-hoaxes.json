@@ -1,0 +1,285 @@
+{
+ "v": 1,
+ "id": "curiosities-and-legends-famous-hoaxes",
+ "title": "Famous Hoaxes",
+ "hook": "Famous hoaxes are deliberate deceptions presented as genuine discoveries, events, or artifacts that gained widespread public attention before being exposed",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1912",
+     "label": "In , amateur archaeologist Charles Dawson"
+    },
+    {
+     "value": "1953",
+     "label": "In , researchers Kenneth Oakley, Wilfrid"
+    },
+    {
+     "value": "1917",
+     "label": "In , cousins Elsie Wright and"
+    },
+    {
+     "value": "1920",
+     "label": "The Strand Magazine in as evidence of supernatural beings"
+    },
+    {
+     "value": "1983",
+     "label": "In , Wright and Griffiths admitted"
+    }
+   ],
+   "narration": "Famous hoaxes are deliberate deceptions presented as genuine discoveries, events, or artifacts that gained widespread public attention before being exposed. Unlike frauds committed for private financial gain, hoaxes often aim to fool experts, generate publicity, make a satirical point, or expose credulity in institutions such as science, journalism, or the art market."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Famous Hoaxes",
+   "text": "Famous hoaxes are deliberate deceptions presented as genuine discoveries, events, or artifacts that gained widespread public attention before being exposed",
+   "src": "",
+   "narration": "Famous hoaxes are deliberate deceptions presented as genuine discoveries, events, or artifacts that gained widespread public attention before being exposed. Unlike frauds committed for private financial gain, hoaxes often aim to fool experts, generate publicity, make a satirical point, or expose credulity in institutions such as science, journalism, or the art market."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1912",
+     "what": "In 1912, amateur archaeologist Charles Dawson announced the discovery of fossilized skull and jaw fragments in a gravel…"
+    },
+    {
+     "when": "1953",
+     "what": "In 1953, researchers Kenneth Oakley, Wilfrid Le Gros Clark, and Joseph Weiner demonstrated through fluorine dating and microscopic…"
+    },
+    {
+     "when": "1917",
+     "what": "In 1917, cousins Elsie Wright and Frances Griffiths, living in Cottingley near Bradford, England…"
+    },
+    {
+     "when": "1920",
+     "what": "They came to the attention of writer Arthur Conan Doyle, who published them in The Strand Magazine in…"
+    },
+    {
+     "when": "1983",
+     "what": "In 1983, Wright and Griffiths admitted that four of the five images were faked using cardboard cutouts copied…"
+    },
+    {
+     "when": "1869",
+     "what": "In 1869, workers digging a well behind a farm in Cardiff, New York…"
+    }
+   ],
+   "narration": "Famous hoaxes are deliberate deceptions presented as genuine discoveries, events, or artifacts that gained widespread public attention before being exposed. Unlike frauds committed for private financial gain, hoaxes often aim to fool experts, generate publicity, make a satirical point, or expose credulity in institutions such as science, journalism, or the art market."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Famous",
+     "text": "Famous hoaxes are deliberate deceptions presented as genuine discoveries, events, or artifacts that gained widespread public attention before being exposed"
+    },
+    {
+     "term": "committed",
+     "text": "Unlike frauds committed for private financial gain, hoaxes often aim to fool experts, generate publicity, make a satirical point…"
+    },
+    {
+     "term": "established",
+     "text": "Some were revealed within days; others persisted for decades and shaped scholarly debates before their falsehood was established"
+    }
+   ],
+   "src": "",
+   "narration": "Famous hoaxes are deliberate deceptions presented as genuine discoveries, events, or artifacts that gained widespread public attention before being exposed. Unlike frauds committed for private financial gain, hoaxes often aim to fool experts, generate publicity, make a satirical point, or expose credulity in institutions such as science, journalism, or the art market."
+  },
+  {
+   "type": "bullets",
+   "title": "The Piltdown Man",
+   "bullets": [
+    {
+     "term": "Charles Dawson",
+     "text": "In 1912, amateur archaeologist Charles Dawson announced the discovery of fossilized skull and jaw fragments in a gravel pit at Piltdown, Sussex…"
+    },
+    {
+     "term": "human-like",
+     "text": "The remains, presented as a missing link between apes and humans, combined a human-like cranium with an ape-like jaw and were dated…"
+    },
+    {
+     "term": "Prominent",
+     "text": "Prominent scientists, including Arthur Smith Woodward of the British Museum, endorsed the find, and Piltdown Man became a cornerstone of British paleoanthropology…"
+    },
+    {
+     "term": "Doubts",
+     "text": "Doubts grew as more hominid fossils were discovered elsewhere that did not match the Piltdown morphology"
+    }
+   ],
+   "src": "The Piltdown Man",
+   "narration": "In 1912, amateur archaeologist Charles Dawson announced the discovery of fossilized skull and jaw fragments in a gravel pit at Piltdown, Sussex, England. The remains, presented as a missing link between apes and humans, combined a human-like cranium with an ape-like jaw and were dated by their discoverers to the early Pleistocene."
+  },
+  {
+   "type": "bullets",
+   "title": "The Cottingley Fairies",
+   "bullets": [
+    {
+     "term": "Elsie Wright and Frances Griffiths",
+     "text": "In 1917, cousins Elsie Wright and Frances Griffiths, living in Cottingley near Bradford, England…"
+    },
+    {
+     "term": "borrowed",
+     "text": "The images, taken with a borrowed camera, depicted small winged figures among foliage"
+    },
+    {
+     "term": "Arthur Conan Doyle",
+     "text": "They came to the attention of writer Arthur Conan Doyle, who published them in The Strand Magazine in 1920 as evidence of…"
+    },
+    {
+     "term": "Photographic",
+     "text": "Photographic experts were divided, with some suggesting double exposure or cutouts"
+    }
+   ],
+   "src": "The Cottingley Fairies",
+   "narration": "In 1917, cousins Elsie Wright and Frances Griffiths, living in Cottingley near Bradford, England, produced five photographs purporting to show themselves with fairies. The images, taken with a borrowed camera, depicted small winged figures among foliage."
+  },
+  {
+   "type": "bullets",
+   "title": "The Cardiff Giant",
+   "bullets": [
+    {
+     "term": "Cardiff",
+     "text": "In 1869, workers digging a well behind a farm in Cardiff, New York, uncovered a stone figure more than three meters long…"
+    },
+    {
+     "term": "George Hull",
+     "text": "Its owner, George Hull, had commissioned the statue from a Chicago stonecutter, had it aged with acid…"
+    },
+    {
+     "term": "Geologists",
+     "text": "Geologists quickly noted that the figure was carved from gypsum and showed tool marks inconsistent with fossilization"
+    },
+    {
+     "term": "Hull",
+     "text": "Hull confessed to the hoax in December 1869, explaining that he had devised it partly to mock literalist interpretations of biblical giants"
+    }
+   ],
+   "src": "The Cardiff Giant",
+   "narration": "In 1869, workers digging a well behind a farm in Cardiff, New York, uncovered a stone figure more than three meters long, carved to resemble a petrified human."
+  },
+  {
+   "type": "bullets",
+   "title": "The Hitler Diaries",
+   "bullets": [
+    {
+     "term": "German",
+     "text": "In 1983, the German news magazine Stern published excerpts from sixty volumes purporting to be the private diaries of Adolf Hitler…"
+    },
+    {
+     "term": "authenticated",
+     "text": "The manuscripts had been offered by an antiquarian dealer and authenticated by several handwriting experts and historians before publication…"
+    },
+    {
+     "term": "Within",
+     "text": "Within weeks, forensic analysis by the Federal Archives in West Germany showed that the paper and ink contained modern materials unavailable during…"
+    },
+    {
+     "term": "Konrad Kujau",
+     "text": "The forger, Konrad Kujau, a Stuttgart dealer in Nazi memorabilia, was convicted and imprisoned"
+    }
+   ],
+   "src": "The Hitler Diaries",
+   "narration": "In 1983, the German news magazine Stern published excerpts from sixty volumes purporting to be the private diaries of Adolf Hitler, covering the years 1932 to 1945."
+  },
+  {
+   "type": "bullets",
+   "title": "The Sokal Affair",
+   "bullets": [
+    {
+     "term": "New York University",
+     "text": "In 1996, New York University physicist Alan Sokal submitted an article titled \"Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity\"…"
+    },
+    {
+     "term": "conclusions",
+     "text": "The paper argued that physical reality was a social construct and cited quantum physics to support postmodern political conclusions"
+    },
+    {
+     "term": "Spring",
+     "text": "It was published in the journal's Spring/Summer issue without peer review"
+    },
+    {
+     "term": "Sokal",
+     "text": "Sokal then revealed in Lingua Franca that the article was a hoax, composed of deliberate nonsense and jargon intended to test whether…"
+    }
+   ],
+   "src": "The Sokal Affair",
+   "narration": "In 1996, New York University physicist Alan Sokal submitted an article titled \"Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity\" to the cultural studies journal Social Text."
+  },
+  {
+   "type": "bullets",
+   "title": "The Tasaday",
+   "bullets": [
+    {
+     "term": "Philippine",
+     "text": "In 1971, a Philippine government official announced the discovery of a small group of people living in caves in the rainforest of…"
+    },
+    {
+     "term": "anthropologists",
+     "text": "The Tasaday were visited by journalists, anthropologists, and celebrities, and were presented as a living example of prehistoric humanity under the protection…"
+    },
+    {
+     "term": "Tasaday",
+     "text": "After Marcos was deposed in 1986, journalists returned to the area and found the Tasaday wearing ordinary clothing and living in nearby…"
+    },
+    {
+     "term": "Critics",
+     "text": "Critics, including anthropologists who had visited earlier, argued that the group had been coached or coerced into performing a primitive lifestyle for…"
+    }
+   ],
+   "src": "The Tasaday",
+   "narration": "In 1971, a Philippine government official announced the discovery of a small group of people living in caves in the rainforest of Mindanao, described as Stone Age hunter-gatherers who had had no contact with the outside world."
+  },
+  {
+   "type": "bullets",
+   "title": "The Great Moon Hoax",
+   "bullets": [
+    {
+     "term": "New York Sun",
+     "text": "In 1835, the New York Sun published a series of six articles claiming that astronomer John Herschel…"
+    },
+    {
+     "term": "illustrations",
+     "text": "The articles described lunar forests, oceans, beaches, and winged humanoid creatures called \"man-bats,\" accompanied by illustrations"
+    },
+    {
+     "term": "newspaper's",
+     "text": "The series greatly increased the newspaper's circulation"
+    },
+    {
+     "term": "Herschel",
+     "text": "Herschel was conducting genuine astronomical observations in South Africa at the time but had made no such discoveries"
+    }
+   ],
+   "src": "The Great Moon Hoax",
+   "narration": "In 1835, the New York Sun published a series of six articles claiming that astronomer John Herschel, observing from the Cape of Good Hope, had discovered life on the Moon through a powerful new telescope."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: In ____, amateur archaeologist Charles Dawson announced the discovery of fossilized skull and jaw fragments in a gravel pit at Piltdown, Sussex, England.",
+   "answer": "1912 - In 1912, amateur archaeologist Charles Dawson announced the discovery of fossilized skull and jaw fragments in a gravel pit at Piltdown, Sussex, England",
+   "src": "The Piltdown Man",
+   "narration": "In 1912, amateur archaeologist Charles Dawson announced the discovery of fossilized skull and jaw fragments in a gravel pit at Piltdown, Sussex, England. The remains, presented as a missing link between apes and humans, combined a human-like cranium with an ape-like jaw and were dated by their discoverers to the early Pleistocene."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Famous hoaxes are deliberate deceptions presented as genuine discoveries, events, or artifacts that gained widespread public attention before being exposed",
+    "In 1912, amateur archaeologist Charles Dawson announced the discovery of fossilized skull and jaw fragments in a gravel pit at Piltdown, Sussex…",
+    "In 1917, cousins Elsie Wright and Frances Griffiths, living in Cottingley near Bradford, England…"
+   ],
+   "narration": "Famous hoaxes are deliberate deceptions presented as genuine discoveries, events, or artifacts that gained widespread public attention before being exposed. Unlike frauds committed for private financial gain, hoaxes often aim to fool experts, generate publicity, make a satirical point, or expose credulity in institutions such as science, journalism, or the art market."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:15",
+  "tries": 0
+ }
+}

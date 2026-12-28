@@ -1,0 +1,229 @@
+{
+ "v": 1,
+ "id": "clean-energy-storage-and-grids-hornsdale-power-reserve",
+ "title": "Hornsdale Power Reserve",
+ "hook": "Hornsdale Power Reserve is a large lithium-ion battery storage facility near Jamestown in South Australia",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2017",
+     "label": "began operating in December"
+    },
+    {
+     "value": "100",
+     "label": "an initial capacity of megawatts and 129 megawatt-hours, it"
+    },
+    {
+     "value": "20 kilometres",
+     "label": "Hornsdale Wind Farm, about north of Jamestown in the"
+    },
+    {
+     "value": "100 days",
+     "label": "Construction took roughly , and the facility entered"
+    },
+    {
+     "value": "2020",
+     "label": "A expansion added about 50 megawatts"
+    }
+   ],
+   "narration": "Hornsdale Power Reserve is a large lithium-ion battery storage facility near Jamestown in South Australia. It was built by Tesla for Neoen and began operating in December 2017."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Hornsdale Power Reserve",
+   "text": "Hornsdale Power Reserve is a large lithium-ion battery storage facility near Jamestown in South Australia",
+   "src": "",
+   "narration": "Hornsdale Power Reserve is a large lithium-ion battery storage facility near Jamestown in South Australia. It was built by Tesla for Neoen and began operating in December 2017."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "2017",
+     "what": "It was built by Tesla for Neoen and began operating in December 2017"
+    },
+    {
+     "when": "2020",
+     "what": "A 2020 expansion added about 50 megawatts of capacity, bringing the total to roughly 150 megawatts"
+    },
+    {
+     "when": "2016",
+     "what": "In 2016 a statewide blackout left most of the state without power after storm damage tripped transmission lines…"
+    }
+   ],
+   "narration": "Hornsdale Power Reserve is a large lithium-ion battery storage facility near Jamestown in South Australia. It was built by Tesla for Neoen and began operating in December 2017."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Hornsdale Power Reserve",
+     "text": "Hornsdale Power Reserve is a large lithium-ion battery storage facility near Jamestown in South Australia"
+    },
+    {
+     "term": "Tesla",
+     "text": "It was built by Tesla for Neoen and began operating in December 2017"
+    },
+    {
+     "term": "100",
+     "text": "With an initial capacity of 100 megawatts and 129 megawatt-hours, it was then the world's largest battery of its kind"
+    },
+    {
+     "term": "Hornsdale Wind Farm",
+     "text": "It stores electricity from the Hornsdale Wind Farm and releases it to stabilise the state grid when supply and demand fall out…"
+    }
+   ],
+   "src": "",
+   "narration": "Hornsdale Power Reserve is a large lithium-ion battery storage facility near Jamestown in South Australia. It was built by Tesla for Neoen and began operating in December 2017."
+  },
+  {
+   "type": "bullets",
+   "title": "Site and construction",
+   "bullets": [
+    {
+     "term": "Hornsdale Wind Farm",
+     "text": "The reserve sits on land next to the Hornsdale Wind Farm, about 20 kilometres north of Jamestown in the Mid North region…"
+    },
+    {
+     "term": "Neoen",
+     "text": "Neoen, a French renewable-energy company, contracted Tesla to design and build the battery under an agreement signed in 2017"
+    },
+    {
+     "term": "Construction",
+     "text": "Construction took roughly 100 days, and the facility entered service on 1 December 2017"
+    },
+    {
+     "term": "Tesla Powerpack",
+     "text": "It used Tesla Powerpack units, each containing battery modules, inverters and control equipment housed in weatherproof enclosures"
+    }
+   ],
+   "src": "Site and construction",
+   "narration": "The reserve sits on land next to the Hornsdale Wind Farm, about 20 kilometres north of Jamestown in the Mid North region of South Australia."
+  },
+  {
+   "type": "bullets",
+   "title": "How it works",
+   "bullets": [
+    {
+     "term": "electricity",
+     "text": "The battery stores direct current electricity in lithium-ion cells and converts it to alternating current through power inverters when it is needed…"
+    },
+    {
+     "term": "temperature",
+     "text": "Its battery management system monitors temperature, voltage and charge level across thousands of individual cells to keep operation within safe limits"
+    },
+    {
+     "term": "disturbances",
+     "text": "The facility can respond to grid disturbances in milliseconds, far faster than conventional thermal power stations can ramp up or down"
+    },
+    {
+     "term": "generation",
+     "text": "It provides frequency control, absorbing surplus power when generation exceeds demand and injecting power when frequency drops"
+    }
+   ],
+   "src": "How it works",
+   "narration": "The battery stores direct current electricity in lithium-ion cells and converts it to alternating current through power inverters when it is needed on the grid."
+  },
+  {
+   "type": "bullets",
+   "title": "Grid events and role",
+   "bullets": [
+    {
+     "term": "South Australia",
+     "text": "South Australia relies heavily on wind and solar generation, which can vary with the weather"
+    },
+    {
+     "term": "2016",
+     "text": "In 2016 a statewide blackout left most of the state without power after storm damage tripped transmission lines and wind farms shut…"
+    },
+    {
+     "term": "Hornsdale",
+     "text": "Hornsdale was built partly to reduce the risk of similar events"
+    },
+    {
+     "term": "Since",
+     "text": "Since 2017 it has responded to numerous frequency disturbances, including trips at large coal and gas generators in other states"
+    }
+   ],
+   "src": "Grid events and role",
+   "narration": "South Australia relies heavily on wind and solar generation, which can vary with the weather. In 2016 a statewide blackout left most of the state without power after storm damage tripped transmission lines and wind farms shut down."
+  },
+  {
+   "type": "bullets",
+   "title": "Expansion and later years",
+   "bullets": [
+    {
+     "term": "Neoen",
+     "text": "In 2020 Neoen completed an expansion that increased the power capacity from 100 to about 150 megawatts while adding storage capacity"
+    },
+    {
+     "term": "Tesla",
+     "text": "The upgrade used the same site and connection point, with additional Tesla battery units installed alongside the original equipment"
+    },
+    {
+     "term": "expanded",
+     "text": "The expanded facility can store more energy and deliver it for longer periods, which improves its ability to manage extended periods of…"
+    },
+    {
+     "term": "incidents",
+     "text": "By the early 2020s the reserve had operated for several years without major safety incidents…"
+    }
+   ],
+   "src": "Expansion and later years",
+   "narration": "In 2020 Neoen completed an expansion that increased the power capacity from 100 to about 150 megawatts while adding storage capacity. The upgrade used the same site and connection point, with additional Tesla battery units installed alongside the original equipment."
+  },
+  {
+   "type": "bullets",
+   "title": "Comparable projects",
+   "bullets": [
+    {
+     "term": "Hornsdale",
+     "text": "Hornsdale was one of the first utility-scale lithium-ion batteries built to provide system-security services rather than only energy arbitrage"
+    },
+    {
+     "term": "California",
+     "text": "The Moss Landing Power Plant in California later opened with a larger capacity, and the Dinorwig Power Station in Wales provides pumped-hydro…"
+    },
+    {
+     "term": "Hornsdale",
+     "text": "Unlike Dinorwig, which needs a mountain reservoir and tunnels, Hornsdale can be built on flat land next to existing generation"
+    },
+    {
+     "term": "Other Australian",
+     "text": "Other Australian states have since commissioned large batteries, including facilities in Victoria and New South Wales…"
+    }
+   ],
+   "src": "Comparable projects",
+   "narration": "Hornsdale was one of the first utility-scale lithium-ion batteries built to provide system-security services rather than only energy arbitrage. The Moss Landing Power Plant in California later opened with a larger capacity, and the Dinorwig Power Station in Wales provides pumped-hydro storage on a comparable scale but uses water and gravity instead of chemical cells."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Neoen, a French renewable-energy company, contracted Tesla to design and build the battery under an agreement signed in ____.",
+   "answer": "2017 - Neoen, a French renewable-energy company, contracted Tesla to design and build the battery under an agreement signed in 2017",
+   "src": "Site and construction",
+   "narration": "The reserve sits on land next to the Hornsdale Wind Farm, about 20 kilometres north of Jamestown in the Mid North region of South Australia."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Hornsdale Power Reserve is a large lithium-ion battery storage facility near Jamestown in South Australia",
+    "The reserve sits on land next to the Hornsdale Wind Farm, about 20 kilometres north of Jamestown in the Mid North region…",
+    "The battery stores direct current electricity in lithium-ion cells and converts it to alternating current through power inverters when it is needed…"
+   ],
+   "narration": "Hornsdale Power Reserve is a large lithium-ion battery storage facility near Jamestown in South Australia. It was built by Tesla for Neoen and began operating in December 2017."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:00",
+  "tries": 0
+ }
+}

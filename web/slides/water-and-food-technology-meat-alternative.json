@@ -1,0 +1,173 @@
+{
+ "v": 1,
+ "id": "water-and-food-technology-meat-alternative",
+ "title": "Meat alternative",
+ "hook": "A meat alternative is a food made without animal flesh that imitates the taste, texture or appearance of meat",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Meat alternative",
+   "text": "A meat alternative is a food made without animal flesh that imitates the taste, texture or appearance of meat",
+   "src": "",
+   "narration": "A meat alternative is a food made without animal flesh that imitates the taste, texture or appearance of meat. Most versions are built from plants such as soybeans, wheat or peas, though some use fungi or cultured animal cells."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "alternative",
+     "text": "A meat alternative is a food made without animal flesh that imitates the taste, texture or appearance of meat"
+    },
+    {
+     "term": "versions",
+     "text": "Most versions are built from plants such as soybeans, wheat or peas, though some use fungi or cultured animal cells"
+    },
+    {
+     "term": "livestock",
+     "text": "They aim to give people a familiar meal while reducing reliance on livestock"
+    }
+   ],
+   "src": "",
+   "narration": "A meat alternative is a food made without animal flesh that imitates the taste, texture or appearance of meat. Most versions are built from plants such as soybeans, wheat or peas, though some use fungi or cultured animal cells."
+  },
+  {
+   "type": "bullets",
+   "title": "What goes into the mix",
+   "bullets": [
+    {
+     "term": "Plant-based",
+     "text": "Plant-based meat substitutes usually start with protein extracted from soybeans, peas, wheat or rice"
+    },
+    {
+     "term": "Soy",
+     "text": "Soy protein concentrate and wheat gluten, the sticky protein in wheat flour, can be kneaded into sheets that pull apart like muscle…"
+    },
+    {
+     "term": "Pea",
+     "text": "Pea protein holds water and fat, which helps a patty stay juicy when cooked"
+    },
+    {
+     "term": "Makers",
+     "text": "Makers add vegetable oils such as coconut or sunflower oil to carry flavour and create a sizzle in the pan"
+    }
+   ],
+   "src": "What goes into the mix",
+   "narration": "Plant-based meat substitutes usually start with protein extracted from soybeans, peas, wheat or rice. Soy protein concentrate and wheat gluten, the sticky protein in wheat flour, can be kneaded into sheets that pull apart like muscle fibre."
+  },
+  {
+   "type": "bullets",
+   "title": "How the texture is built",
+   "bullets": [
+    {
+     "term": "Extrusion",
+     "text": "Extrusion is the most common industrial method"
+    },
+    {
+     "term": "pressure",
+     "text": "A mixture of protein, water and oil is forced through a heated barrel under pressure, then through a die"
+    },
+    {
+     "term": "pressure",
+     "text": "The sudden drop in pressure makes the material expand into fibres, giving a chew similar to chicken breast or ground meat"
+    },
+    {
+     "term": "High-moisture",
+     "text": "High-moisture extrusion keeps more water in the product, producing a whole-muscle texture rather than crumbles"
+    }
+   ],
+   "src": "How the texture is built",
+   "narration": "Extrusion is the most common industrial method. A mixture of protein, water and oil is forced through a heated barrel under pressure, then through a die."
+  },
+  {
+   "type": "bullets",
+   "title": "From Buddhist kitchens to supermarkets",
+   "bullets": [
+    {
+     "term": "Buddhist",
+     "text": "Buddhist monasteries in China made mock meat from tofu and gluten as early as the sixth century, because monks avoided animal flesh"
+    },
+    {
+     "term": "John Harvey Kellogg",
+     "text": "In the late nineteenth century, John Harvey Kellogg, a physician in Battle Creek, Michigan…"
+    },
+    {
+     "term": "Commercial",
+     "text": "Commercial soy burgers appeared in American health-food stores in the 1970s"
+    },
+    {
+     "term": "Beyond Meat and Impossible Foods",
+     "text": "The modern wave began in the 2010s, when companies such as Beyond Meat and Impossible Foods reformulated plant protein to look and…"
+    }
+   ],
+   "src": "From Buddhist kitchens to supermarkets",
+   "narration": "Buddhist monasteries in China made mock meat from tofu and gluten as early as the sixth century, because monks avoided animal flesh. In the late nineteenth century, John Harvey Kellogg, a physician in Battle Creek, Michigan, sold peanut-based meat substitutes to patients at his sanitarium."
+  },
+  {
+   "type": "bullets",
+   "title": "Who buys them and why",
+   "bullets": [
+    {
+     "term": "Prices",
+     "text": "Prices for plant-based meat remain higher than for conventional ground beef in many countries…"
+    },
+    {
+     "term": "Flexitarians",
+     "text": "Flexitarians, people who eat meat sometimes but want to cut back, form the largest group"
+    },
+    {
+     "term": "Restaurants",
+     "text": "Restaurants use substitutes because they require no separate raw-meat preparation area and reduce the risk of cross-contamination"
+    },
+    {
+     "term": "School",
+     "text": "School caterers and hospital kitchens add them to menus to meet vegetarian or religious dietary rules"
+    }
+   ],
+   "src": "Who buys them and why",
+   "narration": "Prices for plant-based meat remain higher than for conventional ground beef in many countries, so regular buyers tend to be urban consumers with higher incomes."
+  },
+  {
+   "type": "bullets",
+   "title": "What comes next",
+   "bullets": [
+    {
+     "term": "Whole-cut",
+     "text": "Whole-cut steaks and fish fillets remain difficult to copy because animal muscle contains fat marbled through fibre in precise patterns"
+    },
+    {
+     "term": "printing",
+     "text": "Some makers use 3D food printing to place plant protein and fat in layers that imitate marbling"
+    },
+    {
+     "term": "Cultured",
+     "text": "Cultured meat grows animal cells in bioreactors, but it is not plant-based and remains expensive and limited to a few regulatory approvals"
+    },
+    {
+     "term": "Fermentation-derived",
+     "text": "Fermentation-derived proteins, made by microbes programmed to produce egg or milk proteins, are being blended into plant products to improve flavour"
+    }
+   ],
+   "src": "What comes next",
+   "narration": "Whole-cut steaks and fish fillets remain difficult to copy because animal muscle contains fat marbled through fibre in precise patterns. Some makers use 3D food printing to place plant protein and fat in layers that imitate marbling."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A meat alternative is a food made without animal flesh that imitates the taste, texture or appearance of meat",
+    "Plant-based meat substitutes usually start with protein extracted from soybeans, peas, wheat or rice",
+    "Extrusion is the most common industrial method"
+   ],
+   "narration": "A meat alternative is a food made without animal flesh that imitates the taste, texture or appearance of meat. Most versions are built from plants such as soybeans, wheat or peas, though some use fungi or cultured animal cells."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:55",
+  "tries": 0,
+  "noquiz": true
+ }
+}

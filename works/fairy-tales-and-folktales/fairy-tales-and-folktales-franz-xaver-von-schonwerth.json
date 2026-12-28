@@ -1,0 +1,28 @@
+{
+ "id": "fairy-tales-and-folktales-franz-xaver-von-schonwerth",
+ "title": "Franz Xaver von Schönwerth",
+ "path": [
+  "Fairy Tales and Folktales",
+  "Collectors and Research",
+  "Franz Xaver von Schönwerth"
+ ],
+ "tier": "normal",
+ "markdown": "Franz Xaver von Schönwerth (1810-1886) was a Bavarian lawyer and civil servant who collected fairy tales in the Upper Palatinate. His multi-volume work preserved stories from oral storytellers that had not appeared in earlier printed collections. Long overlooked beside the Brothers Grimm, his material resurfaced in the twenty-first century and changed what scholars know about nineteenth-century folk narrative in Bavaria.\n\n## A civil servant in Bavaria\n\nSchönwerth was born in Amberg in 1810 and trained in law at the University of Munich. He entered the Bavarian civil service and rose to a senior post in the government of the Upper Palatinate, based in Regensburg. His official duties took him across the region, where he met farmers, craftspeople and servants who still told stories in their own words. Unlike many collectors, he did not rewrite the tales into literary German but recorded them close to the speech he heard.\n\n## The Oberpfalz collection\n\nBetween 1857 and 1859 Schönwerth published three volumes under the title Aus der Oberpfalz, Sitten und Sagen, which means Customs and Legends from the Upper Palatinate. The books contain more than five hundred items, including fairy tales, local customs, riddles and descriptions of seasonal festivals. He named his informants where he could and noted the village where each story was told. The Brothers Grimm praised the work, and Jacob Grimm said he considered it the most accurate folk collection of its time. Still, the books sold poorly and soon went out of print.\n\n## Lost and found\n\nAfter Schönwerth died in Regensburg in 1886, his manuscripts passed into the city archive and were largely forgotten. In 2009 the German cultural researcher Erika Eichenseer found boxes of unpublished tales there. She edited a selection that appeared in 2010 as Prinzessin Bärenfell, or Princess Bearsfur, and a larger scholarly edition followed in 2015. The rediscovered stories include variants of familiar tale types as well as narratives unknown from other German collections, such as tales in which a girl escapes a witch by hiding inside a bear's skin.\n\n## How the tales differ\n\nSchönwerth's stories are often shorter and rougher than the polished tales of the Brothers Grimm. Magic appears without explanation, endings can be abrupt, and heroines sometimes act on their own rather than waiting to be rescued. One tale tells of a girl who marries a snake and later discovers he is a prince; another follows a youngest son who wins a princess by keeping silent through a night of terror. Because Schönwerth recorded what storytellers actually said, his versions preserve details that literary editors usually removed, including blunt speech and incidents that seem illogical by fairy-tale rules.\n\n## Why the collection matters\n\nThe rediscovery showed that nineteenth-century Bavaria still held a large body of oral narrative that had never reached print. Scholars now compare Schönwerth's variants with those collected by the Brothers Grimm, by Alexander Afanasyev in Russia and by other European collectors to trace how stories moved between regions. His work also demonstrates that a government official with no training in folklore could preserve material more faithfully than writers who reshaped tales for middle-class readers. The Oberpfalz collection is now treated as a primary source for the history of German oral storytelling.",
+ "related": [
+  "Brothers Grimm",
+  "Charles Perrault",
+  "Giambattista Basile",
+  "Alexander Afanasyev",
+  "Hans Christian Andersen",
+  "Fairy Tales and Folktales"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/person",
+ "created": "2026-12-27 23:46:18",
+ "gate_problems": []
+}

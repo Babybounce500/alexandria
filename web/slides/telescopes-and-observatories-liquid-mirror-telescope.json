@@ -1,0 +1,155 @@
+{
+ "v": 1,
+ "id": "telescopes-and-observatories-liquid-mirror-telescope",
+ "title": "Liquid-Mirror Telescope",
+ "hook": "A liquid-mirror telescope uses a pool of reflective liquid, usually mercury, spun at constant speed so that centrifugal force shapes its surface into a paraboloid…",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Liquid-Mirror Telescope",
+   "text": "A liquid-mirror telescope uses a pool of reflective liquid, usually mercury, spun at constant speed so that centrifugal force shapes its surface into a paraboloid, the ideal curve for focusing starlight",
+   "src": "",
+   "narration": "A liquid-mirror telescope uses a pool of reflective liquid, usually mercury, spun at constant speed so that centrifugal force shapes its surface into a paraboloid, the ideal curve for focusing starlight."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "liquid-mirror",
+     "text": "A liquid-mirror telescope uses a pool of reflective liquid, usually mercury, spun at constant speed so that centrifugal force shapes its surface…"
+    },
+    {
+     "term": "detector",
+     "text": "The liquid forms the primary mirror, while a camera or detector above it records the image"
+    },
+    {
+     "term": "Because",
+     "text": "Because the surface must stay perfectly horizontal, the telescope can only point straight up"
+    }
+   ],
+   "src": "",
+   "narration": "A liquid-mirror telescope uses a pool of reflective liquid, usually mercury, spun at constant speed so that centrifugal force shapes its surface into a paraboloid, the ideal curve for focusing starlight."
+  },
+  {
+   "type": "bullets",
+   "title": "How the mirror forms",
+   "bullets": [
+    {
+     "term": "container",
+     "text": "When a container of liquid spins around a vertical axis, the surface rises at the edge and dips in the middle until…"
+    },
+    {
+     "term": "paraboloid",
+     "text": "A paraboloid brings parallel rays of light to a single focus, which is exactly what a telescope mirror must do"
+    },
+    {
+     "term": "Mercury",
+     "text": "Mercury is the usual choice because it is liquid at room temperature, highly reflective…"
+    },
+    {
+     "term": "rotation",
+     "text": "The rotation speed must remain steady; any change alters the curve and blurs the image"
+    }
+   ],
+   "src": "How the mirror forms",
+   "narration": "When a container of liquid spins around a vertical axis, the surface rises at the edge and dips in the middle until it takes the shape of a paraboloid of revolution."
+  },
+  {
+   "type": "bullets",
+   "title": "What the instrument can see",
+   "bullets": [
+    {
+     "term": "liquid-mirror",
+     "text": "A liquid-mirror telescope is fixed in one direction, looking at the zenith…"
+    },
+    {
+     "term": "exposures",
+     "text": "As Earth turns, a narrow strip of sky passes overhead, and long exposures build up images of whatever drifts through that strip"
+    },
+    {
+     "term": "studying",
+     "text": "This makes the design useful for surveys rather than for studying single objects"
+    },
+    {
+     "term": "detector",
+     "text": "The detector sits above the mirror on a carriage that tracks the sky, keeping pace with the stars as they move across…"
+    }
+   ],
+   "src": "What the instrument can see",
+   "narration": "A liquid-mirror telescope is fixed in one direction, looking at the zenith, so it cannot be aimed at a chosen star or planet. As Earth turns, a narrow strip of sky passes overhead, and long exposures build up images of whatever drifts through that strip."
+  },
+  {
+   "type": "bullets",
+   "title": "Early attempts and the Large Zenith Telescope",
+   "bullets": [
+    {
+     "term": "Isaac Newton",
+     "text": "The idea is old: Isaac Newton noted in the eighteenth century that a spinning liquid would form a parabolic surface…"
+    },
+    {
+     "term": "Italian",
+     "text": "In the nineteenth century the Italian astronomer Ernesto Capocci proposed a mercury mirror, and the French scientist Émile Robert demonstrated a working…"
+    },
+    {
+     "term": "Large Zenith Telescope",
+     "text": "The modern era began in the 1990s with the Large Zenith Telescope near Vancouver, Canada"
+    },
+    {
+     "term": "revolutions",
+     "text": "Its six-metre mirror rotated at about ten revolutions per minute and used roughly seven litres of mercury"
+    }
+   ],
+   "src": "Early attempts and the Large Zenith Telescope",
+   "narration": "The idea is old: Isaac Newton noted in the eighteenth century that a spinning liquid would form a parabolic surface, but he had no way to keep the rotation steady enough for astronomy."
+  },
+  {
+   "type": "bullets",
+   "title": "Mercury, cost and limits",
+   "bullets": [
+    {
+     "term": "Mercury",
+     "text": "Mercury is a toxic metal, so the pool must be sealed and ventilated to protect workers and the environment"
+    },
+    {
+     "term": "conventional",
+     "text": "The mirror cannot be tilted, which rules out most conventional astronomy, and wind or vibration can ripple the surface and spoil an…"
+    },
+    {
+     "term": "instrument",
+     "text": "The instrument also needs a stable building with a roof that opens only above the fixed patch of sky"
+    },
+    {
+     "term": "attractive",
+     "text": "Despite these drawbacks, the low cost of a liquid mirror compared with a large glass mirror keeps the design attractive for wide-field…"
+    }
+   ],
+   "src": "Mercury, cost and limits",
+   "narration": "Mercury is a toxic metal, so the pool must be sealed and ventilated to protect workers and the environment. The mirror cannot be tilted, which rules out most conventional astronomy, and wind or vibration can ripple the surface and spoil an exposure."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: It operated from ____ to 2016 and produced images of distant galaxies and quasars.",
+   "answer": "2003 - It operated from 2003 to 2016 and produced images of distant galaxies and quasars",
+   "src": "Early attempts and the Large Zenith Telescope",
+   "narration": "The idea is old: Isaac Newton noted in the eighteenth century that a spinning liquid would form a parabolic surface, but he had no way to keep the rotation steady enough for astronomy."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A liquid-mirror telescope uses a pool of reflective liquid, usually mercury, spun at constant speed so that centrifugal force shapes its surface…",
+    "When a container of liquid spins around a vertical axis, the surface rises at the edge and dips in the middle until…",
+    "A liquid-mirror telescope is fixed in one direction, looking at the zenith…"
+   ],
+   "narration": "A liquid-mirror telescope uses a pool of reflective liquid, usually mercury, spun at constant speed so that centrifugal force shapes its surface into a paraboloid, the ideal curve for focusing starlight."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-27 21:26:26",
+  "tries": 3
+ }
+}

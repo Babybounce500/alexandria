@@ -1,0 +1,27 @@
+{
+ "id": "programming-languages-and-compilers-functional-programming",
+ "title": "Functional programming",
+ "path": [
+  "Programming Languages and Compilers",
+  "Functional programming"
+ ],
+ "tier": "normal",
+ "markdown": "Functional programming is a style of writing computer programs in which functions are treated as values and programs avoid changing stored data. It belongs to the family of declarative programming, where code describes what to compute rather than giving step-by-step orders. The approach traces back to the lambda calculus, a formal system developed by Alonzo Church in the 1930s, and to Lisp, one of the earliest programming languages, created by John McCarthy in the late 1950s.\n\n## Functions as values\n\nIn functional programming, a function can be passed to another function as an argument or returned as a result. A function that takes another function as input is called a higher-order function. For example, a program might define a function called apply-twice that takes a function f and a value x, then returns f(f(x)). If f adds one to a number, applying it twice to five produces seven. This works because the function itself is data, not merely a block of instructions to run. Languages such as Scheme, Haskell and OCaml support this directly, while mainstream languages including Python and JavaScript added similar features in later versions.\n\n## No changing state\n\nA core rule is that functions should not alter variables outside themselves or change their own inputs. Such functions are called pure. Given the same arguments, a pure function always returns the same result, and it has no side effects such as writing to memory or printing text. A function that adds two numbers is pure; a function that adds two numbers and then increments a global counter is not. Avoiding mutable state makes programs easier to test, because each piece can be checked in isolation. It also helps when many processors run at once, since no two parts of the program need to lock the same piece of memory.\n\n## Recursion instead of loops\n\nBecause variables are not reassigned, repetition is usually written as recursion, where a function calls itself with a smaller piece of data. To add the numbers in a list, a functional program might split the list into its first item and the rest, add the first item to the result of adding the rest, and stop when the list is empty. Many functional languages optimise a special form called tail recursion so that it uses no more memory than an ordinary loop. Haskell, Erlang and Clojure rely heavily on this pattern, while Lisp and Scheme made it central from their earliest implementations.\n\n## Languages and examples\n\nLisp, developed at the Massachusetts Institute of Technology in the late 1950s, was the first widely used language to treat functions as data. ML, designed by Robin Milner in the 1970s, added strong type inference, which lets the computer work out the types of values without the programmer writing them down. Haskell, named after the logician Haskell Curry, is a pure functional language in which even input and output are handled through special values rather than side effects. Erlang, created at Ericsson in the 1980s for telephone switches, uses functional programming inside lightweight processes that exchange messages. Clojure, a more recent language running on the Java virtual machine, emphasises immutable data structures.\n\n## Limits and misunderstandings\n\nFunctional programs can use more memory than imperative ones because they create new data instead of overwriting old data. Input and output, which inherently change the world outside the program, require special techniques such as monads in Haskell. The style is not the same as declarative programming in general: SQL is declarative but not functional, because it does not centre on functions as values. Nor does functional programming mean a program has no state at all; it means state is passed explicitly between functions rather than hidden in mutable variables.",
+ "related": [
+  "Declarative programming",
+  "Lisp (programming language)",
+  "Scheme (programming language)",
+  "Erlang (programming language)",
+  "Haskell (programming language)",
+  "Object-oriented programming"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-28 00:52:37",
+ "gate_problems": []
+}

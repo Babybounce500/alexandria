@@ -1,0 +1,157 @@
+{
+ "v": 1,
+ "id": "artificial-intelligence-agents-and-robotics-autonomous-vehicles",
+ "title": "Autonomous Vehicles",
+ "hook": "Autonomous vehicles sense their environment and operate with little or no human input.",
+ "slides": [
+  {
+   "type": "list",
+   "title": "Levels of automation",
+   "src": "Levels of automation",
+   "items": [
+    {
+     "label": "level zero",
+     "text": "No automation, where the human driver performs all tasks."
+    },
+    {
+     "label": "level one",
+     "text": "Driver assistance features such as adaptive cruise control."
+    },
+    {
+     "label": "level four",
+     "text": "Performs all driving functions within specific geographic areas."
+    },
+    {
+     "label": "level five",
+     "text": "Full automation under all road and environmental conditions."
+    }
+   ],
+   "narration": "SAE International's standard J3016, first published in 2014, defines six levels of driving automation. Level zero means no automation, where the human driver performs all tasks. Level one includes driver assistance features. Level four enables the vehicle to perform all driving functions within specific areas. Level five represents full automation."
+  },
+  {
+   "type": "timeline",
+   "title": "History",
+   "src": "History",
+   "events": [
+    {
+     "when": "1987",
+     "what": "Ernst Dickmanns's vision-guided Mercedes van drove on empty roads in Germany."
+    },
+    {
+     "when": "2004",
+     "what": "The DARPA Grand Challenge saw no vehicle finish the desert course."
+    },
+    {
+     "when": "2005",
+     "what": "Five vehicles finished, led by Stanford's Stanley."
+    },
+    {
+     "when": "2009",
+     "what": "Google began its self-driving car project."
+    }
+   ],
+   "narration": "Experiments began in the 1980s. In 1987 Ernst Dickmanns's vision-guided Mercedes van drove on empty roads in Germany. The DARPA Grand Challenge of 2004 saw no vehicle finish the desert course. In 2005 several vehicles finished the course. Google began its self-driving car project in 2009."
+  },
+  {
+   "type": "bullets",
+   "title": "Sensing and perception systems",
+   "src": "Sensing and perception systems",
+   "bullets": [
+    {
+     "term": "cameras",
+     "text": "Cameras capture visual information for recognizing traffic signs and pedestrians."
+    },
+    {
+     "term": "radar",
+     "text": "Radar emits radio waves to detect objects and measure their speed and distance."
+    },
+    {
+     "term": "lidar",
+     "text": "Lidar systems use laser pulses to generate three-dimensional maps."
+    },
+    {
+     "term": "sensor fusion",
+     "text": "Sensor fusion software combines data from these sources into one model."
+    }
+   ],
+   "narration": "Autonomous vehicles typically use a combination of sensors to perceive their surroundings. Cameras capture visual information for recognizing traffic signs and lane markings. Radar emits radio waves to detect objects and measure their speed. Lidar systems use laser pulses to generate three-dimensional maps. Sensor fusion software combines data from these sources."
+  },
+  {
+   "type": "definition",
+   "title": "Decision-making and control",
+   "src": "Decision-making and control",
+   "term": "edge cases",
+   "text": "Edge cases are unusual or rare traffic situations that remain a significant challenge.",
+   "narration": "Once the vehicle perceives its environment, planning algorithms determine an appropriate route. Edge cases are unusual or rare traffic situations. Developers use simulation environments to test vehicles against millions of virtual driving scenarios before deploying them on public roads."
+  },
+  {
+   "type": "bullets",
+   "title": "Testing and deployment",
+   "src": "Testing and deployment",
+   "bullets": [
+    {
+     "term": "proving grounds",
+     "text": "Autonomous vehicle testing has run on closed proving grounds in several regions."
+    },
+    {
+     "term": "ride-hailing",
+     "text": "Some companies operated limited ride-hailing services in designated areas."
+    },
+    {
+     "term": "shuttle",
+     "text": "Commercial deployment focused on shuttle services in controlled environments."
+    }
+   ],
+   "narration": "Autonomous vehicle testing has taken place on closed proving grounds and public roads. Some companies have operated limited ride-hailing services within designated areas. Commercial deployment has focused on shuttle services in controlled environments and freight transport on defined highway routes."
+  },
+  {
+   "type": "compare",
+   "title": "Safety, ethics, and regulation",
+   "src": "Safety, ethics, and regulation",
+   "columns": [
+    {
+     "head": "Proponents",
+     "points": [
+      "Autonomous vehicles could reduce collisions caused by human error."
+     ]
+    },
+    {
+     "head": "Critics",
+     "points": [
+      "Automated systems may fail in unexpected ways.",
+      "Responsibility after a collision is not always clear."
+     ]
+    }
+   ],
+   "narration": "Proponents argue that autonomous vehicles could reduce traffic collisions caused by human error. Critics note that automated systems may fail in unexpected ways. Responsibility in the event of a collision is not always clear. Cybersecurity is another concern for connected vehicles."
+  },
+  {
+   "type": "quiz",
+   "question": "Most new cars offer which level of driver assistance?",
+   "choices": [
+    "level 2",
+    "level 4",
+    "level 5"
+   ],
+   "answer": "Most new cars offer level 2 driver assistance, which requires constant supervision.",
+   "src": "Current status and outlook",
+   "narration": "This question tests the current status of automation. Most new cars offer level 2 driver assistance. That level allows steering and acceleration under certain conditions, while the human driver must remain ready to intervene."
+  },
+  {
+   "type": "summary",
+   "title": "Autonomous vehicles",
+   "points": [
+    "Autonomous vehicles combine sensors, computer vision, machine learning and control systems.",
+    "Level 4 robotaxi services operate without a driver inside defined areas.",
+    "Wider deployment depends on technical progress, regulation, public acceptance and infrastructure."
+   ],
+   "narration": "To sum up, autonomous vehicles combine sensors, computer vision, machine learning and control systems. Level 4 robotaxi services operate without a driver inside defined areas. Wider deployment depends on technical progress, regulation, public acceptance and infrastructure."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:10:16",
+  "tries": 1
+ }
+}

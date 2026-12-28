@@ -1,0 +1,225 @@
+{
+ "v": 1,
+ "id": "advanced-aerospace-and-propulsion-north-american-x-15",
+ "title": "North American X-15",
+ "hook": "The North American X-15 was a rocket-powered research aircraft flown between 1959 and 1968",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "15",
+     "label": "The North American X- was a rocket-powered research aircraft"
+    },
+    {
+     "value": "52",
+     "label": "aloft beneath a B- bomber, released at high altitude"
+    },
+    {
+     "value": "50 miles",
+     "label": "nineteen pilots flew above , the United States definition"
+    },
+    {
+     "value": "1,200",
+     "label": "strength at temperatures above degrees Fahrenheit"
+    },
+    {
+     "value": "57,000",
+     "label": "and produced up to pounds of thrust"
+    }
+   ],
+   "narration": "The North American X-15 was a rocket-powered research aircraft flown between 1959 and 1968. It was carried aloft beneath a B-52 bomber, released at high altitude, then propelled by its own rocket engine to the edge of space."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "North American X-15",
+   "text": "The North American X-15 was a rocket-powered research aircraft flown between 1959 and 1968",
+   "src": "",
+   "narration": "The North American X-15 was a rocket-powered research aircraft flown between 1959 and 1968. It was carried aloft beneath a B-52 bomber, released at high altitude, then propelled by its own rocket engine to the edge of space."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1959",
+     "what": "The North American X-15 was a rocket-powered research aircraft flown between 1959 and 1968"
+    },
+    {
+     "when": "1967",
+     "what": "Michael Adams died in November 1967 when his X-15 broke up during reentry after a control problem…"
+    },
+    {
+     "when": "1968",
+     "what": "Funding ended after the 199th flight in October 1968"
+    }
+   ],
+   "narration": "The North American X-15 was a rocket-powered research aircraft flown between 1959 and 1968. It was carried aloft beneath a B-52 bomber, released at high altitude, then propelled by its own rocket engine to the edge of space."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "15",
+     "text": "The North American X-15 was a rocket-powered research aircraft flown between 1959 and 1968"
+    },
+    {
+     "term": "B-52",
+     "text": "It was carried aloft beneath a B-52 bomber, released at high altitude, then propelled by its own rocket engine to the edge…"
+    },
+    {
+     "term": "Thirteen",
+     "text": "Thirteen of its nineteen pilots flew above 50 miles, the United States definition of space at the time"
+    }
+   ],
+   "src": "",
+   "narration": "The North American X-15 was a rocket-powered research aircraft flown between 1959 and 1968. It was carried aloft beneath a B-52 bomber, released at high altitude, then propelled by its own rocket engine to the edge of space."
+  },
+  {
+   "type": "bullets",
+   "title": "Airframe and engine",
+   "bullets": [
+    {
+     "term": "15",
+     "text": "The X-15 measured 50 feet long with a wingspan of 22 feet"
+    },
+    {
+     "term": "Inconel",
+     "text": "Its skin was made of Inconel X, a nickel-chromium alloy chosen because it retained strength at temperatures above 1,200 degrees Fahrenheit"
+    },
+    {
+     "term": "Reaction Motors XLR99",
+     "text": "The single Reaction Motors XLR99 rocket engine burned anhydrous ammonia and liquid oxygen and produced up to 57,000 pounds of thrust"
+    },
+    {
+     "term": "oxidizer",
+     "text": "Unlike a jet engine, which draws oxygen from the air, this engine carried its own oxidizer…"
+    }
+   ],
+   "src": "Airframe and engine",
+   "narration": "The X-15 measured 50 feet long with a wingspan of 22 feet. Its skin was made of Inconel X, a nickel-chromium alloy chosen because it retained strength at temperatures above 1,200 degrees Fahrenheit."
+  },
+  {
+   "type": "bullets",
+   "title": "Flight profile and control",
+   "bullets": [
+    {
+     "term": "B-52",
+     "text": "A B-52 mothership carried the X-15 to about 45,000 feet and released it at roughly 500 miles per hour"
+    },
+    {
+     "term": "90",
+     "text": "The pilot ignited the engine and climbed steeply, burning propellant for about 90 seconds"
+    },
+    {
+     "term": "reentering",
+     "text": "The aircraft then coasted upward in a ballistic arc before reentering the atmosphere and gliding to an unpowered landing on a dry…"
+    },
+    {
+     "term": "X-15",
+     "text": "At high altitude the aerodynamic surfaces had little effect, so the X-15 used small hydrogen-peroxide thrusters for pitch, yaw and roll"
+    }
+   ],
+   "src": "Flight profile and control",
+   "narration": "A B-52 mothership carried the X-15 to about 45,000 feet and released it at roughly 500 miles per hour. The pilot ignited the engine and climbed steeply, burning propellant for about 90 seconds."
+  },
+  {
+   "type": "bullets",
+   "title": "Pilots and flights",
+   "bullets": [
+    {
+     "term": "199",
+     "text": "The program made 199 flights with twelve pilots"
+    },
+    {
+     "term": "William Knight",
+     "text": "William Knight set the speed record of Mach 6.72, about 4,520 miles per hour, in October 1967"
+    },
+    {
+     "term": "Joseph Walker",
+     "text": "Joseph Walker reached the highest altitude, 354,200 feet, in August 1963, exceeding both the 50-mile boundary and the 100-kilometer Kármán line often…"
+    },
+    {
+     "term": "Eight",
+     "text": "Eight pilots earned astronaut wings for flights above 50 miles"
+    }
+   ],
+   "src": "Pilots and flights",
+   "narration": "The program made 199 flights with twelve pilots. William Knight set the speed record of Mach 6.72, about 4,520 miles per hour, in October 1967."
+  },
+  {
+   "type": "bullets",
+   "title": "Research results",
+   "bullets": [
+    {
+     "term": "aerodynamic",
+     "text": "The flights gathered data on aerodynamic heating, stability at hypersonic speeds and reentry behavior"
+    },
+    {
+     "term": "Engineers",
+     "text": "Engineers learned how the Inconel skin expanded and how hot gases flowed around the nose and wings at speeds above Mach 5"
+    },
+    {
+     "term": "Space Shuttle",
+     "text": "The results informed the design of the Space Shuttle, particularly its thermal protection tiles and its unpowered approach and landing"
+    },
+    {
+     "term": "15",
+     "text": "The X-15 also tested early reaction-control systems, the same principle later used by spacecraft to maneuver in orbit where wings and rudders…"
+    }
+   ],
+   "src": "Research results",
+   "narration": "The flights gathered data on aerodynamic heating, stability at hypersonic speeds and reentry behavior. Engineers learned how the Inconel skin expanded and how hot gases flowed around the nose and wings at speeds above Mach 5."
+  },
+  {
+   "type": "bullets",
+   "title": "End of the program",
+   "bullets": [
+    {
+     "term": "Funding",
+     "text": "Funding ended after the 199th flight in October 1968"
+    },
+    {
+     "term": "National Air and Space Museum",
+     "text": "Three aircraft were built; two survive in museums, one at the National Air and Space Museum in Washington and one at the…"
+    },
+    {
+     "term": "15",
+     "text": "The X-15 never became an operational aircraft or a space transport"
+    },
+    {
+     "term": "remained",
+     "text": "It remained a research tool, but it showed that a winged vehicle could fly to the edge of space and return to…"
+    }
+   ],
+   "src": "End of the program",
+   "narration": "Funding ended after the 199th flight in October 1968. Three aircraft were built; two survive in museums, one at the National Air and Space Museum in Washington and one at the United States Air Force Museum in Ohio."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: William Knight set the speed record of Mach 6.72, about 4,520 miles per hour, in October ____.",
+   "answer": "1967 - William Knight set the speed record of Mach 6.72, about 4,520 miles per hour, in October 1967",
+   "src": "Pilots and flights",
+   "narration": "The program made 199 flights with twelve pilots. William Knight set the speed record of Mach 6.72, about 4,520 miles per hour, in October 1967."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The North American X-15 was a rocket-powered research aircraft flown between 1959 and 1968",
+    "The X-15 measured 50 feet long with a wingspan of 22 feet",
+    "A B-52 mothership carried the X-15 to about 45,000 feet and released it at roughly 500 miles per hour"
+   ],
+   "narration": "The North American X-15 was a rocket-powered research aircraft flown between 1959 and 1968. It was carried aloft beneath a B-52 bomber, released at high altitude, then propelled by its own rocket engine to the edge of space."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:56",
+  "tries": 0
+ }
+}

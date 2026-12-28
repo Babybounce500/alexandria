@@ -1,0 +1,174 @@
+{
+ "v": 1,
+ "id": "economics-finance-business-investing-basics",
+ "title": "Investing Basics",
+ "hook": "Investing accepts some risk in pursuit of higher returns, while saving keeps money in low-risk accounts.",
+ "slides": [
+  {
+   "type": "list",
+   "title": "Asset Classes",
+   "items": [
+    {
+     "label": "Stocks",
+     "text": "Ownership shares in a corporation, with returns from price appreciation and dividends."
+    },
+    {
+     "label": "Bonds",
+     "text": "Debt instruments paying periodic interest and returning principal at maturity."
+    },
+    {
+     "label": "Cash equivalents",
+     "text": "Treasury bills and money market funds, valued for liquidity and stability."
+    },
+    {
+     "label": "Real estate",
+     "text": "Physical property or real estate investment trusts."
+    }
+   ],
+   "src": "Asset Classes",
+   "narration": "The primary asset classes include stocks, bonds, cash equivalents, real estate, and commodities. Stocks represent ownership shares in a corporation. Bonds are debt instruments that pay periodic interest. Cash equivalents are valued for liquidity and stability."
+  },
+  {
+   "type": "definition",
+   "title": "Risk and Return",
+   "term": "Risk",
+   "text": "The possibility that an investment's actual return will differ from its expected return.",
+   "src": "Risk and Return",
+   "narration": "Risk refers to the possibility that an actual return differs from the expected return. Generally, assets with higher expected returns exhibit greater volatility. Common measures include standard deviation and beta. Investors assess risk tolerance based on time horizon and financial goals."
+  },
+  {
+   "type": "bullets",
+   "title": "Diversification",
+   "bullets": [
+    {
+     "term": "Diversification",
+     "text": "Spreads investments across assets, sectors, industries, or geographic regions."
+    },
+    {
+     "term": "Systematic risk",
+     "text": "Diversification does not eliminate market-wide systematic risk."
+    },
+    {
+     "term": "Unsystematic risk",
+     "text": "Diversification can reduce unsystematic risk tied to individual companies."
+    }
+   ],
+   "src": "Diversification",
+   "narration": "Diversification spreads investments across different assets, sectors, industries, or regions. It does not eliminate market-wide risk, known as systematic risk. It can reduce unsystematic risk tied to individual companies. Mutual funds and exchange-traded funds offer diversified exposure."
+  },
+  {
+   "type": "compare",
+   "title": "Investment Vehicles",
+   "columns": [
+    {
+     "head": "Mutual funds",
+     "points": [
+      "Pool money from many investors",
+      "Managed by professionals"
+     ]
+    },
+    {
+     "head": "Exchange-traded funds",
+     "points": [
+      "Trade on exchanges like stocks",
+      "Often track indexes"
+     ]
+    }
+   ],
+   "src": "Investment Vehicles",
+   "narration": "Investors access markets through various vehicles. Mutual funds pool money from many investors to purchase a diversified portfolio managed by professionals. Exchange-traded funds trade on exchanges like stocks and often track indexes. Each vehicle differs in cost, liquidity, and tax treatment."
+  },
+  {
+   "type": "bullets",
+   "title": "Investment Accounts and Taxes",
+   "bullets": [
+    {
+     "term": "Taxable brokerage accounts",
+     "text": "No contribution limits, but gains, dividends, and interest are typically taxed."
+    },
+    {
+     "term": "Tax-advantaged accounts",
+     "text": "Defer or exempt taxes under specific rules and contribution limits."
+    },
+    {
+     "term": "Capital gains",
+     "text": "Categorized as short-term or long-term depending on the holding period."
+    }
+   ],
+   "src": "Investment Accounts and Taxes",
+   "narration": "Investment accounts are generally classified as taxable or tax-advantaged. Taxable brokerage accounts have no contribution limits. Tax-advantaged accounts defer or exempt taxes under specific rules. Capital gains are categorized as short-term or long-term depending on the holding period."
+  },
+  {
+   "type": "process",
+   "title": "Portfolio Management",
+   "steps": [
+    {
+     "head": "Selection",
+     "text": "Choosing and overseeing investments to meet specific objectives."
+    },
+    {
+     "head": "Allocation",
+     "text": "Asset allocation sets the proportion held in each asset class."
+    },
+    {
+     "head": "Rebalancing",
+     "text": "Restores the original allocation after assets drift from target weights."
+    }
+   ],
+   "src": "Portfolio Management",
+   "narration": "Portfolio management involves selecting and overseeing investments to meet specific objectives. Asset allocation determines the proportion of a portfolio in each asset class. Rebalancing restores the original allocation when assets drift from target weights. Investors may manage portfolios independently or delegate."
+  },
+  {
+   "type": "list",
+   "title": "Common Strategies",
+   "items": [
+    {
+     "label": "Value investing",
+     "text": "Focuses on securities believed to trade below their intrinsic worth."
+    },
+    {
+     "label": "Growth investing",
+     "text": "Targets companies expected to expand revenues or earnings above average."
+    },
+    {
+     "label": "Income investing",
+     "text": "Prioritizes regular cash flow through dividends or interest."
+    },
+    {
+     "label": "Dollar-cost averaging",
+     "text": "Invests fixed amounts at regular intervals regardless of market conditions."
+    }
+   ],
+   "src": "Common Strategies",
+   "narration": "Common investing strategies include value investing, growth investing, income investing, and index investing. Value investing focuses on securities believed to trade below their intrinsic worth. Dollar-cost averaging invests fixed amounts at regular intervals. The method can reduce the impact of short-term volatility."
+  },
+  {
+   "type": "quiz",
+   "question": "What is the relationship between risk and return?",
+   "choices": [
+    "Higher expected returns generally come with greater volatility and risk",
+    "Higher returns always come with lower risk",
+    "Risk and return are unrelated"
+   ],
+   "answer": "Assets with higher expected returns generally exhibit greater volatility and risk.",
+   "src": "Risk and Return",
+   "narration": "Generally, assets with higher expected returns exhibit greater volatility and risk. The relationship between risk and return is central to portfolio construction, and riskier assets may suit long-term objectives. Lower-risk assets may preserve capital for near-term needs."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Investing accepts risk in pursuit of higher returns over time.",
+    "Diversification reduces exposure to any single risk.",
+    "Asset allocation and rebalancing keep a portfolio aligned with its goals."
+   ],
+   "narration": "Investing involves allocating capital with the expectation of income or appreciation over time. Diversification reduces exposure to any single risk. Asset allocation and rebalancing keep a portfolio aligned with its goals."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:49:30",
+  "tries": 1
+ }
+}

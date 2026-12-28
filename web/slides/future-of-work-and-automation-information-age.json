@@ -1,0 +1,166 @@
+{
+ "v": 1,
+ "id": "future-of-work-and-automation-information-age",
+ "title": "Information Age",
+ "hook": "What made the late twentieth century the start of an Information Age?",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1947",
+     "label": "Bell Labs invents the transistor"
+    },
+    {
+     "value": "1969",
+     "label": "Defense Department begins funding ARPANET"
+    },
+    {
+     "value": "1989",
+     "label": "Tim Berners-Lee proposes the World Wide Web"
+    }
+   ],
+   "src": "From mainframes to networks",
+   "narration": "Bell Labs invented the transistor in 1947. The Department of Defense began funding ARPANET in 1969. Tim Berners-Lee proposed the World Wide Web at CERN in 1989."
+  },
+  {
+   "type": "timeline",
+   "title": "From mainframes to networks",
+   "events": [
+    {
+     "when": "1947",
+     "what": "Bell Labs invents the transistor, replacing bulky vacuum tubes"
+    },
+    {
+     "when": "late 1950s",
+     "what": "Integrated circuits pack many transistors onto a single slice of silicon"
+    },
+    {
+     "when": "1970s",
+     "what": "Companies such as Digital Equipment Corporation sell minicomputers to laboratories and businesses"
+    }
+   ],
+   "src": "From mainframes to networks",
+   "narration": "Bell Labs invented the transistor in 1947, replacing bulky vacuum tubes. Integrated circuits followed in the late 1950s. By the 1970s, Digital Equipment Corporation sold minicomputers to laboratories and businesses. These machines were still isolated."
+  },
+  {
+   "type": "process",
+   "title": "The internet and the web",
+   "steps": [
+    {
+     "head": "ARPANET",
+     "text": "The Department of Defense began funding ARPANET in 1969, linking several universities."
+    },
+    {
+     "head": "Packets",
+     "text": "The network used packet switching, which breaks messages into small blocks."
+    },
+    {
+     "head": "TCP/IP",
+     "text": "In 1983 ARPANET adopted TCP/IP, the standard that lets different networks join."
+    },
+    {
+     "head": "Web",
+     "text": "Tim Berners-Lee proposed the World Wide Web at CERN in 1989."
+    }
+   ],
+   "src": "The internet and the web",
+   "narration": "The Department of Defense began funding ARPANET in 1969. The network used packet switching, which breaks messages into small blocks. In 1983 ARPANET adopted TCP/IP. Tim Berners-Lee proposed the World Wide Web at CERN in 1989."
+  },
+  {
+   "type": "bullets",
+   "title": "How digital information moves",
+   "bullets": [
+    {
+     "term": "bits",
+     "text": "Information is encoded as bits, each representing either zero or one."
+    },
+    {
+     "term": "compression",
+     "text": "Compression algorithms shrink files by removing redundancy."
+    },
+    {
+     "term": "HTTP",
+     "text": "Protocols such as HTTP govern how browsers request pages from servers."
+    }
+   ],
+   "src": "How digital information moves",
+   "narration": "Information in this age is encoded as bits, each representing zero or one. Compression algorithms shrink files by removing redundancy. Protocols such as HTTP govern how browsers request pages from servers. Search engines index billions of pages by following links."
+  },
+  {
+   "type": "list",
+   "title": "Work, media and daily life",
+   "items": [
+    {
+     "label": "Offices",
+     "text": "Personal computers, email and shared servers replaced typewriters and filing cabinets in the 1980s and 1990s."
+    },
+    {
+     "label": "Media",
+     "text": "Newspapers lost advertising revenue as readers moved to websites and social platforms."
+    },
+    {
+     "label": "Retail",
+     "text": "Amazon grew from an online bookshop founded in Seattle in 1994 into a global marketplace."
+    }
+   ],
+   "src": "Work, media and daily life",
+   "narration": "Offices replaced typewriters and filing cabinets with personal computers and email. Newspapers lost advertising revenue as readers moved online. Amazon grew from an online bookshop founded in Seattle in 1994. By the early 2000s, mobile phones let people check maps and stream video."
+  },
+  {
+   "type": "compare",
+   "title": "Questions and criticism",
+   "columns": [
+    {
+     "head": "Digital divide",
+     "points": [
+      "Households without broadband or computers are cut off from many jobs and services"
+     ]
+    },
+    {
+     "head": "Personal data",
+     "points": [
+      "Data collected by websites and devices is used for advertising and scoring"
+     ]
+    },
+    {
+     "head": "Environment",
+     "points": [
+      "Electronic waste accumulates in landfills, and data centres use large amounts of electricity"
+     ]
+    }
+   ],
+   "src": "Questions and criticism",
+   "narration": "Households without broadband or computers are cut off from many jobs and services. Personal data collected by websites and devices is used for advertising and scoring. Electronic waste accumulates in landfills. Some scholars argue that the term overstates the novelty."
+  },
+  {
+   "type": "quiz",
+   "question": "What shift defines the Information Age, according to the text?",
+   "choices": [
+    "From analogue signals to binary data",
+    "From steam engines to electric motors",
+    "From paper letters to printed books"
+   ],
+   "answer": "It is defined by the shift from analogue signals to binary data.",
+   "src": "How digital information moves",
+   "narration": "This question checks the defining shift of the era. The Information Age is defined by moving from analogue signals to binary data. It follows the Industrial Age, which was built on machines and mass production. Its boundaries are not fixed."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Information Age began when digital computers and networks became central to society.",
+    "Networks such as ARPANET and the World Wide Web changed how information moves.",
+    "Its benefits are uneven, and it brings questions about privacy and waste."
+   ],
+   "narration": "The Information Age began when digital computers and networked communication became central to society. Networks such as ARPANET and the World Wide Web changed how information moves. Its benefits are uneven, and they raise questions about privacy and waste."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 01:18:54",
+  "tries": 1
+ }
+}

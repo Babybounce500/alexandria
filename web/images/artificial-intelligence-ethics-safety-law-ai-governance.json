@@ -1,0 +1,62 @@
+{
+ "id": "artificial-intelligence-ethics-safety-law-ai-governance",
+ "title": "AI Governance",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T17:26:01Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Regulation_of_artificial_intelligence",
+ "wikipediaTitle": "Regulation of artificial intelligence",
+ "file": "File:AI governance guideline publications by institution types.jpg",
+ "w": 960,
+ "h": 433,
+ "license": "CC BY 4.0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/AI_governance_guideline_publications_by_institution_types.jpg/960px-AI_governance_guideline_publications_by_institution_types.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/c/c6/AI_governance_guideline_publications_by_institution_types.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+ "usageTerms": "Creative Commons Attribution 4.0",
+ "author": "Authors of the study: Nicholas Kluge Corrêa Camila Galvão James William Santos Carolina Del Pino Edson Pontes Pinto Camila Barbosa Diogo Massmann Rodrigo Mambrini Luiza Galvão Edmund Terem Nythamar de Oliveira",
+ "credit": "https://www.cell.com/patterns/fulltext/S2666-3899(23)00241-6",
+ "description": "\"Switching our gaze to institution types (Figure 3), except for institutions like IBM (5), Microsoft (4), and UNESCO (3), most other institutions do not have more than two published documents. We can also see that the bulk of our sample was produced by governmental institutions and private corporations (48%), followed by CSOs/NGOs (17%), non-profit organizations (16%), and academic institutions (1",
+ "date": "2023-10-13",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: Authors of the study: Nicholas Kluge Corrêa Camila Galvão James William Santos Carolina Del Pino Edson Pontes Pinto C..., CC BY 4.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:AI_governance_guideline_publications_by_institution_types.jpg",
+ "origW": 3362,
+ "origH": 1517,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "commons-search",
+ "more": [
+  {
+   "file": "File:AI Strategic Documents Timeline UNICRI.jpg",
+   "w": 960,
+   "h": 673,
+   "license": "CC BY-SA 4.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/AI_Strategic_Documents_Timeline_UNICRI.jpg/960px-AI_Strategic_Documents_Timeline_UNICRI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/f/f6/AI_Strategic_Documents_Timeline_UNICRI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usageTerms": "Creative Commons Attribution-Share Alike 4.0",
+   "author": "UNICRI",
+   "credit": "https://unicri.it/index.php/topics/ai_robotics",
+   "description": "Timeline of policy documents in artificial intelligence until April 2020",
+   "date": "2020",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: UNICRI, CC BY-SA 4.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:AI_Strategic_Documents_Timeline_UNICRI.jpg",
+   "origW": 8086,
+   "origH": 5671,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:AI governance evidence chain.svg",
+   "reason": "Restrictions: ai",
+   "license": "Public domain"
+  },
+  {
+   "file": "File:AI governance responsibility and evidence map.svg",
+   "reason": "Restrictions: ai",
+   "license": "Public domain"
+  }
+ ]
+}

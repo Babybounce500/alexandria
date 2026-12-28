@@ -1,0 +1,24 @@
+{
+ "id": "neurotechnology-and-brain-computer-interfaces-neuralink",
+ "title": "Neuralink",
+ "path": [
+  "Neurotechnology and Brain-Computer Interfaces",
+  "Neuralink"
+ ],
+ "tier": "normal",
+ "markdown": "Neuralink is an American neurotechnology company founded in 2016 that develops implantable brain–computer interfaces, systems that let signals from the brain control or communicate with external devices. Its first product, called N1, is a coin-sized implant inserted into the brain by a surgical robot, with thin threads that record electrical activity from neurons. The company says its goal is to restore lost function and eventually connect human thought directly to computers.\n\n## The implant and the robot\n\nThe N1 device is about the size of a large coin and sits beneath the skull, sealed against body fluids. Sixty-four flexible threads, each thinner than a human hair, carry 1,024 electrodes that record electrical signals from neurons in the cortex, the outer layer of the brain responsible for movement, sensation and thought. A custom surgical robot inserts these threads through holes smaller than a millimetre, avoiding blood vessels on the surface of the brain. The implant processes signals on board and sends them wirelessly to a computer outside the body. Neuralink says the device is powered inductively through the skin and is designed to remain in place for years.\n\n## First human cases\n\nIn January 2024 Neuralink announced that its first human participant, Noland Arbaugh, received the implant after a diving accident left him paralysed from the shoulders down. Arbaugh demonstrated moving a computer cursor by thinking, allowing him to play chess and video games without using his hands. A second participant, identified as Alex, received the implant in August 2024 and used it to design a custom mount for his charger using computer-aided software. Neuralink reported that some threads pulled back from the brain in Arbaugh's case, reducing the number of usable electrodes, and said it adjusted its surgical technique and software for later implants.\n\n## What the company says it wants to do\n\nNeuralink's first clinical aim is to let people with severe paralysis control digital devices using only their brain signals. The company has registered a trial called PRIME, short for Precise Robotically Implanted Brain-Computer Interface, to test safety and performance in people with quadriplegia or amyotrophic lateral sclerosis, a disease that attacks motor neurons. Longer statements from founder Elon Musk have described broader uses, including treating blindness, memory loss and depression, and eventually allowing healthy people to communicate with computers at high speed. These later goals remain speculative and have not been tested in clinical trials.\n\n## Regulation and criticism\n\nNeuralink's devices fall under the jurisdiction of the US Food and Drug Administration, which granted permission for its first human trial in May 2023. The company has faced scrutiny over its animal research, including reports from the Physicians Committee for Responsible Medicine that monkeys used in early experiments suffered injuries and that some were euthanised. Neuralink has said its animal work followed approved protocols and was necessary to establish safety. Independent neuroscientists have also questioned the long-term stability of electrodes in brain tissue, the risk of infection through the skull, and whether the company's public timelines outpace the evidence from peer-reviewed studies.\n\n## How it differs from older technology\n\nNeuralink's implant records from many more electrodes than the Utah array, a rigid silicon device used in research since the 1990s that typically carries about one hundred electrodes and penetrates the brain with stiff spikes. Unlike deep brain stimulation, which sends electrical pulses into the brain to treat Parkinson's disease and tremor, Neuralink's system primarily reads signals rather than delivering therapy. It also differs from electrocorticography, where electrodes sit on the surface of the brain during surgery, because Neuralink's threads penetrate the tissue and are intended to remain in place permanently.",
+ "related": [
+  "Brain–computer interface",
+  "Deep brain stimulation",
+  "Electrocorticography",
+  "Utah array",
+  "Human Connectome Project"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 22:32:18",
+ "gate_problems": []
+}

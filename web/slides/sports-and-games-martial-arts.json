@@ -1,0 +1,225 @@
+{
+ "v": 1,
+ "id": "sports-and-games-martial-arts",
+ "title": "Martial Arts",
+ "hook": "Martial arts are codified systems and traditions of combat practiced for self-defense, military and law enforcement applications, competition, physical development, mental discipline, and spiritual growth",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "648",
+     "label": "the Olympic Games in BCE, combined striking and grappling"
+    },
+    {
+     "value": "1046",
+     "label": "the Zhou dynasty ( –256 BCE), with later texts"
+    },
+    {
+     "value": "1882",
+     "label": "by Jigoro Kano in as a modernized, sport-oriented derivation"
+    },
+    {
+     "value": "2020",
+     "label": "debut at the Tokyo Games"
+    }
+   ],
+   "narration": "Martial arts are codified systems and traditions of combat practiced for self-defense, military and law enforcement applications, competition, physical development, mental discipline, and spiritual growth."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Martial Arts",
+   "text": "Martial arts are codified systems and traditions of combat practiced for self-defense, military and law enforcement applications, competition, physical development, mental discipline, and spiritual growth",
+   "src": "",
+   "narration": "Martial arts are codified systems and traditions of combat practiced for self-defense, military and law enforcement applications, competition, physical development, mental discipline, and spiritual growth."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "648 BCE",
+     "what": "Ancient Egyptian tomb paintings from the second millennium BCE depict wrestling and stick-fighting, while Greek pankration…"
+    },
+    {
+     "when": "1046",
+     "what": "In China, systematized martial practices are documented from at least the Zhou dynasty (1046–256 BCE)…"
+    },
+    {
+     "when": "1882",
+     "what": "East Asian martial arts include Chinese wushu, which divides into external styles emphasizing speed and power and internal…"
+    },
+    {
+     "when": "2020",
+     "what": "Several martial arts are established Olympic sports, including judo, taekwondo, boxing, and wrestling…"
+    }
+   ],
+   "narration": "Martial arts are codified systems and traditions of combat practiced for self-defense, military and law enforcement applications, competition, physical development, mental discipline, and spiritual growth."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Martial",
+     "text": "Martial arts are codified systems and traditions of combat practiced for self-defense, military and law enforcement applications, competition, physical development, mental discipline…"
+    },
+    {
+     "term": "East Asia",
+     "text": "While often associated with East Asia, martial traditions exist worldwide and span ancient battlefield techniques to modern regulated sports"
+    },
+    {
+     "term": "Training",
+     "text": "Training typically combines unarmed techniques such as striking, grappling, and throwing with the use of traditional weapons in some systems"
+    }
+   ],
+   "src": "",
+   "narration": "Martial arts are codified systems and traditions of combat practiced for self-defense, military and law enforcement applications, competition, physical development, mental discipline, and spiritual growth."
+  },
+  {
+   "type": "bullets",
+   "title": "Historical Origins",
+   "bullets": [
+    {
+     "term": "Organized",
+     "text": "Organized combat training appears in early civilizations across multiple continents"
+    },
+    {
+     "term": "Ancient Egyptian",
+     "text": "Ancient Egyptian tomb paintings from the second millennium BCE depict wrestling and stick-fighting, while Greek pankration…"
+    },
+    {
+     "term": "Zhou",
+     "text": "In China, systematized martial practices are documented from at least the Zhou dynasty (1046–256 BCE)…"
+    },
+    {
+     "term": "Japanese",
+     "text": "Japanese martial traditions, known collectively as bujutsu, developed from the combat needs of the samurai class during the Heian and Kamakura periods…"
+    }
+   ],
+   "src": "Historical Origins",
+   "narration": "Organized combat training appears in early civilizations across multiple continents. Ancient Egyptian tomb paintings from the second millennium BCE depict wrestling and stick-fighting, while Greek pankration, introduced at the Olympic Games in 648 BCE, combined striking and grappling in a no-holds-barred contest."
+  },
+  {
+   "type": "bullets",
+   "title": "Major Traditions and Systems",
+   "bullets": [
+    {
+     "term": "East Asian",
+     "text": "East Asian martial arts include Chinese wushu, which divides into external styles emphasizing speed and power and internal styles focusing on breath…"
+    },
+    {
+     "term": "Southeast Asian",
+     "text": "Southeast Asian systems include Filipino kali, escrima, and arnis, centered on stick, knife, and empty-hand techniques, and Indonesian pencak silat…"
+    },
+    {
+     "term": "Brazilian",
+     "text": "Brazilian capoeira, developed by enslaved Africans in colonial Brazil, combines acrobatic movement, kicks, and music in a game-like roda"
+    },
+    {
+     "term": "Western",
+     "text": "Western traditions include historical European martial arts, reconstructing medieval and Renaissance swordsmanship from fight manuals…"
+    }
+   ],
+   "src": "Major Traditions and Systems",
+   "narration": "Southeast Asian systems include Filipino kali, escrima, and arnis, centered on stick, knife, and empty-hand techniques, and Indonesian pencak silat, which integrates strikes, joint locks, and weapon work with cultural performance."
+  },
+  {
+   "type": "bullets",
+   "title": "Training Methods and Ranking",
+   "bullets": [
+    {
+     "term": "Instruction",
+     "text": "Instruction commonly takes place in a dedicated training hall under a certified teacher, using repetitive drills, forms or kata, partner exercises…"
+    },
+    {
+     "term": "proficiency",
+     "text": "Many Japanese and Korean systems employ a kyu-dan ranking structure indicated by colored belts, with black belt grades denoting advanced proficiency"
+    },
+    {
+     "term": "Chinese",
+     "text": "Chinese systems traditionally use lineage and instructor titles rather than standardized belts, though some modern wushu organizations have adopted ranking systems"
+    },
+    {
+     "term": "Physical",
+     "text": "Physical conditioning develops strength, flexibility, balance, and endurance, while mental training emphasizes focus, respect, and situational awareness"
+    }
+   ],
+   "src": "Training Methods and Ranking",
+   "narration": "Instruction commonly takes place in a dedicated training hall under a certified teacher, using repetitive drills, forms or kata, partner exercises, and controlled sparring. Many Japanese and Korean systems employ a kyu-dan ranking structure indicated by colored belts, with black belt grades denoting advanced proficiency."
+  },
+  {
+   "type": "bullets",
+   "title": "Competition and Sport",
+   "bullets": [
+    {
+     "term": "Several",
+     "text": "Several martial arts are established Olympic sports, including judo, taekwondo, boxing, and wrestling…"
+    },
+    {
+     "term": "Competitive",
+     "text": "Competitive formats vary widely: point-sparring awards controlled strikes to legal target areas, full-contact bouts continue until knockout or referee stoppage…"
+    },
+    {
+     "term": "Mixed",
+     "text": "Mixed martial arts, which emerged prominently in the 1990s, allows practitioners of different disciplines to compete under unified rules permitting striking and…"
+    },
+    {
+     "term": "Governing",
+     "text": "Governing bodies such as the International Judo Federation, World Taekwondo, and United World Wrestling standardize rules, sanction events…"
+    }
+   ],
+   "src": "Competition and Sport",
+   "narration": "Several martial arts are established Olympic sports, including judo, taekwondo, boxing, and wrestling, with karate making its Olympic debut at the Tokyo 2020 Games. Competitive formats vary widely: point-sparring awards controlled strikes to legal target areas, full-contact bouts continue until knockout or referee stoppage, and forms competitions judge technical precision and presentation."
+  },
+  {
+   "type": "bullets",
+   "title": "Philosophy and Cultural Role",
+   "bullets": [
+    {
+     "term": "Confucianism",
+     "text": "Many traditional martial arts embed ethical codes and philosophical frameworks drawn from Confucianism, Taoism, Buddhism, or Bushido, stressing humility, perseverance…"
+    },
+    {
+     "term": "combative",
+     "text": "In Japan, the suffix do (way) in arts such as judo, kendo, and aikido reflects a shift from purely combative bujutsu toward…"
+    },
+    {
+     "term": "Martial",
+     "text": "Martial arts also feature prominently in global popular culture through cinema, literature, and video games…"
+    },
+    {
+     "term": "UNESCO",
+     "text": "UNESCO has recognized certain intangible cultural heritage practices related to traditional martial arts, acknowledging their role in community identity and intergenerational knowledge…"
+    }
+   ],
+   "src": "Philosophy and Cultural Role",
+   "narration": "Many traditional martial arts embed ethical codes and philosophical frameworks drawn from Confucianism, Taoism, Buddhism, or Bushido, stressing humility, perseverance, and the responsible use of force."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: In China, systematized martial practices are documented from at least the Zhou dynasty (____–256 BCE), with later texts such as the Spring and Autumn Annals of Wu and Yue describing swordsmanship and empty-hand methods.",
+   "answer": "1046 - In China, systematized martial practices are documented from at least the Zhou dynasty (1046–256 BCE), with later texts such as the Spring and Autumn Annals of Wu and Yue describing…",
+   "src": "Historical Origins",
+   "narration": "Organized combat training appears in early civilizations across multiple continents. Ancient Egyptian tomb paintings from the second millennium BCE depict wrestling and stick-fighting, while Greek pankration, introduced at the Olympic Games in 648 BCE, combined striking and grappling in a no-holds-barred contest."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Martial arts are codified systems and traditions of combat practiced for self-defense, military and law enforcement applications, competition, physical development, mental discipline…",
+    "Organized combat training appears in early civilizations across multiple continents",
+    "East Asian martial arts include Chinese wushu, which divides into external styles emphasizing speed and power and internal styles focusing on breath…"
+   ],
+   "narration": "Martial arts are codified systems and traditions of combat practiced for self-defense, military and law enforcement applications, competition, physical development, mental discipline, and spiritual growth."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:14",
+  "tries": 0
+ }
+}

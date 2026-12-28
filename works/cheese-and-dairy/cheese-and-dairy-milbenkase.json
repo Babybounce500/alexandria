@@ -1,0 +1,23 @@
+{
+ "id": "cheese-and-dairy-milbenkase",
+ "title": "Milbenkäse",
+ "path": [
+  "Cheese and Dairy",
+  "Cheeses",
+  "Milbenkäse"
+ ],
+ "tier": "normal",
+ "markdown": "Milbenkäse is a German sour-milk cheese ripened by dust mites, which digest its surface and give it a strong flavour. It is made in the Saxon village of Würchwitz and nearby parts of Saxony-Anhalt. The cheese is named for the mites, called Milben in German, that complete its ripening.\n\n## Quark and caraway\n\nMilbenkäse begins with quark, a fresh curd cheese made from cow's milk. The quark is seasoned with salt and caraway seeds, then shaped into small oblong loaves and left to dry. It contains no added cultures beyond those already present in the milk and the dairy environment. The loaves are placed in wooden boxes with rye flour, which feeds the mites during ripening.\n\n## The mite's work\n\nThe mites used are Tyrophagus putrescentiae, tiny arachnids that live on organic matter. They crawl over the cheese and eat its surface, excreting enzymes that break down proteins and fats. This changes the texture from moist curd to a firmer, crumbly body and deepens the colour from pale yellow to amber. The mites remain on the cheese when it is eaten, though most consumers brush them off or swallow them without noticing.\n\n## Würchwitz and its tradition\n\nWürchwitz, a village near Zeitz in Saxony-Anhalt, is the centre of Milbenkäse production. Local lore says the custom began in the Middle Ages, though no document from that period names the cheese. The practice survived in farmhouse dairies long after industrial cheese-making made mite-ripened cheese rare elsewhere. A private museum in Würchwitz now documents the method and keeps live mite cultures for demonstration.\n\n## Taste and regulation\n\nThe finished cheese tastes sharp, salty and slightly bitter, with an aroma that many find pungent. Because live mites are present on the product, ordinary food rules that ban insects in food do not easily apply. Milbenkäse is sold in small quantities at regional markets and directly from the producer, rather than through national supermarket chains. Its status as a traditional food rests on continuous local making rather than on a protected geographical name.\n\n## Cheeses shaped by creatures\n\nOther cheeses also depend on animals or microbes for their character, though few use mites. Casu marzu from Sardinia contains live cheese-fly larvae, while French Mimolette owes its crust partly to cheese mites introduced by makers. Most ripened cheeses rely on bacteria and moulds instead. Milbenkäse remains one of the few European cheeses whose defining ripening agent is a visible creature.",
+ "related": [
+  "Cheese Ageing",
+  "Limburger",
+  "Mimolette"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:27:14",
+ "gate_problems": []
+}

@@ -1,0 +1,30 @@
+{
+ "id": "cheese-and-dairy-pag-cheese",
+ "title": "Pag Cheese",
+ "path": [
+  "Cheese and Dairy",
+  "Cheeses",
+  "Pag Cheese"
+ ],
+ "tier": "normal",
+ "markdown": "Pag cheese is a hard sheep's milk cheese from the island of Pag in the northern Adriatic Sea off Croatia. It is made from the milk of an autochthonous breed of sheep that grazes on sparse herbs salted by the bora wind. The cheese is pale yellow, firm, and salty, and it is eaten grated over pasta or served in thin slices.\n\n## The island and its sheep\n\nPag is a long, narrow island in the Adriatic Sea, part of Croatia's Zadar County. Its karst soil is thin and dry, and the bora wind carries salt spray from the sea onto the low vegetation. The island's sheep are an autochthonous breed, meaning they originated in that region and are adapted to its harsh conditions. They are small and hardy, and their milk yield is low, often only about one litre per animal per day. A flock needs a large area of pasture because the forage is poor. These conditions give the milk a high concentration of fat and protein, which suits cheese making.\n\n## Making the cheese\n\nSheep are milked by hand or machine from spring to early autumn. The milk is warmed in a copper vat and coagulated with rennet, an enzyme preparation that separates curds from whey. The curds are cut, pressed into moulds, and salted, then left to mature for several months. During ageing the cheese loses moisture and develops a firm, granular texture and a salty, slightly piquant flavour. The rind is usually treated with olive oil or ash to protect it while it ripens. Producers age wheels for different lengths of time, and older cheese is harder and more crumbly.\n\n## History and protection\n\nSheep farming on Pag is documented from at least the Middle Ages, and cheese was a way to preserve milk through the winter. In the twentieth century, production became more organised, and dairies on the island began to standardise the method. Pag cheese is protected in the European Union as a protected designation of origin, which means the milk must come from sheep raised on the island and the cheese must be made there according to the traditional specification. The designation does not guarantee quality, but it limits the name to cheese from that place and process.\n\n## Selling and eating\n\nPag cheese is sold in wheels, wedges, and grated form, mainly in Croatia and to tourists visiting the island. It is served as an appetiser with olive oil, grated over pasta or gnocchi, or eaten with honey and figs. Because the sheep give little milk and the island is small, output is limited, and the cheese costs more than mass-produced cow's milk cheeses. Producers range from small family farms to larger dairies, and the cheese is one of the island's best-known food products.",
+ "related": [
+  "Cheddar Cheese",
+  "Gouda Cheese",
+  "Stilton Cheese",
+  "Serra da Estrela Cheese",
+  "Emmental Cheese",
+  "Gruyère Cheese",
+  "Cheese and Dairy",
+  "Halloumi",
+  "Parmigiano-Reggiano",
+  "North Ronaldsay Sheep"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:26:56",
+ "gate_problems": []
+}

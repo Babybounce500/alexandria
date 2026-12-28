@@ -1,0 +1,25 @@
+{
+ "id": "festivals-and-seasonal-customs-pingxi-sky-lantern-festival",
+ "title": "Pingxi Sky Lantern Festival",
+ "path": [
+  "Festivals and Seasonal Customs",
+  "Asia and Oceania",
+  "Pingxi Sky Lantern Festival"
+ ],
+ "tier": "normal",
+ "markdown": "The Pingxi Sky Lantern Festival takes place each February in Pingxi District, New Taipei City, Taiwan. It centres on small hot-air lights made of oiled rice paper stretched over a bamboo frame, with a fuel cell at the base. When lit, the cell warms the air inside until the lantern rises into the night sky.\n\n## Origins in the mountains\n\nPingxi lies in the hills east of Taipei, where coal mining once drew workers from nearby villages. Local tradition says that lanterns were first released to tell families that miners had returned safely from the mountains, though the exact origin cannot be proved. The practice became linked to the Lunar New Year, when people sought blessings for the coming year. Pingxi is one of several places in Taiwan where sky lanterns are flown, but it is the best known outside the island.\n\n## How the lantern flies\n\nA lantern is built from thin bamboo ribs covered with oiled rice paper, forming a cylinder open at the bottom. A small fuel cell, usually a folded piece of paper soaked in wax or oil, is fixed to the frame. When the cell is lit, the flame heats the air inside; warm air is lighter than cool air, so the lantern lifts once the trapped air is hot enough. The paper must stay dry, and the wind must be light enough not to tear it or blow it sideways before it rises.\n\n## The modern festival\n\nThe New Taipei City government began organising the event as a public festival in 1999. It is held on the fifteenth day of the first lunar month, which falls in February or early March. Visitors write wishes on the paper before release, often asking for health, study success or good business. Lanterns are released in batches from open ground near the old railway line, and police and fire crews stand by because a lantern that lands while still alight can start a fire. Attendance has grown to tens of thousands in some years.\n\n## Rules and consequences\n\nReleasing lanterns outside the official dates is restricted because of fire risk and litter. The paper and bamboo eventually fall back to earth, sometimes on farmland or forest, and the wire frame can harm animals. Authorities have encouraged biodegradable materials and set release zones away from power lines. The festival still draws large crowds, and images of glowing lanterns drifting above the hills have become a widely used symbol of Taiwan in travel promotion.\n\n## Light above other places\n\nSky lanterns appear at other festivals in Asia, including the Yi Peng celebration in northern Thailand, where they are released at the end of the rainy season. The principle is the same everywhere: heated air lifts a paper shell. In Taiwan the custom remains tied to the lunar calendar and to the old mining villages of Pingxi, while elsewhere it has become part of larger tourist events. Electric lights have not replaced the flame lantern, because the open fire is part of the ritual.",
+ "related": [
+  "Lantern Festival",
+  "Hot-Air Balloon",
+  "Mid-Autumn Festival"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:35:33",
+ "gate_problems": []
+}

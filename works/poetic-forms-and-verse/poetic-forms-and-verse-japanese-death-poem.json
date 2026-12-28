@@ -1,0 +1,27 @@
+{
+ "id": "poetic-forms-and-verse-japanese-death-poem",
+ "title": "Japanese Death Poem",
+ "path": [
+  "Poetic Forms and Verse",
+  "Curiosities and Practice",
+  "Japanese Death Poem"
+ ],
+ "tier": "normal",
+ "markdown": "A Japanese death poem, called jisei, is a verse written near the end of life, often by Buddhist monks, samurai, or courtiers. The poem may mark a death by illness, old age, or ritual suicide, and it commonly uses images of wind, moon, or falling blossoms. The practice belongs to the literary culture of premodern Japan.\n\n## What the poem says\n\nA jisei is usually a short verse, most often in the thirty-one-syllable tanka form, though haiku and Chinese-style verse also appear. The writer may mention the season, the body, or the moment of parting, and Buddhist writers often stress that the self is empty and that death is not an end. A samurai might instead write of loyalty, a lord, or a blade. The poem is not a farewell letter to family, nor a confession; it is a literary act addressed to readers and to posterity. Some writers compose several drafts before choosing one, while others write it at the bedside or just before death. The date and circumstances are often recorded by a witness, though later editors sometimes altered the text.\n\n## Famous examples\n\nŌta Dōkan, a fifteenth-century warrior, is said to have written a tanka after being stabbed, noting that he had neither flowers nor tears for his own death. The Zen monk Ikkyū, who lived from 1394 to 1481, left verses that mock the fear of dying and treat the body as a temporary lodging. The haiku master Matsuo Bashō, who died in 1694, wrote on his final journey that he fell sick on the road and his dreams wandered over withered fields. General Nogi Maresuke and his wife died by ritual suicide in 1912 after the death of Emperor Meiji, and each left a poem expressing devotion to the emperor. These cases show that the form survived well into the modern era, though it became rarer after the nineteenth century.\n\n## Who wrote and why\n\nMonks wrote jisei as a last lesson, using the poem to show disciples that attachment to life brings suffering. Samurai wrote them to preserve a reputation for calm in the face of death, especially when performing seppuku, the ritual cutting of the abdomen. Courtiers and poets wrote them as a final exercise in the conventions of classical verse. Not every death produced a poem, and many supposed examples were composed long after the event by admirers or editors. The historical record is thin for writers before the thirteenth century, and scholars disagree about how widespread the custom was outside elite circles. Women wrote fewer surviving examples, though some are preserved in collections of court poetry.\n\n## Later life and use\n\nFrom the seventeenth century onward, collectors gathered jisei into anthologies, and the poems appeared in biographies of monks and warriors. In the twentieth century, readers outside Japan encountered the form through translations of Zen literature, and some writers in other languages adopted the idea of a final verse. Modern Japanese authors have occasionally used a death poem as a device in fiction, while scholars debate whether a given poem was truly written at the deathbed or polished for publication. The practice is not a religious rite, and no sect requires it; it remains a literary custom with no fixed rules.",
+ "related": [
+  "Death and Funerary Customs",
+  "Japanese Rock Garden",
+  "Poetic Forms and Verse",
+  "Bertsolaritza",
+  "Found Poetry"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/culture-practice",
+ "created": "2026-12-27 23:48:09",
+ "gate_problems": []
+}

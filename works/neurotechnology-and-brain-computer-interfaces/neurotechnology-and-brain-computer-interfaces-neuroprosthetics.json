@@ -1,0 +1,24 @@
+{
+ "id": "neurotechnology-and-brain-computer-interfaces-neuroprosthetics",
+ "title": "Neuroprosthetics",
+ "path": [
+  "Neurotechnology and Brain-Computer Interfaces",
+  "Neuroprosthetics"
+ ],
+ "tier": "normal",
+ "markdown": "Neuroprosthetics are devices that replace or support nervous function by connecting electronics directly to nerves, the spinal cord or the brain. They record neural signals or deliver electrical stimulation to restore movement, sensation or other lost abilities. The field sits at the intersection of neuroscience, engineering and medicine, and its devices range from implants that bypass damaged pathways to external systems controlled by thought.\n\n## Cochlear implants\n\nA cochlear implant replaces the work of damaged hair cells in the cochlea, the spiral organ in the inner ear that turns sound into nerve signals. A microphone behind the ear picks up sound, a speech processor turns it into electrical patterns, and an array of electrodes implanted in the cochlea stimulates the auditory nerve directly. The brain learns to interpret these patterns as speech and environmental sound. More than 700,000 people worldwide had received cochlear implants by the early 2020s. The devices help many users understand speech, though music and noisy conversation remain difficult. Unlike hearing aids, which amplify sound, cochlear implants bypass the damaged part of the ear entirely.\n\n## Retinal implants\n\nRetinal implants aim to restore partial vision to people whose photoreceptor cells have degenerated but whose retinal ganglion cells still work. A camera mounted on glasses sends images to a processor, which converts them into electrical pulses delivered by an electrode array placed on or behind the retina. The Argus II system, approved in Europe in 2011 and in the United States in 2013, gave users the ability to detect light, locate doors and read large letters. Later systems have added more electrodes for finer images. The implants do not restore natural sight; users typically see flashes or shapes that require training to interpret. The high cost and the need for surgery have limited how widely the technology is used.\n\n## Deep brain stimulation\n\nDeep brain stimulation treats movement disorders by implanting electrodes deep in the brain, connected by wires under the skin to a pulse generator placed in the chest. Approved for Parkinson's disease in the United States in 2002, the system sends regular electrical pulses to targets such as the subthalamic nucleus or the globus pallidus, reducing tremor, stiffness and slowness. Surgeons place the electrodes using brain scans and recordings of neural activity while the patient is awake. The therapy is also used for essential tremor and dystonia, and it has been tested for depression and obsessive-compulsive disorder. It does not cure the underlying disease, and the battery must be replaced every few years through additional surgery.\n\n## Limb prostheses controlled by nerves\n\nModern prosthetic arms can be controlled by electrical signals from muscles or nerves remaining after amputation. Surface electrodes on the skin detect muscle contractions, while more advanced systems implant electrodes directly into peripheral nerves or use targeted muscle reinnervation, a surgical technique that redirects severed nerves to spare chest or arm muscles. Some prostheses send sensation back by stimulating nerves when sensors on the artificial hand touch an object. The DEKA Arm, approved by the US Food and Drug Administration in 2014, allows multiple simultaneous grips. Users still face limited battery life, bulky sockets and the need for long training periods. Brain-controlled prostheses remain largely experimental, with electrodes placed in the motor cortex to decode intended movement.\n\n## Open questions and limits\n\nScientists disagree about how long implanted electrodes can record reliably, because scar tissue forms around them and degrades the signal. Ethical questions arise over who owns neural data, whether brain implants could alter personality, and how much enhancement beyond normal function should be allowed. Regulatory approval is slow because each device must prove safety and effectiveness in small patient groups. Cost keeps many systems out of public health systems, and users need lifelong follow-up. Researchers also study whether stimulation can encourage neuroplasticity, the brain's ability to reorganise itself, so that the device works better with training rather than simply replacing lost function.",
+ "related": [
+  "Electrocorticography",
+  "Brain mapping",
+  "Electroencephalography",
+  "Neuroplasticity",
+  "Prosthesis"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 22:32:47",
+ "gate_problems": []
+}

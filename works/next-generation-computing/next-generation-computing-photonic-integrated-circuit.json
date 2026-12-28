@@ -1,0 +1,25 @@
+{
+ "id": "next-generation-computing-photonic-integrated-circuit",
+ "title": "Photonic integrated circuit",
+ "path": [
+  "Next-Generation Computing",
+  "Photonic integrated circuit"
+ ],
+ "tier": "normal",
+ "markdown": "A photonic integrated circuit is a chip that guides, modulates, detects and processes light instead of electrons. It combines lasers, waveguides, modulators and photodetectors on one substrate, usually silicon or indium phosphide. Because photons travel faster than electrons and generate less heat, such chips can move large amounts of data with less power than conventional electronics.\n\n## Guiding light on a chip\n\nLight travels through waveguides, which are narrow channels etched into the chip surface. A waveguide has a core with a higher refractive index than the material around it, so light is trapped by total internal reflection and bends around corners without escaping. Silicon-on-insulator wafers are common because silicon guides infrared light tightly and can be patterned with the same lithography used for electronic chips. On indium phosphide, the same material can generate light, guide it and detect it, which removes the need to bond separate components together.\n\n## From separate parts to one chip\n\nEarlier optical systems used discrete lasers, lenses, fibres and detectors mounted on a circuit board and aligned by hand. That alignment was slow, and the parts were large and sensitive to vibration. Researchers began integrating several functions on one substrate in the 1970s and 1980s. The decisive change came when silicon photonics let manufacturers use standard complementary metal-oxide-semiconductor fabrication lines, the same plants that make computer processors. This meant photonic circuits could be produced in large batches rather than assembled one by one.\n\n## Fabrication and foundries\n\nA wafer is coated with a light-sensitive resist, exposed through a mask, and etched to form waveguides and other structures. Silicon photonics chips are typically made in commercial foundries that also produce electronic integrated circuits, which keeps unit costs down once the design is fixed. Indium phosphide chips are made in smaller specialist facilities because the material is harder to process and more expensive. Packaging remains difficult: optical fibres must be coupled to waveguides only micrometres wide, so alignment tolerances are far tighter than for electrical connections.\n\n## Where the chips are used\n\nData centres use photonic integrated circuits in transceivers that send and receive signals over fibre-optic cables, replacing racks of separate optical components. They also appear in lidar sensors for autonomous vehicles, in medical imaging devices and in quantum computing experiments, where they route single photons between components. Because the chip handles both light generation and detection, a single module can replace several circuit boards, saving space and power in equipment that must fit inside a server rack or a vehicle.\n\n## Limits and successors\n\nPhotonic chips still cannot perform complex logic as easily as electronic transistors, so most systems remain hybrid, with electronics doing the processing and photonics doing the transmission. Laser sources and detectors are not yet perfectly integrated on silicon, so many chips still bond separate III-V semiconductor dies onto the silicon wafer. Research into monolithic integration, where every function is grown on one material, continues, but commercial products still rely on hybrid assembly for most high-performance applications.",
+ "related": [
+  "Integrated circuit",
+  "Silicon photonics",
+  "System on a chip",
+  "Light-emitting diode"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-28 00:24:12",
+ "gate_problems": []
+}

@@ -1,0 +1,169 @@
+{
+ "v": 1,
+ "id": "marine-invertebrates-paper-nautilus",
+ "title": "Paper Nautilus",
+ "hook": "A female octopus builds a papery shell that floats, carries her eggs, and was once imagined as a sailing boat.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "ten centimetres",
+     "label": "female body length"
+    },
+    {
+     "value": "two centimetres",
+     "label": "male body length"
+    },
+    {
+     "value": "thirty centimetres",
+     "label": "shell width"
+    },
+    {
+     "value": "Argonauta",
+     "label": "genus name"
+    },
+    {
+     "value": "open tropical and subtropical oceans",
+     "label": "habitat"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "The shell and its maker",
+   "bullets": [
+    {
+     "term": "female",
+     "text": "Females grow to about ten centimetres in body length."
+    },
+    {
+     "term": "male",
+     "text": "Males rarely exceed two centimetres and never make the shell."
+    },
+    {
+     "term": "shell",
+     "text": "The shell is a brood case made by the female and can reach thirty centimetres across."
+    },
+    {
+     "term": "arms",
+     "text": "The female builds the shell from two large webs on her first pair of arms."
+    }
+   ],
+   "src": "The shell and its maker"
+  },
+  {
+   "type": "process",
+   "title": "How it lives and moves",
+   "steps": [
+    {
+     "head": "Drift",
+     "text": "Paper nautiluses drift in the upper layers of the open sea."
+    },
+    {
+     "head": "Feed",
+     "text": "They seize small crustaceans and plankton with their arms and bite with a parrot-like beak."
+    },
+    {
+     "head": "Move",
+     "text": "They draw water into the mantle and force it out through the funnel by jet propulsion."
+    },
+    {
+     "head": "Carry eggs",
+     "text": "Females carry eggs inside the shell until they hatch."
+    }
+   ],
+   "src": "How it lives and moves"
+  },
+  {
+   "type": "process",
+   "title": "Mating and the male's arm",
+   "steps": [
+    {
+     "head": "Sperm arm",
+     "text": "Males have one arm called the hectocotylus that carries packets of sperm."
+    },
+    {
+     "head": "Transfer",
+     "text": "During mating this arm detaches from the male and is transferred to the female."
+    },
+    {
+     "head": "Fertilise",
+     "text": "The arm remains in the female until she uses it to fertilise her eggs."
+    },
+    {
+     "head": "Aftermath",
+     "text": "The male is thought to die after mating, while the female lives on to lay eggs."
+    }
+   ],
+   "src": "Mating and the male's arm"
+  },
+  {
+   "type": "timeline",
+   "title": "History and misunderstanding",
+   "events": [
+    {
+     "when": "Aristotle",
+     "what": "Believed the shell was a boat sailed by raising two arms as sails."
+    },
+    {
+     "when": "1800s",
+     "what": "Jeanne Villepreux-Power built glass aquariums to watch living argonauts."
+    },
+    {
+     "when": "1800s",
+     "what": "She showed that the female makes the shell herself rather than stealing it."
+    }
+   ],
+   "src": "History and misunderstanding"
+  },
+  {
+   "type": "compare",
+   "title": "People and the animal",
+   "columns": [
+    {
+     "head": "Paper nautilus",
+     "points": [
+      "Belongs to the octopus group.",
+      "Has a thin, papery shell."
+     ]
+    },
+    {
+     "head": "Chambered nautilus",
+     "points": [
+      "Is a separate lineage of cephalopod.",
+      "Has a hard, chambered shell."
+     ]
+    }
+   ],
+   "src": "People and the animal"
+  },
+  {
+   "type": "quiz",
+   "question": "Who showed that the female paper nautilus makes her own shell instead of stealing it?",
+   "choices": [
+    "Aristotle",
+    "Jeanne Villepreux-Power",
+    "Jason"
+   ],
+   "answer": "Jeanne Villepreux-Power built glass aquariums in the 1800s and showed that the female makes the shell herself.",
+   "src": "History and misunderstanding"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Only the female paper nautilus makes the thin, papery shell to hold her eggs.",
+    "The male transfers a detachable sperm arm called the hectocotylus during mating.",
+    "Jeanne Villepreux-Power proved in the 1800s that the female creates the shell herself."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:08:34",
+  "tries": 1
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "stone-age-and-prehistory-divje-babe-flute",
+ "title": "Divje Babe Flute",
+ "path": [
+  "Stone Age and Prehistory",
+  "Tools and Skills",
+  "Divje Babe Flute"
+ ],
+ "tier": "normal",
+ "markdown": "The Divje Babe Flute is a cave bear femur pierced with two complete holes and two partial holes, found at Divje Babe I in Slovenia. It dates to the Middle Paleolithic, roughly 50,000 to 60,000 years ago, and lies in a layer associated with Neanderthal occupation. Whether it is a musical instrument made by Neanderthals or a bone damaged by carnivores remains one of the most disputed questions in Paleolithic archaeology.\n\n## Discovery and setting\n\nThe bone came from Divje Babe I, a cave site above the Idrijca River in western Slovenia, excavated by Ivan Turk and his team in 1995. It was found in Mousterian layers, the stone-tool tradition linked to Neanderthals in Europe. The femur measures about 11 centimetres in length and preserves two rounded holes aligned along the shaft, plus two damaged openings at either end. Radiocarbon dating of associated material places the layer between about 50,000 and 60,000 years ago, though the exact age of the bone itself is not certain. The site also yielded hearths, stone tools and animal bones, showing repeated occupation over thousands of years.\n\n## The case for a flute\n\nThose who read the bone as an instrument argue that the holes are too regular and too evenly spaced to be accidental. They note that the two complete holes sit in the middle of the shaft where fingers would naturally fall, and that the broken ends may once have held mouthpieces or additional holes. Replicas made from similar bear femurs can produce several notes when blown across the end, suggesting the bone could have played a simple scale. Supporters also point out that carnivore tooth marks usually appear as scratches and pits rather than clean, round perforations, and that no comparable pierced bones occur among the thousands of animal remains at the site.\n\n## The case against\n\nCritics argue that the holes match the puncture pattern made by a cave bear’s carnassial teeth when it crushes a long bone to reach the marrow. They note that the two end openings look like chewing damage, and that the middle holes could result from the same bite force applied at different angles. Experiments with modern carnivores show that bears can create round holes in fresh bone, and that such damage often appears without accompanying scratches. Because the bone was found in a disturbed layer rather than in a sealed context, some archaeologists caution that its association with Neanderthals is less secure than the stratigraphy alone might suggest.\n\n## What the debate means\n\nIf the bone is a flute, it would push the history of musical instruments back tens of thousands of years and attribute deliberate music-making to Neanderthals, who are often portrayed as lacking symbolic behaviour. It would imply that Neanderthals shaped bone with intention and used sound in social or ritual life. If it is merely a gnawed bone, it shows how easily chance damage can resemble human workmanship, and it warns against reading intention into ambiguous objects. The dispute has lasted for decades because no test can yet prove either side conclusively, and the bone itself cannot be dated directly without destroying part of it.\n\n## Later finds and comparison\n\nThe oldest undisputed musical instruments are flutes made from bird bone and mammoth ivory, found at Hohle Fels and other caves in the Swabian Jura of Germany and dated to about 40,000 years ago, after Neanderthals had largely disappeared from Europe. Those instruments have precisely drilled finger holes and clear mouthpieces, leaving little doubt about their purpose. The Divje Babe bone remains older but far more ambiguous, and it stands as a reminder that the boundary between natural damage and human design can be hard to draw in the deep past.",
+ "related": [
+  "Hohle Fels Flute",
+  "Krapina Neanderthal Site",
+  "Neanderthal",
+  "Hand Axe",
+  "Schöningen Spears",
+  "Levallois Technique",
+  "Bone Needle",
+  "Mammoth Bone Hut",
+  "Chauvet Cave"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-28 00:06:12",
+ "gate_problems": []
+}

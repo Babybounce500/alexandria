@@ -1,0 +1,198 @@
+{
+ "v": 1,
+ "id": "nanotechnology-and-advanced-materials-topological-insulator",
+ "title": "Topological insulator",
+ "hook": "A topological insulator is a material that blocks electric current through its interior while allowing it to flow along its outer surface",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2005",
+     "label": "Eugene Mele showed in that a similar protected state"
+    },
+    {
+     "value": "2008",
+     "label": "in bismuth antimony in , and in bismuth selenide"
+    },
+    {
+     "value": "twenty-first",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "A topological insulator is a material that blocks electric current through its interior while allowing it to flow along its outer surface. The distinction comes from quantum geometry rather than from ordinary chemical purity or crystal structure."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Topological insulator",
+   "text": "A topological insulator is a material that blocks electric current through its interior while allowing it to flow along its outer surface",
+   "src": "",
+   "narration": "A topological insulator is a material that blocks electric current through its interior while allowing it to flow along its outer surface. The distinction comes from quantum geometry rather than from ordinary chemical purity or crystal structure."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "topological",
+     "text": "A topological insulator is a material that blocks electric current through its interior while allowing it to flow along its outer surface"
+    },
+    {
+     "term": "distinction",
+     "text": "The distinction comes from quantum geometry rather than from ordinary chemical purity or crystal structure"
+    },
+    {
+     "term": "twenty-first",
+     "text": "The effect was first predicted in the early twenty-first century and confirmed in laboratory measurements soon afterward"
+    }
+   ],
+   "src": "",
+   "narration": "A topological insulator is a material that blocks electric current through its interior while allowing it to flow along its outer surface. The distinction comes from quantum geometry rather than from ordinary chemical purity or crystal structure."
+  },
+  {
+   "type": "bullets",
+   "title": "What counts as a topological insulator",
+   "bullets": [
+    {
+     "term": "topological",
+     "text": "A true topological insulator has an insulating bulk and a conducting surface that cannot be removed by ordinary defects or impurities"
+    },
+    {
+     "term": "backscattering",
+     "text": "The surface electrons behave as if their spin is locked to their direction of motion, so backscattering is strongly suppressed"
+    },
+    {
+     "term": "insulator",
+     "text": "A normal insulator such as glass does not conduct on its surface either, but for a different reason: it lacks the protected…"
+    },
+    {
+     "term": "everywhere",
+     "text": "A metal conducts everywhere, so it does not qualify"
+    }
+   ],
+   "src": "What counts as a topological insulator",
+   "narration": "A true topological insulator has an insulating bulk and a conducting surface that cannot be removed by ordinary defects or impurities. The surface electrons behave as if their spin is locked to their direction of motion, so backscattering is strongly suppressed."
+  },
+  {
+   "type": "bullets",
+   "title": "How the surface conduction works",
+   "bullets": [
+    {
+     "term": "Inside",
+     "text": "Inside the bulk, electrons occupy energy bands separated by a gap, so no current flows at low temperature"
+    },
+    {
+     "term": "boundary",
+     "text": "At the boundary, that gap closes and new states appear inside it"
+    },
+    {
+     "term": "time-reversal",
+     "text": "These surface states are protected by time-reversal symmetry, which means that reversing an electron's motion also reverses its spin"
+    },
+    {
+     "term": "electron",
+     "text": "An electron moving right with spin up is paired with one moving left with spin down"
+    }
+   ],
+   "src": "How the surface conduction works",
+   "narration": "Inside the bulk, electrons occupy energy bands separated by a gap, so no current flows at low temperature. At the boundary, that gap closes and new states appear inside it."
+  },
+  {
+   "type": "bullets",
+   "title": "Where the idea came from",
+   "bullets": [
+    {
+     "term": "Hall",
+     "text": "The concept grew from the quantum Hall effect, discovered in two-dimensional electron systems at low temperature and high magnetic field"
+    },
+    {
+     "term": "Charles Kane and Eugene Mele",
+     "text": "Charles Kane and Eugene Mele showed in 2005 that a similar protected state could exist without an external magnetic field…"
+    },
+    {
+     "term": "Liang Fu",
+     "text": "Their work was extended to three dimensions by Liang Fu, Charles Kane and Eugene Mele, and by Joel Moore and Leon Balents…"
+    },
+    {
+     "term": "Experiments",
+     "text": "Experiments at Stanford University and the Lawrence Berkeley National Laboratory confirmed surface states in bismuth antimony in 2008…"
+    }
+   ],
+   "src": "Where the idea came from",
+   "narration": "The concept grew from the quantum Hall effect, discovered in two-dimensional electron systems at low temperature and high magnetic field. Charles Kane and Eugene Mele showed in 2005 that a similar protected state could exist without an external magnetic field, in graphene with spin-orbit coupling."
+  },
+  {
+   "type": "bullets",
+   "title": "Real materials and measurements",
+   "bullets": [
+    {
+     "term": "Bismuth",
+     "text": "Bismuth selenide has a layered crystal structure in which quintuple layers stack weakly…"
+    },
+    {
+     "term": "Angle-resolved",
+     "text": "Angle-resolved photoemission spectroscopy has shown a single Dirac cone on its surface, meaning the energy and momentum of surface electrons are related…"
+    },
+    {
+     "term": "Bismuth",
+     "text": "Bismuth telluride is already used in commercial thermoelectric devices, and its topological surface states add a channel that ordinary thermoelectrics lack"
+    },
+    {
+     "term": "Antimony",
+     "text": "Antimony telluride was studied in thin-film form, where the surface contribution can dominate because the bulk is thin"
+    }
+   ],
+   "src": "Real materials and measurements",
+   "narration": "Bismuth selenide has a layered crystal structure in which quintuple layers stack weakly, making it easy to cleave and expose a clean surface. Angle-resolved photoemission spectroscopy has shown a single Dirac cone on its surface, meaning the energy and momentum of surface electrons are related like those of massless particles."
+  },
+  {
+   "type": "bullets",
+   "title": "Open questions and misunderstandings",
+   "bullets": [
+    {
+     "term": "Real",
+     "text": "Real crystals always contain defects and stray electrons in the bulk, which can short-circuit the surface channel and make the material look…"
+    },
+    {
+     "term": "Whether",
+     "text": "Whether the protection survives at room temperature in practical devices remains an active question"
+    },
+    {
+     "term": "topological",
+     "text": "A topological insulator is not the same as a topological quantum computer, although its surface states are one possible ingredient for such…"
+    },
+    {
+     "term": "superconductor",
+     "text": "It is also not a superconductor: current flows without the usual backscattering, but it still meets resistance"
+    }
+   ],
+   "src": "Open questions and misunderstandings",
+   "narration": "Real crystals always contain defects and stray electrons in the bulk, which can short-circuit the surface channel and make the material look like a poor metal rather than an insulator."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Charles Kane and Eugene Mele showed in ____ that a similar protected state could exist without an external magnetic field, in graphene with spin-orbit coupling.",
+   "answer": "2005 - Charles Kane and Eugene Mele showed in 2005 that a similar protected state could exist without an external magnetic field, in graphene with spin-orbit coupling",
+   "src": "Where the idea came from",
+   "narration": "The concept grew from the quantum Hall effect, discovered in two-dimensional electron systems at low temperature and high magnetic field. Charles Kane and Eugene Mele showed in 2005 that a similar protected state could exist without an external magnetic field, in graphene with spin-orbit coupling."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A topological insulator is a material that blocks electric current through its interior while allowing it to flow along its outer surface",
+    "A true topological insulator has an insulating bulk and a conducting surface that cannot be removed by ordinary defects or impurities",
+    "Inside the bulk, electrons occupy energy bands separated by a gap, so no current flows at low temperature"
+   ],
+   "narration": "A topological insulator is a material that blocks electric current through its interior while allowing it to flow along its outer surface. The distinction comes from quantum geometry rather than from ordinary chemical purity or crystal structure."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:12",
+  "tries": 0
+ }
+}

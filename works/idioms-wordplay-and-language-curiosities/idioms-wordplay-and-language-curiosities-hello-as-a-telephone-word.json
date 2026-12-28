@@ -1,0 +1,27 @@
+{
+ "id": "idioms-wordplay-and-language-curiosities-hello-as-a-telephone-word",
+ "title": "Hello as a Telephone Word",
+ "path": [
+  "Idioms, Wordplay and Language Curiosities",
+  "Words and Sayings",
+  "Hello as a Telephone Word"
+ ],
+ "tier": "normal",
+ "markdown": "Hello is the standard English greeting used when answering a telephone call. It became common in the late nineteenth century after Thomas Edison recommended it to users of his telephone equipment. Before then, English speakers had used hallo and hullo mainly to attract attention or express surprise.\n\n## Before the telephone\n\nHallo appears in English writing from the eighteenth century as a shout used to call someone at a distance or to urge on hounds. It was not a polite greeting for meeting a person face to face. Hullo, a spelling variant, carried the same sense of calling out. When the telephone arrived, speakers needed a word that could travel down a wire and make clear that the line was open. Hallo offered a loud vowel and an open ending that carried well over early circuits.\n\n## Edison and the first hello\n\nThomas Edison promoted hello as the proper way to answer a telephone. In a letter to T. B. A. David, president of the Central District and Printing Telegraph Company of Pittsburgh, written in August 1877, Edison said that hello could be heard ten to twenty feet away and was preferable to any other word. The company printed the recommendation in its instructions to operators. Alexander Graham Bell, by contrast, preferred ahoy as a telephone greeting, a nautical call already familiar from shipping. Bell's choice did not catch on with the general public, and hello became the standard answer in American exchanges.\n\n## Early telephone manuals\n\nTelephone directories and instruction sheets from the late 1870s and 1880s tell subscribers to say hello when lifting the receiver. The first telephone directory issued by the New Haven District Telephone Company in 1878 contained guidance for users, and later editions repeated the practice. Operators in central exchanges also answered with hello or a variant such as hullo, which helped spread the word beyond individual subscribers. By the 1890s telephone books in several American cities were printing hello as the expected greeting, and the habit moved from business offices into homes.\n\n## Hello in Britain and elsewhere\n\nBritish telephone users adopted hello more slowly. Early British exchanges often connected calls through an operator who asked for the number wanted, so subscribers had less need to speak first when lifting the receiver. Hullo remained common in British writing well into the twentieth century, and telephone directories sometimes listed it as the recommended answer. In other languages, the telephone greeting developed separately: German speakers use hallo, French speakers use allo, and Spanish speakers often say diga or bueno. Each word answers the same problem of opening a voice connection without seeing the other person.\n\n## Why the word stuck\n\nHello suited the technology because it begins with an aspirated h that signals the start of speech and ends in an open vowel that carries across a line. It is also neutral: it does not reveal the speaker's rank, age or relationship to the caller, unlike older forms of address such as sir or madam. Once exchanges expected subscribers to answer with hello, callers learned to listen for it, and the greeting became self-reinforcing. The word remains the default telephone answer in English more than a century after Edison's letter.",
+ "related": [
+  "Telephone Operator",
+  "Telephone Booth",
+  "Ok",
+  "Glückauf (Miners' Greeting)",
+  "Hello, World!"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/curiosity-legend",
+ "created": "2026-12-28 00:01:17",
+ "gate_problems": []
+}

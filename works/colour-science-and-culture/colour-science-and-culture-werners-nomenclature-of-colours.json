@@ -1,0 +1,25 @@
+{
+ "id": "colour-science-and-culture-werners-nomenclature-of-colours",
+ "title": "Werner's Nomenclature of Colours",
+ "path": [
+  "Colour: Science and Culture",
+  "Colour Theory and Vision",
+  "Werner's Nomenclature of Colours"
+ ],
+ "tier": "normal",
+ "markdown": "Werner's Nomenclature of Colours is a colour dictionary first published in Edinburgh in 1814. It was compiled by the Scottish flower painter Patrick Syme from the mineralogical notes of Abraham Gottlob Werner, who had taught at the Freiberg mining academy. The book gives each colour a name, a number and examples drawn from animals, plants and minerals, so that naturalists could record hues without carrying pigments into the field.\n\n## A mineralogist's colour scheme\n\nAbraham Gottlob Werner taught mining at the Freiberg academy in Saxony from 1775 until his death in 1817. He believed that minerals could be identified by outward signs, including colour, and he drew up a list of seventy-nine colour terms for his students. Werner never published the list himself, and he died before Syme's book appeared. The scheme was practical rather than scientific: it relied on the eye and on comparisons with familiar substances, not on measured wavelengths or chemical analysis.\n\n## Syme's painted examples\n\nPatrick Syme, a flower painter and art teacher in Edinburgh, expanded Werner's list to one hundred and ten colours and added painted swatches beside each entry. For each colour he gave examples from three kingdoms: mineral, botanical and animal. Ultramarine blue, for instance, is shown in lapis lazuli, in the wing of the jay and in the anther of the borage flower. Velvet black appears in coal, in the black currant and in the neck of the black swan. The entries run from snow white to emperor black, with names such as gamboge yellow, arterial red and velvet brown.\n\n## Colour words for naturalists\n\nThe book was meant for travellers and collectors who needed to describe specimens accurately without carrying paint boxes. A naturalist could match a bird's feathers or a rock's surface to the nearest swatch and record the name and number. Charles Darwin took a copy on the voyage of HMS Beagle from 1831 to 1836, and he used it in his notes on animals and geology. The system worked best when two observers had the same edition and the same light, but faded specimens and changing daylight made exact matches uncertain.\n\n## Later use and survival\n\nThe book went through several editions in the nineteenth century and was reprinted in facsimile in the twenty-first. It influenced later colour systems that arranged hues by natural reference, though it had no numerical scale for mixing pigments. Copies are held by libraries including the National Gallery of Art in Washington and the Royal Botanic Gardens, Kew. Modern readers value it as a record of how colour was described before standardised colour charts and electronic measurement became common.",
+ "related": [
+  "Goethe's Theory of Colours",
+  "Munsell Color System",
+  "Colour Wheel",
+  "Colour Terms",
+  "Trichromacy"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/work-text",
+ "created": "2026-12-27 22:01:17",
+ "gate_problems": []
+}

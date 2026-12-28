@@ -1,0 +1,32 @@
+{
+ "id": "knots-and-ropework-ropewalk",
+ "title": "Ropewalk",
+ "path": [
+  "Knots and Ropework",
+  "Rope and Cord",
+  "Ropewalk"
+ ],
+ "tier": "normal",
+ "markdown": "A ropewalk is a long, narrow building or yard where rope is made by twisting fibres into yarns, strands and finally a finished rope. Ropewalks were common in port towns from the seventeenth to the nineteenth centuries, when ships needed long cables and hawsers. Their length set the maximum length of rope that could be made in one continuous length.\n\n## The long shed\n\nA ropewalk was usually a single-storey shed open at both ends, or a covered lane with a roof supported by posts. The building could run for more than two hundred metres, because the rope itself had to be stretched out straight while it was twisted. At one end stood a wheel turned by hand or by horse power; at the other a fixed hook held the fibres under tension. The floor was hard-packed earth or stone, kept smooth so that the strands could be walked along without snagging.\n\n## Making the rope\n\nWork began with hemp, flax or manila hemp fibres, which were first combed and spun into yarns. Several yarns were twisted together into a strand, and three or more strands were then twisted into a rope. The twist of the yarns ran opposite to the twist of the strands, so that the finished rope held itself together without unravelling. A ropewalker walked backward along the line, feeding yarns from a waist-mounted basket as the machine twisted them. The process required steady walking and an even pace, since slack or uneven tension made a weak rope.\n\n## Ropewalks in ports\n\nRopewalks clustered beside docks and naval yards, because rope was too bulky and heavy to carry far. In London, ropewalks lined the Thames at Wapping and Rotherhithe, supplying the East India Company and the Royal Navy. In Boston, a ropewalk on what is now Ropewalk Ferry Road made cordage for the ships of the early republic. The longest naval ropewalks could produce cables hundreds of metres long, needed for anchors and mooring lines of warships.\n\n## Fire and decline\n\nHemp dust and oil made ropewalks highly flammable, and fires were frequent. A fire at the Boston Navy Yard ropewalk in 1809 destroyed the building and much of its stock. From the mid-nineteenth century, steam-powered rope factories could make rope in shorter buildings, and wire rope began to replace hemp for many uses. Most ropewalks closed by the early twentieth century, though a few survive as museums or historic sites.",
+ "related": [
+  "Wire Rope",
+  "Splicing Rope",
+  "Rope",
+  "Kernmantle Rope",
+  "Basket Weaving and Rope Making",
+  "Manila Hemp",
+  "Net Making",
+  "Potash Making",
+  "Instrument Making and Acoustics",
+  "Broom Making",
+  "Glove Making",
+  "Clog Making"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/place",
+ "created": "2026-12-27 23:24:49",
+ "gate_problems": []
+}

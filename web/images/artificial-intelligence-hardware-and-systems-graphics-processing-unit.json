@@ -1,0 +1,57 @@
+{
+ "id": "artificial-intelligence-hardware-and-systems-graphics-processing-unit",
+ "title": "Graphics Processing Unit",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T17:18:11Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Graphics_processing_unit",
+ "wikipediaTitle": "Graphics processing unit",
+ "file": "File:Generic block diagram of a GPU.svg",
+ "w": 960,
+ "h": 901,
+ "license": "CC0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Generic_block_diagram_of_a_GPU.svg/960px-Generic_block_diagram_of_a_GPU.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Generic_block_diagram_of_a_GPU.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+ "usageTerms": "Creative Commons Zero, Public Domain Dedication",
+ "author": "ScotXW",
+ "credit": "Own work",
+ "description": "Generic block diagram of a GPU as found on modern graphics cards. The Wikipedia contains separate articles to many of the depicted components and used communication protocols., BIF: ISA (Industry Standard Architecture), VLB (VESA Local Bus), PCI (Peripheral Component Interconnec), AGP (Accelerated Graphics Port), PCIe, GMC: WRAM, GDDR SDRAM, HBM (High Bandwidth Memory), DIF: EDID = en:Extended Dis",
+ "date": "2017-07-15",
+ "attributionRequired": "false",
+ "attributionText": "Foto/Bild: ScotXW, CC0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Generic_block_diagram_of_a_GPU.svg",
+ "origW": 650,
+ "origH": 610,
+ "mime": "image/svg+xml",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:A790GXH-128M-Motherboard.jpg",
+   "w": 960,
+   "h": 555,
+   "license": "CC BY-SA 3.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/A790GXH-128M-Motherboard.jpg/960px-A790GXH-128M-Motherboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/0/0c/A790GXH-128M-Motherboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "usageTerms": "Creative Commons Attribution-Share Alike 3.0",
+   "author": "Evan-Amos",
+   "credit": "Own work",
+   "description": "A A70GXH-128M motherboard, made by ASRock. This motherboard supports AMD AM2+/AM2 socket processors and includes AMD Radeon HD 3300 integrated graphics. It contains a variety of inputs such as SATA, PATA, PCI Express 2.0 x16, PCI Express 2.0 x1 and PCI slots.",
+   "date": "2013-08-29 17:18",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: Evan-Amos, CC BY-SA 3.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:A790GXH-128M-Motherboard.jpg",
+   "origW": 5400,
+   "origH": 3120,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Adage Graphics Terminal brochure - crop.jpg",
+   "reason": "keine imageinfo",
+   "license": ""
+  }
+ ]
+}

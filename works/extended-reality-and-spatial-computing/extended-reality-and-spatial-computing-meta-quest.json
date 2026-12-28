@@ -1,0 +1,26 @@
+{
+ "id": "extended-reality-and-spatial-computing-meta-quest",
+ "title": "Meta Quest",
+ "path": [
+  "Extended Reality and Spatial Computing",
+  "Meta Quest"
+ ],
+ "tier": "normal",
+ "markdown": "Meta Quest is a line of standalone virtual-reality headsets made by Meta Platforms, formerly Facebook. Unlike earlier consumer headsets that had to be connected to a powerful computer, a Quest contains its own processor, battery and cameras, so it works without cables or outside sensors. This made it the best-selling consumer virtual-reality product family of the early 2020s.\n\n## From Oculus to Meta\n\nThe line grew out of Oculus VR, the company behind the Oculus Rift, which Facebook bought in 2014. The first Oculus Quest went on sale in May 2019 and used cameras on the headset to track its position in a room, a method called inside-out tracking. A second model, the Quest 2, followed in October 2020 at a lower price and sold in very large numbers. In 2022 the Oculus brand was dropped and the products were renamed Meta Quest.\n\n## Models\n\nThe Quest Pro, released in October 2022, targeted professional users and added colour pass-through cameras and eye and face tracking, but it sold poorly and was discontinued. The Quest 3 arrived in October 2023 with higher-resolution lenses and improved pass-through, which shows the real room in colour so that digital objects can be placed in it, a feature often called mixed reality. A cheaper Quest 3S followed in October 2024.\n\n## How it works\n\nThe headset uses several cameras and motion sensors to track its own movement and that of the two hand controllers in all six directions, three of position and three of rotation. Some models can also follow bare hands without controllers. Processing runs on a mobile chip from Qualcomm, similar in kind to those in smartphones, which limits graphics quality compared with a gaming computer. Users who want more detail can connect the headset to a computer by cable or wireless link and use it as a display for computer-based virtual-reality games.\n\n## Software and use\n\nApplications are sold through the Meta Horizon Store. Games such as rhythm and fitness titles make up a large share of use, alongside social apps, video viewing and workplace tools. Meta requires an account, and its handling of data from headset sensors has drawn criticism from privacy advocates and regulators. Age rules also apply, because the company sets a minimum age for accounts.\n\n## Competition\n\nRivals include Sony's PlayStation VR2 for game consoles, Pico headsets from the Chinese company ByteDance, and Apple's far more expensive Vision Pro. Meta's strategy has been to sell headsets at low prices, accepting losses at its Reality Labs division in the hope of building a large user base.",
+ "related": [
+  "Oculus Rift",
+  "Virtual reality",
+  "Apple Vision Pro",
+  "Metaverse",
+  "Head-mounted display",
+  "Six degrees of freedom",
+  "Mixed reality"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "claude-sonnet-5-5 (manual)",
+ "prompt_version": "manual-claude/product",
+ "created": "2026-12-28 00:58:57",
+ "gate_problems": []
+}

@@ -1,0 +1,26 @@
+{
+ "id": "fishes-and-ichthyology-four-eyed-fish",
+ "title": "Four-Eyed Fish",
+ "path": [
+  "Fishes and Ichthyology",
+  "Rivers and Reefs",
+  "Four-Eyed Fish"
+ ],
+ "tier": "normal",
+ "markdown": "The four-eyed fish is a small surface-dwelling fish of the Americas whose eyes are split horizontally into an upper half for air and a lower half for water. It belongs to the genus *Anableps*, in the family Anablepidae, and lives in brackish estuaries, mangrove creeks and river mouths from southern Mexico to northern South America. Adults reach about thirty centimetres in length and swim with the upper part of each eye above the surface.\n\n## Eyes built for two worlds\n\nEach eye is divided by a band of tissue, so the pupil sits at the waterline. The upper half has a flatter cornea suited to air, while the lower half is more curved for refraction in water. A single lens serves both halves, and the retina is shaped to match the different focal lengths. The fish can focus on insects above and predators below at the same time, without moving its head. This arrangement is not found in most surface fish, which must choose between seeing in air or in water.\n\n## Feeding and movement\n\nThe fish feeds mainly on insects that fall onto the surface, as well as small crustaceans and worms in shallow mud. It picks food from the film of water at the edge and can leap short distances to snatch prey. Its pectoral fins are broad and help it hold position against a gentle current. It does not leave the water, but it can survive for a short time in damp mud if the tide recedes. It swims near the bank at dawn and dusk, retreating to deeper channels in bright daylight.\n\n## Reproduction and live birth\n\nMales have a modified anal fin called a gonopodium, which transfers sperm to the female internally. Fertilisation takes place inside the body, and the embryos develop for several weeks before live young are born. A female may carry several dozen embryos, and the newborn fish are already able to feed at the surface. The species is one of several live-bearing fishes in the Americas, but its split eyes make it easy to recognise.\n\n## Habitat and neighbours\n\nIt favours mangrove-lined estuaries where fresh and salt water mix, and it tolerates a wide range of salinity. It shares these waters with mullet, killifish and crabs, while larger fish and wading birds hunt it. The muddy bottom supports worms and small crustaceans that the fish eats at low tide. Because it needs shallow, vegetated edges, it is sensitive to the clearing of mangroves and the hardening of river banks.\n\n## People and the species\n\nNaturalists first described the genus in the early nineteenth century, and the split eye soon became a standard example in textbooks of adaptation to two media. The fish is occasionally collected for public aquariums, where it needs brackish water and a floating surface to feed from. It is not a major food fish, and no large fishery targets it. Habitat loss from coastal development is the main pressure on wild populations, though precise population figures are not widely published.",
+ "related": [
+  "Flying Fish",
+  "Tripod Fish",
+  "Cave Fish",
+  "Water Strider",
+  "Koi",
+  "Parrotfish"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 19:03:49",
+ "gate_problems": []
+}

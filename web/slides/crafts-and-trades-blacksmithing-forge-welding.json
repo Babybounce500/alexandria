@@ -1,0 +1,142 @@
+{
+ "v": 1,
+ "id": "crafts-and-trades-blacksmithing-forge-welding",
+ "title": "Forge Welding",
+ "hook": "Forge welding joins two pieces of metal without melting them, using only heat, flux, and hammer blows.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "History",
+   "bullets": [
+    {
+     "term": "Iron Age",
+     "text": "Iron Age smiths used forge welding to laminate blades and join tool bits to shafts."
+    },
+    {
+     "term": "pattern-welded swords",
+     "text": "In medieval Europe, blacksmiths used forge welding to produce pattern-welded swords."
+    },
+    {
+     "term": "arc and gas welding",
+     "text": "Forge welding was largely supplanted by arc and gas welding in the twentieth century."
+    }
+   ],
+   "src": "History",
+   "narration": "Forge welding dates to antiquity and was the primary method of joining iron. Iron Age smiths used it to laminate blades and join tool bits to shafts. In medieval Europe, blacksmiths used forge welding to produce pattern-welded swords."
+  },
+  {
+   "type": "process",
+   "title": "The welding process",
+   "steps": [
+    {
+     "head": "preparation",
+     "text": "The surfaces are cleaned, and flux, traditionally borax or silica sand, is applied."
+    },
+    {
+     "head": "heating",
+     "text": "The metal is heated to welding heat, a bright yellow or white heat."
+    },
+    {
+     "head": "joining",
+     "text": "The smith applies repeated hammer blows or press pressure to force the surfaces together."
+    },
+    {
+     "head": "joint types",
+     "text": "Common joints include the scarf or lap weld and the butt or jump weld."
+    }
+   ],
+   "src": "Process",
+   "narration": "The process begins by cleaning the surfaces and applying flux, traditionally borax or silica sand. The metal is heated to welding heat, and the smith then applies repeated hammer blows. Successful welding depends on correct temperature, clean interfaces, and sufficient mechanical force."
+  },
+  {
+   "type": "bullets",
+   "title": "Materials",
+   "bullets": [
+    {
+     "term": "Wrought iron",
+     "text": "Wrought iron is especially well suited to forge welding because of its fibrous slag structure."
+    },
+    {
+     "term": "Cast iron",
+     "text": "Cast iron is generally unsuitable because of its brittleness and high carbon content."
+    },
+    {
+     "term": "Dissimilar metals",
+     "text": "Dissimilar metals may be forge welded if their welding temperatures are compatible."
+    }
+   ],
+   "src": "Materials",
+   "narration": "Wrought iron is especially well suited to forge welding because of its fibrous slag structure. Low-carbon and certain high-carbon steels can also be forge welded. Cast iron is generally unsuitable because of its brittleness and high carbon content."
+  },
+  {
+   "type": "list",
+   "title": "Applications",
+   "items": [
+    {
+     "label": "Historical",
+     "text": "Historically, forge welding was used to make axes, knives, swords, and scythes."
+    },
+    {
+     "label": "Plows",
+     "text": "Forge welding attached steel cutting edges to iron bodies in tools such as plows and adzes."
+    },
+    {
+     "label": "Today",
+     "text": "In contemporary practice, the technique survives in custom blacksmithing and bladesmithing."
+    }
+   ],
+   "src": "Applications",
+   "narration": "Historically, forge welding was used to make axes, knives, swords, and scythes. It also joined lengths of iron pipe and attached steel edges to iron bodies. In contemporary practice, the technique survives in custom blacksmithing and bladesmithing."
+  },
+  {
+   "type": "compare",
+   "title": "Comparison with other methods",
+   "columns": [
+    {
+     "head": "forge welding",
+     "points": [
+      "no electrical power, shielding gas, or electrodes required",
+      "the joint forms entirely in the solid state"
+     ]
+    },
+    {
+     "head": "fusion welding",
+     "points": [
+      "workpieces reach a liquid state",
+      "methods such as shielded metal arc welding or oxy-acetylene welding"
+     ]
+    }
+   ],
+   "src": "Comparison with other welding methods",
+   "narration": "Forge welding differs from fusion welding in one basic way. The workpieces never reach a liquid state. It requires no electrical power, shielding gas, or consumable electrodes, relying instead on heat, flux, and mechanical force."
+  },
+  {
+   "type": "quiz",
+   "question": "Why is forge welding called a solid-state process?",
+   "choices": [
+    "the base metals never melt",
+    "it uses molten filler metal",
+    "it needs electrical power"
+   ],
+   "answer": "The base metals do not melt, and they bond through plastic deformation and atomic diffusion at the interface.",
+   "src": "Process",
+   "narration": "The question tests the basic difference between forge welding and fusion welding. The base metals do not melt during forge welding. Instead, they bond through plastic deformation and atomic diffusion at the interface."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Forge welding is a solid-state joining process that does not melt the base metals.",
+    "Blacksmiths used it for centuries to create tools, weapons, and structural components.",
+    "The joints demand skill to judge welding heat and apply consistent hammer pressure."
+   ],
+   "narration": "Forge welding joins metal through heat, flux, and mechanical force rather than by melting. Blacksmiths have used it for centuries to create tools, weapons, and structural components. The joints demand skill to judge welding heat and apply consistent hammer pressure."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:39",
+  "tries": 1
+ }
+}

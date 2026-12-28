@@ -1,0 +1,29 @@
+{
+ "id": "distributed-systems-networks-and-cloud-https",
+ "title": "HTTPS",
+ "path": [
+  "Distributed Systems, Networks and Cloud",
+  "HTTPS"
+ ],
+ "tier": "normal",
+ "markdown": "HTTPS is the secure form of the Hypertext Transfer Protocol, the system by which web browsers fetch pages from servers. It wraps ordinary HTTP inside Transport Layer Security, a cryptographic layer that encrypts data and confirms the identity of the far end. Netscape introduced HTTPS in 1994 for its Navigator browser, and by the early 2020s most public websites used it by default.\n\n## How the connection begins\n\nA browser starts an HTTPS session by contacting a server on port 443. The two sides perform a handshake in which they agree on a version of the protocol, choose encryption methods, and exchange keys. The server sends a digital certificate that names its owner and is signed by a certificate authority trusted by the browser. If the certificate is missing, expired, or issued for a different name, the browser shows a warning instead of the page.\n\nOnce the handshake finishes, every HTTP request and response travels inside an encrypted tunnel. An observer on the network can see which server a user contacts, but not the exact page, the form contents, or the password typed into it. The lock icon in a browser's address bar indicates that this tunnel is active.\n\n## Certificates and trust\n\nA certificate binds a domain name to a public key and carries the digital signature of a certificate authority. Browsers and operating systems ship with lists of authorities they accept, and an authority can vouch for another authority, forming a chain that ends at a root certificate stored locally. Let's Encrypt began issuing free certificates in 2014, which made widespread adoption easier for small sites.\n\nCertificates have lifetimes, and site operators must renew them before they lapse. A misconfigured server can present a certificate for www.example.com while a visitor reaches example.com, and the browser treats that mismatch as a risk. Revocation lists and online status checks exist to mark certificates as untrustworthy before their expiry date, though support for these checks varies across browsers.\n\n## What it protects and what it does not\n\nEncryption hides the contents of traffic from anyone on the same Wi-Fi network, from an internet service provider, and from intermediaries between the user and the server. It also prevents an attacker from altering a page in transit, such as inserting advertisements or changing a bank account number. This matters most on networks the user does not control, including cafés and airports.\n\nHTTPS does not conceal the destination server, because the name is visible during connection setup and in some newer encrypted extensions. It does not protect a user from a malicious website, nor does it validate the honesty of the organization behind a domain. A phishing site can present a valid certificate and still deceive a visitor, so the lock icon signals transport security, not trustworthiness.\n\n## Deployment and modern forms\n\nServers obtain certificates from authorities, install them, and configure the web server to listen on port 443. Many operators redirect all plain HTTP traffic to the secure address. HTTP Strict Transport Security, introduced as a standard in 2012, lets a site tell browsers to use only HTTPS for a set period, blocking accidental or forced downgrades to plain text.\n\nHTTP/2 and HTTP/3 assume encryption in practice, even though the specifications do not strictly require it. HTTP/3 runs over QUIC, a transport protocol built on UDP rather than TCP, and it encrypts connection metadata as well as the page data. Large platforms such as Google and Facebook moved much of their traffic to these newer versions during the 2010s and early 2020s.\n\n## Limits and the wider web\n\nThe encryption ends at the server, so the operator of that server can read everything the visitor sent. A compromised server, or one compelled by legal order, can expose user data regardless of HTTPS. Content delivered from multiple domains, such as advertisements or analytics scripts, may each have separate certificates and separate trust relationships.\n\nMixed content occurs when a secure page loads images or scripts over plain HTTP, weakening the protection. Browsers increasingly block such elements by default. The shift to HTTPS changed the economics of web surveillance: mass collection of unencrypted traffic became more expensive, though collection at the endpoints remains straightforward.",
+ "related": [
+  "HTTP",
+  "HTTP Strict Transport Security",
+  "HTTP/3",
+  "Web browser",
+  "Web server",
+  "World Wide Web Consortium"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/technique-craft",
+ "created": "2026-12-28 01:06:40",
+ "gate_problems": [
+  "URL"
+ ]
+}

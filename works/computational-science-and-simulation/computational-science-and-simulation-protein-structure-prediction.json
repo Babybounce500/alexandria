@@ -1,0 +1,26 @@
+{
+ "id": "computational-science-and-simulation-protein-structure-prediction",
+ "title": "Protein structure prediction",
+ "path": [
+  "Computational Science and Simulation",
+  "Protein structure prediction"
+ ],
+ "tier": "normal",
+ "markdown": "Protein structure prediction is the task of working out the three-dimensional shape of a protein from its amino acid sequence. Proteins are chains of amino acids that fold into shapes which determine how they work in cells. Computational science now predicts these shapes without laboratory experiments.\n\n## From sequence to shape\n\nA protein chain is a sequence of amino acids joined by peptide bonds. Each amino acid has a side chain with its own size, charge and attraction to water. The chain folds because some parts seek water while others avoid it, and because nearby atoms attract or repel one another. The final shape is usually the one with the lowest free energy, meaning the most stable arrangement. Predicting it means searching an enormous number of possible folds, since even a short chain can twist in astronomically many ways. The sequence alone does not label which fold wins, so the problem requires physical models, statistical patterns from known structures, or both.\n\n## Homology and threading\n\nBefore powerful computers, researchers compared a new sequence with proteins whose structures were already known. If two sequences are similar, their folds are usually similar too, an idea called homology modelling. Threading goes further by fitting a sequence onto a known fold even when the sequences differ, checking whether the amino acids fit the shape energetically. These methods depend on a database of solved structures, built mainly from X-ray crystallography and nuclear magnetic resonance. They work well when a close relative exists, but fail for proteins with no known similar fold. The Protein Data Bank, founded in 1971, holds the structures used for these comparisons.\n\n## Physics-based folding\n\nAb initio methods try to simulate folding from physical principles alone, without using known structures as templates. They represent atoms or groups of atoms and calculate forces between them, then let the chain move toward lower energy. Molecular dynamics follows the motion step by step, but a real protein may fold in milliseconds while a simulation covers only microseconds, so the timescale gap is severe. Rosetta, developed at the University of Washington, assembles short fragments observed in known structures and scores complete models with an energy function. Distributed projects such as Folding@home split the calculations across volunteers' computers. These approaches can succeed for small proteins but become unreliable as chains grow longer.\n\n## Deep learning changes the field\n\nAlphaFold, developed by DeepMind, uses deep neural networks trained on known structures and sequences. It predicts distances between pairs of amino acids and the angles between their chemical bonds, then builds a three-dimensional model consistent with those predictions. In the 2020 Critical Assessment of Structure Prediction, AlphaFold's accuracy matched experimental methods for many proteins. Its successor, AlphaFold 2, uses an attention mechanism that lets every amino acid influence every other, capturing long-range contacts in the chain. The system released predictions for nearly all human proteins and hundreds of thousands of other organisms. These models are not perfect, especially for flexible regions or proteins that change shape, but they give researchers a starting structure in minutes.\n\n## What the shape tells us\n\nKnowing the structure helps explain how enzymes speed reactions, how antibodies recognise invaders, and how mutations cause disease. A misfolded protein can clump together, as in some neurodegenerative conditions. Drug designers look for pockets on the surface where a molecule could bind and block the protein's action. Predictions are trusted most when several methods agree and when the sequence has close relatives in the database. Membrane proteins and large complexes remain harder, and experiments still settle the final structure when precision matters.",
+ "related": [
+  "Folding@home",
+  "Protein engineering",
+  "Algorithms and Data Structures",
+  "Numerical Weather Prediction",
+  "N-body simulation"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/science-method",
+ "created": "2026-12-28 00:40:12",
+ "gate_problems": []
+}

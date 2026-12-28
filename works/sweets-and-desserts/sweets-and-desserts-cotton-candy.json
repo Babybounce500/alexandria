@@ -1,0 +1,30 @@
+{
+ "id": "sweets-and-desserts-cotton-candy",
+ "title": "Cotton Candy",
+ "path": [
+  "Sweets and Desserts",
+  "Confectionery",
+  "Cotton Candy"
+ ],
+ "tier": "normal",
+ "markdown": "Cotton candy is a confection of sugar heated until it melts, then spun into fine threads that cool into a light, airy mass. It was invented in the United States in 1897 by a dentist and a confectioner working together. The defining feature is its texture: a large portion weighs only a few grams because most of its volume is air trapped between sugar strands.\n\n## How the machine works\n\nGranulated sugar is poured into a central spinning head inside a metal bowl. An electric element heats the head until the sugar melts, and centrifugal force throws the liquid through tiny holes around the rim. The threads hit the cooler air and solidify almost at once. An operator gathers them onto a paper stick as they collect on the bowl's inner wall. The machine needs only sugar and heat; no other ingredient is required for the basic product.\n\n## From fairground novelty to mass treat\n\nWilliam Morrison, a dentist from Nashville, Tennessee, and John C. Wharton, a confectioner, patented their electric candy-spinning machine in 1899. They introduced it as Fairy Floss at the 1904 St. Louis World's Fair, where they sold about sixty-eight thousand boxes at twenty-five cents each, taking in roughly seventeen thousand dollars. The price was high for the time, but the spectacle of watching sugar turn into threads drew crowds. Early machines were expensive and delicate, so the treat remained a fairground attraction rather than an everyday sweet.\n\n## What changed after the patents\n\nThe original patent expired in the 1920s, and other manufacturers began making simpler, sturdier machines. Gold Medal Products of Cincinnati, Ohio, started producing cotton-candy equipment in 1949 and helped make the treat common at circuses, fairs and sports venues. Operators added coloured sugar and flavouring to the melt, turning the white threads pink, blue or green. Portable machines later allowed vendors to sell it on beaches and boardwalks, where it became associated with holidays and amusement parks.\n\n## Similar spun-sugar sweets elsewhere\n\nSpun sugar is not unique to America. In China, dragon's beard candy is made by repeatedly pulling and folding a sugar and maltose mixture into thousands of fine strands, often around a filling of nuts or coconut. In Iran, pashmak is spun in a similar way and sometimes flavoured with rosewater or saffron. These older methods rely on handwork and temperature rather than a machine, and they produce denser threads than the American version. Cotton candy itself has no direct successor, though automated machines now spin it faster and in more colours.\n\n## Health and place in the diet\n\nA typical serving is almost entirely sugar, with little fat, protein or fibre. Because the portion is light, the actual amount eaten is modest, but the sweetness is intense. Dentists, ironically including one of its inventors, have long noted that sticky sugar clings to teeth and encourages decay. Cotton candy remains an occasional treat rather than a staple food, sold mainly where people expect to spend money on amusement.",
+ "related": [
+  "Rock Candy",
+  "Dragon's Beard Candy",
+  "Sugar Sculpture",
+  "Lollipop",
+  "Marshmallow",
+  "Nougat",
+  "Konpeitō",
+  "Fortune Cookie"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:33:50",
+ "gate_problems": []
+}

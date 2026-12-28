@@ -1,0 +1,26 @@
+{
+ "id": "vegetables-pulses-and-grains-wasabi",
+ "title": "Wasabi",
+ "path": [
+  "Vegetables, Pulses and Grains",
+  "Vegetables",
+  "Wasabi"
+ ],
+ "tier": "normal",
+ "markdown": "Wasabi (*Wasabia japonica*) is a plant of the mustard family whose grated root makes a pale green paste served with raw fish in Japan. It grows beside cool mountain streams and its sharp heat comes from chemicals released when the cells are broken. Most paste sold outside Japan is an imitation made from horseradish, mustard and colouring.\n\n## The plant and its stream\n\nWasabi is a perennial herb that grows to about forty centimetres tall, with heart-shaped leaves rising on long stalks from a thickened stem called a rhizome. In nature it grows in the gravel beds of shaded, cold streams in Japan, where water stays between ten and fifteen degrees Celsius and flows constantly over the roots. It also needs high humidity and protection from direct sun. The plant takes roughly eighteen months to two years before its rhizome is large enough to harvest. Because these conditions are hard to copy, wasabi is one of the more difficult food plants to farm.\n\n## Heat without burning\n\nThe rhizome contains no heat until it is grated. Grinding breaks cells and mixes an enzyme called myrosinase with compounds called glucosinolates, producing isothiocyanates that give the paste its sharp, nose-clearing sting. The sensation fades within minutes as the volatile compounds evaporate, so the paste is best used soon after grating. Fresh wasabi has a floral, slightly sweet taste beneath the heat, while imitation versions tend to be one-dimensional and harsh. The heat is felt in the nasal passages rather than on the tongue, because the compounds travel as vapours.\n\n## Farms in water and soil\n\nTraditional wasabi is grown in semi-aquatic beds called sawa, where spring water flows through gravel over the roots. This method produces the highest quality rhizomes but needs a reliable stream and careful shade management. A newer field method, oka, grows the plants in soil under plastic shelters with irrigation, which costs less and suits flatter land but usually gives a milder rhizome. Outside Japan, small farms in New Zealand, Taiwan, North America and Europe now grow wasabi in recirculating water tanks or shaded beds. Japan still grows most of the world’s supply, mainly in Shizuoka, Nagano and Iwate prefectures.\n\n## Real paste and imitation\n\nFresh wasabi paste is made by grating the rhizome on a fine sharkskin or metal grater and letting it rest for a few minutes so the flavour develops. Because the plant is slow and costly to grow, most wasabi served around the world is imitation: a paste or powder of grated horseradish, mustard flour, starch and green food colouring, sometimes with a little real wasabi added. In Japan, food labelling rules require products to state whether they contain real wasabi, but in many other countries a tube labelled wasabi may contain none at all. Sushi restaurants often serve the imitation version because it costs a fraction of the real paste and keeps longer.\n\n## History, use and protection\n\nWasabi has been eaten in Japan since at least the eighth century, first as a medicinal plant and later as a condiment for raw fish, where its antimicrobial reputation made it a useful partner before refrigeration. It is traditionally served with sushi and sashimi, and also flavours noodles, salt, snacks and chocolates. Demand has grown outside Japan, encouraging cultivation in new regions, but wild populations are under pressure from habitat loss and stream disturbance. The plant is not listed as globally threatened, though its specific stream habitat makes it vulnerable where mountain catchments are altered.",
+ "related": [
+  "Heirloom Plant",
+  "Wild Cabbage and Its Cultivars",
+  "Seaweed as Food",
+  "Leek",
+  "Garlic",
+  "Hop Plant"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 23:30:50",
+ "gate_problems": []
+}

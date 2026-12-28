@@ -1,0 +1,27 @@
+{
+ "id": "dogs-cats-and-companion-animals-cat-righting-reflex",
+ "title": "Cat Righting Reflex",
+ "path": [
+  "Dogs, Cats and Companion Animals",
+  "Cats",
+  "Cat Righting Reflex"
+ ],
+ "tier": "normal",
+ "markdown": "The cat righting reflex is an inborn ability that lets a falling cat twist its body in mid-air and land on its feet. It appears in kittens at about three to four weeks of age and is fully developed by seven weeks. The reflex relies on the vestibular system in the inner ear, which senses which way is down, and on a highly flexible spine with more vertebrae than a human has. It works only when the cat has enough time and height to complete the turn.\n\n## How the turn happens\n\nA cat begins by sensing its orientation through fluid-filled canals in the inner ear. It then bends its spine in the middle, turning the front half of its body toward the ground while the rear half lags behind. By tucking its front legs and extending its hind legs, the cat changes its moment of inertia so that the front rotates faster than the back. It then reverses the leg positions, tucking the hind legs and extending the front, so the rear half catches up. The tail acts as a counterweight, helping fine-tune the rotation. All of this happens without using angular momentum from a push-off, because a free-falling cat starts with none and cannot create any by pushing against air.\n\n## A falling cat in Paris\n\nIn 1894 the French scientist Étienne-Jules Marey used chronophotography, a method of taking many pictures in quick succession, to film a cat dropped upside down in Paris. The sequence showed that the cat landed on its feet without first rotating its whole body as a single rigid object. Marey's images settled a debate among physicists who had argued that a falling animal could not turn without violating conservation of angular momentum. The cat solved the problem by changing shape mid-fall, effectively splitting itself into two parts that rotate in opposite directions. Marey published the photographs in La Nature, and the images remain one of the earliest scientific studies of animal motion captured frame by frame.\n\n## Height, weight and risk\n\nStudies of cats brought to veterinary clinics after falls show that the outcome does not rise steadily with height. Cats falling from about two to seven storeys often suffer worse injuries than cats falling from higher up, because a short fall may not give enough time to complete the righting reflex and to relax the limbs. At greater heights, a cat reaches terminal velocity, spreads its body to increase air resistance, and lands with a more relaxed posture. A 1987 study of 132 cats in New York City found that those falling from above seven storeys had a lower rate of some severe injuries, though falls from any height can still be fatal. Older or overweight cats right themselves more slowly and are more likely to break bones on impact.\n\n## Limits and misunderstandings\n\nThe reflex is not a guarantee of survival. A cat needs roughly 30 centimetres of fall to begin the turn and more than a metre to complete it safely, so a tumble from a low shelf can still cause injury. Declawed cats may land less securely because claws help grip a surface on impact. The reflex also does not protect against landing on a hard surface such as concrete, nor does it mean cats enjoy heights. Kittens younger than three weeks cannot right themselves at all, and very old cats with arthritis may have spines too stiff to twist fully. The common belief that cats always land unharmed is false; veterinary records document broken jaws, legs and pelvises from routine household falls.\n\n## What the reflex replaced\n\nBefore high-speed photography, naturalists explained the feat by claiming cats pushed off the air or used their tails like propellers. Marey's work showed that neither explanation was needed. Later physicists described the manoeuvre using the mathematics of shape change, noting that a cat can reorient itself while keeping total angular momentum at zero. The same principle appears in how divers and astronauts control their orientation without a fixed point to push against. The reflex is now understood as a combination of a fast neural reflex and a flexible skeleton, not as a single trick of the tail.",
+ "related": [
+  "Purr",
+  "Schrödinger's Cat",
+  "Tama (Cat)",
+  "Manx Cat",
+  "Sphynx Cat"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 23:57:30",
+ "gate_problems": []
+}

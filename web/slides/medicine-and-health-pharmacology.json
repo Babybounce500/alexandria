@@ -1,0 +1,166 @@
+{
+ "v": 1,
+ "id": "medicine-and-health-pharmacology",
+ "title": "Pharmacology",
+ "hook": "Pharmacology studies drugs and their actions on living organisms, from discovery to clinical use.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "History",
+   "bullets": [
+    {
+     "term": "materia medica",
+     "text": "Ancient Greek physicians such as Dioscorides compiled materia medica describing hundreds of medicinal substances."
+    },
+    {
+     "term": "Avicenna",
+     "text": "During the Islamic Golden Age, scholars including Avicenna systematized pharmacological knowledge."
+    },
+    {
+     "term": "Salvarsan",
+     "text": "Paul Ehrlich developed Salvarsan and advanced the idea of selectively targeting disease-causing organisms."
+    }
+   ],
+   "src": "History",
+   "narration": "The use of plant extracts and mineral substances for healing dates to antiquity. Ancient Greek physicians such as Dioscorides compiled materia medica. During the Islamic Golden Age, scholars including Avicenna systematized pharmacological knowledge. Paul Ehrlich developed Salvarsan in the early 20th century."
+  },
+  {
+   "type": "bullets",
+   "title": "Pharmacodynamics",
+   "bullets": [
+    {
+     "term": "receptors",
+     "text": "Most drugs exert effects by binding to specific molecular targets, including receptors and enzymes."
+    },
+    {
+     "term": "agonists",
+     "text": "Agonists activate receptors to produce a response, while antagonists block receptor activation."
+    },
+    {
+     "term": "potency",
+     "text": "Potency refers to the amount of drug required to produce a given effect."
+    }
+   ],
+   "src": "Pharmacodynamics",
+   "narration": "Pharmacodynamics studies the biochemical and physiological effects of drugs. Most drugs exert effects by binding to specific molecular targets. Agonists activate receptors to produce a response, while antagonists block receptor activation. Potency refers to the amount of drug required to produce a given effect."
+  },
+  {
+   "type": "process",
+   "title": "Pharmacokinetics",
+   "steps": [
+    {
+     "head": "Absorption",
+     "text": "Absorption is the process by which a drug enters the bloodstream from its site of administration."
+    },
+    {
+     "head": "Distribution",
+     "text": "Distribution involves the reversible transfer of drug between blood and tissues."
+    },
+    {
+     "head": "Metabolism",
+     "text": "Metabolism, primarily occurring in the liver, converts drugs into metabolites."
+    },
+    {
+     "head": "Excretion",
+     "text": "Excretion removes drugs and metabolites from the body, chiefly through the kidneys in urine."
+    }
+   ],
+   "src": "Pharmacokinetics",
+   "narration": "Pharmacokinetics describes the movement of drugs through the body over four phases. Absorption is the process by which a drug enters the bloodstream. Distribution involves the reversible transfer of drug between blood and tissues. Excretion removes drugs and metabolites, chiefly through the kidneys."
+  },
+  {
+   "type": "list",
+   "title": "Drug Development and Regulation",
+   "items": [
+    {
+     "label": "Clinical trials",
+     "text": "Clinical trials evaluate safety, dosage, and efficacy in successive phases before regulatory review."
+    },
+    {
+     "label": "Regulatory agencies",
+     "text": "Regulatory agencies assess manufacturing quality, labeling, and risk-benefit profiles."
+    },
+    {
+     "label": "Post-marketing surveillance",
+     "text": "Post-marketing surveillance continues to monitor adverse effects after a medicine reaches patients."
+    },
+    {
+     "label": "Pharmacovigilance",
+     "text": "Pharmacovigilance systems collect reports of adverse drug reactions to detect rare or delayed safety signals."
+    }
+   ],
+   "src": "Drug Development and Regulation",
+   "narration": "The development of a new medication typically proceeds through preclinical testing in cell cultures. Clinical trials evaluate safety, dosage, and efficacy. Regulatory agencies assess manufacturing quality and labeling. Post-marketing surveillance continues to monitor adverse effects after a medicine reaches patients."
+  },
+  {
+   "type": "bullets",
+   "title": "Toxicology and Adverse Effects",
+   "bullets": [
+    {
+     "term": "toxicology",
+     "text": "Toxicology is the study of the adverse effects of chemical substances on living organisms."
+    },
+    {
+     "term": "drug interactions",
+     "text": "Drug interactions occur when one medication alters the effect of another."
+    },
+    {
+     "term": "Paracelsus",
+     "text": "The principle that the dose makes the poison is attributed to Paracelsus."
+    }
+   ],
+   "src": "Toxicology and Adverse Effects",
+   "narration": "Toxicology is the study of the adverse effects of chemical substances on living organisms. Adverse drug reactions may be predictable extensions of a drug pharmacological action. Drug interactions occur when one medication alters the effect of another. The principle that the dose makes the poison is attributed to Paracelsus."
+  },
+  {
+   "type": "compare",
+   "title": "Clinical Pharmacology",
+   "columns": [
+    {
+     "head": "Pharmacogenomics",
+     "points": [
+      "Genetic variation affects drug metabolism and response",
+      "Enzymes such as CYP2D6 alter the handling of specific medications"
+     ]
+    },
+    {
+     "head": "Therapeutic drug monitoring",
+     "points": [
+      "Measures serum concentrations of drugs with narrow therapeutic indices",
+      "Helps maintain effective and safe exposure"
+     ]
+    }
+   ],
+   "src": "Clinical Pharmacology",
+   "narration": "Clinical pharmacology applies pharmacological principles to the care of individual patients. Factors such as age, body weight, organ function, and genetics influence drug response. Pharmacogenomics examines how genetic variation affects drug metabolism. Therapeutic drug monitoring measures serum concentrations of drugs with narrow therapeutic indices."
+  },
+  {
+   "type": "quiz",
+   "question": "The text describes four phases of what?",
+   "choices": [
+    "pharmacokinetics",
+    "toxicology",
+    "drug development"
+   ],
+   "answer": "Pharmacokinetics, which covers absorption, distribution, metabolism, and excretion.",
+   "src": "Pharmacokinetics",
+   "narration": "Pharmacokinetics describes the movement of drugs through the body. The four phases are absorption, distribution, metabolism, and excretion. Metabolism primarily occurs in the liver. Half-life is the time required for the plasma concentration of a drug to reduce by half."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Pharmacology studies drugs and their actions on living organisms.",
+    "Pharmacodynamics examines what a drug does to the body.",
+    "Pharmacokinetics examines what the body does to a drug."
+   ],
+   "narration": "Pharmacology studies drugs and their actions on living organisms. Pharmacodynamics examines what a drug does to the body. Pharmacokinetics examines what the body does to a drug, which guides safe and effective dosing."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:43",
+  "tries": 1
+ }
+}

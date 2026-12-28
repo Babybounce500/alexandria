@@ -1,0 +1,25 @@
+{
+ "id": "scientific-instruments-planimeter",
+ "title": "Planimeter",
+ "path": [
+  "Scientific Instruments",
+  "Measuring",
+  "Planimeter"
+ ],
+ "tier": "normal",
+ "markdown": "A planimeter is a hand-held instrument that measures the area of an irregular plane figure by tracing its boundary. It was developed in the first half of the nineteenth century. The operator moves a pointer around the edge of a shape while an internal wheel records the motion, and a dial then shows the area directly.\n\n## How tracing becomes area\n\nA planimeter has two arms joined at a pivot. One arm ends in a fixed point that rests outside the shape, while the other carries a tracing point that follows the outline. A small wheel mounted on the moving arm rolls on the paper as the point travels. Because the wheel turns only when the arm moves across its own length, the total rotation measures the swept area rather than the distance travelled. A gear train carries the wheel's turns to a dial that reads the result directly. The mathematics behind it is Green's theorem, which relates a line integral around a closed curve to the area it encloses.\n\n## From theory to brass\n\nJohann Martin Hermann, a Bavarian surveyor, described the principle in 1814, but he did not build a working instrument. Kaspar Wetli, a Swiss engineer, produced an early model around 1836. The decisive form came from Jakob Amsler-Laffon of Schaffhausen, Switzerland, who published his polar planimeter in 1854. Amsler's design was compact, reliable and easy to read, and it quickly replaced earlier, clumsier devices. Earlier instruments could measure area only by laborious calculation from field notes; the planimeter gave the answer from a single tracing.\n\n## Making and using the instrument\n\nWorkshops in Switzerland, Germany, Britain and the United States made planimeters from brass and steel, often fitted with a magnifying lens over the dial. Surveyors used them to calculate the area of estates from maps, and engineers used them to find the area of indicator diagrams from steam engines, which revealed the work done in each cycle. Because the instrument cost far less than hiring a calculator to work through coordinates, it became common in offices that handled maps and drawings. A skilled operator could trace a boundary in a few minutes and read the area without further arithmetic.\n\n## Kinds of planimeter\n\nThe polar planimeter has its fixed point outside the shape, so it can measure figures of almost any size by moving the anchor. The linear planimeter moves along a straight track and suits long strips such as railway profiles. The rolling planimeter, sometimes called a platometer, runs on small wheels and is convenient for maps laid flat on a table. Digital versions appeared in the late twentieth century, using optical encoders instead of a dial, but they still trace a boundary to find an area.\n\n## What replaced it\n\nElectronic digitizers and computer-aided drawing programs took over most planimeter work from the 1980s onward. A user now clicks around a boundary on a screen, and software calculates the area instantly and more accurately than a mechanical wheel. Planimeters remain in use where old maps exist only on paper and where no computer is at hand, but they are no longer standard equipment in surveying offices.",
+ "related": [
+  "Theodolite",
+  "Micrometer (Device)",
+  "Electroscope",
+  "Galvanometer",
+  "Scientific Instruments"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 21:38:40",
+ "gate_problems": []
+}

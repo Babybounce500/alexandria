@@ -1,0 +1,24 @@
+{
+ "id": "internet-history-and-culture-project-xanadu",
+ "title": "Project Xanadu",
+ "path": [
+  "Internet History and Culture",
+  "Foundations",
+  "Project Xanadu"
+ ],
+ "tier": "normal",
+ "markdown": "Project Xanadu is a hypertext system conceived by Ted Nelson in 1960 and announced in 1965. It aimed to let readers follow links between documents while seeing every version and every quotation side by side. Despite decades of work, it never reached a finished public form.\n\n## A system of permanent links\n\nNelson coined the word hypertext in 1963 to mean non-sequential writing that branches and lets the reader choose the path. Xanadu was meant to go further: every document would keep a permanent address, and every quotation would point back to its source. Authors would receive payment automatically when readers used their work. Nelson described this as a literary machine rather than a mere filing system. The design assumed that text could be broken into small pieces and joined without losing its origin.\n\n## Decades of attempts\n\nNelson began work in the 1960s and published Computer Lib / Dream Machines in 1974, a book that explained his ideas in a collage layout. A team at the University of Illinois built an early version called Xanadoc in the 1980s. Autodesk, a software company, financed Xanadu work from 1988 to 1992, employing programmers including Greg Olson and Mark Miller. The group produced several code bases but never shipped a product that ordinary users could install. A version called XanaduSpace appeared in 1998, and another called OpenXanadu was released in 2014, both long after the web had made linking commonplace.\n\n## What made it hard\n\nXanadu required every document to carry a stable address forever, so that old links never broke. It also needed a way to track every quotation and pay its author, which meant keeping records of who read what and when. These demands taxed the computers and networks of the 1970s and 1980s. The design changed repeatedly as hardware improved, and Nelson kept adding features instead of freezing a release. Programmers later said the project suffered from unclear goals and a refusal to ship anything imperfect.\n\n## The web arrives\n\nTim Berners-Lee released the first web server and browser in 1990, and the Mosaic browser of 1993 brought the web to a wide audience. Web links were simple: they pointed to one address, and they broke when pages moved. There was no built-in payment for quoted material. Nelson called these links shallow and one-way, and he said the web had discarded Xanadu's deeper ideas. By the late 1990s most readers accepted broken links and lost context as normal.\n\n## What remains\n\nXanadu influenced designers who wanted links to remember their origins, and it gave the word hypertext to computing. Its long delay made it a cautionary tale about software that never finishes. Some of its ideas survive in systems that track document versions and in scholarly projects that preserve quotations with their sources. The original vision of a universal library with automatic payment for authors has not been built.",
+ "related": [
+  "Hypertext",
+  "World Wide Web",
+  "Mosaic (Web Browser)",
+  "Ted Nelson"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/curiosity-legend",
+ "created": "2026-12-27 23:17:01",
+ "gate_problems": []
+}

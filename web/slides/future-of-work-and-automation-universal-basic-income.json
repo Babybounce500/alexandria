@@ -1,0 +1,154 @@
+{
+ "v": 1,
+ "id": "future-of-work-and-automation-universal-basic-income",
+ "title": "Universal basic income",
+ "hook": "What if every adult received the same regular cash payment, with no means test or work requirement?",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1797",
+     "label": "Thomas Paine proposed a capital grant"
+    },
+    {
+     "value": "1967",
+     "label": "King called for a guaranteed income"
+    },
+    {
+     "value": "1982",
+     "label": "Alaska pays an annual oil dividend"
+    }
+   ],
+   "src": "What counts as universal basic income",
+   "narration": "Thomas Paine proposed a capital grant in 1797. Martin Luther King Jr. called for a guaranteed income in 1967. Alaska has paid an annual dividend from oil revenues since 1982."
+  },
+  {
+   "type": "definition",
+   "title": "What counts as universal basic income",
+   "term": "Universal basic income",
+   "text": "A regular cash payment made to every member of a political community without a means test or a work requirement.",
+   "src": "What counts as universal basic income",
+   "narration": "Universal basic income is a regular cash payment made to every member of a political community. It has no means test and no work requirement. It differs from ordinary welfare, which pays only those who prove low income or unemployment."
+  },
+  {
+   "type": "process",
+   "title": "How a scheme would work",
+   "steps": [
+    {
+     "head": "Set an amount",
+     "text": "A government sets an amount, such as one thousand dollars per adult per month."
+    },
+    {
+     "head": "Fund it through taxes",
+     "text": "High earners receive the payment but pay more in tax than they receive."
+    },
+    {
+     "head": "No conditions",
+     "text": "No one must apply, prove poverty, or accept a job to qualify."
+    },
+    {
+     "head": "Keep costs low",
+     "text": "Administrative costs stay low because there is no eligibility investigation."
+    }
+   ],
+   "src": "How a scheme would work",
+   "narration": "A government sets an amount, such as one thousand dollars per adult per month. The money is funded through taxes. High earners pay more in tax than they receive. No one must apply, prove poverty or accept a job to qualify."
+  },
+  {
+   "type": "timeline",
+   "title": "Where the idea came from",
+   "events": [
+    {
+     "when": "eighteenth century",
+     "what": "The idea has been debated since the eighteenth century"
+    },
+    {
+     "when": "1797",
+     "what": "Thomas Paine proposed a capital grant funded by a tax on land inheritances"
+    },
+    {
+     "when": "1967",
+     "what": "Martin Luther King Jr. called for a guaranteed income as a remedy for poverty"
+    }
+   ],
+   "src": "Where the idea came from",
+   "narration": "The idea has been debated since the eighteenth century. Thomas Paine proposed a capital grant in 1797, funded by a tax on land inheritances. Martin Luther King Jr. called for a guaranteed income in 1967. The modern debate gained force as automation threatened routine jobs."
+  },
+  {
+   "type": "compare",
+   "title": "Real cases compared",
+   "columns": [
+    {
+     "head": "Alaska",
+     "points": [
+      "Annual dividend from oil revenues since 1982, varying with fund earnings"
+     ]
+    },
+    {
+     "head": "Finland",
+     "points": [
+      "Two thousand unemployed people received payments for two years"
+     ]
+    },
+    {
+     "head": "Dauphin",
+     "points": [
+      "Mincome in the 1970s reduced hospitalisations, though it was means-tested"
+     ]
+    }
+   ],
+   "src": "Real cases compared",
+   "narration": "Alaska has paid an annual dividend from oil revenues since 1982. Between 2017 and 2018, Finland gave two thousand unemployed people a monthly payment. In the 1970s, Dauphin ran Mincome, a guaranteed income experiment. None of these was a permanent, universal basic income at national scale."
+  },
+  {
+   "type": "bullets",
+   "title": "Criticism and open questions",
+   "bullets": [
+    {
+     "term": "expensive",
+     "text": "Critics argue that a universal payment is expensive."
+    },
+    {
+     "term": "incentive",
+     "text": "Others fear unconditional cash will reduce the incentive to take low-paid work."
+    },
+    {
+     "term": "uncertain",
+     "text": "Effects on wages, prices and labour supply remain uncertain."
+    }
+   ],
+   "src": "Criticism and open questions",
+   "narration": "Critics argue that a universal payment is expensive. Others fear that unconditional cash will reduce the incentive to take low-paid work. A further dispute concerns whether the payment should replace existing services. Effects on wages, prices and labour supply remain uncertain."
+  },
+  {
+   "type": "quiz",
+   "question": "What separates universal basic income from ordinary welfare?",
+   "choices": [
+    "It pays everyone without a means test or work requirement",
+    "It pays only people who prove low income",
+    "It is paid only to households"
+   ],
+   "answer": "Universal basic income is paid to every member of a community without a means test or a work requirement.",
+   "src": "What counts as universal basic income",
+   "narration": "This question checks the defining difference from ordinary welfare. Ordinary welfare pays only those who prove low income or unemployment. Universal basic income pays every member without a means test. The payment is unconditional."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Universal basic income is a regular cash payment with no means test or work requirement.",
+    "Real cases in Alaska, Finland and Dauphin were not permanent national schemes.",
+    "Costs, work incentives and the role of existing services remain open questions."
+   ],
+   "narration": "Universal basic income is a regular cash payment with no means test or work requirement. Real cases in Alaska, Finland and Dauphin were not permanent national schemes. Costs, work incentives and the role of existing services remain open questions."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 01:18:54",
+  "tries": 1
+ }
+}

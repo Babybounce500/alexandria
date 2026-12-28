@@ -1,0 +1,233 @@
+{
+ "v": 1,
+ "id": "fusion-and-advanced-energy-iter",
+ "title": "ITER",
+ "hook": "ITER is an international fusion reactor project being built in southern France",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1985",
+     "label": "In the leaders of the United"
+    },
+    {
+     "value": "2007",
+     "label": "Organization was established in"
+    },
+    {
+     "value": "2010",
+     "label": "Construction began in after the site was chosen"
+    },
+    {
+     "value": "150",
+     "label": "plasma will reach about million degrees Celsius, roughly ten"
+    },
+    {
+     "value": "30 metres",
+     "label": "machine will stand about tall and weigh around 23,000"
+    }
+   ],
+   "narration": "ITER is an international fusion reactor project being built in southern France. Its goal is to demonstrate that hydrogen isotopes can be fused at temperatures far hotter than the Sun's core and that the reaction can produce more energy than is needed to heat it."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "ITER",
+   "text": "ITER is an international fusion reactor project being built in southern France",
+   "src": "",
+   "narration": "ITER is an international fusion reactor project being built in southern France. Its goal is to demonstrate that hydrogen isotopes can be fused at temperatures far hotter than the Sun's core and that the reaction can produce more energy than is needed to heat it."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1985",
+     "what": "In 1985 the leaders of the United States, the Soviet Union, Japan and the European Union agreed to…"
+    },
+    {
+     "when": "2007",
+     "what": "Formal negotiations continued for years, and the ITER Organization was established in 2007"
+    },
+    {
+     "when": "2010",
+     "what": "Construction began in 2010 after the site was chosen in 2005"
+    },
+    {
+     "when": "2016",
+     "what": "Estimates of the total cost have risen repeatedly since the early 2000s…"
+    }
+   ],
+   "narration": "ITER is an international fusion reactor project being built in southern France. Its goal is to demonstrate that hydrogen isotopes can be fused at temperatures far hotter than the Sun's core and that the reaction can produce more energy than is needed to heat it."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "ITER",
+     "text": "ITER is an international fusion reactor project being built in southern France"
+    },
+    {
+     "term": "Sun's",
+     "text": "Its goal is to demonstrate that hydrogen isotopes can be fused at temperatures far hotter than the Sun's core and that the…"
+    },
+    {
+     "term": "Latin",
+     "text": "The name comes from the Latin word for \"way,\" and the project also stands for International Thermonuclear Experimental Reactor"
+    },
+    {
+     "term": "collaborations",
+     "text": "It is one of the largest scientific collaborations ever undertaken"
+    }
+   ],
+   "src": "",
+   "narration": "ITER is an international fusion reactor project being built in southern France. Its goal is to demonstrate that hydrogen isotopes can be fused at temperatures far hotter than the Sun's core and that the reaction can produce more energy than is needed to heat it."
+  },
+  {
+   "type": "bullets",
+   "title": "The idea and the agreement",
+   "bullets": [
+    {
+     "term": "Fusion",
+     "text": "Fusion research began in the 1950s, when scientists in several countries tried to confine hot plasma with magnetic fields"
+    },
+    {
+     "term": "programmes",
+     "text": "By the 1980s, national programmes had reached limits that only a much larger machine could test"
+    },
+    {
+     "term": "United States",
+     "text": "In 1985 the leaders of the United States, the Soviet Union, Japan and the European Union agreed to design a joint experiment"
+    },
+    {
+     "term": "Formal",
+     "text": "Formal negotiations continued for years, and the ITER Organization was established in 2007"
+    }
+   ],
+   "src": "The idea and the agreement",
+   "narration": "Fusion research began in the 1950s, when scientists in several countries tried to confine hot plasma with magnetic fields. By the 1980s, national programmes had reached limits that only a much larger machine could test."
+  },
+  {
+   "type": "bullets",
+   "title": "The site and the machine",
+   "bullets": [
+    {
+     "term": "Cadarache",
+     "text": "The site is at Cadarache in Provence, near Aix-en-Provence, on land provided by France"
+    },
+    {
+     "term": "Construction",
+     "text": "Construction began in 2010 after the site was chosen in 2005"
+    },
+    {
+     "term": "doughnut-shaped",
+     "text": "The central device is a tokamak, a doughnut-shaped vacuum vessel in which powerful magnets hold plasma away from the walls"
+    },
+    {
+     "term": "Celsius",
+     "text": "The plasma will reach about 150 million degrees Celsius, roughly ten times the temperature at the centre of the Sun"
+    }
+   ],
+   "src": "The site and the machine",
+   "narration": "The site is at Cadarache in Provence, near Aix-en-Provence, on land provided by France. Construction began in 2010 after the site was chosen in 2005."
+  },
+  {
+   "type": "bullets",
+   "title": "How the reaction works",
+   "bullets": [
+    {
+     "term": "ITER",
+     "text": "ITER will fuse deuterium and tritium, two isotopes of hydrogen"
+    },
+    {
+     "term": "Deuterium",
+     "text": "Deuterium can be extracted from seawater, while tritium is rare and will be bred inside the reactor from lithium blankets"
+    },
+    {
+     "term": "release",
+     "text": "When the nuclei fuse, they release a helium nucleus and a fast neutron"
+    },
+    {
+     "term": "absorbed",
+     "text": "The neutron carries most of the energy and will be absorbed in the blanket, where it will heat water to make steam"
+    }
+   ],
+   "src": "How the reaction works",
+   "narration": "ITER will fuse deuterium and tritium, two isotopes of hydrogen. Deuterium can be extracted from seawater, while tritium is rare and will be bred inside the reactor from lithium blankets."
+  },
+  {
+   "type": "bullets",
+   "title": "Members, money and delays",
+   "bullets": [
+    {
+     "term": "France",
+     "text": "The members share responsibility for building the machine, with each country manufacturing large parts at home and shipping them to France"
+    },
+    {
+     "term": "45 percent",
+     "text": "The European Union pays about 45 percent of the construction cost, and the other six members pay roughly 9 percent each"
+    },
+    {
+     "term": "Estimates",
+     "text": "Estimates of the total cost have risen repeatedly since the early 2000s, and the first plasma date has slipped from 2016 to…"
+    },
+    {
+     "term": "Technical",
+     "text": "Technical challenges include joining the massive magnets, sealing the vacuum vessel, and handling tritium safely"
+    }
+   ],
+   "src": "Members, money and delays",
+   "narration": "The members share responsibility for building the machine, with each country manufacturing large parts at home and shipping them to France. The European Union pays about 45 percent of the construction cost, and the other six members pay roughly 9 percent each."
+  },
+  {
+   "type": "bullets",
+   "title": "What follows ITER",
+   "bullets": [
+    {
+     "term": "If ITER",
+     "text": "If ITER succeeds, the next step is a demonstration power plant called DEMO, which would put electricity into the grid and breed…"
+    },
+    {
+     "term": "Several",
+     "text": "Several national programmes are studying designs for such a plant, but none is under construction at the same scale"
+    },
+    {
+     "term": "Fusion",
+     "text": "Fusion would produce no long-lived high-level waste from the fuel itself, though reactor parts become radioactive from neutron exposure and must be…"
+    },
+    {
+     "term": "instruments",
+     "text": "The project remains one of the most expensive and complex scientific instruments ever assembled…"
+    }
+   ],
+   "src": "What follows ITER",
+   "narration": "If ITER succeeds, the next step is a demonstration power plant called DEMO, which would put electricity into the grid and breed its own tritium."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: In ____ the leaders of the United States, the Soviet Union, Japan and the European Union agreed to design a joint experiment.",
+   "answer": "1985 - In 1985 the leaders of the United States, the Soviet Union, Japan and the European Union agreed to design a joint experiment",
+   "src": "The idea and the agreement",
+   "narration": "Fusion research began in the 1950s, when scientists in several countries tried to confine hot plasma with magnetic fields. By the 1980s, national programmes had reached limits that only a much larger machine could test."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "ITER is an international fusion reactor project being built in southern France",
+    "Fusion research began in the 1950s, when scientists in several countries tried to confine hot plasma with magnetic fields",
+    "The site is at Cadarache in Provence, near Aix-en-Provence, on land provided by France"
+   ],
+   "narration": "ITER is an international fusion reactor project being built in southern France. Its goal is to demonstrate that hydrogen isotopes can be fused at temperatures far hotter than the Sun's core and that the reaction can produce more energy than is needed to heat it."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:06",
+  "tries": 0
+ }
+}

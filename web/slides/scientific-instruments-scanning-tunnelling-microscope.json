@@ -1,0 +1,198 @@
+{
+ "v": 1,
+ "id": "scientific-instruments-scanning-tunnelling-microscope",
+ "title": "Scanning Tunnelling Microscope",
+ "hook": "The scanning tunnelling microscope is an instrument that images surfaces by sensing the quantum tunnelling current between a sharp metal tip and a sample",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1981",
+     "label": "Zurich Research Laboratory in"
+    },
+    {
+     "value": "1986",
+     "label": "Prize in Physics in with Ernst Ruska, who had"
+    },
+    {
+     "value": "Developed",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "The scanning tunnelling microscope is an instrument that images surfaces by sensing the quantum tunnelling current between a sharp metal tip and a sample. Developed in the early 1980s, it was the first tool to resolve individual atoms under ordinary laboratory conditions."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Scanning Tunnelling Microscope",
+   "text": "The scanning tunnelling microscope is an instrument that images surfaces by sensing the quantum tunnelling current between a sharp metal tip and a sample",
+   "src": "",
+   "narration": "The scanning tunnelling microscope is an instrument that images surfaces by sensing the quantum tunnelling current between a sharp metal tip and a sample. Developed in the early 1980s, it was the first tool to resolve individual atoms under ordinary laboratory conditions."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "tunnelling",
+     "text": "The scanning tunnelling microscope is an instrument that images surfaces by sensing the quantum tunnelling current between a sharp metal tip and…"
+    },
+    {
+     "term": "Developed",
+     "text": "Developed in the early 1980s, it was the first tool to resolve individual atoms under ordinary laboratory conditions"
+    },
+    {
+     "term": "exquisitely",
+     "text": "Its resolution comes not from lenses but from the exquisitely sensitive dependence of electron flow on distance"
+    }
+   ],
+   "src": "",
+   "narration": "The scanning tunnelling microscope is an instrument that images surfaces by sensing the quantum tunnelling current between a sharp metal tip and a sample. Developed in the early 1980s, it was the first tool to resolve individual atoms under ordinary laboratory conditions."
+  },
+  {
+   "type": "bullets",
+   "title": "How the tip feels the surface",
+   "bullets": [
+    {
+     "term": "platinum-iridium",
+     "text": "A fine metal wire, usually tungsten or platinum-iridium, is brought to within about one nanometre of the sample"
+    },
+    {
+     "term": "electrons",
+     "text": "A small voltage applied between tip and sample lets electrons cross the gap even though no classical current should flow…"
+    },
+    {
+     "term": "differences",
+     "text": "The current changes by roughly a factor of ten for every angstrom of separation, so the microscope can sense height differences smaller…"
+    },
+    {
+     "term": "recording",
+     "text": "A feedback loop moves the tip up and down to keep the current constant, recording the surface contour as the tip scans…"
+    }
+   ],
+   "src": "How the tip feels the surface",
+   "narration": "A fine metal wire, usually tungsten or platinum-iridium, is brought to within about one nanometre of the sample. A small voltage applied between tip and sample lets electrons cross the gap even though no classical current should flow; this is quantum tunnelling."
+  },
+  {
+   "type": "bullets",
+   "title": "Piezo motion and vacuum",
+   "bullets": [
+    {
+     "term": "piezoelectric",
+     "text": "The tip is positioned by piezoelectric tubes, which expand or contract by nanometres when a voltage changes"
+    },
+    {
+     "term": "Separate",
+     "text": "Separate voltages control movement sideways and vertically, allowing the tip to raster across the sample with sub-atomic precision"
+    },
+    {
+     "term": "vibration-damping",
+     "text": "The instrument sits on vibration-damping supports, often in a quiet room or on an isolated slab…"
+    },
+    {
+     "term": "ultra-high",
+     "text": "Many systems operate in ultra-high vacuum to keep the surface clean, though versions working in air or liquid also exist"
+    }
+   ],
+   "src": "Piezo motion and vacuum",
+   "narration": "The tip is positioned by piezoelectric tubes, which expand or contract by nanometres when a voltage changes. Separate voltages control movement sideways and vertically, allowing the tip to raster across the sample with sub-atomic precision."
+  },
+  {
+   "type": "bullets",
+   "title": "Invention at IBM Zurich",
+   "bullets": [
+    {
+     "term": "Gerd Binnig and Heinrich Rohrer",
+     "text": "Gerd Binnig and Heinrich Rohrer built the first working instrument at the IBM Zurich Research Laboratory in 1981"
+    },
+    {
+     "term": "Earlier",
+     "text": "Earlier field-emission microscopes could image atoms, but only under special conditions and with limited surface sensitivity"
+    },
+    {
+     "term": "piezoelectric",
+     "text": "The scanning tunnelling microscope combined tunnelling current, feedback control and piezoelectric scanning into a practical instrument"
+    },
+    {
+     "term": "Binnig and Rohrer",
+     "text": "Binnig and Rohrer shared the Nobel Prize in Physics in 1986 with Ernst Ruska, who had developed the electron microscope decades earlier"
+    }
+   ],
+   "src": "Invention at IBM Zurich",
+   "narration": "Gerd Binnig and Heinrich Rohrer built the first working instrument at the IBM Zurich Research Laboratory in 1981. Earlier field-emission microscopes could image atoms, but only under special conditions and with limited surface sensitivity."
+  },
+  {
+   "type": "bullets",
+   "title": "What it revealed",
+   "bullets": [
+    {
+     "term": "reconstructed",
+     "text": "The first images showed the reconstructed surface of silicon, where atoms rearrange themselves at the edge of a crystal"
+    },
+    {
+     "term": "arrangement",
+     "text": "Later studies mapped the standing waves of electrons around impurities on metal surfaces and revealed the arrangement of molecules adsorbed on gold"
+    },
+    {
+     "term": "Researchers",
+     "text": "Researchers also used the tip to move individual atoms, most famously arranging xenon atoms on nickel to spell out letters"
+    },
+    {
+     "term": "experiments",
+     "text": "These experiments showed that surfaces are not static lattices but landscapes that respond to the presence of the probe"
+    }
+   ],
+   "src": "What it revealed",
+   "narration": "The first images showed the reconstructed surface of silicon, where atoms rearrange themselves at the edge of a crystal. Later studies mapped the standing waves of electrons around impurities on metal surfaces and revealed the arrangement of molecules adsorbed on gold."
+  },
+  {
+   "type": "bullets",
+   "title": "Successors and limits",
+   "bullets": [
+    {
+     "term": "electrically",
+     "text": "The instrument works best on electrically conducting samples, because insulating surfaces do not carry a measurable tunnelling current"
+    },
+    {
+     "term": "inspection",
+     "text": "It also requires extremely flat, clean surfaces and slow scanning, so it is not suited to routine inspection of rough or large…"
+    },
+    {
+     "term": "Binnig",
+     "text": "The atomic force microscope, invented by Binnig and colleagues in 1986, measures force instead of current and can image insulators and biological…"
+    },
+    {
+     "term": "Scanning",
+     "text": "Scanning tunnelling microscopes remain in use for fundamental studies of electronic structure at surfaces"
+    }
+   ],
+   "src": "Successors and limits",
+   "narration": "The instrument works best on electrically conducting samples, because insulating surfaces do not carry a measurable tunnelling current. It also requires extremely flat, clean surfaces and slow scanning, so it is not suited to routine inspection of rough or large objects."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Gerd Binnig and Heinrich Rohrer built the first working instrument at the IBM Zurich Research Laboratory in ____.",
+   "answer": "1981 - Gerd Binnig and Heinrich Rohrer built the first working instrument at the IBM Zurich Research Laboratory in 1981",
+   "src": "Invention at IBM Zurich",
+   "narration": "Gerd Binnig and Heinrich Rohrer built the first working instrument at the IBM Zurich Research Laboratory in 1981. Earlier field-emission microscopes could image atoms, but only under special conditions and with limited surface sensitivity."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The scanning tunnelling microscope is an instrument that images surfaces by sensing the quantum tunnelling current between a sharp metal tip and…",
+    "A fine metal wire, usually tungsten or platinum-iridium, is brought to within about one nanometre of the sample",
+    "The tip is positioned by piezoelectric tubes, which expand or contract by nanometres when a voltage changes"
+   ],
+   "narration": "The scanning tunnelling microscope is an instrument that images surfaces by sensing the quantum tunnelling current between a sharp metal tip and a sample. Developed in the early 1980s, it was the first tool to resolve individual atoms under ordinary laboratory conditions."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-27 21:31:55",
+  "tries": 3
+ }
+}

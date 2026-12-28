@@ -1,0 +1,182 @@
+{
+ "v": 1,
+ "id": "middle-ages",
+ "title": "Middle Ages",
+ "hook": "A thousand years of European history began with the fall of the Western Roman Empire and ended as the Renaissance dawned.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "800",
+     "label": "Charlemagne was crowned emperor by the pope in 800"
+    },
+    {
+     "value": "1347",
+     "label": "The Black Death reached Europe in 1347"
+    },
+    {
+     "value": "1358",
+     "label": "The Jacquerie in France broke out in 1358"
+    }
+   ],
+   "narration": "The Middle Ages was the period in European history lasting from the 5th century to the late 15th century. Charlemagne was crowned emperor by the pope in 800. The Black Death reached Europe in 1347, and the Jacquerie in France broke out in 1358."
+  },
+  {
+   "type": "timeline",
+   "title": "Early Middle Ages",
+   "events": [
+    {
+     "when": "800",
+     "what": "Charlemagne was crowned emperor by the pope"
+    },
+    {
+     "when": "8th century",
+     "what": "The Carolingian dynasty expanded across western and central Europe"
+    },
+    {
+     "when": "5th to 10th century",
+     "what": "Political authority fragmented among Germanic kingdoms"
+    }
+   ],
+   "src": "Early Middle Ages",
+   "narration": "The Early Middle Ages spanned roughly from the 5th to the 10th century. Following the collapse of imperial administration in the West, political authority fragmented among Germanic kingdoms. In the 8th century, the Carolingian dynasty expanded, and Charlemagne was crowned emperor by the pope in 800."
+  },
+  {
+   "type": "bullets",
+   "title": "High Middle Ages",
+   "bullets": [
+    {
+     "term": "Growth",
+     "text": "Population growth, agricultural expansion, and the rise of towns defined the period."
+    },
+    {
+     "term": "Feudalism",
+     "text": "Feudalism structured rural society around lords, vassals, and land known as a fief."
+    },
+    {
+     "term": "Crusades",
+     "text": "The Church launched the Crusades after Pope Urban II's call at Clermont in 1095."
+    }
+   ],
+   "src": "High Middle Ages",
+   "narration": "The High Middle Ages, from approximately the 11th to the 13th century, witnessed population growth, agricultural expansion, and the rise of towns. Feudalism structured rural society around the relationship between lords and vassals. The Church launched the Crusades, a series of military expeditions."
+  },
+  {
+   "type": "timeline",
+   "title": "Late Middle Ages crises",
+   "events": [
+    {
+     "when": "1347",
+     "what": "The Black Death reached Europe and killed a substantial portion of the population"
+    },
+    {
+     "when": "1358",
+     "what": "The Jacquerie broke out in France"
+    },
+    {
+     "when": "1381",
+     "what": "The Peasants' Revolt occurred in England"
+    }
+   ],
+   "src": "Late Middle Ages",
+   "narration": "The Late Middle Ages, from the 14th to the 15th century, was marked by crisis and transformation. The Black Death reached Europe in 1347 and killed a substantial portion of the population. The Jacquerie in France in 1358 and the Peasants' Revolt in England in 1381 showed how social tensions grew."
+  },
+  {
+   "type": "list",
+   "title": "Medieval society",
+   "items": [
+    {
+     "label": "Those who prayed",
+     "text": "The clergy administered sacraments and managed ecclesiastical estates."
+    },
+    {
+     "label": "Those who fought",
+     "text": "The nobility provided military leadership and held land."
+    },
+    {
+     "label": "Those who worked",
+     "text": "Peasants formed the majority and produced the agricultural surplus."
+    }
+   ],
+   "src": "Society and Economy",
+   "narration": "Medieval society was commonly described as divided into three orders. The clergy administered sacraments, while the nobility provided military leadership. Peasants formed the majority of the population and produced the agricultural surplus."
+  },
+  {
+   "type": "bullets",
+   "title": "Religion and culture",
+   "bullets": [
+    {
+     "term": "Romanesque",
+     "text": "Romanesque churches had thick walls and rounded arches."
+    },
+    {
+     "term": "Gothic",
+     "text": "Gothic cathedrals from the 12th century had pointed arches and stained glass."
+    },
+    {
+     "term": "Pilgrimage",
+     "text": "Pilgrimage routes, such as the road to Santiago de Compostela, facilitated cultural exchange."
+    }
+   ],
+   "src": "Religion and Culture",
+   "narration": "Christianity shaped medieval art, architecture, education, and law. Romanesque churches, characterized by thick walls and rounded arches, gave way in the 12th century to Gothic cathedrals. Pilgrimage routes such as the road to Santiago de Compostela facilitated travel and cultural exchange."
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "The Chanson de Roland, the Nibelungenlied, and Dante's Divine Comedy reflected the values of their audiences.",
+   "src": "Religion and Culture",
+   "narration": "Vernacular literature flourished alongside Latin scholarly writing. Works such as the Chanson de Roland, the Nibelungenlied, and Dante's Divine Comedy reflected the values and concerns of their audiences. Such works still shape how we read the period."
+  },
+  {
+   "type": "bullets",
+   "title": "Law and governance",
+   "bullets": [
+    {
+     "term": "Common law",
+     "text": "Royal courts in England developed common law through itinerant justices."
+    },
+    {
+     "term": "Roman law",
+     "text": "Learned jurists in continental Europe were trained in Roman law."
+    },
+    {
+     "term": "Parliament",
+     "text": "Representative institutions such as the English Parliament took shape."
+    }
+   ],
+   "src": "Law and Governance",
+   "narration": "Medieval legal systems combined customary practices, Roman law, and canon law. Royal courts in England developed common law through the decisions of itinerant justices. Representative institutions emerged, including the English Parliament and the French Estates-General."
+  },
+  {
+   "type": "quiz",
+   "question": "What event in 800 symbolized a revival of a western imperial ideal?",
+   "choices": [
+    "Charlemagne was crowned emperor by the pope",
+    "The Black Death reached Europe",
+    "Gothic cathedrals were first built"
+   ],
+   "answer": "Charlemagne was crowned emperor by the pope in 800, an event that symbolized the revival of a western imperial ideal.",
+   "src": "Early Middle Ages",
+   "narration": "This quiz tests your understanding of the early medieval period. Charlemagne was crowned emperor by the pope in 800. That event symbolized the revival of a western imperial ideal after the fall of imperial administration in the West."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Middle Ages began with the fall of the Western Roman Empire and grew through three phases.",
+    "Rural economy, Christian religion, and feudal bonds shaped daily life across Europe.",
+    "The crises, such as the Black Death, reshaped labor and set the stage for the Renaissance."
+   ],
+   "narration": "The Middle Ages began with the fall of the Western Roman Empire and grew through three phases. Rural economy, Christian religion, and feudal bonds shaped daily life across Europe. The crises, such as the Black Death, reshaped labor and set the stage for the Renaissance."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:15:58",
+  "tries": 1
+ }
+}

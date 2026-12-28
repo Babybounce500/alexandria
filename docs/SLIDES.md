@@ -27,6 +27,8 @@ Je **Abschnitt (`## Überschrift`) genau eine Lehrfolie** (sehr lange Abschnitte
  "generator": {"mode": "ai|auto", "model": "...", "created": "...", "tries": 1, "warnings": []}}
 ```
 
+Jede Folie enthält zusätzlich `narration`: einen englischen Sprechertext mit 25–70 Wörtern in ganzen Sätzen. Er spricht den Folieninhalt aus und verwendet keine neuen Fakten, Zahlen oder Namen. Bei Bestandsfolien ohne dieses Feld baut `tools/alex_narration.py` nur das fehlende Feld aus Artikel und Folientext; vorhandene Narration bleibt unverändert.
+
 Gemeinsame Felder jeder Folie: `type` (Pflicht), `title` (max. 8 Wörter), `src` (Abschnittsüberschrift im Artikel, wörtlich; wird als „Im Artikel: …“ angezeigt).
 
 | `type` | Felder | Grenzen | Darstellung |
@@ -48,6 +50,7 @@ Titelfolie, Schlussfolie und „related“ erzeugt der Renderer aus den Artikeld
 
 - JSON-Schema: erlaubte Typen, Mengen je Typ (oben), `hook` vorhanden, 4 bis 22 Folien, Quiz und Zusammenfassung vorhanden.
 - Längen: Punkt, Schritt, Ereignis max. 25 Wörter; Hook max. 30; Titel max. 12.
+- **Narration:** 25–70 Wörter, ganze Sätze, keine neuen Fakten; bei neuen Läufen ist das Feld Pflicht. Bestandsdateien können bis zum Nachlauf ohne Feld bleiben.
 - **Zahlen:** jede Zahl, Jahreszahl und Menge in jeder Folie muss im Artikeltext stehen (`1,200` gleich `1200`; Ziffern 1 bis 12 sind erlaubt, wenn der Artikel das Zahlwort schreibt). Keine neu berechneten Zahlen.
 - **Namen:** jedes mitten im Satz großgeschriebene Wort muss im Artikel vorkommen.
 - Keine URLs, kein HTML, keine Zitatnummern, kein `[VERIFY]`.
@@ -81,6 +84,8 @@ py tools/alex_slides.py one --id <id> [--out DIR] [--no-model]       # eine Foli
 py tools/alex_slides.py validate --id <id>
 py tools/alex_slides.py --all --resume [--limit N] [--domain D]      # Batch; Fortschritt work/slides_progress.json
 py tools/alex_slides.py status | estimate
+py tools/alex_narration.py --all --resume       # nur fehlende Narration in Bestandsfolien ergänzen
+py tools/alex_narration.py --id <id> --dry      # Probelauf ohne Schreiben
 py tools/alex_run.py run --domains-new --limit 100 --prompt-set v3 --with-slides   # Artikel + Folien, je Artikel direkt nach dem Gate
 ```
 

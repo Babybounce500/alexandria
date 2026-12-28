@@ -1,0 +1,29 @@
+{
+ "id": "opera-and-musical-theatre-leitmotif",
+ "title": "Leitmotif",
+ "path": [
+  "Opera and Musical Theatre",
+  "Voices and Forms",
+  "Leitmotif"
+ ],
+ "tier": "normal",
+ "markdown": "A leitmotif is a short musical phrase attached to a person, object, place or idea in a dramatic work, returning each time that thing appears or is remembered. The term comes from German and means “leading motive.” It is not merely any tune that repeats; it carries a specific dramatic meaning and may change as the story changes.\n\n## How the phrase works\n\nA leitmotif is usually a few bars long, built from a distinctive interval, rhythm or chord. It can be played by the full orchestra, by one instrument, or sung by a voice. When the music moves from one character to another, the listener knows who is being thought of even before anyone speaks. A phrase may grow louder, slower or more dissonant to show fear, love or betrayal. It can also be broken into pieces and layered over other motives, so that two ideas sound at once and suggest a connection between them.\n\n## Wagner and the Ring\n\nRichard Wagner developed the technique in his operas of the 1850s to 1870s, especially in the four-part cycle Der Ring des Nibelungen, first performed as a whole in Bayreuth in 1876. He wrote both words and music and used dozens of motives, including one for the magic ring, one for the sword and one for the curse. In the scene where Siegfried forges his father’s broken sword, the sword motive and the motive for his father’s line sound together, joining past and present in the music. Wagner did not call every recurring phrase a leitmotif himself; later writers applied the label to his method.\n\n## Later opera and film\n\nGiuseppe Verdi used similar devices in Otello, first performed in 1887, where a motive for jealousy returns as the Moor’s suspicion deepens. In the twentieth century, composers carried the practice into film scores. Erich Wolfgang Korngold, who wrote music for Warner Brothers films in the 1930s and 1940s, gave each main character a theme that recurs through the picture. John Williams used the same idea in Star Wars, first released in 1977, with separate motives for Luke Skywalker, Darth Vader and the Force. In these scores the music can tell the audience what a character is thinking when the image shows nothing.\n\n## Limits and misunderstandings\n\nNot every repeated tune is a leitmotif. A catchy chorus that comes back because it is popular is not one unless it is tied to a specific dramatic idea. Nor is the device limited to opera; it appears in symphonic poems, musical theatre and video game scores. Some critics argue that too many motives make the music mechanical, reducing characters to labels. Others say the power comes from variation: a motive that never changes becomes a mere signal, while one that shifts with the story keeps its dramatic force.",
+ "related": [
+  "Opera and Musical Theatre",
+  "Libretto",
+  "Singspiel",
+  "Zarzuela",
+  "Prompter (Opera)",
+  "Farinelli",
+  "Pauline Viardot"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 23:39:08",
+ "gate_problems": []
+}

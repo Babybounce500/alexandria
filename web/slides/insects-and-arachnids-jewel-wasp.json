@@ -1,0 +1,200 @@
+{
+ "v": 1,
+ "id": "insects-and-arachnids-jewel-wasp",
+ "title": "Jewel Wasp",
+ "hook": "A jewel wasp stings a cockroach twice and turns it into a living nursery for its larva.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "six to eight millimetres",
+     "label": "adult body length"
+    },
+    {
+     "value": "Africa, India and Southeast Asia",
+     "label": "native range"
+    },
+    {
+     "value": "Hawaii and parts of the Caribbean",
+     "label": "introduced range"
+    },
+    {
+     "value": "two",
+     "label": "stings delivered to a cockroach"
+    },
+    {
+     "value": "about three days",
+     "label": "time until larva hatches"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Body and range",
+   "src": "Body and range",
+   "items": [
+    {
+     "label": "Body",
+     "text": "Metallic green-blue body with reddish legs and slender abdomen."
+    },
+    {
+     "label": "Size",
+     "text": "Adults measure about six to eight millimetres long."
+    },
+    {
+     "label": "Wings",
+     "text": "Wings fold flat over the back when at rest."
+    },
+    {
+     "label": "Sting",
+     "text": "Females possess a long, segmented sting for precise venom injection."
+    },
+    {
+     "label": "Range",
+     "text": "Occurs across Africa, India and Southeast Asia, introduced to Hawaii and parts of the Caribbean."
+    },
+    {
+     "label": "Habitat",
+     "text": "Lives in warm, dry habitats where cockroaches shelter in crevices and under bark."
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "The first sting",
+   "src": "The first sting",
+   "steps": [
+    {
+     "head": "Find",
+     "text": "A female finds a cockroach, usually one larger than herself."
+    },
+    {
+     "head": "Grasp",
+     "text": "She grasps the cockroach and delivers a brief sting."
+    },
+    {
+     "head": "Target",
+     "text": "The sting enters the thoracic ganglia, clusters of nerve cells that control the legs."
+    },
+    {
+     "head": "Effect",
+     "text": "Within seconds the roach's front legs are paralysed, though it can still walk if pushed."
+    },
+    {
+     "head": "Purpose",
+     "text": "The first venom dose prevents escape while the wasp prepares the second injection."
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "The second sting",
+   "src": "The second sting",
+   "steps": [
+    {
+     "head": "Turn",
+     "text": "The wasp turns the cockroach around and inserts her sting through the soft membrane of the head."
+    },
+    {
+     "head": "Aim",
+     "text": "She aims for the suboesophageal ganglion and the central complex, brain regions involved in initiating movement."
+    },
+    {
+     "head": "Effect",
+     "text": "Venom leaves the roach able to walk but removes its drive to move on its own."
+    },
+    {
+     "head": "State",
+     "text": "The roach will not flee even when touched or when pulled by an antenna."
+    },
+    {
+     "head": "Duration",
+     "text": "Researchers describe this state as hypokinesia, and the effect lasts for days."
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "Leading the victim",
+   "src": "Leading the victim",
+   "steps": [
+    {
+     "head": "Antennae",
+     "text": "The wasp chews off the tip of each antenna."
+    },
+    {
+     "head": "Leash",
+     "text": "She grips one remaining antenna and leads the cockroach like an animal on a leash."
+    },
+    {
+     "head": "Guide",
+     "text": "She guides it to a burrow she has dug or found, sometimes pulling it over several metres."
+    },
+    {
+     "head": "Egg",
+     "text": "Inside, she lays a single egg on the roach's leg or belly and seals the entrance with pebbles."
+    },
+    {
+     "head": "Host",
+     "text": "The roach stays in the burrow and does not attempt to leave, even as the egg hatches."
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "The larva and its host",
+   "src": "The larva and its host",
+   "steps": [
+    {
+     "head": "Hatch",
+     "text": "After about three days the larva hatches and feeds externally on the cockroach's haemolymph."
+    },
+    {
+     "head": "Feed",
+     "text": "It pierces the host's cuticle and sucks fluid for roughly a week, keeping the roach alive."
+    },
+    {
+     "head": "Enter",
+     "text": "The larva then enters the body and consumes the internal organs in an order that keeps essential functions running until the end."
+    },
+    {
+     "head": "Pupate",
+     "text": "When the host dies, the larva spins a cocoon inside the empty shell and pupates."
+    },
+    {
+     "head": "Emerge",
+     "text": "An adult wasp emerges weeks later, digs out, and begins the cycle again."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "What happens to the cockroach after the second sting?",
+   "choices": [
+    "It dies immediately",
+    "It can walk but loses its drive to move on its own",
+    "It becomes fully paralysed",
+    "It escapes and flies away"
+   ],
+   "answer": "The cockroach remains able to walk but loses its drive to move on its own and will not flee even when touched.",
+   "src": "The second sting"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The jewel wasp uses two precise stings to control a cockroach.",
+    "The roach is led to a burrow and becomes a living host for the larva.",
+    "The larva consumes the host and the adult wasp emerges to begin the cycle again."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 18:54:10",
+  "tries": 2
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "id": "biotechnology-and-synthetic-biology-cryo-electron-microscopy",
+ "title": "Cryo-electron microscopy",
+ "path": [
+  "Biotechnology and Synthetic Biology",
+  "Cryo-electron microscopy"
+ ],
+ "tier": "normal",
+ "markdown": "Cryo-electron microscopy images molecules frozen in a thin layer of ice so that their natural shape is preserved. A beam of electrons passes through the specimen, and detectors record how the electrons scatter, producing pictures of proteins, viruses and cell parts too small for light microscopes. The technique won the Nobel Prize in Chemistry in 2017 and is now used to map the structure of molecules at near-atomic resolution.\n\n## Freezing the specimen\n\nA drop of liquid containing purified molecules is placed on a tiny metal grid and blotted with filter paper until only a film a few hundred nanometres thick remains. The grid is plunged into liquid ethane cooled by liquid nitrogen, freezing the water in milliseconds. This speed prevents ice crystals from forming, which would tear the molecules apart and blur the image. The result is vitreous ice, a glass-like solid in which the molecules stay in the positions they had in solution. The frozen grid is kept below minus 180 degrees Celsius and moved into the microscope without ever warming.\n\n## The microscope and the beam\n\nThe instrument is a transmission electron microscope fitted with a cryogenic specimen holder. Electrons are generated at the top of the column, accelerated through a high voltage, and focused onto the frozen grid. Because electrons are easily scattered by air, the column is kept under high vacuum. The specimen is sensitive to radiation, so the dose must be kept low enough that the image does not destroy the very molecule it is trying to see. Modern detectors count individual electrons as they arrive, which makes weak signals usable and reduces blur from specimen movement during exposure.\n\n## From pictures to structures\n\nA single frozen molecule is oriented at random, so the microscope records thousands of two-dimensional projections from many different angles. Software sorts these images into groups by view and combines them into a three-dimensional model. For symmetrical objects such as viruses, the symmetry can be imposed to sharpen the result. In single-particle analysis, no crystals are needed, unlike X-ray crystallography, which was the main structural method for decades. Cryo-electron tomography instead tilts a thicker specimen, such as a thin slice of a cell, to image molecules in their cellular context.\n\n## What the method has shown\n\nThe technique has revealed the structure of the ribosome, the molecular machine that builds proteins, and of membrane proteins that sit in cell membranes and are hard to crystallise. It has been used to study the spike protein of the SARS-CoV-2 virus, helping to guide vaccine design, and to image the Zika virus at near-atomic resolution. Structures determined by cryo-electron microscopy are stored in public databases, where other researchers can inspect and reuse them. Resolution is reported in angstroms, and structures better than about three angstroms can show the path of the protein chain and the positions of side chains.\n\n## Limits and present use\n\nThe method requires expensive microscopes, stable power, vibration isolation and staff trained to prepare grids and interpret data. Beam damage still limits how much information can be collected from each molecule, and flexible or very small proteins remain difficult to image. As of the early 2020s, cryo-electron microscopy is a standard tool in structural biology laboratories and pharmaceutical research, though access is concentrated in major centres.",
+ "related": [
+  "Transmission electron microscopy",
+  "Electron Microscope",
+  "Expansion microscopy",
+  "Magnetic Resonance Imaging",
+  "Atomic force microscopy"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/technique-craft",
+ "created": "2026-12-28 00:45:58",
+ "gate_problems": []
+}

@@ -1,0 +1,198 @@
+{
+ "v": 1,
+ "id": "space-technology-of-the-future-in-situ-resource-utilization",
+ "title": "In situ resource utilization",
+ "hook": "In situ resource utilization means making what a space mission needs from materials found at its destination instead of launching everything from Earth",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2021",
+     "label": "that landed in February , produced oxygen on Mars"
+    },
+    {
+     "value": "2009",
+     "label": "the south pole in and confirmed water in the"
+    },
+    {
+     "value": "Earth",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "In situ resource utilization means making what a space mission needs from materials found at its destination instead of launching everything from Earth. Oxygen, water, building material and rocket propellant can be extracted from lunar soil, Martian atmosphere or asteroid rock."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "In situ resource utilization",
+   "text": "In situ resource utilization means making what a space mission needs from materials found at its destination instead of launching everything from Earth",
+   "src": "",
+   "narration": "In situ resource utilization means making what a space mission needs from materials found at its destination instead of launching everything from Earth. Oxygen, water, building material and rocket propellant can be extracted from lunar soil, Martian atmosphere or asteroid rock."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "utilization",
+     "text": "In situ resource utilization means making what a space mission needs from materials found at its destination instead of launching everything from…"
+    },
+    {
+     "term": "Oxygen",
+     "text": "Oxygen, water, building material and rocket propellant can be extracted from lunar soil, Martian atmosphere or asteroid rock"
+    },
+    {
+     "term": "Earth's",
+     "text": "The principle is that carrying mass out of Earth's gravity well is expensive, so local supply reduces launch weight and mission cost"
+    }
+   ],
+   "src": "",
+   "narration": "In situ resource utilization means making what a space mission needs from materials found at its destination instead of launching everything from Earth. Oxygen, water, building material and rocket propellant can be extracted from lunar soil, Martian atmosphere or asteroid rock."
+  },
+  {
+   "type": "bullets",
+   "title": "Oxygen from the Martian atmosphere",
+   "bullets": [
+    {
+     "term": "Mars's",
+     "text": "Mars's atmosphere is about ninety-five percent carbon dioxide"
+    },
+    {
+     "term": "Solid",
+     "text": "Solid oxide electrolysis splits carbon dioxide into oxygen and carbon monoxide by passing an electric current through a heated ceramic membrane"
+    },
+    {
+     "term": "NASA's Mars Oxygen In-Situ Resource Utilization Experiment",
+     "text": "NASA's Mars Oxygen In-Situ Resource Utilization Experiment, carried on the Perseverance rover that landed in February 2021…"
+    },
+    {
+     "term": "Each",
+     "text": "Each run made a few grams of oxygen, enough to demonstrate the chemistry but not enough to breathe or to fuel a…"
+    }
+   ],
+   "src": "Oxygen from the Martian atmosphere",
+   "narration": "Mars's atmosphere is about ninety-five percent carbon dioxide. Solid oxide electrolysis splits carbon dioxide into oxygen and carbon monoxide by passing an electric current through a heated ceramic membrane."
+  },
+  {
+   "type": "bullets",
+   "title": "Water ice on the Moon",
+   "bullets": [
+    {
+     "term": "Permanently",
+     "text": "Permanently shadowed craters near the lunar poles hold water ice mixed with regolith"
+    },
+    {
+     "term": "condenses",
+     "text": "A rover can dig the soil, heat it in an oven and capture the vapour as it condenses"
+    },
+    {
+     "term": "Water",
+     "text": "Water can be split by electrolysis into hydrogen and oxygen, which together make rocket propellant and breathable air"
+    },
+    {
+     "term": "2009",
+     "text": "The Lunar Crater Observation and Sensing Satellite struck a crater near the south pole in 2009 and confirmed water in the debris…"
+    }
+   ],
+   "src": "Water ice on the Moon",
+   "narration": "Permanently shadowed craters near the lunar poles hold water ice mixed with regolith. A rover can dig the soil, heat it in an oven and capture the vapour as it condenses."
+  },
+  {
+   "type": "bullets",
+   "title": "Building material from regolith",
+   "bullets": [
+    {
+     "term": "Regolith",
+     "text": "Regolith can be heated until it melts and then cooled into bricks or tiles…"
+    },
+    {
+     "term": "Microwave",
+     "text": "Microwave sintering uses electromagnetic radiation to fuse lunar soil without bringing a furnace"
+    },
+    {
+     "term": "micrometeorites",
+     "text": "A habitat wall made this way shields astronauts from radiation and micrometeorites"
+    },
+    {
+     "term": "Testing",
+     "text": "Testing on Earth with simulated regolith has shown that blocks can bear load, but the real material varies from place to place…"
+    }
+   ],
+   "src": "Building material from regolith",
+   "narration": "Regolith can be heated until it melts and then cooled into bricks or tiles, or mixed with a binder and pressed into blocks. Microwave sintering uses electromagnetic radiation to fuse lunar soil without bringing a furnace."
+  },
+  {
+   "type": "bullets",
+   "title": "Rocket propellant from local chemicals",
+   "bullets": [
+    {
+     "term": "Methane",
+     "text": "Methane can be made by combining hydrogen brought from Earth with carbon dioxide from the Martian atmosphere in the Sabatier reaction…"
+    },
+    {
+     "term": "Oxygen",
+     "text": "Oxygen can come from electrolysis of water or from carbon dioxide"
+    },
+    {
+     "term": "Mars",
+     "text": "A return vehicle could therefore be fuelled at Mars before the crew leaves Earth, cutting the mass that must be launched"
+    },
+    {
+     "term": "reaction",
+     "text": "The reaction needs heat and a catalyst, and the hardware must survive months of cold and dust between landing and use"
+    }
+   ],
+   "src": "Rocket propellant from local chemicals",
+   "narration": "Methane can be made by combining hydrogen brought from Earth with carbon dioxide from the Martian atmosphere in the Sabatier reaction, which also produces water."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and present status",
+   "bullets": [
+    {
+     "term": "No",
+     "text": "No mission has yet used in situ resource utilization to supply a crewed flight"
+    },
+    {
+     "term": "experimental",
+     "text": "The technology remains experimental, with most tests done in laboratories or on small robotic landers"
+    },
+    {
+     "term": "Dust",
+     "text": "Dust, extreme temperature swings and long communication delays make autonomous operation difficult"
+    },
+    {
+     "term": "supporting",
+     "text": "As of the early 2020s, space agencies treat it as a supporting capability rather than a proven way to keep people alive…"
+    }
+   ],
+   "src": "Limits and present status",
+   "narration": "No mission has yet used in situ resource utilization to supply a crewed flight. The technology remains experimental, with most tests done in laboratories or on small robotic landers."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: NASA's Mars Oxygen In-Situ Resource Utilization Experiment, carried on the Perseverance rover that landed in February ____, produced oxygen on Mars for the first time.",
+   "answer": "2021 - NASA's Mars Oxygen In-Situ Resource Utilization Experiment, carried on the Perseverance rover that landed in February 2021, produced oxygen on Mars for the first time",
+   "src": "Oxygen from the Martian atmosphere",
+   "narration": "Mars's atmosphere is about ninety-five percent carbon dioxide. Solid oxide electrolysis splits carbon dioxide into oxygen and carbon monoxide by passing an electric current through a heated ceramic membrane."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "In situ resource utilization means making what a space mission needs from materials found at its destination instead of launching everything from…",
+    "Mars's atmosphere is about ninety-five percent carbon dioxide",
+    "Permanently shadowed craters near the lunar poles hold water ice mixed with regolith"
+   ],
+   "narration": "In situ resource utilization means making what a space mission needs from materials found at its destination instead of launching everything from Earth. Oxygen, water, building material and rocket propellant can be extracted from lunar soil, Martian atmosphere or asteroid rock."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:21",
+  "tries": 0
+ }
+}

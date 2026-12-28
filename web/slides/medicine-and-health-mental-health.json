@@ -1,0 +1,144 @@
+{
+ "v": 1,
+ "id": "medicine-and-health-mental-health",
+ "title": "Mental Health",
+ "hook": "Mental health is a state of well-being in which an individual can cope with the normal stresses of life and work productively.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Historical development",
+   "bullets": [
+    {
+     "term": "asylums",
+     "text": "The eighteenth and nineteenth centuries saw the emergence of asylums as dedicated institutions."
+    },
+    {
+     "term": "Emil Kraepelin",
+     "text": "Emil Kraepelin worked to classify mental disorders based on observed symptoms and clinical course."
+    },
+    {
+     "term": "psychoanalysis",
+     "text": "Sigmund Freud and other pioneers of psychoanalysis emphasized unconscious processes and early life experience."
+    }
+   ],
+   "src": "Historical development",
+   "narration": "Ancient medical traditions in Greece, India, and China described disturbances of the mind. During the Middle Ages in Europe, mental illness was frequently interpreted through religious frameworks. The eighteenth and nineteenth centuries saw the emergence of asylums. Sigmund Freud and other pioneers of psychoanalysis emphasized unconscious processes."
+  },
+  {
+   "type": "bullets",
+   "title": "Classification and diagnosis",
+   "bullets": [
+    {
+     "term": "diagnostic manuals",
+     "text": "Mental disorders are categorized using diagnostic manuals with standardized criteria for clinicians."
+    },
+    {
+     "term": "International Classification of Diseases",
+     "text": "The International Classification of Diseases is published by the World Health Organization."
+    },
+    {
+     "term": "biomarkers",
+     "text": "Mental health diagnosis relies primarily on reported symptoms and clinical judgment rather than biomarkers."
+    }
+   ],
+   "src": "Classification and diagnosis",
+   "narration": "Mental disorders are categorized using diagnostic manuals that provide standardized criteria. The International Classification of Diseases is published by the World Health Organization. Major categories include mood disorders, anxiety disorders, and psychotic disorders. Diagnosis relies primarily on reported symptoms and clinical judgment."
+  },
+  {
+   "type": "process",
+   "title": "Causes and risk factors",
+   "steps": [
+    {
+     "head": "Genetic predisposition",
+     "text": "Genetic predisposition can increase vulnerability to disorders such as schizophrenia and bipolar disorder."
+    },
+    {
+     "head": "Psychological factors",
+     "text": "Psychological factors include early childhood experiences, trauma, coping styles, and personality traits."
+    },
+    {
+     "head": "Social determinants",
+     "text": "Social determinants such as poverty, discrimination, violence, migration, and social isolation contribute to risk."
+    },
+    {
+     "head": "Biopsychosocial model",
+     "text": "The biopsychosocial model is widely used to understand how these domains interact."
+    }
+   ],
+   "src": "Causes and risk factors",
+   "narration": "Mental health conditions arise from complex interactions among biological, psychological, and social factors. Genetic predisposition can increase vulnerability to several disorders. Psychological factors include early childhood experiences and trauma. Social determinants such as poverty and discrimination also contribute to risk."
+  },
+  {
+   "type": "bullets",
+   "title": "Treatment and support",
+   "bullets": [
+    {
+     "term": "psychotherapy",
+     "text": "Psychotherapy, including cognitive behavioral therapy, helps individuals modify thought patterns and behaviors."
+    },
+    {
+     "term": "pharmacological treatments",
+     "text": "Pharmacological treatments include antidepressants, antipsychotics, mood stabilizers, and anxiolytics."
+    },
+    {
+     "term": "recovery model",
+     "text": "The recovery model emphasizes personal agency, hope, and meaningful life goals beyond symptom reduction."
+    }
+   ],
+   "src": "Treatment and support",
+   "narration": "Treatment approaches vary according to diagnosis, severity, and individual needs. Psychotherapy, including cognitive behavioral therapy, helps individuals modify thought patterns. Pharmacological treatments include antidepressants and antipsychotics. The recovery model emphasizes personal agency, hope, and meaningful life goals."
+  },
+  {
+   "type": "list",
+   "title": "Public health and policy",
+   "items": [
+    {
+     "label": "Public health",
+     "text": "Mental health is increasingly recognized as a component of public health."
+    },
+    {
+     "label": "Promotion",
+     "text": "Promotion efforts aim to build resilience through education, workplace programs, and community initiatives."
+    },
+    {
+     "label": "Stigma",
+     "text": "Stigma remains a significant barrier to care in many societies."
+    },
+    {
+     "label": "Integration",
+     "text": "Integration of mental health into primary care is a policy goal in many health systems."
+    }
+   ],
+   "src": "Public health and policy",
+   "narration": "Mental health is increasingly recognized as a component of public health. Promotion efforts aim to build resilience through education and workplace programs. Stigma remains a significant barrier to care in many societies. Integration into primary care is a policy goal in many health systems."
+  },
+  {
+   "type": "quiz",
+   "question": "The biopsychosocial model combines which kinds of factors?",
+   "choices": [
+    "biological, psychological, and social factors",
+    "blood tests and biomarkers only",
+    "genetic factors only"
+   ],
+   "answer": "The answer is biological, psychological, and social factors.",
+   "src": "Causes and risk factors",
+   "narration": "Mental health conditions arise from complex interactions among several domains. The biopsychosocial model is widely used to understand how these domains interact. Diagnosis does not rely on any single biological marker for most conditions. The answer is biological, psychological, and social factors."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Mental health is a state of well-being in which individuals cope with normal stresses of life.",
+    "Mental health conditions arise from biological, psychological, and social factors.",
+    "Stigma remains a significant barrier to care, so integration into primary care is a policy goal."
+   ],
+   "narration": "Mental health is a state of well-being in which individuals cope with normal stresses of life. Mental health conditions arise from biological, psychological, and social factors. Stigma remains a significant barrier to care, so integration into primary care is a policy goal in many health systems."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:43",
+  "tries": 1
+ }
+}

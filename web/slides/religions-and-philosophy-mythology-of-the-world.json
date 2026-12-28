@@ -1,0 +1,166 @@
+{
+ "v": 1,
+ "id": "religions-and-philosophy-mythology-of-the-world",
+ "title": "Mythology of the World",
+ "hook": "Mythology of the world is the comparative study of traditional narratives about gods, heroes, and cosmological origins.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Myths at a glance",
+   "facts": [
+    {
+     "value": "Gilgamesh",
+     "label": "Epic of Gilgamesh, from ancient Mesopotamian mythology"
+    },
+    {
+     "value": "Zeus",
+     "label": "Greek pantheon headed by Zeus, with Athena and Apollo"
+    },
+    {
+     "value": "Odin",
+     "label": "Norse gods include Odin, Thor, and Freyja"
+    },
+    {
+     "value": "Jung",
+     "label": "Carl Jung’s psychological interpretation of archetypes"
+    }
+   ],
+   "narration": "Several traditions and scholars anchor this field. The Epic of Gilgamesh comes from ancient Mesopotamian mythology. Zeus heads the Greek pantheon, which includes Athena and Apollo. Norse gods include Odin, Thor, and Freyja. Carl Jung interpreted myths as expressions of universal archetypes."
+  },
+  {
+   "type": "list",
+   "title": "Major traditions",
+   "items": [
+    {
+     "label": "Mesopotamia",
+     "text": "Cuneiform tablets record the Epic of Gilgamesh and the Enuma Elish creation account."
+    },
+    {
+     "label": "Egypt",
+     "text": "Myths about Ra, Osiris, Isis, and Horus explain the daily journey of the sun."
+    },
+    {
+     "label": "Greece",
+     "text": "Zeus leads an anthropomorphic pantheon including Athena, Apollo, and Dionysus."
+    }
+   ],
+   "narration": "Ancient Mesopotamian mythology was recorded in cuneiform on clay tablets. The Epic of Gilgamesh and the Enuma Elish creation account are key examples. Ancient Egyptian mythology centered on deities including Ra, Osiris, Isis, and Horus. Ancient Greek mythology presents an anthropomorphic pantheon headed by Zeus.",
+   "src": "Major traditions"
+  },
+  {
+   "type": "bullets",
+   "title": "Comparative themes",
+   "bullets": [
+    {
+     "term": "Creation myths",
+     "text": "Creation myths appear in nearly every tradition, though their forms differ widely."
+    },
+    {
+     "term": "Flood narratives",
+     "text": "Flood narratives occur in Mesopotamian, Hebrew, Hindu, and Mesoamerican sources."
+    },
+    {
+     "term": "Trickster figures",
+     "text": "Trickster figures include Eshu in Yoruba religion, Coyote, and Loki in Norse myth."
+    }
+   ],
+   "narration": "Creation myths appear in nearly every tradition, though their forms differ widely. Flood narratives occur in Mesopotamian, Hebrew, Hindu, and Mesoamerican sources. Trickster figures appear in African, Native American, and Norse traditions. Examples include Eshu in Yoruba religion and Loki in Norse myth.",
+   "src": "Comparative themes"
+  },
+  {
+   "type": "bullets",
+   "title": "Transmission and sources",
+   "bullets": [
+    {
+     "term": "oral tradition",
+     "text": "Most world mythology originated in oral tradition before written recording."
+    },
+    {
+     "term": "Cuneiform",
+     "text": "Cuneiform tablets from Mesopotamia provide primary evidence for many ancient traditions."
+    },
+    {
+     "term": "Archaeological evidence",
+     "text": "Temple reliefs, tomb paintings, and burial goods depict mythic scenes."
+    }
+   ],
+   "narration": "Most world mythology originated in oral tradition, with storytellers transmitting narratives through performance. Written sources transformed the preservation of myths. Cuneiform tablets from Mesopotamia provide primary evidence for many ancient traditions. Archaeological evidence, such as temple reliefs and tomb paintings, complements the texts.",
+   "src": "Transmission and sources"
+  },
+  {
+   "type": "compare",
+   "title": "Scholarly approaches",
+   "columns": [
+    {
+     "head": "Structuralist",
+     "points": [
+      "Associated with Claude Lévi-Strauss, analyzing myths as systems of binary oppositions."
+     ]
+    },
+    {
+     "head": "Functionalist",
+     "points": [
+      "Emphasizes the social role of myth in legitimizing institutions and maintaining group cohesion."
+     ]
+    },
+    {
+     "head": "Psychological",
+     "points": [
+      "Influenced by Carl Jung, viewing myths as expressions of universal archetypes."
+     ]
+    }
+   ],
+   "narration": "Structuralist approaches, associated with Claude Lévi-Strauss, analyze myths as systems of binary oppositions. Functionalist theories emphasize the social role of myth in legitimizing institutions. Psychological interpretations influenced by Carl Jung view myths as expressions of universal archetypes. Joseph Campbell identified the monomyth or hero’s journey.",
+   "src": "Scholarly approaches"
+  },
+  {
+   "type": "bullets",
+   "title": "Mythology in the modern world",
+   "bullets": [
+    {
+     "term": "James Joyce",
+     "text": "Mythological themes influence literature, from James Joyce’s Ulysses to superhero narratives."
+    },
+    {
+     "term": "Neo-pagan",
+     "text": "Neo-pagan movements reconstruct or reinterpret ancient mythologies for modern religious practice."
+    },
+    {
+     "term": "Museums",
+     "text": "Museums and archaeological sites preserve material evidence of mythic traditions."
+    }
+   ],
+   "narration": "Mythological themes continue to influence literature, film, visual art, and video games. Neo-pagan movements reconstruct or reinterpret ancient mythologies for modern religious practice. Museums and archaeological sites preserve material evidence of mythic traditions. Digital projects make ancient texts and iconography accessible to researchers worldwide.",
+   "src": "Mythology in the modern world"
+  },
+  {
+   "type": "quiz",
+   "question": "Which scholar identified the monomyth as a recurring narrative structure?",
+   "choices": [
+    "Joseph Campbell",
+    "Claude Lévi-Strauss",
+    "Edward Burnett Tylor",
+    "Carl Jung"
+   ],
+   "answer": "Joseph Campbell’s comparative work identified the monomyth or hero’s journey as a recurring narrative structure.",
+   "narration": "The study of mythology identified recurring patterns across cultures. The quiz asks which scholar identified the monomyth. The answer is Joseph Campbell, whose hero’s journey concept has been criticized for obscuring historical and cultural differences.",
+   "src": "Scholarly approaches"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Mythology explains creation, gods, heroes, and the relationship between humans and the supernatural.",
+    "Mythology reached us through oral tradition, written sources, and archaeology.",
+    "Lévi-Strauss, Jung, and Campbell read myths as cultural systems, not literal history."
+   ],
+   "narration": "Mythology explains creation, gods, heroes, and the relationship between humans and the supernatural. Mythology reached us through oral tradition, written sources, and archaeology. Lévi-Strauss, Jung, and Campbell read myths as cultural systems, not literal history."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:16",
+  "tries": 1
+ }
+}

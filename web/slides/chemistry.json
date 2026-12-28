@@ -1,0 +1,168 @@
+{
+ "v": 1,
+ "id": "chemistry",
+ "title": "Chemistry",
+ "hook": "Chemistry studies the composition, structure, properties, and transformations of matter.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "History",
+   "bullets": [
+    {
+     "term": "Robert Boyle",
+     "text": "Emphasized quantitative experimentation and the definition of chemical elements."
+    },
+    {
+     "term": "Antoine Lavoisier",
+     "text": "Established the law of conservation of mass and identified oxygen and hydrogen as elements."
+    },
+    {
+     "term": "John Dalton",
+     "text": "Proposed the atomic theory, explaining reactions as atoms combining in fixed ratios."
+    }
+   ],
+   "src": "History",
+   "narration": "The transition to modern chemistry began in the seventeenth and eighteenth centuries. Robert Boyle emphasized quantitative experimentation. Antoine Lavoisier established the law of conservation of mass. John Dalton proposed the atomic theory in the early nineteenth century."
+  },
+  {
+   "type": "definition",
+   "title": "Atomic structure and the periodic table",
+   "term": "atomic number",
+   "text": "The number of protons defines the atomic number and identifies the element.",
+   "src": "Atomic structure and the periodic table",
+   "narration": "Matter is composed of atoms, each consisting of a nucleus containing protons and neutrons, surrounded by electrons. The number of protons defines the atomic number and identifies the element. Isotopes of the same element differ in neutron number. Electrons occupy energy levels or orbitals."
+  },
+  {
+   "type": "bullets",
+   "title": "Periodic table trends",
+   "bullets": [
+    {
+     "term": "periodic table",
+     "text": "Arranges elements by increasing atomic number so that similar behavior falls into vertical groups."
+    },
+    {
+     "term": "metals",
+     "text": "Generally occupy the left and central portions, with nonmetals on the right."
+    },
+    {
+     "term": "periodic trends",
+     "text": "Include atomic radius, ionization energy, electronegativity, and metallic character."
+    }
+   ],
+   "src": "Atomic structure and the periodic table",
+   "narration": "The periodic table arranges elements by increasing atomic number so that elements with similar chemical behavior fall into vertical groups. Metals generally occupy the left and central portions of the table, and nonmetals appear on the right. The table reflects periodic trends in atomic radius, ionization energy, and electronegativity."
+  },
+  {
+   "type": "list",
+   "title": "Chemical bonding and reactions",
+   "items": [
+    {
+     "label": "Ionic bonding",
+     "text": "Electrons transfer from one atom to another, as in sodium chloride."
+    },
+    {
+     "label": "Covalent bonding",
+     "text": "Electron pairs are shared between atoms, forming molecules such as water and methane."
+    },
+    {
+     "label": "Metallic bonding",
+     "text": "A lattice of metal cations surrounded by a mobile sea of electrons."
+    }
+   ],
+   "src": "Chemical bonding and reactions",
+   "narration": "Atoms form chemical bonds to achieve more stable electron configurations. Ionic bonding occurs when electrons transfer from one atom to another, as in sodium chloride. Covalent bonding involves the sharing of electron pairs between atoms. Metallic bonding features a lattice of metal cations surrounded by a mobile sea of electrons."
+  },
+  {
+   "type": "list",
+   "title": "States of matter",
+   "items": [
+    {
+     "label": "Solids",
+     "text": "Maintain fixed shape and volume."
+    },
+    {
+     "label": "Liquids",
+     "text": "Flow and take the shape of their container."
+    },
+    {
+     "label": "Gases",
+     "text": "Expand to fill available volume and are highly compressible."
+    },
+    {
+     "label": "Plasma",
+     "text": "Consists of ionized particles and occurs at high temperatures, such as in stars and lightning."
+    }
+   ],
+   "src": "States of matter and intermolecular forces",
+   "narration": "Matter commonly exists as solids, liquids, gases, and plasmas. Solids maintain fixed shape and volume. Liquids flow and take the shape of their container. Gases expand to fill available volume and are highly compressible. Plasma occurs at high temperatures, such as in stars and lightning."
+  },
+  {
+   "type": "bullets",
+   "title": "Major branches",
+   "bullets": [
+    {
+     "term": "Organic chemistry",
+     "text": "Studies carbon-containing compounds, which underlie pharmaceuticals and petrochemicals."
+    },
+    {
+     "term": "Inorganic chemistry",
+     "text": "Concerns compounds of all other elements, including minerals and metals."
+    },
+    {
+     "term": "Biochemistry",
+     "text": "Investigates chemical processes within living organisms, including metabolism."
+    }
+   ],
+   "src": "Major branches",
+   "narration": "Organic chemistry studies carbon-containing compounds, including hydrocarbons, alcohols, acids, and polymers. Inorganic chemistry concerns compounds of all other elements. Analytical chemistry develops methods to identify and quantify substances. Biochemistry investigates chemical processes within living organisms."
+  },
+  {
+   "type": "bullets",
+   "title": "Applications and safety",
+   "bullets": [
+    {
+     "term": "Haber process",
+     "text": "Synthesizes ammonia from nitrogen and hydrogen, enabling large-scale fertilizer production."
+    },
+    {
+     "term": "Green chemistry",
+     "text": "Seeks to design processes that reduce or eliminate hazardous substances and minimize waste."
+    },
+    {
+     "term": "Chemical safety",
+     "text": "Requires proper storage, labeling, ventilation, and protective equipment."
+    }
+   ],
+   "src": "Applications and safety",
+   "narration": "Chemistry drives the production of fertilizers, plastics, dyes, medicines, fuels, and semiconductors. The Haber process synthesizes ammonia from nitrogen and hydrogen. Chemical safety requires proper storage, labeling, ventilation, and protective equipment. Green chemistry seeks to design processes that reduce or eliminate hazardous substances."
+  },
+  {
+   "type": "quiz",
+   "question": "The Haber process synthesizes which compound from nitrogen and hydrogen?",
+   "choices": [
+    "ammonia",
+    "methane",
+    "water"
+   ],
+   "answer": "Ammonia, enabling large-scale fertilizer production.",
+   "src": "Applications and safety",
+   "narration": "The Haber process synthesizes ammonia from nitrogen and hydrogen, enabling large-scale fertilizer production. Chemistry drives the production of fertilizers, plastics, dyes, and medicines. The question asks which compound the Haber process synthesizes from these two elements."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "chemistry studies the composition, structure, properties, and transformations of matter",
+    "atoms form bonds to achieve more stable electron configurations",
+    "green chemistry seeks to reduce hazardous substances and waste"
+   ],
+   "narration": "Chemistry is the natural science concerned with the composition, structure, properties, and transformations of matter. Atoms form chemical bonds to achieve more stable electron configurations. Chemistry provides the foundation for disciplines such as medicine, materials science, geology, and environmental science. Green chemistry aims to reduce hazardous substances and waste."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:41",
+  "tries": 1
+ }
+}

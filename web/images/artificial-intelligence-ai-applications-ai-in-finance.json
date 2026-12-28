@@ -1,0 +1,57 @@
+{
+ "id": "artificial-intelligence-ai-applications-ai-in-finance",
+ "title": "AI in Finance",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T17:29:02Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Applications_of_artificial_intelligence",
+ "wikipediaTitle": "Applications of artificial intelligence",
+ "file": "File:Automated online assistant.png",
+ "w": 960,
+ "h": 1202,
+ "license": "Attribution",
+ "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Automated_online_assistant.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Automated_online_assistant.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "",
+ "usageTerms": "",
+ "author": "Mikael Häggström",
+ "credit": "This image is a screen-shot of the following text and images: Text appearing in this image The text is adapted from the Wikipedia merchandise page (this automated customer service itself, however, is fictional), and pasted into a page in Wikipedia: .mw-parser-output .tpl-hidden{clear:both}.mw-parser-output .tpl-hidden>.mw-collapsible-toggle{float:none}.mw-parser-output .tpl-hidden::before{display:none}.mw-parser-output .tpl-hidden.mw-made-collapsible>.mw-collapsible-toggle>.tpl-hidden-arrowtoggle{padding-left:20px;background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/10/MediaWiki_Vector_skin_action_arrow.png\");background-position:left 50%;background-repeat:no-repeat}.mw-parser-output .tpl-hidden.mw-made-collapsible.mw-collapsed>.mw-collapsible-toggle>.tpl-hidden-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/4/41/MediaWiki_Vector_skin_right_arrow.png\")}.mw-parser-output [dir=rtl] .tpl-hidden.mw-made-collapsible.mw-collapsed>.mw-collapsible-toggle>.tpl-hidden-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/1e/MediaWiki_Vector_skin_left_arrow.png\")} Source text {|class=\"wikitable\" style=\"width: 400px; background: Wheat \" | ==Gift shop== <font size=1>Items such as caps, t-shirts, sweatshirts and other miscellanea such as buttons and mouse pads have been designed. In addition, merchandise for almost all of the projects is available. {|align=\"left\" border=\"3\" style=\"background: WhiteSmoke\" | <div align=\"center\"> {| | |} <b><font size=3>Hi. I'm your automated online <br>assistant. How may I help you? <br>[[File:Ask box.png]] |} ===CD or DVD=== [[File:WP1 0 Icon small.png|right]] <font size=1>There is a series of CDs/DVDs with selected Wikipedia content being produced by Wikipedians and [[SOS Children's Villages UK|SOS Children]]. ===Downloading=== Downloading content from Wikipedia is [[File:Download.svg|60px|right]] free of charge. All text content is licensed under the [[Wikipedia:Text of the GFDL|GNU Free Documentation License]] (GFDL). Images and other files are available under [[WP:ICT|different terms]], as detailed on their description pages. |} This adapted text, as originally contributed to the Wikipedia merchandise page by the author of this image, is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication Images appearing in this image This image is in the public domain This image is in the public domain This image is in the public domain",
+ "description": "An example of an automated online assistant.",
+ "date": "2011-03-06",
+ "attributionRequired": "",
+ "attributionText": "Foto/Bild: Mikael Häggström, Attribution, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Automated_online_assistant.png",
+ "origW": 400,
+ "origH": 501,
+ "mime": "image/png",
+ "status": "ok",
+ "source": null,
+ "more": [
+  {
+   "file": "File:Cyborg elf, science fantasy, Stable Diffusion AI art.png",
+   "w": 960,
+   "h": 960,
+   "license": "CC0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Cyborg_elf%2C_science_fantasy%2C_Stable_Diffusion_AI_art.png/960px-Cyborg_elf%2C_science_fantasy%2C_Stable_Diffusion_AI_art.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Cyborg_elf%2C_science_fantasy%2C_Stable_Diffusion_AI_art.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "usageTerms": "Creative Commons Zero, Public Domain Dedication",
+   "author": "Stable Diffusion",
+   "credit": "Made via Stable Diffusion via DreamStudio by me",
+   "description": "Made via StableDiffusion/DreamStudio (now out of credits there); full details: Prompt: Cyborg elf, implant, fantasy art, matte painting, fantasy, the lord of the rings, in the style of greg rutkowski, beautiful woman, white hair, concept art, highly detailed face, smooth, matte painting trending on artstation HQ width: 1024 height: 1024 steps: 50 sampler: 6 seed: 3184846410 cfgScale: 7 model: Stab",
+   "date": "2022-11-14",
+   "attributionRequired": "false",
+   "attributionText": "Foto/Bild: Stable Diffusion, CC0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Cyborg_elf,_science_fantasy,_Stable_Diffusion_AI_art.png",
+   "origW": 1024,
+   "origH": 1024,
+   "mime": "image/png"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Restoration using Artificial intelligence.jpg",
+   "reason": "Restrictions: ai",
+   "license": "Public domain"
+  }
+ ]
+}

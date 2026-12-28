@@ -1,0 +1,24 @@
+{
+ "id": "advanced-aerospace-and-propulsion-project-orion-nuclear-propulsion",
+ "title": "Project Orion (nuclear propulsion)",
+ "path": [
+  "Advanced Aerospace and Propulsion",
+  "Project Orion (nuclear propulsion)"
+ ],
+ "tier": "normal",
+ "markdown": "Project Orion was a 1950s American plan to propel a spacecraft by exploding small nuclear bombs behind it and riding the shock waves. The idea was to launch a vessel of thousands of tons from Earth and send it to Mars or Saturn without carrying chemical fuel for the whole trip. It never flew beyond small conventional tests.\n\n## The pulse principle\n\nA nuclear charge would be ejected from the rear of the craft and detonated a short distance away. A thick steel pusher plate at the back would catch the expanding plasma and be driven forward. Shock absorbers between the plate and the crew compartment would turn each sharp kick into a steady push. Each explosion would add velocity, so a long series of small blasts could accelerate a heavy ship to speeds far beyond chemical rockets. The craft would carry hundreds or thousands of charges, making it self-contained for long voyages.\n\n## Origins at General Atomics\n\nThe project began in 1958 at General Atomics in San Diego, led by the physicist Ted Taylor and the mathematician Freeman Dyson. Taylor had designed small nuclear weapons at Los Alamos, and he believed compact bombs could be made clean enough for repeated use. Dyson calculated trajectories and argued that a ship could reach Saturn and return within a few years. The Advanced Research Projects Agency provided early funding, and the Air Force later took interest. The team included Stanislaw Ulam, who had first proposed nuclear pulse propulsion, though he did not lead Orion.\n\n## Conventional tests and design\n\nThe team built a one-metre model called Hot Rod and flew it in 1959 using chemical explosives instead of nuclear charges. It lifted about thirty metres and demonstrated that a pusher plate could survive repeated blasts. Designs ranged from a small satellite version to an interplanetary craft weighing several thousand tons. The pusher plate would be coated with oil to ablate, or burn away slowly, protecting the steel from vaporisation. Crew quarters would sit far behind the plate on shock-absorbing columns.\n\n## Political and technical barriers\n\nThe Partial Test Ban Treaty of 1963 prohibited nuclear explosions in the atmosphere and in space, removing the legal path to testing or flight. Critics also pointed to the fallout from each launch, which could spread radioactive material over a wide area. The bomb designs needed for Orion were small, but producing and storing hundreds of them raised safety and proliferation questions. NASA shifted to chemical rockets and later to nuclear thermal rockets, which heat propellant with a reactor rather than detonating bombs.\n\n## What survived\n\nOrion was cancelled in 1965 after about seven years and roughly ten million dollars in spending. No nuclear pulse craft was ever built. The idea survives in studies of external pulsed plasma propulsion and in concepts such as Project Daedalus, which would use fusion pellets instead of fission bombs. The original reports remain a case study in how ambitious engineering can be stopped by treaty politics and public fear of radiation.",
+ "related": [
+  "Nuclear electric rocket",
+  "Beam-powered propulsion",
+  "Orion (Constellation)"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-28 00:27:26",
+ "gate_problems": []
+}

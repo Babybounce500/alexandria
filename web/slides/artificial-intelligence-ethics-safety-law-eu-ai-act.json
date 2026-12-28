@@ -1,0 +1,163 @@
+{
+ "v": 1,
+ "id": "artificial-intelligence-ethics-safety-law-eu-ai-act",
+ "title": "EU AI Act",
+ "hook": "The EU AI Act is a regulation of the European Union that sets a legal framework for AI systems based on their risk.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "EU AI Act at a glance",
+   "facts": [
+    {
+     "value": "2024",
+     "label": "The regulation entered into force on 1 August 2024"
+    },
+    {
+     "value": "35",
+     "label": "Million euros is the highest fine, for breaches of the prohibitions"
+    },
+    {
+     "value": "7",
+     "label": "Percent of worldwide annual turnover can be the fine ceiling"
+    }
+   ],
+   "narration": "The EU AI Act has clear milestones. It entered into force on 1 August 2024 as a regulation of the European Union. The highest penalties, up to 35 million euros or 7 percent of worldwide annual turnover, whichever is higher, apply to breaches of the prohibitions."
+  },
+  {
+   "type": "bullets",
+   "title": "Scope and applicability",
+   "bullets": [
+    {
+     "term": "providers",
+     "text": "The regulation applies to providers who place AI systems on the EU market or put them into service."
+    },
+    {
+     "term": "research",
+     "text": "Systems developed and used exclusively for scientific research and development are excluded."
+    }
+   ],
+   "narration": "The regulation covers machine-based systems that can infer outputs such as predictions or decisions. It applies to providers who place AI systems on the EU market. Systems developed and used exclusively for scientific research and development are excluded.",
+   "src": "Scope and applicability"
+  },
+  {
+   "type": "process",
+   "title": "Risk-based classification",
+   "steps": [
+    {
+     "head": "Unacceptable",
+     "text": "Unacceptable-risk systems are prohibited outright."
+    },
+    {
+     "head": "High risk",
+     "text": "High-risk systems are subject to strict requirements before they can be placed on the market."
+    },
+    {
+     "head": "Limited",
+     "text": "Limited-risk systems are mainly subject to transparency obligations, such as informing users."
+    },
+    {
+     "head": "Minimal",
+     "text": "Minimal-risk systems, such as spam filters, are not subject to specific mandatory requirements."
+    }
+   ],
+   "narration": "AI systems are classified into four risk categories. Unacceptable-risk systems are prohibited outright. High-risk systems are subject to strict requirements before they can be placed on the market. Minimal-risk systems, such as spam filters, are not subject to specific mandatory requirements.",
+   "src": "Risk-based classification"
+  },
+  {
+   "type": "bullets",
+   "title": "Prohibited practices",
+   "bullets": [
+    {
+     "term": "social scoring",
+     "text": "The Act bans social scoring that evaluates or classifies individuals based on social behaviour."
+    },
+    {
+     "term": "untargeted scraping",
+     "text": "Untargeted scraping of facial images to build recognition databases is prohibited."
+    }
+   ],
+   "narration": "The Act bans AI systems deemed to pose an unacceptable risk to fundamental rights and safety. Prohibited practices include social scoring that evaluates individuals based on social behaviour. Untargeted scraping of facial images to build recognition databases is also prohibited.",
+   "src": "Prohibited practices"
+  },
+  {
+   "type": "list",
+   "title": "High-risk AI systems",
+   "items": [
+    {
+     "label": "Products",
+     "text": "Safety components in medical devices, machinery, and motor vehicles."
+    },
+    {
+     "label": "Areas",
+     "text": "Biometric identification, critical infrastructure, education, and employment."
+    },
+    {
+     "label": "Obligations",
+     "text": "Risk management, data governance, human oversight, and conformity assessment."
+    }
+   ],
+   "narration": "High-risk AI systems include safety components in products such as medical devices and motor vehicles. They also include systems in areas such as biometric identification and employment. Providers must establish a risk management system and ensure human oversight.",
+   "src": "High-risk AI systems"
+  },
+  {
+   "type": "bullets",
+   "title": "General-purpose AI models",
+   "bullets": [
+    {
+     "term": "documentation",
+     "text": "Providers must prepare and maintain technical documentation for general-purpose AI models."
+    },
+    {
+     "term": "systemic risk",
+     "text": "Models with systemic risk face additional obligations, including model evaluation and incident reporting."
+    }
+   ],
+   "narration": "The regulation introduces specific obligations for general-purpose AI models, which are trained on broad data at scale. Providers must prepare and maintain technical documentation. Models with systemic risk face additional obligations, including model evaluation and incident reporting.",
+   "src": "General-purpose AI models"
+  },
+  {
+   "type": "bullets",
+   "title": "Governance and enforcement",
+   "bullets": [
+    {
+     "term": "AI Office",
+     "text": "Enforcement is supported by the European AI Office and the AI Board."
+    },
+    {
+     "term": "Fines",
+     "text": "The regulation provides for fines for non-compliance, with the highest penalties reserved for breaches of the prohibitions."
+    }
+   ],
+   "narration": "Enforcement is shared between national competent authorities and the European Commission. It is supported by the European AI Office and the AI Board. The regulation provides for fines for non-compliance, with the highest penalties reserved for breaches of the prohibitions.",
+   "src": "Governance and enforcement"
+  },
+  {
+   "type": "quiz",
+   "question": "Which AI systems does the Act prohibit outright?",
+   "choices": [
+    "Unacceptable-risk systems",
+    "Minimal-risk systems such as spam filters",
+    "All general-purpose AI models"
+   ],
+   "answer": "Unacceptable-risk systems are prohibited outright, while minimal-risk systems are not subject to specific mandatory requirements.",
+   "narration": "This question checks the risk categories. Unacceptable-risk systems are prohibited outright. Minimal-risk systems, such as spam filters, are not subject to specific mandatory requirements under the Act.",
+   "src": "Risk-based classification"
+  },
+  {
+   "type": "summary",
+   "title": "EU AI Act: main points",
+   "points": [
+    "The Act sorts AI systems into risk categories with different obligations.",
+    "Prohibitions, high-risk duties and general-purpose model rules apply in stages.",
+    "Enforcement combines national authorities, the European Commission and the AI Office."
+   ],
+   "narration": "The Act sorts AI systems into risk categories with different obligations. Prohibitions, high-risk duties and general-purpose model rules apply in stages. Enforcement combines national authorities, the European Commission and the AI Office."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:10:19",
+  "tries": 1
+ }
+}

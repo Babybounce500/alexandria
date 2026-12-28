@@ -1,0 +1,136 @@
+{
+ "v": 1,
+ "id": "crafts-and-trades-masonry-and-stonework-lime-mortar",
+ "title": "Lime Mortar",
+ "hook": "Lime mortar hardens by carbonation and stays flexible and vapor-permeable, which suits historic stone and brick.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Production",
+   "src": "Production",
+   "bullets": [
+    {
+     "term": "calcination",
+     "text": "Lime mortar begins with the calcination of limestone in a kiln."
+    },
+    {
+     "term": "quicklime",
+     "text": "Quicklime is then slaked by adding water."
+    },
+    {
+     "term": "lime putty",
+     "text": "This putty is mixed with clean sharp sand and water to form mortar."
+    }
+   ],
+   "narration": "Lime mortar begins with the calcination of limestone in a kiln, which produces quicklime. Quicklime is then slaked by adding water, creating calcium hydroxide, known as slaked lime or lime putty. This putty is mixed with clean sharp sand and water to form mortar."
+  },
+  {
+   "type": "definition",
+   "title": "Setting and hardening",
+   "src": "Setting and hardening",
+   "term": "Non-hydraulic lime mortar",
+   "text": "Non-hydraulic lime mortar sets exclusively by carbonation.",
+   "example": "The mortar is unsuitable for thick walls, permanently damp locations, or underwater work.",
+   "narration": "Non-hydraulic lime mortar sets exclusively by carbonation. The calcium hydroxide in the mortar reacts with atmospheric carbon dioxide to form calcium carbonate. This process proceeds slowly, often over months or years, which is why thick walls or underwater work are unsuitable."
+  },
+  {
+   "type": "definition",
+   "title": "Hydraulic lime mortar",
+   "src": "Hydraulic lime mortar",
+   "term": "Hydraulic lime",
+   "text": "Hydraulic lime is produced from limestone containing impurities such as silica, alumina, and iron oxides.",
+   "example": "Hydraulic lime mortars can harden underwater and in damp conditions.",
+   "narration": "Hydraulic lime is produced from limestone containing impurities such as silica, alumina, and iron oxides. The compounds allow the lime to set through hydration as well as carbonation. The French engineer Louis Vicat studied hydraulic limes in the 1810s."
+  },
+  {
+   "type": "bullets",
+   "title": "Applications in masonry",
+   "src": "Applications in masonry",
+   "bullets": [
+    {
+     "term": "pointing",
+     "text": "Lime mortar is used for bedding stone and brick, pointing joints, and rendering walls."
+    },
+    {
+     "term": "water vapor",
+     "text": "In traditional construction, the mortar allows water vapor to escape from the wall."
+    },
+    {
+     "term": "sacrificial",
+     "text": "This sacrificial behavior makes repointing easier and less destructive."
+    }
+   ],
+   "narration": "Lime mortar is used for bedding stone and brick, pointing joints, rendering walls, and making lime wash. In traditional construction, it accommodates slight movement without cracking. Because its strength is lower, the mortar may crack preferentially, which makes repointing easier and less destructive."
+  },
+  {
+   "type": "bullets",
+   "title": "Conservation and repair",
+   "src": "Conservation and repair",
+   "bullets": [
+    {
+     "term": "lime mortar",
+     "text": "In building conservation, lime mortar is specified for repairing historic masonry."
+    },
+    {
+     "term": "spalling",
+     "text": "Replacing lime mortar with Portland cement mortar can cause spalling."
+    },
+    {
+     "term": "Hot-mixed",
+     "text": "Hot-mixed lime mortar is sometimes used for historic repairs."
+    }
+   ],
+   "narration": "In building conservation, lime mortar is specified for repairing historic masonry. Replacing lime mortar with Portland cement mortar can cause spalling of stone and brick. Hot-mixed lime mortar, prepared by slaking quicklime with sand and water, is sometimes used for historic repairs."
+  },
+  {
+   "type": "compare",
+   "title": "Comparison with cement mortar",
+   "src": "Comparison with cement mortar",
+   "columns": [
+    {
+     "head": "Portland cement mortar",
+     "points": [
+      "Portland cement mortar sets rapidly and achieves high compressive strength",
+      "Portland cement mortar is rigid and largely impermeable to water vapor"
+     ]
+    },
+    {
+     "head": "Lime mortar",
+     "points": [
+      "Lime mortar remains softer and more permeable",
+      "Lime mortar lets historic walls breathe and move"
+     ]
+    }
+   ],
+   "narration": "Portland cement mortar, developed in the nineteenth century, sets rapidly and achieves high compressive strength. However, it is rigid and largely impermeable to water vapor. Lime mortar remains softer and more permeable, allowing historic walls to breathe and move."
+  },
+  {
+   "type": "quiz",
+   "question": "The text says lime mortar hardens through which chemical reaction?",
+   "choices": [
+    "carbonation",
+    "hydration alone",
+    "vitrification"
+   ],
+   "answer": "The answer is carbonation, in which calcium hydroxide absorbs carbon dioxide from the air.",
+   "src": "Setting and hardening",
+   "narration": "This question checks how non-hydraulic lime mortar sets. The calcium hydroxide reacts with carbon dioxide from the air. That carbonation gradually turns the mortar back into a stone-like material."
+  },
+  {
+   "type": "summary",
+   "title": "Lime mortar",
+   "points": [
+    "Lime mortar hardens through carbonation, absorbing carbon dioxide from the air.",
+    "The flexibility and vapor permeability suit historic stone and brick.",
+    "Hydraulic limes can also set underwater and in damp conditions."
+   ],
+   "narration": "Lime mortar hardens through carbonation, a reaction in which calcium hydroxide absorbs carbon dioxide from the air. The flexibility and vapor permeability of lime mortar suit historic stone and brick. Lime mortar remains widespread in restoration practice today."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:42",
+  "tries": 1
+ }
+}

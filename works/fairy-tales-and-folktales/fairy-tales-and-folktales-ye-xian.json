@@ -1,0 +1,25 @@
+{
+ "id": "fairy-tales-and-folktales-ye-xian",
+ "title": "Ye Xian",
+ "path": [
+  "Fairy Tales and Folktales",
+  "Tales",
+  "Ye Xian"
+ ],
+ "tier": "normal",
+ "markdown": "Ye Xian is a Chinese fairy tale about a mistreated girl who wins a husband through a magical fish and a lost shoe. It appears in a collection compiled during the Tang dynasty, which ruled China from 618 to 907 CE. The story is one of the earliest known versions of the Cinderella type, predating the European tales by many centuries.\n\n## The story as recorded\n\nYe Xian is the daughter of a cave chief in southern China. After her mother dies, her father remarries a woman who already has a daughter of her own. The stepmother resents Ye Xian's beauty and kindness, forces her to do hard labour, and eventually kills her only friend, a golden-eyed fish that Ye Xian has fed in secret. A spirit tells Ye Xian to bury the fish bones in her room. From them she can summon fine clothes and food by making a wish.\n\nAt a cave festival, Ye Xian attends in secret wearing a cloak of kingfisher feathers and golden shoes. She loses one shoe while fleeing before her stepfamily can recognise her. A man finds the shoe and sells it to a king of the island kingdom of To-han. The king orders every woman in his realm to try it on. Only Ye Xian's foot fits. She becomes his wife, while her stepmother and stepsister are crushed to death by falling stones in their cave.\n\n## The book and its author\n\nThe tale appears in Miscellaneous Morsels from Youyang, a collection of strange stories compiled by Duan Chengshi, who lived from about 803 to 863 CE. Duan was an official and writer during the Tang dynasty. He says he heard the story from a servant who came from the southern frontier, where cave peoples lived under their own chiefs. Scholars do not know whether Duan invented details, recorded an oral tale, or copied an earlier written source that has not survived.\n\nThe surviving copies of the book date from centuries after Duan's lifetime. The oldest printed edition known to scholars comes from the Song dynasty, which ruled from 960 to 1279 CE. Because the tale exists only inside this one collection, its date of composition cannot be fixed more precisely than the ninth century.\n\n## What the tale contains\n\nThe story is short, running to a few hundred Chinese characters in most editions. It has no fairy godmother, no pumpkin carriage, and no ball. The magical helper is the fish, whose bones remain powerful after death. The test is a shoe, not a slipper of glass, and the king identifies the owner by trying the shoe on many women rather than by inviting them to a dance.\n\nThe ending is harsher than later European versions. Ye Xian's stepmother and stepsister do not merely lose out; they are killed when stones fall on them in their cave. Ye Xian then sends for her father, who had disappeared from the household, and the king makes him a chief. The tale therefore moves from abuse to marriage, and from marriage to the restoration of the father's status.\n\n## How it reached other readers\n\nFrench scholar Henri Cordier translated the tale into French in 1887, calling it \"Yé-hién\". British scholar Arthur Waley published an English version in 1947. Because of these translations, Western readers began to compare Ye Xian with Cinderella in the late nineteenth and early twentieth centuries.\n\nSome scholars argue that the story travelled west along trade routes and influenced later European tales. Others say the similarities arose independently, since mistreated heroines and magic helpers occur in many storytelling traditions. No manuscript proves a direct link between the Tang dynasty text and the Italian, French or German versions that appeared from the sixteenth century onward.\n\n## Why it matters\n\nYe Xian shows that the Cinderella pattern is not a European invention. It also preserves details of life on the Tang dynasty frontier, including cave dwellings, kingfisher feather cloaks, and the authority of local chiefs. The tale has been retold in picture books and plays in China and abroad, usually with the violent ending softened for children.",
+ "related": [
+  "Cinderella",
+  "The Tale of the Bamboo Cutter",
+  "Song Dynasty"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/work-text",
+ "created": "2026-12-27 23:46:45",
+ "gate_problems": []
+}

@@ -1,0 +1,155 @@
+{
+ "v": 1,
+ "id": "shapes-curves-and-tilings-squaring-the-circle",
+ "title": "Squaring the Circle",
+ "hook": "Squaring the circle is the problem of drawing, with compass and straightedge alone, a square whose area equals that of a given circle",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Squaring the Circle",
+   "text": "Squaring the circle is the problem of drawing, with compass and straightedge alone, a square whose area equals that of a given circle",
+   "src": "",
+   "narration": "Squaring the circle is the problem of drawing, with compass and straightedge alone, a square whose area equals that of a given circle. The task belongs to classical Greek geometry and dates from at least the fifth century BCE."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Squaring",
+     "text": "Squaring the circle is the problem of drawing, with compass and straightedge alone…"
+    },
+    {
+     "term": "Greek",
+     "text": "The task belongs to classical Greek geometry and dates from at least the fifth century BCE"
+    },
+    {
+     "term": "approximate",
+     "text": "It is not a question of drawing a circle inside a square or of finding an approximate value of pi…"
+    }
+   ],
+   "src": "",
+   "narration": "Squaring the circle is the problem of drawing, with compass and straightedge alone, a square whose area equals that of a given circle. The task belongs to classical Greek geometry and dates from at least the fifth century BCE."
+  },
+  {
+   "type": "bullets",
+   "title": "What the tools can do",
+   "bullets": [
+    {
+     "term": "straightedge",
+     "text": "A compass draws circles and transfers distances, while a straightedge draws straight lines through points already found"
+    },
+    {
+     "term": "Starting",
+     "text": "Starting with two points one unit apart, every new point produced by these tools comes from solving linear or quadratic equations"
+    },
+    {
+     "term": "constructible",
+     "text": "The numbers that can be constructed this way are called constructible numbers, and they form a limited set built from whole numbers…"
+    },
+    {
+     "term": "reached",
+     "text": "A length such as the cube root of two cannot be reached, no matter how many steps are allowed"
+    }
+   ],
+   "src": "What the tools can do",
+   "narration": "A compass draws circles and transfers distances, while a straightedge draws straight lines through points already found. Starting with two points one unit apart, every new point produced by these tools comes from solving linear or quadratic equations."
+  },
+  {
+   "type": "bullets",
+   "title": "Why the circle resists",
+   "bullets": [
+    {
+     "term": "To",
+     "text": "To square a circle of radius one, one must construct a square with area pi…"
+    },
+    {
+     "term": "That",
+     "text": "That means pi itself would have to be a constructible number"
+    },
+    {
+     "term": "German",
+     "text": "In 1882 the German mathematician Ferdinand von Lindemann proved that pi is transcendental…"
+    },
+    {
+     "term": "Every",
+     "text": "Every constructible number is algebraic, so pi cannot be constructed"
+    }
+   ],
+   "src": "Why the circle resists",
+   "narration": "To square a circle of radius one, one must construct a square with area pi, so its side must have length the square root of pi."
+  },
+  {
+   "type": "bullets",
+   "title": "Earlier attempts",
+   "bullets": [
+    {
+     "term": "Ancient Greek",
+     "text": "Ancient Greek mathematicians attacked the problem with tools beyond the straightedge and compass"
+    },
+    {
+     "term": "Hippocrates of Chios",
+     "text": "Hippocrates of Chios squared certain curved shapes called lunes, hoping the method might extend to the circle, but it did not"
+    },
+    {
+     "term": "Archimedes",
+     "text": "Archimedes approximated pi by inscribing and circumscribing polygons around a circle, giving a value between three and ten-seventy-firsts and three and one-seventh…"
+    },
+    {
+     "term": "Dutch",
+     "text": "In the seventeenth century, the Dutch mathematician Ludolph van Ceulen calculated pi to thirty-five decimal places by extending Archimedes' polygon method…"
+    }
+   ],
+   "src": "Earlier attempts",
+   "narration": "Ancient Greek mathematicians attacked the problem with tools beyond the straightedge and compass. Hippocrates of Chios squared certain curved shapes called lunes, hoping the method might extend to the circle, but it did not."
+  },
+  {
+   "type": "bullets",
+   "title": "What continued after the proof",
+   "bullets": [
+    {
+     "term": "Even",
+     "text": "Even after Lindemann's proof, people continued to propose constructions, usually by making an unnoticed arithmetic error or by secretly using a measuring…"
+    },
+    {
+     "term": "two-sevenths",
+     "text": "Some amateur writers claimed to have found a rational value for pi, such as three and two-sevenths…"
+    },
+    {
+     "term": "Mathematical",
+     "text": "Mathematical societies stopped accepting such manuscripts because the impossibility was already established"
+    },
+    {
+     "term": "squaring",
+     "text": "The phrase \"squaring the circle\" passed into general speech as a metaphor for any task that cannot be done"
+    }
+   ],
+   "src": "What continued after the proof",
+   "narration": "Even after Lindemann's proof, people continued to propose constructions, usually by making an unnoticed arithmetic error or by secretly using a measuring device. Some amateur writers claimed to have found a rational value for pi, such as three and two-sevenths, which would make the construction possible."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: In ____ the German mathematician Ferdinand von Lindemann proved that pi is transcendental, meaning it is not the solution of any polynomial equation with whole-number coefficients.",
+   "answer": "1882 - In 1882 the German mathematician Ferdinand von Lindemann proved that pi is transcendental, meaning it is not the solution of any polynomial equation with whole-number coefficients",
+   "src": "Why the circle resists",
+   "narration": "To square a circle of radius one, one must construct a square with area pi, so its side must have length the square root of pi."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Squaring the circle is the problem of drawing, with compass and straightedge alone…",
+    "A compass draws circles and transfers distances, while a straightedge draws straight lines through points already found",
+    "To square a circle of radius one, one must construct a square with area pi…"
+   ],
+   "narration": "Squaring the circle is the problem of drawing, with compass and straightedge alone, a square whose area equals that of a given circle. The task belongs to classical Greek geometry and dates from at least the fifth century BCE."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:19",
+  "tries": 0
+ }
+}

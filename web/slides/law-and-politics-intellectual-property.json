@@ -1,0 +1,155 @@
+{
+ "v": 1,
+ "id": "law-and-politics-intellectual-property",
+ "title": "Intellectual Property",
+ "hook": "Intellectual property gives creators and owners exclusive rights over creations of the mind for a limited or unlimited period.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1624",
+     "label": "Statute of Monopolies, often cited as foundational for patent law"
+    },
+    {
+     "value": "1710",
+     "label": "Statute of Anne, one of the first modern copyright systems"
+    },
+    {
+     "value": "1883",
+     "label": "Paris Convention for industrial property"
+    }
+   ],
+   "narration": "The article highlights three key dates. The Statute of Monopolies in England, enacted in 1624, is often cited as foundational for patent law. The Statute of Anne in 1710 established one of the first modern copyright systems. The Paris Convention followed in 1883."
+  },
+  {
+   "type": "timeline",
+   "title": "Historical development",
+   "events": [
+    {
+     "when": "1624",
+     "what": "The Statute of Monopolies limited the Crown's power to grant monopolies."
+    },
+    {
+     "when": "1710",
+     "what": "The Statute of Anne granted authors limited-term rights over printed books."
+    },
+    {
+     "when": "1883",
+     "what": "The Paris Convention created a framework for patents, trademarks, and designs."
+    },
+    {
+     "when": "1886",
+     "what": "The Berne Convention established automatic protection without formal registration."
+    }
+   ],
+   "narration": "The Statute of Monopolies in 1624 limited the Crown's power to grant monopolies. The Statute of Anne in 1710 granted authors limited-term rights over printed books. The Paris Convention in 1883 and the Berne Convention in 1886 coordinated protection across borders.",
+   "src": "Historical development"
+  },
+  {
+   "type": "list",
+   "title": "Major categories",
+   "items": [
+    {
+     "label": "Patents",
+     "text": "Grant inventors exclusive rights for a limited term, commonly twenty years from filing."
+    },
+    {
+     "label": "Copyright",
+     "text": "Protects original works of authorship, usually for the life of the author plus a set period."
+    },
+    {
+     "label": "Trademarks",
+     "text": "Protect signs that distinguish the goods or services of one enterprise."
+    },
+    {
+     "label": "Trade secrets",
+     "text": "Protect confidential business information that gives a competitive advantage."
+    }
+   ],
+   "narration": "Patents grant inventors exclusive rights for a limited term, commonly twenty years from filing. Copyright protects original works of authorship, such as books and music. Trademarks protect signs that distinguish one enterprise's goods from those of others.",
+   "src": "Major categories"
+  },
+  {
+   "type": "bullets",
+   "title": "International framework",
+   "bullets": [
+    {
+     "term": "Patent Cooperation Treaty",
+     "text": "The Patent Cooperation Treaty allows applicants to file a single international patent application."
+    },
+    {
+     "term": "Madrid System",
+     "text": "The Madrid System facilitates the international registration of trademarks through a single application."
+    }
+   ],
+   "narration": "The World Intellectual Property Organization administers several treaties. The Patent Cooperation Treaty allows applicants to file a single international patent application. The Madrid System facilitates international registration of trademarks.",
+   "src": "International framework"
+  },
+  {
+   "type": "process",
+   "title": "Enforcement and limitations",
+   "steps": [
+    {
+     "head": "Civil litigation",
+     "text": "Rights holders may seek injunctions, damages, or seizure of infringing goods."
+    },
+    {
+     "head": "Customs",
+     "text": "Customs authorities may detain suspected counterfeit or pirated goods at borders."
+    },
+    {
+     "head": "Limitations",
+     "text": "Fair use or fair dealing permits criticism, commentary, news reporting, and teaching."
+    }
+   ],
+   "narration": "Rights holders may enforce intellectual property through civil litigation. Customs authorities may detain suspected counterfeit or pirated goods at borders. Limitations such as fair use or fair dealing balance private rights with public interests.",
+   "src": "Enforcement and limitations"
+  },
+  {
+   "type": "bullets",
+   "title": "Contemporary issues",
+   "bullets": [
+    {
+     "term": "Digital reproduction",
+     "text": "Digital reproduction has complicated enforcement of copyright and trademark rights."
+    },
+    {
+     "term": "artificial intelligence",
+     "text": "Patent systems face disputes over artificial intelligence-generated innovations."
+    }
+   ],
+   "narration": "Digital reproduction has complicated enforcement of copyright and trademark rights. Patent systems face disputes over the eligibility of software and biotechnological inventions. Trade secret protection has grown in economic importance.",
+   "src": "Contemporary issues"
+  },
+  {
+   "type": "quiz",
+   "question": "How long does a patent commonly last from filing?",
+   "choices": [
+    "twenty years",
+    "one year",
+    "unlimited"
+   ],
+   "answer": "A patent commonly lasts twenty years from filing.",
+   "narration": "The article explains the major categories of intellectual property. Patents grant inventors exclusive rights for a limited term. The correct option names the commonly cited length of that term.",
+   "src": "Major categories"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Intellectual property protects creations of the mind through exclusive rights.",
+    "Patents, copyright, trademarks, and trade secrets cover different kinds of assets.",
+    "Limitations and exceptions balance private rights with public interests."
+   ],
+   "narration": "Intellectual property protects creations of the mind through exclusive rights. Patents, copyright, trademarks, and trade secrets cover different kinds of assets. Limitations and exceptions balance private rights with public interests in many legal systems."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:48:09",
+  "tries": 1
+ }
+}

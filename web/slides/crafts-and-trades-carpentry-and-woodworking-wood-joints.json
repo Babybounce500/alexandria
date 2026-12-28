@@ -1,0 +1,173 @@
+{
+ "v": 1,
+ "id": "crafts-and-trades-carpentry-and-woodworking-wood-joints",
+ "title": "Wood Joints",
+ "hook": "Wood joints connect pieces of wood without relying solely on mechanical fasteners such as nails or screws.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Butt joints",
+   "src": "Butt joints",
+   "bullets": [
+    {
+     "term": "end grain",
+     "text": "End grain glues poorly and offers little mechanical resistance."
+    },
+    {
+     "term": "reinforced",
+     "text": "It is commonly reinforced with nails, screws, dowels, metal plates, or glue blocks."
+    }
+   ],
+   "narration": "A butt joint is the simplest connection, in which the end of one piece of wood is placed against the face, edge, or end of another. End grain glues poorly, so a plain butt joint is weak in tension and shear. It is commonly reinforced with nails, screws, dowels, metal plates, or glue blocks."
+  },
+  {
+   "type": "definition",
+   "title": "Lap joints",
+   "term": "Lap joints",
+   "text": "In a lap joint, material is removed from each member so the pieces overlap and sit flush in one plane.",
+   "example": "A half-lap joint removes half the thickness from each piece.",
+   "src": "Lap joints",
+   "narration": "In a lap joint, material is removed from each member so that the pieces overlap and sit flush in one plane. A half-lap joint removes half the thickness from each piece over the length of the overlap. Lap joints provide greater gluing surface than butt joints and resist withdrawal better."
+  },
+  {
+   "type": "bullets",
+   "title": "Mortise and tenon joints",
+   "src": "Mortise and tenon joints",
+   "bullets": [
+    {
+     "term": "tenon",
+     "text": "The tenon is a projecting tongue cut on the end of one member."
+    },
+    {
+     "term": "mortise",
+     "text": "The mortise is a cavity cut into another member."
+    },
+    {
+     "term": "haunched",
+     "text": "Haunched tenons resist twisting in frame-and-panel doors."
+    }
+   ],
+   "narration": "The mortise and tenon consists of a projecting tongue, the tenon, cut on one member that fits into a corresponding cavity, the mortise. This is one of the oldest and strongest wood joints, found in early Neolithic timber work and in ancient Egyptian furniture. The tenon may be secured with glue, wooden pegs, or wedges."
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "title": "Dovetail joints",
+   "text": "Dovetail joints appear in ancient Egyptian furniture of about 3000 BCE.",
+   "src": "Dovetail joints",
+   "narration": "Dovetail joints appear in ancient Egyptian furniture of about 3000 BCE. A dovetail joint uses interlocking wedge-shaped pins and tails cut into the ends of two boards. The geometry resists pulling apart in one direction, which makes it especially suitable for drawer corners and box construction."
+  },
+  {
+   "type": "bullets",
+   "title": "Dado, rabbet, and groove joints",
+   "src": "Dado, rabbet, and groove joints",
+   "bullets": [
+    {
+     "term": "dado",
+     "text": "A dado is a slot cut across the grain of a board."
+    },
+    {
+     "term": "rabbet",
+     "text": "A rabbet is a step-shaped recess cut along the edge or end of a board."
+    },
+    {
+     "term": "groove",
+     "text": "A groove is a similar slot cut parallel to the grain."
+    }
+   ],
+   "narration": "A dado is a slot cut across the grain of a board to receive the end or edge of another piece. A groove is a similar slot cut parallel to the grain. A rabbet is a step-shaped recess cut along the edge or end of a board, and these joints are fundamental in cabinetmaking."
+  },
+  {
+   "type": "compare",
+   "title": "Biscuit and dowel joints",
+   "src": "Biscuit and dowel joints",
+   "columns": [
+    {
+     "head": "Biscuit joints",
+     "points": [
+      "Thin, oval-shaped pieces of compressed wood, usually beech",
+      "They aid alignment and add glue surface",
+      "They contribute limited structural strength on their own"
+     ]
+    },
+    {
+     "head": "Dowel joints",
+     "points": [
+      "They use cylindrical wooden pins inserted into aligned holes",
+      "They provide alignment and shear resistance",
+      "They are common in casework and chair construction"
+     ]
+    }
+   ],
+   "narration": "Biscuit joints use thin, oval-shaped pieces of compressed wood, usually beech, glued into matching slots. Dowel joints use cylindrical wooden pins inserted into aligned holes. Both systems are often used alongside glue in modern furniture production."
+  },
+  {
+   "type": "list",
+   "title": "Traditional timber framing joints",
+   "src": "Traditional timber framing joints",
+   "items": [
+    {
+     "label": "scarf joint",
+     "text": "It is used for lengthening beams."
+    },
+    {
+     "label": "bridle joint",
+     "text": "It connects posts and beams."
+    },
+    {
+     "label": "tie beam to plate joint",
+     "text": "It is found in roof structures."
+    }
+   ],
+   "narration": "Heavy timber construction relies on large wooden members joined with traditional carpentry joints rather than metal connectors. Common examples include the scarf joint, the bridle joint, and the tie beam to plate joint in roof structures. Many of these joints are secured with hardwood pegs driven through bored holes."
+  },
+  {
+   "type": "bullets",
+   "title": "Selection and performance",
+   "src": "Selection and performance",
+   "bullets": [
+    {
+     "term": "grain orientation",
+     "text": "The strength of a wood joint depends on grain orientation."
+    },
+    {
+     "term": "racking forces",
+     "text": "Joints subject to racking forces benefit from interlocking geometries."
+    },
+    {
+     "term": "Wood movement",
+     "text": "Wood movement caused by changes in humidity must be accommodated."
+    }
+   ],
+   "narration": "The strength of a wood joint depends on grain orientation, adhesive quality, moisture content, and the direction of applied force. Joints subject to racking forces benefit from interlocking geometries like mortise and tenon. Wood movement caused by changes in humidity must be accommodated in designs that cross grain directions."
+  },
+  {
+   "type": "quiz",
+   "question": "A plain butt joint is weak in tension and which other force?",
+   "choices": [
+    "compression",
+    "shear",
+    "torsion"
+   ],
+   "answer": "The answer is shear, because a plain butt joint offers little mechanical resistance.",
+   "src": "Butt joints",
+   "narration": "A plain butt joint is weak in tension and shear, because end grain glues poorly and offers little mechanical resistance. Nails, screws, dowels, metal plates, or glue blocks are commonly added to reinforce it. The answer is shear, which tests whether a reader understands why the simplest joint needs help."
+  },
+  {
+   "type": "summary",
+   "title": "Wood joints",
+   "points": [
+    "The strength of a joint depends on grain orientation and adhesive quality.",
+    "The mortise and tenon joint, with interlocking geometry, resists racking forces well.",
+    "Wood movement must be accommodated where designs cross grain directions."
+   ],
+   "narration": "Wood joints connect pieces of wood without relying solely on fasteners. The strength of a joint depends on grain orientation and adhesive quality. The right joint matches its geometry to the forces it must carry."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:41",
+  "tries": 1
+ }
+}

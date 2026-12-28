@@ -1,0 +1,145 @@
+{
+ "v": 1,
+ "id": "economics-finance-business-money-and-banking",
+ "title": "Money and Banking",
+ "hook": "Money acts as a medium of exchange, a unit of account, and a store of value, and banks channel it to borrowers.",
+ "slides": [
+  {
+   "type": "list",
+   "title": "Forms of money",
+   "items": [
+    {
+     "label": "Commodity money",
+     "text": "Items such as grain, cattle, or precious metals served as a medium of exchange."
+    },
+    {
+     "label": "Representative money",
+     "text": "Tokens or notes representing a claim on a commodity held in storage."
+    },
+    {
+     "label": "Fiat money",
+     "text": "Declared legal tender by a government and not convertible into a commodity."
+    }
+   ],
+   "src": "Forms of money",
+   "narration": "Early economies commonly used commodity money, such as grain, cattle, or precious metals. Representative money used tokens or notes that claimed a commodity held in storage. Most contemporary economies use fiat money, declared legal tender by a government."
+  },
+  {
+   "type": "bullets",
+   "title": "Early banking",
+   "bullets": [
+    {
+     "term": "Mesopotamia",
+     "text": "Temples and palaces stored grain and precious metals and extended loans."
+    },
+    {
+     "term": "Bills of exchange",
+     "text": "Italian merchant families in Florence, Venice, and Genoa developed bills of exchange."
+    },
+    {
+     "term": "Goldsmiths",
+     "text": "Goldsmiths in England began lending out a portion of deposits."
+    }
+   ],
+   "src": "Early banking",
+   "narration": "Banking traces its origins to ancient temples and palaces in Mesopotamia. During the medieval period, Italian merchant families in Florence, Venice, and Genoa developed bills of exchange. Goldsmiths in England began lending out a portion of deposits, an early form of fractional-reserve banking."
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "The Bank of England, founded in 1694, became a model for later central banks.",
+   "src": "Central banking",
+   "narration": "The Bank of England, founded in 1694, became a model for later institutions. Central banks typically act as bankers to commercial banks and to the government. Central banks may set short-term interest rates and establish reserve requirements. Some central banks also serve as lenders of last resort."
+  },
+  {
+   "type": "bullets",
+   "title": "Commercial banking",
+   "bullets": [
+    {
+     "term": "Deposits",
+     "text": "Accepted from households and businesses, payable on demand or after a fixed period."
+    },
+    {
+     "term": "Credit intermediation",
+     "text": "Banks transform short-term deposits into longer-term credit."
+    },
+    {
+     "term": "Deposit insurance",
+     "text": "Protects depositors against losses if a bank fails in many jurisdictions."
+    }
+   ],
+   "src": "Commercial banking",
+   "narration": "Commercial banks accept deposits from households and businesses. A core function is credit intermediation. Banks transform short-term deposits into longer-term credit. Deposit insurance exists in many jurisdictions to protect depositors."
+  },
+  {
+   "type": "compare",
+   "title": "Monetary policy and financial stability",
+   "columns": [
+    {
+     "head": "Monetary policy",
+     "points": [
+      "Influences interest rates, credit conditions, and activity",
+      "Tools include policy rates and open-market operations"
+     ]
+    },
+    {
+     "head": "Financial stability",
+     "points": [
+      "Resilience of banking and payment systems to shocks",
+      "Macroprudential policies reduce systemic risk"
+     ]
+    }
+   ],
+   "src": "Monetary policy and financial stability",
+   "narration": "Monetary policy refers to actions by a central bank to influence interest rates and credit conditions. Common tools include policy interest rates and open-market operations. Financial stability concerns the resilience of the banking and payment system. Macroprudential policies aim to reduce systemic risk."
+  },
+  {
+   "type": "process",
+   "title": "Payment systems",
+   "steps": [
+    {
+     "head": "Cash and paper",
+     "text": "Cash and instruments such as checks move money between parties."
+    },
+    {
+     "head": "Electronic methods",
+     "text": "Credit transfers, direct debits, and card payments."
+    },
+    {
+     "head": "Settlement",
+     "text": "Clearing and settlement finalize obligations between banks accurately."
+    }
+   ],
+   "src": "Payment systems",
+   "narration": "Payment systems are the mechanisms through which money is transferred between parties. They include cash, checks, and electronic methods such as card payments. Clearing and settlement infrastructure ensures that obligations between banks are finalized accurately. Central banks often oversee settlement systems."
+  },
+  {
+   "type": "quiz",
+   "question": "What is the role of central banks as lenders of last resort?",
+   "choices": [
+    "Providing emergency liquidity to solvent banks",
+    "Issuing gold coins to traders",
+    "Taking deposits from households"
+   ],
+   "answer": "Providing emergency liquidity to solvent banks facing short-term funding pressures.",
+   "src": "Central banking",
+   "narration": "Some central banks serve as lenders of last resort. Central banks provide emergency liquidity to solvent banks facing short-term funding pressures. The role supports confidence in the monetary system."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Money functions as a medium of exchange, a unit of account, and a store of value.",
+    "Central banks issue currency and oversee financial stability.",
+    "Commercial banks channel savings into credit through maturity transformation."
+   ],
+   "narration": "Money functions as a medium of exchange, a unit of account, and a store of value. Central banks issue currency and oversee financial stability. Commercial banks channel savings into credit and create liquidity for depositors."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:49:31",
+  "tries": 1
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "engineering-failures-and-accidents-montparnasse-derailment",
+ "title": "Montparnasse Derailment",
+ "path": [
+  "Engineering Failures and Accidents",
+  "Transport and Space",
+  "Montparnasse Derailment"
+ ],
+ "tier": "normal",
+ "markdown": "The Montparnasse derailment occurred at Gare Montparnasse in Paris on 22 October 1895. An express train from Granville ran through the end of the station, broke through its wall, and fell onto the street below. One woman on the pavement was killed, while the train crew and most passengers escaped serious injury. The locomotive remained hanging above the street for several days before it was removed.\n\n## The train and its crew\n\nThe Granville express was operated by the Compagnie des chemins de fer de l'Ouest, which ran services from western France into Paris. It left Granville in Normandy on the morning of 22 October 1895, carrying about 131 passengers. Guillaume-Marie Pellerin was the driver, and Albert Mariette was the fireman. The train was hauled by a steam locomotive of type 120, meaning it had six coupled driving wheels and no leading or trailing wheels. It was running several minutes behind schedule as it approached Montparnasse, and Pellerin tried to make up time rather than slow for the station.\n\n## The brake failure\n\nWestinghouse air brakes were fitted to the train, but they failed to slow it sufficiently as it entered the terminus. Pellerin applied the handbrake on the locomotive, but the force was not enough to stop a heavy express moving at speed. The locomotive ran through the buffer stops at the end of the track, smashed through the station wall, and fell onto the Place de Rennes below. The carriages behind it stayed inside the station, which limited the number of injuries among the passengers. Marie-Augustine Aguillard, who sold newspapers on the pavement, was struck by falling masonry and died.\n\n## The aftermath at the station\n\nThe locomotive dangled above the street, its front wheels resting on the pavement and its rear still connected to the carriages inside. Engineers removed the train in sections over the following days. The station wall was repaired, and services resumed after a short interruption. Pellerin was fined 50 francs, and Mariette was fined 25 francs, while a conductor was fined 250 francs for failing to apply the handbrake on the rear van. No criminal charges were brought against the railway company.\n\n## Why the accident happened\n\nInvestigators concluded that excessive speed and brake failure combined to send the train through the end of the track. The station was a terminus, so there was no track beyond the buffers to absorb the energy of a runaway train. The buffer stops themselves were not strong enough to restrain a locomotive arriving at speed. The accident became widely known through photographs showing the locomotive suspended above the street, and it was later used in engineering discussions about terminal design and braking systems.",
+ "related": [
+  "Eschede Train Disaster",
+  "Station Clock",
+  "Space Shuttle Challenger Disaster",
+  "Ariane 5 First Flight"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/event",
+ "created": "2026-12-27 23:20:42",
+ "gate_problems": []
+}

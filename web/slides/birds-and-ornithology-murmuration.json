@@ -1,0 +1,160 @@
+{
+ "v": 1,
+ "id": "birds-and-ornithology-murmuration",
+ "title": "Murmuration",
+ "hook": "Thousands of starlings fly together in shifting shapes without a leader, each bird responding to its nearest neighbours.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "hundred",
+     "label": "gatherings range from a few hundred birds"
+    },
+    {
+     "value": "hundred thousand",
+     "label": "to well over a hundred thousand at major roost sites"
+    },
+    {
+     "value": "six or seven",
+     "label": "nearest neighbours each starling tracks"
+    },
+    {
+     "value": "Rome",
+     "label": "large winter roosts form near the river Tiber"
+    },
+    {
+     "value": "Somerset Levels",
+     "label": "traditional site in Britain for evening displays"
+    }
+   ]
+  },
+  {
+   "type": "definition",
+   "title": "What counts as a murmuration",
+   "term": "murmuration",
+   "text": "Coordinated flight of starlings in dense changing formations near a communal roost at dawn or dusk.",
+   "src": "What counts as a murmuration"
+  },
+  {
+   "type": "process",
+   "title": "How the birds stay together",
+   "steps": [
+    {
+     "head": "Track neighbours",
+     "text": "Each starling tracks about six or seven nearest neighbours."
+    },
+    {
+     "head": "Match movement",
+     "text": "Birds match the speed and direction of their neighbours."
+    },
+    {
+     "head": "Turn ripples",
+     "text": "When one bird turns, neighbours respond within a fraction of a second."
+    },
+    {
+     "head": "No leader",
+     "text": "No single bird leads and no bird sees the whole shape."
+    },
+    {
+     "head": "Single system",
+     "text": "Information spreads quickly across hundreds of individuals."
+    }
+   ],
+   "src": "How the birds stay together"
+  },
+  {
+   "type": "bullets",
+   "title": "Why they gather in this way",
+   "bullets": [
+    {
+     "term": "safety",
+     "text": "The main reason is safety from hawks or falcons attacking the flock."
+    },
+    {
+     "term": "information",
+     "text": "Roosting together shares information about feeding areas."
+    },
+    {
+     "term": "warmth",
+     "text": "Roosting together provides warmth through the night."
+    },
+    {
+     "term": "sites",
+     "text": "Common starlings gather at traditional sites such as piers, reed beds or city buildings."
+    }
+   ],
+   "src": "Why they gather in this way"
+  },
+  {
+   "type": "list",
+   "title": "Famous examples",
+   "items": [
+    {
+     "label": "Somerset Levels",
+     "text": "Reed beds in south-west England where tens of thousands gather from autumn to winter."
+    },
+    {
+     "label": "Rome",
+     "text": "Flocks wheel above the riverbank near the Lungotevere between autumn and early spring."
+    },
+    {
+     "label": "Hula Valley",
+     "text": "Large murmurations form as birds pass through on migration in Israel."
+    }
+   ],
+   "src": "Famous examples"
+  },
+  {
+   "type": "bullets",
+   "title": "Questions and misunderstandings",
+   "bullets": [
+    {
+     "term": "purpose",
+     "text": "It is not clear whether murmurations serve any purpose beyond safety and roosting."
+    },
+    {
+     "term": "single mind",
+     "text": "Some people assume the flock moves under a single mind, but that is not true."
+    },
+    {
+     "term": "rehearse",
+     "text": "The birds do not rehearse their patterns; the display emerges from simple local responses."
+    },
+    {
+     "term": "declined",
+     "text": "In some regions common starling populations have declined, making large murmurations rarer."
+    }
+   ],
+   "src": "Questions and misunderstandings"
+  },
+  {
+   "type": "quiz",
+   "question": "What guides the movement of a starling murmuration?",
+   "choices": [
+    "A single leader bird",
+    "Simple local responses to nearest neighbours",
+    "Rehearsed patterns",
+    "A single mind controlling the flock"
+   ],
+   "answer": "The display emerges from simple local responses as each bird tracks about six or seven nearest neighbours and matches their speed and direction.",
+   "src": "Questions and misunderstandings"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A murmuration is coordinated starling flight without a leader.",
+    "Each bird tracks about six or seven nearest neighbours to stay together.",
+    "Safety, shared feeding information and warmth explain why they gather."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 18:51:44",
+  "tries": 2
+ }
+}

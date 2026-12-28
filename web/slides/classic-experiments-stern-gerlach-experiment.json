@@ -1,0 +1,165 @@
+{
+ "v": 1,
+ "id": "classic-experiments-stern-gerlach-experiment",
+ "title": "Stern-Gerlach Experiment",
+ "hook": "The Stern-Gerlach experiment showed that atoms behave like tiny magnets whose direction is fixed in space",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Stern-Gerlach Experiment",
+   "text": "The Stern-Gerlach experiment showed that atoms behave like tiny magnets whose direction is fixed in space",
+   "src": "",
+   "narration": "The Stern-Gerlach experiment showed that atoms behave like tiny magnets whose direction is fixed in space. Otto Stern and Walther Gerlach passed silver atoms through an uneven magnetic field and found two separate beams instead of one continuous smear."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Stern-Gerlach",
+     "text": "The Stern-Gerlach experiment showed that atoms behave like tiny magnets whose direction is fixed in space"
+    },
+    {
+     "term": "Otto Stern and Walther Gerlach",
+     "text": "Otto Stern and Walther Gerlach passed silver atoms through an uneven magnetic field and found two separate beams instead of one continuous…"
+    },
+    {
+     "term": "counterpart",
+     "text": "The result became early evidence for quantum spin, an intrinsic angular momentum that has no classical counterpart"
+    }
+   ],
+   "src": "",
+   "narration": "The Stern-Gerlach experiment showed that atoms behave like tiny magnets whose direction is fixed in space. Otto Stern and Walther Gerlach passed silver atoms through an uneven magnetic field and found two separate beams instead of one continuous smear."
+  },
+  {
+   "type": "bullets",
+   "title": "The setup",
+   "bullets": [
+    {
+     "term": "Celsius",
+     "text": "A beam of silver atoms emerges from an oven heated to several hundred degrees Celsius and passes through a narrow slit"
+    },
+    {
+     "term": "electromagnet",
+     "text": "It then travels between the pole pieces of an electromagnet, one shaped like a sharp knife-edge and the other flat…"
+    },
+    {
+     "term": "photographic",
+     "text": "A photographic plate behind the magnet records where the atoms land"
+    },
+    {
+     "term": "Silver",
+     "text": "Silver was chosen because its outer electron carries most of the atom's magnetic moment while its nucleus contributes little"
+    }
+   ],
+   "src": "The setup",
+   "narration": "A beam of silver atoms emerges from an oven heated to several hundred degrees Celsius and passes through a narrow slit. It then travels between the pole pieces of an electromagnet, one shaped like a sharp knife-edge and the other flat, so the magnetic field is stronger on one side than the other."
+  },
+  {
+   "type": "bullets",
+   "title": "What classical physics predicts",
+   "bullets": [
+    {
+     "term": "direction",
+     "text": "A tiny bar magnet in an uneven magnetic field feels a force that depends on the direction of its magnetism"
+    },
+    {
+     "term": "Since",
+     "text": "Since atoms leave the oven with random orientations, classical theory expects a continuous smear on the plate…"
+    },
+    {
+     "term": "carefully",
+     "text": "The force also depends on the gradient of the field, so the magnet must be carefully shaped to separate the atoms by…"
+    }
+   ],
+   "src": "What classical physics predicts",
+   "narration": "A tiny bar magnet in an uneven magnetic field feels a force that depends on the direction of its magnetism. Since atoms leave the oven with random orientations, classical theory expects a continuous smear on the plate, with every possible deflection from one extreme to the other."
+  },
+  {
+   "type": "bullets",
+   "title": "The result",
+   "bullets": [
+    {
+     "term": "deflected",
+     "text": "The plate shows two distinct spots, one deflected upward and one downward, with nothing in between"
+    },
+    {
+     "term": "Each",
+     "text": "Each silver atom is deflected as if its magnetic moment points either along the field or against it, with no intermediate values"
+    },
+    {
+     "term": "Repeating",
+     "text": "Repeating the experiment with atoms selected from one spot and sent through a second magnet rotated at right angles again produces two…"
+    },
+    {
+     "term": "experimental",
+     "text": "The two beams carry equal numbers of atoms within experimental error"
+    }
+   ],
+   "src": "The result",
+   "narration": "The plate shows two distinct spots, one deflected upward and one downward, with nothing in between. Each silver atom is deflected as if its magnetic moment points either along the field or against it, with no intermediate values."
+  },
+  {
+   "type": "bullets",
+   "title": "Why it matters",
+   "bullets": [
+    {
+     "term": "correspond",
+     "text": "The two possible outcomes correspond to what later became known as spin up and spin down…"
+    },
+    {
+     "term": "experiment",
+     "text": "The experiment predates the word spin and the full quantum theory, yet it forced physicists to accept that angular momentum comes in…"
+    },
+    {
+     "term": "perpendicular",
+     "text": "It also showed that measuring one direction destroys information about any perpendicular direction, a feature central to quantum mechanics"
+    }
+   ],
+   "src": "Why it matters",
+   "narration": "The two possible outcomes correspond to what later became known as spin up and spin down, with the electron's spin angular momentum having magnitude one-half in units of Planck's constant divided by two pi."
+  },
+  {
+   "type": "bullets",
+   "title": "Later tests and limits",
+   "bullets": [
+    {
+     "term": "confirmed",
+     "text": "The original silver result was confirmed within a few years using hydrogen and other atoms"
+    },
+    {
+     "term": "Atoms",
+     "text": "Atoms with no net angular momentum produce a single undeflected spot, while atoms with larger angular momentum split into more than two…"
+    },
+    {
+     "term": "Modern",
+     "text": "Modern versions use laser-cooled atoms and superconducting magnets to study the same effect with far greater precision"
+    },
+    {
+     "term": "experiment",
+     "text": "The experiment does not by itself prove that the electron is a literally spinning sphere…"
+    }
+   ],
+   "src": "Later tests and limits",
+   "narration": "The original silver result was confirmed within a few years using hydrogen and other atoms. Atoms with no net angular momentum produce a single undeflected spot, while atoms with larger angular momentum split into more than two beams, matching the number of allowed quantum states."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Stern-Gerlach experiment showed that atoms behave like tiny magnets whose direction is fixed in space",
+    "A beam of silver atoms emerges from an oven heated to several hundred degrees Celsius and passes through a narrow slit",
+    "A tiny bar magnet in an uneven magnetic field feels a force that depends on the direction of its magnetism"
+   ],
+   "narration": "The Stern-Gerlach experiment showed that atoms behave like tiny magnets whose direction is fixed in space. Otto Stern and Walther Gerlach passed silver atoms through an uneven magnetic field and found two separate beams instead of one continuous smear."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:32",
+  "tries": 0,
+  "noquiz": true
+ }
+}

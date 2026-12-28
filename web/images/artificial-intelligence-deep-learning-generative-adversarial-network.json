@@ -1,0 +1,67 @@
+{
+ "id": "artificial-intelligence-deep-learning-generative-adversarial-network",
+ "title": "Generative Adversarial Network",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T16:57:13Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Generative_adversarial_network",
+ "wikipediaTitle": "Generative adversarial network",
+ "file": "File:StyleGAN-1 and StyleGAN-2.png",
+ "w": 960,
+ "h": 415,
+ "license": "CC BY-SA 4.0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/StyleGAN-1_and_StyleGAN-2.png/960px-StyleGAN-1_and_StyleGAN-2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/9/97/StyleGAN-1_and_StyleGAN-2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+ "usageTerms": "Creative Commons Attribution-Share Alike 4.0",
+ "author": "Cosmia Nebula",
+ "credit": "Own work",
+ "description": "The main architecture of StyleGAN-1 and StyleGAN-2. Drawn in draw.io. Originally it was a svg, but Wikipedia threw the error illegal namespace \"http://www.w3.org/1999/xhtml\" so I can't be bucked to make it work, so enjoy the bucking 5000x5000 resolution png.",
+ "date": "2022-07-17",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: Cosmia Nebula, CC BY-SA 4.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:StyleGAN-1_and_StyleGAN-2.png",
+ "origW": 5400,
+ "origH": 2335,
+ "mime": "image/png",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Types of deep generative models.png",
+   "w": 960,
+   "h": 407,
+   "license": "CC BY-SA 4.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Types_of_deep_generative_models.png/960px-Types_of_deep_generative_models.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Types_of_deep_generative_models.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usageTerms": "Creative Commons Attribution-Share Alike 4.0",
+   "author": "Cosmia Nebula",
+   "credit": "Own work",
+   "description": "Based on Figure 9 of Nips 2016 tutorial: Generative adversarial networks I Goodfellow - arXiv preprint arXiv:1701.00160, 2016",
+   "date": "2022-07-19",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: Cosmia Nebula, CC BY-SA 4.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Types_of_deep_generative_models.png",
+   "origW": 1522,
+   "origH": 646,
+   "mime": "image/png"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Generative adversarial network.svg",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "file": "File:GAN deepfake white girl.jpg",
+   "reason": "Restrictions: ai",
+   "license": "Public domain"
+  },
+  {
+   "file": "File:Woman 1.jpg",
+   "reason": "Restrictions: ai",
+   "license": "Public domain"
+  }
+ ]
+}

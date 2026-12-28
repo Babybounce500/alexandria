@@ -1,0 +1,186 @@
+{
+ "v": 1,
+ "id": "middle-ages-medieval-monasticism",
+ "title": "Medieval Monasticism",
+ "hook": "Monks and nuns withdrew from the world to pray, work, and copy manuscripts, shaping medieval Europe from within.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "529",
+     "label": "Benedict of Nursia founded Monte Cassino around 529"
+    },
+    {
+     "value": "563",
+     "label": "Columba founded Iona in 563"
+    },
+    {
+     "value": "1536",
+     "label": "Monasteries in England were closed between 1536 and 1540"
+    }
+   ],
+   "narration": "Medieval monasticism was a form of Christian religious life in which men and women withdrew from secular society. Benedict of Nursia founded the monastery of Monte Cassino around 529. Columba founded Iona in 563, and monasteries in England were closed between 1536 and 1540."
+  },
+  {
+   "type": "timeline",
+   "title": "Origins and early development",
+   "events": [
+    {
+     "when": "third and fourth centuries",
+     "what": "Christian monasticism began in the deserts of Egypt and Syria"
+    },
+    {
+     "when": "around 529",
+     "what": "Benedict founded Monte Cassino and composed a rule"
+    },
+    {
+     "when": "563",
+     "what": "Columba founded Iona"
+    }
+   ],
+   "src": "Origins and Early Development",
+   "narration": "Christian monasticism began in the deserts of Egypt and Syria during the third and fourth centuries. In the West, the Italian monk Benedict of Nursia founded the monastery of Monte Cassino around 529. Columba founded Iona in 563, following a separate Irish tradition."
+  },
+  {
+   "type": "compare",
+   "title": "Monastic traditions",
+   "columns": [
+    {
+     "head": "Benedictines",
+     "points": [
+      "Autonomous houses under an abbot",
+      "Cluny founded in 910 led a reform movement",
+      "Benedict's Rule became the standard in the West"
+     ]
+    },
+    {
+     "head": "Reform orders",
+     "points": [
+      "Cistercians founded at Cîteaux in 1098",
+      "Carthusians founded by Bruno of Cologne in 1084",
+      "Premonstratensians followed the Rule of Saint Augustine"
+     ]
+    }
+   ],
+   "src": "Monastic Orders and Rules",
+   "narration": "The Benedictines remained the most widespread, with monasteries organized as autonomous houses under an abbot. The abbey of Cluny in Burgundy, founded in 910, became the head of a network of dependent priories. In 1098, Benedictine monks founded Cîteaux, which became the nucleus of the Cistercian Order."
+  },
+  {
+   "type": "process",
+   "title": "A day in the monastery",
+   "steps": [
+    {
+     "head": "Night prayer",
+     "text": "Monks and nuns rose for nocturnal prayers."
+    },
+    {
+     "head": "Canonical hours",
+     "text": "Services such as Matins, Lauds, and Vespers structured the day."
+    },
+    {
+     "head": "Work and reading",
+     "text": "Between services, members engaged in manual labor, reading, and study."
+    }
+   ],
+   "src": "Daily Life and Organization",
+   "narration": "Monastic life was structured around the liturgical day. Monks and nuns rose for nocturnal prayers, followed by canonical hours throughout the day. Between services, members engaged in manual labor, reading, and study, as the Rule of Saint Benedict prescribed."
+  },
+  {
+   "type": "list",
+   "title": "Economic role",
+   "items": [
+    {
+     "label": "Sheep farming",
+     "text": "Cistercian houses became known for large-scale sheep farming and wool production."
+    },
+    {
+     "label": "Innovation",
+     "text": "Monasteries spread techniques in land drainage, irrigation, and viticulture."
+    },
+    {
+     "label": "Wealth",
+     "text": "Donations made some monasteries extremely rich, prompting reformers to criticize them."
+    }
+   ],
+   "src": "Economic and Agricultural Role",
+   "narration": "Medieval monasteries were significant landowners and agricultural innovators. Cistercian houses became known for large-scale sheep farming and wool production. Wealth from donations made some monasteries extremely rich, prompting criticism from reformers."
+  },
+  {
+   "type": "bullets",
+   "title": "Learning and literacy",
+   "bullets": [
+    {
+     "term": "Scriptoriums",
+     "text": "Monks copied religious texts, classical works, and legal documents by hand."
+    },
+    {
+     "term": "Illumination",
+     "text": "Manuscripts were decorated with illuminated initials and miniatures."
+    },
+    {
+     "term": "Guido",
+     "text": "Guido of Arezzo, an eleventh-century Benedictine monk, is associated with musical notation."
+    }
+   ],
+   "src": "Learning, Art, and Literacy",
+   "narration": "Monasteries were among the principal sites of literacy and book production. Scriptoriums housed monks who copied religious texts and classical works by hand. The development of musical notation is associated with monastic practice, particularly through Guido of Arezzo."
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "Hildegard of Bingen, a twelfth-century German Benedictine, wrote on theology, medicine, and music.",
+   "src": "Women in Monasticism",
+   "narration": "Prominent abbesses such as Hildegard of Bingen exercised considerable influence. She was a twelfth-century German Benedictine who wrote on theology, medicine, and music. Her writings show the intellectual reach of women's communities."
+  },
+  {
+   "type": "bullets",
+   "title": "Later medieval changes",
+   "bullets": [
+    {
+     "term": "Mendicants",
+     "text": "The rise of mendicant orders from the thirteenth century challenged the monastic model."
+    },
+    {
+     "term": "Black Death",
+     "text": "The Black Death reduced monastic populations and disrupted recruitment."
+    },
+    {
+     "term": "Reformation",
+     "text": "The Reformation brought the closure of monasteries in many regions."
+    }
+   ],
+   "src": "Later Medieval Changes",
+   "narration": "From the thirteenth century, the rise of mendicant orders challenged the traditional monastic model. The Black Death reduced monastic populations and disrupted recruitment. The Reformation brought the closure of monasteries in many regions, as in England under Henry VIII."
+  },
+  {
+   "type": "quiz",
+   "question": "Why did Cistercian houses stand out economically?",
+   "choices": [
+    "Their large-scale sheep farming and wool production",
+    "Their trade in silk and spices",
+    "Their control of royal courts"
+   ],
+   "answer": "Cistercian houses became known for large-scale sheep farming and wool production, especially in England and Wales.",
+   "src": "Economic and Agricultural Role",
+   "narration": "This quiz checks your understanding of monastic economics. Cistercian houses became known for large-scale sheep farming and wool production. Monastic granges managed extensive estates, especially in England and Wales."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Medieval monasteries combined prayer, manual labor, and study under a written rule.",
+    "Monasteries shaped agriculture, book production, and local economies across Europe.",
+    "The social and economic position shifted before the Reformation closed many houses."
+   ],
+   "narration": "Medieval monasteries combined prayer, manual labor, and study under a written rule. Monasteries shaped agriculture, book production, and local economies across Europe. The social and economic position shifted before the Reformation closed many houses."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:45",
+  "tries": 1
+ }
+}

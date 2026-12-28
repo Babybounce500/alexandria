@@ -1,0 +1,27 @@
+{
+ "id": "internet-history-and-culture-steve-jobs",
+ "title": "Steve Jobs",
+ "path": [
+  "Internet History and Culture",
+  "Steve Jobs"
+ ],
+ "tier": "normal",
+ "markdown": "Steve Jobs (1955-2011) was an American business executive and designer who co-founded Apple Computer in 1976. He helped introduce the Macintosh, the iPod, the iPhone and the iPad, and he led Pixar Animation Studios. His work shaped personal computing, digital music, mobile phones and animated film.\n\n## A garage company\n\nJobs grew up in the Santa Clara Valley, later called Silicon Valley. In 1972 he enrolled at Reed College in Portland, Oregon, but left after one semester. He worked briefly at Atari, a video-game company, and attended meetings of the Homebrew Computer Club, where hobbyists shared designs for small computers. In 1976 he and Steve Wozniak founded Apple Computer in the garage of Jobs's parents' home in Los Altos, California. Wozniak designed the Apple I, a circuit board sold to hobbyists, while Jobs handled sales and presentation. The Apple II, released in 1977, added a plastic case, colour graphics and a built-in keyboard, and it became one of the first personal computers to sell widely outside electronics clubs.\n\n## The Macintosh and departure\n\nIn 1979 Jobs visited Xerox PARC, a research laboratory in Palo Alto, where he saw a computer that used a mouse and windows on the screen. He returned to Apple and pushed a team to build a machine with the same ideas. The Macintosh, launched in January 1984, was sold for two thousand four hundred ninety-five dollars and advertised with a television commercial directed by Ridley Scott. It used a graphical interface instead of typed commands, making it easier for people without technical training. Jobs recruited John Sculley from Pepsi-Cola to serve as chief executive in 1983. Disagreements over product strategy and management style led the board to remove Jobs from day-to-day control of the Macintosh division in 1985. He left Apple later that year.\n\n## NeXT and Pixar\n\nAfter leaving Apple, Jobs founded NeXT Computer in 1985. The company built the NeXTcube, a workstation with a high-resolution display and an object-oriented operating system. It sold mainly to universities and government laboratories and never reached a mass market. In 1986 Jobs bought the computer-graphics division of Lucasfilm for ten million dollars and renamed it Pixar. Pixar began by selling imaging hardware and software, then signed a contract with Walt Disney Studios to make computer-animated films. Toy Story, released in 1995, was the first feature film made entirely by computer animation and earned more than three hundred sixty million dollars worldwide. Jobs became a billionaire largely through his stake in Pixar, which Disney bought in 2006 for seven point four billion dollars in stock.\n\n## Return to Apple\n\nApple bought NeXT in December 1996 for four hundred twenty-nine million dollars, mainly to obtain its operating system, which became the basis of Mac OS X. Jobs returned as an adviser and became interim chief executive in 1997. He ended several product lines, simplified the range and worked with the designer Jony Ive. The iMac, released in 1998, combined the computer and monitor in a translucent plastic case and helped restore Apple's finances. In 2001 Apple opened its first retail stores and released the iPod, a portable music player that stored songs on a hard drive. The iTunes Store, launched in 2003, sold individual tracks for ninety-nine cents and changed how people bought music. Jobs introduced the iPhone in January 2007, combining a phone, an internet communicator and a music player with a multi-touch screen. The App Store followed in 2008, letting outside programmers sell software for the device. The iPad, released in 2010, created a new category of tablet computer.\n\n## Illness and public image\n\nJobs was diagnosed with a rare form of pancreatic cancer in 2003. He initially delayed surgery and tried other approaches before an operation in 2004. He took medical leave in 2009 for a liver transplant and again in 2011. He resigned as chief executive in August 2011 and died in October of that year at his home in Palo Alto. Colleagues described him as demanding and exacting, often rejecting designs he considered imperfect. He kept tight control over Apple's products, from hardware to packaging. Some accounts of his life exaggerate his role as an inventor; engineers such as Wozniak created many of the underlying technologies, while Jobs shaped their form, marketing and release. He received the National Medal of Technology in 1985 and was named a Disney Legend in 2013.",
+ "related": [
+  "Apple Inc.",
+  "Apple II",
+  "Pixar",
+  "iPhone",
+  "Macintosh",
+  "NeXT"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/person",
+ "created": "2026-12-28 00:50:20",
+ "gate_problems": []
+}

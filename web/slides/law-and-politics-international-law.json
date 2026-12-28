@@ -1,0 +1,162 @@
+{
+ "v": 1,
+ "id": "law-and-politics-international-law",
+ "title": "International Law",
+ "hook": "International law governs relations between sovereign states, even without a single global legislature or enforcement agency.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1945",
+     "label": "United Nations Charter establishes the post-war legal order"
+    },
+    {
+     "value": "1948",
+     "label": "Universal Declaration of Human Rights adopted"
+    },
+    {
+     "value": "1998",
+     "label": "Rome Statute of the International Criminal Court"
+    }
+   ],
+   "narration": "The article highlights three key dates. The United Nations Charter, adopted in 1945, set the foundation for the post-war order. The Universal Declaration of Human Rights followed in 1948. The Rome Statute was established in 1998."
+  },
+  {
+   "type": "bullets",
+   "title": "Sources of international law",
+   "bullets": [
+    {
+     "term": "treaties",
+     "text": "Treaties are formal written agreements between states or international organizations."
+    },
+    {
+     "term": "opinio juris",
+     "text": "International custom arises from consistent state practice accompanied by opinio juris."
+    },
+    {
+     "term": "General principles",
+     "text": "General principles are basic legal concepts common to major domestic legal systems."
+    }
+   ],
+   "narration": "Treaties are formal written agreements that create binding obligations. International custom arises from consistent state practice accompanied by opinio juris. General principles are basic legal concepts common to major domestic legal systems.",
+   "src": "Sources of international law"
+  },
+  {
+   "type": "definition",
+   "title": "Subjects of international law",
+   "term": "Sovereign states",
+   "text": "Sovereign states remain the principal subjects of international law.",
+   "example": "Individuals may be held accountable for genocide, crimes against humanity, and war crimes.",
+   "narration": "Sovereign states remain the principal subjects of international law, with full legal personality. International organizations such as the United Nations also hold legal personality. Individuals may be held accountable for genocide, crimes against humanity, and war crimes.",
+   "src": "Subjects of international law"
+  },
+  {
+   "type": "process",
+   "title": "The United Nations and collective security",
+   "steps": [
+    {
+     "head": "Charter",
+     "text": "The United Nations Charter prohibits the threat or use of force, except in self-defense."
+    },
+    {
+     "head": "Security Council",
+     "text": "The Security Council may determine threats to the peace and impose binding measures."
+    },
+    {
+     "head": "Court",
+     "text": "The International Court of Justice settles legal disputes between states."
+    }
+   ],
+   "narration": "The United Nations Charter prohibits the threat or use of force, except in self-defense. The Security Council may determine threats to the peace and impose binding measures. The International Court of Justice settles legal disputes between states.",
+   "src": "The United Nations and collective security"
+  },
+  {
+   "type": "bullets",
+   "title": "Human rights law",
+   "bullets": [
+    {
+     "term": "International Covenant",
+     "text": "The International Covenant on Civil and Political Rights created binding obligations for ratifying states."
+    },
+    {
+     "term": "European Convention on Human Rights",
+     "text": "Regional systems include the European Convention on Human Rights."
+    }
+   ],
+   "narration": "International human rights law developed significantly after the Second World War. The International Covenant on Civil and Political Rights created binding obligations for ratifying states. Regional systems, such as the European Convention on Human Rights, established courts to monitor compliance.",
+   "src": "Human rights law"
+  },
+  {
+   "type": "timeline",
+   "title": "International criminal law",
+   "events": [
+    {
+     "when": "1990s",
+     "what": "Ad hoc tribunals for the former Yugoslavia and Rwanda expanded this jurisprudence."
+    },
+    {
+     "when": "1998",
+     "what": "The Rome Statute established the International Criminal Court."
+    },
+    {
+     "when": "2002",
+     "what": "The International Criminal Court became operational."
+    }
+   ],
+   "narration": "In the 1990s, ad hoc tribunals for the former Yugoslavia and Rwanda expanded this jurisprudence. The Rome Statute established the International Criminal Court in 1998. The court became operational in 2002.",
+   "src": "International criminal law"
+  },
+  {
+   "type": "compare",
+   "title": "State responsibility and dispute settlement",
+   "columns": [
+    {
+     "head": "Arbitration",
+     "points": [
+      "Involves binding decisions by ad hoc tribunals.",
+      "The tribunal is constituted by the parties."
+     ]
+    },
+    {
+     "head": "International Court of Justice",
+     "points": [
+      "Has compulsory jurisdiction only when states accept it.",
+      "Settles legal disputes between states."
+     ]
+    }
+   ],
+   "narration": "States may settle disputes through negotiation, mediation, arbitration, or judicial settlement. Arbitration involves binding decisions by ad hoc tribunals constituted by the parties. The International Court of Justice has compulsory jurisdiction only when states accept it.",
+   "src": "State responsibility and dispute settlement"
+  },
+  {
+   "type": "quiz",
+   "question": "Which source of international law arises from consistent state practice?",
+   "choices": [
+    "international custom",
+    "treaties",
+    "general principles"
+   ],
+   "answer": "International custom arises from consistent state practice accompanied by opinio juris.",
+   "narration": "The article identifies three primary sources of international law. Treaties are formal written agreements between states. International custom arises from consistent state practice accompanied by a belief that such practice is legally required.",
+   "src": "Sources of international law"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "International law governs relations between sovereign states.",
+    "The Charter prohibits force except in self-defense or when the Security Council authorizes it.",
+    "Individuals can be held accountable for the most serious international crimes."
+   ],
+   "narration": "International law governs relations between sovereign states and other international actors. The Charter prohibits force except in self-defense or when the Security Council authorizes it. Individuals can be held accountable for the most serious international crimes."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:48:09",
+  "tries": 1
+ }
+}

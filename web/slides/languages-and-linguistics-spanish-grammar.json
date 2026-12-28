@@ -1,0 +1,195 @@
+{
+ "v": 1,
+ "id": "languages-and-linguistics-spanish-grammar",
+ "title": "Spanish Grammar",
+ "hook": "Spanish grammar is the system of rules that governs how words are formed and combined in Spanish, a Romance language spoken by roughly five hundred million people across Spain and…",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1492",
+     "label": "published in Salamanca in , the same year Columbus"
+    },
+    {
+     "value": "1713",
+     "label": "founded in Madrid in , later took charge of"
+    },
+    {
+     "value": "Spanish",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "Spanish grammar is the system of rules that governs how words are formed and combined in Spanish, a Romance language spoken by roughly five hundred million people across Spain and most of Latin America."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Spanish Grammar",
+   "text": "Spanish grammar is the system of rules that governs how words are formed and combined in Spanish, a Romance language spoken by roughly five hundred million people across Spain and most of…",
+   "src": "",
+   "narration": "Spanish grammar is the system of rules that governs how words are formed and combined in Spanish, a Romance language spoken by roughly five hundred million people across Spain and most of Latin America."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Spanish",
+     "text": "Spanish grammar is the system of rules that governs how words are formed and combined in Spanish…"
+    },
+    {
+     "term": "Latin",
+     "text": "It shares much of its core with Latin, from which it descends, but differs from English in its use of grammatical gender…"
+    }
+   ],
+   "src": "",
+   "narration": "Spanish grammar is the system of rules that governs how words are formed and combined in Spanish, a Romance language spoken by roughly five hundred million people across Spain and most of Latin America."
+  },
+  {
+   "type": "bullets",
+   "title": "Nouns, articles and gender",
+   "bullets": [
+    {
+     "term": "Every Spanish",
+     "text": "Every Spanish noun is either masculine or feminine, a grammatical property that does not always match natural sex"
+    },
+    {
+     "term": "La",
+     "text": "La mesa is feminine and el libro is masculine, while el día is masculine despite ending in -a and la mano is…"
+    },
+    {
+     "term": "Articles",
+     "text": "Articles and adjectives must agree with the noun in both gender and number: los libros viejos, not libro viejos"
+    },
+    {
+     "term": "meaning",
+     "text": "Some nouns change meaning with gender, such as el cometa, meaning comet, and la cometa, meaning kite"
+    }
+   ],
+   "src": "Nouns, articles and gender",
+   "narration": "Every Spanish noun is either masculine or feminine, a grammatical property that does not always match natural sex. La mesa is feminine and el libro is masculine, while el día is masculine despite ending in -a and la mano is feminine despite ending in -o."
+  },
+  {
+   "type": "bullets",
+   "title": "Verbs and their endings",
+   "bullets": [
+    {
+     "term": "Spanish",
+     "text": "Spanish verbs are grouped into three conjugations according to their infinitive endings: -ar, -er and -ir"
+    },
+    {
+     "term": "Each",
+     "text": "Each tense combines a stem with an ending that marks person, number, mood and tense…"
+    },
+    {
+     "term": "indicative",
+     "text": "The present indicative of hablar is hablo, hablas, habla, hablamos, habláis, hablan"
+    },
+    {
+     "term": "Irregular",
+     "text": "Irregular verbs break the pattern: ser, to be, has soy, eres, es, somos, sois, son, while ir, to go, has voy, vas…"
+    }
+   ],
+   "src": "Verbs and their endings",
+   "narration": "Spanish verbs are grouped into three conjugations according to their infinitive endings: -ar, -er and -ir. Each tense combines a stem with an ending that marks person, number, mood and tense, so hablamos means we speak and hablaron means they spoke without separate subject pronouns."
+  },
+  {
+   "type": "bullets",
+   "title": "Pronouns and word order",
+   "bullets": [
+    {
+     "term": "Subject",
+     "text": "Subject pronouns such as yo, tú and usted are often omitted because the verb ending already shows who acts, so ¿Dónde vives?"
+    },
+    {
+     "term": "without",
+     "text": "means where do you live without needing tú"
+    },
+    {
+     "term": "Direct",
+     "text": "Direct and indirect object pronouns come before a finite verb: lo veo, I see it, and te lo doy…"
+    },
+    {
+     "term": "infinitive",
+     "text": "With an infinitive or gerund they may attach to the end: quiero verlo, I want to see it"
+    }
+   ],
+   "src": "Pronouns and word order",
+   "narration": "Subject pronouns such as yo, tú and usted are often omitted because the verb ending already shows who acts, so ¿Dónde vives? means where do you live without needing tú."
+  },
+  {
+   "type": "bullets",
+   "title": "Ser and estar, por and para",
+   "bullets": [
+    {
+     "term": "Spanish",
+     "text": "Spanish divides the English verb to be into ser and estar"
+    },
+    {
+     "term": "Ser",
+     "text": "Ser expresses identity, origin and lasting traits: ella es médica, she is a doctor; soy de Madrid, I am from Madrid"
+    },
+    {
+     "term": "Estar",
+     "text": "Estar expresses location and temporary states: está en casa, she is at home; estoy cansado, I am tired"
+    },
+    {
+     "term": "distinction",
+     "text": "The distinction changes meaning with some adjectives: es aburrido means he is boring, while está aburrido means he is bored"
+    }
+   ],
+   "src": "Ser and estar, por and para",
+   "narration": "Spanish divides the English verb to be into ser and estar. Ser expresses identity, origin and lasting traits: ella es médica, she is a doctor; soy de Madrid, I am from Madrid."
+  },
+  {
+   "type": "bullets",
+   "title": "Where the rules come from",
+   "bullets": [
+    {
+     "term": "Spanish",
+     "text": "The first grammar of Spanish, Gramática de la lengua castellana, was written by Antonio de Nebrija and published in Salamanca in 1492…"
+    },
+    {
+     "term": "Castile",
+     "text": "It described the language of Castile and treated Spanish as a language worthy of rules like Latin"
+    },
+    {
+     "term": "Madrid",
+     "text": "The Royal Spanish Academy, founded in Madrid in 1713, later took charge of standardising spelling and usage…"
+    },
+    {
+     "term": "Regional",
+     "text": "Regional varieties differ in pronunciation and vocabulary, such as the use of vos instead of tú in much of the River Plate…"
+    }
+   ],
+   "src": "Where the rules come from",
+   "narration": "The first grammar of Spanish, Gramática de la lengua castellana, was written by Antonio de Nebrija and published in Salamanca in 1492, the same year Columbus reached the Caribbean."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The first grammar of Spanish, Gramática de la lengua castellana, was written by Antonio de Nebrija and published in Salamanca in ____, the same year Columbus reached the Caribbean.",
+   "answer": "1492 - The first grammar of Spanish, Gramática de la lengua castellana, was written by Antonio de Nebrija and published in Salamanca in 1492, the same year Columbus reached the Caribbean",
+   "src": "Where the rules come from",
+   "narration": "The first grammar of Spanish, Gramática de la lengua castellana, was written by Antonio de Nebrija and published in Salamanca in 1492, the same year Columbus reached the Caribbean."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Spanish grammar is the system of rules that governs how words are formed and combined in Spanish…",
+    "Every Spanish noun is either masculine or feminine, a grammatical property that does not always match natural sex",
+    "Spanish verbs are grouped into three conjugations according to their infinitive endings: -ar, -er and -ir"
+   ],
+   "narration": "Spanish grammar is the system of rules that governs how words are formed and combined in Spanish, a Romance language spoken by roughly five hundred million people across Spain and most of Latin America."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 01:13:24",
+  "tries": 0,
+  "noquiz": false
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "v": 1,
+ "id": "artificial-intelligence-ethics-safety-law-watermarking-ai-content",
+ "title": "Watermarking AI Content",
+ "hook": "AI watermarks hide detectable signals in generated text, images, audio and video, so people can check whether a machine made them.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2023",
+     "label": "Year a well-known text watermarking scheme was published"
+    },
+    {
+     "value": "2024",
+     "label": "Year SynthID for text was released as open source"
+    },
+    {
+     "value": "2021",
+     "label": "Year the C2PA coalition was founded"
+    }
+   ],
+   "narration": "The topic is anchored by three dates. The text scheme by Kirchenbauer and colleagues was published in 2023. Google DeepMind released its SynthID text method as open source in 2024. The Coalition for Content Provenance and Authenticity, known as C2PA, was founded in 2021 by companies including Adobe, Microsoft and the BBC."
+  },
+  {
+   "type": "bullets",
+   "title": "Text watermarking methods",
+   "bullets": [
+    {
+     "term": "token selection",
+     "text": "Watermarks often operate at the level of token selection during language model generation."
+    },
+    {
+     "term": "green list",
+     "text": "The sampling is nudged toward tokens from a pseudo-random green list."
+    },
+    {
+     "term": "Detection",
+     "text": "Detection compares observed marked tokens against the expected distribution under normal language use."
+    }
+   ],
+   "narration": "Text watermarking usually works during token selection in a language model. The sampling is nudged toward tokens from a secret green list known to the verifier. Detection compares observed marked tokens with the expected distribution under normal language use. These methods need access to the generation pipeline, which makes them hard to apply to third-party APIs.",
+   "src": "Text watermarking"
+  },
+  {
+   "type": "list",
+   "title": "Image and video watermarking",
+   "items": [
+    {
+     "label": "Spatial domain",
+     "text": "Pixel values are altered directly to embed the watermark."
+    },
+    {
+     "label": "Frequency domain",
+     "text": "Transform coefficients, such as those from a discrete cosine transform, are modified."
+    },
+    {
+     "label": "Robustness",
+     "text": "The watermark should survive resizing, format conversion and lossy compression."
+    }
+   ],
+   "narration": "Image watermarks can be placed in the spatial domain by altering pixel values. Others work in the frequency domain by modifying transform coefficients, such as those from a discrete cosine transform. Video watermarking extends these methods across frames. Robustness against resizing, format conversion and lossy compression is a central design consideration.",
+   "src": "Image and video watermarking"
+  },
+  {
+   "type": "process",
+   "title": "Audio watermarking steps",
+   "steps": [
+    {
+     "head": "Embed",
+     "text": "Data is embedded by modifying amplitude, phase, or spectral components."
+    },
+    {
+     "head": "Hide",
+     "text": "The signal is concealed in parts of the audio that hearing is less sensitive to."
+    },
+    {
+     "head": "Survive",
+     "text": "The watermark must survive compression such as MP3 or AAC."
+    },
+    {
+     "head": "Decode",
+     "text": "Detection requires a decoder that knows the embedding key or algorithm."
+    }
+   ],
+   "narration": "Audio watermarking embeds data into sound waves by modifying amplitude, phase, or spectral components. The signal is hidden where human hearing is less sensitive. The watermark must survive compression such as MP3 or AAC. Detection then needs a decoder that knows the embedding key or algorithm.",
+   "src": "Audio watermarking"
+  },
+  {
+   "type": "bullets",
+   "title": "Detection and verification",
+   "bullets": [
+    {
+     "term": "Verification",
+     "text": "Verification typically requires a detector tool or service that returns a confidence score."
+    },
+    {
+     "term": "false positive",
+     "text": "The effectiveness of detection is measured by false positive rates."
+    },
+    {
+     "term": "paraphrasing",
+     "text": "Adversarial attacks such as paraphrasing text can weaken or destroy watermarks."
+    }
+   ],
+   "narration": "Verification usually requires a detector tool or service that returns a confidence score. Detection is measured by false positive rates and false negative rates. Paraphrasing text, re-rendering images or re-recording audio can weaken or destroy watermarks. This creates an ongoing contest between embedding methods and removal techniques.",
+   "src": "Detection and verification"
+  },
+  {
+   "type": "compare",
+   "title": "Policy and standardization",
+   "columns": [
+    {
+     "head": "Requirements",
+     "points": [
+      "Some jurisdictions require AI providers to mark generated content.",
+      "The European Union's AI Act requires machine-readable marking of synthetic outputs."
+     ]
+    },
+    {
+     "head": "Industry",
+     "points": [
+      "The C2PA specification defines content credentials.",
+      "Watermarking is linked to systems that track origin and editing history."
+     ]
+    }
+   ],
+   "narration": "Governments and industry groups encourage watermarking for synthetic media. Some jurisdictions require AI providers to mark generated content. The C2PA specification defines content credentials that link watermarking to the origin and editing history of files. Implementation still faces obstacles, including interoperability and the lack of a universal detector.",
+   "src": "Policy and standardization"
+  },
+  {
+   "type": "callout",
+   "variant": "remember",
+   "text": "Watermarking does not provide absolute proof of origin, and determined actors can often remove or forge signals.",
+   "src": "Limitations and challenges",
+   "narration": "The limitations section ends with a key lesson. Watermarking does not give absolute proof of origin. Determined actors can often remove or forge the signal. Open-weight models that allow users to modify generation code may bypass built-in watermarking entirely."
+  },
+  {
+   "type": "quiz",
+   "question": "What can a watermark alone not prove about a piece of content?",
+   "choices": [
+    "That the content is always tamper-proof",
+    "That a machine made it, since signals can be removed or forged",
+    "That the content was made by a person"
+   ],
+   "answer": "Watermarking does not give absolute proof of origin, because determined actors can often remove or forge the signal.",
+   "src": "Limitations and challenges",
+   "narration": "The quiz checks what a watermark can prove. Watermarking does not give absolute proof of origin. Determined actors can often remove or forge the signal. Open-weight models can bypass built-in watermarking entirely, so the signal is never a guarantee."
+  },
+  {
+   "type": "summary",
+   "title": "Key points",
+   "points": [
+    "Watermarks embed detectable signals that help show whether media came from a machine.",
+    "Each media type needs its own method, from token selection in text to audio changes.",
+    "No single watermark is absolute proof, so standards such as C2PA matter too."
+   ],
+   "narration": "Watermarking embeds detectable signals into text, images, audio and video. Each media type needs its own method, and robustness remains the central challenge. No single watermark is absolute proof of origin. The C2PA specification and the European Union's AI Act show why the topic matters."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:10:20",
+  "tries": 1
+ }
+}

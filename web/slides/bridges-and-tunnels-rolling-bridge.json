@@ -1,0 +1,175 @@
+{
+ "v": 1,
+ "id": "bridges-and-tunnels-rolling-bridge",
+ "title": "Rolling Bridge",
+ "hook": "The Rolling Bridge is a movable footbridge across an inlet of Grand Union Canal Dock in London",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Rolling Bridge",
+   "text": "The Rolling Bridge is a movable footbridge across an inlet of Grand Union Canal Dock in London",
+   "src": "",
+   "narration": "The Rolling Bridge is a movable footbridge across an inlet of Grand Union Canal Dock in London. Completed in 2004, it curls into an octagon to let small boats pass and uncurls to form a flat walkway."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Grand Union Canal Dock",
+     "text": "The Rolling Bridge is a movable footbridge across an inlet of Grand Union Canal Dock in London"
+    },
+    {
+     "term": "Completed",
+     "text": "Completed in 2004, it curls into an octagon to let small boats pass and uncurls to form a flat walkway"
+    },
+    {
+     "term": "Thomas Heatherwick’s",
+     "text": "It was designed by Thomas Heatherwick’s studio as part of a waterside redevelopment"
+    }
+   ],
+   "src": "",
+   "narration": "The Rolling Bridge is a movable footbridge across an inlet of Grand Union Canal Dock in London. Completed in 2004, it curls into an octagon to let small boats pass and uncurls to form a flat walkway."
+  },
+  {
+   "type": "bullets",
+   "title": "How the bridge moves",
+   "bullets": [
+    {
+     "term": "triangular",
+     "text": "The bridge consists of eight triangular steel sections joined end to end"
+    },
+    {
+     "term": "Each",
+     "text": "Each section carries a handrail and a deck plate, and the whole assembly rests on a fixed concrete abutment at one end"
+    },
+    {
+     "term": "Hydraulic",
+     "text": "Hydraulic rams pull the sections around their joints, so the bridge rolls up like a caterpillar until it forms a compact octagon…"
+    },
+    {
+     "term": "sections",
+     "text": "When it uncurls, the sections lock into a straight line and the deck becomes level enough to walk across"
+    }
+   ],
+   "src": "How the bridge moves",
+   "narration": "The bridge consists of eight triangular steel sections joined end to end. Each section carries a handrail and a deck plate, and the whole assembly rests on a fixed concrete abutment at one end."
+  },
+  {
+   "type": "bullets",
+   "title": "Why it was built",
+   "bullets": [
+    {
+     "term": "development",
+     "text": "The Paddington Basin development needed a crossing over a narrow inlet without blocking the waterway"
+    },
+    {
+     "term": "conventional",
+     "text": "A conventional swing or bascule bridge would have required wide pivots and machinery that would crowd the quayside"
+    },
+    {
+     "term": "Heatherwick’s",
+     "text": "Heatherwick’s studio won the commission because the rolling form could open fully while occupying only a small footprint"
+    },
+    {
+     "term": "British Structural Steel Award",
+     "text": "The bridge opened to the public in 2004 and won the British Structural Steel Award the same year"
+    }
+   ],
+   "src": "Why it was built",
+   "narration": "The Paddington Basin development needed a crossing over a narrow inlet without blocking the waterway. A conventional swing or bascule bridge would have required wide pivots and machinery that would crowd the quayside."
+  },
+  {
+   "type": "bullets",
+   "title": "Materials and structure",
+   "bullets": [
+    {
+     "term": "structural",
+     "text": "The sections are made of structural steel, chosen for strength and for the ability to bend repeatedly at the joints without fatigue"
+    },
+    {
+     "term": "Each",
+     "text": "Each joint contains bearings that let the sections rotate smoothly under the pull of the hydraulic rams"
+    },
+    {
+     "term": "handrails",
+     "text": "The deck surface is laid with a material that gives grip when wet, and the handrails follow the curve of each section…"
+    },
+    {
+     "term": "abutment",
+     "text": "The fixed abutment carries the weight when the bridge is open, while the curled shape rests on supports at the side of…"
+    }
+   ],
+   "src": "Materials and structure",
+   "narration": "The sections are made of structural steel, chosen for strength and for the ability to bend repeatedly at the joints without fatigue. Each joint contains bearings that let the sections rotate smoothly under the pull of the hydraulic rams."
+  },
+  {
+   "type": "bullets",
+   "title": "Use and limits",
+   "bullets": [
+    {
+     "term": "pedestrians",
+     "text": "The bridge carries pedestrians only, and it opens on a schedule rather than on demand…"
+    },
+    {
+     "term": "Because",
+     "text": "Because it curls onto dry land, it does not need a high clearance when open…"
+    },
+    {
+     "term": "unsuitable",
+     "text": "Its narrow width and slow opening time make it unsuitable for cyclists in large numbers or for emergency vehicles"
+    },
+    {
+     "term": "Paddington Basin",
+     "text": "It remains a footbridge for office workers and visitors around Paddington Basin"
+    }
+   ],
+   "src": "Use and limits",
+   "narration": "The bridge carries pedestrians only, and it opens on a schedule rather than on demand, so it does not interrupt canal traffic constantly. Because it curls onto dry land, it does not need a high clearance when open, which suits the low bridges and narrow locks of the canal system."
+  },
+  {
+   "type": "bullets",
+   "title": "What it changed",
+   "bullets": [
+    {
+     "term": "sculpture",
+     "text": "The Rolling Bridge showed that a movable bridge could be a piece of public sculpture as well as a crossing"
+    },
+    {
+     "term": "Fan Bridge",
+     "text": "Its success led to similar kinetic designs elsewhere, including the Fan Bridge, also in London…"
+    },
+    {
+     "term": "distributes",
+     "text": "Unlike older movable bridges that lift or swing a heavy span, the rolling bridge distributes its weight across many small joints…"
+    }
+   ],
+   "src": "What it changed",
+   "narration": "The Rolling Bridge showed that a movable bridge could be a piece of public sculpture as well as a crossing. Its success led to similar kinetic designs elsewhere, including the Fan Bridge, also in London, which opens by folding its deck into segments."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The bridge opened to the public in ____ and won the British Structural Steel Award the same year.",
+   "answer": "2004 - The bridge opened to the public in 2004 and won the British Structural Steel Award the same year",
+   "src": "Why it was built",
+   "narration": "The Paddington Basin development needed a crossing over a narrow inlet without blocking the waterway. A conventional swing or bascule bridge would have required wide pivots and machinery that would crowd the quayside."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Rolling Bridge is a movable footbridge across an inlet of Grand Union Canal Dock in London",
+    "The bridge consists of eight triangular steel sections joined end to end",
+    "The Paddington Basin development needed a crossing over a narrow inlet without blocking the waterway"
+   ],
+   "narration": "The Rolling Bridge is a movable footbridge across an inlet of Grand Union Canal Dock in London. Completed in 2004, it curls into an octagon to let small boats pass and uncurls to form a flat walkway."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:20",
+  "tries": 0
+ }
+}

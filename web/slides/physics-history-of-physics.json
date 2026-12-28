@@ -1,0 +1,165 @@
+{
+ "v": 1,
+ "id": "physics-history-of-physics",
+ "title": "History of Physics",
+ "hook": "History of physics traces how humans came to explain motion, light, heat, electricity, and the structure of the universe.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1687",
+     "label": "Principia Mathematica published by Isaac Newton"
+    },
+    {
+     "value": "1900",
+     "label": "quantized energy introduced by Max Planck"
+    },
+    {
+     "value": "1905",
+     "label": "special theory of relativity published by Albert Einstein"
+    },
+    {
+     "value": "1915",
+     "label": "general theory of relativity completed"
+    }
+   ],
+   "narration": "Several dates mark turning points in this history. Isaac Newton published the Principia Mathematica in 1687. Max Planck introduced quantized energy in 1900. Albert Einstein published the special theory of relativity in 1905. His general theory of relativity was completed in 1915."
+  },
+  {
+   "type": "bullets",
+   "title": "Ancient and medieval foundations",
+   "bullets": [
+    {
+     "term": "Democritus",
+     "text": "Suggested that all things consist of indivisible atoms."
+    },
+    {
+     "term": "Aristotle",
+     "text": "Developed a comprehensive system of natural philosophy that dominated Western thought for centuries."
+    },
+    {
+     "term": "Alhazen",
+     "text": "Studied light and vision through experiment."
+    }
+   ],
+   "src": "Ancient and medieval foundations",
+   "narration": "Early physical thought emerged in Mesopotamia, Egypt, and Greece. Democritus suggested that all things consist of indivisible atoms. Aristotle developed a comprehensive system of natural philosophy that dominated Western thought for centuries. Alhazen studied light and vision through experiment in the Islamic world."
+  },
+  {
+   "type": "list",
+   "title": "The scientific revolution",
+   "items": [
+    {
+     "label": "Copernicus",
+     "text": "Proposed a heliocentric model of the solar system."
+    },
+    {
+     "label": "Galileo Galilei",
+     "text": "Used the telescope to observe moons of Jupiter, phases of Venus, and sunspots."
+    },
+    {
+     "label": "Kepler",
+     "text": "Formulated laws of planetary motion describing elliptical orbits."
+    },
+    {
+     "label": "Newton",
+     "text": "Presented three laws of motion and the law of universal gravitation."
+    }
+   ],
+   "src": "The scientific revolution",
+   "narration": "The 16th and 17th centuries brought a transformation in physical explanation. Nicolaus Copernicus proposed a heliocentric model of the solar system. Galileo Galilei used the telescope to observe moons of Jupiter. Isaac Newton published the Principia Mathematica in 1687."
+  },
+  {
+   "type": "bullets",
+   "title": "Classical physics: mechanics, heat, and light",
+   "bullets": [
+    {
+     "term": "thermodynamics",
+     "text": "The first and second laws establish energy conservation and entropy."
+    },
+    {
+     "term": "electromagnetic induction",
+     "text": "Discovered by Faraday, who introduced the concept of fields."
+    },
+    {
+     "term": "Maxwell",
+     "text": "Predicted electromagnetic waves traveling at the speed of light."
+    }
+   ],
+   "src": "Classical physics: mechanics, heat, and light",
+   "narration": "The 18th and 19th centuries saw the expansion of Newtonian mechanics into fluid dynamics. The study of heat evolved into thermodynamics. Michael Faraday discovered electromagnetic induction and introduced the concept of fields. James Clerk Maxwell predicted electromagnetic waves traveling at the speed of light."
+  },
+  {
+   "type": "compare",
+   "title": "Relativity and quantum theory",
+   "columns": [
+    {
+     "head": "Relativity",
+     "points": [
+      "special theory published by Einstein in 1905",
+      "general theory completed in 1915 describes gravitation as curvature of spacetime"
+     ]
+    },
+    {
+     "head": "Quantum theory",
+     "points": [
+      "Planck introduced quantized energy in 1900",
+      "Bohr developed a model of the atom with quantized electron orbits"
+     ]
+    }
+   ],
+   "src": "Relativity and quantum theory",
+   "narration": "At the turn of the 20th century, classical physics faced challenges it could not resolve. Albert Einstein published the special theory of relativity in 1905. Max Planck introduced the idea of quantized energy in 1900. Niels Bohr developed a model of the atom with quantized electron orbits."
+  },
+  {
+   "type": "bullets",
+   "title": "Modern physics and cosmology",
+   "bullets": [
+    {
+     "term": "nuclear physics",
+     "text": "Paved the way after the discovery of the nucleus by Ernest Rutherford."
+    },
+    {
+     "term": "Big Bang theory",
+     "text": "Supported models based on general relativity, including the Big Bang theory of cosmic origins."
+    },
+    {
+     "term": "dark matter",
+     "text": "Ongoing research addresses dark matter and dark energy."
+    }
+   ],
+   "src": "Modern physics and cosmology",
+   "narration": "The 20th century expanded physics into the domains of the very small and the very large. The discovery of the nucleus by Ernest Rutherford paved the way for nuclear physics. Edwin Hubble observations in the 1920s showed that galaxies are receding. Ongoing research addresses dark matter and dark energy."
+  },
+  {
+   "type": "quiz",
+   "question": "In which year did Max Planck introduce quantized energy?",
+   "choices": [
+    "1900",
+    "1905",
+    "1915"
+   ],
+   "answer": "1900, to solve the problem of blackbody radiation.",
+   "src": "Relativity and quantum theory",
+   "narration": "Max Planck introduced the idea of quantized energy to solve the problem of blackbody radiation. Albert Einstein extended this idea to light in 1905, proposing that light consists of quanta later called photons. The question asks for the year in which that first idea was introduced."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "early physical thought emerged in Mesopotamia, Egypt, and Greece",
+    "Newton united falling objects and planetary orbits under one set of laws",
+    "relativity and quantum theory transformed physics at the turn of the 20th century"
+   ],
+   "narration": "History of physics is the study of the development of physical science from ancient observations of nature to modern theories. Early physical thought emerged in Mesopotamia, Egypt, and Greece. Isaac Newton synthesized these developments in his Principia Mathematica. Relativity and quantum theory transformed physics at the turn of the 20th century."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:43",
+  "tries": 1
+ }
+}

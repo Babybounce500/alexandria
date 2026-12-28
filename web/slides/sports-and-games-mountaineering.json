@@ -1,0 +1,198 @@
+{
+ "v": 1,
+ "id": "sports-and-games-mountaineering",
+ "title": "Mountaineering",
+ "hook": "Mountaineering is the sport and practice of ascending mountains, combining hiking, rock climbing, ice climbing, and sometimes skiing to reach summits or traverse high terrain",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1953",
+     "label": "Everest took place in , while other major Himalayan"
+    },
+    {
+     "value": "2,500",
+     "label": "affect climbers above roughly meters, with risk increasing at"
+    },
+    {
+     "value": "Mountaineering",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "Mountaineering is the sport and practice of ascending mountains, combining hiking, rock climbing, ice climbing, and sometimes skiing to reach summits or traverse high terrain."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Mountaineering",
+   "text": "Mountaineering is the sport and practice of ascending mountains, combining hiking, rock climbing, ice climbing, and sometimes skiing to reach summits or traverse high terrain",
+   "src": "",
+   "narration": "Mountaineering is the sport and practice of ascending mountains, combining hiking, rock climbing, ice climbing, and sometimes skiing to reach summits or traverse high terrain."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Mountaineering",
+     "text": "Mountaineering is the sport and practice of ascending mountains, combining hiking, rock climbing, ice climbing…"
+    },
+    {
+     "term": "expeditions",
+     "text": "It ranges from day hikes on marked trails to multi-week expeditions on glaciated peaks requiring technical equipment and specialized skills"
+    },
+    {
+     "term": "exploration",
+     "text": "The activity developed from early scientific exploration and religious pilgrimage into a modern sport with distinct disciplines, grading systems…"
+    }
+   ],
+   "src": "",
+   "narration": "Mountaineering is the sport and practice of ascending mountains, combining hiking, rock climbing, ice climbing, and sometimes skiing to reach summits or traverse high terrain."
+  },
+  {
+   "type": "bullets",
+   "title": "History",
+   "bullets": [
+    {
+     "term": "Early",
+     "text": "Early ascents were often motivated by scientific surveying, mineral prospecting, or spiritual devotion rather than recreation"
+    },
+    {
+     "term": "European Alps",
+     "text": "The modern era of mountaineering is generally traced to the European Alps in the eighteenth and nineteenth centuries…"
+    },
+    {
+     "term": "Alpine",
+     "text": "The Golden Age of Alpinism, centered in the mid-nineteenth century, saw the first ascents of many Alpine summits and the formation of…"
+    },
+    {
+     "term": "Outside Europe",
+     "text": "Outside Europe, major Himalayan and Karakoram peaks became objectives in the twentieth century"
+    }
+   ],
+   "src": "History",
+   "narration": "Early ascents were often motivated by scientific surveying, mineral prospecting, or spiritual devotion rather than recreation. The modern era of mountaineering is generally traced to the European Alps in the eighteenth and nineteenth centuries, when the first recorded ascents of major peaks such as Mont Blanc were undertaken."
+  },
+  {
+   "type": "bullets",
+   "title": "Disciplines",
+   "bullets": [
+    {
+     "term": "Mountaineering",
+     "text": "Mountaineering encompasses several related but distinct practices"
+    },
+    {
+     "term": "Alpine",
+     "text": "Alpine climbing involves ascending mountains in high, often glaciated environments, typically with lightweight gear and rapid movement between camps"
+    },
+    {
+     "term": "Expedition",
+     "text": "Expedition climbing refers to long-duration ascents of remote or very high peaks, requiring fixed ropes, high-altitude camps, and extensive logistics"
+    },
+    {
+     "term": "Trekking",
+     "text": "Trekking peaks are lower summits that can be reached by fit hikers with minimal technical equipment…"
+    }
+   ],
+   "src": "Disciplines",
+   "narration": "Mountaineering encompasses several related but distinct practices. Alpine climbing involves ascending mountains in high, often glaciated environments, typically with lightweight gear and rapid movement between camps."
+  },
+  {
+   "type": "bullets",
+   "title": "Equipment and techniques",
+   "bullets": [
+    {
+     "term": "Basic",
+     "text": "Basic mountaineering equipment includes boots, crampons, an ice axe, a helmet, a harness, ropes, and clothing systems designed for cold, wind…"
+    },
+    {
+     "term": "glaciated",
+     "text": "On glaciated terrain, climbers travel roped together and carry crevasse rescue gear such as pulleys, prusik cords, and snow anchors"
+    },
+    {
+     "term": "Technical",
+     "text": "Technical routes may require ice screws, rock protection, and fixed lines"
+    },
+    {
+     "term": "Navigation",
+     "text": "Navigation relies on maps, compasses, altimeters, and increasingly satellite positioning devices"
+    }
+   ],
+   "src": "Equipment and techniques",
+   "narration": "Basic mountaineering equipment includes boots, crampons, an ice axe, a helmet, a harness, ropes, and clothing systems designed for cold, wind, and precipitation. On glaciated terrain, climbers travel roped together and carry crevasse rescue gear such as pulleys, prusik cords, and snow anchors."
+  },
+  {
+   "type": "bullets",
+   "title": "Hazards and safety",
+   "bullets": [
+    {
+     "term": "Objective",
+     "text": "Objective hazards in mountaineering include avalanches, rockfall, crevasses, serac collapse, and sudden weather changes"
+    },
+    {
+     "term": "Subjective",
+     "text": "Subjective hazards include fatigue, poor decision-making, and inadequate equipment"
+    },
+    {
+     "term": "Altitude-related",
+     "text": "Altitude-related illnesses such as acute mountain sickness, high-altitude pulmonary edema, and high-altitude cerebral edema can affect climbers above roughly 2,500 meters…"
+    },
+    {
+     "term": "Safety",
+     "text": "Safety practices include climbing with partners, leaving route plans with contacts, carrying emergency communication devices, and turning back when conditions deteriorate"
+    }
+   ],
+   "src": "Hazards and safety",
+   "narration": "Objective hazards in mountaineering include avalanches, rockfall, crevasses, serac collapse, and sudden weather changes. Subjective hazards include fatigue, poor decision-making, and inadequate equipment. Altitude-related illnesses such as acute mountain sickness, high-altitude pulmonary edema, and high-altitude cerebral edema can affect climbers above roughly 2,500 meters, with risk increasing at extreme altitude."
+  },
+  {
+   "type": "bullets",
+   "title": "Organizations and culture",
+   "bullets": [
+    {
+     "term": "National",
+     "text": "National alpine clubs and mountaineering federations train climbers, maintain huts and trails, and represent the sport in international competition"
+    },
+    {
+     "term": "French",
+     "text": "The International Climbing and Mountaineering Federation, known by its French acronym UIAA, sets safety standards for equipment and oversees competitive climbing disciplines"
+    },
+    {
+     "term": "coordinate",
+     "text": "Many countries have national mountain rescue services that coordinate with police and civil protection agencies"
+    },
+    {
+     "term": "Mountaineering",
+     "text": "Mountaineering culture emphasizes self-reliance, environmental ethics, and respect for local communities"
+    }
+   ],
+   "src": "Organizations and culture",
+   "narration": "National alpine clubs and mountaineering federations train climbers, maintain huts and trails, and represent the sport in international competition. The International Climbing and Mountaineering Federation, known by its French acronym UIAA, sets safety standards for equipment and oversees competitive climbing disciplines."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The first confirmed ascent of Mount Everest took place in ____, while other major Himalayan summits were climbed in the following decades.",
+   "answer": "1953 - The first confirmed ascent of Mount Everest took place in 1953, while other major Himalayan summits were climbed in the following decades",
+   "src": "History",
+   "narration": "Early ascents were often motivated by scientific surveying, mineral prospecting, or spiritual devotion rather than recreation. The modern era of mountaineering is generally traced to the European Alps in the eighteenth and nineteenth centuries, when the first recorded ascents of major peaks such as Mont Blanc were undertaken."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Mountaineering is the sport and practice of ascending mountains, combining hiking, rock climbing, ice climbing…",
+    "Early ascents were often motivated by scientific surveying, mineral prospecting, or spiritual devotion rather than recreation",
+    "Mountaineering encompasses several related but distinct practices"
+   ],
+   "narration": "Mountaineering is the sport and practice of ascending mountains, combining hiking, rock climbing, ice climbing, and sometimes skiing to reach summits or traverse high terrain."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:15",
+  "tries": 0
+ }
+}

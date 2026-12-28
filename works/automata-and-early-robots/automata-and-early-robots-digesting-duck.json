@@ -1,0 +1,25 @@
+{
+ "id": "automata-and-early-robots-digesting-duck",
+ "title": "Digesting Duck",
+ "path": [
+  "Automata and Early Robots",
+  "Early Modern and Enlightenment",
+  "Digesting Duck"
+ ],
+ "tier": "normal",
+ "markdown": "The Digesting Duck was an automaton built in Paris in 1739 by Jacques de Vaucanson. It appeared to eat grain, digest it inside its body, and excrete the remains. The digestion was a deception, though the bird's other movements were genuinely mechanical.\n\n## A mechanical bird in Paris\n\nJacques de Vaucanson was born in Grenoble in 1709 and trained as an engineer and clockmaker. He moved to Paris in the early 1730s and built his first automata there, including a flute player and a taborer. The Digesting Duck was completed in 1739 and shown to the public in a room on the Rue de Saint-Honoré. It stood about life-size, with copper wings and a body of gilded copper. Contemporary accounts say it could quack, splash in water, dip its head, and take grain from a visitor's hand.\n\n## How it seemed to work\n\nThe duck had a visible interior of tubes and a glass stomach, intended to show the grain being broken down. A pellet emerged from its rear shortly after feeding, which spectators took as proof of digestion. The bird moved its head, neck and wings through a system of cams, levers and weights hidden inside its body. Vaucanson claimed to imitate the muscles and joints of a living animal, and he described the machine as an advance in the study of anatomy. The exhibition drew crowds and made Vaucanson famous across Europe.\n\n## The trick inside\n\nThe grain was never digested. It passed through a hidden tube directly into a compartment inside the duck, where it was mixed with a prepared substance that resembled excrement. When the bird defecated, this mixture was expelled, while the real grain remained stored inside. Vaucanson never published an explanation of the trick, and the deception was only confirmed after the automaton was lost or dismantled. The rest of the bird's behaviour was authentic clockwork: rotating cylinders with pins lifted levers at set moments, producing the quacking, drinking and head movements.\n\n## Vaucanson's later career\n\nAfter the success of his automata, Vaucanson abandoned public exhibitions and turned to industrial machinery. He was appointed inspector of silk manufacture in Lyon and invented an automated loom controlled by perforated cards, a forerunner of later programmable machines. He also built machines for spinning and throwing silk. He died in Paris in 1782. His automata were sold or dispersed after his death, and the Digesting Duck itself did not survive intact. A replica was built in the late twentieth century, but it reproduces the exterior without the original hidden mechanism.\n\n## What the duck meant\n\nThe Digesting Duck belonged to a long tradition of automata that imitated living creatures, alongside the mechanical monks and musical machines of earlier centuries. It appealed to Enlightenment hopes that life could be explained as clockwork, while also exposing how easily an audience could be fooled by a convincing illusion. Vaucanson's real legacy lay less in the duck than in his programmable loom, which influenced textile manufacturing well into the nineteenth century.",
+ "related": [
+  "Jacques de Vaucanson",
+  "Maillardet's Automaton",
+  "Pierre Jaquet-Droz",
+  "Silver Swan (Automaton)",
+  "The Flute Player"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:12:45",
+ "gate_problems": []
+}

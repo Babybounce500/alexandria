@@ -1,0 +1,26 @@
+{
+ "id": "lighthouses-and-harbours-savudrija-lighthouse",
+ "title": "Savudrija Lighthouse",
+ "path": [
+  "Lighthouses and Harbours",
+  "Lighthouses",
+  "Savudrija Lighthouse"
+ ],
+ "tier": "normal",
+ "markdown": "Savudrija Lighthouse stands on the northernmost tip of the Istrian peninsula, on Croatia’s Adriatic coast. Completed in 1818, it is the oldest operating lighthouse on the Adriatic. Its light marks the entrance to the Gulf of Trieste for ships sailing between Italy and the northern Adriatic.\n\n## A light for a new border\n\nThe Austrian Empire ordered the tower after taking control of Istria in 1797, when the Venetian Republic fell. The coast needed a fixed light because the low, shallow shoreline near Savudrija gave sailors few landmarks at night. The project was assigned to Peter von Nobile, an architect working for the imperial court in Vienna. He designed a square stone tower rising from a keeper’s house, rather than the more common round tower. Construction finished in 1818, and the light was first shown that year. The tower stands about 29 metres tall, and its lantern originally burned oil. The site lies just south of the Slovenian border, close to the village of Savudrija.\n\n## How the light was made to travel\n\nThe original apparatus used an oil lamp backed by a parabolic reflector, which threw the beam out to sea instead of letting it scatter in every direction. A clockwork mechanism turned the reflector so that the light flashed at intervals, allowing sailors to tell Savudrija apart from other lights along the coast. In the nineteenth century the lamp burned colza oil, later replaced by mineral oil. The light was upgraded several times, and by the twentieth century it used an electric lamp with a rotating lens. Its beam reaches roughly 17 nautical miles in clear weather. The keeper’s house beside the tower provided rooms for the lightkeeper and storage for oil and spare parts.\n\n## The keeper’s story\n\nA local tradition says the tower was built for a Viennese nobleman, Count Metternich, who fell in love with a local woman. According to the story, he promised her a light so that he could find his way back to her shore, and he died before he could keep the promise. The lighthouse was then raised as a memorial. No contemporary record names the woman or confirms the count’s involvement, and the story appears only in later local retellings. What is certain is that keepers lived at the station for generations, winding the clockwork, trimming the wick and logging every passing ship. Automation removed the need for a resident keeper in the late twentieth century, and the house now serves as guest accommodation.\n\n## A landmark on a changing coast\n\nSavudrija marked the Austro-Hungarian coastline during the nineteenth century, then Italian territory after the First World War, and finally Yugoslav and Croatian coast. During the Second World War the light was extinguished, as were most Adriatic lights, to help defend the coast against naval attack. It returned to service after 1945. The tower has been painted white, with a red band below the lantern, making it visible by day as well as by night. It remains an active aid to navigation and is also used as a small hotel, one of the few Adriatic lighthouses adapted for visitors.\n\n## How it compares with older lights\n\nSavudrija is younger than the Lighthouse of Alexandria, built in the third century BC, and than the Tower of Hercules in Galicia, whose Roman core dates to the second century AD. It is also younger than Hook Head in Ireland, whose present tower was completed in the early thirteenth century. Unlike those older masonry towers, Savudrija was built in the age of oil lamps and reflectors rather than open fires or coal braziers. It shares with Bell Rock and Eddystone the experience of automation in the twentieth century, though its site on low land spared it the storm-battered isolation of offshore rock towers.",
+ "related": [
+  "Lighthouse of Alexandria",
+  "Tower of Hercules",
+  "Hook Head Lighthouse",
+  "Bell Rock Lighthouse",
+  "Eddystone Lighthouse",
+  "Palagruža Lighthouse"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 22:09:51",
+ "gate_problems": []
+}

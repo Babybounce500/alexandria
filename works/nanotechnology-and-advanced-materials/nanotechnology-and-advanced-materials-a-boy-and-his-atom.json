@@ -1,0 +1,26 @@
+{
+ "id": "nanotechnology-and-advanced-materials-a-boy-and-his-atom",
+ "title": "A Boy and His Atom",
+ "path": [
+  "Nanotechnology and Advanced Materials",
+  "A Boy and His Atom"
+ ],
+ "tier": "normal",
+ "markdown": "A Boy and His Atom is a stop-motion animated film made by moving individual atoms with a scanning tunneling microscope. IBM researchers released it in 2013, and Guinness World Records certified it as the smallest stop-motion film ever made. The film uses carbon monoxide molecules on a copper surface to form a boy, a ball and a trampoline across 242 frames.\n\n## Making the film\n\nScientists at IBM's Almaden Research Center in San Jose, California, created the film in 2012. They used a scanning tunneling microscope, an instrument that can move single atoms by dragging them with an extremely fine metal tip. The surface was a copper plate cooled to about 268 degrees Celsius below zero, or 5 kelvin, inside a vacuum chamber. At that temperature atoms stay where they are placed instead of drifting away. Each frame took roughly an hour to position, and the full film required several weeks of work. The researchers chose carbon monoxide molecules because each molecule appears as two dots under the microscope, making the figures easier to see.\n\n## What the film shows\n\nThe story runs for about one minute and follows a boy named Adam. He meets a single atom that becomes his friend, bounces it like a ball, and jumps with it on a trampoline made of atoms. The film contains 242 separate frames, each measuring 45 by 25 nanometres. A nanometre is one billionth of a metre. The images were magnified about 100 million times so that people could watch them. The title refers to the boy and the atom he carries through the story.\n\n## Why it was made\n\nIBM's research group studies atomic-scale data storage, looking for ways to store information on ever smaller numbers of atoms. In 2012 the same team announced that they had stored one bit of data using just 12 atoms, a step toward much denser memory devices. The film was a public demonstration of the same control over individual atoms. Andreas Heinrich, the lead scientist on the project, said the goal was to start a conversation with students and the public about what science can do at the smallest scale. The work built on decades of scanning tunneling microscope research, including the 1986 Nobel Prize in Physics awarded to Gerd Binnig and Heinrich Rohrer for inventing the instrument.\n\n## How it was received\n\nGuinness World Records certified the film as the world's smallest stop-motion film in 2013. News outlets around the world covered it, and the video drew millions of views online. Critics noted that the film was not a conventional movie but a scientific visualization set to music. Some science writers praised it as an effective way to show that atoms can be moved one by one. Others pointed out that the images required expensive equipment and conditions far outside ordinary experience, so the film demonstrated possibility rather than everyday technology.\n\n## Place in film history\n\nStop-motion animation has a long history, from early short films to features such as King Kong in 1933 and The Nightmare Before Christmas in 1993. Those films move puppets or models a small amount between frames. A Boy and His Atom uses the same principle but moves matter at the scale of single atoms instead of visible objects. It is one of the few works that brings nanotechnology into a narrative form. The film remains available online as an example of how scientific instruments can also serve as cameras.",
+ "related": [
+  "Stop Motion",
+  "King Kong (1933 Film)",
+  "Cold Atom Laboratory",
+  "Zagreb School of Animated Films",
+  "Motion capture"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/curiosity-legend",
+ "created": "2026-12-28 00:46:43",
+ "gate_problems": []
+}

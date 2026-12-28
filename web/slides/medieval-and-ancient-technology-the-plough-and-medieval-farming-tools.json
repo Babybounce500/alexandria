@@ -1,0 +1,151 @@
+{
+ "v": 1,
+ "id": "medieval-and-ancient-technology-the-plough-and-medieval-farming-tools",
+ "title": "The Plough and Medieval Farming Tools",
+ "hook": "The plough was the central implement of medieval agriculture, letting farmers cultivate heavier soils and supporting population growth.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "The ard and the heavy plough",
+   "bullets": [
+    {
+     "term": "ard",
+     "text": "The ard, a wooden beam with a pointed share, scratched a shallow furrow."
+    },
+    {
+     "term": "mouldboard",
+     "text": "The heavy plough featured a mouldboard that lifted and turned the soil."
+    },
+    {
+     "term": "carruca",
+     "text": "The heavy plough, also called the carruca, became widespread in northern regions."
+    }
+   ],
+   "src": "The ard and the heavy plough",
+   "narration": "The earliest plough in much of Europe was the ard. It worked on light, dry soils but not on heavy clay. The heavy plough, also called the carruca, became widespread from late antiquity onward. The mouldboard lifted and turned the soil."
+  },
+  {
+   "type": "bullets",
+   "title": "Draft animals and yoking",
+   "bullets": [
+    {
+     "term": "Oxen",
+     "text": "Oxen were the most common draft animals throughout much of the medieval period."
+    },
+    {
+     "term": "horse collar",
+     "text": "The horse collar distributed weight across the shoulders, allowing horses to pull heavier loads."
+    },
+    {
+     "term": "Harrows",
+     "text": "Harrows, drawn by oxen or horses, broke up clods and covered the seed."
+    }
+   ],
+   "src": "Draft animals and yoking",
+   "narration": "Oxen were the most common draft animals throughout much of the medieval period. The horse collar distributed weight across the shoulders. Horses could then pull heavier loads than before. Harrows broke up clods and covered the seed."
+  },
+  {
+   "type": "list",
+   "title": "Hand tools and secondary implements",
+   "items": [
+    {
+     "label": "The spade",
+     "text": "The spade, with an iron blade and wooden shaft, was used for digging."
+    },
+    {
+     "label": "The sickle",
+     "text": "The sickle was the standard harvesting tool for grain."
+    },
+    {
+     "label": "The flail",
+     "text": "The flail threshed grain by beating the stalks with two wooden sticks."
+    }
+   ],
+   "src": "Hand tools and secondary implements",
+   "narration": "Medieval farmers used a range of hand tools. The spade was used for digging and edging. The sickle was the standard harvesting tool for grain. The flail threshed grain by beating the stalks."
+  },
+  {
+   "type": "bullets",
+   "title": "The open-field system and the plough",
+   "bullets": [
+    {
+     "term": "open-field system",
+     "text": "In much of medieval England and northern France, ploughing followed the open-field system."
+    },
+    {
+     "term": "ridge-and-furrow",
+     "text": "This ridge-and-furrow pattern remained visible in some landscapes."
+    },
+    {
+     "term": "autumn",
+     "text": "Ploughing typically occurred in autumn for winter crops and in spring for spring-sown grain."
+    }
+   ],
+   "src": "The open-field system and the plough",
+   "narration": "In much of medieval England and northern France, ploughing followed the open-field system. Ploughing teams moved clockwise around each strip. This ridge-and-furrow pattern remained visible in some landscapes. Ploughing typically occurred in autumn and spring."
+  },
+  {
+   "type": "bullets",
+   "title": "Ironworking and regional variation",
+   "bullets": [
+    {
+     "term": "Blacksmiths",
+     "text": "Blacksmiths forged shares, coulters, and mouldboard fittings, often recycling old iron."
+    },
+    {
+     "term": "swing plough",
+     "text": "The Dutch swing plough of the seventeenth century later influenced English designs."
+    },
+    {
+     "term": "wheeled ploughs",
+     "text": "Some regions used wheeled ploughs that carried part of the implement's weight."
+    }
+   ],
+   "src": "Ironworking and regional variation",
+   "narration": "Blacksmiths forged shares, coulters, and mouldboard fittings. Regional differences led to variations in plough design. The Dutch swing plough of the seventeenth century later influenced English designs. Some regions used wheeled ploughs."
+  },
+  {
+   "type": "bullets",
+   "title": "Social and economic impact",
+   "bullets": [
+    {
+     "term": "medieval warm period",
+     "text": "The adoption of the heavy plough contributed to cultivation during the medieval warm period."
+    },
+    {
+     "term": "demesne",
+     "text": "Peasants were often required to plough the lord's demesne before working their own strips."
+    },
+    {
+     "term": "cereal surpluses",
+     "text": "Improvements in ploughing technology were one factor in the growth of cereal surpluses."
+    }
+   ],
+   "src": "Social and economic impact",
+   "narration": "The adoption of the heavy plough contributed to cultivation in forested areas. Peasants were often required to plough the lord's demesne. Improvements in ploughing technology helped produce cereal surpluses. The surpluses supported towns, markets, and population increase."
+  },
+  {
+   "type": "quiz",
+   "question": "In medieval ploughing, which animals were the most common draft animals?",
+   "answer": "Oxen were the most common draft animals throughout much of the medieval period.",
+   "src": "Draft animals and yoking",
+   "narration": "In medieval ploughing, oxen were the most common draft animals. They were strong, inexpensive to feed, and could be eaten at the end of their working lives. Horses became more common after the horse collar."
+  },
+  {
+   "type": "summary",
+   "title": "The plough and medieval farming tools",
+   "points": [
+    "The heavy plough made cultivation of clay soils possible.",
+    "Oxen and horses pulled ploughs in teams.",
+    "The cost of iron meant ploughs were often owned collectively."
+   ],
+   "narration": "The heavy plough made cultivation of heavy clay soils possible. Oxen and horses pulled ploughs in teams. The cost of iron meant ploughs were often owned collectively. Ploughing shaped rural production across Europe."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:14",
+  "tries": 1
+ }
+}

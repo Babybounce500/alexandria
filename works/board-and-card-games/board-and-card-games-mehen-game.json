@@ -1,0 +1,26 @@
+{
+ "id": "board-and-card-games-mehen-game",
+ "title": "Mehen (Game)",
+ "path": [
+  "Board and Card Games",
+  "Ancient and Traditional Boards",
+  "Mehen (Game)"
+ ],
+ "tier": "normal",
+ "markdown": "Mehen is an ancient Egyptian board game named for a coiled snake whose body forms the playing track. It was played from about 3000 BC until the end of the Old Kingdom around 2100 BC. The board shows a serpent divided into segments, and players moved pieces along its coils toward the centre.\n\n## The board and its pieces\n\nThe board is a spiral track coiled like a snake, usually divided into between forty and sixty segments, though surviving examples vary. Players used small gaming pieces shaped like lions and lionesses, along with sets of marbles or spheres. Several boards were found with six lion-shaped pieces and six sets of marbles, suggesting two sides of six players or six pieces per side. The lion pieces may have moved along the track while the marbles were captured or set aside during play. Boards appear in tombs at Abydos and in cemeteries near Cairo, carved from stone or drawn on wood. Some examples show the snake’s head at the centre of the coil, while others place it at the outer edge. The exact number of spaces on a standard board is uncertain because no complete rule text survives.\n\n## How the game was played\n\nNo rulebook from ancient Egypt has survived, so the exact sequence of moves is unknown. Egyptologists infer from the equipment that players threw sticks or knucklebones to determine how far a piece advanced. The lion pieces probably captured opposing marbles by landing on them, while the marbles may have blocked or delayed the lions. The goal may have been to reach the snake’s head at the centre, or to remove all opposing pieces from the board. Because the track coils inward, a piece near the centre in space may still be many turns away in play. Some scholars suggest the game had a religious meaning tied to the sun god’s journey, but this rests on interpretation rather than written rules.\n\n## Finds in tombs and temples\n\nMehen boards appear in graves from the Early Dynastic Period and the Old Kingdom, roughly 3000 to 2100 BC. A well-known example comes from the tomb of Hesy-Ra at Saqqara, where a painted panel shows the game alongside other pastimes. Another board was found in a tomb at Abydos, still holding its lion pieces and marbles. The game disappears from the archaeological record after the Old Kingdom, when Senet and other games became more common. Its absence from later tombs suggests it fell out of fashion rather than being banned. No board from the New Kingdom has been securely identified as Mehen.\n\n## Similar games elsewhere\n\nA game called the Game of the Snake appears in the Levant and in the Aegean during the Bronze Age, with coiled tracks and similar playing pieces. Some scholars connect these to Mehen through trade or contact, while others treat them as independent inventions. The later Egyptian game Senet uses a straight track of thirty squares rather than a coil, and Hounds and Jackals uses a track with two parallel sides. None of these games shares Mehen’s lion-shaped pieces. Because the boards survive without rules, any link between them remains a matter of comparison rather than proof.\n\n## What the game tells us\n\nMehen shows that board games were part of elite burial equipment in early Egypt, placed in tombs so the deceased could pass time in the afterlife. The use of lion pieces may reflect the animal’s symbolic power, though no text explains this choice. The game’s disappearance after about a thousand years illustrates how even popular pastimes can vanish when new games take their place. Modern reconstructions exist, but they are educated guesses built from the shape of the board and the number of pieces found with it.",
+ "related": [
+  "Royal Game of Ur",
+  "Hounds and Jackals",
+  "Ancient Egypt",
+  "Senet"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:36:14",
+ "gate_problems": []
+}

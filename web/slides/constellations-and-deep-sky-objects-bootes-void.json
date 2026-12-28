@@ -1,0 +1,180 @@
+{
+ "v": 1,
+ "id": "constellations-and-deep-sky-objects-bootes-void",
+ "title": "Boötes Void",
+ "hook": "A region of space spanning 330 million light-years holds only about sixty galaxies.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1981",
+     "label": "year the void was found"
+    },
+    {
+     "value": "700 million",
+     "label": "light-years from Earth"
+    },
+    {
+     "value": "330 million",
+     "label": "light-years across"
+    },
+    {
+     "value": "sixty",
+     "label": "galaxies found inside"
+    },
+    {
+     "value": "Boötes",
+     "label": "constellation direction"
+    }
+   ],
+   "narration": "The Boötes Void is an enormous region of space with very few galaxies. It lies about 700 million light-years from Earth and spans roughly 330 million light-years across. It was found in 1981 by Robert Kirshner and his colleagues during a redshift survey."
+  },
+  {
+   "type": "timeline",
+   "title": "Discovery and size",
+   "events": [
+    {
+     "when": "1981",
+     "what": "Robert Kirshner and colleagues found the void during a redshift survey"
+    },
+    {
+     "when": "after 1981",
+     "what": "Astronomers measured a large gap in galaxy distribution around Boötes"
+    },
+    {
+     "when": "present",
+     "what": "The void spans about 330 million light-years, one of the largest known"
+    }
+   ],
+   "src": "Discovery and size",
+   "narration": "The void was found in 1981 by Robert Kirshner and his colleagues during a redshift survey of galaxies. They measured how far galaxies were moving away and noticed a large gap in the distribution around the constellation Boötes. Its diameter is about 330 million light-years, making it one of the largest voids known."
+  },
+  {
+   "type": "list",
+   "title": "What lies inside",
+   "items": [
+    {
+     "label": "Galaxies",
+     "text": "Only about sixty galaxies have been found inside the void"
+    },
+    {
+     "label": "Arrangement",
+     "text": "Galaxies gather in small groups such as the Boötes Supercluster near one edge"
+    },
+    {
+     "label": "Gas",
+     "text": "Extremely thin gas, mostly hydrogen, fills the rest of the volume"
+    },
+    {
+     "label": "Gas temperature",
+     "text": "Millions of degrees"
+    },
+    {
+     "label": "Light",
+     "text": "The gas emits faint X-rays but almost no visible light"
+    }
+   ],
+   "src": "What lies inside",
+   "narration": "Only about sixty galaxies have been found inside the void, far fewer than expected in a region of this size. They are not spread evenly but gather in small groups, such as the Boötes Supercluster near one edge. The rest of the volume is filled with extremely thin gas, mostly hydrogen, at temperatures of millions of degrees."
+  },
+  {
+   "type": "bullets",
+   "title": "Why voids matter",
+   "bullets": [
+    {
+     "term": "web",
+     "text": "Matter in the universe is arranged like a web with dense filaments and clusters separated by empty spaces"
+    },
+    {
+     "term": "models",
+     "text": "Computer models of cosmic evolution predict such structures from small density differences in the early universe"
+    },
+    {
+     "term": "voids",
+     "text": "Galaxies inside voids evolve more slowly and collide less often because they have fewer neighbours"
+    }
+   ],
+   "src": "Why voids matter",
+   "narration": "Voids show that matter in the universe is arranged like a web, with dense filaments and clusters separated by empty spaces. Computer models of cosmic evolution predict such structures from small density differences in the early universe. Because galaxies inside voids have fewer neighbours, they evolve more slowly and collide less often, offering a natural laboratory for studying galaxy formation in isolation."
+  },
+  {
+   "type": "process",
+   "title": "Observation and limits",
+   "steps": [
+    {
+     "head": "Measure",
+     "text": "Astronomers measure the redshifts of thousands of galaxies"
+    },
+    {
+     "head": "Plot",
+     "text": "They plot galaxy positions in three dimensions"
+    },
+    {
+     "head": "Map",
+     "text": "The void is mapped because it contains almost no bright objects"
+    },
+    {
+     "head": "Limit",
+     "text": "Exact edges are hard to define since galaxy density fades gradually"
+    }
+   ],
+   "src": "Observation and limits",
+   "narration": "The void cannot be seen with the naked eye or a small telescope because it contains almost no bright objects. Astronomers map it by measuring the redshifts of thousands of galaxies and plotting their positions in three dimensions. Its exact edges are hard to define, since galaxy density fades gradually rather than ending at a sharp boundary."
+  },
+  {
+   "type": "list",
+   "title": "Care and study",
+   "items": [
+    {
+     "label": "Protection",
+     "text": "No physical protection is needed for a region of empty space"
+    },
+    {
+     "label": "Dependence",
+     "text": "Study depends on continued telescope time and survey data"
+    },
+    {
+     "label": "Project",
+     "text": "The Sloan Digital Sky Survey refined the map and found fainter galaxies"
+    },
+    {
+     "label": "Future",
+     "text": "Future instruments will test whether the void is truly empty of dwarf galaxies"
+    }
+   ],
+   "src": "Care and study",
+   "narration": "No physical protection is needed for a region of empty space, but its study depends on continued telescope time and survey data. Projects such as the Sloan Digital Sky Survey have refined the map of the void and found fainter galaxies within it. Future instruments will test whether the void is truly empty of dwarf galaxies or simply too faint to detect so far."
+  },
+  {
+   "type": "quiz",
+   "question": "Why do galaxies inside voids evolve more slowly than galaxies elsewhere?",
+   "choices": [
+    "They have fewer neighbours and collide less often",
+    "They are hotter than other galaxies",
+    "They are closer to Earth",
+    "They emit more visible light"
+   ],
+   "answer": "Galaxies inside voids have fewer neighbours, so they collide less often and evolve more slowly.",
+   "src": "Why voids matter",
+   "narration": "Galaxies inside voids have fewer neighbours, which means they collide less often and evolve more slowly. This makes voids a natural laboratory for studying galaxy formation in isolation."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Boötes Void spans 330 million light-years and holds only about sixty galaxies.",
+    "Voids reveal a web-like universe with filaments, clusters, and empty spaces.",
+    "Continued surveys and future instruments will test whether dwarf galaxies hide in the void."
+   ],
+   "narration": "The Boötes Void is an enormous region of space spanning 330 million light-years with only about sixty galaxies. Voids show that matter is arranged like a web, and studying them helps us understand galaxy formation. Future instruments will test whether the void truly lacks dwarf galaxies."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 20:41:15",
+  "tries": 1
+ }
+}

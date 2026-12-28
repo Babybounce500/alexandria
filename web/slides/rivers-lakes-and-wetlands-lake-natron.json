@@ -1,0 +1,180 @@
+{
+ "v": 1,
+ "id": "rivers-lakes-and-wetlands-lake-natron",
+ "title": "Lake Natron",
+ "hook": "A shallow Tanzanian lake with water above pH ten hosts more than a million lesser flamingos each year.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "six hundred",
+     "label": "metres above sea level"
+    },
+    {
+     "value": "one thousand",
+     "label": "square kilometres in rainy season spread"
+    },
+    {
+     "value": "ten",
+     "label": "pH often reaches or higher"
+    },
+    {
+     "value": "forty",
+     "label": "degrees Celsius surface temperatures can climb above"
+    },
+    {
+     "value": "twenty",
+     "label": "kilometres south to Ol Doinyo Lengai"
+    },
+    {
+     "value": "2001",
+     "label": "Ramsar wetland designated year"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Water and chemistry",
+   "bullets": [
+    {
+     "term": "Gregory Rift",
+     "text": "The lake lies in the Gregory Rift, a branch of the East African Rift System."
+    },
+    {
+     "term": "evaporation",
+     "text": "Water leaves only through evaporation, which concentrates dissolved salts."
+    },
+    {
+     "term": "trona",
+     "text": "A crust of trona and natron forms around the shore."
+    },
+    {
+     "term": "dry season",
+     "text": "During the dry season the lake can shrink to less than a metre deep."
+    }
+   ],
+   "src": "Water and chemistry"
+  },
+  {
+   "type": "process",
+   "title": "Why flamingos come here",
+   "steps": [
+    {
+     "head": "Predators stay away",
+     "text": "The harsh chemistry keeps most predators away."
+    },
+    {
+     "head": "Nests form",
+     "text": "Birds build cone-shaped nests of mud on small islands."
+    },
+    {
+     "head": "Food gives colour",
+     "text": "Flamingos feed on cyanobacteria that give them their pink colour."
+    },
+    {
+     "head": "Water level matters",
+     "text": "Too high floods nests, too low lets hyenas reach the islands."
+    }
+   ],
+   "src": "Why flamingos come here"
+  },
+  {
+   "type": "bullets",
+   "title": "The soda ash plan",
+   "bullets": [
+    {
+     "term": "soda ash plant",
+     "text": "An Indian company proposed building a soda ash plant on the lake shore."
+    },
+    {
+     "term": "sodium carbonate",
+     "text": "The plant would extract sodium carbonate for glass and detergent manufacture."
+    },
+    {
+     "term": "housing",
+     "text": "The plan included housing and a railway for workers."
+    },
+    {
+     "term": "project",
+     "text": "The Tanzanian government shelved the project."
+    }
+   ],
+   "src": "The soda ash plan"
+  },
+  {
+   "type": "list",
+   "title": "The village and the volcano",
+   "items": [
+    {
+     "label": "Ngare Sero",
+     "text": "The nearest settlement is the Maasai village of Ngare Sero."
+    },
+    {
+     "label": "Ol Doinyo Lengai",
+     "text": "About twenty kilometres south is the active volcano Ol Doinyo Lengai."
+    },
+    {
+     "label": "natrocarbonatite lava",
+     "text": "The volcano erupts natrocarbonatite lava, unusually cool and black when fresh."
+    },
+    {
+     "label": "Mountain of God",
+     "text": "The Maasai name for the volcano means Mountain of God."
+    }
+   ],
+   "src": "The village and the volcano"
+  },
+  {
+   "type": "bullets",
+   "title": "Protection and use",
+   "bullets": [
+    {
+     "term": "Ramsar",
+     "text": "Lake Natron falls within a Ramsar wetland of international importance, designated in 2001."
+    },
+    {
+     "term": "Ngorongoro Conservation Area",
+     "text": "It is part of the Ngorongoro Conservation Area's wider management zone."
+    },
+    {
+     "term": "livestock",
+     "text": "Local communities graze livestock around the shore and collect salt in small quantities."
+    },
+    {
+     "term": "pressures",
+     "text": "The main pressures remain water abstraction upstream, climate shifts, and any future mining proposal."
+    }
+   ],
+   "src": "Protection and use"
+  },
+  {
+   "type": "quiz",
+   "question": "Why is Lake Natron a safe breeding site for lesser flamingos?",
+   "choices": [
+    "Because the water is fresh and shallow",
+    "Because harsh chemistry keeps most predators away",
+    "Because large hotels protect the birds",
+    "Because hyenas build nests on the islands"
+   ],
+   "answer": "The harsh chemistry keeps most predators away, making the lake a safe nursery for lesser flamingos.",
+   "src": "Why flamingos come here"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Lake Natron is an alkaline lake in northern Tanzania with no outlet.",
+    "Its harsh chemistry protects more than a million lesser flamingos from predators.",
+    "A soda ash plant was proposed but shelved, and no large industrial plant operates there."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:47:45",
+  "tries": 2
+ }
+}

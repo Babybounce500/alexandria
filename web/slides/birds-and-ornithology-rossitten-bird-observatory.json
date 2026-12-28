@@ -1,0 +1,180 @@
+{
+ "v": 1,
+ "id": "birds-and-ornithology-rossitten-bird-observatory",
+ "title": "Rossitten Bird Observatory",
+ "hook": "The world's first permanent bird migration observatory opened in 1901 on a narrow sand spit between sea and lagoon.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1901",
+     "label": "year the observatory opened"
+    },
+    {
+     "value": "1903",
+     "label": "year bird ringing began"
+    },
+    {
+     "value": "1944",
+     "label": "year the observatory closed"
+    },
+    {
+     "value": "East Prussia",
+     "label": "region where Rossitten stood"
+    },
+    {
+     "value": "Rybachy",
+     "label": "current name of Rossitten"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "The Curonian Spit setting",
+   "items": [
+    {
+     "label": "Rossitten",
+     "text": "village on the Curonian Spit, now Rybachy"
+    },
+    {
+     "label": "Curonian Spit",
+     "text": "long sand dune peninsula between the Baltic Sea and the Curonian Lagoon"
+    },
+    {
+     "label": "Dunes",
+     "text": "shifting sand dunes, some rising more than forty metres"
+    },
+    {
+     "label": "Forest",
+     "text": "pine forest planted to stabilise the coast"
+    },
+    {
+     "label": "Birds",
+     "text": "millions of migrating birds funnel along the corridor twice each year"
+    }
+   ],
+   "src": "The Curonian Spit setting"
+  },
+  {
+   "type": "bullets",
+   "title": "Johannes Thienemann and the founding",
+   "bullets": [
+    {
+     "term": "Johannes Thienemann",
+     "text": "German pastor and ornithologist who opened the observatory in 1901"
+    },
+    {
+     "term": "German Ornithological Society",
+     "text": "supported the founding of the observatory"
+    },
+    {
+     "term": "fixed site",
+     "text": "Thienemann believed continuous observation at one fixed site revealed migration timing and routes"
+    },
+    {
+     "term": "public education",
+     "text": "the station combined bird trapping, ringing and public education"
+    }
+   ],
+   "src": "Johannes Thienemann and the founding"
+  },
+  {
+   "type": "process",
+   "title": "Bird ringing and migration data",
+   "steps": [
+    {
+     "head": "Ring",
+     "text": "Thienemann fitted birds with individually numbered aluminium rings starting in 1903"
+    },
+    {
+     "head": "Recover",
+     "text": "finders returned rings from ringed birds recovered elsewhere"
+    },
+    {
+     "head": "Calculate",
+     "text": "staff calculated distance, speed and direction of travel"
+    },
+    {
+     "head": "Study",
+     "text": "the observatory pioneered moult and fat deposition as indicators of migratory readiness"
+    }
+   ],
+   "src": "Bird ringing and migration data"
+  },
+  {
+   "type": "bullets",
+   "title": "Daily work and staff",
+   "bullets": [
+    {
+     "term": "trappers",
+     "text": "the observatory employed trappers, ringers and assistants"
+    },
+    {
+     "term": "dawn",
+     "text": "staff worked from before dawn to dusk during migration seasons"
+    },
+    {
+     "term": "card index",
+     "text": "Thienemann maintained a card index of recoveries"
+    },
+    {
+     "term": "annual report",
+     "text": "Thienemann published an annual report"
+    }
+   ],
+   "src": "Daily work and staff"
+  },
+  {
+   "type": "bullets",
+   "title": "Closure and legacy",
+   "bullets": [
+    {
+     "term": "1944",
+     "text": "Rossitten closed in 1944 as the front approached during the Second World War"
+    },
+    {
+     "term": "Rybachy",
+     "text": "after the war the village was renamed Rybachy"
+    },
+    {
+     "term": "first permanent migration observatory",
+     "text": "Rossitten remains important as the first permanent migration observatory"
+    },
+    {
+     "term": "basic procedures",
+     "text": "modern migration stations still use the basic procedures Thienemann developed there"
+    }
+   ],
+   "src": "Closure and legacy"
+  },
+  {
+   "type": "quiz",
+   "question": "Why did Thienemann believe a fixed observatory site was necessary for studying migration?",
+   "choices": [
+    "To reveal the timing and routes of migration through continuous observation",
+    "To catch more birds than other methods allowed",
+    "To train visiting researchers from across Germany",
+    "To publish annual reports on bird movements"
+   ],
+   "answer": "Thienemann believed that only continuous observation at one fixed site could reveal the timing and routes of migration.",
+   "src": "Johannes Thienemann and the founding"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Rossitten was the world's first permanent bird migration observatory, founded in 1901.",
+    "Thienemann began systematic bird ringing in 1903, creating early data on bird movements.",
+    "The station closed in 1944, but its procedures still guide modern migration stations."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 18:52:11",
+  "tries": 1
+ }
+}

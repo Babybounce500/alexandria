@@ -308,6 +308,11 @@ def main():
     else:
         sys.exit("--ids, --domain oder --all angeben")
     OUT.mkdir(parents=True, exist_ok=True)
+    def is_own(w):   # Eigenbilder (own: true, alex_import_daniel.py) werden nie von Wikimedia-Treffern ueberschrieben
+        f = OUT / (w["id"] + ".json")
+        try: return f.exists() and json.loads(f.read_text(encoding="utf8")).get("own") is True
+        except Exception: return False
+    todo = [w for w in todo if not is_own(w)]
     if a.resume:
         todo = [w for w in todo if not (OUT / (w["id"] + ".json")).exists()]
     if a.limit:

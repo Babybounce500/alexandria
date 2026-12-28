@@ -1,0 +1,192 @@
+{
+ "v": 1,
+ "id": "deserts-and-drylands-white-desert",
+ "title": "White Desert",
+ "hook": "Wind has carved Egypt's White Desert into white pillars and domes rising from pale sand.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "60 million years ago",
+     "label": "marine chalk laid down under a shallow sea"
+    },
+    {
+     "value": "2002",
+     "label": "Egypt declared White Desert National Park"
+    },
+    {
+     "value": "300 square kilometres",
+     "label": "park area inside Farafra Depression"
+    },
+    {
+     "value": "October and April",
+     "label": "trip season when temperatures are lower"
+    },
+    {
+     "value": "Farafra",
+     "label": "nearest settlement and one of five Western Desert oases"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "Chalk and wind",
+   "steps": [
+    {
+     "head": "Sea",
+     "text": "A shallow sea covered the region about 60 million years ago."
+    },
+    {
+     "head": "Chalk",
+     "text": "Marine chalk laid down became mostly calcium carbonate."
+    },
+    {
+     "head": "Wind",
+     "text": "Strong winds carrying sand scoured the soft rock into yardangs."
+    },
+    {
+     "head": "Today",
+     "text": "Rain is rare, so water plays little part in shaping the surface."
+    }
+   ],
+   "src": "Chalk and wind"
+  },
+  {
+   "type": "list",
+   "title": "Farafra and the oasis",
+   "items": [
+    {
+     "label": "Farafra",
+     "text": "Nearest settlement and one of five oases in Egypt's Western Desert."
+    },
+    {
+     "label": "Gardens",
+     "text": "People grow dates, olives and vegetables in irrigated gardens."
+    },
+    {
+     "label": "Water",
+     "text": "Underground water feeds the irrigated gardens."
+    },
+    {
+     "label": "History",
+     "text": "The oasis has been inhabited since ancient times."
+    },
+    {
+     "label": "Roman ruins",
+     "text": "Roman ruins stand near the modern town."
+    },
+    {
+     "label": "Bedouin herders",
+     "text": "Bedouin herders move sheep and goats through the desert margins."
+    }
+   ],
+   "src": "Farafra and the oasis"
+  },
+  {
+   "type": "bullets",
+   "title": "Visitors and protection",
+   "bullets": [
+    {
+     "term": "White Desert National Park",
+     "text": "Egypt declared the area the White Desert National Park in 2002."
+    },
+    {
+     "term": "Visitors",
+     "text": "Visitors drive across the sand in four-wheel-drive vehicles and camp overnight."
+    },
+    {
+     "term": "Trips",
+     "text": "Tour operators run trips between October and April when temperatures are lower."
+    },
+    {
+     "term": "Formations",
+     "text": "The most photographed formations include Chicken and Crystal Mountain."
+    }
+   ],
+   "src": "Visitors and protection"
+  },
+  {
+   "type": "list",
+   "title": "Rock shapes and names",
+   "items": [
+    {
+     "label": "Mushroom",
+     "text": "One group resembles animals, including a shape called the mushroom."
+    },
+    {
+     "label": "Rabbit",
+     "text": "Another animal-like shape is called the rabbit."
+    },
+    {
+     "label": "Ruined city",
+     "text": "A cluster near the centre looks like a ruined city with narrow gaps."
+    },
+    {
+     "label": "Crystal Mountain",
+     "text": "A rounded mound called Crystal Mountain is among the most photographed formations."
+    },
+    {
+     "label": "Fossils",
+     "text": "Fossils of sea creatures sometimes appear in the rock face."
+    }
+   ],
+   "src": "Rock shapes and names"
+  },
+  {
+   "type": "process",
+   "title": "Change and care",
+   "steps": [
+    {
+     "head": "Bans",
+     "text": "Park status bans quarrying and off-road driving outside marked tracks."
+    },
+    {
+     "head": "Problems",
+     "text": "Litter left by campers and the growing number of vehicles remain problems."
+    },
+    {
+     "head": "Patrols",
+     "text": "Park rangers based at Farafra patrol the area."
+    },
+    {
+     "head": "Fees",
+     "text": "Entry fees help pay for maintenance."
+    },
+    {
+     "head": "Erosion",
+     "text": "The chalk continues to erode naturally, so shapes change slowly over decades."
+    }
+   ],
+   "src": "Change and care"
+  },
+  {
+   "type": "quiz",
+   "question": "Why does climbing and carving damage the chalk shapes quickly?",
+   "choices": [
+    "Because the chalk is soft enough that a fingernail can scratch it",
+    "Because rain washes the rock away",
+    "Because the shapes are made of hard granite",
+    "Because wind blows the pillars apart"
+   ],
+   "answer": "The chalk is soft enough that a fingernail can scratch it, so climbing and carving damage the shapes quickly.",
+   "src": "Rock shapes and names"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Wind and sand carved marine chalk into white yardangs in Egypt's Western Desert.",
+    "Farafra oasis supplies water, gardens, and access for visitors and rangers.",
+    "The national park protects the formations from quarrying, off-road driving, and litter."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:55:40",
+  "tries": 2
+ }
+}

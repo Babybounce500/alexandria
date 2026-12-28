@@ -1,0 +1,26 @@
+{
+ "id": "adriatic-and-dalmatian-heritage-stari-grad-plain",
+ "title": "Stari Grad Plain",
+ "path": [
+  "Adriatic and Dalmatian Heritage",
+  "Towns and Monuments",
+  "Stari Grad Plain"
+ ],
+ "tier": "normal",
+ "markdown": "The Stari Grad Plain is an agricultural plain on the island of Hvar in Croatia, on the eastern Adriatic coast. Greek settlers from the island of Paros founded the town of Pharos there in the fourth century BCE and divided the plain into a regular grid of narrow strips. The same grid is still farmed today, making it one of the longest-lived agricultural landscapes in the Mediterranean.\n\n## The Greek foundation\n\nParos sent colonists to the island of Hvar in 385 BCE, according to the Greek historian Theopompus. They founded Pharos at the site of present-day Stari Grad and parcelled the plain into long, narrow strips separated by dry-stone walls. Each strip measured about 180 by 900 metres, a unit known as a Greek chora. The settlers grew vines and olives, and the town minted its own coins bearing a trident. Illyrian resistance to the colony is recorded in the third century BCE, and the Romans took control in 229 BCE.\n\n## The Roman and medieval plain\n\nAfter the Roman conquest, the plain became part of the province of Dalmatia. Roman farm buildings, called villae rusticae, stood at intervals along the strips, and fragments of their walls and mosaic floors still turn up under the soil. In the early Middle Ages, Croats settled the island and the town took the Slavic name Stari Grad, meaning old town. The new inhabitants kept the Greek field lines and continued to grow grapes and olives, so the ancient grid survived as property boundaries rather than as a museum feature.\n\n## The surviving grid\n\nThe plain covers about 600 hectares, and more than 200 kilometres of dry-stone walls still mark the original strips. The walls are built without mortar from local limestone, and farmers repair them by hand using the same technique. Each strip remains long and narrow, running roughly north-south, and the whole pattern is visible from the hill above Stari Grad. The layout is a rare example of Greek chora land division preserved in its original place, not moved or rebuilt elsewhere.\n\n## Farming and protection\n\nFarmers still cultivate vines, olives, figs and almonds inside the ancient strips. The best-known local wine is Plavac Mali, a red variety grown on the island since at least the nineteenth century. UNESCO placed the plain on the World Heritage List in 2008, citing the continuity of the Greek agricultural system. Croatia protects it as a cultural landscape, and new building is restricted within the plain. Tourism has increased since the listing, but the fields remain working land rather than a park.",
+ "related": [
+  "Hvar",
+  "Trogir",
+  "Euphrasian Basilica",
+  "Stari Most"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/place",
+ "created": "2026-12-28 00:02:03",
+ "gate_problems": []
+}

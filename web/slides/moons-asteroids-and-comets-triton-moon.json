@@ -1,0 +1,160 @@
+{
+ "v": 1,
+ "id": "moons-asteroids-and-comets-triton-moon",
+ "title": "Triton (Moon)",
+ "hook": "Triton orbits Neptune backward and may one day break apart into a ring around the planet.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1846",
+     "label": "year Triton was discovered"
+    },
+    {
+     "value": "10 October 1846",
+     "label": "date William Lassell spotted Triton"
+    },
+    {
+     "value": "5.88 days",
+     "label": "time Triton takes to circle Neptune"
+    },
+    {
+     "value": "354,000 kilometres",
+     "label": "average distance from Neptune"
+    },
+    {
+     "value": "2,700 kilometres",
+     "label": "Triton's diameter"
+    },
+    {
+     "value": "1989",
+     "label": "year Voyager 2 flew past Triton"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Discovery and orbit",
+   "bullets": [
+    {
+     "term": "William Lassell",
+     "text": "William Lassell, an English brewer and amateur astronomer, spotted Triton on 10 October 1846."
+    },
+    {
+     "term": "retrograde orbit",
+     "text": "Triton orbits in the opposite direction to Neptune's rotation, tilted about 157 degrees to Neptune's equator."
+    },
+    {
+     "term": "Roche limit",
+     "text": "Triton is spiralling inward and may pass inside Neptune's Roche limit in several hundred million years."
+    }
+   ],
+   "src": "Discovery and orbit"
+  },
+  {
+   "type": "list",
+   "title": "Surface and interior",
+   "items": [
+    {
+     "label": "frozen nitrogen",
+     "text": "dominates Triton's surface, with patches of water ice and methane ice."
+    },
+    {
+     "label": "cantaloupe terrain",
+     "text": "dimpled pits near the equator."
+    },
+    {
+     "label": "subsurface ocean",
+     "text": "liquid water mixed with ammonia may lie beneath the icy crust."
+    }
+   ],
+   "src": "Surface and interior"
+  },
+  {
+   "type": "process",
+   "title": "Nitrogen geysers",
+   "steps": [
+    {
+     "head": "Sunlight warms",
+     "text": "dark material beneath a translucent layer of nitrogen ice."
+    },
+    {
+     "head": "Gas builds",
+     "text": "pressure until it erupts through vents."
+    },
+    {
+     "head": "Plume rises",
+     "text": "up to eight kilometres and drifts downwind for more than a hundred kilometres."
+    },
+    {
+     "head": "Dark streaks",
+     "text": "are left on the surface, showing wind direction."
+    }
+   ],
+   "src": "Nitrogen geysers"
+  },
+  {
+   "type": "bullets",
+   "title": "Atmosphere and seasons",
+   "bullets": [
+    {
+     "term": "nitrogen",
+     "text": "Triton's thin atmosphere is made mostly of nitrogen with traces of methane."
+    },
+    {
+     "term": "surface pressure",
+     "text": "is only about 14 microbars, roughly 70,000 times less than Earth's."
+    },
+    {
+     "term": "seasons",
+     "text": "Triton's axis is tilted about 30 degrees, so its poles take turns facing the Sun during Neptune's 165-year orbit."
+    }
+   ],
+   "src": "Atmosphere and seasons"
+  },
+  {
+   "type": "bullets",
+   "title": "Exploration and future",
+   "bullets": [
+    {
+     "term": "Voyager 2",
+     "text": "No spacecraft has returned to Triton since Voyager 2 in 1989."
+    },
+    {
+     "term": "Trident",
+     "text": "Proposed missions such as Trident have aimed to map the rest of the surface and study the plumes up close."
+    }
+   ],
+   "src": "Exploration and future"
+  },
+  {
+   "type": "quiz",
+   "question": "Why is Triton thought to have been captured from elsewhere?",
+   "choices": [
+    "It orbits Neptune backward",
+    "It has nitrogen geysers",
+    "It is smaller than Earth's Moon",
+    "It has a thin atmosphere"
+   ],
+   "answer": "Its retrograde orbit means it was almost certainly captured from elsewhere, most likely the Kuiper Belt beyond Neptune.",
+   "src": "Discovery and orbit"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Triton is Neptune's largest moon and orbits backward, suggesting it was captured from the Kuiper Belt.",
+    "Voyager 2 found nitrogen geysers, few craters, and possible signs of a subsurface ocean in 1989.",
+    "No spacecraft has returned since, making Triton a key target for future missions to the outer solar system."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 20:08:17",
+  "tries": 1
+ }
+}

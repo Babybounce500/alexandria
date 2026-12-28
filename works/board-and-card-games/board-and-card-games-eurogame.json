@@ -1,0 +1,27 @@
+{
+ "id": "board-and-card-games-eurogame",
+ "title": "Eurogame",
+ "path": [
+  "Board and Card Games",
+  "Modern Games",
+  "Eurogame"
+ ],
+ "tier": "normal",
+ "markdown": "A Eurogame is a style of board game that prizes indirect competition, careful resource management and limited luck. Players usually build economies or score points rather than capture pieces or eliminate opponents. Wooden components and German-language design traditions mark many early examples, though the style is now made worldwide.\n\n## How a Eurogame works\n\nPlayers take turns choosing actions from a small set, such as placing a worker, drawing a card or spending resources. Each action usually benefits the player who takes it while making the same choice slightly harder or more expensive for everyone else. Conflict is therefore indirect: one player may claim a route or a tile that another wanted, without removing that player's pieces from the board. Most games end after a fixed number of rounds or when a supply runs out, and the winner is whoever has the most points. Random elements exist, often through dice or shuffled cards, but they rarely decide the result on their own.\n\n## Where the style came from\n\nGerman-speaking designers developed the form in the 1970s and 1980s, partly as an alternative to games in which players knock each other out and luck from dice dominates. Klaus Teuber published The Settlers of Catan in 1995; players collect wood, brick, grain, wool and ore to build roads and settlements, trading with one another and competing for the longest road. The game sold millions of copies and was translated into dozens of languages, showing publishers outside Germany that the style could reach a wide audience. Earlier German family games had already moved toward shorter playing times and rules that kept everyone involved until the end.\n\n## The Spiel des Jahres and its winners\n\nThe Spiel des Jahres, German for Game of the Year, has been awarded annually since 1979 by a jury of critics. Winning it can multiply a game's sales and bring the title into toy shops and department stores. Dominion, designed by Donald X. Vaccarino and published in 2008, received the award and introduced deck-building: each player starts with a small personal deck of cards and buys new cards to improve it during play. Carcassonne, published in 2000 and designed by Klaus-Jürgen Wrede, won the award in 2001; players draw and place square tiles to build cities, roads and fields, then score points by placing wooden followers on features they complete. Both games use wooden pieces and keep players in the game until scoring.\n\n## Wooden pieces and indirect conflict\n\nEarly Eurogames often used wooden cubes, discs and follower-shaped pieces called meeples, partly because wooden components felt durable and pleasant to handle. In Agricola, published in 2007 and designed by Uwe Rosenberg, players manage a farm, plough fields, sow grain and take actions in turn order; taking an action first blocks others from choosing it that round. In Ticket to Ride, published in 2004 and designed by Alan R. Moon, players collect coloured train cards and claim railway routes on a map; a completed route scores points, and a player who claims a connection first prevents anyone else from using it. Neither game allows a player to destroy another's farm or remove another's trains.\n\n## Criticism and open questions\n\nSome players find Eurogames too dry because theme and story take second place to mechanics, and a game about trading in the Mediterranean can feel much like one about growing vegetables. Others object that the best move is often obvious from the board state, leaving little room for surprise. Designers answer these points by adding hidden objectives, variable player powers or changing setups, though this can make games harder to learn. Whether a game with little direct conflict can still feel tense remains a matter of taste rather than a settled rule.",
+ "related": [
+  "Diplomacy (Game)",
+  "Spiel des Jahres",
+  "Monopoly (Game)",
+  "Board and Card Games",
+  "Dice"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 23:36:54",
+ "gate_problems": []
+}

@@ -1,0 +1,171 @@
+{
+ "v": 1,
+ "id": "nature-conservation-and-protected-areas-korean-demilitarized-zone-wildlife",
+ "title": "Korean Demilitarized Zone Wildlife",
+ "hook": "A four-kilometre-wide strip kept empty by soldiers for over seventy years has become an accidental refuge for cranes, bears and other wildlife.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "four kilometres",
+     "label": "total width of the Demilitarized Zone"
+    },
+    {
+     "value": "27 July 1953",
+     "label": "armistice signed at Panmunjom"
+    },
+    {
+     "value": "two kilometres",
+     "label": "buffer zone width on each side"
+    },
+    {
+     "value": "more than seventy years",
+     "label": "soldiers and civilians kept out"
+    },
+    {
+     "value": "more than six thousand",
+     "label": "species recorded by South Korea"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "How the zone came to exist",
+   "events": [
+    {
+     "when": "27 July 1953",
+     "what": "armistice signed at Panmunjom halted the Korean War"
+    },
+    {
+     "when": "1953",
+     "what": "Military Demarcation Line and buffer zone established"
+    },
+    {
+     "when": "more than seventy years",
+     "what": "soldiers and civilians kept out of the strip"
+    }
+   ],
+   "src": "How the zone came to exist"
+  },
+  {
+   "type": "process",
+   "title": "Why animals returned",
+   "steps": [
+    {
+     "head": "Forest regrew",
+     "text": "Absence of people allowed forest to regrow on war-stripped hillsides"
+    },
+    {
+     "head": "Wetlands formed",
+     "text": "Wetlands formed in the river valleys"
+    },
+    {
+     "head": "Habitats mixed",
+     "text": "Woodland, grassland and water created varied habitats in a small area"
+    },
+    {
+     "head": "Hunting stopped",
+     "text": "Hunting and logging stopped inside the zone"
+    },
+    {
+     "head": "Mammals returned",
+     "text": "Large mammals rare elsewhere found quiet ground here"
+    }
+   ],
+   "src": "Why animals returned"
+  },
+  {
+   "type": "list",
+   "title": "Species found inside",
+   "items": [
+    {
+     "label": "Asiatic black bear",
+     "text": "One of the last places on the peninsula where it still lives in the wild"
+    },
+    {
+     "label": "Red-crowned cranes",
+     "text": "Gather in the wetlands each winter"
+    },
+    {
+     "label": "White-naped cranes",
+     "text": "Gather in the wetlands each winter"
+    },
+    {
+     "label": "Migratory birds",
+     "text": "Use the area flying between Siberia and Southeast Asia"
+    },
+    {
+     "label": "Amur goral",
+     "text": "Goat-like mammal recorded by camera traps on steep slopes"
+    },
+    {
+     "label": "Eurasian lynx",
+     "text": "Recorded by camera traps inside the zone"
+    }
+   ],
+   "src": "Species found inside"
+  },
+  {
+   "type": "compare",
+   "title": "What the two Koreas have done",
+   "columns": [
+    {
+     "head": "South Korea",
+     "points": [
+      "Designated parts as ecological protection areas",
+      "Recorded more than six thousand species"
+     ]
+    },
+    {
+     "head": "North Korea",
+     "points": [
+      "Reported sightings of cranes and other birds"
+     ]
+    },
+    {
+     "head": "Both",
+     "points": [
+      "Signed a 2018 agreement to protect the border environment",
+      "Discussed joint ecological surveys"
+     ]
+    }
+   ],
+   "src": "What the two Koreas have done"
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "The zone's value as a habitat rests on continued hostility between the two states.",
+   "src": "The future of an accidental refuge"
+  },
+  {
+   "type": "quiz",
+   "question": "Why does the zone's value as a wildlife habitat depend on continued hostility?",
+   "choices": [
+    "Because soldiers protect the animals",
+    "Because keeping the area empty prevents roads, farms and construction",
+    "Because the two governments fund conservation",
+    "Because migratory birds need military zones"
+   ],
+   "answer": "Keeping the area empty depends on continued hostility, and any peace agreement could bring roads, farms and construction that remove the conditions wildlife needs.",
+   "src": "The future of an accidental refuge"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Demilitarized Zone is a four-kilometre-wide strip created by the 1953 armistice.",
+    "Decades without people let forests, wetlands and wildlife return by accident.",
+    "Future peace or reunification could bring construction and destroy the refuge."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 20:06:07",
+  "tries": 2
+ }
+}

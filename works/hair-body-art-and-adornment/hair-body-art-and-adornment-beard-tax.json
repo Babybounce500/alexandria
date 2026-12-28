@@ -1,0 +1,27 @@
+{
+ "id": "hair-body-art-and-adornment-beard-tax",
+ "title": "Beard Tax",
+ "path": [
+  "Hair, Body Art and Adornment",
+  "Hair and Beard",
+  "Beard Tax"
+ ],
+ "tier": "normal",
+ "markdown": "The beard tax was a levy on men who wore facial hair, introduced in Russia by Tsar Peter I in 1698. It applied to most male subjects who kept a beard, while clergy and peasants were sometimes treated differently. The measure was part of a wider campaign to make Russian dress and manners follow western European models. Historians regard it as an unusual example of a state taxing personal appearance.\n\n## Peter's westernisation\n\nPeter I travelled through western Europe in 1697 and 1698 as part of the Grand Embassy, visiting the Dutch Republic and England. He returned convinced that Russia needed to modernise its army, navy, court and everyday customs. Beards were common among Russian men and were encouraged by the Orthodox Church, which associated shaving with foreign and sometimes heretical practice. Peter ordered his courtiers to shave and began to enforce the rule at public gatherings. The tax was announced in 1698 as a way to make the change apply beyond the court while still allowing men to keep their beards if they were willing to pay.\n\n## Tokens and collectors\n\nMen who paid received a copper or silver token to carry as proof. One side bore a beard and the other carried words meaning that the beard tax had been paid. Police could stop bearded men in the street and demand to see the token, and those without one could be shaved on the spot or fined. The amount depended on rank and wealth. Nobles, merchants and townspeople paid higher sums, while peasants usually paid a smaller sum when entering a town. Surviving tokens are held in Russian museums and are dated to the early eighteenth century.\n\n## Exemptions and resistance\n\nPeasants working in the countryside were generally exempt unless they came to a town, where they had to pay at the gate. Clergy were allowed to keep beards without paying, reflecting the church's view that facial hair was proper for a Christian man. Some men refused to pay and had their beards cut by force, which caused resentment in conservative circles. Old Believers, who rejected Peter's church reforms, saw the clean-shaven face as a sign of western corruption. The tax remained in force for much of the eighteenth century, though enforcement weakened after Peter's death in 1725.\n\n## Earlier examples\n\nEngland had a beard tax under Henry VIII in 1535, though records of how strictly it was enforced are thin. His daughter Elizabeth I is said to have revived a version of the tax, again with limited surviving detail. These English measures were short-lived and left few administrative records. The Russian tax is better documented because tokens, receipts and government orders survive. No other European state is known to have maintained a comparable tax on facial hair for as long.\n\n## Later memory\n\nThe Russian beard tax is now cited in histories of fashion and taxation as an example of a government using money to change how people look. It appears in museum displays about Peter the Great and in popular accounts of strange taxes. The surviving tokens are collected and displayed with inscriptions in Cyrillic. Modern discussions sometimes describe it as a tax on beards, though technically it was a fee for permission to wear one, not a tax on the hair itself.",
+ "related": [
+  "Beard",
+  "Moustache",
+  "Queue (Hairstyle)",
+  "Tonsure",
+  "Chonmage"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/curiosity-legend",
+ "created": "2026-12-27 23:54:00",
+ "gate_problems": []
+}

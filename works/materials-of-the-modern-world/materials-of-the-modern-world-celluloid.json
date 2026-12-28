@@ -1,0 +1,25 @@
+{
+ "id": "materials-of-the-modern-world-celluloid",
+ "title": "Celluloid",
+ "path": [
+  "Materials of the Modern World",
+  "Plastics and Fibres",
+  "Celluloid"
+ ],
+ "tier": "normal",
+ "markdown": "Celluloid is one of the earliest synthetic plastics, made by dissolving nitrocellulose in camphor and alcohol. It was invented in the United States in the late nineteenth century and was used for billiard balls, combs, knife handles and photographic film. The material is highly flammable and ages badly, which limited its later uses.\n\n## A substitute for ivory\n\nIn the 1860s, a New York billiard-ball maker offered a prize for an ivory substitute because elephant ivory was costly and hard to obtain. John Wesley Hyatt experimented with collodion, a solution of nitrocellulose in alcohol and ether, and added camphor to make the mass tough and workable. He patented the result in 1870 and called it celluloid. The new material could be pressed into balls that bounced and clicked much like ivory, though early examples sometimes exploded when struck hard. Hyatt's company also made combs, denture plates and collar stiffeners, goods that had previously required ivory, tortoiseshell or horn.\n\n## From sheets to moving pictures\n\nCelluloid could be cast into thin, transparent sheets that held a photographic image. In the late 1880s, Hannibal Goodwin of Newark filed a patent for a flexible photographic film base made from nitrocellulose, while George Eastman in Rochester began selling roll film on a celluloid base. Eastman's Kodak camera let amateurs take many pictures without changing glass plates, and the same material soon ran through motion-picture cameras and projectors. Because celluloid film is extremely flammable, a projector lamp or a careless match could start a fire that spread through a cinema in seconds. Many countries introduced fireproof projection rooms and banned nitrate film from ordinary storage.\n\n## Combs, handles and toys\n\nFactories in the United States, Britain and Germany turned celluloid into everyday objects. It could be dyed, carved and polished, so it imitated ivory, tortoiseshell and amber at a lower price. Manufacturers made hair combs, brush backs, shirt collars, cufflinks, knife handles and the bodies of early portable cameras. Toy makers used it for dolls and building bricks. The material softened when warmed, so workers could press it into moulds, but it also became soft in hot weather and could warp or ignite. Celluloid piano keys and table-tennis balls survived longer than many other uses, though table-tennis balls were later made from safer plastics.\n\n## Fire and decay\n\nCelluloid burns with little warning and produces toxic fumes, so insurers charged high premiums for workshops that stored it. Over decades, the camphor evaporates and the nitrocellulose breaks down, making the object brittle, discoloured and sometimes sticky. Old film reels can shrink, buckle and give off a sharp smell as they decay, a process sometimes called vinegar syndrome. Museums keep early celluloid objects in cool, dry rooms and separate them from other collections because the fumes can corrode nearby metal and paper. A fire in a film archive can destroy irreplaceable material in minutes.\n\n## Replacement by safer plastics\n\nFrom the 1920s onward, cellulose acetate was sold as \"safety film\" because it is much harder to ignite. Bakelite and later acrylics replaced celluloid in combs, handles and household goods. By the mid-twentieth century, most motion-picture studios had switched to acetate or polyester film stock, although some archives still hold nitrate reels made before the change. Celluloid remains in a few niche products, such as guitar picks and some table-tennis balls, but it is no longer a mass material. Its importance lies in showing how a synthetic plastic could replace animal products and carry images through a projector.",
+ "related": [
+  "Lost Film",
+  "Film History",
+  "Galalith",
+  "Vulcanised Fibre",
+  "PVC"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 23:14:07",
+ "gate_problems": []
+}

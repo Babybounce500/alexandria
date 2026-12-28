@@ -1,0 +1,24 @@
+{
+ "id": "automata-and-early-robots-theseus-mouse",
+ "title": "Theseus (Mouse)",
+ "path": [
+  "Automata and Early Robots",
+  "Modern Ancestors of Robots",
+  "Theseus (Mouse)"
+ ],
+ "tier": "normal",
+ "markdown": "Theseus was a remote-controlled mechanical mouse built by Claude Shannon at Bell Telephone Laboratories in 1950. It could find its way through a maze by remembering which paths led to dead ends. The device was one of the earliest machines able to learn from experience and adjust its behaviour accordingly.\n\n## The mouse and its maze\n\nTheseus was about the size of a real mouse and ran on wheels driven by small electric motors. Its body contained electromagnets and relays that stored information about the maze. The maze itself was a board with corridors cut into it, and the walls carried metal contacts. As the mouse moved, its front whiskers touched the walls and closed electrical circuits, telling the machine whether a path was open or blocked.\n\nWhen Theseus entered a corridor, it chose a direction at random. If it reached a dead end, the relays recorded that route as unusable. On later attempts it avoided those routes and eventually found the goal. Shannon demonstrated the device at Bell Labs in Murray Hill, New Jersey, and showed it to visitors as an example of a machine that improved with practice.\n\n## Learning without a program\n\nTheseus did not follow a fixed set of instructions written in advance. Instead, its behaviour changed as it explored. Each failed path altered the state of its relay memory, so the next run was different from the last. This made it one of the earliest examples of a machine that learned by trial and error rather than by executing a stored program.\n\nThe machine had no camera or modern sensor. Its only perception came from the mechanical contact of its whiskers with the maze walls. Its memory was entirely electromechanical, built from switches rather than transistors or integrated circuits, which were not yet common. Shannon later described Theseus as a simple illustration of what he called a \"learning machine.\"\n\n## Shannon and the context\n\nClaude Shannon worked at Bell Telephone Laboratories from 1941 to 1956. He had published A Mathematical Theory of Communication in 1948, founding information theory, and his master's thesis at MIT had shown how Boolean algebra could describe telephone switching circuits. Theseus grew out of his wider interest in machines that could mimic aspects of thought.\n\nHe built Theseus in his spare time at the laboratory, using parts available in the workshop. The public demonstration took place in 1950, though Shannon did not publish a formal scientific paper about the device. Other researchers were exploring similar ideas at the same time, including William Grey Walter, whose tortoises reacted to light and touched their charging stations autonomously. Theseus differed because it required a maze built around it and changed its behaviour inside that fixed environment.\n\n## What it could and could not do\n\nTheseus could solve one maze and retain the solution until its memory was reset. It could not transfer what it learned to a new maze, nor could it plan a route before entering. Its speed was slow, and a human had to place it at the entrance and reset the relays between runs. The device was a demonstration, not a product, and Bell Labs never manufactured it for sale.\n\nIts significance lay in showing that a machine could modify its own responses based on experience. This idea later became central to cybernetics and to research on artificial intelligence. Shannon himself moved on to other projects, including chess-playing programs and a juggling robot, but Theseus remained a well-known early example of a machine that learned.\n\n## Later remembrance\n\nTheseus is sometimes described as the first artificial creature to learn a maze, though earlier mechanical devices had solved mazes by fixed rules without remembering them. The original mouse did not survive as a working artifact, and photographs and contemporary accounts are the main evidence of its behaviour. It is remembered today as a step toward machines that adapt rather than simply repeat.",
+ "related": [
+  "Claude Shannon",
+  "William Grey Walter's Tortoises",
+  "Chess Automaton El Ajedrecista",
+  "Three Laws of Robotics"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:13:53",
+ "gate_problems": []
+}

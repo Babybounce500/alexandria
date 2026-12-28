@@ -1,0 +1,26 @@
+{
+ "id": "festivals-and-seasonal-customs-lantern-festival",
+ "title": "Lantern Festival",
+ "path": [
+  "Festivals and Seasonal Customs",
+  "Asia and Oceania",
+  "Lantern Festival"
+ ],
+ "tier": "normal",
+ "markdown": "The Lantern Festival marks the fifteenth day of the first lunar month, the first full moon of the Chinese year. It ends the New Year celebrations and is observed by Chinese communities in China, Taiwan, Singapore, Malaysia and beyond. Families gather to view lanterns, solve riddles written on paper strips, and eat glutinous rice balls. The date shifts each year on the Gregorian calendar because it follows the lunar cycle.\n\n## Lanterns and the full moon\n\nOn the evening of the fifteenth day, towns and villages light lanterns of many shapes. Some are small paper globes carried by children, while others are large structures shaped like dragons, fish or zodiac animals. In Pingxi, Taiwan, people write wishes on sky lanterns and release them into the night sky, a practice that draws thousands of visitors each February or March. The full moon provides the natural light against which the lanterns stand out, and the darkness makes the colours appear brighter.\n\n## Riddles and food\n\nLantern owners often attach slips of paper bearing riddles, and anyone who solves one may claim a small prize. The answers can refer to Chinese characters, historical figures or everyday objects. The festival food is tangyuan, round balls of glutinous rice flour filled with sesame paste, peanut or red bean. Their round shape echoes the full moon and suggests family unity. In some regions people also eat yuanxiao, a similar dumpling made by a different method, and the two names are sometimes used for the same festival.\n\n## Stories behind the date\n\nOne account says the festival began in the Han dynasty, when Emperor Ming ordered lanterns to be lit on the fifteenth night to honour the Buddha. Another story links the date to the worship of Taiyi, a deity of heaven, whose birthday was marked with lights. A third tale tells of a crane from heaven that was shot by a hunter, after which the Jade Emperor planned to burn the earth on the fifteenth day; a clever daughter warned the people, who lit lanterns so that the heavens would think the world was already ablaze. These explanations are not equally old, and scholars disagree about which custom came first.\n\n## Changes across regions\n\nIn southern China, lantern fairs fill public squares with music and stalls, while in the north the evening may centre on temple visits and incense. In Singapore, the Chinatown displays combine traditional lanterns with electric lights and large installations. In Vietnam, the same lunar date is celebrated as Tết Nguyên Tiêu, with similar foods and lanterns, though local legends differ. The festival was discouraged during some political campaigns in the twentieth century, but it revived after reforms allowed public celebrations again, and it is now a public holiday in several places.\n\n## What the lights mean\n\nParticipants say the lanterns carry away misfortune and bring good luck for the coming year. Some light them to pray for children, health or a good harvest. Others treat the evening as a social occasion rather than a religious one. Because the festival falls after the New Year, it offers a last chance for families to be together before work and school resume in earnest. The riddles add a test of wit, and the shared food turns a public display into a private moment.",
+ "related": [
+  "Mid-Autumn Festival",
+  "Dragon Boat Festival",
+  "Pingxi Sky Lantern Festival",
+  "Light Verse"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/culture-practice",
+ "created": "2026-12-27 23:36:21",
+ "gate_problems": []
+}

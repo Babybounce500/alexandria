@@ -1,0 +1,186 @@
+{
+ "v": 1,
+ "id": "religions-and-philosophy-buddhism",
+ "title": "Buddhism",
+ "hook": "Buddhism is a religious and philosophical tradition founded in South Asia during the fifth century BCE.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Buddhism at a glance",
+   "facts": [
+    {
+     "value": "Gautama",
+     "label": "Siddhartha Gautama, known as the Buddha"
+    },
+    {
+     "value": "Lumbini",
+     "label": "Birthplace of Siddhartha Gautama, in present-day Nepal"
+    },
+    {
+     "value": "Four",
+     "label": "Four Noble Truths and the Noble Eightfold Path"
+    },
+    {
+     "value": "five",
+     "label": "Lay Buddhists commonly observe the five precepts"
+    }
+   ],
+   "narration": "Several names and places anchor the story of Buddhism. Siddhartha Gautama, known as the Buddha, was born in Lumbini, in present-day Nepal. His teaching centers on the Four Noble Truths and the Noble Eightfold Path. Lay Buddhists commonly observe the five precepts, which prohibit killing, stealing, and intoxicants."
+  },
+  {
+   "type": "bullets",
+   "title": "Origins and early history",
+   "bullets": [
+    {
+     "term": "Siddhartha Gautama",
+     "text": "Siddhartha Gautama was born into a kshatriya family in Lumbini, in present-day Nepal."
+    },
+    {
+     "term": "Bodh Gaya",
+     "text": "The Buddha attained enlightenment at Bodh Gaya under a pipal tree."
+    },
+    {
+     "term": "Dhammacakkappavattana Sutta",
+     "text": "The first sermon, preserved in the Dhammacakkappavattana Sutta, set forth the Four Noble Truths."
+    }
+   ],
+   "narration": "Siddhartha Gautama was born into a kshatriya family in Lumbini, in present-day Nepal. The Buddha attained enlightenment at Bodh Gaya under a pipal tree. The first sermon, preserved in the Dhammacakkappavattana Sutta, set forth the Four Noble Truths. The early community, or sangha, consisted of monks and nuns.",
+   "src": "Origins and early history"
+  },
+  {
+   "type": "bullets",
+   "title": "Core doctrines",
+   "bullets": [
+    {
+     "term": "impermanence",
+     "text": "Existence is marked by impermanence, unsatisfactoriness, and non-self."
+    },
+    {
+     "term": "craving",
+     "text": "The Four Noble Truths identify suffering and its origin in craving."
+    },
+    {
+     "term": "nirvana",
+     "text": "The concept of nirvana denotes the extinguishing of greed, hatred, and delusion."
+    }
+   ],
+   "narration": "Buddhist thought centers on the nature of existence, marked by impermanence, unsatisfactoriness, and non-self. The Four Noble Truths identify suffering and its origin in craving. The concept of nirvana denotes the extinguishing of greed, hatred, and delusion. Meditative practices aim to develop calm and insight.",
+   "src": "Core doctrines"
+  },
+  {
+   "type": "compare",
+   "title": "Major traditions",
+   "columns": [
+    {
+     "head": "Theravada",
+     "points": [
+      "Associated with the Pali Canon, established in Sri Lanka."
+     ]
+    },
+    {
+     "head": "Mahayana",
+     "points": [
+      "Emerged in India around the first century CE, emphasizing the bodhisattva ideal."
+     ]
+    },
+    {
+     "head": "Vajrayana",
+     "points": [
+      "Incorporates tantric methods and became prominent in Tibet, Bhutan, and Mongolia."
+     ]
+    }
+   ],
+   "narration": "Buddhism developed into several major branches. Theravada is associated with the Pali Canon and became established in Sri Lanka. Mahayana emerged in India around the first century CE and emphasized the bodhisattva ideal. Vajrayana incorporates tantric methods and became prominent in Tibet.",
+   "src": "Major traditions"
+  },
+  {
+   "type": "list",
+   "title": "Monasticism and lay practice",
+   "items": [
+    {
+     "label": "monastic sangha",
+     "text": "Monks and nuns observe the Vinaya rules governing conduct, dress, and daily routine."
+    },
+    {
+     "label": "five precepts",
+     "text": "Lay Buddhists observe rules prohibiting killing, stealing, and intoxicants."
+    },
+    {
+     "label": "pilgrimage",
+     "text": "Sites such as Lumbini, Bodh Gaya, Sarnath, and Kushinagar have been important since antiquity."
+    }
+   ],
+   "narration": "The monastic sangha remains central to Buddhist life, with monks and nuns observing the Vinaya rules. Lay Buddhists commonly observe the five precepts. Devotional practices include offerings at stupas and temples. Pilgrimage to sites such as Lumbini, Bodh Gaya, Sarnath, and Kushinagar has been important since antiquity.",
+   "src": "Monasticism and lay practice"
+  },
+  {
+   "type": "bullets",
+   "title": "Art, architecture, and culture",
+   "bullets": [
+    {
+     "term": "stupa",
+     "text": "The stupa, Bodhi tree, and wheel were early aniconic symbols."
+    },
+    {
+     "term": "Nalanda",
+     "text": "Nalanda in India served as a major center of learning."
+    },
+    {
+     "term": "Gandhara",
+     "text": "Gandhara art combined Hellenistic and Indian styles."
+    }
+   ],
+   "narration": "Buddhist art developed regionally from early symbols such as the stupa and the wheel. Gandhara art combined Hellenistic and Indian styles. Stupas evolved into pagodas in China and Japan. Monasteries such as Nalanda in India served as major centers of learning, attracting scholars from across Asia.",
+   "src": "Art, architecture, and culture"
+  },
+  {
+   "type": "timeline",
+   "title": "Spread and contemporary presence",
+   "events": [
+    {
+     "when": "first to eighth centuries CE",
+     "what": "Buddhism spread from India along trade routes into Central Asia, China, and Japan."
+    },
+    {
+     "when": "modern era",
+     "what": "Communities were established in Europe, North America, and Australia."
+    },
+    {
+     "when": "contemporary",
+     "what": "Traditional monastic institutions and lay meditation movements continue."
+    }
+   ],
+   "narration": "Buddhism spread from India along trade routes between the first and eighth centuries CE. The tradition later reached Tibet and Mongolia. In the modern era, communities were established in Europe, North America, and Australia. Contemporary Buddhism includes traditional monastic institutions and lay meditation movements.",
+   "src": "Spread and contemporary presence"
+  },
+  {
+   "type": "quiz",
+   "question": "Which branch of Buddhism is associated with the Pali Canon?",
+   "choices": [
+    "Theravada",
+    "Mahayana",
+    "Vajrayana",
+    "Pali Tipitaka"
+   ],
+   "answer": "Theravada is associated with the Pali Canon and became established in Sri Lanka.",
+   "narration": "Buddhism developed into several major branches, each preserving its own canon. The branch associated with the Pali Canon became established in Sri Lanka. The quiz asks which branch that is. The answer is Theravada, which also spread to Myanmar and Thailand.",
+   "src": "Major traditions"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Buddha taught that suffering can be overcome through ethical conduct, mental discipline, and insight.",
+    "The Four Noble Truths and the Noble Eightfold Path form the core of Buddhist doctrine.",
+    "Monasteries, pilgrimage, and art carried Buddhist teachings across Asia and beyond."
+   ],
+   "narration": "The Buddha taught that suffering can be overcome through ethical conduct, mental discipline, and insight. The Four Noble Truths and the Noble Eightfold Path form the core of Buddhist doctrine. Monasteries, pilgrimage, and art carried Buddhist teachings across Asia and beyond."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:15",
+  "tries": 1
+ }
+}

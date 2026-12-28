@@ -1,0 +1,192 @@
+{
+ "v": 1,
+ "id": "knots-and-ropework-celtic-knot",
+ "title": "Celtic Knot",
+ "hook": "A Celtic knot is an endless interlace of bands that cross over and under one another without beginning or end",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "800",
+     "label": "made around the year , a band loops through"
+    },
+    {
+     "value": "715",
+     "label": "coast of Northumberland around to 720"
+    },
+    {
+     "value": "Celtic",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "A Celtic knot is an endless interlace of bands that cross over and under one another without beginning or end. It belongs to medieval Insular art, made in Ireland and Britain between the seventh and ninth centuries."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Celtic Knot",
+   "text": "A Celtic knot is an endless interlace of bands that cross over and under one another without beginning or end",
+   "src": "",
+   "narration": "A Celtic knot is an endless interlace of bands that cross over and under one another without beginning or end. It belongs to medieval Insular art, made in Ireland and Britain between the seventh and ninth centuries."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Celtic",
+     "text": "A Celtic knot is an endless interlace of bands that cross over and under one another without beginning or end"
+    },
+    {
+     "term": "Insular",
+     "text": "It belongs to medieval Insular art, made in Ireland and Britain between the seventh and ninth centuries"
+    },
+    {
+     "term": "ornament",
+     "text": "Unlike a working knot, it is never tied in rope and serves only as ornament"
+    }
+   ],
+   "src": "",
+   "narration": "A Celtic knot is an endless interlace of bands that cross over and under one another without beginning or end. It belongs to medieval Insular art, made in Ireland and Britain between the seventh and ninth centuries."
+  },
+  {
+   "type": "bullets",
+   "title": "What counts as a Celtic knot",
+   "bullets": [
+    {
+     "term": "continuous",
+     "text": "The defining feature is a single continuous band that weaves over and under itself…"
+    },
+    {
+     "term": "Bands",
+     "text": "Bands may split into separate strands, but each strand must return to its own path without stopping"
+    },
+    {
+     "term": "separate",
+     "text": "A plait that ends in a fringe, a border made of separate loops, or a knot tied in cord does not count"
+    },
+    {
+     "term": "Viking",
+     "text": "The term is often confused with any interlaced pattern, including Viking or Islamic designs…"
+    }
+   ],
+   "src": "What counts as a Celtic knot",
+   "narration": "The defining feature is a single continuous band that weaves over and under itself, with no loose ends and no fixed point where it starts."
+  },
+  {
+   "type": "bullets",
+   "title": "How the interlace is built",
+   "bullets": [
+    {
+     "term": "Artists",
+     "text": "Artists begin with a grid of dots, then draw lines that connect the dots and pass alternately over and under at each…"
+    },
+    {
+     "term": "Book of Kells",
+     "text": "In the Chi-Rho page of the Book of Kells, made around the year 800…"
+    },
+    {
+     "term": "Lindisfarne Gospels",
+     "text": "The same method appears on the carpet pages of the Lindisfarne Gospels, produced on the island of Lindisfarne off the coast of…"
+    },
+    {
+     "term": "Scribes",
+     "text": "Scribes filled whole pages with interlace that frames text rather than illustrating a story"
+    }
+   ],
+   "src": "How the interlace is built",
+   "narration": "Artists begin with a grid of dots, then draw lines that connect the dots and pass alternately over and under at each crossing. In the Chi-Rho page of the Book of Kells, made around the year 800, a band loops through the letters of the Chi symbol, crossing itself dozens of times while staying one continuous ribbon."
+  },
+  {
+   "type": "bullets",
+   "title": "Where the style came from",
+   "bullets": [
+    {
+     "term": "Interlace",
+     "text": "Interlace appeared in late Roman floor mosaics and in metalwork from the Mediterranean before it reached the British Isles"
+    },
+    {
+     "term": "Irish and Northumbrian",
+     "text": "Irish and Northumbrian workshops adapted it between the sixth and eighth centuries, combining it with spiral and animal motifs that already existed…"
+    },
+    {
+     "term": "decorative",
+     "text": "The style replaced earlier decorative bands made of separate geometric shapes with a flowing ribbon that has no end"
+    },
+    {
+     "term": "metalworkers",
+     "text": "It flourished in monasteries where scribes copied gospels and metalworkers made chalices and brooches"
+    }
+   ],
+   "src": "Where the style came from",
+   "narration": "Interlace appeared in late Roman floor mosaics and in metalwork from the Mediterranean before it reached the British Isles. Irish and Northumbrian workshops adapted it between the sixth and eighth centuries, combining it with spiral and animal motifs that already existed in local art."
+  },
+  {
+   "type": "bullets",
+   "title": "Real examples compared",
+   "bullets": [
+    {
+     "term": "Trinity College Dublin",
+     "text": "The Book of Kells, held at Trinity College Dublin, uses knotwork inside initial letters and around whole pages…"
+    },
+    {
+     "term": "British Library",
+     "text": "The Lindisfarne Gospels, now in the British Library in London, place interlace in carpet pages that stand between sections of text…"
+    },
+    {
+     "term": "Ireland",
+     "text": "The Tara Brooch, made in Ireland in the seventh or eighth century and now in the National Museum of Ireland in Dublin…"
+    },
+    {
+     "term": "material",
+     "text": "These objects differ in material and scale, but all treat the band as a line that never stops"
+    }
+   ],
+   "src": "Real examples compared",
+   "narration": "The Book of Kells, held at Trinity College Dublin, uses knotwork inside initial letters and around whole pages, with bands so fine they fill only a few millimetres."
+  },
+  {
+   "type": "bullets",
+   "title": "Misunderstandings and open questions",
+   "bullets": [
+    {
+     "term": "Celtic",
+     "text": "A Celtic knot is not a symbol with one fixed meaning; medieval manuscripts do not explain what the endlessness was meant to…"
+    },
+    {
+     "term": "Modern",
+     "text": "Modern books often claim the designs represent eternity or the Trinity, but those readings come from later interpretation, not from contemporary writers"
+    },
+    {
+     "term": "Scholars",
+     "text": "Scholars also disagree on whether the grid method was drawn freehand or measured with compasses and rulers, because no artist's manual survives"
+    },
+    {
+     "term": "convenience",
+     "text": "The knots were never used to fasten anything, and calling them knots is a modern convenience rather than a description of how…"
+    }
+   ],
+   "src": "Misunderstandings and open questions",
+   "narration": "A Celtic knot is not a symbol with one fixed meaning; medieval manuscripts do not explain what the endlessness was meant to say. Modern books often claim the designs represent eternity or the Trinity, but those readings come from later interpretation, not from contemporary writers."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A Celtic knot is an endless interlace of bands that cross over and under one another without beginning or end",
+    "The defining feature is a single continuous band that weaves over and under itself…",
+    "Artists begin with a grid of dots, then draw lines that connect the dots and pass alternately over and under at each…"
+   ],
+   "narration": "A Celtic knot is an endless interlace of bands that cross over and under one another without beginning or end. It belongs to medieval Insular art, made in Ireland and Britain between the seventh and ninth centuries."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:40",
+  "tries": 0,
+  "noquiz": true
+ }
+}

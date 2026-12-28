@@ -1,0 +1,28 @@
+{
+ "id": "traditional-sports-and-contests-gurning",
+ "title": "Gurning",
+ "path": [
+  "Traditional Sports and Contests",
+  "Animals, Water and Curious Contests",
+  "Gurning"
+ ],
+ "tier": "normal",
+ "markdown": "Gurning is a traditional contest in which competitors make the most distorted face they can, usually by thrusting the lower jaw forward and pulling the upper lip over the nose. The practice is strongest in northern England, where village fairs have held such contests for generations. The word itself is dialect, meaning to grimace or snarl.\n\n## The contest\n\nA gurning competition takes place on a stage or raised platform before a judge and an audience. Each competitor stands before a frame, often a horse collar or a wooden hoop, and holds the head through it while pulling the face into the most extreme expression possible. The usual trick is to jut the lower jaw forward and draw the upper lip up to cover the nose, sometimes with the help of fingers. Competitors have only a short time, often under a minute, to hold the expression while judges compare the distortion. The winner receives a small trophy or a modest cash prize, and the event is one attraction among many at a country show.\n\n## The Egremont Crab Fair\n\nThe best-known contest takes place at the Egremont Crab Fair in Cumbria, in north-west England. The fair dates to the thirteenth century, when the lord of the manor gave crab apples to the townspeople, and the gurning contest has been part of it since the nineteenth century. The event is held each September in the town of Egremont. Competitors enter classes for men, women and children, and the world champion is decided there. Peter Jackman won the men's title fifteen times between the 1970s and 1990s, while Tommy Mattinson has taken the title more than twenty times since the 1980s. The contest draws several thousand spectators to the town each year.\n\n## Faces and meaning\n\nParticipants say the contest is a piece of harmless fun and a test of natural ability rather than training. Some competitors can dislocate the jaw slightly or have a long upper lip, which makes the distortion easier, and they treat the event as a local skill like any other. Spectators laugh at the sight, but the mood is generally good-natured rather than mocking. Critics outside the region have called the spectacle cruel or demeaning, though those who take part reject that view and point out that no one is forced to compete. The event remains a point of local pride in Cumbria.\n\n## History and change\n\nGurning appears in English dialect records from the eighteenth century, though village contests may be older. The Egremont contest became a regular feature of the Crab Fair in the nineteenth century, when the fair also included wrestling, climbing a greasy pole and a parade of crab apples. In the twentieth century the contest spread to other agricultural shows in northern England, though none matched the size of Egremont. Television coverage in the 1970s brought the event to a wider audience, and some competitors began to practise in front of mirrors. The basic rules have changed little, and the contest still uses the same kind of horse collar at Egremont.\n\n## Present state\n\nThe Egremont Crab Fair still holds its gurning contest every September, and smaller contests occur at village fairs across Cumbria and neighbouring counties. The event has faced occasional criticism from animal-welfare campaigners because the frame used is a horse collar, though no animal is involved in the contest itself. Organisers say they keep the tradition alive for the community, not for tourists, although visitors are welcome. No national body governs the sport, and there is no formal protection for the event beyond its place in the local calendar.",
+ "related": [
+  "Olney Pancake Race",
+  "Egg Tapping",
+  "Tent Pegging",
+  "Charreada",
+  "Course Landaise",
+  "Naval Jousting"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/culture-practice",
+ "created": "2026-12-27 23:55:58",
+ "gate_problems": []
+}

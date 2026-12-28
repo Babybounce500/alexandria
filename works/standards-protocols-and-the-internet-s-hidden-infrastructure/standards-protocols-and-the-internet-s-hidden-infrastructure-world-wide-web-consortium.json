@@ -1,0 +1,24 @@
+{
+ "id": "standards-protocols-and-the-internet-s-hidden-infrastructure-world-wide-web-consortium",
+ "title": "World Wide Web Consortium",
+ "path": [
+  "Standards, Protocols and the Internet's Hidden Infrastructure",
+  "World Wide Web Consortium"
+ ],
+ "tier": "normal",
+ "markdown": "The World Wide Web Consortium is an international organisation that develops open standards for the World Wide Web. It was founded in 1994 by Tim Berners-Lee, who invented the Web at CERN in Geneva, Switzerland. The Consortium writes technical specifications that browsers, servers and authors follow so that pages work across devices and networks.\n\n## Members and how decisions are made\n\nThe Consortium is hosted by the Massachusetts Institute of Technology in the United States, the European Research Consortium for Informatics and Mathematics in France, Keio University in Japan and Beihang University in China. More than four hundred organisations belong to it, including technology companies, universities, government bodies and non-profit groups. Member staff propose work, debate drafts in public working groups and vote on whether to advance a specification. The director, Tim Berners-Lee, can approve a standard after consensus is reached. Participation is open to organisations that pay a membership fee, while individuals may join some public discussions without paying.\n\n## The standards process\n\nA proposal begins as a working draft, which anyone may read and comment on. It can move to candidate recommendation when implementations show that the technical design works in practice. After further testing and feedback, it becomes a proposed recommendation, and the Consortium's director may approve it as a W3C recommendation, the closest thing the Web has to an official standard. Recommendations are free to use and do not require a licence fee. The process can take years, because the Consortium wants several independent browsers or servers to implement each feature before it is declared stable.\n\n## Standards that shape everyday pages\n\nHypertext Markup Language defines the structure of a page, with elements such as headings, paragraphs and links. Cascading Style Sheets control how those elements look, including colours, fonts and layout. The Web Accessibility Initiative publishes the Web Content Accessibility Guidelines, which explain how to make pages usable for people who rely on screen readers or who cannot use a mouse. The first version of those guidelines appeared in 1999, and a second edition followed in 2008. These specifications are written in precise technical language so that browser makers can implement them the same way.\n\n## Cases where the Consortium mattered\n\nIn the late 1990s, competing browser makers added their own tags and scripts, so the same page could look different in each program. W3C recommendations for HTML and CSS gave authors a shared target, which made pages more predictable. When mobile phones began to browse the Web, the Consortium published mobile web best practices so that pages could adapt to small screens and touch input. Its work on web fonts allowed designers to use typefaces beyond the few installed on most computers, while its accessibility standards have been written into public procurement rules in several countries.\n\n## Criticism and open questions\n\nSome critics say the process favours large companies that can afford membership and staff time, while smaller groups and individual developers have less influence. Others argue that the standards move too slowly for a fast-changing technology, or that browser makers sometimes implement features before the Consortium finishes the specification. The Consortium responds that its open drafts and public comment periods let anyone take part, and that careful review prevents incompatible versions from splitting the Web. Whether a single standards body can keep pace with the platform remains an open question.",
+ "related": [
+  "World Wide Web",
+  "Web browser",
+  "Web 2.0"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-28 00:42:41",
+ "gate_problems": []
+}

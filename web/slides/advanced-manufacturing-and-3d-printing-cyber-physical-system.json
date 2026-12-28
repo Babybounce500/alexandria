@@ -1,0 +1,177 @@
+{
+ "v": 1,
+ "id": "advanced-manufacturing-and-3d-printing-cyber-physical-system",
+ "title": "Cyber-physical system",
+ "hook": "A cyber-physical system tightly couples computing with physical processes",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Cyber-physical system",
+   "text": "A cyber-physical system tightly couples computing with physical processes",
+   "src": "",
+   "narration": "A cyber-physical system tightly couples computing with physical processes. Sensors measure the world, computers act on those measurements, and actuators change the world in response."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "cyber-physical",
+     "text": "A cyber-physical system tightly couples computing with physical processes"
+    },
+    {
+     "term": "Sensors",
+     "text": "Sensors measure the world, computers act on those measurements, and actuators change the world in response"
+    },
+    {
+     "term": "consequences",
+     "text": "Unlike an ordinary computer program, its output has direct physical consequences, and unlike a purely mechanical system…"
+    },
+    {
+     "term": "twenty-first",
+     "text": "The term emerged in engineering and computer science in the early twenty-first century to describe this integration"
+    }
+   ],
+   "src": "",
+   "narration": "A cyber-physical system tightly couples computing with physical processes. Sensors measure the world, computers act on those measurements, and actuators change the world in response."
+  },
+  {
+   "type": "bullets",
+   "title": "Sensors, computers and actuators",
+   "bullets": [
+    {
+     "term": "cyber-physical",
+     "text": "A cyber-physical system follows a loop that repeats many times each second"
+    },
+    {
+     "term": "Sensors",
+     "text": "Sensors convert physical quantities such as temperature, pressure, position or acceleration into electrical signals"
+    },
+    {
+     "term": "actuators",
+     "text": "A computer reads those signals, runs a model or a control rule, and sends commands to actuators"
+    },
+    {
+     "term": "Actuators",
+     "text": "Actuators are devices that produce motion or force, such as motors, valves or brakes"
+    }
+   ],
+   "src": "Sensors, computers and actuators",
+   "narration": "A cyber-physical system follows a loop that repeats many times each second. Sensors convert physical quantities such as temperature, pressure, position or acceleration into electrical signals."
+  },
+  {
+   "type": "bullets",
+   "title": "A car brake as one example",
+   "bullets": [
+    {
+     "term": "measures",
+     "text": "When a driver presses the brake pedal in a modern car, a sensor measures how far the pedal has moved"
+    },
+    {
+     "term": "calculates",
+     "text": "A computer receives that signal and calculates how much braking force each wheel needs"
+    },
+    {
+     "term": "actuators",
+     "text": "It then commands actuators at each wheel to clamp the brake pads against the discs"
+    },
+    {
+     "term": "wheel-speed",
+     "text": "While the car slows, wheel-speed sensors keep reporting back, and the computer adjusts the pressure dozens of times per second to prevent…"
+    }
+   ],
+   "src": "A car brake as one example",
+   "narration": "When a driver presses the brake pedal in a modern car, a sensor measures how far the pedal has moved. A computer receives that signal and calculates how much braking force each wheel needs."
+  },
+  {
+   "type": "bullets",
+   "title": "Where the idea came from",
+   "bullets": [
+    {
+     "term": "American",
+     "text": "The term cyber-physical system entered formal use through American research programmes in the early twenty-first century…"
+    },
+    {
+     "term": "mid-twentieth",
+     "text": "It built on older fields such as control engineering, which dates to the mid-twentieth century, and on embedded computing…"
+    },
+    {
+     "term": "What",
+     "text": "What it added was the idea that computation and physics are not separate layers but one system"
+    },
+    {
+     "term": "Earlier",
+     "text": "Earlier automated factory lines often ran on fixed sequences with little feedback; cyber-physical systems treat the physical process and the software as…"
+    }
+   ],
+   "src": "Where the idea came from",
+   "narration": "The term cyber-physical system entered formal use through American research programmes in the early twenty-first century, particularly work supported by the National Science Foundation. It built on older fields such as control engineering, which dates to the mid-twentieth century, and on embedded computing, in which processors are built into machines rather than sitting on desks."
+  },
+  {
+   "type": "bullets",
+   "title": "Real systems in use",
+   "bullets": [
+    {
+     "term": "position",
+     "text": "In a car factory, robotic arms weld body panels while vision cameras check the position of each part"
+    },
+    {
+     "term": "If",
+     "text": "If a panel is out of place, the robot adjusts its path before welding continues"
+    },
+    {
+     "term": "transmission",
+     "text": "In a power grid, sensors across transmission lines report frequency and voltage to control centres…"
+    },
+    {
+     "term": "intensive-care",
+     "text": "In an intensive-care ward, monitors track a patient's heart rate and blood oxygen, and infusion pumps adjust drug doses in response"
+    }
+   ],
+   "src": "Real systems in use",
+   "narration": "In a car factory, robotic arms weld body panels while vision cameras check the position of each part. If a panel is out of place, the robot adjusts its path before welding continues."
+  },
+  {
+   "type": "bullets",
+   "title": "Open questions and misunderstandings",
+   "bullets": [
+    {
+     "term": "cyber-physical",
+     "text": "A cyber-physical system is not simply a computer connected to a machine"
+    },
+    {
+     "term": "computation",
+     "text": "The defining feature is the tight, continuous feedback between computation and physical change"
+    },
+    {
+     "term": "Security",
+     "text": "Security is a major concern, because a fault in the software can damage equipment or endanger people rather than only losing data"
+    },
+    {
+     "term": "Researchers",
+     "text": "Researchers also disagree about how much autonomy such systems should have, especially when a delay in human approval could cause harm but…"
+    }
+   ],
+   "src": "Open questions and misunderstandings",
+   "narration": "A cyber-physical system is not simply a computer connected to a machine. The defining feature is the tight, continuous feedback between computation and physical change."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A cyber-physical system tightly couples computing with physical processes",
+    "A cyber-physical system follows a loop that repeats many times each second",
+    "When a driver presses the brake pedal in a modern car, a sensor measures how far the pedal has moved"
+   ],
+   "narration": "A cyber-physical system tightly couples computing with physical processes. Sensors measure the world, computers act on those measurements, and actuators change the world in response."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:30",
+  "tries": 0,
+  "noquiz": true
+ }
+}

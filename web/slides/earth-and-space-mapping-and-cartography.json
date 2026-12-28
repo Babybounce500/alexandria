@@ -1,0 +1,161 @@
+{
+ "v": 1,
+ "id": "earth-and-space-mapping-and-cartography",
+ "title": "Mapping and Cartography",
+ "hook": "Maps translate the three-dimensional surface of the Earth onto two-dimensional media using projections, symbols, and scales.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "History",
+   "bullets": [
+    {
+     "term": "Age of Exploration",
+     "text": "The Age of Exploration from the fifteenth to seventeenth centuries increased demand for accurate sea charts."
+    },
+    {
+     "term": "national mapping agencies",
+     "text": "National mapping agencies emerged in the eighteenth and nineteenth centuries."
+    }
+   ],
+   "src": "History",
+   "narration": "Early maps appear in several ancient civilizations, and cartography has evolved over time. The Age of Exploration from the fifteenth to seventeenth centuries increased demand for accurate sea charts. National mapping agencies emerged in the eighteenth and nineteenth centuries to conduct systematic topographic surveys."
+  },
+  {
+   "type": "compare",
+   "title": "Map Projections and Scale",
+   "columns": [
+    {
+     "head": "Mercator",
+     "points": [
+      "The Mercator projection preserves angles and directions",
+      "It greatly exaggerates the size of regions near the poles"
+     ]
+    },
+    {
+     "head": "Scale",
+     "points": [
+      "Scale expresses the ratio between distance on a map and distance on the ground",
+      "Large-scale maps show small areas in great detail"
+     ]
+    }
+   ],
+   "src": "Map Projections and Scale",
+   "narration": "Because the Earth is approximately spherical, representing its surface on a flat sheet requires a map projection. The Mercator projection preserves angles and directions, which helps navigation. Scale expresses the ratio between distance on a map and distance on the ground. Large-scale maps show small areas in great detail."
+  },
+  {
+   "type": "bullets",
+   "title": "Surveying and Data Collection",
+   "bullets": [
+    {
+     "term": "surveying",
+     "text": "Traditional land surveying uses instruments such as the theodolite, level, and total station."
+    },
+    {
+     "term": "hydrographic surveying",
+     "text": "Hydrographic surveying measures water depths and seabed features using echo sounders and sonar."
+    },
+    {
+     "term": "remote sensing",
+     "text": "Remote sensing collects information without direct contact, primarily through aerial photography and satellite imagery."
+    }
+   ],
+   "src": "Surveying and Data Collection",
+   "narration": "Cartographic data originates from field surveying and remote sensing. Traditional land surveying uses instruments such as the theodolite, level, and total station. Hydrographic surveying produces nautical charts for safe navigation. Remote sensing collects information without direct contact."
+  },
+  {
+   "type": "process",
+   "title": "Cartographic Design",
+   "steps": [
+    {
+     "head": "Generalization",
+     "text": "Cartographers use generalization to simplify complex reality according to the map scale and intent."
+    },
+    {
+     "head": "Symbols",
+     "text": "Point symbols represent cities or wells, lines depict roads, rivers, or boundaries."
+    },
+    {
+     "head": "Hierarchy",
+     "text": "Color, line weight, typography, and visual hierarchy guide the reader attention."
+    }
+   ],
+   "src": "Cartographic Design",
+   "narration": "Effective map design balances clarity, accuracy, and visual communication. Cartographers use generalization to simplify complex reality. Point symbols represent discrete features such as cities or wells. Color, line weight, typography, and visual hierarchy guide the reader."
+  },
+  {
+   "type": "list",
+   "title": "Geographic Information Systems",
+   "items": [
+    {
+     "label": "Vector data",
+     "text": "Vector data is composed of points, lines, and polygons."
+    },
+    {
+     "label": "Raster data",
+     "text": "Raster data is composed of grid cells or pixels."
+    },
+    {
+     "label": "Web mapping",
+     "text": "Web mapping platforms deliver interactive maps through browsers and applications."
+    }
+   ],
+   "src": "Geographic Information Systems",
+   "narration": "Geographic information systems integrate spatial data with attribute information in digital environments. GIS software stores geographic features as vector data or as raster data. Web mapping platforms deliver interactive maps through browsers and applications."
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "Mercator developed a projection that represents rhumb lines as straight lines, aiding ocean navigation.",
+   "src": "Map Projections and Scale",
+   "narration": "Gerardus Mercator developed a new projection during the Age of Exploration. The projection represents rhumb lines as straight lines. The property aided ocean navigation, which is why the projection matters for sea charts."
+  },
+  {
+   "type": "bullets",
+   "title": "Applications",
+   "bullets": [
+    {
+     "term": "topographic maps",
+     "text": "Topographic maps show elevation and landforms for hiking, engineering, and land-use planning."
+    },
+    {
+     "term": "thematic maps",
+     "text": "Thematic maps illustrate social and economic patterns, such as disease distribution or voting results."
+    },
+    {
+     "term": "nautical charts",
+     "text": "Nautical charts and aeronautical charts provide information for marine and air navigation."
+    }
+   ],
+   "src": "Applications",
+   "narration": "Maps support navigation, urban planning, environmental management, disaster response, and national defense. Topographic maps show elevation and landforms for hiking and engineering. Thematic maps illustrate social and economic patterns. Nautical charts provide depths, hazards, and routes for navigation."
+  },
+  {
+   "type": "quiz",
+   "question": "Every map projection distorts at least which properties?",
+   "choices": [
+    "area, shape, direction, or distance",
+    "color only",
+    "scale bars only"
+   ],
+   "answer": "Every projection distorts at least one property: area, shape, direction, or distance.",
+   "src": "Map Projections and Scale",
+   "narration": "Because the Earth is approximately spherical, a flat map must use a projection. Every projection distorts at least one property. The properties are area, shape, direction, or distance. The right projection depends on the purpose of the map."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Cartography is the science, art, and technique of making maps.",
+    "Every projection distorts at least one property of the Earth surface.",
+    "Digital cartography has shifted map production from manual drafting to database-driven workflows."
+   ],
+   "narration": "Cartography is the science, art, and technique of making maps. Every projection distorts at least one property of the Earth surface. Digital cartography has shifted map production from manual drafting to database-driven workflows, so modern maps rely on digital data."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:42",
+  "tries": 1
+ }
+}

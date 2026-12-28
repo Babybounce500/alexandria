@@ -1,0 +1,27 @@
+{
+ "id": "robotics-and-autonomous-systems-asimo",
+ "title": "ASIMO",
+ "path": [
+  "Robotics and Autonomous Systems",
+  "ASIMO"
+ ],
+ "tier": "normal",
+ "markdown": "ASIMO is a humanoid robot built by Honda Motor Company between 1986 and 2011. Standing about 130 centimetres tall, it walked on two legs, climbed stairs and recognised faces and voices. It was designed to move through spaces made for people and to serve as a research platform for robot mobility.\n\n## From legs to walking\n\nHonda began bipedal research in 1986 with E0, a machine that walked slowly on flat ground. E1 through E3 improved balance and speed, while P1, P2 and P3 added an upper body, arms and a backpack power supply. P3, completed in 1997, stood 160 centimetres tall and weighed 130 kilograms. ASIMO, first shown in October 2000, was smaller at 120 centimetres and 52 kilograms, with a torso, head, two arms and two legs. Honda engineers chose this size so the robot could operate at human height without dominating a room.\n\n## How it moved\n\nEach leg had six joints driven by electric motors, giving ASIMO control over the hip, knee and ankle on both sides. A gyroscope and an accelerometer measured tilt and acceleration hundreds of times per second, and a computer adjusted foot placement and body posture to keep the centre of mass over its support foot. Early versions walked at about 0.25 metres per second; later models reached roughly 2.7 kilometres per hour and could run at up to 6 kilometres per hour. ASIMO climbed stairs by shifting its weight onto one leg, lifting the other, and placing the foot on the next step while keeping its torso level. It could turn in place and walk on uneven surfaces within limits.\n\n## Seeing and responding\n\nTwo cameras in the head gave ASIMO stereo vision, letting it judge distance and recognise registered faces. Microphones picked up voice commands and located the direction of a speaker. It could follow a person, shake hands, carry a tray and respond to gestures such as a raised hand. Honda demonstrated ASIMO at motor shows, science museums and the company's headquarters in Wako, Saitama Prefecture. In 2011 an updated version could work alongside other ASIMO units, avoiding obstacles and coordinating tasks without a central controller.\n\n## What it was for\n\nHonda never sold ASIMO as a product. It remained a research machine intended to develop balance, vision and human–robot interaction for future devices. Engineers said the walking technology could one day help walking aids, prosthetic limbs and robots that work in homes or disaster areas. Public appearances made ASIMO one of the most recognised robots in the world, but its cost and complexity kept it out of everyday use. Honda ended development in 2011 and shifted resources to other mobility projects, including the walking assist device and the Honda Robotics research group.\n\n## Successors and the field\n\nASIMO's public retirement did not end humanoid research. Boston Dynamics' Atlas, introduced in 2013, performs dynamic movements such as backflips and parkour, while SoftBank's Pepper, launched in 2014, focuses on social interaction rather than walking. Tesla's Optimus, announced in 2021, aims at factory and household tasks. Open-source robot operating systems and cheaper sensors now let smaller teams build legged robots that would have been impossible in ASIMO's era. ASIMO's lasting contribution was showing that a machine could walk, climb and interact in human spaces without a tether or an operator at every step.",
+ "related": [
+  "Humanoid robot",
+  "Robot",
+  "Robot locomotion",
+  "Legged robot",
+  "Human–robot interaction",
+  "Atlas (robot)"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-28 00:44:03",
+ "gate_problems": []
+}

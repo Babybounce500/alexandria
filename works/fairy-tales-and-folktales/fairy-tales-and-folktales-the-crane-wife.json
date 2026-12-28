@@ -1,0 +1,28 @@
+{
+ "id": "fairy-tales-and-folktales-the-crane-wife",
+ "title": "The Crane Wife",
+ "path": [
+  "Fairy Tales and Folktales",
+  "Tales",
+  "The Crane Wife"
+ ],
+ "tier": "normal",
+ "markdown": "The Crane Wife is a Japanese folktale about a poor man who marries a woman who is secretly a crane. She weaves cloth from her own feathers in a locked room, but her husband's curiosity breaks the taboo and she flies away. The story is known in many regions of Japan and has been recorded in collections of folk narratives since the early twentieth century.\n\n## A poor man and a wounded bird\n\nA man finds a crane caught in a trap or shot with an arrow, nurses it back to health and sets it free. Soon afterwards a woman comes to his house and asks to marry him. She is poor like him, but she offers to weave cloth that he can sell. The couple live in a small house, often in a mountain village, and the man is usually described as a sailmaker or a maker of straw goods. The woman agrees to work only on one condition: her husband must never watch her while she weaves.\n\n## The forbidden room\n\nShe produces cloth of extraordinary beauty, and the man sells it for a good price. Neighbours grow curious, and the husband's desire to know the secret overcomes his promise. He peeks through a crack or opens the door and sees a crane plucking its own feathers and weaving them into the fabric. Each thread costs the bird feathers and blood. Because he has seen her true form, the spell is broken. She puts on her crane feathers, sometimes after folding herself into a bird shape, and leaves through the window or the roof, never to return.\n\n## Recorded versions\n\nFolklorists collected the tale in the early twentieth century. Kunio Yanagita included variants in his studies of Japanese folk narrative, and Keigo Seki's Folktales of Japan, published in 1963, prints several regional versions under the crane-wife type. In some tellings the wife returns once to leave a final piece of cloth; in others she leaves a child behind who folds paper cranes. The motif index classifies the story as a supernatural marriage tale in which a bird-woman repays a kindness and is lost through a broken taboo.\n\n## Meaning and retellings\n\nReaders have taken the tale as a warning against curiosity and greed, and as a story about the hidden cost of beautiful things. The cloth stands for labour that consumes the maker, and the locked room for a boundary between the human and animal worlds. Modern picture books and stage versions retell it for children, often softening the ending. The image of weaving feathers in secret has also appeared in poetry and music outside Japan.",
+ "related": [
+  "The Fisherman and His Wife",
+  "Feather",
+  "Weaving and Textiles",
+  "Urashima Tarō",
+  "The Tale of the Bamboo Cutter",
+  "Rumpelstiltskin"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/work-text",
+ "created": "2026-12-27 23:46:06",
+ "gate_problems": []
+}

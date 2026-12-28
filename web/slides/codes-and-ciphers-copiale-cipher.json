@@ -1,0 +1,155 @@
+{
+ "v": 1,
+ "id": "codes-and-ciphers-copiale-cipher",
+ "title": "Copiale Cipher",
+ "hook": "The Copiale Cipher is a German manuscript of about one hundred pages, written in the eighteenth century and decoded in 2011",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Copiale Cipher",
+   "text": "The Copiale Cipher is a German manuscript of about one hundred pages, written in the eighteenth century and decoded in 2011",
+   "src": "",
+   "narration": "The Copiale Cipher is a German manuscript of about one hundred pages, written in the eighteenth century and decoded in 2011. Its pages mix Roman letters with abstract symbols, and its text names a secret society called the Oculisten."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "German",
+     "text": "The Copiale Cipher is a German manuscript of about one hundred pages, written in the eighteenth century and decoded in 2011"
+    },
+    {
+     "term": "Roman",
+     "text": "Its pages mix Roman letters with abstract symbols, and its text names a secret society called the Oculisten"
+    },
+    {
+     "term": "ophthalmology",
+     "text": "The decipherment revealed the group's rituals and its interest in ophthalmology"
+    }
+   ],
+   "src": "",
+   "narration": "The Copiale Cipher is a German manuscript of about one hundred pages, written in the eighteenth century and decoded in 2011. Its pages mix Roman letters with abstract symbols, and its text names a secret society called the Oculisten."
+  },
+  {
+   "type": "bullets",
+   "title": "The manuscript and its contents",
+   "bullets": [
+    {
+     "term": "green-embroidered",
+     "text": "The codex runs to roughly one hundred pages and is bound in gold- and green-embroidered green silk"
+    },
+    {
+     "term": "Roman",
+     "text": "Its text combines ninety abstract symbols with Roman letters in upper and lower case"
+    },
+    {
+     "term": "manuscript",
+     "text": "The opening pages show an engraving of a man and a woman, and the manuscript ends with a page of musical notation"
+    },
+    {
+     "term": "German",
+     "text": "It is written in German, though the cipher alphabet disguises the language"
+    }
+   ],
+   "src": "The manuscript and its contents",
+   "narration": "The codex runs to roughly one hundred pages and is bound in gold- and green-embroidered green silk. Its text combines ninety abstract symbols with Roman letters in upper and lower case."
+  },
+  {
+   "type": "bullets",
+   "title": "The society it describes",
+   "bullets": [
+    {
+     "term": "Oculisten",
+     "text": "The decoded text names the Oculisten, a German secret society whose name means oculists or eye doctors"
+    },
+    {
+     "term": "initiation",
+     "text": "The document records initiation ceremonies in which a candidate is asked to read a blank sheet of paper…"
+    },
+    {
+     "term": "ophthalmology",
+     "text": "The society appears to have valued ophthalmology both as a practical skill and as a metaphor for enlightenment"
+    },
+    {
+     "term": "authorities",
+     "text": "Its members also discussed the censorship of books and the need to protect knowledge from state and church authorities"
+    }
+   ],
+   "src": "The society it describes",
+   "narration": "The decoded text names the Oculisten, a German secret society whose name means oculists or eye doctors. The document records initiation ceremonies in which a candidate is asked to read a blank sheet of paper, after which the master performs a symbolic operation on the candidate's eye."
+  },
+  {
+   "type": "bullets",
+   "title": "The team that broke it",
+   "bullets": [
+    {
+     "term": "Kevin Knight",
+     "text": "The cipher was solved by Kevin Knight of the University of Southern California's Information Sciences Institute…"
+    },
+    {
+     "term": "transcribed",
+     "text": "The team transcribed the entire manuscript by hand, then used computer programs to test which symbols stood for which letters"
+    },
+    {
+     "term": "Roman",
+     "text": "They found that the Roman letters were nulls, or meaningless filler, while the abstract symbols carried the message"
+    },
+    {
+     "term": "Upper-case Roman",
+     "text": "Upper-case Roman letters marked the start of new words"
+    }
+   ],
+   "src": "The team that broke it",
+   "narration": "The cipher was solved by Kevin Knight of the University of Southern California's Information Sciences Institute, working with Beata Megyesi and Christiane Schaefer of Uppsala University in Sweden."
+  },
+  {
+   "type": "bullets",
+   "title": "What the decoded text says",
+   "bullets": [
+    {
+     "term": "initiation",
+     "text": "The plain text begins with the society's rules and moves through initiation rites, including the symbolic eye operation performed with a needle"
+    },
+    {
+     "term": "candidate's",
+     "text": "It describes the candidate's progress through degrees and the oaths taken by members"
+    },
+    {
+     "term": "complaint",
+     "text": "The text also contains a defence of free inquiry and a complaint that rulers suppress useful knowledge"
+    },
+    {
+     "term": "Scholars",
+     "text": "Scholars of secret societies welcomed the result, though some noted that a single manuscript cannot represent the whole of German eighteenth-century Enlightenment…"
+    }
+   ],
+   "src": "What the decoded text says",
+   "narration": "The plain text begins with the society's rules and moves through initiation rites, including the symbolic eye operation performed with a needle. It describes the candidate's progress through degrees and the oaths taken by members."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The decipherment was announced in ____.",
+   "answer": "2011 - The decipherment was announced in 2011",
+   "src": "The team that broke it",
+   "narration": "The cipher was solved by Kevin Knight of the University of Southern California's Information Sciences Institute, working with Beata Megyesi and Christiane Schaefer of Uppsala University in Sweden."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Copiale Cipher is a German manuscript of about one hundred pages, written in the eighteenth century and decoded in 2011",
+    "The codex runs to roughly one hundred pages and is bound in gold- and green-embroidered green silk",
+    "The decoded text names the Oculisten, a German secret society whose name means oculists or eye doctors"
+   ],
+   "narration": "The Copiale Cipher is a German manuscript of about one hundred pages, written in the eighteenth century and decoded in 2011. Its pages mix Roman letters with abstract symbols, and its text names a secret society called the Oculisten."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:22",
+  "tries": 0
+ }
+}

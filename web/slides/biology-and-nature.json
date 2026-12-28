@@ -1,0 +1,144 @@
+{
+ "v": 1,
+ "id": "biology-and-nature",
+ "title": "Biology and Nature",
+ "hook": "Biology and nature encompass the scientific study of living organisms and the physical world in which they exist.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Life sciences and biological organization",
+   "bullets": [
+    {
+     "term": "cells",
+     "text": "Represent the basic structural and functional units of life."
+    },
+    {
+     "term": "populations",
+     "text": "Comprise groups of individuals of the same species in a given area."
+    },
+    {
+     "term": "ecosystems",
+     "text": "Integrate living communities with nonliving components such as soil, water, and atmosphere."
+    }
+   ],
+   "src": "Life sciences and biological organization",
+   "narration": "Biology is organized into hierarchical levels of complexity. Cells represent the basic structural and functional units of life. Populations comprise groups of individuals of the same species in a given area. Ecosystems integrate living communities with nonliving components such as soil, water, and atmosphere."
+  },
+  {
+   "type": "definition",
+   "title": "Genetics and evolution",
+   "term": "evolution",
+   "text": "Explains the change in heritable traits of biological populations over successive generations.",
+   "src": "Genetics and evolution",
+   "narration": "Genetics studies heredity and the variation of inherited characteristics. Genes, composed of DNA sequences, carry instructions for the development of organisms. Evolution explains the change in heritable traits of biological populations over successive generations. Natural selection, genetic drift, mutation, and gene flow contribute to evolutionary change."
+  },
+  {
+   "type": "list",
+   "title": "Ecology and environmental interactions",
+   "items": [
+    {
+     "label": "Abiotic factors",
+     "text": "Such as temperature, light, water, and nutrient availability, influence the distribution of species."
+    },
+    {
+     "label": "Biotic interactions",
+     "text": "Include predation, competition, mutualism, commensalism, and parasitism."
+    },
+    {
+     "label": "Food webs",
+     "text": "Energy flows through them, beginning with primary producers that use photosynthesis."
+    }
+   ],
+   "src": "Ecology and environmental interactions",
+   "narration": "Ecology examines the relationships between organisms and their physical surroundings. Abiotic factors such as temperature, light, water, and nutrient availability influence the distribution and abundance of species. Biotic interactions include predation, competition, mutualism, commensalism, and parasitism. Energy flows through food webs beginning with primary producers."
+  },
+  {
+   "type": "bullets",
+   "title": "Classification and biodiversity",
+   "bullets": [
+    {
+     "term": "binomial nomenclature",
+     "text": "Assigns each species a two-part scientific name."
+    },
+    {
+     "term": "ranks",
+     "text": "Include domain, kingdom, phylum, class, order, family, genus, and species."
+    },
+    {
+     "term": "biodiversity",
+     "text": "The variety of life at genetic, species, and ecosystem levels."
+    }
+   ],
+   "src": "Classification and biodiversity",
+   "narration": "Biological classification organizes living things into a hierarchical system of taxa. The binomial nomenclature system assigns each species a two-part scientific name. Current estimates suggest millions of species exist, though many remain undescribed. Biodiversity refers to the variety of life at genetic, species, and ecosystem levels."
+  },
+  {
+   "type": "bullets",
+   "title": "Human relationships with the natural world",
+   "bullets": [
+    {
+     "term": "Agriculture",
+     "text": "Relies on the domestication of plants and animals."
+    },
+    {
+     "term": "Conservation biology",
+     "text": "Addresses the protection and restoration of species, habitats, and ecosystems."
+    },
+    {
+     "term": "protected areas",
+     "text": "Among the strategies used to maintain biodiversity and ecological function."
+    }
+   ],
+   "src": "Human relationships with the natural world",
+   "narration": "Humans are part of natural systems and depend on biological resources for survival. Agriculture relies on the domestication of plants and animals. Conservation biology addresses the protection and restoration of species, habitats, and ecosystems. Protected areas, habitat corridors, and species recovery programs help maintain biodiversity."
+  },
+  {
+   "type": "bullets",
+   "title": "Methods and scientific practice",
+   "bullets": [
+    {
+     "term": "Field studies",
+     "text": "Document organisms in their natural settings."
+    },
+    {
+     "term": "laboratory experiments",
+     "text": "Isolate variables under controlled conditions."
+    },
+    {
+     "term": "peer review",
+     "text": "Central to establishing reliable knowledge in biology."
+    }
+   ],
+   "src": "Methods and scientific practice",
+   "narration": "Biological research employs observation, experimentation, modeling, and comparative analysis. Field studies document organisms in their natural settings. Laboratory experiments isolate variables under controlled conditions. Peer review and reproducibility are central to establishing reliable knowledge."
+  },
+  {
+   "type": "quiz",
+   "question": "Agriculture relies on which process applied to plants and animals?",
+   "choices": [
+    "domestication",
+    "fossilization",
+    "hybridization"
+   ],
+   "answer": "The domestication of plants and animals.",
+   "src": "Human relationships with the natural world",
+   "narration": "Agriculture relies on the domestication of plants and animals, while fisheries and forestry draw on wild populations. Humans depend on biological resources for survival. The question asks which process agriculture depends upon."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "biology studies living organisms while nature refers to the physical world",
+    "ecosystems integrate living communities with soil, water, and atmosphere",
+    "evolution explains the change in heritable traits over successive generations"
+   ],
+   "narration": "Biology and nature encompass the scientific study of living organisms and the physical world. Ecosystems integrate living communities with nonliving components. Evolution explains the change in heritable traits of populations over generations. Peer review and reproducibility are central to reliable biological knowledge."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:40",
+  "tries": 1
+ }
+}

@@ -2,106 +2,86 @@
  "v": 1,
  "id": "antiquity-alexander-the-great-and-the-hellenistic-world",
  "title": "Alexander the Great and the Hellenistic World",
- "hook": "In little more than a decade Alexander conquered the Persian Empire and extended Macedonian rule from Greece and Egypt to the Indus River.",
+ "hook": "Alexander the Great built an empire in little more than a decade, and the Greek culture it carried spread across the Near East.",
  "slides": [
   {
    "type": "keyfacts",
    "title": "At a glance",
    "facts": [
     {
-     "value": "356 BCE",
-     "label": "Alexander born in Pella"
+     "value": "336",
+     "label": "Alexander became king of Macedon, following Philip's assassination"
     },
     {
-     "value": "336 BCE",
-     "label": "became king of Macedon"
+     "value": "334",
+     "label": "Alexander crossed the Hellespont into Asia Minor"
     },
     {
-     "value": "323 BCE",
-     "label": "died in Babylon"
-    },
-    {
-     "value": "30 BCE",
-     "label": "Hellenistic period conventionally ended"
-    }
-   ]
-  },
-  {
-   "type": "bullets",
-   "title": "Early life and accession",
-   "bullets": [
-    {
-     "term": "Alexander",
-     "text": "born in Pella in 356 BCE, son of Philip II and Olympias."
-    },
-    {
-     "term": "Aristotle",
-     "text": "educated Alexander at Mieza in rhetoric, literature, medicine, and natural philosophy."
-    },
-    {
-     "term": "Philip II",
-     "text": "reformed the Macedonian army around the phalanx armed with the sarissa and Companion cavalry."
-    },
-    {
-     "term": "League of Corinth",
-     "text": "recognized Alexander as hegemon after Philip's assassination in 336 BCE."
+     "value": "323",
+     "label": "Alexander died in Babylon"
     }
    ],
-   "src": "Early life and accession"
+   "narration": "Alexander the Great was king of Macedon from 336 BCE until his death in 323 BCE. In 334 BCE he crossed the Hellespont into Asia Minor. His campaigns spread Greek language, institutions, and artistic forms across the Near East and Central Asia."
   },
   {
    "type": "timeline",
-   "title": "Conquest of the Persian Empire",
+   "title": "Early life and accession",
    "events": [
     {
-     "when": "334 BCE",
-     "what": "crossed the Hellespont into Asia Minor and won at the Granicus River."
+     "when": "356 BCE",
+     "what": "Alexander was born in Pella, the capital of Macedon"
     },
     {
-     "when": "333 BCE",
-     "what": "defeated Darius III in person at Issus."
+     "when": "338 BCE",
+     "what": "Alexander commanded cavalry at the Battle of Chaeronea"
     },
     {
-     "when": "332 BCE",
-     "what": "captured Tyre after a siege of seven months and entered Egypt."
-    },
-    {
-     "when": "331 BCE",
-     "what": "defeated Darius III at Gaugamela near modern Mosul in Iraq."
-    },
-    {
-     "when": "327 BCE",
-     "what": "controlled the eastern satrapies of the former Persian Empire."
+     "when": "336 BCE",
+     "what": "After Philip's assassination, Alexander secured the throne"
     }
    ],
-   "src": "Conquest of the Persian Empire"
+   "src": "Early life and accession",
+   "narration": "Alexander was born in Pella, the capital of Macedon, in 356 BCE. He commanded cavalry at the Battle of Chaeronea in 338 BCE. After Philip's assassination in 336 BCE, Alexander secured the throne and eliminated rival claimants."
   },
   {
    "type": "process",
-   "title": "Campaigns in India and return",
+   "title": "Conquest of the Persian Empire",
    "steps": [
     {
-     "head": "Hydaspes",
-     "text": "in 326 BCE Alexander defeated King Porus in the Punjab region."
+     "head": "Granicus",
+     "text": "Alexander won his first major victory against Persian satraps at the Granicus River."
     },
     {
-     "head": "Hyphasis",
-     "text": "the exhausted army refused to march farther east, so Alexander turned back."
+     "head": "Issus",
+     "text": "In 333 BCE he defeated Darius III in person at Issus."
     },
     {
-     "head": "Gedrosia",
-     "text": "the army marched through Gedrosia and suffered severe losses from heat and lack of water."
-    },
-    {
-     "head": "Susa",
-     "text": "forces reunited in 324 BCE for mass marriages and training of Persian youths called Epigoni."
-    },
-    {
-     "head": "Babylon",
-     "text": "Alexander died in 323 BCE after a brief illness, leaving no undisputed adult heir."
+     "head": "Gaugamela",
+     "text": "The decisive confrontation with Darius III occurred at Gaugamela in 331 BCE."
     }
    ],
-   "src": "Campaigns in India and return"
+   "src": "Conquest of the Persian Empire",
+   "narration": "The conquest of the Persian Empire happened in stages. Alexander won his first major victory at the Granicus River. In 333 BCE he defeated Darius III in person at Issus. The decisive confrontation with Darius occurred at Gaugamela in 331 BCE."
+  },
+  {
+   "type": "bullets",
+   "title": "Campaigns in India and return",
+   "bullets": [
+    {
+     "term": "Hydaspes",
+     "text": "In 326 BCE Alexander defeated King Porus at the Battle of the Hydaspes."
+    },
+    {
+     "term": "Hyphasis",
+     "text": "His exhausted army refused to march farther east at the Hyphasis River."
+    },
+    {
+     "term": "Susa",
+     "text": "The forces reunited at Susa in 324 BCE, where Persian nobles were integrated."
+    }
+   ],
+   "src": "Campaigns in India and return",
+   "narration": "In 326 BCE Alexander defeated King Porus at the Battle of the Hydaspes. His exhausted army then refused to march farther east at the Hyphasis River. The forces reunited at Susa in 324 BCE."
   },
   {
    "type": "list",
@@ -109,85 +89,89 @@
    "items": [
     {
      "label": "Ptolemaic Kingdom",
-     "text": "ruled Egypt and parts of the Levant from Alexandria."
+     "text": "Ruled Egypt and parts of the Levant from Alexandria."
     },
     {
      "label": "Seleucid Empire",
-     "text": "controlled Mesopotamia, Syria, and Iran at its greatest extent."
+     "text": "Controlled Mesopotamia, Syria, and Iran at its greatest extent."
     },
     {
      "label": "Antigonid dynasty",
-     "text": "ruled Macedon and parts of Greece."
-    },
-    {
-     "label": "Attalid kingdom of Pergamon",
-     "text": "a smaller kingdom in western Anatolia."
-    },
-    {
-     "label": "Greco-Bactrian and Indo-Greek kingdoms",
-     "text": "located in Central Asia and the Indian subcontinent."
+     "text": "Ruled Macedon and parts of Greece."
     }
    ],
-   "src": "Hellenistic kingdoms"
+   "src": "Hellenistic kingdoms",
+   "narration": "After the empire divided, several major dynasties emerged. The Ptolemaic Kingdom ruled Egypt and parts of the Levant from Alexandria. The Seleucid Empire controlled Mesopotamia, Syria, and Iran at its greatest extent. The Antigonid dynasty ruled Macedon and parts of Greece."
+  },
+  {
+   "type": "compare",
+   "title": "Culture and society",
+   "columns": [
+    {
+     "head": "Art",
+     "points": [
+      "Sculptors portrayed realistic individuals, including old people and children",
+      "Idealized royal portraits continued alongside them"
+     ]
+    },
+    {
+     "head": "Science",
+     "points": [
+      "Euclid worked in Alexandria on geometry",
+      "Eratosthenes calculated the circumference of the Earth"
+     ]
+    }
+   ],
+   "src": "Culture and society",
+   "narration": "Hellenistic culture combined Greek forms with Egyptian, Persian, Babylonian, and Indian elements. Sculptors portrayed realistic individuals alongside idealized royal portraits. In science, Euclid worked in Alexandria on geometry, while Eratosthenes calculated the circumference of the Earth."
   },
   {
    "type": "bullets",
-   "title": "Culture and society",
+   "title": "Legacy",
    "bullets": [
     {
+     "term": "Rome",
+     "text": "Rome eventually conquered the Hellenistic states, including Macedon in 168 BCE."
+    },
+    {
      "term": "Koine Greek",
-     "text": "became the common language of government, trade, and high culture."
+     "text": "Greek became the common language of government and trade in this form."
     },
     {
-     "term": "Library of Alexandria",
-     "text": "was supported by royal patronage along with the Mouseion research institution."
-    },
-    {
-     "term": "Stoicism",
-     "text": "Epicureanism, and Skepticism flourished as Hellenistic philosophy schools."
-    },
-    {
-     "term": "Serapis",
-     "text": "combined Greek and Egyptian attributes and was promoted by the Ptolemies."
+     "term": "Roman elites",
+     "text": "Roman elites adopted Greek language, literature, and artistic models."
     }
    ],
-   "src": "Culture and society"
-  },
-  {
-   "type": "callout",
-   "variant": "didyouknow",
-   "text": "The Pharos lighthouse at Alexandria was counted among the Seven Wonders of the Ancient World.",
-   "src": "Culture and society"
+   "src": "Legacy",
+   "narration": "Alexander's conquests created a framework that endured for centuries. Rome eventually conquered the Hellenistic states, including Macedon in 168 BCE. Roman elites adopted Greek language, literature, and artistic models, so the Hellenistic world shaped later Western civilization."
   },
   {
    "type": "quiz",
-   "question": "What happened to Alexander's empire after his death in 323 BCE?",
+   "question": "Where did Alexander the Great die?",
    "choices": [
-    "It passed intact to his son Alexander IV",
-    "It fragmented through the Wars of the Diadochi",
-    "It was immediately conquered by Rome",
-    "It was divided equally among his Greek allies"
+    "in Babylon",
+    "in Alexandria",
+    "in Pella"
    ],
-   "answer": "His generals, the Diadochi, initially ruled as regents, but the empire soon fragmented through the Wars of the Diadochi.",
-   "src": "Campaigns in India and return"
+   "answer": "Alexander died in Babylon in 323 BCE after a brief illness.",
+   "src": "Campaigns in India and return",
+   "narration": "This question checks where Alexander died. Alexander died in Babylon in 323 BCE after a brief illness. He left no undisputed adult heir, and his generals later fought the Wars of the Diadochi over the empire."
   },
   {
    "type": "summary",
    "title": "Take away",
    "points": [
-    "Alexander built an empire from Greece to the Indus in little more than a decade.",
-    "His conquests launched the Hellenistic period and spread Greek culture eastward.",
-    "After his death his generals split the empire into Hellenistic kingdoms that shaped Rome and later Western civilization."
-   ]
+    "Alexander's campaigns spread Greek language and institutions across the Near East.",
+    "His generals divided the empire into Hellenistic kingdoms.",
+    "Roman elites carried Hellenistic culture into the Roman Empire."
+   ],
+   "narration": "Alexander's campaigns spread Greek language and institutions across the Near East. His generals divided the empire into Hellenistic kingdoms. Roman elites carried Hellenistic culture into the Roman Empire and later Western civilization."
   }
  ],
  "generator": {
   "mode": "ai",
-  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-  "created": "2026-12-27 15:11:33",
-  "tries": 1,
-  "warnings": [
-   "Abschnitt ohne Folie: Legacy (src muss die Abschnittsueberschrift sein)"
-  ]
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:15:53",
+  "tries": 1
  }
 }

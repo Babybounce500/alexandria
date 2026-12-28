@@ -1,0 +1,25 @@
+{
+ "id": "materials-of-the-modern-world-mycelium-based-materials",
+ "title": "Mycelium-Based Materials",
+ "path": [
+  "Materials of the Modern World",
+  "Smart and Special",
+  "Mycelium-Based Materials"
+ ],
+ "tier": "normal",
+ "markdown": "Mycelium-based materials are grown from the thread-like root network of fungi, bound together with agricultural waste into foam-like panels and packaging. The living mycelium digests the loose plant matter and knits it into a solid mass, which is then dried to stop growth. The result is a lightweight, biodegradable material used mainly as a substitute for polystyrene foam.\n\n## From mushroom farm to building block\n\nMycelium is the vegetative body of a fungus, made of fine filaments called hyphae that spread through soil or wood. In production, growers mix mycelium spores with chopped corn stalks, hemp hurds or sawdust, then pack the blend into a mould. The hyphae grow through the loose particles and fuse them into a continuous structure over several days. Once the shape is firm, the material is heated or dried to kill the fungus and prevent spores from forming. The finished panel contains no synthetic glue and can be composted after use.\n\n## How the growth process works\n\nA clean substrate is essential because moulds and bacteria compete with the chosen fungus. Producers sterilise the plant waste with steam, cool it, and add a pure culture of a species such as Ganoderma lucidum or Trametes versicolor. The trays are kept dark and humid at roughly twenty-five degrees Celsius while the network expands. When the mycelium has consumed the available nutrients and filled the mould, the block is removed and baked at about eighty degrees Celsius. The heat ends biological activity and fixes the dimensions, so the product will not keep growing in a warehouse or a shipping container.\n\n## Packaging and construction cases\n\nEcovative Design, based in Green Island, New York, grew mycelium packaging for Dell and IKEA to cushion electronics and furniture during shipping. The company says its product breaks down in garden soil within weeks, unlike expanded polystyrene, which can persist for decades. In the Netherlands, the Growing Pavilions project used mycelium panels as interior wall cladding for a temporary exhibition structure in 2019. The panels were framed in timber and covered with a bio-based coating to resist moisture. Both cases show that the material can carry light loads and insulate against heat, but it is not yet strong enough for structural beams or load-bearing walls.\n\n## Limits and open questions\n\nMycelium products absorb water unless they are coated or treated, which restricts their use outdoors or in damp conditions. Compressive strength is far below that of concrete or engineered wood, so current applications are mainly insulation, acoustic panels and protective packaging. Production time is measured in days rather than minutes, and scaling up requires sterile facilities and steady supplies of clean agricultural waste. Researchers are testing whether different fungal species or hot-pressing can make the material denser and more water-resistant, but no standard test method or building code yet covers mycelium panels.\n\n## Why it matters now\n\nPackaging waste makes up a large share of household rubbish, and polystyrene foam is rarely recycled because it is bulky and cheap to replace. A grown alternative can be made near farms where crop residues are already available, cutting transport costs. The material also stores carbon drawn from the atmosphere by the plants that became the substrate. It is not a replacement for every plastic or foam, but it offers a compostable option for single-use packaging and short-lived interior fittings.",
+ "related": [
+  "Materials of the Modern World",
+  "Materials Science",
+  "Materials and Manufacturing",
+  "Kraft Paper",
+  "Cob (Material)"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 23:16:04",
+ "gate_problems": []
+}

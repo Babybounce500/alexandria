@@ -1,0 +1,26 @@
+{
+ "id": "data-visualisation-and-diagrams-mareys-train-schedule",
+ "title": "Marey's Train Schedule",
+ "path": [
+  "Data Visualisation and Diagrams",
+  "Famous Graphics",
+  "Marey's Train Schedule"
+ ],
+ "tier": "normal",
+ "markdown": "Marey's Train Schedule is a graphic made by Étienne-Jules Marey in 1885 to show train movements on the Paris–Lyon line. Instead of listing departure and arrival times in rows, Marey drew slanted lines across a grid whose vertical axis marked stations and whose horizontal axis marked hours. Each line traced one train's progress, so crossings showed where trains met or passed one another. The diagram is now regarded as an early example of a space–time chart.\n\n## A physiologist turns to railways\n\nÉtienne-Jules Marey was a French physician and physiologist who studied movement in animals and humans. In the 1880s he used photography to record birds in flight and people walking, breaking motion into separate frames. His interest in measuring change over time led him to railway traffic, where delays and collisions were a growing problem as the French network expanded. Marey published the diagram in 1885 in a book on graphical methods, alongside other charts of temperature and pulse. He was not a railway official, and the graphic was a proposal rather than an operating tool used by a company.\n\n## How the diagram works\n\nThe vertical axis lists stations along the route from Paris to Lyon, including Dijon and other stops, while the horizontal axis marks the hours of the day. Each train is represented by a straight slanted line: the line begins at the station and hour of departure and ends at the station and hour of arrival. The slope shows speed, with steeper lines meaning faster travel. Where two lines cross, the trains are at the same station at the same time, which made meetings and potential conflicts easy to see. Marey used different slopes and positions to distinguish express trains from slower services, and he drew the grid so that a reader could follow any single train from start to finish without reading a table.\n\n## What it revealed\n\nMarey's graphic made delays visible as gaps or kinks in otherwise straight lines, and it showed how one late train could block another at a shared station. Because every train occupied the same shared space, the diagram revealed bottlenecks that a list of timetables would hide. Marey argued that such a chart could help schedulers space departures so that fast and slow trains did not collide. The method did not require exact data for every minute; it worked with scheduled times and could be redrawn when the timetable changed. Railway historians note that French companies did not widely adopt the chart at once, and its influence on later operating practice remains unclear.\n\n## Later use and place in graphics\n\nThe same idea reappeared in other countries under names such as train graph or string diagram, and railway planners in the twentieth century used similar charts to work out timetables and track use. In the history of data visualisation, Marey's chart is often discussed together with Charles Joseph Minard's flow maps, since both men turned movement into lines on paper and both worked in France in the nineteenth century. The diagram is an early example of encoding two variables—station and time—with position, and of using slope to represent speed. Original copies are held in French library collections, though the exact copy most often reproduced is not always identified.",
+ "related": [
+  "Minard's Map of Napoleon's Russian Campaign",
+  "Priestley's Chart of Biography",
+  "Du Bois's Data Portraits",
+  "Tableau de l'Économie Française",
+  "Nightingale's Rose Diagram",
+  "Warming Stripes"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/work-text",
+ "created": "2026-12-27 23:18:35",
+ "gate_problems": []
+}

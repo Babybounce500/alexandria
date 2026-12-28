@@ -1,0 +1,169 @@
+{
+ "v": 1,
+ "id": "food-farming-and-home-home-repair",
+ "title": "Home Repair",
+ "hook": "Home repair is the practice of maintaining, restoring, or improving the structural and functional elements of a residential building",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Home Repair",
+   "text": "Home repair is the practice of maintaining, restoring, or improving the structural and functional elements of a residential building",
+   "src": "",
+   "narration": "Home repair is the practice of maintaining, restoring, or improving the structural and functional elements of a residential building. It encompasses tasks ranging from minor fixes, such as replacing a faucet washer, to major projects, such as repairing a roof or replacing electrical wiring."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Home",
+     "text": "Home repair is the practice of maintaining, restoring, or improving the structural and functional elements of a residential building"
+    },
+    {
+     "term": "encompasses",
+     "text": "It encompasses tasks ranging from minor fixes, such as replacing a faucet washer, to major projects…"
+    },
+    {
+     "term": "Homeowners",
+     "text": "Homeowners may perform repairs themselves or hire licensed tradespeople, depending on the complexity of the work and local building regulations"
+    },
+    {
+     "term": "Regular",
+     "text": "Regular maintenance is generally intended to prevent more extensive damage and preserve the value of the property"
+    }
+   ],
+   "src": "",
+   "narration": "Home repair is the practice of maintaining, restoring, or improving the structural and functional elements of a residential building. It encompasses tasks ranging from minor fixes, such as replacing a faucet washer, to major projects, such as repairing a roof or replacing electrical wiring."
+  },
+  {
+   "type": "bullets",
+   "title": "Common Categories of Repair",
+   "bullets": [
+    {
+     "term": "Home",
+     "text": "Home repairs are typically grouped by the building system involved"
+    },
+    {
+     "term": "Plumbing",
+     "text": "Plumbing repairs address leaks, clogged drains, running toilets, and malfunctioning water heaters, often requiring pipe wrenches, plumber’s tape…"
+    },
+    {
+     "term": "Electrical",
+     "text": "Electrical repairs include replacing outlets, light switches, circuit breakers, and faulty wiring…"
+    },
+    {
+     "term": "Carpentry",
+     "text": "Carpentry repairs cover damaged doors, windows, flooring, drywall, and cabinetry, using materials like wood filler, joint compound, nails, and screws"
+    }
+   ],
+   "src": "Common Categories of Repair",
+   "narration": "Home repairs are typically grouped by the building system involved. Plumbing repairs address leaks, clogged drains, running toilets, and malfunctioning water heaters, often requiring pipe wrenches, plumber’s tape, and replacement valves or seals."
+  },
+  {
+   "type": "bullets",
+   "title": "Tools and Materials",
+   "bullets": [
+    {
+     "term": "screwdrivers",
+     "text": "A basic home repair toolkit commonly includes a hammer, screwdrivers, adjustable wrench, pliers, tape measure, level, utility knife, and cordless drill"
+    },
+    {
+     "term": "Materials",
+     "text": "Materials frequently kept on hand include caulk, wood glue, epoxy, sandpaper, paint, replacement fasteners, and patching compounds"
+    },
+    {
+     "term": "Safety",
+     "text": "Safety equipment such as work gloves, safety glasses, dust masks, and knee pads is used to reduce the risk of injury"
+    },
+    {
+     "term": "specialized",
+     "text": "For specialized tasks, homeowners may rent or purchase equipment such as pipe cutters, stud finders, moisture meters, or drain snakes"
+    }
+   ],
+   "src": "Tools and Materials",
+   "narration": "A basic home repair toolkit commonly includes a hammer, screwdrivers, adjustable wrench, pliers, tape measure, level, utility knife, and cordless drill. Materials frequently kept on hand include caulk, wood glue, epoxy, sandpaper, paint, replacement fasteners, and patching compounds."
+  },
+  {
+   "type": "bullets",
+   "title": "Do-It-Yourself versus Professional Services",
+   "bullets": [
+    {
+     "term": "instructional",
+     "text": "Many minor repairs are performed by homeowners without professional assistance, supported by instructional manuals, online guides, and hardware store workshops"
+    },
+    {
+     "term": "Tasks",
+     "text": "Tasks involving structural changes, gas lines, main electrical panels, or significant plumbing alterations often require a licensed contractor and may be subject…"
+    },
+    {
+     "term": "Hiring",
+     "text": "Hiring professionals typically involves obtaining estimates, verifying credentials, and signing a contract that specifies the scope of work, materials, timeline…"
+    }
+   ],
+   "src": "Do-It-Yourself versus Professional Services",
+   "narration": "Many minor repairs are performed by homeowners without professional assistance, supported by instructional manuals, online guides, and hardware store workshops. Tasks involving structural changes, gas lines, main electrical panels, or significant plumbing alterations often require a licensed contractor and may be subject to permit requirements and inspections by local building authorities."
+  },
+  {
+   "type": "bullets",
+   "title": "Maintenance and Prevention",
+   "bullets": [
+    {
+     "term": "Preventive",
+     "text": "Preventive maintenance aims to reduce the frequency and cost of repairs"
+    },
+    {
+     "term": "Common",
+     "text": "Common practices include inspecting roofs and gutters seasonally, testing smoke and carbon monoxide detectors, servicing heating and cooling systems annually…"
+    },
+    {
+     "term": "Addressing",
+     "text": "Addressing small issues promptly, such as a dripping faucet or a loose shingle, can prevent secondary damage like mold growth, wood rot…"
+    }
+   ],
+   "src": "Maintenance and Prevention",
+   "narration": "Preventive maintenance aims to reduce the frequency and cost of repairs. Common practices include inspecting roofs and gutters seasonally, testing smoke and carbon monoxide detectors, servicing heating and cooling systems annually, checking for water leaks under sinks and around appliances, and sealing cracks in foundations or exterior walls."
+  },
+  {
+   "type": "bullets",
+   "title": "Safety and Regulations",
+   "bullets": [
+    {
+     "term": "Home",
+     "text": "Home repair work carries risks including falls from ladders, electrical shock, exposure to dust or mold, and injury from power tools"
+    },
+    {
+     "term": "Older",
+     "text": "Older homes may contain lead-based paint or asbestos insulation, which require specialized abatement procedures and should not be disturbed without proper training…"
+    },
+    {
+     "term": "Local",
+     "text": "Local building codes establish standards for electrical, plumbing, structural, and mechanical work…"
+    },
+    {
+     "term": "Homeowners",
+     "text": "Homeowners undertaking repairs are generally responsible for ensuring compliance with applicable codes and for obtaining any necessary approvals before work begins"
+    }
+   ],
+   "src": "Safety and Regulations",
+   "narration": "Home repair work carries risks including falls from ladders, electrical shock, exposure to dust or mold, and injury from power tools. Older homes may contain lead-based paint or asbestos insulation, which require specialized abatement procedures and should not be disturbed without proper training and containment."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Home repair is the practice of maintaining, restoring, or improving the structural and functional elements of a residential building",
+    "Home repairs are typically grouped by the building system involved",
+    "A basic home repair toolkit commonly includes a hammer, screwdrivers, adjustable wrench, pliers, tape measure, level, utility knife, and cordless drill"
+   ],
+   "narration": "Home repair is the practice of maintaining, restoring, or improving the structural and functional elements of a residential building. It encompasses tasks ranging from minor fixes, such as replacing a faucet washer, to major projects, such as repairing a roof or replacing electrical wiring."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:36",
+  "tries": 0,
+  "noquiz": true
+ }
+}

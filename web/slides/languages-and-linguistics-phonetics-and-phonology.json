@@ -1,0 +1,201 @@
+{
+ "v": 1,
+ "id": "languages-and-linguistics-phonetics-and-phonology",
+ "title": "Phonetics and Phonology",
+ "hook": "Phonetics and phonology are two branches of linguistics concerned with the sounds of human language",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Phonetics and Phonology",
+   "text": "Phonetics and phonology are two branches of linguistics concerned with the sounds of human language",
+   "src": "",
+   "narration": "Phonetics and phonology are two branches of linguistics concerned with the sounds of human language. Phonetics studies the physical properties of speech sounds, including how they are produced by the vocal tract, transmitted through the air, and perceived by the ear."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Phonetics",
+     "text": "Phonetics and phonology are two branches of linguistics concerned with the sounds of human language"
+    },
+    {
+     "term": "Phonetics",
+     "text": "Phonetics studies the physical properties of speech sounds, including how they are produced by the vocal tract, transmitted through the air…"
+    },
+    {
+     "term": "Phonology",
+     "text": "Phonology examines how sounds function within a particular language or languages, focusing on the abstract systems and patterns that govern sound organization"
+    },
+    {
+     "term": "Together",
+     "text": "Together, these fields describe both the material substance of speech and the structural rules that distinguish meaningful sound units in language"
+    }
+   ],
+   "src": "",
+   "narration": "Phonetics and phonology are two branches of linguistics concerned with the sounds of human language. Phonetics studies the physical properties of speech sounds, including how they are produced by the vocal tract, transmitted through the air, and perceived by the ear."
+  },
+  {
+   "type": "bullets",
+   "title": "Articulatory phonetics",
+   "bullets": [
+    {
+     "term": "Articulatory",
+     "text": "Articulatory phonetics investigates how speech sounds are produced by movements of the tongue, lips, jaw, velum, and larynx"
+    },
+    {
+     "term": "Sounds",
+     "text": "Sounds are classified by place of articulation, such as bilabial, alveolar, velar, or glottal, and by manner of articulation, such as stop…"
+    },
+    {
+     "term": "Voicing",
+     "text": "Voicing, determined by whether the vocal folds vibrate during production, distinguishes pairs such as English /s/ and /z/"
+    },
+    {
+     "term": "Airstream",
+     "text": "Airstream mechanisms include pulmonic egressive airflow, used in most languages, as well as ejectives, implosives…"
+    }
+   ],
+   "src": "Articulatory phonetics",
+   "narration": "Articulatory phonetics investigates how speech sounds are produced by movements of the tongue, lips, jaw, velum, and larynx. Sounds are classified by place of articulation, such as bilabial, alveolar, velar, or glottal, and by manner of articulation, such as stop, fricative, nasal, or approximant."
+  },
+  {
+   "type": "bullets",
+   "title": "Acoustic and auditory phonetics",
+   "bullets": [
+    {
+     "term": "Acoustic",
+     "text": "Acoustic phonetics analyzes the physical properties of sound waves, including frequency, amplitude, and duration…"
+    },
+    {
+     "term": "Auditory",
+     "text": "Auditory phonetics studies how the ear and auditory system receive and process speech signals"
+    },
+    {
+     "term": "transitions",
+     "text": "The two fields are closely linked because acoustic properties such as voice onset time and formant transitions provide cues that listeners use…"
+    },
+    {
+     "term": "Speech",
+     "text": "Speech perception is not purely categorical; listeners compensate for coarticulation, speaker variation, and background noise when recognizing sounds"
+    }
+   ],
+   "src": "Acoustic and auditory phonetics",
+   "narration": "Acoustic phonetics analyzes the physical properties of sound waves, including frequency, amplitude, and duration, often using spectrograms to visualize formants and other spectral features. Auditory phonetics studies how the ear and auditory system receive and process speech signals."
+  },
+  {
+   "type": "bullets",
+   "title": "Phonemes and allophones",
+   "bullets": [
+    {
+     "term": "Phonology",
+     "text": "Phonology posits the phoneme as an abstract unit that can distinguish meaning in a given language"
+    },
+    {
+     "term": "differentiate",
+     "text": "In English, the sounds /p/ and /b/ are separate phonemes because they differentiate words such as pat and bat"
+    },
+    {
+     "term": "Allophones",
+     "text": "Allophones are context-dependent realizations of a single phoneme"
+    },
+    {
+     "term": "English",
+     "text": "For example, English /p/ is aspirated in pin but unaspirated in spin; these variants do not change word meaning and are perceived…"
+    }
+   ],
+   "src": "Phonemes and allophones",
+   "narration": "Phonology posits the phoneme as an abstract unit that can distinguish meaning in a given language. In English, the sounds /p/ and /b/ are separate phonemes because they differentiate words such as pat and bat."
+  },
+  {
+   "type": "bullets",
+   "title": "Phonological processes and rules",
+   "bullets": [
+    {
+     "term": "Phonological",
+     "text": "Phonological processes describe how sounds change in particular environments"
+    },
+    {
+     "term": "Assimilation",
+     "text": "Assimilation occurs when one sound becomes more like a neighboring sound, as in English input often pronounced as imput"
+    },
+    {
+     "term": "Dissimilation",
+     "text": "Dissimilation makes neighboring sounds less alike"
+    },
+    {
+     "term": "Deletion",
+     "text": "Deletion removes sounds, as in casual pronunciations of police as plees"
+    }
+   ],
+   "src": "Phonological processes and rules",
+   "narration": "Phonological processes describe how sounds change in particular environments. Assimilation occurs when one sound becomes more like a neighboring sound, as in English input often pronounced as imput."
+  },
+  {
+   "type": "bullets",
+   "title": "Suprasegmental features",
+   "bullets": [
+    {
+     "term": "Suprasegmental",
+     "text": "Suprasegmental features operate over stretches of speech larger than individual segments"
+    },
+    {
+     "term": "Tone",
+     "text": "Tone uses pitch to distinguish lexical or grammatical meaning, as in Mandarin Chinese or Yoruba"
+    },
+    {
+     "term": "Stress",
+     "text": "Stress marks certain syllables as more prominent, affecting vowel quality and duration in languages such as English and Spanish"
+    },
+    {
+     "term": "Intonation",
+     "text": "Intonation contours signal sentence type, focus, and pragmatic meaning"
+    }
+   ],
+   "src": "Suprasegmental features",
+   "narration": "Suprasegmental features operate over stretches of speech larger than individual segments. Tone uses pitch to distinguish lexical or grammatical meaning, as in Mandarin Chinese or Yoruba."
+  },
+  {
+   "type": "bullets",
+   "title": "Major theoretical frameworks",
+   "bullets": [
+    {
+     "term": "Phonological",
+     "text": "Phonological theory has developed through several frameworks"
+    },
+    {
+     "term": "Structuralist",
+     "text": "Structuralist phonemics, associated with the Prague School and American structuralism, emphasized biuniqueness and contrastive distribution"
+    },
+    {
+     "term": "Generative",
+     "text": "Generative phonology, introduced in the mid-twentieth century, proposed ordered rules deriving surface forms from underlying representations"
+    },
+    {
+     "term": "Autosegmental",
+     "text": "Autosegmental phonology represented tones and other features on independent tiers"
+    }
+   ],
+   "src": "Major theoretical frameworks",
+   "narration": "Phonological theory has developed through several frameworks. Structuralist phonemics, associated with the Prague School and American structuralism, emphasized biuniqueness and contrastive distribution. Generative phonology, introduced in the mid-twentieth century, proposed ordered rules deriving surface forms from underlying representations."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Phonetics and phonology are two branches of linguistics concerned with the sounds of human language",
+    "Articulatory phonetics investigates how speech sounds are produced by movements of the tongue, lips, jaw, velum, and larynx",
+    "Acoustic phonetics analyzes the physical properties of sound waves, including frequency, amplitude, and duration…"
+   ],
+   "narration": "Phonetics and phonology are two branches of linguistics concerned with the sounds of human language. Phonetics studies the physical properties of speech sounds, including how they are produced by the vocal tract, transmitted through the air, and perceived by the ear."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:42",
+  "tries": 0,
+  "noquiz": true
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "id": "artificial-intelligence-ai-foundations-history-of-artificial-intellige",
+ "title": "History of Artificial Intelligence",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T16:46:08Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/History_of_artificial_intelligence",
+ "wikipediaTitle": "History of artificial intelligence",
+ "file": "File:Glen Beck and Betty Snyder program the ENIAC in building 328 at the Ballistic Research Laboratory.jpg",
+ "w": 960,
+ "h": 734,
+ "license": "Public domain",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg/960px-Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "",
+ "usageTerms": "Public domain",
+ "author": "Unknown author",
+ "credit": "U.S. Army Photo",
+ "description": "ENIAC (Electronic Numerical Integrator And Computer) in Philadelphia, Pennsylvania. Glen Beck (background) and Betty Snyder (foreground) program the ENIAC in building 328 at the Ballistic Research Laboratory (BRL).",
+ "date": "circa 1947date QS:P,+1947-00-00T00:00:00Z/9,P1480,Q5727902 to 1955",
+ "attributionRequired": "false",
+ "attributionText": "Foto/Bild: Unknown author, Public domain, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg",
+ "origW": 1340,
+ "origH": 1024,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:330-PSA-80-60 (USN 710739) (20897323365).jpg",
+   "w": 960,
+   "h": 751,
+   "license": "Public domain",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/330-PSA-80-60_%28USN_710739%29_%2820897323365%29.jpg/960px-330-PSA-80-60_%28USN_710739%29_%2820897323365%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/1/1a/330-PSA-80-60_%28USN_710739%29_%2820897323365%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "",
+   "usageTerms": "Public domain",
+   "author": "National Museum of the U.S. Navy",
+   "credit": "330-PSA-80-60 (USN 710739)",
+   "description": "330-PSA-80-60 (USN 710739): Experimental Machine Able To Identify Letters of Alphabet Announced By Navy. This photo shows the Mark I Perceptron, an experimental machine which can be trained to automatically identify objects or patterns, such as letters of the alphabet. Originated by Dr. Frank Rosenblatt, a psychologist who is in charge of the program at Cornell Aeronautical Laboratory, Buffalo, Ne",
+   "date": "2015-08-25 10:52",
+   "attributionRequired": "false",
+   "attributionText": "Foto/Bild: National Museum of the U.S. Navy, Public domain, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:330-PSA-80-60_(USN_710739)_(20897323365).jpg",
+   "origW": 2836,
+   "origH": 2220,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Al-jazari robots.jpg",
+   "reason": "unter 400 px Breite",
+   "license": "Public domain"
+  }
+ ]
+}

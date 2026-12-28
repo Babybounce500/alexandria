@@ -1,0 +1,164 @@
+{
+ "v": 1,
+ "id": "fishes-and-ichthyology-megamouth-shark",
+ "title": "Megamouth Shark",
+ "hook": "A shark more than four metres long was hauled up off Hawaii in 1976, unknown to science until then.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1976",
+     "label": "year first found alive off Hawaii"
+    },
+    {
+     "value": "five metres",
+     "label": "maximum length given in the text"
+    },
+    {
+     "value": "one tonne",
+     "label": "maximum weight given in the text"
+    },
+    {
+     "value": "three",
+     "label": "living plankton-eating sharks including this one"
+    },
+    {
+     "value": "150 metres",
+     "label": "depth reached by a tagged animal off California"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "The discovery",
+   "events": [
+    {
+     "when": "15 November 1976",
+     "what": "Navy research ship hauled up a shark off Oahu, Hawaii"
+    },
+    {
+     "when": "1976",
+     "what": "megamouth shark first found alive off Hawaii"
+    },
+    {
+     "when": "1983",
+     "what": "scientists described it as a new genus, species and family"
+    }
+   ],
+   "src": "The discovery"
+  },
+  {
+   "type": "bullets",
+   "title": "Body and feeding",
+   "bullets": [
+    {
+     "term": "mouth",
+     "text": "contains hundreds of tiny hook-shaped teeth that may hold prey against gill rakers"
+    },
+    {
+     "term": "silvery band",
+     "text": "runs along the jaws and may reflect faint light to lure prey"
+    },
+    {
+     "term": "feeding",
+     "text": "swims slowly with jaws open to strain tiny prey from the sea"
+    },
+    {
+     "term": "vertical migration",
+     "text": "thought to follow krill rising at night and sinking by day"
+    }
+   ],
+   "src": "Body and feeding"
+  },
+  {
+   "type": "list",
+   "title": "Where it lives and how it moves",
+   "items": [
+    {
+     "label": "Oceans",
+     "text": "recorded in the Atlantic, Pacific and Indian Oceans, usually far from land"
+    },
+    {
+     "label": "Speed",
+     "text": "swims at about one to two kilometres per hour"
+    },
+    {
+     "label": "Movement",
+     "text": "soft flabby body and large oily liver suggest it drifts rather than chases prey"
+    },
+    {
+     "label": "Places",
+     "text": "sightings from Japan, Taiwan, the Philippines, South Africa, Ecuador and California"
+    }
+   ],
+   "src": "Where it lives and how it moves"
+  },
+  {
+   "type": "bullets",
+   "title": "What is known and what is not",
+   "bullets": [
+    {
+     "term": "records",
+     "text": "fewer than a hundred confirmed records exist, most of them dead animals"
+    },
+    {
+     "term": "breeding",
+     "text": "scientists do not know how often it breeds or whether it gives birth to live young"
+    },
+    {
+     "term": "conservation",
+     "text": "listed as least concern, but the rating rests on almost nothing being known about its numbers"
+    }
+   ],
+   "src": "What is known and what is not"
+  },
+  {
+   "type": "bullets",
+   "title": "People and the shark",
+   "bullets": [
+    {
+     "term": "fisheries",
+     "text": "has no value in fisheries and is almost never targeted"
+    },
+    {
+     "term": "museums",
+     "text": "several specimens are kept in museums and research collections"
+    },
+    {
+     "term": "discovery",
+     "text": "showed large ocean animals could still remain unknown in the late twentieth century"
+    }
+   ],
+   "src": "People and the shark"
+  },
+  {
+   "type": "quiz",
+   "question": "Why is the megamouth shark placed in its own family?",
+   "choices": [
+    "Because it shares no close features with other known sharks",
+    "Because it lives in all three oceans",
+    "Because it weighs up to one tonne",
+    "Because it swims with its mouth open"
+   ],
+   "answer": "It shares no close features with other known sharks, so it had to be placed in a group of its own.",
+   "src": "The discovery"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The megamouth is a rare deep-water filter feeder first found alive in 1976.",
+    "It swims slowly with its mouth open to strain tiny prey from the sea.",
+    "Fewer than a hundred confirmed records exist, so much about its life remains unknown."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:01:39",
+  "tries": 2
+ }
+}

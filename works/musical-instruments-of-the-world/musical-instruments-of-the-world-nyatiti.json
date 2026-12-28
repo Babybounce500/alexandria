@@ -1,0 +1,27 @@
+{
+ "id": "musical-instruments-of-the-world-nyatiti",
+ "title": "Nyatiti",
+ "path": [
+  "Musical Instruments of the World",
+  "Strings",
+  "Nyatiti"
+ ],
+ "tier": "normal",
+ "markdown": "The nyatiti is an eight-stringed bowl lyre played by the Luo people around Lake Victoria in western Kenya. Its resonator is a hollowed gourd covered with cowhide, and the player holds it against the chest while singing. It is the instrument most closely identified with Luo musical identity.\n\n## Body and strings\n\nThe resonator is made from a dried gourd whose opening is covered with cowhide, stretched tight and fastened around the rim. Two wooden arms rise from the bowl and support a crossbar from which eight strings hang down to a bridge on the skin. The strings are traditionally made from animal sinew or plant fibre, though nylon fishing line is common now. The player plucks or strums the strings with the right hand while the left hand dampens or stops them. A metal ring worn on the right thumb strikes the strings, adding a sharp attack. The instrument is held against the chest, so the player's body acts as part of the soundbox.\n\n## How it sounds\n\nThe eight strings are tuned to a scale used in Luo song, and the player usually sings while playing. The strings are arranged so that some sound open while others are stopped by the left hand, allowing melody and a drone to sound together. The cowhide face gives the instrument a dry, wooden tone that carries well outdoors. Players often wear a cluster of metal bells on the right ankle, and the bells mark the beat as the player steps. The combination of voice, lyre and bells makes a complete performance by one person. The sound is quiet enough for a small gathering but clear enough to carry the words of a song.\n\n## Players and occasions\n\nThe nyatiti is associated with the Luo community around the shores of Lake Victoria, particularly in what is now Siaya and Homa Bay counties. Historically, skilled players were praised at weddings, funerals and gatherings where they sang about family history, praise and social comment. A player who could accompany his own singing was respected as both musician and storyteller. The instrument was mainly played by men, though this has changed in recent decades. Because it is portable and needs no amplification, it suited travel between homesteads and markets.\n\n## Change and continuity\n\nIn the mid-twentieth century, radio and recorded music brought guitar bands and foreign styles to western Kenya, and the nyatiti lost some of its place at public events. Some players adapted by adding pickups or playing alongside electric instruments. Others kept the older form, teaching younger musicians in villages and in Nairobi. The instrument remains a mark of Luo identity, and recordings from the mid-twentieth century preserve the styles of older masters. New players now learn it in schools and cultural groups, so it survives both as a living instrument and as a symbol of heritage.",
+ "related": [
+  "Banjo",
+  "Harp",
+  "Lute",
+  "Zither",
+  "Lijerica"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:37:04",
+ "gate_problems": []
+}

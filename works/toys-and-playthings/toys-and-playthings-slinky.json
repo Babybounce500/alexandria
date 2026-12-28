@@ -1,0 +1,26 @@
+{
+ "id": "toys-and-playthings-slinky",
+ "title": "Slinky",
+ "path": [
+  "Toys and Playthings",
+  "Moving Toys",
+  "Slinky"
+ ],
+ "tier": "normal",
+ "markdown": "The Slinky is a helical spring toy that can travel down a flight of stairs by flipping end over end. It was invented in Philadelphia in 1943 by Richard James, a naval engineer who had been working on springs to stabilize sensitive instruments aboard ships. Its defining feature is the way a simple coil converts gravity into a continuous walking motion.\n\n## How the spring moves\n\nA Slinky is a long, thin coil of spring steel, usually about two and a half inches in diameter when at rest and roughly eighty feet of wire when straightened out. When the top end is held still and the bottom end rests on a lower step, gravity pulls the lower coils downward while the upper coils remain supported. The spring stretches, then contracts as the lower end lands on the next step, and the whole coil flips forward. Each step repeats the cycle, so the toy appears to walk down the stairs without a motor. On a flat surface it can also be made to oscillate, producing a wave that travels along its length.\n\n## From shipyard to toy shop\n\nRichard James was working at a Philadelphia shipyard when a tension spring fell from a shelf and kept moving across the floor instead of lying still. He spent about a year experimenting with different wire thicknesses, coil diameters and tension levels to find a spring that would walk reliably down stairs. His wife Betty James chose the name Slinky, a word meaning sleek and graceful. They borrowed five hundred dollars to manufacture the first four hundred units, which they demonstrated at Gimbels department store in Philadelphia in 1945. The entire stock sold within ninety minutes.\n\n## Making and selling\n\nThe James Spring and Wire Company began production in Philadelphia, winding high-carbon steel wire into coils and finishing them in grey or later in bright colours. A standard Slinky contains about eighty feet of wire and weighs roughly half a pound. The original metal version was joined in the 1970s by a plastic Slinky, which is quieter on stairs and less likely to scratch floors. Richard James left the company in 1960, and Betty James ran it for decades, keeping the price low so that children could afford it. By the early 2000s more than three hundred million Slinkys had been sold worldwide.\n\n## Variations and relatives\n\nThe classic metal Slinky remains the best-known form, but the line expanded to include Slinky Dog, a pull-toy with a spring body that gained wide recognition after appearing in the 1995 animated film Toy Story. Plastic versions come in colours such as neon green and purple, and giant Slinkys several feet across are sold as novelties. The physics of the toy has also been studied in classrooms, where a suspended Slinky demonstrates how a compression wave travels more slowly than the pull of gravity when the top is released.\n\n## What replaced it\n\nNo later toy has exactly duplicated the stair-walking trick, though battery-powered walking toys and remote-controlled devices occupy some of the same playtime. The Slinky endures because it needs no batteries, no assembly and no rules, and because its motion is visible and easy to understand. It remains in production as of the early 2020s, sold in toy shops and museum stores, and it is still used by physics teachers to illustrate wave motion.",
+ "related": [
+  "Balance Spring",
+  "Tin Toy",
+  "Rattleback",
+  "Tippe Top",
+  "Rocking Horse",
+  "Penrose Stairs"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:22:34",
+ "gate_problems": []
+}

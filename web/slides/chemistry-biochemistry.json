@@ -1,0 +1,164 @@
+{
+ "v": 1,
+ "id": "chemistry-biochemistry",
+ "title": "Biochemistry",
+ "hook": "Biochemistry explores the chemical processes within and relating to living organisms.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Historical development",
+   "bullets": [
+    {
+     "term": "enzymes",
+     "text": "Recognized as biological catalysts that accelerate chemical reactions in cells."
+    },
+    {
+     "term": "metabolic pathways",
+     "text": "Including glycolysis and the citric acid cycle, mapped in the first half of the twentieth century."
+    },
+    {
+     "term": "DNA",
+     "text": "The structure determined in the mid-twentieth century explained how genetic information is stored and replicated."
+    }
+   ],
+   "src": "Historical development",
+   "narration": "The emergence of biochemistry as a distinct discipline occurred in the late nineteenth and early twentieth centuries. Early work focused on enzymes, which were recognized as biological catalysts. During the first half of the twentieth century, researchers mapped major metabolic pathways. The mid-twentieth century brought the determination of the structure of DNA."
+  },
+  {
+   "type": "list",
+   "title": "Biomolecules",
+   "items": [
+    {
+     "label": "Proteins",
+     "text": "Polymers of amino acids that serve as enzymes, structural components, and transporters."
+    },
+    {
+     "label": "Nucleic acids",
+     "text": "Including DNA and ribonucleic acid, which store genetic information in sequences of nucleotides."
+    },
+    {
+     "label": "Carbohydrates",
+     "text": "Composed of sugar units, providing energy storage and structural support."
+    },
+    {
+     "label": "Lipids",
+     "text": "Hydrophobic molecules such as fats, oils, and phospholipids that form cell membranes."
+    }
+   ],
+   "src": "Biomolecules",
+   "narration": "Living organisms are built from major classes of carbon-based molecules. Proteins are polymers of amino acids folded into specific three-dimensional shapes. Nucleic acids, including DNA, store and express genetic information. Lipids form cell membranes and serve as long-term energy reserves."
+  },
+  {
+   "type": "bullets",
+   "title": "Metabolism",
+   "bullets": [
+    {
+     "term": "catabolism",
+     "text": "The breakdown of molecules to release energy."
+    },
+    {
+     "term": "anabolism",
+     "text": "The synthesis of complex molecules from simpler precursors."
+    },
+    {
+     "term": "adenosine triphosphate",
+     "text": "The primary energy currency of the cell, produced by cellular respiration."
+    }
+   ],
+   "src": "Metabolism",
+   "narration": "Metabolism encompasses all chemical reactions that occur within cells to maintain life. It is divided into catabolism, the breakdown of molecules to release energy. Anabolism is the synthesis of complex molecules from simpler precursors. Cellular respiration converts glucose and oxygen into carbon dioxide and water."
+  },
+  {
+   "type": "bullets",
+   "title": "Genetics and molecular biology",
+   "bullets": [
+    {
+     "term": "transcription",
+     "text": "DNA is transcribed into messenger RNA, which is then translated by ribosomes."
+    },
+    {
+     "term": "mutations",
+     "text": "Mutations in DNA can alter protein structure or expression levels."
+    },
+    {
+     "term": "recombinant DNA technology",
+     "text": "Developed in the 1970s, it allows scientists to isolate, modify, and introduce genes."
+    }
+   ],
+   "src": "Genetics and molecular biology",
+   "narration": "Biochemistry and genetics converge in the study of how genetic information directs the synthesis of proteins. DNA is transcribed into messenger RNA, which is then translated by ribosomes. Mutations in DNA can alter protein structure or expression levels. Recombinant DNA technology, developed in the 1970s, forms the foundation of genetic engineering."
+  },
+  {
+   "type": "list",
+   "title": "Methods and techniques",
+   "items": [
+    {
+     "label": "Chromatography",
+     "text": "Separates complex mixtures based on differences in molecular size, charge, or affinity."
+    },
+    {
+     "label": "Electrophoresis",
+     "text": "Separates nucleic acids and proteins by size and charge using an electric field."
+    },
+    {
+     "label": "Mass spectrometry",
+     "text": "Identifies molecules by measuring their mass-to-charge ratios."
+    },
+    {
+     "label": "X-ray crystallography",
+     "text": "Reveals three-dimensional structures of proteins and nucleic acids at atomic resolution."
+    }
+   ],
+   "src": "Methods and techniques",
+   "narration": "Biochemists use a range of analytical methods to isolate and characterize biomolecules. Chromatography separates complex mixtures based on differences in molecular size, charge, or affinity. Electrophoresis separates nucleic acids and proteins by size and charge. Mass spectrometry identifies molecules by measuring their mass-to-charge ratios."
+  },
+  {
+   "type": "bullets",
+   "title": "Applications",
+   "bullets": [
+    {
+     "term": "pharmaceuticals",
+     "text": "Many are designed to inhibit specific enzymes or receptors involved in disease."
+    },
+    {
+     "term": "enzyme replacement therapies",
+     "text": "Treat metabolic disorders caused by genetic deficiencies."
+    },
+    {
+     "term": "clinical biochemistry",
+     "text": "Analyzes blood, urine, and other bodily fluids to diagnose disease."
+    }
+   ],
+   "src": "Applications",
+   "narration": "Biochemical knowledge drives the development of pharmaceuticals. Many of these are designed to inhibit specific enzymes or receptors involved in disease. Enzyme replacement therapies treat metabolic disorders caused by genetic deficiencies. Clinical biochemistry analyzes blood, urine, and other bodily fluids to diagnose disease."
+  },
+  {
+   "type": "quiz",
+   "question": "The primary energy currency of the cell is which molecule?",
+   "choices": [
+    "adenosine triphosphate",
+    "deoxyribonucleic acid",
+    "phospholipid"
+   ],
+   "answer": "Adenosine triphosphate (ATP).",
+   "src": "Metabolism",
+   "narration": "Cellular respiration converts glucose and oxygen into carbon dioxide, water, and adenosine triphosphate. ATP is the primary energy currency of the cell. The question asks which molecule serves as that energy currency."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "biochemistry explores chemical processes within living organisms",
+    "enzymes act as biological catalysts that accelerate reactions in cells",
+    "genetic information is stored in DNA and used to synthesize proteins"
+   ],
+   "narration": "Biochemistry is the branch of science that explores the chemical processes within living organisms. Enzymes are recognized as biological catalysts that accelerate chemical reactions in cells. Genetic information is stored in DNA and used to synthesize proteins. Biochemistry underpins much of modern medicine, agriculture, and biotechnology."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:40",
+  "tries": 1
+ }
+}

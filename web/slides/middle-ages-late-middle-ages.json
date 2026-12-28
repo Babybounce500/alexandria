@@ -1,0 +1,190 @@
+{
+ "v": 1,
+ "id": "middle-ages-late-middle-ages",
+ "title": "Late Middle Ages",
+ "hook": "Famine, plague, war, and schism marked the Late Middle Ages, yet it also saw banking, printing, and humanism grow.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1315",
+     "label": "The Great Famine of 1315 to 1317 weakened populations across northern Europe"
+    },
+    {
+     "value": "1337",
+     "label": "The long war between England and France began in 1337"
+    },
+    {
+     "value": "1453",
+     "label": "The Ottoman Empire captured Constantinople in 1453"
+    }
+   ],
+   "narration": "The Late Middle Ages was the period of European history spanning the fourteenth and fifteenth centuries. The Great Famine of 1315 to 1317 weakened populations across northern Europe. The long war began in 1337, and the Ottoman Empire captured Constantinople in 1453."
+  },
+  {
+   "type": "process",
+   "title": "Crisis and demographic change",
+   "steps": [
+    {
+     "head": "Famine",
+     "text": "A series of famines weakened populations across northern Europe."
+    },
+    {
+     "head": "Black Death",
+     "text": "The plague was carried by fleas on rats and spread along trade routes."
+    },
+    {
+     "head": "Labor shortage",
+     "text": "Wages rose in many areas and traditional labor services became harder to enforce."
+    }
+   ],
+   "src": "Crisis and demographic change",
+   "narration": "The fourteenth century opened with a series of famines that weakened populations across northern Europe. The Black Death arrived in the mid-1300s and spread rapidly along trade routes. With fewer workers available, wages rose in many areas and labor services became harder to enforce."
+  },
+  {
+   "type": "timeline",
+   "title": "Warfare and political change",
+   "events": [
+    {
+     "when": "1337",
+     "what": "The long war began over the French succession"
+    },
+    {
+     "when": "1346",
+     "what": "The English won at Crécy"
+    },
+    {
+     "when": "1415",
+     "what": "The English victory at Agincourt"
+    },
+    {
+     "when": "1492",
+     "what": "Christian kingdoms captured Granada"
+    }
+   ],
+   "src": "Warfare and political change",
+   "narration": "The long war between England and France began in 1337. The English victories at Crécy in 1346 and Agincourt in 1415 showed the growing role of infantry and longbowmen. In 1492, Christian kingdoms captured Granada, ending Muslim rule in the Iberian Peninsula."
+  },
+  {
+   "type": "compare",
+   "title": "The papacy in crisis",
+   "columns": [
+    {
+     "head": "Avignon and schism",
+     "points": [
+      "The papacy resided in Avignon from 1309 to 1377",
+      "The Western Schism began in 1378",
+      "Rival claimants divided Christendom"
+     ]
+    },
+    {
+     "head": "Council and dissent",
+     "points": [
+      "The Council of Constance met from 1414 to 1418",
+      "Jan Hus was executed at the council in 1415",
+      "The Hussites fought wars in the 1420s and 1430s"
+     ]
+    }
+   ],
+   "src": "The Church and religious life",
+   "narration": "The fourteenth century brought a severe crisis to papal authority. The papacy resided in Avignon from 1309 to 1377, and the Western Schism began in 1378. The Council of Constance met from 1414 to 1418 and elected Pope Martin V in 1417."
+  },
+  {
+   "type": "list",
+   "title": "Economy, society, and urban life",
+   "items": [
+    {
+     "label": "Hanseatic League",
+     "text": "A confederation of merchant towns that dominated trade in fish, grain, timber, and cloth."
+    },
+    {
+     "label": "Banking",
+     "text": "Italian merchant-banking families developed bills of exchange and double-entry bookkeeping."
+    },
+    {
+     "label": "Peasant revolts",
+     "text": "The Jacquerie in France in 1358 and the peasant revolt in England in 1381."
+    }
+   ],
+   "src": "Economy, society, and urban life",
+   "narration": "Trade networks expanded across the Mediterranean, the North Sea, and the Baltic. The Hanseatic League dominated trade in goods such as fish, grain, and cloth. Peasant revolts broke out in several regions, including the Jacquerie in France in 1358 and the English peasant revolt in 1381."
+  },
+  {
+   "type": "bullets",
+   "title": "Universities and vernacular literature",
+   "bullets": [
+    {
+     "term": "Universities",
+     "text": "New universities expanded in Prague, Vienna, Heidelberg, and Leipzig."
+    },
+    {
+     "term": "Dante",
+     "text": "Dante Alighieri wrote the Divine Comedy in Italian in the early fourteenth century."
+    },
+    {
+     "term": "Chaucer",
+     "text": "Geoffrey Chaucer composed The Canterbury Tales in Middle English."
+    }
+   ],
+   "src": "Intellectual and cultural developments",
+   "narration": "Universities expanded during the Late Middle Ages, with new foundations in Prague, Vienna, Heidelberg, and Leipzig. Dante Alighieri wrote the Divine Comedy in Italian. Geoffrey Chaucer composed The Canterbury Tales in Middle English toward the end of the century."
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "Printing with movable type in Mainz around the middle of the fifteenth century spread texts widely.",
+   "src": "Intellectual and cultural developments",
+   "narration": "The invention of printing with movable type in Mainz around the middle of the fifteenth century gradually transformed the production of texts. It made books more widely available. The invention contributed to the spread of humanist learning across Europe."
+  },
+  {
+   "type": "bullets",
+   "title": "Legacy",
+   "bullets": [
+    {
+     "term": "Labor",
+     "text": "The population losses of the fourteenth century reshaped labor relations and land use."
+    },
+    {
+     "term": "Monarchies",
+     "text": "Warfare and taxation strengthened monarchical institutions."
+    },
+    {
+     "term": "Printing",
+     "text": "Trade, literacy, and printing created conditions for the early modern period."
+    }
+   ],
+   "src": "Legacy",
+   "narration": "The Late Middle Ages left a complex legacy. The population losses of the fourteenth century reshaped labor relations and land use. Warfare and taxation strengthened monarchical institutions, while trade, literacy, and printing created conditions for the early modern period."
+  },
+  {
+   "type": "quiz",
+   "question": "What did the Council of Constance accomplish?",
+   "choices": [
+    "It ended the Western Schism",
+    "It started the Black Death",
+    "It founded the Hanseatic League"
+   ],
+   "answer": "The Council of Constance ended the Western Schism and elected Pope Martin V in 1417.",
+   "src": "The Church and religious life",
+   "narration": "This quiz tests your understanding of the Church crisis. The Western Schism divided Christendom between rival claimants to the papal throne. The Council of Constance ended the schism and elected Pope Martin V."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Famine and the Black Death reshaped labor, land use, and social tensions.",
+    "Warfare, schism, and new taxation strengthened monarchies and challenged the Church.",
+    "Printing, universities, and humanism prepared the intellectual change of the early modern period."
+   ],
+   "narration": "Famine and the Black Death reshaped labor, land use, and social tensions. Warfare, schism, and new taxation strengthened monarchies and challenged the Church. Printing, universities, and humanism prepared the intellectual change of the early modern period."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:44",
+  "tries": 1
+ }
+}

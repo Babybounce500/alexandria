@@ -1,0 +1,151 @@
+{
+ "v": 1,
+ "id": "physics-particle-physics",
+ "title": "Particle Physics",
+ "hook": "Particle physics studies the fundamental constituents of matter and energy and the forces governing their interactions.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1932",
+     "label": "neutron discovered by James Chadwick"
+    },
+    {
+     "value": "2012",
+     "label": "Higgs boson confirmed at the Large Hadron Collider"
+    },
+    {
+     "value": "three",
+     "label": "generations of quarks and leptons"
+    },
+    {
+     "value": "four",
+     "label": "fundamental interactions"
+    }
+   ],
+   "narration": "The field rests on a few key milestones. James Chadwick discovered the neutron in 1932. The Higgs boson was confirmed at the Large Hadron Collider in 2012. Each of the quarks and leptons comes in three generations. Particle physics recognizes four fundamental interactions."
+  },
+  {
+   "type": "bullets",
+   "title": "Historical development",
+   "bullets": [
+    {
+     "term": "electron and nucleus",
+     "text": "Discovery of the electron and the atomic nucleus in the early twentieth century."
+    },
+    {
+     "term": "particle zoo",
+     "text": "Cosmic-ray experiments and accelerators revealed a growing number of subatomic particles."
+    },
+    {
+     "term": "positron",
+     "text": "The prediction and discovery of the positron confirmed the existence of antimatter."
+    }
+   ],
+   "src": "Historical development",
+   "narration": "The modern understanding of particles emerged in the early twentieth century with the discovery of the electron and the atomic nucleus. During the mid-twentieth century, cosmic-ray experiments and accelerators revealed a growing number of subatomic particles. The discovery of the positron then confirmed the existence of antimatter."
+  },
+  {
+   "type": "definition",
+   "title": "The Standard Model",
+   "term": "Standard Model",
+   "text": "The prevailing theory describing elementary particles and their interactions, excluding gravity.",
+   "src": "The Standard Model",
+   "narration": "The Standard Model is the prevailing theory describing elementary particles and their interactions, excluding gravity. It classifies particles into fermions, which make up matter, and bosons, which mediate forces. The fermions are divided into quarks and leptons, each organized into three generations."
+  },
+  {
+   "type": "list",
+   "title": "Fundamental forces and interactions",
+   "items": [
+    {
+     "label": "Electromagnetism",
+     "text": "Governs interactions between electrically charged particles, described by quantum electrodynamics."
+    },
+    {
+     "label": "Gravity",
+     "text": "Is described by general relativity at macroscopic scales."
+    },
+    {
+     "label": "The weak force",
+     "text": "Is responsible for radioactive beta decay and plays a role in nuclear fusion in stars."
+    },
+    {
+     "label": "The strong force",
+     "text": "Binds quarks together, mediated by gluons through color charge."
+    }
+   ],
+   "src": "Fundamental forces and interactions",
+   "narration": "Particle physics recognizes four fundamental interactions. Electromagnetism governs interactions between electrically charged particles. Gravity is described by general relativity at macroscopic scales. The weak force is responsible for radioactive beta decay, and the strong force binds quarks together."
+  },
+  {
+   "type": "bullets",
+   "title": "Experimental methods",
+   "bullets": [
+    {
+     "term": "accelerators",
+     "text": "Propel beams of particles to high energies before colliding them."
+    },
+    {
+     "term": "detectors",
+     "text": "Record the trajectories, energies, and identities of resulting particles."
+    },
+    {
+     "term": "Large Hadron Collider",
+     "text": "An important facility at CERN for particle collisions."
+    }
+   ],
+   "src": "Experimental methods",
+   "narration": "Particle physics experiments rely on accelerators that propel beams of particles to high energies. Detectors surrounding the collision points record the trajectories, energies, and identities of resulting particles. The data are analyzed to identify rare processes. Important facilities include the Large Hadron Collider at CERN."
+  },
+  {
+   "type": "bullets",
+   "title": "Open questions and frontiers",
+   "bullets": [
+    {
+     "term": "dark matter",
+     "text": "The Standard Model does not incorporate dark matter or dark energy."
+    },
+    {
+     "term": "neutrino oscillations",
+     "text": "Precision studies of neutrino oscillations are a research direction."
+    },
+    {
+     "term": "string theory",
+     "text": "Approaches such as string theory attempt to address quantum gravity."
+    }
+   ],
+   "src": "Open questions and frontiers",
+   "narration": "Despite its successes, the Standard Model does not explain several observed phenomena. It does not incorporate dark matter or dark energy, which together make up most of the energy content of the universe. Research continues on neutrino oscillations and on approaches such as string theory."
+  },
+  {
+   "type": "quiz",
+   "question": "The Higgs boson explains how elementary particles acquire which property?",
+   "choices": [
+    "electric charge",
+    "mass",
+    "color"
+   ],
+   "answer": "Mass, through electroweak symmetry breaking.",
+   "src": "The Standard Model",
+   "narration": "The Higgs boson is associated with the Higgs field and explains how elementary particles acquire mass. Its existence was confirmed by experiments at the Large Hadron Collider in 2012. The question asks which property the Higgs boson helps to explain."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "the Standard Model describes elementary particles and their interactions, excluding gravity",
+    "the strong force binds quarks together through gluons",
+    "gravity lies outside the Standard Model and quantum gravity remains an open problem"
+   ],
+   "narration": "Particle physics studies the fundamental constituents of matter and energy and the forces governing their interactions. The Standard Model describes elementary particles and their interactions, excluding gravity. Despite its successes, open questions remain, including dark matter and neutrino masses. Collider experiments test these predictions, for example at the Large Hadron Collider at CERN."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:43",
+  "tries": 1
+ }
+}

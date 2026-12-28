@@ -1,0 +1,28 @@
+{
+ "id": "moons-asteroids-and-comets-chariklo",
+ "title": "Chariklo",
+ "path": [
+  "Moons, Asteroids and Comets",
+  "Asteroids and Dwarf Planets",
+  "Chariklo"
+ ],
+ "tier": "normal",
+ "markdown": "Chariklo is a small body in the outer Solar System that orbits between Saturn and Uranus. It is the largest known centaur, a type of icy object that moves among the giant planets on unstable paths. In 2013 astronomers found that Chariklo has two narrow rings, making it the smallest body known to possess a ring system.\n\n## Discovery and orbit\n\nAstronomers discovered Chariklo in 1997 using a telescope at Kitt Peak National Observatory in Arizona. It travels around the Sun once every 63 years on an elliptical path that carries it from inside Saturn's orbit to beyond that of Uranus. Its orbit crosses those of the giant planets, so gravitational encounters can change its path over millions of years. Chariklo is about 250 kilometres across, which makes it the largest centaur found so far. Its surface is dark and reddish, and it reflects only a small fraction of the sunlight that strikes it.\n\n## The rings\n\nIn June 2013, Chariklo passed in front of a distant star as seen from several sites in South America. Astronomers watched the star's light vanish and reappear, and they noticed two brief dips before and after the main occultation. Those dips came from two narrow rings named Oiapoque and Chuí, after rivers in Brazil. The inner ring is about 3 kilometres wide and the outer one about 2 kilometres wide, separated by a gap roughly 9 kilometres across. The rings lie about 400 kilometres from Chariklo's centre, well inside the distance at which the body's gravity would pull a loose moon apart.\n\n## Shepherd moons\n\nThe rings are too narrow to survive for long without something keeping their particles in line. Astronomers think one or more small moons, each perhaps a kilometre across, orbit inside the rings and act as shepherds. Their gravity confines the ring particles and prevents the bands from spreading out. No shepherd moon has been seen directly because Chariklo is too faint and too distant for current telescopes to resolve such a tiny object. The rings themselves are made of water ice mixed with dark material, and they reflect enough light to show up during stellar occultations.\n\n## Occultations and observations\n\nThe 2013 event was observed from seven telescopes in Brazil, Chile, Argentina and Uruguay, and every site recorded the same pair of dips. Later occultations in 2017 and 2022 confirmed the rings' positions and showed that they have not changed much over time. The James Webb Space Telescope observed Chariklo in 2023 and detected water ice in the rings by measuring infrared light. Ground-based telescopes cannot image the rings directly because Chariklo appears as a single point of light, so astronomers rely on these shadow events to study them.\n\n## What it means\n\nBefore Chariklo, rings were known only around the giant planets Saturn, Jupiter, Uranus and Neptune. Its rings show that a small, low-gravity body can hold a stable ring system if shepherd moons confine the particles. The discovery suggests that rings may be common among small bodies in the outer Solar System, even though most are too faint or too small to detect. Chariklo also helps scientists test ideas about how rings form, whether from debris knocked off a moon or from material left over when the body formed.",
+ "related": [
+  "243 Ida and Dactyl",
+  "433 Eros",
+  "4 Vesta",
+  "Asteroid Belt",
+  "Ceres (Dwarf Planet)",
+  "Eris (Dwarf Planet)",
+  "Jupiter Trojan",
+  "Rubble Pile"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/place",
+ "created": "2026-12-27 20:09:20",
+ "gate_problems": []
+}

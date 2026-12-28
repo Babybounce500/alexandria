@@ -1,0 +1,221 @@
+{
+ "v": 1,
+ "id": "advanced-manufacturing-and-3d-printing-fourth-industrial-revolution",
+ "title": "Fourth Industrial Revolution",
+ "hook": "The Fourth Industrial Revolution is a term for the ongoing shift in industry toward connected, data-driven systems that combine physical production with digital technologies such as sensors…",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2016",
+     "label": "World Economic Forum, in"
+    },
+    {
+     "value": "1913",
+     "label": "the Model T in"
+    },
+    {
+     "value": "1961",
+     "label": "in New Jersey in"
+    },
+    {
+     "value": "2020",
+     "label": "Both sites closed by , showing that connected equipment"
+    }
+   ],
+   "narration": "The Fourth Industrial Revolution is a term for the ongoing shift in industry toward connected, data-driven systems that combine physical production with digital technologies such as sensors, automation and artificial intelligence."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Fourth Industrial Revolution",
+   "text": "The Fourth Industrial Revolution is a term for the ongoing shift in industry toward connected, data-driven systems that combine physical production with digital technologies such as sensors, automation and artificial intelligence",
+   "src": "",
+   "narration": "The Fourth Industrial Revolution is a term for the ongoing shift in industry toward connected, data-driven systems that combine physical production with digital technologies such as sensors, automation and artificial intelligence."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "2016",
+     "what": "The phrase was popularised by Klaus Schwab, founder of the World Economic Forum, in 2016"
+    },
+    {
+     "when": "1913",
+     "what": "The second, in the late nineteenth and early twentieth centuries, brought electricity, assembly lines and mass production…"
+    },
+    {
+     "when": "1961",
+     "what": "The third, from the mid-twentieth century, added electronics, programmable logic controllers and early industrial robots…"
+    },
+    {
+     "when": "2020",
+     "what": "Both sites closed by 2020, showing that connected equipment does not guarantee commercial success"
+    }
+   ],
+   "narration": "The Fourth Industrial Revolution is a term for the ongoing shift in industry toward connected, data-driven systems that combine physical production with digital technologies such as sensors, automation and artificial intelligence."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Industrial",
+     "text": "The Fourth Industrial Revolution is a term for the ongoing shift in industry toward connected…"
+    },
+    {
+     "term": "electrification",
+     "text": "It builds on earlier waves of mechanisation, electrification and computerisation, but differs in that machines now exchange information and make some decisions…"
+    },
+    {
+     "term": "Klaus Schwab",
+     "text": "The phrase was popularised by Klaus Schwab, founder of the World Economic Forum, in 2016"
+    }
+   ],
+   "src": "",
+   "narration": "The Fourth Industrial Revolution is a term for the ongoing shift in industry toward connected, data-driven systems that combine physical production with digital technologies such as sensors, automation and artificial intelligence."
+  },
+  {
+   "type": "bullets",
+   "title": "From steam to connected factories",
+   "bullets": [
+    {
+     "term": "Industrial Revolution",
+     "text": "The first Industrial Revolution, beginning in Britain in the late eighteenth century, introduced steam power and mechanised textile production"
+    },
+    {
+     "term": "electricity",
+     "text": "The second, in the late nineteenth and early twentieth centuries, brought electricity, assembly lines and mass production…"
+    },
+    {
+     "term": "mid-twentieth",
+     "text": "The third, from the mid-twentieth century, added electronics, programmable logic controllers and early industrial robots…"
+    },
+    {
+     "term": "networked",
+     "text": "The fourth wave layers networked sensors, real-time data and machine learning on top of those systems…"
+    }
+   ],
+   "src": "From steam to connected factories",
+   "narration": "The first Industrial Revolution, beginning in Britain in the late eighteenth century, introduced steam power and mechanised textile production. The second, in the late nineteenth and early twentieth centuries, brought electricity, assembly lines and mass production, exemplified by Henry Ford's moving assembly line for the Model T in 1913."
+  },
+  {
+   "type": "bullets",
+   "title": "How a connected factory works",
+   "bullets": [
+    {
+     "term": "temperature",
+     "text": "In a typical setup, sensors on a machine tool measure vibration, temperature and tool wear…"
+    },
+    {
+     "term": "Software",
+     "text": "Software compares the live data with historical patterns and predicts when a part is likely to fail…"
+    },
+    {
+     "term": "engineers",
+     "text": "A digital twin, a virtual model of the physical line, lets engineers test changes to speed or sequence on screen before applying…"
+    },
+    {
+     "term": "If",
+     "text": "If demand changes, production schedules can be updated automatically across several plants, and robots can switch tasks by downloading new instructions rather…"
+    }
+   ],
+   "src": "How a connected factory works",
+   "narration": "In a typical setup, sensors on a machine tool measure vibration, temperature and tool wear, and send the readings over a local network to a central platform."
+  },
+  {
+   "type": "bullets",
+   "title": "Real cases",
+   "bullets": [
+    {
+     "term": "Siemens",
+     "text": "Siemens operates a plant in Amberg, Germany, that produces programmable logic controllers"
+    },
+    {
+     "term": "computer-integrated",
+     "text": "The facility has used computer-integrated manufacturing since the 1980s and now connects more than a thousand machines through a shared data network…"
+    },
+    {
+     "term": "Adidas",
+     "text": "Adidas opened Speedfactories in Ansbach, Germany, and Atlanta, United States, in 2016 and 2017…"
+    },
+    {
+     "term": "2020",
+     "text": "Both sites closed by 2020, showing that connected equipment does not guarantee commercial success"
+    }
+   ],
+   "src": "Real cases",
+   "narration": "Siemens operates a plant in Amberg, Germany, that produces programmable logic controllers. The facility has used computer-integrated manufacturing since the 1980s and now connects more than a thousand machines through a shared data network, with products routed through the line by digital work orders rather than paper travellers."
+  },
+  {
+   "type": "bullets",
+   "title": "Criticism and open questions",
+   "bullets": [
+    {
+     "term": "Fourth Industrial Revolution",
+     "text": "Some scholars argue that the term Fourth Industrial Revolution is more a branding exercise than a precise technical stage…"
+    },
+    {
+     "term": "Others",
+     "text": "Others warn that automation may displace routine jobs faster than new roles appear, although the net effect on employment remains uncertain"
+    },
+    {
+     "term": "Data",
+     "text": "Data ownership is another unresolved issue: when a machine on a supplier's premises sends performance data to a customer's platform…"
+    },
+    {
+     "term": "disagreement",
+     "text": "There is also disagreement over whether small and medium-sized firms can afford the sensors, software and skills needed to participate…"
+    }
+   ],
+   "src": "Criticism and open questions",
+   "narration": "Some scholars argue that the term Fourth Industrial Revolution is more a branding exercise than a precise technical stage, because many of its components, such as industrial robots and networked sensors, existed decades before 2016."
+  },
+  {
+   "type": "bullets",
+   "title": "What it replaces and what remains",
+   "bullets": [
+    {
+     "term": "Connected",
+     "text": "Connected manufacturing does not remove the need for raw materials, energy or physical assembly; a car still requires steel…"
+    },
+    {
+     "term": "What",
+     "text": "What changes is the timing and visibility of decisions: maintenance, quality checks and scheduling move from fixed intervals to events triggered by…"
+    },
+    {
+     "term": "Whether",
+     "text": "Whether this produces more resilient supply chains or simply faster breakdowns when networks fail is still being tested"
+    }
+   ],
+   "src": "What it replaces and what remains",
+   "narration": "Connected manufacturing does not remove the need for raw materials, energy or physical assembly; a car still requires steel, glass and human design work. What changes is the timing and visibility of decisions: maintenance, quality checks and scheduling move from fixed intervals to events triggered by live data."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The second, in the late nineteenth and early twentieth centuries, brought electricity, assembly lines and mass production, exemplified by Henry Ford's moving assembly line for the Model T in ____.",
+   "answer": "1913 - The second, in the late nineteenth and early twentieth centuries, brought electricity, assembly lines and mass production, exemplified by Henry Ford's moving assembly line for the Model T in 1913",
+   "src": "From steam to connected factories",
+   "narration": "The first Industrial Revolution, beginning in Britain in the late eighteenth century, introduced steam power and mechanised textile production. The second, in the late nineteenth and early twentieth centuries, brought electricity, assembly lines and mass production, exemplified by Henry Ford's moving assembly line for the Model T in 1913."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Fourth Industrial Revolution is a term for the ongoing shift in industry toward connected…",
+    "The first Industrial Revolution, beginning in Britain in the late eighteenth century, introduced steam power and mechanised textile production",
+    "In a typical setup, sensors on a machine tool measure vibration, temperature and tool wear…"
+   ],
+   "narration": "The Fourth Industrial Revolution is a term for the ongoing shift in industry toward connected, data-driven systems that combine physical production with digital technologies such as sensors, automation and artificial intelligence."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:56",
+  "tries": 0
+ }
+}

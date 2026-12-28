@@ -1,0 +1,26 @@
+{
+ "id": "spices-and-condiments-tabil-and-ras-el-hanout",
+ "title": "Tabil and Ras el Hanout",
+ "path": [
+  "Spices and Condiments",
+  "Sauces and Blends",
+  "Tabil and Ras el Hanout"
+ ],
+ "tier": "normal",
+ "markdown": "Tabil and ras el hanout are spice blends from North Africa, used to season stews, couscous and grilled meats. Tabil comes from Tunisia and centres on coriander, garlic and chilli. Ras el hanout comes from Morocco and Algeria, where its name means “head of the shop,” meaning the best mixture a seller offers. Neither blend has a single fixed recipe, so each family or shopkeeper mixes its own version.\n\n## Tabil in Tunisian kitchens\n\nTabil is a Tunisian blend whose name comes from the Arabic word for coriander, its main ingredient. Coriander seeds are dried and ground together with garlic, dried red chilli and caraway seeds. Some versions add cumin or mint. The mixture is fried in oil before other ingredients go into the pot, which releases the aroma and softens the raw bite of garlic. It is the base of many Tunisian stews, including those made with lamb, chicken or vegetables, and it seasons couscous dishes served on Fridays and feast days. Because it contains no salt in most home recipes, the cook adds salt separately and controls the heat by the amount of chilli.\n\n## Ras el hanout as a shopkeeper’s blend\n\nRas el hanout means “head of the shop” in Arabic, a phrase for the finest mixture a spice seller keeps. A blend may contain a dozen spices or more than thirty, including cumin, coriander, cinnamon, ginger, turmeric, black pepper, cardamom, cloves, nutmeg and rosebuds. Some versions include grains of paradise, cubeb pepper or dried lavender. There is no official recipe, so one shop’s blend can taste sweet and floral while another’s is sharp and woody. The seller grinds and mixes the spices in the shop, and customers buy small quantities by weight. The blend is rubbed into meat before grilling, stirred into rice, or added to tagines, the slow-cooked stews named for the earthenware pot in which they are made.\n\n## How the blends differ\n\nTabil is narrow and sharp: coriander and garlic dominate, with chilli giving heat and caraway adding a faint anise note. Ras el hanout is broad and warm, built from sweet bark and flower spices such as cinnamon and rosebuds, with pungent pepper and ginger underneath. Tabil is almost always cooked in oil at the start of a dish, while ras el hanout may be added during cooking or sprinkled over food just before serving. Tunisian cooks use tabil daily in home cooking, whereas ras el hanout is often reserved for special dishes or for welcoming guests. Both blends keep for months in a tightly closed jar away from light, though their volatile oils fade and the flavour grows flat after several weeks.\n\n## Trade, markets and the table\n\nSpice sellers in the medinas of Tunis, Tripoli, Fez and Marrakesh sell both blends from open sacks or jars, letting customers smell before buying. Industrial packets now appear in supermarkets across North Africa and in immigrant groceries in France, where North African communities have kept the blends in everyday use. A cook may keep several ras el hanout mixtures, choosing one for lamb, another for chicken and a third for vegetables. The blends travel with migrants, so a Tunisian family in Marseille or a Moroccan family in Amsterdam may still season couscous with the same mixture their grandparents used. Because the recipes are passed by word and taste rather than by written rules, two jars labelled the same can taste different.\n\n## Relatives on the spice shelf\n\nOther blends do similar work in other regions. Za’atar from the Levant mixes thyme, sumac and sesame seeds. Curry powder, as sold in Britain and beyond, combines turmeric, coriander, cumin and fenugreek, though Indian cooks more often mix spices fresh for each dish. Harissa, a Tunisian chilli paste, shares tabil’s coriander and garlic but adds oil and vinegar to make a spread. These mixtures all solve the same problem: they let a cook add several spices at once, saving time and keeping a household flavour consistent from one meal to the next.",
+ "related": [
+  "Harissa",
+  "Za'atar",
+  "Curry Powder",
+  "Sumac",
+  "Grains of Paradise",
+  "Coriander"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:32:20",
+ "gate_problems": []
+}

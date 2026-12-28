@@ -1,0 +1,203 @@
+{
+ "v": 1,
+ "id": "psychology-society-education-cognitive-psychology",
+ "title": "Cognitive Psychology",
+ "hook": "Cognitive psychology is the branch of psychology concerned with the scientific study of mental processes such as perception, attention, memory, language, problem-solving, and decision-making",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Cognitive Psychology",
+   "text": "Cognitive psychology is the branch of psychology concerned with the scientific study of mental processes such as perception, attention, memory, language, problem-solving, and decision-making",
+   "src": "",
+   "narration": "Cognitive psychology is the branch of psychology concerned with the scientific study of mental processes such as perception, attention, memory, language, problem-solving, and decision-making. It treats the mind as an information-processing system and seeks to explain how people acquire, store, transform, and use knowledge."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Cognitive",
+     "text": "Cognitive psychology is the branch of psychology concerned with the scientific study of mental processes such as perception, attention, memory, language, problem-solving…"
+    },
+    {
+     "term": "information-processing",
+     "text": "It treats the mind as an information-processing system and seeks to explain how people acquire, store, transform, and use knowledge"
+    },
+    {
+     "term": "Emerging",
+     "text": "Emerging prominently in the mid-twentieth century, cognitive psychology became a dominant framework within psychology by emphasizing internal mental states rather than observable…"
+    }
+   ],
+   "src": "",
+   "narration": "Cognitive psychology is the branch of psychology concerned with the scientific study of mental processes such as perception, attention, memory, language, problem-solving, and decision-making. It treats the mind as an information-processing system and seeks to explain how people acquire, store, transform, and use knowledge."
+  },
+  {
+   "type": "bullets",
+   "title": "Historical development",
+   "bullets": [
+    {
+     "term": "United States",
+     "text": "Before the rise of cognitive psychology, behaviorism dominated academic psychology in the United States, focusing on stimulus-response relationships and largely excluding the…"
+    },
+    {
+     "term": "Dissatisfaction",
+     "text": "Dissatisfaction with behaviorism’s limitations grew during the 1950s, particularly in areas such as language acquisition and memory…"
+    },
+    {
+     "term": "developments",
+     "text": "The cognitive revolution drew on several converging developments"
+    },
+    {
+     "term": "Advances",
+     "text": "Advances in computer science provided a metaphor for the mind as an information-processing system, with inputs, outputs, storage, and operations"
+    }
+   ],
+   "src": "Historical development",
+   "narration": "Before the rise of cognitive psychology, behaviorism dominated academic psychology in the United States, focusing on stimulus-response relationships and largely excluding the study of internal mental events."
+  },
+  {
+   "type": "bullets",
+   "title": "Core research areas",
+   "bullets": [
+    {
+     "term": "Cognitive",
+     "text": "Cognitive psychology investigates several interrelated mental processes"
+    },
+    {
+     "term": "Perception",
+     "text": "Perception examines how sensory input is organized and interpreted to form meaningful experiences of the world"
+    },
+    {
+     "term": "Attention",
+     "text": "Attention studies how cognitive resources are allocated to selected stimuli while others are filtered out"
+    },
+    {
+     "term": "Memory",
+     "text": "Memory research distinguishes among sensory memory, short-term or working memory, and long-term memory, and explores encoding, storage, and retrieval processes"
+    }
+   ],
+   "src": "Core research areas",
+   "narration": "Cognitive psychology investigates several interrelated mental processes. Perception examines how sensory input is organized and interpreted to form meaningful experiences of the world. Attention studies how cognitive resources are allocated to selected stimuli while others are filtered out."
+  },
+  {
+   "type": "bullets",
+   "title": "Methods and experimental paradigms",
+   "bullets": [
+    {
+     "term": "Cognitive",
+     "text": "Cognitive psychologists primarily use controlled experiments to infer mental processes from behavior"
+    },
+    {
+     "term": "Reaction",
+     "text": "Reaction time is a common dependent measure; differences in response speed across conditions are taken as evidence about the duration or difficulty…"
+    },
+    {
+     "term": "Accuracy",
+     "text": "Accuracy rates and error patterns provide additional data about the structure of knowledge and the reliability of cognitive processes"
+    },
+    {
+     "term": "Dual-task",
+     "text": "Dual-task paradigms assess the limits of attention by requiring participants to perform two tasks simultaneously"
+    }
+   ],
+   "src": "Methods and experimental paradigms",
+   "narration": "Cognitive psychologists primarily use controlled experiments to infer mental processes from behavior. Reaction time is a common dependent measure; differences in response speed across conditions are taken as evidence about the duration or difficulty of underlying mental operations."
+  },
+  {
+   "type": "bullets",
+   "title": "Computational modeling and cognitive neuroscience",
+   "bullets": [
+    {
+     "term": "Computational",
+     "text": "Computational modeling is a central tool in cognitive psychology"
+    },
+    {
+     "term": "Researchers",
+     "text": "Researchers construct formal models—such as production systems, connectionist networks, or probabilistic models—to simulate cognitive processes and generate precise predictions about behavior"
+    },
+    {
+     "term": "representations",
+     "text": "These models specify representations and algorithms that could account for phenomena such as word recognition, categorization, or problem-solving"
+    },
+    {
+     "term": "Since",
+     "text": "Since the late twentieth century, cognitive psychology has increasingly integrated with cognitive neuroscience"
+    }
+   ],
+   "src": "Computational modeling and cognitive neuroscience",
+   "narration": "Computational modeling is a central tool in cognitive psychology. Researchers construct formal models—such as production systems, connectionist networks, or probabilistic models—to simulate cognitive processes and generate precise predictions about behavior."
+  },
+  {
+   "type": "bullets",
+   "title": "Applications",
+   "bullets": [
+    {
+     "term": "Cognitive",
+     "text": "Cognitive psychology has informed applied fields including education, clinical psychology, human-computer interaction, and legal psychology"
+    },
+    {
+     "term": "metacognition",
+     "text": "In education, research on memory and metacognition has influenced study strategies, instructional design, and theories of learning"
+    },
+    {
+     "term": "Cognitive",
+     "text": "Cognitive behavioral therapy, a widely used clinical approach, draws on cognitive theories about how thoughts influence emotions and behavior"
+    },
+    {
+     "term": "human-computer",
+     "text": "In human-computer interaction, cognitive principles guide the design of interfaces, displays, and workflows to match human perceptual and memory limitations"
+    }
+   ],
+   "src": "Applications",
+   "narration": "Cognitive psychology has informed applied fields including education, clinical psychology, human-computer interaction, and legal psychology. In education, research on memory and metacognition has influenced study strategies, instructional design, and theories of learning."
+  },
+  {
+   "type": "bullets",
+   "title": "Major figures and theoretical debates",
+   "bullets": [
+    {
+     "term": "Important",
+     "text": "Important contributors to cognitive psychology include George Miller, known for work on short-term memory capacity and information processing; Ulric Neisser…"
+    },
+    {
+     "term": "Other",
+     "text": "Other significant figures include Endel Tulving in memory research, Allen Newell and Herbert Simon in problem-solving and artificial intelligence…"
+    },
+    {
+     "term": "representations",
+     "text": "The field has been shaped by theoretical debates, including disputes over whether mental representations are best understood as symbolic structures or distributed…"
+    },
+    {
+     "term": "methodological",
+     "text": "These discussions continue to shape research agendas and methodological choices"
+    }
+   ],
+   "src": "Major figures and theoretical debates",
+   "narration": "Important contributors to cognitive psychology include George Miller, known for work on short-term memory capacity and information processing; Ulric Neisser, whose textbook helped establish the field; and Donald Broadbent, whose filter model of attention was influential in early information-processing theory."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: In ____, Ulric Neisser published Cognitive Psychology, a landmark text that helped define the field and gave it its name.",
+   "answer": "1967 - In 1967, Ulric Neisser published Cognitive Psychology, a landmark text that helped define the field and gave it its name",
+   "src": "Historical development",
+   "narration": "Before the rise of cognitive psychology, behaviorism dominated academic psychology in the United States, focusing on stimulus-response relationships and largely excluding the study of internal mental events."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Cognitive psychology is the branch of psychology concerned with the scientific study of mental processes such as perception, attention, memory, language, problem-solving…",
+    "Before the rise of cognitive psychology, behaviorism dominated academic psychology in the United States, focusing on stimulus-response relationships and largely excluding the…",
+    "Cognitive psychology investigates several interrelated mental processes"
+   ],
+   "narration": "Cognitive psychology is the branch of psychology concerned with the scientific study of mental processes such as perception, attention, memory, language, problem-solving, and decision-making. It treats the mind as an information-processing system and seeks to explain how people acquire, store, transform, and use knowledge."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:14",
+  "tries": 0
+ }
+}

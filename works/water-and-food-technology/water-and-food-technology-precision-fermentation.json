@@ -1,0 +1,26 @@
+{
+ "id": "water-and-food-technology-precision-fermentation",
+ "title": "Precision fermentation",
+ "path": [
+  "Water and Food Technology",
+  "Precision fermentation"
+ ],
+ "tier": "normal",
+ "markdown": "Precision fermentation uses engineered microbes to produce specific food ingredients such as proteins, fats or enzymes. The microbes are grown in large tanks and then separated from the product they make. The technique dates to the 1990s and now supplies ingredients found in some dairy alternatives and food additives.\n\n## How the microbes are changed\n\nScientists insert a gene that carries the instructions for a target protein into a microbe such as yeast or fungus. The gene may come from an animal, a plant or another microbe, and it tells the cell how to build that protein. The altered cell is then grown in a sterile tank where it divides and makes copies of itself. Each new cell carries the same instruction and produces the same ingredient. The process is not the same as ordinary fermentation, where microbes change food directly; here the microbe is a factory for one molecule.\n\n## Growing and harvesting the ingredient\n\nThe culture starts in a small flask and moves through larger vessels until it fills a fermentation tank holding thousands of litres. The tank is kept at a steady temperature and stirred so the cells receive oxygen and nutrients. As the cells grow, they secrete the target protein into the liquid or keep it inside. When the culture reaches the right density, the tank is cooled and the cells are removed by filtration or centrifugation. The remaining liquid is purified through membranes and dried into a powder. The whole run can take several days, and workers judge progress by cell count, acidity and the clarity of the liquid.\n\n## Ingredients already on the market\n\nOne early example is chymosin, the enzyme that curdles milk in cheese making. It was once taken from calf stomachs, but since the 1990s much of the chymosin used worldwide has come from fermentation microbes carrying the calf gene. Another example is whey protein made without animals: microbes produce the same proteins found in cow's milk, which are then used in drinks and bars. Some companies also make milk fats and egg proteins this way. These ingredients are identical in structure to the animal versions, so they behave the same in cooking, but they contain no animal tissue.\n\n## Safety and oversight\n\nBecause the final ingredient is purified away from the microbes and their DNA, regulators treat it as a food ingredient rather than as a genetically modified organism in many jurisdictions. The production strain itself is kept inside closed equipment and destroyed after use. Allergens remain a concern: a milk protein made by yeast is still a milk protein and can trigger the same allergy. Facilities must also prevent contamination of the culture, since a stray microbe can spoil a whole tank. Labelling rules differ between countries, and some require the ingredient to be listed as fermentation-derived.\n\n## What it costs and where it goes\n\nBuilding fermentation tanks and purifying the output require large capital, so the method suits high-value ingredients more than bulk foods. It needs far less land and water than raising animals, but it depends on steady electricity and sterile supplies. As of the early 2020s, several plants operate at commercial scale, mainly in the United States and Europe, while other projects remain at pilot size. The technique is used for specialty dairy proteins, enzymes and some food colourings rather than for everyday staples.",
+ "related": [
+  "Genetically modified food",
+  "Fermentation",
+  "Food security",
+  "Impossible Foods",
+  "Fermentation Chemistry"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/technique-craft",
+ "created": "2026-12-28 00:35:34",
+ "gate_problems": []
+}

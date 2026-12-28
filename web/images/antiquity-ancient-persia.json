@@ -1,0 +1,57 @@
+{
+ "id": "antiquity-ancient-persia",
+ "title": "Ancient Persia",
+ "domain": "Antiquity",
+ "checkedAt": "2026-12-27T17:37:35Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/History_of_Iran",
+ "wikipediaTitle": "History of Iran",
+ "file": "File:Persia with part of the Ottoman Empire, 1872.jpg",
+ "w": 960,
+ "h": 751,
+ "license": "Public domain",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Persia_with_part_of_the_Ottoman_Empire%2C_1872.jpg/960px-Persia_with_part_of_the_Ottoman_Empire%2C_1872.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/8/82/Persia_with_part_of_the_Ottoman_Empire%2C_1872.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "",
+ "usageTerms": "Public domain",
+ "author": "Society for the Diffusion of Useful Knowledge (Great Britain) Engraver or Printer Murchison, I. Engraver or Printer Lubbock, John Engraver or Printer J. & C. Walker Engraver or Printer Smith, Philip Engraver or Printer Woodward, S.P. Engraver or Printer Key, T. Hewett Publication Author Society for the Diffusion of Useful Knowledge (Great Britain)",
+ "credit": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~337963~90105930#",
+ "description": "Persia with part of the Ottoman Empire, published in 1872 by the Society for the Diffusion of Useful Knowledge (Great Britain).",
+ "date": "1872",
+ "attributionRequired": "false",
+ "attributionText": "Foto/Bild: Society for the Diffusion of Useful Knowledge (Great Britain) Engraver or Printer Murchison, I. Engraver or Printer L..., Public domain, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Persia_with_part_of_the_Ottoman_Empire,_1872.jpg",
+ "origW": 10864,
+ "origH": 8494,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Achaemenid Empire at its greatest extent according to Oxford Atlas of World History 2002.jpg",
+   "w": 960,
+   "h": 720,
+   "license": "CC BY-SA 4.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Achaemenid_Empire_at_its_greatest_extent_according_to_Oxford_Atlas_of_World_History_2002.jpg/960px-Achaemenid_Empire_at_its_greatest_extent_according_to_Oxford_Atlas_of_World_History_2002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Achaemenid_Empire_at_its_greatest_extent_according_to_Oxford_Atlas_of_World_History_2002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usageTerms": "Creative Commons Attribution-Share Alike 4.0",
+   "author": "Original creator: Mossmaps, Corrections according to Oxford Atlas of World History 2002, The Times Atlas of World History (1989), Philip's Atlas of World History (1999) by पाटलिपुत्र (talk)",
+   "credit": "",
+   "description": "Achaemenid Empire at its greatest extent according to Oxford Atlas of World History 2002., Sources:, Visible online: 2002 Oxford Atlas of World History p.42 (West portion of the Achaemenid Empire) and p.43 (East portion of the Achaemenid Empire)., (in English) (2002) Atlas of World History, Oxford University Press, pp. 42−43 ISBN: 9780195219210. , Visible online: Philip's Atlas of World History (1",
+   "date": "2018-10-20",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: Original creator: Mossmaps, Corrections according to Oxford Atlas of World History 2002, The Times Atlas of World His..., CC BY-SA 4.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Achaemenid_Empire_at_its_greatest_extent_according_to_Oxford_Atlas_of_World_History_2002.jpg",
+   "origW": 3000,
+   "origH": 2250,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:A treatise on chess 2.jpg",
+   "reason": "unter 400 px Breite",
+   "license": "Public domain"
+  }
+ ]
+}

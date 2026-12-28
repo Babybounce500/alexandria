@@ -1,0 +1,25 @@
+{
+ "id": "telescopes-and-observatories-liquid-mirror-telescope",
+ "title": "Liquid-Mirror Telescope",
+ "path": [
+  "Telescopes and Observatories",
+  "Modern Observatories",
+  "Liquid-Mirror Telescope"
+ ],
+ "tier": "normal",
+ "markdown": "A liquid-mirror telescope uses a pool of reflective liquid, usually mercury, spun at constant speed so that centrifugal force shapes its surface into a paraboloid, the ideal curve for focusing starlight. The liquid forms the primary mirror, while a camera or detector above it records the image. Because the surface must stay perfectly horizontal, the telescope can only point straight up.\n\n## How the mirror forms\n\nWhen a container of liquid spins around a vertical axis, the surface rises at the edge and dips in the middle until it takes the shape of a paraboloid of revolution. A paraboloid brings parallel rays of light to a single focus, which is exactly what a telescope mirror must do. Mercury is the usual choice because it is liquid at room temperature, highly reflective, and dense enough to hold its shape against small disturbances. The rotation speed must remain steady; any change alters the curve and blurs the image. The mirror is typically several millimetres deep and rests in a shallow bowl driven by an electric motor.\n\n## What the instrument can see\n\nA liquid-mirror telescope is fixed in one direction, looking at the zenith, so it cannot be aimed at a chosen star or planet. As Earth turns, a narrow strip of sky passes overhead, and long exposures build up images of whatever drifts through that strip. This makes the design useful for surveys rather than for studying single objects. The detector sits above the mirror on a carriage that tracks the sky, keeping pace with the stars as they move across the field of view. Because there is no heavy glass mirror to support or polish, the instrument costs far less than a conventional telescope of the same aperture.\n\n## Early attempts and the Large Zenith Telescope\n\nThe idea is old: Isaac Newton noted in the eighteenth century that a spinning liquid would form a parabolic surface, but he had no way to keep the rotation steady enough for astronomy. In the nineteenth century the Italian astronomer Ernesto Capocci proposed a mercury mirror, and the French scientist Émile Robert demonstrated a working model, though neither built a large instrument for regular use. The modern era began in the 1990s with the Large Zenith Telescope near Vancouver, Canada. Its six-metre mirror rotated at about ten revolutions per minute and used roughly seven litres of mercury. It operated from 2003 to 2016 and produced images of distant galaxies and quasars.\n\n## Mercury, cost and limits\n\nMercury is a toxic metal, so the pool must be sealed and ventilated to protect workers and the environment. The mirror cannot be tilted, which rules out most conventional astronomy, and wind or vibration can ripple the surface and spoil an exposure. The instrument also needs a stable building with a roof that opens only above the fixed patch of sky. Despite these drawbacks, the low cost of a liquid mirror compared with a large glass mirror keeps the design attractive for wide-field sky surveys. No liquid-mirror telescope has yet matched the light-gathering power of the largest conventional instruments.",
+ "related": [
+  "Mauna Kea Observatories",
+  "Mercury (Element)",
+  "Mirror",
+  "Hubble Space Telescope",
+  "James Webb Space Telescope"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 21:25:26",
+ "gate_problems": []
+}

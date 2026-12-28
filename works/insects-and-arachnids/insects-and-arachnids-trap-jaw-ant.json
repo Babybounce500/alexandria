@@ -1,0 +1,24 @@
+{
+ "id": "insects-and-arachnids-trap-jaw-ant",
+ "title": "Trap-Jaw Ant",
+ "path": [
+  "Insects and Arachnids",
+  "Bees, Ants, Flies and Others",
+  "Trap-Jaw Ant"
+ ],
+ "tier": "normal",
+ "markdown": "The trap-jaw ant is an ant whose jaws snap shut at one of the fastest speeds recorded in the animal kingdom. It belongs to several genera, especially *Odontomachus*, and lives in tropical forests and savannas across Africa, Asia, Australia and the Americas. Its spring-loaded mandibles catch prey, defend the nest and can launch the ant into the air.\n\n## The trap and its trigger\n\nEach mandible is held open at an angle of up to 180 degrees by a latch mechanism, while large muscles in the head store energy like a bent bow. Sensory hairs on the jaws detect contact, and the latch releases in a fraction of a millisecond. In *Odontomachus bauri*, the jaws close at about 230 kilometres per hour, among the fastest animal movements ever measured. The strike can kill or stun small arthropods instantly. Researchers record the motion with high-speed cameras because the event is too quick for the human eye.\n\n## How the ant feeds\n\nThe ant seizes springtails, termites and other small invertebrates with the trap and carries them back to the nest. The mandibles can also grip larger prey and hold it while nestmates arrive to help. The ant does not chew food with its jaws; it tears pieces and passes them to the mouthparts. Workers forage alone at night or in leaf litter, and the trap works equally well on soft-bodied and hard-shelled prey. The speed of the strike leaves little time for escape.\n\n## Jumping with the jaws\n\nWhen the ant strikes the ground or a hard object with its open mandibles, the rebound flings its body upward or backward. A vertical jump can carry the ant several centimetres into the air, enough to escape a spider or a lizard. A backward jump moves the ant away from danger while it faces the threat. This escape jump is not the main purpose of the trap, but it is a useful side effect of the same mechanism. The ant lands on its legs and continues foraging or retreats to the nest.\n\n## The colony and its nest\n\nA colony centres on one queen, who lays eggs while workers forage, tend the brood and defend the entrance. Nests are built in soil, under stones, in rotting wood or beneath leaf litter, depending on the species and the habitat. Workers communicate with chemical trails and touch, and they share food by mouth-to-mouth transfer. The trap-jaw mechanism protects the colony from raiding ants and other predators. Some species live in dry savanna, others in humid forest, and their nesting sites match the local conditions.\n\n## People and the insect\n\nBiologists study trap-jaw ants to understand how muscles, latches and sensors produce extreme speed, and engineers have copied the principle in tiny robots and jumping devices. The ants are not aggressive toward humans unless the nest is disturbed, and their sting can cause pain but is not dangerous to most people. Habitat loss from forest clearing and farming reduces local populations, though no widespread decline has been documented. The species is not listed as endangered, and no legal protection applies to it in most countries.",
+ "related": [
+  "Stingless Bee",
+  "Asian Giant Hornet",
+  "Tool Use by Animals",
+  "Animal Behaviour"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 18:54:24",
+ "gate_problems": []
+}

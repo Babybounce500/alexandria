@@ -1,0 +1,27 @@
+{
+ "id": "film-history-and-classics-alice-guy-blache",
+ "title": "Alice Guy-Blaché",
+ "path": [
+  "Film History and Classics",
+  "Movements and People",
+  "Alice Guy-Blaché"
+ ],
+ "tier": "normal",
+ "markdown": "Alice Guy-Blaché (1873-1968) was a French filmmaker who directed hundreds of short films and ran her own studio in the United States. She began at the Gaumont company in Paris and later founded Solax in New Jersey. She is recognised as one of the first people to make narrative films rather than simple moving pictures.\n\n## From secretary to filmmaker\n\nGuy-Blaché was born in Saint-Mandé, near Paris, and trained as a stenographer. She joined Léon Gaumont’s photographic supply firm in 1894 as a secretary. In 1895 she attended a demonstration of the Lumière brothers’ cinematograph, a device that recorded and projected moving images. Gaumont soon began manufacturing cameras and projectors, and Guy-Blaché asked to use the equipment to stage short scenes. Her request was granted, and she made her first film in 1896, La Fée aux choux, about a fairy who produces babies from cabbages. She became head of Gaumont’s film production, supervising directors and overseeing hand-colouring of prints.\n\n## Narrative films at Gaumont\n\nMost early films showed workers leaving a factory or a train arriving at a station. Guy-Blaché instead filmed short stories with actors, costumes and sets. She directed La Vie du Christ in 1906, a thirty-minute production with numerous scenes and hundreds of extras. She also made comedies, melodramas and fantasy films, using tricks such as double exposure and reverse motion. She experimented with synchronised sound through Gaumont’s Chronophone system, which played a wax-cylinder recording while the film was projected. By 1907 she had directed or supervised several hundred films, many of them now lost.\n\n## Marriage and the move to America\n\nShe married Herbert Blaché, a Gaumont cameraman, in 1907. The couple moved to the United States, where he managed Gaumont’s American operations. In 1910 Guy-Blaché founded the Solax Company in Flushing, Queens, and later built a studio in Fort Lee, New Jersey, then a centre of American filmmaking. As president and chief director, she oversaw production, wrote scripts and directed actors. Solax released films on a weekly schedule and distributed them through its own exchanges. She employed actors such as Blossom Seeley and directed films across genres, including westerns and comedies.\n\n## Solax and its decline\n\nAt Solax she continued to make one- and two-reel films, often completing a picture in a few days. She directed A Fool and His Money in 1912, noted for its all-Black cast, and made films featuring female protagonists in unusual roles. The American film industry was shifting toward longer features and larger studios, while Solax remained a small independent company. Herbert Blaché left to form his own production firm, and the couple divorced in 1922. Solax ceased production soon afterward, and Guy-Blaché returned to France with her children. She made no more films and spent decades trying to recover her place in film history.\n\n## Recognition after obscurity\n\nFilm histories of the silent era largely omitted her work, and many of her films were lost or credited to male colleagues. Beginning in the 1970s, scholars such as Alison McMahan restored her films and wrote her biography. The Cinémathèque française and other archives have preserved surviving titles. In 1953 she received the Légion d’honneur, France’s highest civilian order. She died in Mahwah, New Jersey, in 1968, aged ninety-four.",
+ "related": [
+  "Georges Méliès",
+  "Charlie Chaplin",
+  "The Great Train Robbery (1903 Film)",
+  "Lost Film",
+  "Intertitle"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/person",
+ "created": "2026-12-27 23:50:34",
+ "gate_problems": []
+}

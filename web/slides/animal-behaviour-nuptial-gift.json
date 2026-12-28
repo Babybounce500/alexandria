@@ -1,0 +1,149 @@
+{
+ "v": 1,
+ "id": "animal-behaviour-nuptial-gift",
+ "title": "Nuptial Gift",
+ "hook": "Some males offer worthless debris wrapped in silk to deceive females during mating.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "nineteenth century",
+     "label": "entomologists began describing nuptial gifts in insects"
+    },
+    {
+     "value": "1970s",
+     "label": "idea became a formal topic in behavioural ecology"
+    },
+    {
+     "value": "1980s",
+     "label": "idea became a formal topic in behavioural ecology"
+    },
+    {
+     "value": "Empis borealis",
+     "label": "dance fly worked example"
+    },
+    {
+     "value": "Pisaura mirabilis",
+     "label": "nursery web spider real case"
+    },
+    {
+     "value": "Mormon cricket",
+     "label": "male produces a large spermatophore"
+    }
+   ]
+  },
+  {
+   "type": "definition",
+   "title": "What counts as a gift",
+   "term": "nuptial gift",
+   "text": "A material offered by one animal to another during courtship or mating that costs the donor something to obtain or produce.",
+   "src": "What counts as a gift"
+  },
+  {
+   "type": "process",
+   "title": "A worked example",
+   "steps": [
+    {
+     "head": "Capture",
+     "text": "The male captures a small insect and wraps it in silk."
+    },
+    {
+     "head": "Present",
+     "text": "He carries it to a mating swarm and the female inspects it."
+    },
+    {
+     "head": "Mate",
+     "text": "If she accepts, mating begins while she feeds on the prey."
+    },
+    {
+     "head": "Result",
+     "text": "The female uses the nutrients to produce eggs."
+    }
+   ],
+   "src": "A worked example"
+  },
+  {
+   "type": "definition",
+   "title": "Where the idea came from",
+   "term": "nuptial gift",
+   "text": "An investment by the male that could increase his paternity by delaying the female's next mating or by nourishing her eggs.",
+   "src": "Where the idea came from"
+  },
+  {
+   "type": "compare",
+   "title": "Real cases compared",
+   "columns": [
+    {
+     "head": "Mediterranean fruit fly",
+     "points": [
+      "Males transfer a spermatophore rich in proteins.",
+      "Females that receive larger gifts produce more offspring."
+     ]
+    },
+    {
+     "head": "Nursery web spider",
+     "points": [
+      "The male wraps a fly in silk and presents it.",
+      "Males that offer no gift are often attacked or eaten."
+     ]
+    },
+    {
+     "head": "Mormon cricket",
+     "points": [
+      "The male produces a large spermatophore the female consumes.",
+      "It reduces her willingness to mate again."
+     ]
+    }
+   ],
+   "src": "Real cases compared"
+  },
+  {
+   "type": "bullets",
+   "title": "Costs, cheating and open questions",
+   "bullets": [
+    {
+     "term": "cheating",
+     "text": "Some dance fly males wrap inedible debris and some spiders offer empty silk packages."
+    },
+    {
+     "term": "resistance",
+     "text": "Females may assess gift size before mating or mate multiply so no single gift monopolises fertilisation."
+    },
+    {
+     "term": "debate",
+     "text": "Biologists still debate how often gifts manipulate female behaviour rather than simply nourish her."
+    }
+   ],
+   "src": "Costs, cheating and open questions"
+  },
+  {
+   "type": "quiz",
+   "question": "Why might a male offer a worthless item wrapped in silk instead of real prey?",
+   "choices": [
+    "To gain mating time without the cost of real prey",
+    "To provide more nutrients to the female",
+    "To delay the female's next mating",
+    "To protect himself from sexual cannibalism"
+   ],
+   "answer": "He gains mating time without the cost of real prey by deceiving females that cannot tell the difference until they open the package.",
+   "src": "Costs, cheating and open questions"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A nuptial gift is a material transferred in a reproductive context that costs the donor something.",
+    "Gifts can be honest nourishment or deceptive worthless packages.",
+    "The evolutionary stability of gift-giving remains an active area of study."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:40:05",
+  "tries": 2
+ }
+}

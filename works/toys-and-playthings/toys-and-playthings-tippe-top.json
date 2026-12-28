@@ -1,0 +1,23 @@
+{
+ "id": "toys-and-playthings-tippe-top",
+ "title": "Tippe Top",
+ "path": [
+  "Toys and Playthings",
+  "Moving Toys",
+  "Tippe Top"
+ ],
+ "tier": "normal",
+ "markdown": "The Tippe Top is a small spinning toy that flips over while rotating and continues to spin on its stem. It was patented in Germany in 1891 by Helene Sperl, a toy designer from Berlin. Unlike an ordinary top, which stays upright until friction slows it, the Tippe Top turns itself upside down through the way its centre of mass shifts as it spins.\n\n## Shape and motion\n\nThe toy is a short, rounded body with a thin stem rising from its top. It is usually made of wood or plastic and measures only a few centimetres across. When spun on its rounded side, friction at the contact point creates a torque that lifts the centre of mass and tilts the body. The stem rises, the rounded part moves upward, and the top settles on the stem, now upside down. It keeps spinning in the same sense as before, viewed from above, even though its axis has turned through nearly one hundred and eighty degrees. The effect depends on the stem being light compared with the body and on the contact point lying below the centre of mass.\n\n## A patent and a rediscovery\n\nHelene Sperl received German patent number 58,155 in 1891 for a \"round top\" that turned over while spinning. She assigned the rights to a Berlin toy firm, and the toy was sold under names such as the \"top that turns itself.\" The design then vanished from common use for decades. In the 1950s scientists at the University of Cambridge encountered a similar top and began to study it, unaware of Sperl's earlier patent. Their papers made the Tippe Top known to physicists around the world, while the original German patent remained obscure outside specialist histories of toys.\n\n## Why it flips\n\nA normal top spins about a nearly vertical axis and slows because air resistance and friction at the tip drain its energy. The Tippe Top behaves differently because its centre of mass does not lie on its geometric axis. As it spins, the contact point with the table traces a small circle, and sliding friction at that point exerts a sideways force. That force creates a torque about the centre of mass, which tilts the spin axis. Once the body leans far enough, the stem points upward and the rounded shell rests on the table above it. The top then spins on the stem until friction brings it to rest. The reversal is not caused by any internal mechanism or moving weight; it follows from the rigid body's geometry and the friction at the single contact point.\n\n## Study and later versions\n\nScientists have analysed the Tippe Top with equations for rigid-body motion, and it remains a standard example in mechanics courses because a simple toy can show chaotic-looking behaviour. Modern versions are sold in wood and coloured plastic, sometimes with a hollow stem or a weighted rim to make the flip easier to see. Cheap copies with a poorly shaped stem may wobble and stop instead of turning over. The toy has no practical use beyond amusement and teaching, but it illustrates how sliding friction can change the orientation of a spinning object.",
+ "related": [
+  "Spinning Top",
+  "Rattleback",
+  "Benham's Top"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:26:46",
+ "gate_problems": []
+}

@@ -1,0 +1,25 @@
+{
+ "id": "bridges-and-tunnels-tunnel-of-eupalinos",
+ "title": "Tunnel of Eupalinos",
+ "path": [
+  "Bridges and Tunnels",
+  "Tunnels",
+  "Tunnel of Eupalinos"
+ ],
+ "tier": "normal",
+ "markdown": "The Tunnel of Eupalinos is an aqueduct tunnel on the Greek island of Samos, cut through a mountain in the sixth century BCE. It supplied the ancient city of Samos with water from a spring on the far side of Mount Kastro. The work is remarkable because two teams started at opposite ends and met underground.\n\n## The city and its water supply\n\nSamos was a wealthy island city in the eastern Aegean Sea during the Archaic period. Its ruler Polycrates controlled a fleet and oversaw public works that included a harbour mole and a temple to Hera. The city needed a dependable supply of drinking water, and an open aqueduct outside the walls would have been exposed in wartime. The spring chosen for the project lay inside Mount Kastro, so engineers drove a tunnel through the mountain to bring the water into the city.\n\n## Digging from both ends\n\nThe tunnel is about 1,036 metres long and runs through limestone at a depth of up to 180 metres below the summit. Workers began at two portals on opposite sides of the mountain and advanced toward each other, a method that halves the time needed to reach the far side. The two headings do not follow a straight line; they jog several times, which suggests that the surveyors corrected their course as they worked. The meeting point lies off the original planned line, and the teams appear to have adjusted direction in the final stretch to join up.\n\n## Surveying without modern instruments\n\nEupalinos of Megara, named by Herodotus as the engineer, used geometry to keep the two headings on course. The teams probably measured distances by counting paces and checked direction by sighting along straight alignments from the portals. Vertical shafts were sunk from the surface at intervals, giving the workers fresh air and allowing them to check levels from above. The grade of the channel is gentle and steady, so water could flow by gravity from the spring to the city without pumps.\n\n## Water, stone and labour\n\nInside the mountain the builders cut a covered channel into the floor and roofed it with stone slabs. The channel carried water from the spring to a reservoir inside the city walls, from which pipes or open channels distributed it to houses and public fountains. The work required iron picks, oil lamps and teams of labourers, many of whom were probably slaves or hired workers under state direction. The tunnel remained in use for centuries, and later builders repaired sections of the channel and added masonry at the portals.\n\n## Rediscovery and study\n\nThe tunnel fell out of use and was largely forgotten until the nineteenth century, when scholars identified it with the work described by Herodotus. French archaeologists cleared and mapped it in the 1880s, and modern surveys have confirmed its length and the irregular course of the two headings. It is now regarded as one of the earliest large tunnels built by a planned survey from both ends, and it survives as a walkable monument on Samos.",
+ "related": [
+  "Ancient Greece",
+  "Ancient Engineering and Technology",
+  "Ancient Metallurgy",
+  "Ancient Trade and Economy",
+  "Ancient Religion and Mythology"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 22:09:24",
+ "gate_problems": []
+}

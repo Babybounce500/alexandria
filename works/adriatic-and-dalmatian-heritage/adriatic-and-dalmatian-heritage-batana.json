@@ -1,0 +1,27 @@
+{
+ "id": "adriatic-and-dalmatian-heritage-batana",
+ "title": "Batana",
+ "path": [
+  "Adriatic and Dalmatian Heritage",
+  "Culture and Crafts",
+  "Batana"
+ ],
+ "tier": "normal",
+ "markdown": "The batana is a flat-bottomed wooden fishing boat once common along the Adriatic coast of Croatia, especially around Rovinj on the Istrian peninsula. Its shallow draught let crews work close to shore and land directly on beaches. The Batana Ecomuseum in Rovinj preserves the craft and its history.\n\n## Shape and working principle\n\nA batana measures roughly five to eight metres long and has a flat bottom with no keel, so it can rest on sand or mud without tipping. Its sides are low and its ends are blunt, giving a wide deck for nets and catch. Builders nail wooden planks to a frame of ribs, then caulk the seams with oakum and seal them with pitch. Because the hull has little depth, it draws only a small amount of water, which suits the shallow lagoons and rocky inlets of the northern Adriatic. A crew rows with oars or sets a small sail, and an outboard motor replaced both on many boats after the mid-twentieth century.\n\n## Building the boat\n\nTraditional batana builders worked in small shipyards along the Rovinj waterfront, choosing oak for the frame and pine or fir for the planking. They shaped the ribs over a mould, fastened the planks with iron nails, and drove oakum into every seam before coating the hull with hot pitch to make it watertight. A finished boat could last decades if its owner scraped and repainted it each season. The craft passed from master to apprentice by demonstration rather than by written plans, so each yard kept its own slight variations in shape and size.\n\n## Fishing life\n\nFishermen used the batana for nets, traps and lines close to the coast, returning each evening to sell their catch in the Rovinj market. The boat’s flat bottom let it ground at low tide, so crews could load and unload without a pier. Women often mended nets on the shore while the men were away, and the whole family took part in preparing gear for the next trip. By the 1960s and 1970s, motorised trawlers and modern harbours made the batana less competitive, and many boats were left to rot on the shore.\n\n## Ecomuseum and revival\n\nThe Batana Ecomuseum opened in Rovinj to document the boat and the community that used it. It maintains a collection of historic batane, organises boatbuilding demonstrations, and stages races in which crews row traditional vessels along the waterfront. The museum also records oral histories from former fishermen and shipwrights, keeping the vocabulary of parts and tools alive. Because the ecomuseum is spread across the town rather than confined to one building, visitors can see the boats in the same streets and harbour where they once worked.",
+ "related": [
+  "Ecomuseum",
+  "Zambratija Boat",
+  "Neretva Boat Marathon",
+  "Rovinj",
+  "Adriatic Sea"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-28 00:02:24",
+ "gate_problems": []
+}

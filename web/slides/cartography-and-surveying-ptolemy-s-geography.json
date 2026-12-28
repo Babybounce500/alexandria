@@ -1,0 +1,230 @@
+{
+ "v": 1,
+ "id": "cartography-and-surveying-ptolemy-s-geography",
+ "title": "Ptolemy's Geography",
+ "hook": "Ptolemy's Geography is a second-century gazetteer and atlas written by the Alexandrian scholar Claudius Ptolemy",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "150",
+     "label": "wrote the Geography around CE, after his astronomical treatise"
+    },
+    {
+     "value": "360",
+     "label": "divides the equator into degrees and measures longitude eastward"
+    },
+    {
+     "value": "1300",
+     "label": "rediscovered the text around and drew maps from it"
+    },
+    {
+     "value": "1406",
+     "label": "appeared in Florence around , and printed editions followed"
+    },
+    {
+     "value": "1154",
+     "label": "II of Sicily in"
+    }
+   ],
+   "narration": "Ptolemy's Geography is a second-century gazetteer and atlas written by the Alexandrian scholar Claudius Ptolemy. It lists more than six thousand places with latitude and longitude and explains how to draw maps from those coordinates."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Ptolemy's Geography",
+   "text": "Ptolemy's Geography is a second-century gazetteer and atlas written by the Alexandrian scholar Claudius Ptolemy",
+   "src": "",
+   "narration": "Ptolemy's Geography is a second-century gazetteer and atlas written by the Alexandrian scholar Claudius Ptolemy. It lists more than six thousand places with latitude and longitude and explains how to draw maps from those coordinates."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "150 CE",
+     "what": "He wrote the Geography around 150 CE, after his astronomical treatise the Almagest"
+    },
+    {
+     "when": "1300",
+     "what": "Maximus Planudes rediscovered the text around 1300 and drew maps from it"
+    },
+    {
+     "when": "1406",
+     "what": "A Latin translation by Jacobus Angelus appeared in Florence around 1406…"
+    },
+    {
+     "when": "1154",
+     "what": "Arabic scholars translated the work in the ninth century, and al-Idrisi used its methods for his own world…"
+    }
+   ],
+   "narration": "Ptolemy's Geography is a second-century gazetteer and atlas written by the Alexandrian scholar Claudius Ptolemy. It lists more than six thousand places with latitude and longitude and explains how to draw maps from those coordinates."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Ptolemy's Geography",
+     "text": "Ptolemy's Geography is a second-century gazetteer and atlas written by the Alexandrian scholar Claudius Ptolemy"
+    },
+    {
+     "term": "coordinates",
+     "text": "It lists more than six thousand places with latitude and longitude and explains how to draw maps from those coordinates"
+    },
+    {
+     "term": "Europe",
+     "text": "The work shaped mapmaking in Europe and the Islamic world for over a thousand years"
+    }
+   ],
+   "src": "",
+   "narration": "Ptolemy's Geography is a second-century gazetteer and atlas written by the Alexandrian scholar Claudius Ptolemy. It lists more than six thousand places with latitude and longitude and explains how to draw maps from those coordinates."
+  },
+  {
+   "type": "bullets",
+   "title": "Author and date",
+   "bullets": [
+    {
+     "term": "Claudius Ptolemy",
+     "text": "Claudius Ptolemy worked in Alexandria, Egypt, during the reigns of the Roman emperors Hadrian and Antoninus Pius"
+    },
+    {
+     "term": "Geography",
+     "text": "He wrote the Geography around 150 CE, after his astronomical treatise the Almagest"
+    },
+    {
+     "term": "traveller",
+     "text": "He was not a traveller who measured distances himself; he compiled reports from merchants…"
+    },
+    {
+     "term": "No",
+     "text": "No copy made in Ptolemy's lifetime survives, so every detail rests on later manuscripts and on the accuracy of the sources Ptolemy…"
+    }
+   ],
+   "src": "Author and date",
+   "narration": "Claudius Ptolemy worked in Alexandria, Egypt, during the reigns of the Roman emperors Hadrian and Antoninus Pius. He wrote the Geography around 150 CE, after his astronomical treatise the Almagest."
+  },
+  {
+   "type": "bullets",
+   "title": "What the work contains",
+   "bullets": [
+    {
+     "term": "Geography",
+     "text": "The Geography runs to eight books"
+    },
+    {
+     "term": "Book",
+     "text": "Book I sets out the principles of map projection and criticises Marinus for errors in the length of the Mediterranean"
+    },
+    {
+     "term": "Books II",
+     "text": "Books II to VII give coordinates for more than six thousand locations, grouped by province from the Atlantic to China and from…"
+    },
+    {
+     "term": "Book VIII",
+     "text": "Book VIII contains instructions for drawing regional and world maps, including twenty-six regional maps and one world map"
+    }
+   ],
+   "src": "What the work contains",
+   "narration": "The Geography runs to eight books. Book I sets out the principles of map projection and criticises Marinus for errors in the length of the Mediterranean."
+  },
+  {
+   "type": "bullets",
+   "title": "Coordinates and projection",
+   "bullets": [
+    {
+     "term": "Ptolemy",
+     "text": "Ptolemy expresses position in degrees and minutes, with latitude measured from the equator and longitude from his prime meridian"
+    },
+    {
+     "term": "projections",
+     "text": "He knew the earth was a sphere and offered two projections: one that keeps meridians straight and parallels curved…"
+    },
+    {
+     "term": "underestimated",
+     "text": "His coordinates contain systematic errors, partly because he underestimated the earth's circumference by about one sixth and partly because many reported distances…"
+    },
+    {
+     "term": "Asia",
+     "text": "As a result, his map stretches Asia too far east and places China within reach of a western voyage from Spain…"
+    }
+   ],
+   "src": "Coordinates and projection",
+   "narration": "Ptolemy expresses position in degrees and minutes, with latitude measured from the equator and longitude from his prime meridian. He knew the earth was a sphere and offered two projections: one that keeps meridians straight and parallels curved, and another that curves both."
+  },
+  {
+   "type": "bullets",
+   "title": "Manuscripts and translations",
+   "bullets": [
+    {
+     "term": "Greek",
+     "text": "Greek manuscripts circulated in Byzantium, and the earliest surviving copies date from the thirteenth century"
+    },
+    {
+     "term": "Maximus Planudes",
+     "text": "Maximus Planudes rediscovered the text around 1300 and drew maps from it"
+    },
+    {
+     "term": "Latin",
+     "text": "A Latin translation by Jacobus Angelus appeared in Florence around 1406, and printed editions followed in Bologna in 1477 and Rome in…"
+    },
+    {
+     "term": "Arabic",
+     "text": "Arabic scholars translated the work in the ninth century, and al-Idrisi used its methods for his own world map made for King…"
+    }
+   ],
+   "src": "Manuscripts and translations",
+   "narration": "Greek manuscripts circulated in Byzantium, and the earliest surviving copies date from the thirteenth century. Maximus Planudes rediscovered the text around 1300 and drew maps from it."
+  },
+  {
+   "type": "bullets",
+   "title": "Influence and limits",
+   "bullets": [
+    {
+     "term": "Christopher Columbus",
+     "text": "Christopher Columbus owned a printed copy and used Ptolemy's shrunken globe to argue that Asia lay a short distance west of Europe"
+    },
+    {
+     "term": "Cartographers",
+     "text": "Cartographers such as Martin Waldseemüller continued to print Ptolemaic outlines into the sixteenth century, even as new voyages exposed their faults"
+    },
+    {
+     "term": "contribution",
+     "text": "The work's lasting contribution was not its accuracy but its method: fixing places by numbered coordinates and building maps from a table"
+    },
+    {
+     "term": "Modern",
+     "text": "Modern scholars treat the Geography as a record of what Romans believed about the world…"
+    }
+   ],
+   "src": "Influence and limits",
+   "narration": "Christopher Columbus owned a printed copy and used Ptolemy's shrunken globe to argue that Asia lay a short distance west of Europe. Cartographers such as Martin Waldseemüller continued to print Ptolemaic outlines into the sixteenth century, even as new voyages exposed their faults."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Maximus Planudes rediscovered the text around ____ and drew maps from it.",
+   "answer": "1300 - Maximus Planudes rediscovered the text around 1300 and drew maps from it",
+   "src": "Manuscripts and translations",
+   "narration": "Greek manuscripts circulated in Byzantium, and the earliest surviving copies date from the thirteenth century. Maximus Planudes rediscovered the text around 1300 and drew maps from it."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Ptolemy's Geography is a second-century gazetteer and atlas written by the Alexandrian scholar Claudius Ptolemy",
+    "Claudius Ptolemy worked in Alexandria, Egypt, during the reigns of the Roman emperors Hadrian and Antoninus Pius",
+    "The Geography runs to eight books"
+   ],
+   "narration": "Ptolemy's Geography is a second-century gazetteer and atlas written by the Alexandrian scholar Claudius Ptolemy. It lists more than six thousand places with latitude and longitude and explains how to draw maps from those coordinates."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 01:13:18",
+  "tries": 0,
+  "noquiz": false
+ }
+}

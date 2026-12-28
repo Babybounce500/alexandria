@@ -1,0 +1,151 @@
+{
+ "v": 1,
+ "id": "mountains-and-mountaineering-chimborazo",
+ "title": "Chimborazo",
+ "hook": "Chimborazo's summit is the farthest point on Earth's surface from the centre of the planet.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "6,263",
+     "label": "metres above sea level"
+    },
+    {
+     "value": "2,600",
+     "label": "metres higher above sea level than Everest"
+    },
+    {
+     "value": "2,100",
+     "label": "metres farther from Earth's centre than Everest"
+    },
+    {
+     "value": "1880",
+     "label": "year European climbers first reached the summit"
+    },
+    {
+     "value": "1987",
+     "label": "year the Chimborazo Wildlife Reserve was created"
+    },
+    {
+     "value": "58,000",
+     "label": "hectares covered by the reserve"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "A volcano of the Cordillera Occidental",
+   "bullets": [
+    {
+     "term": "Chimborazo",
+     "text": "Chimborazo belongs to the Cordillera Occidental, the western chain of the Ecuadorian Andes."
+    },
+    {
+     "term": "stratovolcano",
+     "text": "It is a stratovolcano built from layers of lava, ash and volcanic rock."
+    },
+    {
+     "term": "glaciers",
+     "text": "The mountain is covered by glaciers on its upper slopes."
+    }
+   ],
+   "src": "A volcano of the Cordillera Occidental"
+  },
+  {
+   "type": "compare",
+   "title": "Chimborazo versus Everest",
+   "columns": [
+    {
+     "head": "Chimborazo",
+     "points": [
+      "stands almost on the equator",
+      "summit about 2,100 metres farther from Earth's centre"
+     ]
+    },
+    {
+     "head": "Mount Everest",
+     "points": [
+      "lies about 28 degrees north",
+      "higher above sea level by roughly 2,600 metres"
+     ]
+    }
+   ],
+   "src": "The point farthest from Earth's centre"
+  },
+  {
+   "type": "process",
+   "title": "Climbing and local life",
+   "steps": [
+    {
+     "head": "First ascent",
+     "text": "European climbers first reached the summit in 1880."
+    },
+    {
+     "head": "Guides",
+     "text": "Edward Whymper and two Italian guides completed the ascent."
+    },
+    {
+     "head": "Local use",
+     "text": "Indigenous guides had long used the lower slopes."
+    },
+    {
+     "head": "Water supply",
+     "text": "The glaciers supply water for farming and drinking in the dry season."
+    }
+   ],
+   "src": "Climbing and local life"
+  },
+  {
+   "type": "list",
+   "title": "Protection and change",
+   "items": [
+    {
+     "label": "Chimborazo Wildlife Reserve",
+     "text": "created in 1987 to protect the high Andean páramo ecosystem and its vicuñas"
+    },
+    {
+     "label": "Size",
+     "text": "covers about 58,000 hectares"
+    },
+    {
+     "label": "Access",
+     "text": "controlled through a refuge at about 4,800 metres"
+    },
+    {
+     "label": "Climbing routes",
+     "text": "cross crevassed ice that requires ropes and crampons"
+    }
+   ],
+   "src": "Protection and change"
+  },
+  {
+   "type": "quiz",
+   "question": "Why is Chimborazo's summit farther from Earth's centre than Mount Everest's despite being lower above sea level?",
+   "choices": [
+    "Because Earth bulges at the equator and Chimborazo stands almost on the equator",
+    "Because Chimborazo is a dormant stratovolcano",
+    "Because its glaciers lift the summit outward",
+    "Because it lies within a wildlife reserve"
+   ],
+   "answer": "Earth bulges at the equator, so sea level at the equator lies farther from the centre than at the poles, and Chimborazo stands almost on the equator.",
+   "src": "The point farthest from Earth's centre"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Chimborazo's summit is the farthest point on Earth's surface from the centre of the planet.",
+    "European climbers first reached the summit in 1880 with Edward Whymper and two Italian guides.",
+    "The Chimborazo Wildlife Reserve, created in 1987, protects about 58,000 hectares of páramo and vicuñas."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:49:26",
+  "tries": 1
+ }
+}

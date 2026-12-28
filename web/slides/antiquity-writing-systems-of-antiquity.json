@@ -1,0 +1,166 @@
+{
+ "v": 1,
+ "id": "antiquity-writing-systems-of-antiquity",
+ "title": "Writing Systems of Antiquity",
+ "hook": "Writing emerged in several regions, turning marks on clay, stone, and bamboo into lasting records of language.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1822",
+     "label": "Jean-François Champollion deciphered Egyptian hieroglyphs in 1822"
+    },
+    {
+     "value": "1952",
+     "label": "Michael Ventris showed Linear B recorded an early form of Greek in 1952"
+    },
+    {
+     "value": "2600",
+     "label": "Indus script attested in the Indus Valley Civilization from approximately 2600 BCE"
+    }
+   ],
+   "narration": "Writing systems of antiquity were the earliest methods developed to record language through visible signs. Jean-François Champollion deciphered Egyptian hieroglyphs in 1822. Michael Ventris showed in 1952 that Linear B recorded an early form of Greek."
+  },
+  {
+   "type": "timeline",
+   "title": "Origins of writing",
+   "events": [
+    {
+     "when": "end of the fourth millennium BCE",
+     "what": "The earliest known writing appeared in Mesopotamia at Uruk"
+    },
+    {
+     "when": "Egypt",
+     "what": "Hieroglyphic writing emerged around the same period"
+    },
+    {
+     "when": "second millennium BCE",
+     "what": "Proto-Sinaitic inscriptions show an early stage of alphabetic writing"
+    }
+   ],
+   "src": "Origins and Early Development",
+   "narration": "The earliest known writing appeared in Mesopotamia toward the end of the fourth millennium BCE, where administrators at Uruk tracked goods and labor. In Egypt, hieroglyphic writing emerged around the same period. Proto-Sinaitic inscriptions of the second millennium BCE represent an early stage of alphabetic writing."
+  },
+  {
+   "type": "compare",
+   "title": "Cuneiform and hieroglyphs",
+   "columns": [
+    {
+     "head": "Cuneiform",
+     "points": [
+      "Made by pressing a reed stylus into soft clay",
+      "Hundreds of signs with multiple readings",
+      "Restricted to professional scribes"
+     ]
+    },
+    {
+     "head": "Hieroglyphs",
+     "points": [
+      "Combined pictorial signs with phonetic complements",
+      "Carved on stone monuments and written on papyrus",
+      "Could function as ideograms, phonograms, or determinatives"
+     ]
+    }
+   ],
+   "src": "Major Scripts of the Ancient Near East",
+   "narration": "Cuneiform remained in use for more than three millennia, with scribal schools training generations of scribes. Its complexity meant literacy was restricted to professional scribes. Egyptian hieroglyphs numbered in the hundreds and could function as ideograms, phonograms, or determinatives."
+  },
+  {
+   "type": "bullets",
+   "title": "Writing in South and East Asia",
+   "bullets": [
+    {
+     "term": "Indus script",
+     "text": "Remains undeciphered, found on seals, pottery, and copper tablets."
+    },
+    {
+     "term": "Oracle bones",
+     "text": "The earliest securely attested Chinese writing appears on oracle bones from the late Shang dynasty."
+    },
+    {
+     "term": "Logographic",
+     "text": "Chinese script generally represents each morpheme with a character."
+    }
+   ],
+   "src": "Writing Systems of South and East Asia",
+   "narration": "The Indus script remains undeciphered, and its short inscriptions prevent scholars from determining whether it was a full writing system. In China, the earliest securely attested writing appears on oracle bones from the late Shang dynasty. The script is logographic, with each character generally representing a morpheme."
+  },
+  {
+   "type": "process",
+   "title": "From Phoenician to Greek and Latin",
+   "steps": [
+    {
+     "head": "Phoenicians",
+     "text": "Developed a twenty-two-letter consonantal alphabet spread by trade."
+    },
+    {
+     "head": "Greeks",
+     "text": "Added signs for vowel sounds to create the first true alphabet."
+    },
+    {
+     "head": "Etruscans",
+     "text": "The Etruscan alphabet influenced the development of the Latin alphabet."
+    }
+   ],
+   "src": "Scripts of the Classical Mediterranean",
+   "narration": "The Phoenician alphabet became the ancestor of Greek, Aramaic, and ultimately Latin and Arabic scripts. The Greeks adapted the Phoenician consonantal alphabet, adding signs for vowel sounds to create the first true alphabet. The Etruscans adopted a western Greek alphabet, which influenced the Latin alphabet."
+  },
+  {
+   "type": "bullets",
+   "title": "Scribal materials",
+   "bullets": [
+    {
+     "term": "Clay",
+     "text": "Mesopotamian scribes impressed cuneiform on clay tablets for archival storage."
+    },
+    {
+     "term": "Papyrus",
+     "text": "Egyptian scribes wrote with reed brushes and inks on papyrus rolls."
+    },
+    {
+     "term": "Bamboo",
+     "text": "Chinese scribes used brushes and ink on bamboo strips, silk, and later paper."
+    }
+   ],
+   "src": "Materials and Scribal Practices",
+   "narration": "Ancient writers used whatever durable or portable materials were available. Mesopotamian scribes impressed cuneiform on clay tablets. Egyptian scribes wrote on papyrus rolls, while Chinese scribes used brushes and ink on bamboo strips, silk, and later paper."
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "Henry Rawlinson and others worked out Old Persian and Akkadian cuneiform from the trilingual Behistun inscription.",
+   "src": "Legacy and Decipherment",
+   "narration": "Henry Rawlinson and others worked out Old Persian and Akkadian cuneiform in the 1830s to 1850s. They used the trilingual Behistun inscription as a key. Bilingual and trilingual texts were essential to modern decipherment."
+  },
+  {
+   "type": "quiz",
+   "question": "What made the Greek alphabet the first true alphabet?",
+   "choices": [
+    "It added signs for vowel sounds to the Phoenician consonants",
+    "It used pictures instead of sounds",
+    "It was written only on clay tablets"
+   ],
+   "answer": "The Greeks added signs for vowel sounds to the Phoenician consonantal alphabet, creating the first true alphabet.",
+   "src": "Scripts of the Classical Mediterranean",
+   "narration": "This quiz checks the key innovation of the Greek alphabet. The Greeks adapted the Phoenician consonantal alphabet in the eighth or early seventh century BCE. Adding vowel signs turned a consonant-only script into a full alphabet."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Writing emerged independently in several regions between the fourth and first millennia BCE.",
+    "Alphabets such as the Greek and Latin preserved literary traditions into later periods.",
+    "Decipherment relied on bilingual inscriptions, comparative linguistics, and proper names."
+   ],
+   "narration": "Writing emerged independently in several regions between the fourth and first millennia BCE. Alphabets such as the Greek and Latin preserved literary traditions into later periods. Decipherment relied on bilingual inscriptions, comparative linguistics, and proper names."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:15:56",
+  "tries": 1
+ }
+}

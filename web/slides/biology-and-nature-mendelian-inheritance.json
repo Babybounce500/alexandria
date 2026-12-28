@@ -1,0 +1,180 @@
+{
+ "v": 1,
+ "id": "biology-and-nature-mendelian-inheritance",
+ "title": "Mendelian Inheritance",
+ "hook": "Mendelian inheritance is the pattern by which traits pass from parents to offspring through discrete units now called genes",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Mendelian Inheritance",
+   "text": "Mendelian inheritance is the pattern by which traits pass from parents to offspring through discrete units now called genes",
+   "src": "",
+   "narration": "Mendelian inheritance is the pattern by which traits pass from parents to offspring through discrete units now called genes. Gregor Mendel described it in the 1860s after breeding pea plants in the garden of an Augustinian monastery in Brno."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Mendelian",
+     "text": "Mendelian inheritance is the pattern by which traits pass from parents to offspring through discrete units now called genes"
+    },
+    {
+     "term": "Gregor Mendel",
+     "text": "Gregor Mendel described it in the 1860s after breeding pea plants in the garden of an Augustinian monastery in Brno"
+    },
+    {
+     "term": "generation",
+     "text": "His work explained why some traits disappear in one generation and reappear in the next"
+    }
+   ],
+   "src": "",
+   "narration": "Mendelian inheritance is the pattern by which traits pass from parents to offspring through discrete units now called genes. Gregor Mendel described it in the 1860s after breeding pea plants in the garden of an Augustinian monastery in Brno."
+  },
+  {
+   "type": "bullets",
+   "title": "The units of inheritance",
+   "bullets": [
+    {
+     "term": "Mendel",
+     "text": "Mendel chose pea plants because their flowers fertilise themselves and because he could control which plants crossed with which"
+    },
+    {
+     "term": "including",
+     "text": "He tracked seven traits, including seed shape, flower colour and plant height"
+    },
+    {
+     "term": "Each",
+     "text": "Each trait appeared in two clear forms, such as round or wrinkled seeds, never in a blend"
+    },
+    {
+     "term": "underlying",
+     "text": "He called the underlying factors \"elements\", a word later replaced by \"gene\""
+    }
+   ],
+   "src": "The units of inheritance",
+   "narration": "Mendel chose pea plants because their flowers fertilise themselves and because he could control which plants crossed with which. He tracked seven traits, including seed shape, flower colour and plant height."
+  },
+  {
+   "type": "bullets",
+   "title": "Dominant and recessive forms",
+   "bullets": [
+    {
+     "term": "generation",
+     "text": "When Mendel crossed plants with round seeds and plants with wrinkled seeds, every plant in the first generation bore round seeds"
+    },
+    {
+     "term": "recessive",
+     "text": "He called round dominant and wrinkled recessive"
+    },
+    {
+     "term": "first-generation",
+     "text": "When he crossed those first-generation plants with each other, wrinkled seeds reappeared in about one quarter of the second generation"
+    },
+    {
+     "term": "recessive",
+     "text": "The ratio held across his seven traits, roughly three dominant forms to one recessive form"
+    }
+   ],
+   "src": "Dominant and recessive forms",
+   "narration": "When Mendel crossed plants with round seeds and plants with wrinkled seeds, every plant in the first generation bore round seeds. He called round dominant and wrinkled recessive."
+  },
+  {
+   "type": "bullets",
+   "title": "How the copies separate",
+   "bullets": [
+    {
+     "term": "Mendel",
+     "text": "Mendel proposed that the two copies of each factor separate when reproductive cells form…"
+    },
+    {
+     "term": "segregation",
+     "text": "This law of segregation explains why a trait can vanish for a generation and then return"
+    },
+    {
+     "term": "different",
+     "text": "He also found that factors for different traits, such as seed colour and seed shape…"
+    },
+    {
+     "term": "That",
+     "text": "That law of independent assortment applies to genes on different chromosomes, though genes close together on the same chromosome are often inherited…"
+    }
+   ],
+   "src": "How the copies separate",
+   "narration": "Mendel proposed that the two copies of each factor separate when reproductive cells form, so each egg or pollen grain receives one copy. Fertilisation restores the pair."
+  },
+  {
+   "type": "bullets",
+   "title": "A worked cross",
+   "bullets": [
+    {
+     "term": "Take",
+     "text": "Take two pea plants, each carrying one dominant allele for round seeds and one recessive allele for wrinkled seeds"
+    },
+    {
+     "term": "Each",
+     "text": "Each parent produces two kinds of reproductive cell in equal numbers, one bearing the round allele and one bearing the wrinkled allele"
+    },
+    {
+     "term": "combinations",
+     "text": "When they mate, four combinations are possible: round with round, round with wrinkled, wrinkled with round, and wrinkled with wrinkled"
+    },
+    {
+     "term": "combinations",
+     "text": "Three of the four combinations contain at least one round allele and produce round seeds…"
+    }
+   ],
+   "src": "A worked cross",
+   "narration": "Take two pea plants, each carrying one dominant allele for round seeds and one recessive allele for wrinkled seeds. Each parent produces two kinds of reproductive cell in equal numbers, one bearing the round allele and one bearing the wrinkled allele."
+  },
+  {
+   "type": "bullets",
+   "title": "From monastery garden to modern genetics",
+   "bullets": [
+    {
+     "term": "Mendel",
+     "text": "Mendel published his results in 1866 in the proceedings of the Brno Natural History Society, but biologists largely overlooked them until 1900…"
+    },
+    {
+     "term": "Chromosomes",
+     "text": "Chromosomes were then identified as the carriers of the factors, and the word gene came into use"
+    },
+    {
+     "term": "Mendelian",
+     "text": "Mendelian inheritance does not cover every pattern: some traits blend, many genes influence one trait…"
+    },
+    {
+     "term": "Still",
+     "text": "Still, the separation of discrete copies at reproduction remains the starting point for understanding how traits pass from one generation to the…"
+    }
+   ],
+   "src": "From monastery garden to modern genetics",
+   "narration": "Mendel published his results in 1866 in the proceedings of the Brno Natural History Society, but biologists largely overlooked them until 1900, when three researchers rediscovered his laws independently."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Mendel published his results in ____ in the proceedings of the Brno Natural History Society, but biologists largely overlooked them until 1900, when three researchers rediscovered his laws independently.",
+   "answer": "1866 - Mendel published his results in 1866 in the proceedings of the Brno Natural History Society, but biologists largely overlooked them until 1900, when three researchers rediscovered his laws independently",
+   "src": "From monastery garden to modern genetics",
+   "narration": "Mendel published his results in 1866 in the proceedings of the Brno Natural History Society, but biologists largely overlooked them until 1900, when three researchers rediscovered his laws independently."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Mendelian inheritance is the pattern by which traits pass from parents to offspring through discrete units now called genes",
+    "Mendel chose pea plants because their flowers fertilise themselves and because he could control which plants crossed with which",
+    "When Mendel crossed plants with round seeds and plants with wrinkled seeds, every plant in the first generation bore round seeds"
+   ],
+   "narration": "Mendelian inheritance is the pattern by which traits pass from parents to offspring through discrete units now called genes. Gregor Mendel described it in the 1860s after breeding pea plants in the garden of an Augustinian monastery in Brno."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 01:13:18",
+  "tries": 0,
+  "noquiz": false
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "v": 1,
+ "id": "nanotechnology-and-advanced-materials-nanomedicine",
+ "title": "Nanomedicine",
+ "hook": "Nanomedicine is the use of materials and devices measured in nanometres—one billionth of a metre—to prevent, diagnose or treat disease",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1995",
+     "label": "the United States in and reduced heart damage compared"
+    },
+    {
+     "value": "2005",
+     "label": "Abraxane, approved in , packages the cancer drug"
+    },
+    {
+     "value": "19",
+     "label": "The COVID- vaccines made by Pfizer-BioNTech and"
+    }
+   ],
+   "narration": "Nanomedicine is the use of materials and devices measured in nanometres—one billionth of a metre—to prevent, diagnose or treat disease. It draws on nanotechnology, the engineering of matter at the scale of molecules and atoms, and applies it inside the human body."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Nanomedicine",
+   "text": "Nanomedicine is the use of materials and devices measured in nanometres—one billionth of a metre—to prevent, diagnose or treat disease",
+   "src": "",
+   "narration": "Nanomedicine is the use of materials and devices measured in nanometres—one billionth of a metre—to prevent, diagnose or treat disease. It draws on nanotechnology, the engineering of matter at the scale of molecules and atoms, and applies it inside the human body."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1995",
+     "what": "Doxil, a liposomal form of the chemotherapy drug doxorubicin, was approved in the United States in 1995 and…"
+    },
+    {
+     "when": "2005",
+     "what": "Abraxane, approved in 2005, packages the cancer drug paclitaxel with albumin, a natural blood protein…"
+    },
+    {
+     "when": "2020",
+     "what": "The COVID-19 vaccines made by Pfizer-BioNTech and Moderna used this approach and were authorised in late 2020…"
+    }
+   ],
+   "narration": "Nanomedicine is the use of materials and devices measured in nanometres—one billionth of a metre—to prevent, diagnose or treat disease. It draws on nanotechnology, the engineering of matter at the scale of molecules and atoms, and applies it inside the human body."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Nanomedicine",
+     "text": "Nanomedicine is the use of materials and devices measured in nanometres—one billionth of a metre—to prevent, diagnose or treat disease"
+    },
+    {
+     "term": "nanotechnology",
+     "text": "It draws on nanotechnology, the engineering of matter at the scale of molecules and atoms, and applies it inside the human body"
+    },
+    {
+     "term": "diagnostic",
+     "text": "The field covers drug carriers, imaging agents, diagnostic chips and therapies that act on individual cells"
+    }
+   ],
+   "src": "",
+   "narration": "Nanomedicine is the use of materials and devices measured in nanometres—one billionth of a metre—to prevent, diagnose or treat disease. It draws on nanotechnology, the engineering of matter at the scale of molecules and atoms, and applies it inside the human body."
+  },
+  {
+   "type": "bullets",
+   "title": "How nanomedicines reach their target",
+   "bullets": [
+    {
+     "term": "millimetre",
+     "text": "A nanometre is one millionth of a millimetre, so particles at this scale can cross biological barriers that block larger objects"
+    },
+    {
+     "term": "bloodstream",
+     "text": "A drug enclosed in a liposome—a sphere made of the same fatty material as cell membranes—can travel through the bloodstream without being…"
+    },
+    {
+     "term": "Tumour",
+     "text": "Tumour blood vessels are often leaky, allowing particles of roughly ten to two hundred nanometres to slip out of the circulation and…"
+    },
+    {
+     "term": "accumulation",
+     "text": "This passive accumulation is known as the enhanced permeability and retention effect"
+    }
+   ],
+   "src": "How nanomedicines reach their target",
+   "narration": "A nanometre is one millionth of a millimetre, so particles at this scale can cross biological barriers that block larger objects. A drug enclosed in a liposome—a sphere made of the same fatty material as cell membranes—can travel through the bloodstream without being cleared by the liver as quickly as a free drug."
+  },
+  {
+   "type": "bullets",
+   "title": "Liposomes and the first approved products",
+   "bullets": [
+    {
+     "term": "British",
+     "text": "The first nanomedicines were liposomes developed in the 1960s by the British haematologist Alec Bangham…"
+    },
+    {
+     "term": "Doxil",
+     "text": "Doxil, a liposomal form of the chemotherapy drug doxorubicin, was approved in the United States in 1995 and reduced heart damage compared…"
+    },
+    {
+     "term": "Abraxane",
+     "text": "Abraxane, approved in 2005, packages the cancer drug paclitaxel with albumin, a natural blood protein, into particles about 130 nanometres across"
+    },
+    {
+     "term": "formulation",
+     "text": "These products proved that nanoscale formulation could change how a drug is distributed in the body…"
+    }
+   ],
+   "src": "Liposomes and the first approved products",
+   "narration": "The first nanomedicines were liposomes developed in the 1960s by the British haematologist Alec Bangham, who showed that phospholipids could form closed bubbles in water."
+  },
+  {
+   "type": "bullets",
+   "title": "Diagnostics and imaging",
+   "bullets": [
+    {
+     "term": "Nanoparticles",
+     "text": "Nanoparticles also make disease easier to see"
+    },
+    {
+     "term": "Iron",
+     "text": "Iron oxide particles a few nanometres wide shorten the relaxation time of nearby water protons…"
+    },
+    {
+     "term": "Gold",
+     "text": "Gold nanoparticles scatter light strongly and can be attached to antibodies that bind to cancer markers…"
+    },
+    {
+     "term": "Quantum",
+     "text": "Quantum dots, semiconductor crystals a few nanometres across, glow in different colours depending on their size…"
+    }
+   ],
+   "src": "Diagnostics and imaging",
+   "narration": "Nanoparticles also make disease easier to see. Iron oxide particles a few nanometres wide shorten the relaxation time of nearby water protons, sharpening magnetic resonance images of the liver and lymph nodes."
+  },
+  {
+   "type": "bullets",
+   "title": "Nucleic acids and the pandemic",
+   "bullets": [
+    {
+     "term": "Messenger RNA",
+     "text": "Messenger RNA is fragile and is destroyed quickly in the body, so it needs a carrier to reach cells"
+    },
+    {
+     "term": "Lipid",
+     "text": "Lipid nanoparticles, typically eighty to one hundred nanometres across, wrap the RNA and fuse with cell membranes to release it inside"
+    },
+    {
+     "term": "Pfizer-BioNTech and Moderna",
+     "text": "The COVID-19 vaccines made by Pfizer-BioNTech and Moderna used this approach and were authorised in late 2020…"
+    },
+    {
+     "term": "RNA",
+     "text": "The particles also contain ionisable lipids that help the RNA escape from the cell's waste compartments once inside"
+    }
+   ],
+   "src": "Nucleic acids and the pandemic",
+   "narration": "Messenger RNA is fragile and is destroyed quickly in the body, so it needs a carrier to reach cells. Lipid nanoparticles, typically eighty to one hundred nanometres across, wrap the RNA and fuse with cell membranes to release it inside."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and open questions",
+   "bullets": [
+    {
+     "term": "nanoparticles",
+     "text": "The body does not treat all nanoparticles alike"
+    },
+    {
+     "term": "Size",
+     "text": "Size, shape, surface charge and coating determine whether a particle is engulfed by immune cells…"
+    },
+    {
+     "term": "permeability",
+     "text": "The enhanced permeability and retention effect works well in some animal tumours but is weaker and more variable in human cancers…"
+    },
+    {
+     "term": "Long-term",
+     "text": "Long-term accumulation of non-degradable particles in the liver and spleen is another concern, and regulators require evidence that a nanomedicine does not…"
+    }
+   ],
+   "src": "Limits and open questions",
+   "narration": "The body does not treat all nanoparticles alike. Size, shape, surface charge and coating determine whether a particle is engulfed by immune cells, filtered by the spleen or passed into urine."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Doxil, a liposomal form of the chemotherapy drug doxorubicin, was approved in the United States in ____ and reduced heart damage compared with the conventional drug.",
+   "answer": "1995 - Doxil, a liposomal form of the chemotherapy drug doxorubicin, was approved in the United States in 1995 and reduced heart damage compared with the conventional drug",
+   "src": "Liposomes and the first approved products",
+   "narration": "The first nanomedicines were liposomes developed in the 1960s by the British haematologist Alec Bangham, who showed that phospholipids could form closed bubbles in water."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Nanomedicine is the use of materials and devices measured in nanometres—one billionth of a metre—to prevent, diagnose or treat disease",
+    "A nanometre is one millionth of a millimetre, so particles at this scale can cross biological barriers that block larger objects",
+    "The first nanomedicines were liposomes developed in the 1960s by the British haematologist Alec Bangham…"
+   ],
+   "narration": "Nanomedicine is the use of materials and devices measured in nanometres—one billionth of a metre—to prevent, diagnose or treat disease. It draws on nanotechnology, the engineering of matter at the scale of molecules and atoms, and applies it inside the human body."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:12",
+  "tries": 0
+ }
+}

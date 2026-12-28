@@ -1,0 +1,173 @@
+{
+ "v": 1,
+ "id": "programming-languages-and-compilers-rust-programming-language",
+ "title": "Rust (programming language)",
+ "hook": "Rust is a systems programming language designed for writing fast, reliable software without a garbage collector",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Rust (programming language)",
+   "text": "Rust is a systems programming language designed for writing fast, reliable software without a garbage collector",
+   "src": "",
+   "narration": "Rust is a systems programming language designed for writing fast, reliable software without a garbage collector. It enforces memory safety through a compile-time ownership system that tracks how data is used and prevents common bugs such as dangling pointers and data races."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Rust",
+     "text": "Rust is a systems programming language designed for writing fast, reliable software without a garbage collector"
+    },
+    {
+     "term": "compile-time",
+     "text": "It enforces memory safety through a compile-time ownership system that tracks how data is used and prevents common bugs such as dangling…"
+    },
+    {
+     "term": "Mozilla",
+     "text": "Mozilla began the project in the late 2000s, and the first stable release appeared in 2015"
+    }
+   ],
+   "src": "",
+   "narration": "Rust is a systems programming language designed for writing fast, reliable software without a garbage collector. It enforces memory safety through a compile-time ownership system that tracks how data is used and prevents common bugs such as dangling pointers and data races."
+  },
+  {
+   "type": "bullets",
+   "title": "Ownership and borrowing",
+   "bullets": [
+    {
+     "term": "Every",
+     "text": "Every value in Rust has exactly one owner, a variable that is responsible for freeing the memory when it goes out of…"
+    },
+    {
+     "term": "Instead",
+     "text": "Instead of copying large data, a program can lend it through a reference, called borrowing"
+    },
+    {
+     "term": "compiler",
+     "text": "The compiler allows either many readers or one writer at a time, but never both together"
+    },
+    {
+     "term": "prevents",
+     "text": "This rule prevents data races, where two threads change the same memory at once"
+    }
+   ],
+   "src": "Ownership and borrowing",
+   "narration": "Every value in Rust has exactly one owner, a variable that is responsible for freeing the memory when it goes out of scope. Instead of copying large data, a program can lend it through a reference, called borrowing."
+  },
+  {
+   "type": "bullets",
+   "title": "Lifetimes and the borrow checker",
+   "bullets": [
+    {
+     "term": "reference",
+     "text": "The borrow checker is the part of the compiler that verifies every reference"
+    },
+    {
+     "term": "lifetimes",
+     "text": "It uses lifetimes, which describe how long a reference is valid"
+    },
+    {
+     "term": "reference",
+     "text": "A function that returns a reference must prove that the data it points to lives at least as long as the caller…"
+    },
+    {
+     "term": "Programmers",
+     "text": "Programmers sometimes write lifetime annotations explicitly, especially in complex data structures"
+    }
+   ],
+   "src": "Lifetimes and the borrow checker",
+   "narration": "The borrow checker is the part of the compiler that verifies every reference. It uses lifetimes, which describe how long a reference is valid. A function that returns a reference must prove that the data it points to lives at least as long as the caller needs it."
+  },
+  {
+   "type": "bullets",
+   "title": "Cargo and the standard library",
+   "bullets": [
+    {
+     "term": "Cargo",
+     "text": "Cargo is Rust's build tool and package manager"
+    },
+    {
+     "term": "downloads",
+     "text": "It downloads libraries from crates.io, compiles them, runs tests, and formats code with a single command"
+    },
+    {
+     "term": "collections",
+     "text": "The standard library includes collections such as vectors and hash maps, threads for parallel work, and primitives for file and network input"
+    },
+    {
+     "term": "Rust",
+     "text": "Rust does not include a large runtime, so programs can run on bare hardware or inside an operating system"
+    }
+   ],
+   "src": "Cargo and the standard library",
+   "narration": "Cargo is Rust's build tool and package manager. It downloads libraries from crates.io, compiles them, runs tests, and formats code with a single command. The standard library includes collections such as vectors and hash maps, threads for parallel work, and primitives for file and network input."
+  },
+  {
+   "type": "bullets",
+   "title": "Error handling without exceptions",
+   "bullets": [
+    {
+     "term": "Rust",
+     "text": "Rust does not use exceptions"
+    },
+    {
+     "term": "Result",
+     "text": "A function that can fail returns a Result, an enumeration that holds either a successful value or an error"
+    },
+    {
+     "term": "question",
+     "text": "The question mark operator passes an error up to the caller with little syntax"
+    },
+    {
+     "term": "Rust",
+     "text": "For values that may be absent, Rust uses Option instead of a null pointer, forcing the programmer to handle the empty case"
+    }
+   ],
+   "src": "Error handling without exceptions",
+   "narration": "Rust does not use exceptions. A function that can fail returns a Result, an enumeration that holds either a successful value or an error. The question mark operator passes an error up to the caller with little syntax."
+  },
+  {
+   "type": "bullets",
+   "title": "Where Rust is used",
+   "bullets": [
+    {
+     "term": "Mozilla",
+     "text": "Mozilla used Rust to rewrite parts of the Firefox browser, including the CSS engine called Stylo"
+    },
+    {
+     "term": "Microsoft",
+     "text": "Microsoft has experimented with Rust for components of Windows to reduce memory-safety bugs"
+    },
+    {
+     "term": "Rust",
+     "text": "The Linux kernel accepts Rust code for new drivers, and Amazon Web Services uses it in performance-critical services"
+    },
+    {
+     "term": "Because Rust",
+     "text": "Because Rust programs do not need a garbage collector, they suit embedded devices, operating systems, and command-line tools where predictable speed matters"
+    }
+   ],
+   "src": "Where Rust is used",
+   "narration": "Mozilla used Rust to rewrite parts of the Firefox browser, including the CSS engine called Stylo. Microsoft has experimented with Rust for components of Windows to reduce memory-safety bugs."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Rust is a systems programming language designed for writing fast, reliable software without a garbage collector",
+    "Every value in Rust has exactly one owner, a variable that is responsible for freeing the memory when it goes out of…",
+    "The borrow checker is the part of the compiler that verifies every reference"
+   ],
+   "narration": "Rust is a systems programming language designed for writing fast, reliable software without a garbage collector. It enforces memory safety through a compile-time ownership system that tracks how data is used and prevents common bugs such as dangling pointers and data races."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 01:13:28",
+  "tries": 0,
+  "noquiz": true
+ }
+}

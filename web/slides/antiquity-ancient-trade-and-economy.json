@@ -1,0 +1,151 @@
+{
+ "v": 1,
+ "id": "antiquity-ancient-trade-and-economy",
+ "title": "Ancient Trade and Economy",
+ "hook": "Ancient economies moved grain, metals, and luxury goods across regions linked by palaces, markets, and long routes.",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "Temple and palace economies",
+   "term": "Temple and palace institutions",
+   "text": "Early economies that collected and redistributed agricultural surplus in Mesopotamia and Egypt.",
+   "src": "Early economic foundations",
+   "narration": "In Mesopotamia and Egypt, early economies were organized around temple and palace institutions. These institutions collected and redistributed agricultural surplus. Grain served as a primary unit of account and medium of exchange, stored in granaries and disbursed as wages or rations."
+  },
+  {
+   "type": "timeline",
+   "title": "Trade routes over time",
+   "events": [
+    {
+     "when": "third millennium BCE",
+     "what": "Mesopotamian cities imported copper, lapis lazuli, and timber"
+    },
+    {
+     "when": "first millennium BCE",
+     "what": "Phoenician and Greek merchants founded colonies across the Mediterranean"
+    },
+    {
+     "when": "second century BCE onward",
+     "what": "The Silk Road linked China with Central Asia and the Roman world"
+    }
+   ],
+   "src": "Long-distance trade networks",
+   "narration": "By the third millennium BCE, Mesopotamian cities imported copper from Oman, lapis lazuli from Afghanistan, and timber from Lebanon. In the first millennium BCE, Phoenician and Greek merchants established colonies across the Mediterranean. The Silk Road, developing from the second century BCE onward, carried silk, spices, and glass."
+  },
+  {
+   "type": "list",
+   "title": "Money, credit, and markets",
+   "items": [
+    {
+     "label": "Coinage",
+     "text": "Coinage first appeared in Lydia in the seventh century BCE and spread rapidly."
+    },
+    {
+     "label": "Credit",
+     "text": "Credit systems based on written contracts were common in Mesopotamia."
+    },
+    {
+     "label": "Banking",
+     "text": "Money-changing was attested in Greece, Rome, and the Hellenistic Near East."
+    }
+   ],
+   "src": "Money, credit, and markets",
+   "narration": "Coinage first appeared in Lydia in the seventh century BCE and spread rapidly through the Persian and Greek worlds. Before and alongside coinage, credit systems based on written contracts were common in Mesopotamia. Banking and money-changing activities are attested in Greece, Rome, and the Hellenistic Near East."
+  },
+  {
+   "type": "bullets",
+   "title": "Agriculture and labor",
+   "bullets": [
+    {
+     "term": "Staples",
+     "text": "Wheat, barley, olives, grapes, and dates were staple crops depending on region."
+    },
+    {
+     "term": "Workshops",
+     "text": "Craft production was often organized in workshops attached to households or temples."
+    },
+    {
+     "term": "Slavery",
+     "text": "Slavery was widespread in Greece and Rome, alongside free wage labor and tenancy."
+    }
+   ],
+   "src": "Agriculture, craft production, and labor",
+   "narration": "Agriculture formed the base of nearly all ancient economies, with wheat, barley, olives, grapes, and dates as staple crops. Craft production was often organized in workshops attached to households, temples, or state enterprises. Slavery was widespread in Greece and Rome, providing labor in agriculture, mining, and domestic service."
+  },
+  {
+   "type": "process",
+   "title": "The state and infrastructure",
+   "steps": [
+    {
+     "head": "Royal Road",
+     "text": "The Persian Empire maintained the Royal Road and standardized weights and measures."
+    },
+    {
+     "head": "Roman roads",
+     "text": "Roads, ports, and aqueducts integrated provincial economies across the empire."
+    },
+    {
+     "head": "Grain supply",
+     "text": "Grain annona systems supplied the capital of Rome from Egypt and North Africa."
+    }
+   ],
+   "src": "State role and infrastructure",
+   "narration": "Ancient states played a central economic role through taxation, resource mobilization, and public works. The Persian Empire maintained the Royal Road. Roman authorities built roads, ports, and aqueducts, and grain annona systems supplied the capital from Egypt and North Africa."
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "The Periplus of the Erythraean Sea lists ports, goods, and prices along Indian Ocean routes.",
+   "src": "Long-distance trade networks",
+   "narration": "The first-century CE Greek handbook Periplus of the Erythraean Sea lists ports, goods, and prices along these routes. Indian pepper, cotton, and gems were imported into the Roman Empire. The handbook shows how detailed trade knowledge had become."
+  },
+  {
+   "type": "quiz",
+   "question": "What role did temple and palace institutions play in early economies?",
+   "choices": [
+    "They collected and redistributed agricultural surplus",
+    "They banned all trade",
+    "They replaced grain with coins"
+   ],
+   "answer": "Temple and palace institutions collected and redistributed agricultural surplus in early economies.",
+   "src": "Early economic foundations",
+   "narration": "This quiz tests your understanding of how early economies worked. Temple and palace institutions collected agricultural surplus. The institutions then redistributed it, and grain served as the main unit of account and medium of exchange."
+  },
+  {
+   "type": "bullets",
+   "title": "Decline and transformation",
+   "bullets": [
+    {
+     "term": "Contraction",
+     "text": "Urban centers in some regions contracted in the late antique period."
+    },
+    {
+     "term": "Eastern Empire",
+     "text": "In the eastern Roman Empire, economic activity continued with considerable vitality."
+    },
+    {
+     "term": "Causes",
+     "text": "Political fragmentation, environmental factors, and epidemic disease all played a role."
+    }
+   ],
+   "src": "Decline and transformation",
+   "narration": "The late antique period saw significant economic shifts across the Mediterranean and Near East. Urban centers in some regions contracted. In the eastern Roman Empire, economic activity continued with considerable vitality, while western regions experienced more pronounced disruptions."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Palace and temple economies redistributed surplus, with grain as a unit of account.",
+    "Long routes linked the Mediterranean, Near East, South Asia, and East Asia.",
+    "Coinage, credit, and state infrastructure shaped how ancient markets worked."
+   ],
+   "narration": "Palace and temple economies redistributed surplus, with grain serving as a unit of account. Long routes linked the Mediterranean, the Near East, South Asia, and East Asia. Coinage, credit, and state infrastructure shaped how ancient markets worked."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:15:54",
+  "tries": 1
+ }
+}

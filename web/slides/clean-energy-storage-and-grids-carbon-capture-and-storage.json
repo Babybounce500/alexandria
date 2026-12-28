@@ -1,0 +1,198 @@
+{
+ "v": 1,
+ "id": "clean-energy-storage-and-grids-carbon-capture-and-storage",
+ "title": "Carbon capture and storage",
+ "hook": "Carbon capture and storage is the trapping of carbon dioxide from industrial exhausts or directly from air, followed by its transport and injection into deep rock formations where it remains…",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1996",
+     "label": "beneath the seabed in , mainly to avoid a"
+    },
+    {
+     "value": "2014",
+     "label": "a coal-fired unit in and sends much of it"
+    },
+    {
+     "value": "Carbon",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "Carbon capture and storage is the trapping of carbon dioxide from industrial exhausts or directly from air, followed by its transport and injection into deep rock formations where it remains trapped."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Carbon capture and storage",
+   "text": "Carbon capture and storage is the trapping of carbon dioxide from industrial exhausts or directly from air, followed by its transport and injection into deep rock formations where it remains trapped",
+   "src": "",
+   "narration": "Carbon capture and storage is the trapping of carbon dioxide from industrial exhausts or directly from air, followed by its transport and injection into deep rock formations where it remains trapped."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Carbon",
+     "text": "Carbon capture and storage is the trapping of carbon dioxide from industrial exhausts or directly from air…"
+    },
+    {
+     "term": "compressed",
+     "text": "The gas is separated from other emissions, compressed into a dense fluid, and moved by pipeline or ship to a storage site"
+    },
+    {
+     "term": "atmosphere",
+     "text": "The aim is to keep carbon dioxide out of the atmosphere instead of releasing it from power stations…"
+    }
+   ],
+   "src": "",
+   "narration": "Carbon capture and storage is the trapping of carbon dioxide from industrial exhausts or directly from air, followed by its transport and injection into deep rock formations where it remains trapped."
+  },
+  {
+   "type": "bullets",
+   "title": "Capturing the gas",
+   "bullets": [
+    {
+     "term": "Carbon",
+     "text": "Carbon dioxide can be caught before fuel is burned, after combustion, or directly from the open air"
+    },
+    {
+     "term": "post-combustion",
+     "text": "In post-combustion capture, flue gas passes through a liquid that absorbs carbon dioxide while nitrogen and oxygen pass through"
+    },
+    {
+     "term": "Heating",
+     "text": "Heating the liquid releases the gas in a concentrated stream for compression"
+    },
+    {
+     "term": "Pre-combustion",
+     "text": "Pre-combustion capture converts fuel into a mixture of hydrogen and carbon dioxide before burning, allowing the carbon dioxide to be separated first"
+    }
+   ],
+   "src": "Capturing the gas",
+   "narration": "Carbon dioxide can be caught before fuel is burned, after combustion, or directly from the open air. In post-combustion capture, flue gas passes through a liquid that absorbs carbon dioxide while nitrogen and oxygen pass through."
+  },
+  {
+   "type": "bullets",
+   "title": "Moving and storing it",
+   "bullets": [
+    {
+     "term": "Once",
+     "text": "Once captured, carbon dioxide is compressed to about one hundred times atmospheric pressure…"
+    },
+    {
+     "term": "Ships",
+     "text": "Ships can carry it where pipelines do not reach"
+    },
+    {
+     "term": "sandstone",
+     "text": "At the storage site, the fluid is injected through wells into porous rock layers such as sandstone…"
+    },
+    {
+     "term": "impermeable",
+     "text": "A caprock of impermeable shale or salt sits above and prevents upward movement"
+    }
+   ],
+   "src": "Moving and storing it",
+   "narration": "Once captured, carbon dioxide is compressed to about one hundred times atmospheric pressure, turning it into a dense fluid that flows through pipelines. Ships can carry it where pipelines do not reach."
+  },
+  {
+   "type": "bullets",
+   "title": "Early projects and real sites",
+   "bullets": [
+    {
+     "term": "Norwegian North Sea",
+     "text": "The Sleipner project in the Norwegian North Sea began injecting carbon dioxide into a saline aquifer beneath the seabed in 1996…"
+    },
+    {
+     "term": "roughly",
+     "text": "It stores roughly one million tonnes per year"
+    },
+    {
+     "term": "Saskatchewan",
+     "text": "The Boundary Dam power station in Saskatchewan, Canada, began capturing carbon dioxide from a coal-fired unit in 2014 and sends much of…"
+    },
+    {
+     "term": "Western Australia",
+     "text": "The Gorgon liquefied natural gas project in Western Australia injects carbon dioxide separated from raw gas into a deep sandstone formation"
+    }
+   ],
+   "src": "Early projects and real sites",
+   "narration": "The Sleipner project in the Norwegian North Sea began injecting carbon dioxide into a saline aquifer beneath the seabed in 1996, mainly to avoid a tax on emissions released into the air."
+  },
+  {
+   "type": "bullets",
+   "title": "Uses and limits",
+   "bullets": [
+    {
+     "term": "Captured",
+     "text": "Captured carbon dioxide can be used to make concrete, fuels or chemicals…"
+    },
+    {
+     "term": "Enhanced",
+     "text": "Enhanced oil recovery injects carbon dioxide into ageing oil fields to push out more oil…"
+    },
+    {
+     "term": "comparable",
+     "text": "The main limit is scale: capturing emissions from a single large plant requires equipment comparable in size to the plant itself…"
+    },
+    {
+     "term": "Building",
+     "text": "Building the network for many plants would take years and cost billions"
+    }
+   ],
+   "src": "Uses and limits",
+   "narration": "Captured carbon dioxide can be used to make concrete, fuels or chemicals, but most of these uses return the gas to the atmosphere quickly or consume more energy than they save."
+  },
+  {
+   "type": "bullets",
+   "title": "Safety and the present",
+   "bullets": [
+    {
+     "term": "suffocate",
+     "text": "A sudden release of carbon dioxide from a storage site could suffocate people and animals nearby…"
+    },
+    {
+     "term": "Slow",
+     "text": "Slow leaks would reduce the climate benefit and could contaminate groundwater if the carbon dioxide acidifies it"
+    },
+    {
+     "term": "Site",
+     "text": "Site selection, well sealing and long-term monitoring aim to prevent this"
+    },
+    {
+     "term": "facilities",
+     "text": "As of the early 2020s, dozens of large capture facilities operate worldwide, capturing tens of millions of tonnes annually…"
+    }
+   ],
+   "src": "Safety and the present",
+   "narration": "A sudden release of carbon dioxide from a storage site could suffocate people and animals nearby, because the gas is heavier than air and collects in low places."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The Sleipner project in the Norwegian North Sea began injecting carbon dioxide into a saline aquifer beneath the seabed in ____, mainly to avoid a tax on emissions released into the air.",
+   "answer": "1996 - The Sleipner project in the Norwegian North Sea began injecting carbon dioxide into a saline aquifer beneath the seabed in 1996…",
+   "src": "Early projects and real sites",
+   "narration": "The Sleipner project in the Norwegian North Sea began injecting carbon dioxide into a saline aquifer beneath the seabed in 1996, mainly to avoid a tax on emissions released into the air."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Carbon capture and storage is the trapping of carbon dioxide from industrial exhausts or directly from air…",
+    "Carbon dioxide can be caught before fuel is burned, after combustion, or directly from the open air",
+    "Once captured, carbon dioxide is compressed to about one hundred times atmospheric pressure…"
+   ],
+   "narration": "Carbon capture and storage is the trapping of carbon dioxide from industrial exhausts or directly from air, followed by its transport and injection into deep rock formations where it remains trapped."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:59",
+  "tries": 0
+ }
+}

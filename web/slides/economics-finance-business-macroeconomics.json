@@ -1,0 +1,157 @@
+{
+ "v": 1,
+ "id": "economics-finance-business-macroeconomics",
+ "title": "Macroeconomics",
+ "hook": "Macroeconomics explains why whole economies grow, slow down, and face inflation or unemployment.",
+ "slides": [
+  {
+   "type": "process",
+   "title": "History and development",
+   "steps": [
+    {
+     "head": "Keynes",
+     "text": "Explained persistent unemployment and proposed fiscal policy to stabilize output."
+    },
+    {
+     "head": "Postwar era",
+     "text": "Keynesian economics became dominant in academic and policy circles."
+    },
+    {
+     "head": "Stagflation",
+     "text": "High inflation and high unemployment challenged the standard framework."
+    },
+    {
+     "head": "New schools",
+     "text": "Monetarism and new classical economics emerged."
+    }
+   ],
+   "src": "History and development",
+   "narration": "Macroeconomics traces its origins to the work of John Maynard Keynes. His 1936 book offered an explanation for persistent unemployment during the Great Depression. In the decades after World War II, Keynesian economics became dominant. By the 1970s stagflation challenged that framework."
+  },
+  {
+   "type": "list",
+   "title": "Core concepts and indicators",
+   "items": [
+    {
+     "label": "Gross domestic product",
+     "text": "The total market value of final goods and services produced within a country."
+    },
+    {
+     "label": "Unemployment rate",
+     "text": "The share of the labor force without work who are actively seeking employment."
+    },
+    {
+     "label": "Inflation",
+     "text": "The rate at which the general level of prices is rising."
+    },
+    {
+     "label": "Business cycle",
+     "text": "Fluctuations in economic activity marked by expansions and recessions."
+    }
+   ],
+   "src": "Core concepts and indicators",
+   "narration": "Macroeconomics relies on several key measures. Gross domestic product, or GDP, represents the total market value of final goods and services produced within a country. The unemployment rate measures the share of the labor force without work. Inflation tracks the rate at which general prices rise."
+  },
+  {
+   "type": "compare",
+   "title": "Schools of thought",
+   "columns": [
+    {
+     "head": "Keynesian economics",
+     "points": [
+      "Emphasizes aggregate demand",
+      "Supports active fiscal and monetary stabilization"
+     ]
+    },
+    {
+     "head": "Monetarism",
+     "points": [
+      "Money supply drives nominal GDP and inflation in the long run",
+      "Associated with Milton Friedman"
+     ]
+    }
+   ],
+   "src": "Schools of thought",
+   "narration": "Several major schools of thought have shaped policy debates. Keynesian economics emphasizes aggregate demand and supports active stabilization. Monetarism holds that changes in the money supply are the primary driver of inflation in the long run. Monetarism is associated with Milton Friedman."
+  },
+  {
+   "type": "bullets",
+   "title": "Fiscal and monetary policy",
+   "bullets": [
+    {
+     "term": "Fiscal policy",
+     "text": "Involves changes in government spending and taxation."
+    },
+    {
+     "term": "Monetary policy",
+     "text": "Conducted by central banks, mainly by managing short-term interest rates."
+    },
+    {
+     "term": "Inflation targeting",
+     "text": "Central banks publicly commit to a specific inflation rate."
+    }
+   ],
+   "src": "Fiscal and monetary policy",
+   "narration": "Governments and central banks use two main sets of tools. Fiscal policy involves changes in government spending and taxation. Monetary policy is conducted by central banks, primarily through short-term interest rates. In recent decades, central banks have adopted inflation targeting."
+  },
+  {
+   "type": "list",
+   "title": "International macroeconomics",
+   "items": [
+    {
+     "label": "Exchange rates",
+     "text": "Determine the value of one currency relative to another."
+    },
+    {
+     "label": "Capital flows",
+     "text": "Include foreign direct investment and portfolio investment."
+    },
+    {
+     "label": "Exchange rate regimes",
+     "text": "Fixed rates, floating rates, or currency unions."
+    },
+    {
+     "label": "International Monetary Fund",
+     "text": "Provides financial assistance and policy advice to countries."
+    }
+   ],
+   "src": "International macroeconomics",
+   "narration": "International macroeconomics examines economic interactions across borders. Exchange rates determine the value of one currency relative to another. Capital flows connect national financial markets. The International Monetary Fund and the World Bank provide assistance during balance of payments crises."
+  },
+  {
+   "type": "callout",
+   "variant": "remember",
+   "text": "Climate change introduces macroeconomic risks through physical damage and transition costs.",
+   "src": "Contemporary issues",
+   "narration": "Modern macroeconomics addresses several pressing challenges. Long-term economic growth is studied through models of technological progress and capital accumulation. Income and wealth inequality have become central topics. Climate change introduces macroeconomic risks."
+  },
+  {
+   "type": "quiz",
+   "question": "What did Keynes argue governments could do about a shortfall in aggregate demand?",
+   "choices": [
+    "Use fiscal policy to stabilize output",
+    "Ignore aggregate demand entirely",
+    "Rely only on classical market clearing"
+   ],
+   "answer": "Use fiscal policy, such as government spending, to stabilize output.",
+   "src": "History and development",
+   "narration": "Keynes argued that aggregate demand could fall short of the level needed to employ all available labor. Fiscal policy could stabilize output through intervention. This marked a departure from classical economics."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Macroeconomics studies aggregate indicators such as national income, unemployment, and inflation.",
+    "Fiscal and monetary policy are the main tools governments and central banks use.",
+    "Keynesian and monetarist ideas continue to shape policy debates."
+   ],
+   "narration": "Macroeconomics studies the behavior and performance of an economy as a whole. Fiscal and monetary policy are the main tools that governments and central banks use. Schools of thought from Keynes to Friedman continue to shape policy debates."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:49:30",
+  "tries": 1
+ }
+}

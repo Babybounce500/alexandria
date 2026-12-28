@@ -1,0 +1,145 @@
+{
+ "v": 1,
+ "id": "animal-behaviour-animal-culture",
+ "title": "Animal Culture",
+ "hook": "Animals can learn local customs from one another and pass them across generations without using genes.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1950s",
+     "label": "Imo started potato washing on Koshima Island"
+    },
+    {
+     "value": "Bossou",
+     "label": "Guinea site where chimps crack nuts with stones"
+    },
+    {
+     "value": "Pacific Northwest",
+     "label": "Orca pods keep separate dialects and hunting methods"
+    }
+   ]
+  },
+  {
+   "type": "definition",
+   "title": "What counts as culture",
+   "term": "Animal culture",
+   "text": "Behaviour shared by a group and passed through social learning rather than genes.",
+   "example": "Local songs, foraging techniques or tool use that differ between groups.",
+   "src": "What counts as culture"
+  },
+  {
+   "type": "process",
+   "title": "How traditions spread",
+   "steps": [
+    {
+     "head": "Copying",
+     "text": "Young animals copy adults, especially their mothers."
+    },
+    {
+     "head": "Facilitation",
+     "text": "Adults may leave tools within reach or demonstrate slowly."
+    },
+    {
+     "head": "Persistence",
+     "text": "A technique can persist after the original demonstrator dies."
+    },
+    {
+     "head": "Drift",
+     "text": "Small changes accumulate so a tradition can change over time."
+    }
+   ],
+   "src": "How traditions spread"
+  },
+  {
+   "type": "list",
+   "title": "Well-documented cases",
+   "items": [
+    {
+     "label": "Japanese macaques",
+     "text": "Imo started washing sweet potatoes in the 1950s on Koshima Island."
+    },
+    {
+     "label": "Chimpanzees",
+     "text": "Bossou chimps crack nuts with stones; nearby chimps do not."
+    },
+    {
+     "label": "Humpback whales",
+     "text": "Distinct songs spread through a population and change over years."
+    },
+    {
+     "label": "Orcas",
+     "text": "Pacific Northwest pods keep separate dialects and hunting methods."
+    }
+   ],
+   "src": "Well-documented cases"
+  },
+  {
+   "type": "bullets",
+   "title": "Criticism and open questions",
+   "bullets": [
+    {
+     "term": "Sceptics",
+     "text": "Sceptics say genetics or local environment may explain supposed traditions."
+    },
+    {
+     "term": "Proof",
+     "text": "Proving transmission needs long-term observation of marked individuals."
+    },
+    {
+     "term": "Cumulative change",
+     "text": "Researchers ask whether animal traditions improve across generations."
+    }
+   ],
+   "src": "Criticism and open questions"
+  },
+  {
+   "type": "bullets",
+   "title": "Why the idea matters",
+   "bullets": [
+    {
+     "term": "Conservation",
+     "text": "Losing a group can mean losing a locally learned behaviour."
+    },
+    {
+     "term": "Boundary",
+     "text": "Animal culture blurs the line between human and non-human behaviour."
+    },
+    {
+     "term": "Adaptation",
+     "text": "Social learning helps explain why some species adapt to human-altered landscapes."
+    }
+   ],
+   "src": "Why the idea matters"
+  },
+  {
+   "type": "quiz",
+   "question": "What must be true for an animal behaviour to count as culture?",
+   "choices": [
+    "It is inherited through genes.",
+    "It spreads through social learning and differs from neighbouring groups.",
+    "It is learned by trial and error alone.",
+    "It exists only in primates."
+   ],
+   "answer": "It must spread through observation or teaching and remain distinct from behaviour in neighbouring groups.",
+   "src": "What counts as culture"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Animal culture is shared behaviour passed through social learning, not genes.",
+    "Traditions can spread, persist and drift over time in many species.",
+    "Recognising animal culture affects conservation and our view of human uniqueness."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:38:17",
+  "tries": 1
+ }
+}

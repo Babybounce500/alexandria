@@ -1,0 +1,186 @@
+{
+ "v": 1,
+ "id": "crafts-and-trades-goldsmithing-and-jewelry",
+ "title": "Goldsmithing and Jewelry",
+ "hook": "Goldsmiths and jewelers have worked precious metals and gemstones into adornment for thousands of years.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "4500",
+     "label": "BCE, oldest known worked gold from Varna in Bulgaria"
+    },
+    {
+     "value": "92.5",
+     "label": "percent silver in sterling silver"
+    },
+    {
+     "value": "1327",
+     "label": "royal charter of the Goldsmiths' Company of London"
+    }
+   ],
+   "narration": "The facts on this slide show how old and how widespread goldsmithing is. The oldest known worked gold comes from Varna in Bulgaria. In the text, sterling silver is 92.5 percent silver. The Goldsmiths' Company of London received its royal charter in 1327."
+  },
+  {
+   "type": "bullets",
+   "title": "Materials and alloys",
+   "bullets": [
+    {
+     "term": "alloyed",
+     "text": "Gold is commonly alloyed with silver, copper, or palladium."
+    },
+    {
+     "term": "sterling silver",
+     "text": "Silver is often alloyed with copper to produce sterling silver."
+    },
+    {
+     "term": "platinum",
+     "text": "Platinum is used either alone or with other platinum-group metals."
+    }
+   ],
+   "src": "Materials and alloys",
+   "narration": "Pure gold is soft, so objects meant for wear are usually made from alloys. Gold is commonly mixed with silver, copper, or palladium. Silver is often alloyed with copper to produce sterling silver. Gemstones are cut, polished, and set into metal mounts."
+  },
+  {
+   "type": "list",
+   "title": "Core techniques",
+   "items": [
+    {
+     "label": "Casting",
+     "text": "Molten metal is poured into molds, historically of stone, clay, or wax."
+    },
+    {
+     "label": "Hammering",
+     "text": "Hammering and repoussé shape sheet metal from the front or reverse."
+    },
+    {
+     "label": "Soldering",
+     "text": "Soldering joins components using a lower-melting-point alloy."
+    },
+    {
+     "label": "Stone setting",
+     "text": "Stone setting secures gems through bezels, prongs, or channels."
+    }
+   ],
+   "src": "Core techniques",
+   "narration": "Goldsmiths rely on several core techniques to shape and join metal. Casting pours molten metal into a mold. Soldering joins components using a lower-melting-point alloy. Stone setting secures gems through bezels, prongs, or channels."
+  },
+  {
+   "type": "timeline",
+   "title": "Key moments in history",
+   "events": [
+    {
+     "when": "about 4500 BCE",
+     "what": "Oldest known worked gold, from the cemetery of Varna in Bulgaria"
+    },
+    {
+     "when": "third millennium BCE",
+     "what": "Goldworking appears in the Near East, Egypt, and the Indus Valley"
+    },
+    {
+     "when": "first millennium BCE",
+     "what": "Etruscans develop sophisticated granulation and filigree in Italy"
+    },
+    {
+     "when": "Renaissance",
+     "what": "Benvenuto Cellini produces sculptural jewelry for princely courts"
+    },
+    {
+     "when": "medieval Europe",
+     "what": "Goldsmiths form urban guilds that regulate training and hallmarking"
+    }
+   ],
+   "src": "Historical development",
+   "narration": "Goldsmithing has a very long history. Goldworking appears in the Near East, Egypt, and the Indus Valley by the third millennium BCE. The Etruscans developed granulation and filigree in the first millennium BCE. Benvenuto Cellini produced sculptural jewelry for princely courts during the Renaissance."
+  },
+  {
+   "type": "bullets",
+   "title": "Guilds and hallmarking",
+   "bullets": [
+    {
+     "term": "guilds",
+     "text": "From the late Middle Ages onward, European goldsmiths organized into guilds."
+    },
+    {
+     "term": "hallmarks",
+     "text": "Assay offices tested metal fineness and applied hallmarks."
+    },
+    {
+     "term": "journeymen",
+     "text": "Guild regulations also governed the employment of journeymen."
+    }
+   ],
+   "src": "Guilds, regulation, and hallmarking",
+   "narration": "From the late Middle Ages onward, goldsmiths in Europe organized into guilds. Assay offices tested metal fineness and applied hallmarks. Guild regulations also governed the employment of journeymen and the display of goods. In many cities, goldsmiths were among the wealthiest craftsmen."
+  },
+  {
+   "type": "list",
+   "title": "Jewelry forms and functions",
+   "items": [
+    {
+     "label": "Rings",
+     "text": "Rings have denoted marriage, membership, authority, or mourning."
+    },
+    {
+     "label": "Brooches",
+     "text": "Brooches fastened clothing before the widespread use of buttons."
+    },
+    {
+     "label": "Necklaces",
+     "text": "Necklaces and pendants displayed gems or devotional images."
+    },
+    {
+     "label": "Earrings",
+     "text": "Earrings, bracelets, and anklets marked age, marital status, or rank."
+    }
+   ],
+   "src": "Jewelry forms and functions",
+   "narration": "Jewelry has served as personal adornment, status marker, and store of value. Rings have denoted marriage, membership, authority, or mourning. Brooches fastened clothing before buttons became widespread. Jewelry also formed part of dowries and inheritance, providing portable wealth."
+  },
+  {
+   "type": "bullets",
+   "title": "Modern practice",
+   "bullets": [
+    {
+     "term": "electroplating",
+     "text": "Industrialization introduced rolling mills, dies, and electroplating in the nineteenth century."
+    },
+    {
+     "term": "computer-aided design",
+     "text": "Contemporary goldsmiths combine hand techniques with computer-aided design and laser welding."
+    },
+    {
+     "term": "recycled metals",
+     "text": "Ethical concerns have increased attention to recycled metals and traceable gemstones."
+    }
+   ],
+   "src": "Modern practice",
+   "narration": "Industrialization in the nineteenth century introduced rolling mills, dies, and electroplating. Contemporary goldsmiths combine traditional hand techniques with computer-aided design. Ethical concerns have increased attention to recycled metals. Professional training now occurs through apprenticeships, specialized schools, and university programs."
+  },
+  {
+   "type": "quiz",
+   "question": "In many cities, why were goldsmiths among the wealthiest craftsmen?",
+   "answer": "The workshops handled valuable materials and served aristocratic and ecclesiastical clients.",
+   "src": "Guilds, regulation, and hallmarking",
+   "narration": "In many cities, goldsmiths were among the wealthiest craftsmen. The workshops handled valuable materials and served aristocratic and ecclesiastical clients. That combination of material value and wealthy customers explains their standing."
+  },
+  {
+   "type": "summary",
+   "title": "Goldsmithing and Jewelry",
+   "points": [
+    "Goldsmiths shape precious metals and gemstones into adornment and portable wealth.",
+    "Pure gold is soft, so alloys make it durable enough for wear.",
+    "Guilds and hallmarking protected buyers by enforcing standards of purity."
+   ],
+   "narration": "Goldsmiths shape precious metals and gemstones into objects of adornment and portable wealth. Pure gold is soft, so alloys make it durable enough for wear. Guilds and hallmarking protected buyers by enforcing standards of purity."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:42",
+  "tries": 1
+ }
+}

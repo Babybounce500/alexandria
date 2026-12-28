@@ -1,0 +1,225 @@
+{
+ "v": 1,
+ "id": "space-technology-of-the-future-artemis-program",
+ "title": "Artemis program",
+ "hook": "The Artemis program is a United States space effort led by NASA to land astronauts on the Moon again, beginning with the lunar south pole…",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1972",
+     "label": "on the Moon in"
+    },
+    {
+     "value": "2017",
+     "label": "NASA announced Artemis in after years of planning to"
+    },
+    {
+     "value": "16",
+     "label": "Artemis I launched on November 2022 from Kennedy Space"
+    },
+    {
+     "value": "434,500",
+     "label": "Orion travelled about kilometres from Earth, farther than"
+    },
+    {
+     "value": "11",
+     "label": "the Pacific Ocean on December 2022"
+    }
+   ],
+   "narration": "The Artemis program is a United States space effort led by NASA to land astronauts on the Moon again, beginning with the lunar south pole, and to build a lasting presence there."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Artemis program",
+   "text": "The Artemis program is a United States space effort led by NASA to land astronauts on the Moon again, beginning with the lunar south pole, and to build a lasting presence there",
+   "src": "",
+   "narration": "The Artemis program is a United States space effort led by NASA to land astronauts on the Moon again, beginning with the lunar south pole, and to build a lasting presence there."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1972",
+     "what": "It follows Apollo, which last put humans on the Moon in 1972"
+    },
+    {
+     "when": "2017",
+     "what": "NASA announced Artemis in 2017 after years of planning to move beyond low Earth orbit"
+    },
+    {
+     "when": "2022",
+     "what": "Artemis I launched on 16 November 2022 from Kennedy Space Center in Florida"
+    }
+   ],
+   "narration": "The Artemis program is a United States space effort led by NASA to land astronauts on the Moon again, beginning with the lunar south pole, and to build a lasting presence there."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "United States",
+     "text": "The Artemis program is a United States space effort led by NASA to land astronauts on the Moon again…"
+    },
+    {
+     "term": "Apollo",
+     "text": "It follows Apollo, which last put humans on the Moon in 1972"
+    },
+    {
+     "term": "Artemis",
+     "text": "Artemis uses new rockets, spacecraft, landing systems and international partnerships to support longer stays than earlier missions allowed"
+    }
+   ],
+   "src": "",
+   "narration": "The Artemis program is a United States space effort led by NASA to land astronauts on the Moon again, beginning with the lunar south pole, and to build a lasting presence there."
+  },
+  {
+   "type": "bullets",
+   "title": "Why the programme began",
+   "bullets": [
+    {
+     "term": "NASA",
+     "text": "NASA announced Artemis in 2017 after years of planning to move beyond low Earth orbit"
+    },
+    {
+     "term": "Moon",
+     "text": "The goal was to return humans to the Moon, test systems needed for later Mars missions…"
+    },
+    {
+     "term": "Greek",
+     "text": "The programme takes its name from the Greek goddess Artemis, twin sister of Apollo"
+    },
+    {
+     "term": "European Space Agency",
+     "text": "The United States works with the European Space Agency, the Japan Aerospace Exploration Agency and the Canadian Space Agency…"
+    }
+   ],
+   "src": "Why the programme began",
+   "narration": "NASA announced Artemis in 2017 after years of planning to move beyond low Earth orbit. The goal was to return humans to the Moon, test systems needed for later Mars missions, and use lunar resources such as water ice."
+  },
+  {
+   "type": "bullets",
+   "title": "The first flight",
+   "bullets": [
+    {
+     "term": "Artemis",
+     "text": "Artemis I launched on 16 November 2022 from Kennedy Space Center in Florida"
+    },
+    {
+     "term": "Orion",
+     "text": "The Space Launch System rocket carried an uncrewed Orion spacecraft around the Moon and back"
+    },
+    {
+     "term": "Orion",
+     "text": "Orion travelled about 434,500 kilometres from Earth, farther than any human-rated spacecraft had flown before"
+    },
+    {
+     "term": "Pacific Ocean",
+     "text": "After twenty-five days in space, it splashed down in the Pacific Ocean on 11 December 2022"
+    }
+   ],
+   "src": "The first flight",
+   "narration": "Artemis I launched on 16 November 2022 from Kennedy Space Center in Florida. The Space Launch System rocket carried an uncrewed Orion spacecraft around the Moon and back."
+  },
+  {
+   "type": "bullets",
+   "title": "Crewed flights ahead",
+   "bullets": [
+    {
+     "term": "Artemis II",
+     "text": "Artemis II is planned to carry four astronauts around the Moon and back without landing"
+    },
+    {
+     "term": "NASA",
+     "text": "The crew will include NASA astronauts Reid Wiseman, Victor Glover and Christina Koch, and Canadian Space Agency astronaut Jeremy Hansen"
+    },
+    {
+     "term": "Artemis III",
+     "text": "Artemis III aims to land two astronauts near the lunar south pole using a Starship landing system developed by SpaceX"
+    },
+    {
+     "term": "Lunar Gateway",
+     "text": "Later missions will add modules to the Lunar Gateway, a small station to orbit the Moon…"
+    }
+   ],
+   "src": "Crewed flights ahead",
+   "narration": "Artemis II is planned to carry four astronauts around the Moon and back without landing. The crew will include NASA astronauts Reid Wiseman, Victor Glover and Christina Koch, and Canadian Space Agency astronaut Jeremy Hansen."
+  },
+  {
+   "type": "bullets",
+   "title": "Equipment and partners",
+   "bullets": [
+    {
+     "term": "Boeing",
+     "text": "The Space Launch System is a heavy-lift rocket built by Boeing and other contractors"
+    },
+    {
+     "term": "Orion",
+     "text": "Orion was built by Lockheed Martin with a European service module supplied by Airbus under ESA contract"
+    },
+    {
+     "term": "SpaceX",
+     "text": "SpaceX developed the Starship human landing system under a NASA contract worth about 2.9 billion dollars"
+    },
+    {
+     "term": "Axiom Space",
+     "text": "Axiom Space is designing lunar suits, and companies such as Intuitive Machines and Firefly Aerospace carry science instruments to the Moon under…"
+    }
+   ],
+   "src": "Equipment and partners",
+   "narration": "The Space Launch System is a heavy-lift rocket built by Boeing and other contractors. Orion was built by Lockheed Martin with a European service module supplied by Airbus under ESA contract."
+  },
+  {
+   "type": "bullets",
+   "title": "What it may leave behind",
+   "bullets": [
+    {
+     "term": "Artemis",
+     "text": "Artemis is meant to shift lunar exploration from short visits to sustained activity"
+    },
+    {
+     "term": "NASA",
+     "text": "NASA plans to use the Moon as a proving ground for Mars, testing life support, power and crew operations far from Earth"
+    },
+    {
+     "term": "programme",
+     "text": "The programme has faced delays and cost reviews, and some dates have slipped"
+    },
+    {
+     "term": "Whether",
+     "text": "Whether it establishes a permanent base depends on continued funding, technical success and international cooperation through the 2020s and beyond"
+    }
+   ],
+   "src": "What it may leave behind",
+   "narration": "Artemis is meant to shift lunar exploration from short visits to sustained activity. NASA plans to use the Moon as a proving ground for Mars, testing life support, power and crew operations far from Earth."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: NASA announced Artemis in ____ after years of planning to move beyond low Earth orbit.",
+   "answer": "2017 - NASA announced Artemis in 2017 after years of planning to move beyond low Earth orbit",
+   "src": "Why the programme began",
+   "narration": "NASA announced Artemis in 2017 after years of planning to move beyond low Earth orbit. The goal was to return humans to the Moon, test systems needed for later Mars missions, and use lunar resources such as water ice."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Artemis program is a United States space effort led by NASA to land astronauts on the Moon again…",
+    "NASA announced Artemis in 2017 after years of planning to move beyond low Earth orbit",
+    "Artemis I launched on 16 November 2022 from Kennedy Space Center in Florida"
+   ],
+   "narration": "The Artemis program is a United States space effort led by NASA to land astronauts on the Moon again, beginning with the lunar south pole, and to build a lasting presence there."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:21",
+  "tries": 0
+ }
+}

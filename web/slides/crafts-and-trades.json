@@ -1,0 +1,111 @@
+{
+ "v": 1,
+ "id": "crafts-and-trades",
+ "title": "Crafts and Trades",
+ "hook": "Crafts and trades turned skilled hands and specialized tools into the goods of preindustrial societies.",
+ "slides": [
+  {
+   "type": "process",
+   "title": "Training through the workshop",
+   "steps": [
+    {
+     "head": "apprentices",
+     "text": "Apprentices typically began training in childhood and lived with the master for several years."
+    },
+    {
+     "head": "journeymen",
+     "text": "A journeyman could work for wages after completing training."
+    },
+    {
+     "head": "masterpiece",
+     "text": "In some systems a journeyman had to produce a masterpiece to qualify as a master."
+    }
+   ],
+   "src": "Historical development",
+   "narration": "Training followed a clear path through the workshop. Apprentices typically began in childhood and lived with the master for several years. A journeyman could then work for wages, and in some systems had to produce a masterpiece to qualify as a master."
+  },
+  {
+   "type": "bullets",
+   "title": "Materials and techniques",
+   "bullets": [
+    {
+     "term": "blacksmithing",
+     "text": "Metalworking includes blacksmithing, which shapes iron and steel through forging."
+    },
+    {
+     "term": "Pottery",
+     "text": "Pottery and ceramics rely on shaping clay, followed by firing in a kiln."
+    },
+    {
+     "term": "Leatherworking",
+     "text": "Leatherworking uses tanning, cutting, and stitching to produce footwear, saddles, and containers."
+    }
+   ],
+   "src": "Materials and techniques",
+   "narration": "Crafts are commonly classified by the materials they work with. Metalworking includes blacksmithing, which shapes iron and steel through forging. Pottery and ceramics rely on shaping clay, followed by firing in a kiln."
+  },
+  {
+   "type": "definition",
+   "title": "The putting-out system",
+   "term": "putting-out system",
+   "text": "Under the putting-out system, merchants supplied raw materials to rural workers who returned finished goods.",
+   "src": "Organization and labor",
+   "narration": "Before factory production, most craft goods were made in small workshops or at home. The putting-out system meant that merchants supplied raw materials to rural workers. The workers processed the materials and returned finished goods to the merchants."
+  },
+  {
+   "type": "bullets",
+   "title": "Contemporary crafts and trades",
+   "bullets": [
+    {
+     "term": "Skilled trades",
+     "text": "Skilled trades remain essential to construction, infrastructure, and maintenance."
+    },
+    {
+     "term": "Electricians",
+     "text": "Electricians, plumbers, carpenters, welders, and mechanics typically complete apprenticeships."
+    },
+    {
+     "term": "heritage",
+     "text": "Many traditional crafts survive as heritage practices, supported by museums."
+    }
+   ],
+   "src": "Contemporary crafts and trades",
+   "narration": "Crafts today range from industrial manufacturing to studio work. Skilled trades remain essential to construction, infrastructure, and maintenance. Electricians, plumbers, carpenters, welders, and mechanics typically complete apprenticeships or technical college programs."
+  },
+  {
+   "type": "callout",
+   "variant": "remember",
+   "text": "Streets named after trades, such as Bread Street and Milk Street in the City of London, persist in historic centers.",
+   "src": "Cultural significance",
+   "narration": "Crafts and trades shaped urban development, as market towns grew around artisans and merchants. Streets named after trades, such as Bread Street and Milk Street in the City of London, still persist in historic centers. The transmission of craft knowledge depends on direct instruction and repeated practice."
+  },
+  {
+   "type": "quiz",
+   "question": "What did craft unions do in the nineteenth century?",
+   "choices": [
+    "protected wages and working conditions for skilled workers",
+    "replaced all apprenticeships with factories",
+    "ended guild membership in every town"
+   ],
+   "answer": "The nineteenth century saw craft unions formed to protect wages and working conditions for skilled workers.",
+   "src": "Organization and labor",
+   "narration": "The question tests the labor history of skilled trades. The nineteenth century saw craft unions form in response to industrialization. They protected wages and working conditions for skilled workers, organizing members by specific trade."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Crafts and trades formed the economic backbone of preindustrial societies.",
+    "Guilds in many European towns regulated training, prices, and competition.",
+    "Skilled trades remain essential to construction, infrastructure, and maintenance."
+   ],
+   "narration": "Crafts and trades provided goods and services across history. Guilds in many European towns regulated training, prices, and competition. Skilled trades remain essential to construction, infrastructure, and maintenance today."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:43",
+  "tries": 1
+ }
+}

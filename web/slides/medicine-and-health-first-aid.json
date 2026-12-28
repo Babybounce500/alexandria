@@ -1,0 +1,156 @@
+{
+ "v": 1,
+ "id": "medicine-and-health-first-aid",
+ "title": "First Aid",
+ "hook": "First aid is the immediate assistance given to a person suffering from a sudden illness or injury, until professional treatment is available.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "History",
+   "bullets": [
+    {
+     "term": "military medicine",
+     "text": "Organized first aid traces its origins to military medicine on the battlefield."
+    },
+    {
+     "term": "ambulance services",
+     "text": "In the late 19th century, ambulance services formalized the teaching of basic life-saving techniques."
+    },
+    {
+     "term": "national first aid societies",
+     "text": "National first aid societies helped standardize instruction in wound dressing and resuscitation."
+    }
+   ],
+   "src": "History",
+   "narration": "Organized first aid traces its origins to military medicine. In the late 19th century, ambulance services formalized the teaching of basic life-saving techniques. National first aid societies helped standardize instruction. Over the twentieth century, training expanded into workplaces and schools."
+  },
+  {
+   "type": "process",
+   "title": "Core Principles",
+   "steps": [
+    {
+     "head": "Preserving life",
+     "text": "Preserving life involves maintaining airway patency, supporting breathing, and sustaining circulation."
+    },
+    {
+     "head": "Preventing further harm",
+     "text": "Preventing further harm includes removing the casualty from danger and stabilizing injuries."
+    },
+    {
+     "head": "Promoting recovery",
+     "text": "Promoting recovery covers comfort measures and monitoring the person until emergency services arrive."
+    }
+   ],
+   "src": "Core Principles",
+   "narration": "The primary objectives of first aid are commonly summarized as preserving life, preventing further harm, and promoting recovery. Preserving life involves maintaining airway patency and sustaining circulation. Preventing further harm includes removing the casualty from danger. Promoting recovery covers comfort measures and monitoring the person."
+  },
+  {
+   "type": "bullets",
+   "title": "Common Techniques",
+   "bullets": [
+    {
+     "term": "recovery position",
+     "text": "For an unconscious person who is breathing normally, the recovery position helps keep the airway open."
+    },
+    {
+     "term": "cardiopulmonary resuscitation",
+     "text": "Cardiopulmonary resuscitation combines chest compressions and rescue breaths for a person in cardiac arrest."
+    },
+    {
+     "term": "bleeding",
+     "text": "Severe external bleeding is managed by applying direct pressure to the wound."
+    }
+   ],
+   "src": "Common Techniques",
+   "narration": "First aid procedures address a variety of emergencies. For an unconscious person who is breathing normally, the recovery position helps keep the airway open. Cardiopulmonary resuscitation combines chest compressions and rescue breaths. Severe external bleeding is managed by applying direct pressure to the wound."
+  },
+  {
+   "type": "bullets",
+   "title": "Equipment and Supplies",
+   "bullets": [
+    {
+     "term": "adhesive bandages",
+     "text": "A first aid kit typically contains adhesive bandages, sterile gauze pads, and adhesive tape."
+    },
+    {
+     "term": "automated external defibrillators",
+     "text": "Some kits also include automated external defibrillators in public access locations."
+    },
+    {
+     "term": "supplies",
+     "text": "Supplies are selected for their ability to control bleeding and protect wounds from infection."
+    }
+   ],
+   "src": "Equipment and Supplies",
+   "narration": "A first aid kit typically contains adhesive bandages, sterile gauze pads, adhesive tape, and disposable gloves. Some kits also include automated external defibrillators in public access locations. Supplies are selected for their ability to control bleeding and protect wounds from infection."
+  },
+  {
+   "type": "bullets",
+   "title": "Training and Certification",
+   "bullets": [
+    {
+     "term": "national societies",
+     "text": "First aid training is offered by national societies, humanitarian organizations, and private providers."
+    },
+    {
+     "term": "certification",
+     "text": "Certification often requires passing a practical assessment and may need renewal at regular intervals."
+    },
+    {
+     "term": "good Samaritan laws",
+     "text": "Many regions have good Samaritan laws that limit liability for those who provide reasonable assistance."
+    }
+   ],
+   "src": "Training and Certification",
+   "narration": "First aid training is offered by national societies, humanitarian organizations, and private providers. Courses generally combine theoretical instruction with practical demonstrations. Certification often requires passing a practical assessment. Many regions have good Samaritan laws that limit liability."
+  },
+  {
+   "type": "bullets",
+   "title": "Limitations",
+   "bullets": [
+    {
+     "term": "professional medical evaluation",
+     "text": "First aid is not a substitute for professional medical evaluation and treatment."
+    },
+    {
+     "term": "urgent transport",
+     "text": "Certain conditions, such as chest pain and stroke symptoms, require urgent transport to a hospital."
+    },
+    {
+     "term": "spinal injury",
+     "text": "Improper application of techniques, such as moving a person with a suspected spinal injury, can cause harm."
+    }
+   ],
+   "src": "Limitations",
+   "narration": "First aid is not a substitute for professional medical evaluation and treatment. Certain conditions, such as chest pain and stroke symptoms, require urgent transport. Providers are trained to recognize the limits of their skills. Improper application of techniques can cause additional harm."
+  },
+  {
+   "type": "quiz",
+   "question": "The primary objectives of first aid are commonly summarized as what?",
+   "choices": [
+    "preserving life, preventing further harm, and promoting recovery",
+    "diagnosing disease",
+    "performing surgery"
+   ],
+   "answer": "Preserving life, preventing further harm, and promoting recovery.",
+   "src": "Core Principles",
+   "narration": "First aid is immediate assistance given until professional treatment is available. Its primary objectives are commonly summarized in three parts. The parts are preserving life, preventing further harm, and promoting recovery. Professional medical treatment is what first aid works toward."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "First aid provides immediate assistance until professional medical treatment is available.",
+    "Preserving life is the first objective of first aid.",
+    "Emergency services should be called promptly, because first aid emphasizes only urgent stabilization."
+   ],
+   "narration": "First aid provides immediate assistance until professional medical treatment is available. Preserving life is the first objective of first aid. Emergency services should be called promptly, because first aid emphasizes only the care needed to stabilize the casualty."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:42",
+  "tries": 1
+ }
+}

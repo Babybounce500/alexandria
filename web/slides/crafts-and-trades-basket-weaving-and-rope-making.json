@@ -1,0 +1,131 @@
+{
+ "v": 1,
+ "id": "crafts-and-trades-basket-weaving-and-rope-making",
+ "title": "Basket Weaving and Rope Making",
+ "hook": "Basket weaving and rope making turn flexible natural fibers into containers and cords, two of the oldest textile crafts.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Materials and preparation",
+   "bullets": [
+    {
+     "term": "willow",
+     "text": "Common materials include willow, rattan, bamboo, and oak splints."
+    },
+    {
+     "term": "retting",
+     "text": "Flax and hemp require retting, a microbial process that separates fibers."
+    },
+    {
+     "term": "hemp",
+     "text": "Historically important fibers include hemp, flax, sisal, jute, and cotton."
+    }
+   ],
+   "src": "Materials and preparation",
+   "narration": "Basket weavers use materials chosen for strength and flexibility. Common materials include willow, rattan, bamboo, and oak splints. Flax and hemp require retting, a microbial process that separates fibers from the stalk. Rope makers rely on fibers with long cellulose strands."
+  },
+  {
+   "type": "bullets",
+   "title": "Basket weaving techniques",
+   "bullets": [
+    {
+     "term": "Coiling",
+     "text": "Coiling is one of the oldest basket techniques."
+    },
+    {
+     "term": "Plaiting",
+     "text": "Plaiting involves weaving flat strips over and under one another."
+    },
+    {
+     "term": "Twining",
+     "text": "Twining uses two or more flexible weavers twisted around rigid vertical stakes."
+    }
+   ],
+   "src": "Basket weaving techniques",
+   "narration": "Coiling is one of the oldest basket techniques. A flexible core is stitched in a spiral. Plaiting involves weaving flat strips over and under one another. Twining uses flexible weavers twisted around rigid stakes."
+  },
+  {
+   "type": "bullets",
+   "title": "Rope making techniques",
+   "bullets": [
+    {
+     "term": "counter-twisting",
+     "text": "This counter-twisting balances the forces and prevents the rope from unraveling under load."
+    },
+    {
+     "term": "Cable-laid rope",
+     "text": "Cable-laid rope consists of multiple smaller ropes twisted together."
+    },
+    {
+     "term": "ropewalks",
+     "text": "Traditional ropewalks were long, covered buildings where workers walked backward."
+    }
+   ],
+   "src": "Rope making techniques",
+   "narration": "Simple rope begins with spinning fibers into yarns. Each yarn is twisted, and strands are twisted in the opposite direction. This counter-twisting balances the forces and prevents unraveling. Traditional ropewalks let workers walk backward while twisting fibers."
+  },
+  {
+   "type": "list",
+   "title": "Tools and equipment",
+   "items": [
+    {
+     "label": "Basket weaving",
+     "text": "Basket weaving requires relatively few tools, such as a knife and an awl."
+    },
+    {
+     "label": "Splitting tools",
+     "text": "Splitting tools such as a drawknife or froe convert logs into uniform splints."
+    },
+    {
+     "label": "Rope making",
+     "text": "For heavy rope, a capstan or windlass applies tension while the rope is closed."
+    }
+   ],
+   "src": "Tools and equipment",
+   "narration": "Basket weaving requires relatively few tools. The sharp knife, scissors, and awl are essential. Splitting tools such as a drawknife or froe convert logs into splints. For heavy rope, a capstan or windlass applies tension while the rope is closed."
+  },
+  {
+   "type": "bullets",
+   "title": "Historical and cultural context",
+   "bullets": [
+    {
+     "term": "Lascaux",
+     "text": "Twisted cord is known from at least the Upper Paleolithic, for example at Lascaux."
+    },
+    {
+     "term": "maritime history",
+     "text": "Rope making was essential to maritime history."
+    },
+    {
+     "term": "bamboo basketry",
+     "text": "In Japan, bamboo basketry developed into a refined craft associated with tea ceremonies."
+    }
+   ],
+   "src": "Historical and cultural context",
+   "narration": "Basketry appears in the archaeological record through impressions in clay. Twisted cord is known from the Upper Paleolithic, for example at Lascaux. Rope making was essential to maritime history. In Japan, bamboo basketry developed into a refined craft."
+  },
+  {
+   "type": "quiz",
+   "question": "In rope making, why do strands twist in opposite directions?",
+   "answer": "This counter-twisting balances the forces and prevents the rope from unraveling under load.",
+   "src": "Rope making techniques",
+   "narration": "In rope making, strands are twisted in one direction, then closed the other way. This counter-twisting balances the forces. The rope does not unravel under load."
+  },
+  {
+   "type": "summary",
+   "title": "Basket weaving and rope making",
+   "points": [
+    "Basket weaving and rope making use natural fibers through interlacing or twisting.",
+    "Coiling, plaiting, and twining create different basket structures.",
+    "This counter-twisting keeps ropes from unraveling under load."
+   ],
+   "narration": "Basket weaving and rope making use natural fibers. Coiling, plaiting, and twining create different basket structures. This counter-twisting keeps ropes from unraveling under load. Both crafts continue today as living traditions."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:38",
+  "tries": 1
+ }
+}

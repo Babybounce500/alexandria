@@ -1,0 +1,62 @@
+{
+ "id": "middle-ages-medieval-literature",
+ "title": "Medieval Literature",
+ "domain": "Middle Ages",
+ "checkedAt": "2026-12-27T17:46:10Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Medieval_literature",
+ "wikipediaTitle": "Medieval literature",
+ "file": "File:Statuta civitatis mutine reformata 1420 1485.jpg",
+ "w": 960,
+ "h": 1406,
+ "license": "Public domain",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Statuta_civitatis_mutine_reformata_1420_1485.jpg/960px-Statuta_civitatis_mutine_reformata_1420_1485.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/0/08/Statuta_civitatis_mutine_reformata_1420_1485.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "",
+ "usageTerms": "Public domain",
+ "author": "Unknown author",
+ "credit": "Statuta civitatis Mutine reformata 1420-1485",
+ "description": "Statuta Mutine Reformata, 1420-1485. Codice membranaceo rilegato in legno e cuoio con placche di ottone lavorato agli angoli e al centro, con fermagli.",
+ "date": "15th centurydate QS:P,+1450-00-00T00:00:00Z/7",
+ "attributionRequired": "false",
+ "attributionText": "Foto/Bild: Unknown author, Public domain, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Statuta_civitatis_mutine_reformata_1420_1485.jpg",
+ "origW": 1502,
+ "origH": 2200,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Beowulf Cotton MS Vitellius A XV f. 132r.jpg",
+   "w": 960,
+   "h": 1609,
+   "license": "Public domain",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Beowulf_Cotton_MS_Vitellius_A_XV_f._132r.jpg/960px-Beowulf_Cotton_MS_Vitellius_A_XV_f._132r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Beowulf_Cotton_MS_Vitellius_A_XV_f._132r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "",
+   "usageTerms": "Public domain",
+   "author": "anonymous Anglo-Saxon poet",
+   "credit": "This file has been provided by the British Library from its digital collections. Links to the British Library's website may be broken as the library recovers from a October 2023 cyber attack, and will be updated once material becomes accessible online. For more information on the attack see: https://www.bl.uk/about/cyber-attack It is also made available on a British Library website., Catalogue entry: Cotton MS Vitellius A XV, ff 94r–209v",
+   "description": "The first folio of the heroic epic poem Beowulf, written primarily in the West Saxon dialect of Old English. Part of the Cotton MS Vitellius A XV manuscript currently located within the British Library. This is a digital photographic copy of the folio. Text shown according to https://www.poetryfoundation.org/poems/43521/beowulf-old-english-version: HWÆT. WE GALDRDE na in geardagum, þeodcyninga, þr",
+   "date": "circa 975–1025",
+   "attributionRequired": "false",
+   "attributionText": "Foto/Bild: anonymous Anglo-Saxon poet, Public domain, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Beowulf_Cotton_MS_Vitellius_A_XV_f._132r.jpg",
+   "origW": 4098,
+   "origH": 6868,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Books-aj.svg aj ashton 01.png",
+   "reason": "unter 400 px Breite",
+   "license": "CC0"
+  },
+  {
+   "file": "File:The Metropolitan M Stamp.PNG",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY-SA 3.0"
+  }
+ ]
+}

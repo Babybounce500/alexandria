@@ -1,0 +1,26 @@
+{
+ "id": "automata-and-early-robots-silver-swan-automaton",
+ "title": "Silver Swan (Automaton)",
+ "path": [
+  "Automata and Early Robots",
+  "Early Modern and Enlightenment",
+  "Silver Swan (Automaton)"
+ ],
+ "tier": "normal",
+ "markdown": "The Silver Swan is a life-size clockwork automaton made in 1773 by the London jeweller James Cox and the horologist John Joseph Merlin. It is kept at the Bowes Museum in County Durham, England. The swan sits on a stream of silvered glass rods, turns its head, preens its feathers, catches a small silver fish in its beak and swallows it while music plays.\n\n## How the swan moves\n\nThe mechanism sits inside the swan’s body and beneath the stream. A wound spring drives a series of gears, cams and levers that turn the neck, open and close the beak and ripple the glass rods. A cam is a shaped disc that pushes a follower as it rotates, converting steady rotation into the swan’s jerky, lifelike motions. The stream is made of silvered glass rods mounted on rotating axles, so light catches them as they turn and the water seems to flow. A small silver fish is held in place until the beak closes around it, after which an internal lever tilts the head back to suggest swallowing. The whole sequence lasts about thirty-two seconds.\n\n## Music and timing\n\nA musical box inside the base plays a tune while the swan performs. A pinned cylinder turns against a steel comb, and each pin plucks a tooth to sound a note. The cylinder is geared to the same spring that drives the swan, so the music and the movements stay in step. The tune changes as the cylinder turns, matching the phases of the performance: the approach, the catch and the swallow. Because the mechanism is driven by a single spring, the speed of the music falls as the spring unwinds, just as the movements slow. The automaton is wound once a day when it is demonstrated, and the full cycle repeats at the same pace each time.\n\n## Who made it and where it went\n\nJames Cox ran a workshop in London that sold elaborate mechanical toys to wealthy buyers across Europe and Asia. John Joseph Merlin, a Belgian-born inventor and instrument maker, supplied the clockwork and probably designed the swan’s internal motion. The swan was shown in Cox’s Museum in London in the 1770s, then passed through several private hands. John Bowes and his wife Joséphine bought it in Paris in 1872 for the museum they were founding at Barnard Castle. It has remained there ever since, apart from short loans for conservation and exhibition.\n\n## Conservation and performance\n\nThe Bowes Museum demonstrates the swan once a day at two o’clock. Conservators wind it carefully, because the springs and levers are two and a half centuries old and cannot be replaced without losing original parts. The glass rods are cleaned individually, and the musical box is oiled only when necessary. The swan has appeared in literature and on television, but its value lies in the survival of an eighteenth-century mechanism that still works as it was built to work. It is one of the few large automata from Cox’s workshop that remains in working order.",
+ "related": [
+  "Jacques de Vaucanson",
+  "Digesting Duck",
+  "The Writer Automaton",
+  "Singing Bird Box",
+  "Peacock Clock",
+  "Tipu's Tiger"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:13:07",
+ "gate_problems": []
+}

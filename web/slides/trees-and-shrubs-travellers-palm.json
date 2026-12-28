@@ -1,0 +1,178 @@
+{
+ "v": 1,
+ "id": "trees-and-shrubs-travellers-palm",
+ "title": "Traveller's Palm",
+ "hook": "A Madagascar plant called a palm that is not a palm, with leaves that can hold a litre of water each.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "seven to twenty metres",
+     "label": "height range of the plant"
+    },
+    {
+     "value": "three metres",
+     "label": "length of each leaf"
+    },
+    {
+     "value": "a litre or more",
+     "label": "water held in one leaf stalk base"
+    },
+    {
+     "value": "Madagascar",
+     "label": "native island of the plant"
+    },
+    {
+     "value": "Strelitziaceae",
+     "label": "family the plant belongs to"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Shape and growth",
+   "bullets": [
+    {
+     "term": "height",
+     "text": "The plant reaches heights of seven to twenty metres."
+    },
+    {
+     "term": "leaves",
+     "text": "Each leaf can measure three metres long and fans out from the top of the trunk."
+    },
+    {
+     "term": "trunk",
+     "text": "The trunk is pale grey and smooth, made of tightly packed leaf sheaths, not wood."
+    },
+    {
+     "term": "growth",
+     "text": "New leaves emerge from the centre and push older ones downward."
+    }
+   ],
+   "src": "Shape and growth"
+  },
+  {
+   "type": "process",
+   "title": "Flowers and fruit",
+   "steps": [
+    {
+     "head": "Flowers",
+     "text": "White flowers sit inside boat-shaped bracts among the leaves."
+    },
+    {
+     "head": "Pollination",
+     "text": "Abundant nectar attracts lemurs and bats that carry pollen."
+    },
+    {
+     "head": "Fruit",
+     "text": "Woody capsules split open to reveal bright blue seeds."
+    },
+    {
+     "head": "Spread",
+     "text": "Birds and lemurs eat the seeds and spread them across the forest."
+    }
+   ],
+   "src": "Flowers and fruit"
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "The water in the leaf bases is often murky and may contain insects or leaf debris, so it is not clean drinking water.",
+   "src": "Water and the traveller's name"
+  },
+  {
+   "type": "bullets",
+   "title": "Water and the traveller's name",
+   "bullets": [
+    {
+     "term": "name",
+     "text": "The name traveller's palm comes from the idea that a thirsty traveller can drink water stored in the leaf bases."
+    },
+    {
+     "term": "damage",
+     "text": "Cutting into the base can also damage the plant and invite rot."
+    },
+    {
+     "term": "uses",
+     "text": "People have used the large leaves to thatch shelters and wrap food."
+    }
+   ],
+   "src": "Water and the traveller's name"
+  },
+  {
+   "type": "list",
+   "title": "Madagascar and beyond",
+   "items": [
+    {
+     "label": "Native range",
+     "text": "Eastern rainforests of Madagascar, along riverbanks and in forest clearings."
+    },
+    {
+     "label": "Genus",
+     "text": "One of several species in the genus Ravenala, all found on the island."
+    },
+    {
+     "label": "Planted areas",
+     "text": "Tropical gardens from Southeast Asia to Florida and the Caribbean."
+    },
+    {
+     "label": "Spread",
+     "text": "Spreads by seed and by suckers from the base."
+    }
+   ],
+   "src": "Madagascar and beyond"
+  },
+  {
+   "type": "compare",
+   "title": "Relatives and confusion",
+   "columns": [
+    {
+     "head": "Traveller's palm",
+     "points": [
+      "Belongs to Strelitziaceae family",
+      "Not a true palm",
+      "Trunk made of leaf sheaths"
+     ]
+    },
+    {
+     "head": "Oil, coconut, date palms",
+     "points": [
+      "True woody trunks",
+      "Not related to traveller's palm",
+      "Grasses-like monocots"
+     ]
+    }
+   ],
+   "src": "Relatives and confusion"
+  },
+  {
+   "type": "quiz",
+   "question": "Why is the traveller's palm not a true palm despite its name and appearance?",
+   "choices": [
+    "It grows only in Madagascar",
+    "Its trunk is made of leaf sheaths, not woody tissue",
+    "It has blue seeds instead of fruit",
+    "It is pollinated by lemurs and bats"
+   ],
+   "answer": "Its trunk is actually a stack of old leaf bases rather than woody tissue, so it is not a true palm.",
+   "src": "Relatives and confusion"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The traveller's palm looks like a palm but belongs to the bird-of-paradise family.",
+    "Its leaf bases can hold water, though the water is not clean to drink.",
+    "It is native to Madagascar and is grown in tropical gardens worldwide."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:19:13",
+  "tries": 1
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "insects-and-arachnids-death-watch-beetle",
+ "title": "Death-Watch Beetle",
+ "path": [
+  "Insects and Arachnids",
+  "Beetles, Bugs and Butterflies",
+  "Death-Watch Beetle"
+ ],
+ "tier": "normal",
+ "markdown": "The death-watch beetle (*Xestobium rufovillosum*) is a small brown wood-boring beetle that lives in old timber across Europe and parts of North America. Adults measure about five to seven millimetres long, while their grubs tunnel through seasoned hardwood for years. The insect is named for the tapping sound adults make by striking their heads against wood, a noise once heard in quiet rooms at night and linked in folklore to omens of death.\n\n## Body and life cycle\n\nAdults are dark reddish-brown, oval beetles covered in fine hairs, with wing cases that bear small pits and ridges. They emerge from timber between spring and early summer, leaving round exit holes about three millimetres across. Females lay eggs in cracks or old exit holes in wood. The grubs are white, C-shaped larvae that bore through the timber, feeding on starch and other cell contents. Development from egg to adult can take several years, depending on temperature and the condition of the wood. Adults live only a few weeks and do not feed.\n\n## The tapping signal\n\nBoth sexes tap their heads against the inside of the wood, producing a series of clicks that travel through the timber. A male taps first, and a female answers from another part of the beam, allowing the pair to locate each other in the dark. The rhythm and number of taps vary between individuals. In old houses the sound could be heard through plaster and panelling at night, when background noise was low. Because the tapping came from unseen sources inside walls and beams, listeners attributed it to spirits or warnings rather than insects.\n\n## Timber and buildings\n\nThe beetle prefers hardwood that has been in place for decades, especially oak, and it is often found in historic buildings such as churches, barns and timber-framed houses. Damp or decayed wood is more readily attacked, though sound timber can also be infested. The grubs create winding galleries that weaken structural beams over time. Surveyors look for fresh exit holes and fine dust, known as frass, to judge whether an infestation is active. Old London Bridge, rebuilt in stone in the early nineteenth century, had contained centuries-old timber that could have harboured such beetles before its removal.\n\n## Folklore and reputation\n\nThe tapping sound gave the beetle its common name because it was heard by people keeping vigil beside the dying or the dead. In British and European tradition, the noise was taken as a death watch, a sign that someone in the house would soon die. Writers and storytellers used the beetle as a symbol of hidden mortality in old houses. The association rests on the coincidence of quiet night-time rooms and audible tapping from within the walls, not on any actual connection between the insect and death.\n\n## People and control\n\nHistoric building owners manage infestations by reducing dampness, replacing badly damaged beams, and applying insecticides or heat treatment to affected timber. Because the grubs live deep inside the wood, surface treatments may not reach them, and control can take years. The beetle is not known to spread disease to humans, and it does not attack sound dry furniture as readily as older structural timber. Conservation of historic buildings therefore balances pest control with the need to retain original fabric.",
+ "related": [
+  "Click Beetle",
+  "Stag Beetle",
+  "Whirligig Beetle",
+  "Timber Framing",
+  "Old London Bridge"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 18:53:06",
+ "gate_problems": []
+}

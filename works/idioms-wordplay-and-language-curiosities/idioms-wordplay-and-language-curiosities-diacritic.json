@@ -1,0 +1,24 @@
+{
+ "id": "idioms-wordplay-and-language-curiosities-diacritic",
+ "title": "Diacritic",
+ "path": [
+  "Idioms, Wordplay and Language Curiosities",
+  "Sounds and Names",
+  "Diacritic"
+ ],
+ "tier": "normal",
+ "markdown": "A diacritic is a small mark added to a letter to change its sound, stress or meaning. Examples include the acute accent in café, the tilde in señor and the umlaut in über. These signs belong to writing systems rather than to speech itself, and they can distinguish words that otherwise look identical.\n\n## What diacritics do\n\nDiacritics change how a letter is read or how a word is understood. The acute accent on the French e in café signals an open vowel sound, while the grave accent in père marks a different vowel quality. In Spanish, the tilde turns n into ñ, a separate letter with its own sound. The cedilla in français makes the c soft before a vowel where it would otherwise be hard. Some marks show stress, as in the Greek acute accent on πόλις, while others show tone, as in the Vietnamese marks on chữ. A few diacritics separate letters that would otherwise merge into one sound, such as the diaeresis in naïve, which tells the reader to pronounce the two vowels apart.\n\n## Where the marks came from\n\nMany diacritics began as tools for reading sacred texts accurately. Masoretes in Tiberias added vowel points and accents to Hebrew manuscripts between the sixth and tenth centuries so that the pronunciation of the Bible would not be lost. Greek scholars in Alexandria developed accents and breathing marks in the Hellenistic period to help readers with pitch and word beginnings. Medieval scribes in western Europe adapted some of these signs for Latin, using the acute and grave accents to mark vowel length and stress. The tilde started as a shorthand for a doubled n in Latin manuscripts before it became a letter of its own in Spanish. These marks moved from scholarly annotation into everyday spelling as printing fixed written forms.\n\n## How printers and typewriters handled them\n\nEarly movable type had to cast each accented letter as a separate block, which raised the cost of fonts. Later typewriters solved the problem with dead keys: a key that printed no character but shifted the carriage so the next key struck the same space. On a French keyboard, pressing the circumflex key and then e produces ê. Computer keyboards followed the same idea, though early character sets such as ASCII left out most diacritics entirely. Unicode now assigns a code point to each base letter and to each combining mark, so software can build ê from e and a combining circumflex. Some languages still resist this standard: Turkish uses dotted and dotless i as separate letters, and older software often confuses them.\n\n## Real cases where the mark matters\n\nIn French, the words ou means or and où means where; the grave accent is the only difference. In Spanish, sí means yes and si means if, while tú means you and tu means your. In German, the umlaut changes both sound and grammar: Mutter means mother, while Mütter means mothers. In Vietnamese, the word ma can mean ghost, grave, cheek, rice seedling or tomb depending on tone and diacritic. These are not decorative extras; leaving out the mark can change a sentence entirely. Readers who know the language often fill in the missing mark from context, but learners and machines cannot always do so.\n\n## Why the marks are dropped and what happens next\n\nDiacritics disappear when typewriters, email addresses or domain names do not support them. French newspapers sometimes drop accents in headlines, and English writers routinely write resume instead of résumé. The result is usually harmless in context, but it can blur real distinctions: résumé means a summary of qualifications, while resume means to begin again. Some languages have dropped diacritics in official spelling reforms, while others have added them to represent sounds that the basic alphabet cannot show. The marks remain small in size but large in effect wherever writing must carry sound precisely.",
+ "related": [
+  "Exonym and Endonym",
+  "McGurk Effect"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-28 00:02:03",
+ "gate_problems": []
+}

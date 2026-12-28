@@ -1,0 +1,169 @@
+{
+ "v": 1,
+ "id": "bicycles-and-cycling-velomobile",
+ "title": "Velomobile",
+ "hook": "A velomobile is a human-powered vehicle enclosed in an aerodynamic shell, usually with three wheels and a recumbent seat",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Velomobile",
+   "text": "A velomobile is a human-powered vehicle enclosed in an aerodynamic shell, usually with three wheels and a recumbent seat",
+   "src": "",
+   "narration": "A velomobile is a human-powered vehicle enclosed in an aerodynamic shell, usually with three wheels and a recumbent seat. The rider pedals inside a fairing that cuts wind resistance, making it faster than an ordinary bicycle for the same effort."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "human-powered",
+     "text": "A velomobile is a human-powered vehicle enclosed in an aerodynamic shell, usually with three wheels and a recumbent seat"
+    },
+    {
+     "term": "resistance",
+     "text": "The rider pedals inside a fairing that cuts wind resistance, making it faster than an ordinary bicycle for the same effort"
+    },
+    {
+     "term": "human-powered",
+     "text": "It belongs to the family of human-powered vehicles and is used mainly for commuting and touring"
+    }
+   ],
+   "src": "",
+   "narration": "A velomobile is a human-powered vehicle enclosed in an aerodynamic shell, usually with three wheels and a recumbent seat. The rider pedals inside a fairing that cuts wind resistance, making it faster than an ordinary bicycle for the same effort."
+  },
+  {
+   "type": "bullets",
+   "title": "Body, wheels and drive",
+   "bullets": [
+    {
+     "term": "velomobiles",
+     "text": "Most velomobiles have two wheels at the front and one at the rear, though some reverse the layout"
+    },
+    {
+     "term": "fibreglass",
+     "text": "The shell, often made of fibreglass or carbon fibre, covers the rider from head to toe and smooths the airflow around the…"
+    },
+    {
+     "term": "recumbent",
+     "text": "A recumbent seat places the rider in a reclined position, with pedals ahead instead of below"
+    },
+    {
+     "term": "Power",
+     "text": "Power reaches the wheels through a chain or belt drive, sometimes with a hub gear or derailleur"
+    }
+   ],
+   "src": "Body, wheels and drive",
+   "narration": "Most velomobiles have two wheels at the front and one at the rear, though some reverse the layout. The shell, often made of fibreglass or carbon fibre, covers the rider from head to toe and smooths the airflow around the body."
+  },
+  {
+   "type": "bullets",
+   "title": "From velocars to modern shells",
+   "bullets": [
+    {
+     "term": "French",
+     "text": "The idea dates to the 1930s, when the French company Mochet built the Velocar, a faired three-wheeled bicycle that won races against…"
+    },
+    {
+     "term": "interest",
+     "text": "After the Second World War, interest faded as cars became cheap"
+    },
+    {
+     "term": "Dutch and British",
+     "text": "In the 1970s, Dutch and British enthusiasts revived the concept, building lightweight shells over standard bicycle frames"
+    },
+    {
+     "term": "Leitra",
+     "text": "The Dutch company Leitra began series production in the 1980s, followed by German makers such as Quest and Italian firms including Milan"
+    }
+   ],
+   "src": "From velocars to modern shells",
+   "narration": "The idea dates to the 1930s, when the French company Mochet built the Velocar, a faired three-wheeled bicycle that won races against conventional machines. After the Second World War, interest faded as cars became cheap."
+  },
+  {
+   "type": "bullets",
+   "title": "Building and buying one",
+   "bullets": [
+    {
+     "term": "Small",
+     "text": "Small firms still build most velomobiles by hand, laying fibreglass over a mould and fitting standard bicycle components"
+    },
+    {
+     "term": "typically",
+     "text": "A new machine typically costs several thousand euros, putting it beyond the price of an ordinary bicycle but below that of a…"
+    },
+    {
+     "term": "themselves",
+     "text": "Some owners assemble kits themselves"
+    },
+    {
+     "term": "Because",
+     "text": "Because production runs are small, spare parts can be hard to find, and waiting lists of several months are common"
+    }
+   ],
+   "src": "Building and buying one",
+   "narration": "Small firms still build most velomobiles by hand, laying fibreglass over a mould and fitting standard bicycle components. A new machine typically costs several thousand euros, putting it beyond the price of an ordinary bicycle but below that of a car."
+  },
+  {
+   "type": "bullets",
+   "title": "Riding it",
+   "bullets": [
+    {
+     "term": "30",
+     "text": "The fairing reduces drag so strongly that a fit rider can cruise at 30 to 40 kilometres per hour on flat roads…"
+    },
+    {
+     "term": "uncomfortable",
+     "text": "The enclosed cabin keeps out rain and cold, but it also traps body heat, so riding in summer can be uncomfortable without…"
+    },
+    {
+     "term": "Visibility",
+     "text": "Visibility is limited by small windows or mirrors, and the low height makes the rider harder for car drivers to see"
+    },
+    {
+     "term": "aerodynamic",
+     "text": "On hills, the extra weight of the shell cancels much of the aerodynamic gain…"
+    }
+   ],
+   "src": "Riding it",
+   "narration": "The fairing reduces drag so strongly that a fit rider can cruise at 30 to 40 kilometres per hour on flat roads, well above the speed of a road bicycle."
+  },
+  {
+   "type": "bullets",
+   "title": "Successors and relatives",
+   "bullets": [
+    {
+     "term": "Electric",
+     "text": "Electric assistance has been added to some models, giving a motor that helps on hills and into the wind"
+    },
+    {
+     "term": "Cargo",
+     "text": "Cargo bikes carry more load but lack the fairing, while recumbent tricycles offer the same seating position without the shell"
+    },
+    {
+     "term": "enthusiasts",
+     "text": "The velomobile remains a niche vehicle, used by enthusiasts rather than replacing the bicycle for most people"
+    }
+   ],
+   "src": "Successors and relatives",
+   "narration": "Electric assistance has been added to some models, giving a motor that helps on hills and into the wind. Cargo bikes carry more load but lack the fairing, while recumbent tricycles offer the same seating position without the shell."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A velomobile is a human-powered vehicle enclosed in an aerodynamic shell, usually with three wheels and a recumbent seat",
+    "Most velomobiles have two wheels at the front and one at the rear, though some reverse the layout",
+    "The idea dates to the 1930s, when the French company Mochet built the Velocar, a faired three-wheeled bicycle that won races against…"
+   ],
+   "narration": "A velomobile is a human-powered vehicle enclosed in an aerodynamic shell, usually with three wheels and a recumbent seat. The rider pedals inside a fairing that cuts wind resistance, making it faster than an ordinary bicycle for the same effort."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:31",
+  "tries": 0,
+  "noquiz": true
+ }
+}

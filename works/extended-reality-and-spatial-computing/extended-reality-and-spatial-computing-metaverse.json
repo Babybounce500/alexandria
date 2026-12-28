@@ -1,0 +1,26 @@
+{
+ "id": "extended-reality-and-spatial-computing-metaverse",
+ "title": "Metaverse",
+ "path": [
+  "Extended Reality and Spatial Computing",
+  "Metaverse"
+ ],
+ "tier": "normal",
+ "markdown": "The metaverse is a loose name for persistent, shared, three-dimensional online worlds in which people appear as avatars, meet, work, play and trade. The word comes from fiction rather than engineering, and no single product or standard defines it. Companies use it for very different things, from virtual meeting rooms to online games with their own economies, so the term is best read as a direction of travel, not a finished technology.\n\n## Origin of the word\n\nThe word was coined by the American author Neal Stephenson in his 1992 novel Snow Crash, where it names a virtual street that people enter through goggles and terminals. Earlier works, such as William Gibson's 1984 novel Neuromancer, had imagined a shared computer-generated space, and the 1986 online game Habitat had already given users avatars. Stephenson's book supplied the vocabulary that later builders borrowed.\n\n## Building blocks\n\nA metaverse needs several layers. Displays and sensors, from ordinary screens to head-mounted headsets, let users enter the space. Real-time three-dimensional graphics engines draw it. Networking keeps many users in the same scene at once, and a persistent world means that objects and places continue to exist when a user logs off. Identity systems link an avatar to a person, and an economy lets users buy, sell or create items. Some projects add blockchain-based ownership of virtual goods, while others rely on ordinary company-run accounts and payment systems.\n\n## Early and current examples\n\nSecond Life, launched in 2003, was an early user-built world with its own currency. Games such as Roblox and Fortnite later attracted very large audiences, including concerts and events held inside the game. In October 2021 the company Facebook renamed itself Meta Platforms and declared the metaverse its main long-term goal, which brought the word into wide use. Its Horizon Worlds service and its Reality Labs division, which develops headsets, recorded large operating losses in the following years. Microsoft closed its social virtual-reality service AltspaceVR in 2023.\n\n## Open questions\n\nInteroperability is a central problem. Avatars, items and identities usually cannot move from one company's world to another's. In 2022 a group of companies founded the Metaverse Standards Forum to discuss common formats for three-dimensional content. Other concerns include user safety and harassment in immersive spaces, the collection of body and eye-movement data by headsets, the cost of devices, and the question of whether most people want to spend long periods in virtual spaces at all.\n\n## Uses beyond entertainment\n\nIndustrial users apply similar technology to digital twins, which are virtual copies of factories or cities used for planning. Schools and training programmes use shared virtual rooms for practice that would be costly or dangerous in reality. These uses are often described as the industrial metaverse, and they depend less on avatars and social life than on accurate models and simulation.",
+ "related": [
+  "Virtual reality",
+  "Augmented reality",
+  "Snow Crash",
+  "Second Life",
+  "Meta Quest",
+  "Digital twin",
+  "Virtual world"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "claude-sonnet-5-5 (manual)",
+ "prompt_version": "manual-claude/concept",
+ "created": "2026-12-28 00:58:57",
+ "gate_problems": []
+}

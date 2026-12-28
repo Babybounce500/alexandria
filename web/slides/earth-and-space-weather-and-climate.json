@@ -1,0 +1,183 @@
+{
+ "v": 1,
+ "id": "earth-and-space-weather-and-climate",
+ "title": "Weather and Climate",
+ "hook": "Weather describes short-term atmospheric conditions, while climate describes long-term averages.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "Nitrogen",
+     "label": "Nitrogen and oxygen make up the bulk of dry air"
+    },
+    {
+     "value": "Köppen",
+     "label": "The Köppen climate classification divides climates into major groups"
+    },
+    {
+     "value": "two",
+     "label": "Weather forecasts extend to about two weeks"
+    }
+   ],
+   "narration": "The facts below sum up the atmosphere and forecasting. Nitrogen and oxygen make up the bulk of dry air. The Köppen climate classification divides climates into major groups. Weather forecasts extend to about two weeks ahead."
+  },
+  {
+   "type": "bullets",
+   "title": "Atmospheric composition and structure",
+   "bullets": [
+    {
+     "term": "troposphere",
+     "text": "The troposphere is where most weather occurs."
+    },
+    {
+     "term": "stratosphere",
+     "text": "The stratosphere contains the ozone layer."
+    },
+    {
+     "term": "Atmospheric pressure",
+     "text": "Atmospheric pressure decreases with altitude, and density follows a similar pattern."
+    }
+   ],
+   "src": "Atmospheric composition and structure",
+   "narration": "Nitrogen and oxygen make up the bulk of dry air. The troposphere is where most weather occurs. The stratosphere contains the ozone layer. Atmospheric pressure decreases with altitude, and density follows a similar pattern."
+  },
+  {
+   "type": "bullets",
+   "title": "Solar energy and atmospheric circulation",
+   "bullets": [
+    {
+     "term": "Solar radiation",
+     "text": "Solar radiation is the primary energy source driving weather and climate."
+    },
+    {
+     "term": "Greenhouse gases",
+     "text": "Greenhouse gases absorb and re-radiate some outgoing energy."
+    },
+    {
+     "term": "Coriolis effect",
+     "text": "The rotation of Earth deflects moving air through the Coriolis effect."
+    },
+    {
+     "term": "Hadley",
+     "text": "The Hadley, Ferrel, and Polar cells shape large-scale circulation."
+    }
+   ],
+   "src": "Solar energy and atmospheric circulation",
+   "narration": "Solar radiation is the primary energy source driving weather and climate. Greenhouse gases absorb and re-radiate some outgoing energy. The rotation of Earth deflects moving air through the Coriolis effect. The Hadley, Ferrel, and Polar cells shape large-scale circulation."
+  },
+  {
+   "type": "list",
+   "title": "Weather elements and measurement",
+   "items": [
+    {
+     "label": "Temperature",
+     "text": "Temperature reflects the thermal state of the air and is measured with thermometers."
+    },
+    {
+     "label": "Humidity",
+     "text": "Humidity quantifies water vapor content, often expressed as relative humidity."
+    },
+    {
+     "label": "Precipitation",
+     "text": "Precipitation includes rain, snow, sleet, and hail."
+    },
+    {
+     "label": "Weather stations",
+     "text": "Weather stations, radiosondes, satellites, and radar systems collect observational data."
+    }
+   ],
+   "src": "Weather elements and measurement",
+   "narration": "Temperature reflects the thermal state of the air and is measured with thermometers. Humidity quantifies water vapor content, often expressed as relative humidity. Precipitation includes rain, snow, sleet, and hail. Weather stations, radiosondes, satellites, and radar systems collect observational data used in forecasting."
+  },
+  {
+   "type": "bullets",
+   "title": "Climate classification and zones",
+   "bullets": [
+    {
+     "term": "Köppen",
+     "text": "The Köppen climate classification divides climates into major groups such as tropical, dry, and polar."
+    },
+    {
+     "term": "Thornthwaite classification",
+     "text": "The Thornthwaite classification emphasizes water balance and evapotranspiration."
+    },
+    {
+     "term": "rain shadows",
+     "text": "Mountain ranges can create rain shadows."
+    }
+   ],
+   "src": "Climate classification and zones",
+   "narration": "The Köppen climate classification divides climates into major groups such as tropical, dry, and polar. The Thornthwaite classification emphasizes water balance and evapotranspiration. Mountain ranges can create rain shadows. Coastal areas often experience moderated temperatures due to the high heat capacity of water."
+  },
+  {
+   "type": "bullets",
+   "title": "Climate variability and change",
+   "bullets": [
+    {
+     "term": "El Niño–Southern Oscillation",
+     "text": "The El Niño–Southern Oscillation is a recurring pattern of ocean-atmosphere interaction in the tropical Pacific."
+    },
+    {
+     "term": "Volcanic eruptions",
+     "text": "Volcanic eruptions can inject aerosols into the stratosphere, temporarily cooling temperatures."
+    },
+    {
+     "term": "greenhouse gases",
+     "text": "Instrumental records show temperatures have risen, linked to greenhouse gases from fossil fuel combustion."
+    }
+   ],
+   "src": "Climate variability and change",
+   "narration": "The El Niño–Southern Oscillation is a recurring pattern of ocean-atmosphere interaction in the tropical Pacific. Volcanic eruptions can inject aerosols into the stratosphere. Instrumental records show temperatures have risen, linked to greenhouse gases from fossil fuel combustion. Observed effects include more frequent extreme heat events."
+  },
+  {
+   "type": "list",
+   "title": "Forecasting and modeling",
+   "items": [
+    {
+     "label": "Weather forecasting",
+     "text": "Weather forecasting uses numerical models that solve equations of fluid motion and thermodynamics."
+    },
+    {
+     "label": "Climate models",
+     "text": "Climate models simulate interactions among the atmosphere, oceans, land surface, and ice over decades."
+    },
+    {
+     "label": "Ensemble forecasting",
+     "text": "Ensemble forecasting runs multiple simulations with slightly varied initial conditions."
+    }
+   ],
+   "src": "Forecasting and modeling",
+   "narration": "Weather forecasting uses numerical models that solve equations of fluid motion and thermodynamics. Climate models simulate interactions among the atmosphere, oceans, land surface, and ice over decades to centuries. Ensemble forecasting runs multiple simulations to estimate uncertainty. These models help study past climates and project future conditions."
+  },
+  {
+   "type": "quiz",
+   "question": "Deterministic weather forecasts lose skill beyond about which period?",
+   "choices": [
+    "two weeks",
+    "two years",
+    "two decades"
+   ],
+   "answer": "The skill of a forecast declines beyond about two weeks, because the atmosphere is chaotic.",
+   "src": "Forecasting and modeling",
+   "narration": "The timescales of forecasts range from hours to about two weeks. Beyond that, skill declines because the atmosphere is chaotic. Ensemble forecasting runs multiple simulations with slightly varied initial conditions to estimate uncertainty."
+  },
+  {
+   "type": "summary",
+   "title": "Key takeaways",
+   "points": [
+    "Weather refers to short-term conditions, while climate reflects long-term averages.",
+    "Solar radiation drives weather and climate through uneven heating.",
+    "Climate models project future conditions under different greenhouse gas scenarios."
+   ],
+   "narration": "Weather refers to short-term conditions, while climate reflects long-term averages. Solar radiation drives weather and climate through uneven heating. Climate models project future conditions under different greenhouse gas scenarios. These fields together form meteorology and climatology."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:42",
+  "tries": 1
+ }
+}

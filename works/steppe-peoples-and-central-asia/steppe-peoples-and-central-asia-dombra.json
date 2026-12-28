@@ -1,0 +1,27 @@
+{
+ "id": "steppe-peoples-and-central-asia-dombra",
+ "title": "Dombra",
+ "path": [
+  "Steppe Peoples and Central Asia",
+  "Life and Culture",
+  "Dombra"
+ ],
+ "tier": "normal",
+ "markdown": "The dombra is a long-necked lute with two strings, played across the Kazakh steppe and neighbouring Central Asian lands. Its pear-shaped wooden body carries a skin or wooden soundboard, and its neck holds frets made of gut or nylon. It is the instrument most closely associated with Kazakh akyns, the poet-singers who improvise verses to its accompaniment.\n\n## Body and strings\n\nThe dombra has a hollow body carved from a single piece of wood, often apricot or mulberry, with a flat soundboard stretched over it. A long, narrow neck rises from the body and ends in a pegbox bent backward. Two strings run from the lower end of the body over a small bridge to tuning pegs at the head. The player plucks or strums the strings with the right hand while the left hand presses them against the frets to change the pitch. Because there are only two strings, the instrument cannot play full chords, but it can sound a melody against a steady drone from the open second string.\n\n## How the sound is made\n\nPlucking sets a string vibrating between the bridge and the nut at the top of the neck. The vibrations pass through the bridge into the soundboard, which moves the air inside the hollow body and projects the tone outward. Shortening the vibrating length by pressing a string down raises the pitch. The two strings are usually tuned a fourth or a fifth apart, so the open lower string can sustain a low note while the upper string carries the tune. The gut frets are tied around the neck and can be shifted slightly, allowing the player to adjust intervals to match the mode of a particular song or region.\n\n## From nomad camps to Soviet classrooms\n\nThe dombra has accompanied Kazakh herders and warriors for centuries, though few instruments survive from before the nineteenth century because wood and skin decay quickly. Soviet ethnographers collected dombra tunes in the 1920s and 1930s and standardised the instrument’s size and tuning for teaching in music schools. Conservatories in Almaty and other cities now train dombra players in written notation as well as in the older practice of learning by ear. The instrument remains central at weddings, memorial feasts and national holidays, where it marks moments of praise, lament or storytelling.\n\n## The akyn and the tale\n\nAn akyn is an improvising poet who sings while playing the dombra, composing verses on themes such as hospitality, courage or current events. In the nineteenth century the akyn Birzhan-sal was famous for musical duels in which two singers answered each other’s verses, each supported by the dombra. The instrument also accompanies epic tales about the Kazakh khans and batyrs, or warriors, helping the singer hold the attention of listeners across long narratives. Because the dombra is light and loud enough to be heard outdoors, it suited the mobile life of the steppe, where a musician could carry it on horseback and play it inside a yurt or beside a campfire.\n\n## Relatives across the steppe\n\nSimilar two-stringed lutes appear among neighbouring peoples. The Kyrgyz komuz has three strings and a different body shape, while the Mongolian tovshuur is also played by singers of heroic poetry. The dombra’s long neck and two strings distinguish it from the shorter-necked dutar found farther south in Uzbekistan and Turkmenistan. In the twenty-first century the Kazakh dombra has appeared in folk ensembles and on concert stages outside Central Asia, but its core role remains the same: a portable voice for song, story and the spoken word set to music.",
+ "related": [
+  "Kazakh Khanate",
+  "Akyn",
+  "Kyrgyz People",
+  "Golden Horde",
+  "Orkhon Inscriptions"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-28 00:05:47",
+ "gate_problems": []
+}

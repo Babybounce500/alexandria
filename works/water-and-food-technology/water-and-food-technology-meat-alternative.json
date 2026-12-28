@@ -1,0 +1,26 @@
+{
+ "id": "water-and-food-technology-meat-alternative",
+ "title": "Meat alternative",
+ "path": [
+  "Water and Food Technology",
+  "Meat alternative"
+ ],
+ "tier": "normal",
+ "markdown": "A meat alternative is a food made without animal flesh that imitates the taste, texture or appearance of meat. Most versions are built from plants such as soybeans, wheat or peas, though some use fungi or cultured animal cells. They aim to give people a familiar meal while reducing reliance on livestock.\n\n## What goes into the mix\n\nPlant-based meat substitutes usually start with protein extracted from soybeans, peas, wheat or rice. Soy protein concentrate and wheat gluten, the sticky protein in wheat flour, can be kneaded into sheets that pull apart like muscle fibre. Pea protein holds water and fat, which helps a patty stay juicy when cooked. Makers add vegetable oils such as coconut or sunflower oil to carry flavour and create a sizzle in the pan. Beetroot extract or tomato powder supplies a red colour that fades to brown as the product cooks, mimicking the colour change of beef. Salt, yeast extract and spices round out the savoury taste.\n\n## How the texture is built\n\nExtrusion is the most common industrial method. A mixture of protein, water and oil is forced through a heated barrel under pressure, then through a die. The sudden drop in pressure makes the material expand into fibres, giving a chew similar to chicken breast or ground meat. High-moisture extrusion keeps more water in the product, producing a whole-muscle texture rather than crumbles. Mycoprotein takes a different route: the fungus Fusarium venenatum is grown in large fermentation tanks, then harvested, heated and mixed with egg white or potato protein before being pressed into pieces that resemble chicken. Some products use layers of plant protein stacked to imitate the grain of a steak.\n\n## From Buddhist kitchens to supermarkets\n\nBuddhist monasteries in China made mock meat from tofu and gluten as early as the sixth century, because monks avoided animal flesh. In the late nineteenth century, John Harvey Kellogg, a physician in Battle Creek, Michigan, sold peanut-based meat substitutes to patients at his sanitarium. Commercial soy burgers appeared in American health-food stores in the 1970s. The modern wave began in the 2010s, when companies such as Beyond Meat and Impossible Foods reformulated plant protein to look and cook like beef. Impossible Foods uses soy leghemoglobin, an iron-containing protein made by genetically modified yeast, to give its burger a bloody colour and metallic note. These products moved from specialty shops into mainstream supermarket refrigerators and fast-food chains.\n\n## Who buys them and why\n\nPrices for plant-based meat remain higher than for conventional ground beef in many countries, so regular buyers tend to be urban consumers with higher incomes. Flexitarians, people who eat meat sometimes but want to cut back, form the largest group. Restaurants use substitutes because they require no separate raw-meat preparation area and reduce the risk of cross-contamination. School caterers and hospital kitchens add them to menus to meet vegetarian or religious dietary rules. Environmental studies estimate that producing plant-based meat uses less land and water than raising cattle, though the exact savings depend on the crop, the factory and the transport distance.\n\n## What comes next\n\nWhole-cut steaks and fish fillets remain difficult to copy because animal muscle contains fat marbled through fibre in precise patterns. Some makers use 3D food printing to place plant protein and fat in layers that imitate marbling. Cultured meat grows animal cells in bioreactors, but it is not plant-based and remains expensive and limited to a few regulatory approvals. Fermentation-derived proteins, made by microbes programmed to produce egg or milk proteins, are being blended into plant products to improve flavour. Whether these versions displace conventional meat depends on price, taste and whether consumers accept highly processed foods as everyday meals.",
+ "related": [
+  "Beyond Meat",
+  "Cultured meat",
+  "Mycoprotein",
+  "Coffee Substitute",
+  "Seaweed farming"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-28 00:33:09",
+ "gate_problems": []
+}

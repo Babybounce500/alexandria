@@ -1,0 +1,57 @@
+{
+ "id": "artificial-intelligence-vision-audio-multimodal-image-classification",
+ "title": "Image Classification",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T17:06:08Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Computer_vision",
+ "wikipediaTitle": "Computer vision",
+ "file": "File:Finger sensor.webp",
+ "w": 960,
+ "h": 350,
+ "license": "CC BY 4.0",
+ "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Finger_sensor.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Finger_sensor.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+ "usageTerms": "Creative Commons Attribution 4.0",
+ "author": "Mitsuhito Ando, Toshinobu Takei & Hiromi Mochiyama",
+ "credit": "https://robomechjournal.springeropen.com/articles/10.1186/s40648-020-00159-0",
+ "description": "The deformation of the rubber pins will trigger the strain gauge placed inside of the artificial finger. This will then send data to the computer that can be interpreted as imperfections in a given surface.",
+ "date": "2020-03-12",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: Mitsuhito Ando, Toshinobu Takei & Hiromi Mochiyama, CC BY 4.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Finger_sensor.webp",
+ "origW": 685,
+ "origH": 250,
+ "mime": "image/webp",
+ "status": "ok",
+ "source": null,
+ "more": [
+  {
+   "file": "File:Intersection over Union - object detection bounding boxes.jpg",
+   "w": 960,
+   "h": 720,
+   "license": "CC BY-SA 4.0",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Intersection_over_Union_-_object_detection_bounding_boxes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Intersection_over_Union_-_object_detection_bounding_boxes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usageTerms": "Creative Commons Attribution-Share Alike 4.0",
+   "author": "Adrian Rosebrock",
+   "credit": "http://www.pyimagesearch.com/2016/11/07/intersection-over-union-iou-for-object-detection/",
+   "description": "A photo of a stop sign with two bounding boxes: ground-truth and prediction.",
+   "date": "2016-11-07",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: Adrian Rosebrock, CC BY-SA 4.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Intersection_over_Union_-_object_detection_bounding_boxes.jpg",
+   "origW": 600,
+   "origH": 450,
+   "mime": "image/jpeg"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Mars Science Laboratory, 2011-Present.jpg",
+   "reason": "Lizenz nicht in Whitelist",
+   "license": "No restrictions"
+  }
+ ]
+}

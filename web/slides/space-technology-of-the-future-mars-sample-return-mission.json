@@ -1,0 +1,198 @@
+{
+ "v": 1,
+ "id": "space-technology-of-the-future-mars-sample-return-mission",
+ "title": "Mars sample-return mission",
+ "hook": "A Mars sample-return mission is a planned spaceflight to collect rock, soil and atmosphere from the surface of Mars and bring them back to Earth for study in laboratories",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2021",
+     "label": "Jezero Crater in February and has filled dozens of"
+    },
+    {
+     "value": "2023",
+     "label": "Independent reviews in found the original plan too"
+    },
+    {
+     "value": "Mars",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "A Mars sample-return mission is a planned spaceflight to collect rock, soil and atmosphere from the surface of Mars and bring them back to Earth for study in laboratories."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Mars sample-return mission",
+   "text": "A Mars sample-return mission is a planned spaceflight to collect rock, soil and atmosphere from the surface of Mars and bring them back to Earth for study in laboratories",
+   "src": "",
+   "narration": "A Mars sample-return mission is a planned spaceflight to collect rock, soil and atmosphere from the surface of Mars and bring them back to Earth for study in laboratories."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Mars",
+     "text": "A Mars sample-return mission is a planned spaceflight to collect rock, soil and atmosphere from the surface of Mars and bring them…"
+    },
+    {
+     "term": "No",
+     "text": "No such mission has yet succeeded"
+    },
+    {
+     "term": "Scientists",
+     "text": "Scientists hope the samples will show whether Mars ever supported life and how its climate changed over billions of years"
+    }
+   ],
+   "src": "",
+   "narration": "A Mars sample-return mission is a planned spaceflight to collect rock, soil and atmosphere from the surface of Mars and bring them back to Earth for study in laboratories."
+  },
+  {
+   "type": "bullets",
+   "title": "Why bring samples back",
+   "bullets": [
+    {
+     "term": "Instruments",
+     "text": "Instruments on a rover can measure chemistry and take pictures, but they cannot match the precision of Earth laboratories"
+    },
+    {
+     "term": "Scientists",
+     "text": "Scientists can date rocks by measuring radioactive isotopes, search for microscopic fossils…"
+    },
+    {
+     "term": "Martian",
+     "text": "Martian meteorites that fell to Earth have been studied for decades, but they were ejected by impacts and their exact place of…"
+    },
+    {
+     "term": "Returned",
+     "text": "Returned samples would come from a known location and could be kept in sealed tubes to avoid contamination"
+    }
+   ],
+   "src": "Why bring samples back",
+   "narration": "Instruments on a rover can measure chemistry and take pictures, but they cannot match the precision of Earth laboratories. Scientists can date rocks by measuring radioactive isotopes, search for microscopic fossils, and test for organic molecules with equipment too large to launch to Mars."
+  },
+  {
+   "type": "bullets",
+   "title": "The mission design",
+   "bullets": [
+    {
+     "term": "spacecraft",
+     "text": "The plan divides the work among several spacecraft"
+    },
+    {
+     "term": "samples",
+     "text": "A rover drills into the ground, seals samples in tubes and leaves them on the surface"
+    },
+    {
+     "term": "Mars Ascent Vehicle",
+     "text": "A second lander carries a small rocket called a Mars Ascent Vehicle, which lifts the tubes into orbit around Mars"
+    },
+    {
+     "term": "Earth",
+     "text": "A third spacecraft waiting in orbit captures the container and flies it back to Earth, where a capsule lands by parachute"
+    }
+   ],
+   "src": "The mission design",
+   "narration": "The plan divides the work among several spacecraft. A rover drills into the ground, seals samples in tubes and leaves them on the surface. A second lander carries a small rocket called a Mars Ascent Vehicle, which lifts the tubes into orbit around Mars."
+  },
+  {
+   "type": "bullets",
+   "title": "The NASA and ESA effort",
+   "bullets": [
+    {
+     "term": "NASA's Perseverance",
+     "text": "NASA's Perseverance rover landed in Jezero Crater in February 2021 and has filled dozens of tubes with rock and soil"
+    },
+    {
+     "term": "Earth Return Orbiter",
+     "text": "The European Space Agency is developing an Earth Return Orbiter to collect the samples in Mars orbit"
+    },
+    {
+     "term": "retrieval",
+     "text": "The two agencies planned to launch a sample retrieval lander and an orbiter in the late 2020s…"
+    },
+    {
+     "term": "Independent",
+     "text": "Independent reviews in 2023 found the original plan too expensive and risky, so NASA began studying simpler designs that could reduce the…"
+    }
+   ],
+   "src": "The NASA and ESA effort",
+   "narration": "NASA's Perseverance rover landed in Jezero Crater in February 2021 and has filled dozens of tubes with rock and soil. The European Space Agency is developing an Earth Return Orbiter to collect the samples in Mars orbit."
+  },
+  {
+   "type": "bullets",
+   "title": "Risks and safeguards",
+   "bullets": [
+    {
+     "term": "Martian",
+     "text": "Martian material must be contained so that any possible organisms cannot reach Earth's environment…"
+    },
+    {
+     "term": "Engineers",
+     "text": "Engineers plan multiple layers of sealing, heat treatment and a landing in a remote area"
+    },
+    {
+     "term": "Critics",
+     "text": "Critics note that no one has ever launched a rocket from another planet, so the ascent vehicle is a major technical unknown"
+    },
+    {
+     "term": "Supporters",
+     "text": "Supporters say the payoff justifies the cost because a single sample can be tested by many generations of scientists with instruments not…"
+    }
+   ],
+   "src": "Risks and safeguards",
+   "narration": "Martian material must be contained so that any possible organisms cannot reach Earth's environment, and Earth air must not enter the sample tubes and spoil the science."
+  },
+  {
+   "type": "bullets",
+   "title": "What the samples could tell",
+   "bullets": [
+    {
+     "term": "Rocks",
+     "text": "Rocks from Jezero Crater, once a lakebed, may hold clues to ancient water and possible microbial life"
+    },
+    {
+     "term": "Atmospheric",
+     "text": "Atmospheric samples would show how Mars lost most of its air and water"
+    },
+    {
+     "term": "Comparing Martian",
+     "text": "Comparing Martian rocks with Earth rocks can reveal how the two planets formed differently"
+    },
+    {
+     "term": "Even",
+     "text": "Even if no life is found, the mission would improve understanding of planetary habitability and help prepare for future human expeditions"
+    }
+   ],
+   "src": "What the samples could tell",
+   "narration": "Rocks from Jezero Crater, once a lakebed, may hold clues to ancient water and possible microbial life. Atmospheric samples would show how Mars lost most of its air and water."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: NASA's Perseverance rover landed in Jezero Crater in February ____ and has filled dozens of tubes with rock and soil.",
+   "answer": "2021 - NASA's Perseverance rover landed in Jezero Crater in February 2021 and has filled dozens of tubes with rock and soil",
+   "src": "The NASA and ESA effort",
+   "narration": "NASA's Perseverance rover landed in Jezero Crater in February 2021 and has filled dozens of tubes with rock and soil. The European Space Agency is developing an Earth Return Orbiter to collect the samples in Mars orbit."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A Mars sample-return mission is a planned spaceflight to collect rock, soil and atmosphere from the surface of Mars and bring them…",
+    "Instruments on a rover can measure chemistry and take pictures, but they cannot match the precision of Earth laboratories",
+    "The plan divides the work among several spacecraft"
+   ],
+   "narration": "A Mars sample-return mission is a planned spaceflight to collect rock, soil and atmosphere from the surface of Mars and bring them back to Earth for study in laboratories."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:21",
+  "tries": 0
+ }
+}

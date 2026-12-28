@@ -1,0 +1,28 @@
+{
+ "id": "adriatic-and-dalmatian-heritage-baska-tablet",
+ "title": "Baška Tablet",
+ "path": [
+  "Adriatic and Dalmatian Heritage",
+  "Culture and Crafts",
+  "Baška Tablet"
+ ],
+ "tier": "normal",
+ "markdown": "The Baška Tablet is a large stone slab inscribed in the Glagolitic alphabet, found on the island of Krk in Croatia. It records a land grant made around the year 1100 and names King Zvonimir of Croatia. It is one of the oldest surviving monuments of Croatian writing and of the Croatian language.\n\n## Discovery and setting\n\nA young scholar named Petar Bakić found the tablet in 1851 among rubble in the church of Saint Lucy in Jurandvor, near Baška on Krk. The slab is about two metres long and was reused as a floor stone. It had been built into the church floor, probably during later rebuilding, and lay face down until its discovery. The church itself dates from the early Middle Ages and stands in a small settlement on the southern coast of Krk. The tablet now rests in the Croatian Academy of Sciences and Arts in Zagreb.\n\n## Text and language\n\nThirteen lines of Glagolitic script cover the face of the slab. The text records that King Zvonimir gave land to Saint Lucy and that a certain abbot named Dobrovit built the church. It names the island of Krk and the region around Baška. The language is an early form of Croatian written in the Glagolitic alphabet, a script created for Slavic speech in the ninth century. The inscription mixes church Latin forms with local speech, showing how the new writing system was adapted to Croatian.\n\n## What the inscription says\n\nThe text begins with a dedication to Saint Lucy and then names Dobrovit as the builder of the church. It records King Zvonimir's gift of land and mentions witnesses who stood by the agreement. It also contains a curse against anyone who would deny the gift or damage the church. The wording is short and legal, not literary, and it gives a rare glimpse of how royal donations were recorded in eleventh-century Croatia. The mention of Zvonimir helps fix the date of the inscription to his reign, which ended in 1089.\n\n## Why it matters\n\nThe Baška Tablet is one of the earliest dated monuments written in Croatian and in Glagolitic script. It shows that Glagolitic was used on the Adriatic coast for legal and church business, not only for religious books. Scholars have used it to study the development of the Croatian language and the spread of literacy in medieval Dalmatia and the islands. Its survival is unusual because most early Croatian inscriptions were carved on smaller stones or have been lost.",
+ "related": [
+  "Glagolitic Script",
+  "Vinodol Codex",
+  "Juraj Dalmatinac",
+  "Nin, Croatia",
+  "Euphrasian Basilica",
+  "Church of St. Donatus"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/work-text",
+ "created": "2026-12-28 00:02:53",
+ "gate_problems": []
+}

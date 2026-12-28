@@ -1,0 +1,35 @@
+{
+ "id": "extended-reality-and-spatial-computing-photogrammetry",
+ "title": "Photogrammetry",
+ "path": [
+  "Extended Reality and Spatial Computing",
+  "Photogrammetry"
+ ],
+ "tier": "normal",
+ "markdown": "Photogrammetry is the science of measuring three-dimensional shape and distance from two-dimensional photographs. By recording the same point from different camera positions, it reconstructs the geometry of objects, buildings and landscapes. It belongs to surveying, remote sensing and spatial computing.\n\n## Principle\n\nPhotogrammetry works on triangulation: if the same point appears in two photographs taken from known positions, its position in space can be calculated from the intersection of the two sight lines. The camera position, lens focal length and the angle between the two views must be known or solved for. Overlapping images are essential, because each shared point supplies one measurement. A single photograph records only direction, not distance; two or more views turn direction into depth. Modern software matches hundreds of thousands of points automatically, then refines camera positions and point coordinates together in a process called bundle adjustment. The result can be a point cloud, a textured mesh or an orthophoto, a geometrically corrected image with uniform scale.\n\n## Procedure\n\nA surveyor first plans image overlap, usually 60 to 80 percent between consecutive frames and between flight lines. Photographs are taken from several positions around or above the subject, with steady focus and consistent lighting. Ground control points, surveyed markers visible in the images, anchor the model to real-world coordinates. Software detects matching points across images, estimates each camera position, and computes the three-dimensional coordinates of every matched point. A dense matching step then fills the surface with millions of points, which are joined into a mesh and covered with texture from the photographs. For example, a building photographed from twenty positions at intervals of roughly two metres can produce a model accurate to a few centimetres, provided the ground control points are measured independently.\n\n## History\n\nAimé Laussedat, a French army officer, began using photographs for topographic mapping in the 1850s and is regarded as the founder of the method. Early photogrammetry used analogue instruments such as the stereoplotter, which let an operator view two images simultaneously and trace terrain by hand. Analytical photogrammetry followed in the mid-twentieth century, replacing mechanical tracing with mathematical solution of camera geometry. Digital photogrammetry became dominant from the 1990s, and structure-from-motion software, which estimates camera positions from unordered image collections, spread the technique beyond specialist surveying after 2010.\n\n## Accuracy\n\nAccuracy depends on image resolution, camera calibration, the number and distribution of ground control points, and the stability of the subject during capture. Moving water, foliage in wind and featureless surfaces such as white walls defeat automatic matching. Lens distortion and atmospheric refraction introduce small systematic errors. Close-range photogrammetry of a small object can reach sub-millimetre accuracy with calibrated cameras, while aerial surveys over large areas are typically accurate to decimetres or metres unless ground control is dense. When photographs cannot be taken, laser scanning or total station surveying are used instead, often alongside photogrammetry to add texture to a measured shape.",
+ "related": [
+  "Units and Measurement",
+  "Pokémon Go",
+  "Cave automatic virtual environment",
+  "Head-mounted display",
+  "Ray tracing (graphics)",
+  "Haptic technology",
+  "Second Life",
+  "Foveated rendering",
+  "Microsoft HoloLens",
+  "Augmented reality",
+  "Virtual reality therapy",
+  "Smartglasses",
+  "Virtual reality sickness",
+  "Gaussian splatting",
+  "Ivan Sutherland",
+  "Neural radiance field"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/science-method",
+ "created": "2026-12-27 22:42:06",
+ "gate_problems": []
+}

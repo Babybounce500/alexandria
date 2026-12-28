@@ -1,0 +1,46 @@
+{
+ "id": "artificial-intelligence",
+ "title": "Artificial Intelligence",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T16:45:04Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+ "wikipediaTitle": "Artificial intelligence",
+ "file": "File:Capek play.jpg",
+ "w": 960,
+ "h": 536,
+ "license": "Public domain",
+ "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/87/Capek_play.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/8/87/Capek_play.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "",
+ "usageTerms": "Public domain",
+ "author": "Unknown, uploaded to ar.wiki by ar:المستخدم:Classic 971 on 13 July 2006, to en.wiki by en:User:Rocketmagnet on 4 December 2007, to commons by User:Sreejithk2000 on 2 June 2010",
+ "credit": "http://www.umich.edu/~engb415/literature/pontee/RUR/RURsmry.html (via ar:ملف:Capek_play.jpg and en:Image:Capek play.jpg)",
+ "description": "A scene from R.U.R., showing three robots.",
+ "date": "",
+ "attributionRequired": "false",
+ "attributionText": "Foto/Bild: Unknown, uploaded to ar.wiki by ar:المستخدم:Classic 971 on 13 July 2006, to en.wiki by en:User:Rocketmagnet on 4 Dece..., Public domain, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Capek_play.jpg",
+ "origW": 566,
+ "origH": 316,
+ "mime": "image/jpeg",
+ "status": "ok",
+ "source": null,
+ "more": [],
+ "rejected": [
+  {
+   "file": "File:AI Overviews result for What is Wikipedia, 2 March 2026.png",
+   "reason": "Restrictions: ai",
+   "license": "Public domain"
+  },
+  {
+   "file": "File:EM Clustering of Old Faithful data.gif",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "file": "File:Gradient descent.gif",
+   "reason": "unter 400 px Breite",
+   "license": "CC0"
+  }
+ ]
+}

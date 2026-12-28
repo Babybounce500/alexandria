@@ -1,0 +1,25 @@
+{
+ "id": "knots-and-ropework-knots-as-records",
+ "title": "Knots as Records",
+ "path": [
+  "Knots and Ropework",
+  "Rope and Cord",
+  "Knots as Records"
+ ],
+ "tier": "normal",
+ "markdown": "Knots as records are knots tied in cord to store information without writing. A knot can mark a count, an event, or a meaning agreed on by a community, and the cord can be carried, stored, or read by touch. The best-known system is the Andean quipu, but simpler knotted cords have served as memory aids in many places. The practice belongs to the history of information, not to knot theory, which studies the mathematical shape of knots.\n\n## How a knotted cord stores information\n\nA maker chooses a cord material, such as cotton, wool, or plant fibre, and ties knots at set intervals along its length. The position of a knot can mark a unit, such as a day, a person, or a head of livestock. The type of knot—an overhand knot, a figure-eight, or a more complex hitch—can stand for a different category, while the tightness and the direction of the twist add further distinctions. Colour also matters: a red cord might record tribute in one commodity and a blue cord another. To read the record, a trained person runs the cord through the fingers and translates each knot back into the agreed meaning. A single cord can hold dozens of such marks, and a set of cords can record a whole account.\n\n## The Andean quipu\n\nThe quipu was used across the Inca Empire and its predecessor cultures in the Andes, from roughly the fifteenth century until the Spanish conquest in the sixteenth century. A quipu consists of a primary cord with many pendant cords hanging from it, and some pendants carry subsidiary cords. Knots are tied at different heights on a pendant, and their vertical position denotes decimal place: units, tens, hundreds, and so on. Spanish chroniclers recorded that quipucamayoc, or quipu keepers, read the cords to report tribute, census figures, and storehouse contents. Some scholars argue that certain quipus also recorded names, narratives, or calendrical information, but this remains disputed because no bilingual quipu and Spanish text has survived to confirm the reading.\n\n## Knotted cords elsewhere\n\nIn ancient China, officials and common people tied knots in cords to remember agreements, debts, and dates before writing became widespread. Early Chinese texts describe a knotted cord as an aid to memory, with a large knot for a major matter and a small knot for a minor one. In parts of the Pacific, fishermen tied knots to count days between voyages or to record the size of a catch. In medieval Europe, sailors and merchants used knotted cords as tallies when paper was scarce or when literacy was limited. These systems were usually personal or local rather than imperial, and few examples survive because cord rots far more easily than parchment or clay.\n\n## Reading without an alphabet\n\nA knotted record depends on a shared convention between the maker and the reader. Unlike a sentence in writing, a knot does not carry its own pronunciation or language; its meaning exists only within the system that produced it. If that system is forgotten, the cord becomes an object with no recoverable message. This is why most surviving quipus can be counted but not fully interpreted: researchers can see the numbers, but they cannot be certain what each number named. The reader must also handle the cord carefully, since handling can loosen a knot and change the record.\n\n## Limits and misunderstandings\n\nA knot is not a word, and a quipu is not a book. It records quantities and categories well, but it does not easily express grammar, tense, or complex argument. Claims that the Inca had a fully written language encoded only in knots go beyond the surviving evidence. Knots as records also decay: fibre breaks, dyes fade, and knots slip, so the record can be lost even when the cord survives. Modern displays of decorative knots, such as Celtic or Chinese ornamental knotting, are sometimes described as record-keeping, but there is little evidence that these patterns were intended to store information rather than to please the eye.",
+ "related": [
+  "The Ashley Book of Knots",
+  "Knots and Ropework",
+  "Rope",
+  "Core Rope Memory",
+  "Knot Theory"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 23:26:45",
+ "gate_problems": []
+}

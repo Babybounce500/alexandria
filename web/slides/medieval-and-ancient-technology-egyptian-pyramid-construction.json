@@ -1,0 +1,177 @@
+{
+ "v": 1,
+ "id": "medieval-and-ancient-technology-egyptian-pyramid-construction",
+ "title": "Egyptian Pyramid Construction",
+ "hook": "Egyptian pyramid construction moved millions of stone blocks through planning, ramps, and organized labor.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Pyramids at a glance",
+   "facts": [
+    {
+     "value": "2560",
+     "label": "Great Pyramid built around 2560 BCE"
+    },
+    {
+     "value": "146",
+     "label": "Great Pyramid originally about 146 meters high"
+    },
+    {
+     "value": "2013",
+     "label": "Papyri found on the Red Sea in 2013"
+    }
+   ],
+   "narration": "The Great Pyramid was built around 2560 BCE and was originally about 146 meters high. Papyri found on the Red Sea in 2013 include the logbook of an official named Merer. Merer recorded limestone shipments from Tura to Giza in the reign of Khufu."
+  },
+  {
+   "type": "bullets",
+   "title": "Planning and site preparation",
+   "bullets": [
+    {
+     "term": "Nile",
+     "text": "Pyramid sites were typically located on the west bank of the Nile."
+    },
+    {
+     "term": "causeway",
+     "text": "A causeway connected the valley temple near the river to the mortuary temple."
+    },
+    {
+     "term": "bedrock",
+     "text": "Builders selected relatively flat bedrock and cleared the area before laying out the base."
+    }
+   ],
+   "src": "Planning and Site Preparation",
+   "narration": "Pyramid sites were typically located on the west bank of the Nile, on high desert ground. A causeway connected the valley temple near the river to the mortuary temple beside the pyramid. Builders selected relatively flat bedrock and cleared the area before laying out the base."
+  },
+  {
+   "type": "compare",
+   "title": "Quarrying and stone extraction",
+   "columns": [
+    {
+     "head": "Tura limestone",
+     "points": [
+      "most pyramid cores were built from locally quarried limestone",
+      "finer white limestone from Tura was used for outer casing stones"
+     ]
+    },
+    {
+     "head": "Aswan granite",
+     "points": [
+      "granite from Aswan was used for interior chambers",
+      "granite was shaped with dolerite pounding stones"
+     ]
+    }
+   ],
+   "src": "Quarrying and Stone Extraction",
+   "narration": "Most pyramid cores were built from locally quarried limestone. Finer white limestone from Tura was used for outer casing stones. Granite from Aswan was used for interior chambers and architectural elements."
+  },
+  {
+   "type": "process",
+   "title": "Transport and hauling",
+   "steps": [
+    {
+     "head": "Blocks",
+     "text": "Blocks were moved on sledges pulled by teams of workers, with wet clay likely poured ahead."
+    },
+    {
+     "head": "Nile flood",
+     "text": "During the annual flood, blocks may have been moved by boat via canals."
+    },
+    {
+     "head": "Construction",
+     "text": "At the construction area, ramps of mudbrick, rubble, and limestone chips raised blocks."
+    }
+   ],
+   "src": "Transport and Hauling",
+   "narration": "Blocks were moved from quarries to construction sites using sledges pulled by teams of workers. During the annual Nile flood, blocks may have been moved by boat. At the construction area, ramps of mudbrick, rubble, and limestone chips raised blocks to higher levels."
+  },
+  {
+   "type": "bullets",
+   "title": "Labor organization",
+   "bullets": [
+    {
+     "term": "crews",
+     "text": "The workforce was organized into crews named after the reigning pharaoh."
+    },
+    {
+     "term": "Giza",
+     "text": "Workers settlements near Giza revealed bakeries, medical facilities, and barracks."
+    },
+    {
+     "term": "scribes",
+     "text": "The scribes recorded rations and progress."
+    }
+   ],
+   "src": "Labor Organization",
+   "narration": "The workforce was organized into crews named after the reigning pharaoh, as graffiti inside the pyramids indicates. Workers settlements near Giza revealed bakeries, medical facilities, and barracks. The scribes recorded rations and progress while skilled specialists directed the work."
+  },
+  {
+   "type": "bullets",
+   "title": "Interior architecture and masonry",
+   "bullets": [
+    {
+     "term": "Corbelled",
+     "text": "Corbelled ceilings were used in some chambers to support the superstructure."
+    },
+    {
+     "term": "Casing stones",
+     "text": "Casing stones were cut with tight joints and dressed to a smooth slope."
+    },
+    {
+     "term": "Mortar",
+     "text": "Mortar made of gypsum or mud was used sparingly, mainly to level courses."
+    }
+   ],
+   "src": "Interior Architecture and Masonry",
+   "narration": "Pyramid interiors contain descending and ascending passages, granite portcullis blocks, and burial chambers. Corbelled ceilings were used in some chambers to support the superstructure. Casing stones were cut with tight joints and dressed to a smooth slope."
+  },
+  {
+   "type": "list",
+   "title": "Tools and technology",
+   "items": [
+    {
+     "label": "Copper saws",
+     "text": "cut harder materials with abrasive slurry."
+    },
+    {
+     "label": "Plumb bobs",
+     "text": "and square levels ensured alignment."
+    },
+    {
+     "label": "Sighting poles",
+     "text": "and star observations may have guided orientation."
+    }
+   ],
+   "src": "Tools and Technology",
+   "narration": "Builders relied on copper tools for softer stone, wooden mallets, and stone mauls. Plumb bobs and square levels ensured alignment. Sighting poles and star observations may have guided orientation."
+  },
+  {
+   "type": "quiz",
+   "question": "What lifting methods were used in the major pyramid-building era?",
+   "choices": [
+    "Human and animal labor, levers, and ramps",
+    "Pulleys and iron tools",
+    "Wheels and cranes"
+   ],
+   "answer": "Human and animal labor, levers, and ramps, since no pulleys, wheels, or iron tools were used.",
+   "src": "Tools and Technology",
+   "narration": "The question asks which lifting methods built the major pyramids. No pulleys, wheels, or iron tools were used in the major pyramid-building era. All lifting was accomplished through human and animal labor, levers, and ramps."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Egyptian pyramid construction combined quarrying, hauling, and organized labor.",
+    "Blocks were raised by ramps, levers, and human and animal labor.",
+    "The technology developed gradually, from mastabas to true pyramids."
+   ],
+   "narration": "Egyptian pyramid construction combined quarrying, hauling, and organized labor. Blocks were raised by ramps, levers, and human and animal labor. The technology developed gradually over generations, from mastabas to step pyramids to true pyramids."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:14",
+  "tries": 1
+ }
+}

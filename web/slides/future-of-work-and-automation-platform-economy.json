@@ -1,0 +1,166 @@
+{
+ "v": 1,
+ "id": "future-of-work-and-automation-platform-economy",
+ "title": "Platform economy",
+ "hook": "What if a single app could match buyers, sellers and drivers and take a share of every deal?",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1995",
+     "label": "eBay founded as an early online marketplace"
+    },
+    {
+     "value": "2009",
+     "label": "Uber launched in San Francisco"
+    },
+    {
+     "value": "2013",
+     "label": "Deliveroo founded in London"
+    }
+   ],
+   "src": "How a platform organises a market",
+   "narration": "eBay was founded in 1995 as an early example of matching buyers and sellers online. Uber launched in San Francisco in 2009. Deliveroo was founded in London in 2013."
+  },
+  {
+   "type": "process",
+   "title": "How a platform organises a market",
+   "steps": [
+    {
+     "head": "Match",
+     "text": "A platform such as Uber matches people who want a ride with drivers who own cars."
+    },
+    {
+     "head": "Price and pay",
+     "text": "The platform calculates the fare and collects payment electronically."
+    },
+    {
+     "head": "Take a share",
+     "text": "It keeps a commission, often around 20 to 25 percent of the fare."
+    },
+    {
+     "head": "Contractor status",
+     "text": "Drivers are independent contractors, so the platform pays no sick leave or pension contributions."
+    }
+   ],
+   "src": "How a platform organises a market",
+   "narration": "A platform such as Uber matches riders with drivers who own cars. The platform calculates the fare and collects payment electronically. It keeps a commission, often around 20 to 25 percent of the fare. Drivers are independent contractors, not employees."
+  },
+  {
+   "type": "timeline",
+   "title": "Where it came from",
+   "events": [
+    {
+     "when": "1995",
+     "what": "eBay, founded in 1995, was an early example of matching buyers and sellers online"
+    },
+    {
+     "when": "2008",
+     "what": "Airbnb, founded in 2008, extended the model to accommodation"
+    },
+    {
+     "when": "2009",
+     "what": "Uber, launched in San Francisco in 2009, extended the model to transport"
+    }
+   ],
+   "src": "Where it came from",
+   "narration": "eBay, founded in 1995, was an early example of matching buyers and sellers online. Airbnb, founded in 2008, extended the model to accommodation. Uber, launched in San Francisco in 2009, extended it to transport. These firms set prices, vetted participants and handled payment."
+  },
+  {
+   "type": "compare",
+   "title": "Three real cases",
+   "columns": [
+    {
+     "head": "Amazon Marketplace",
+     "points": [
+      "Third-party sellers list goods beside Amazon's own stock"
+     ]
+    },
+    {
+     "head": "Upwork",
+     "points": [
+      "Matches businesses with freelance programmers, designers and writers"
+     ]
+    },
+    {
+     "head": "Deliveroo",
+     "points": [
+      "Riders accept short restaurant delivery jobs one at a time"
+     ]
+    }
+   ],
+   "src": "Three real cases",
+   "narration": "Amazon Marketplace lets third-party sellers list goods alongside Amazon's own stock. Upwork connects businesses with freelance programmers, designers and writers. Deliveroo organises restaurant delivery through riders who accept jobs one at a time. Unlike Amazon, which sells goods it owns, Upwork matches professionals for projects."
+  },
+  {
+   "type": "bullets",
+   "title": "Control, pay and disputes",
+   "bullets": [
+    {
+     "term": "rating",
+     "text": "A low customer rating can cut off a driver's access to work."
+    },
+    {
+     "term": "algorithmic",
+     "text": "Critics call this algorithmic management, because software assigns tasks and evaluates performance."
+    },
+    {
+     "term": "employees",
+     "text": "Some courts have ruled that platform workers should be treated as employees."
+    }
+   ],
+   "src": "Control, pay and disputes",
+   "narration": "A low customer rating can cut off a driver's access to work. Critics call this algorithmic management, because software assigns tasks. Courts in several countries have ruled that some platform workers should be treated as employees. Platforms argue that flexibility is the point of the model."
+  },
+  {
+   "type": "list",
+   "title": "What remains uncertain",
+   "items": [
+    {
+     "label": "Status",
+     "text": "Regulators are still deciding whether platform workers are employees or self-employed."
+    },
+    {
+     "label": "Benefits",
+     "text": "It is unclear whether platforms reduce waste or simply add congestion."
+    },
+    {
+     "label": "Evidence",
+     "text": "Evidence on pay, safety and tax compliance remains thin in many countries."
+    }
+   ],
+   "src": "What remains uncertain",
+   "narration": "Regulators are still deciding whether platform workers are employees or self-employed. The European Union, Britain and the United States differ in their answers. It is unclear whether platforms reduce waste or add congestion. Evidence on pay, safety and tax compliance remains thin."
+  },
+  {
+   "type": "quiz",
+   "question": "What does a platform usually do with each transaction?",
+   "choices": [
+    "Takes a share of it",
+    "Gives it away for free",
+    "Makes it illegal"
+   ],
+   "answer": "It takes a share of each transaction, often a commission on the fare.",
+   "src": "How a platform organises a market",
+   "narration": "This question checks how platforms earn money from matching. A platform takes a share of each transaction. Often that share is a commission on the fare. The platform also sets the rules."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A platform sets the rules, matches participants and often handles payment.",
+    "Platform work raises open questions about employment status and pay.",
+    "Many platforms mainly shift existing taxi, courier and hotel business into a different form."
+   ],
+   "narration": "A platform sets the rules, matches participants and often handles payment. Platform work raises open questions about employment status and pay. Many platforms mainly shift existing taxi, courier and hotel business into a different form."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 01:18:54",
+  "tries": 1
+ }
+}

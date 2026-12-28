@@ -1,0 +1,146 @@
+{
+ "v": 1,
+ "id": "catholicism-catholic-social-teaching",
+ "title": "Catholic Social Teaching",
+ "hook": "Catholic Social Teaching addresses the dignity of the human person, the common good, and solidarity.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Social teaching in brief",
+   "facts": [
+    {
+     "value": "1891",
+     "label": "Rerum novarum issued by Pope Leo XIII"
+    },
+    {
+     "value": "1931",
+     "label": "Quadragesimo anno issued in 1931"
+    },
+    {
+     "value": "1965",
+     "label": "Gaudium et spes produced by the Second Vatican Council in 1965"
+    }
+   ],
+   "narration": "Pope Leo XIII issued Rerum novarum in 1891, widely regarded as the foundational document of modern Catholic Social Teaching. Pope Pius XI published Quadragesimo anno in 1931. The Second Vatican Council produced Gaudium et spes in 1965."
+  },
+  {
+   "type": "definition",
+   "title": "Foundations and early development",
+   "term": "Rerum novarum",
+   "text": "Rerum novarum is widely regarded as the foundational document of modern Catholic Social Teaching.",
+   "example": "It defended the right of workers to a just wage, safe conditions, and the formation of associations.",
+   "src": "Foundations and early development",
+   "narration": "Rerum novarum was issued in 1891 by Pope Leo XIII. It responded to the condition of the working class and defended the right to private property. Leo XIII rejected both unrestrained capitalism and collectivist socialism."
+  },
+  {
+   "type": "bullets",
+   "title": "Core principles",
+   "bullets": [
+    {
+     "term": "dignity of the human person",
+     "text": "The dignity of the human person holds that every individual possesses inherent worth."
+    },
+    {
+     "term": "Subsidiarity",
+     "text": "Subsidiarity holds that matters ought to be handled by the smallest competent authority."
+    },
+    {
+     "term": "preferential option for the poor",
+     "text": "The preferential option for the poor calls for special attention to the marginalized."
+    }
+   ],
+   "src": "Core principles",
+   "narration": "Catholic Social Teaching is commonly organized around several interrelated principles. The dignity of the human person holds that every individual possesses inherent worth. Subsidiarity holds that matters ought to be handled by the smallest competent authority."
+  },
+  {
+   "type": "timeline",
+   "title": "Major papal documents",
+   "events": [
+    {
+     "when": "1931",
+     "what": "Pope Pius XI published Quadragesimo anno on the reconstruction of social order"
+    },
+    {
+     "when": "1963",
+     "what": "Pacem in terris addressed peace and relations among nations"
+    },
+    {
+     "when": "1981",
+     "what": "Pope John Paul II published Laborem exercens on human work"
+    }
+   ],
+   "src": "Major papal documents",
+   "narration": "Pope Pius XI published Quadragesimo anno in 1931 on the reconstruction of social order. Pacem in terris, issued in 1963, addressed peace and relations among nations. Pope John Paul II issued Laborem exercens in 1981 on human work."
+  },
+  {
+   "type": "bullets",
+   "title": "Application and institutions",
+   "bullets": [
+    {
+     "term": "Caritas Internationalis",
+     "text": "Organizations such as Caritas Internationalis operationalize solidarity through humanitarian aid."
+    },
+    {
+     "term": "Medellín",
+     "text": "In Latin America, the teaching informed the Medellín Conference of 1968."
+    },
+    {
+     "term": "Economic Justice for All",
+     "text": "The United States Conference of Catholic Bishops issued Economic Justice for All in 1986."
+    }
+   ],
+   "src": "Application and institutions",
+   "narration": "Catholic Social Teaching has influenced labor movements and international development work. In Latin America, the teaching informed the Medellín Conference of 1968. Organizations such as Caritas Internationalis operationalize solidarity through humanitarian aid."
+  },
+  {
+   "type": "compare",
+   "title": "Contemporary issues and reception",
+   "columns": [
+    {
+     "head": "Application",
+     "points": [
+      "applied to globalization, environmental degradation, and migration",
+      "the death penalty was described as inadmissible in all cases in the Catechism"
+     ]
+    },
+    {
+     "head": "Institutions",
+     "points": [
+      "the Pontifical Council for Justice and Peace coordinated the study of these teachings",
+      "integral ecology links concern for the natural environment with social justice"
+     ]
+    }
+   ],
+   "src": "Contemporary issues and reception",
+   "narration": "In recent decades, Catholic Social Teaching has been applied to globalization, environmental degradation, and migration. The concept of integral ecology links concern for the natural environment with social justice. The death penalty was described as inadmissible in all cases in the Catechism."
+  },
+  {
+   "type": "quiz",
+   "question": "Which 1891 document is widely regarded as the foundation of modern Catholic Social Teaching?",
+   "choices": [
+    "Rerum novarum",
+    "Quadragesimo anno",
+    "Caritas in veritate"
+   ],
+   "answer": "Rerum novarum, issued by Pope Leo XIII in 1891.",
+   "src": "Foundations and early development",
+   "narration": "The question asks which 1891 document founded modern Catholic Social Teaching. Rerum novarum responded to the condition of the working class. Quadragesimo anno followed in 1931, on the fortieth anniversary of that document."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Catholic Social Teaching rests on the dignity of the human person and the common good.",
+    "Rerum novarum in 1891 launched modern Catholic Social Teaching.",
+    "The concept of integral ecology connects the environment and social justice."
+   ],
+   "narration": "Catholic Social Teaching rests on the dignity of the human person and the common good. Rerum novarum in 1891 launched modern Catholic Social Teaching. The concept of integral ecology connects the environment and social justice."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:11",
+  "tries": 1
+ }
+}

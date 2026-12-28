@@ -1,0 +1,257 @@
+{
+ "v": 1,
+ "id": "mathematics-sangaku",
+ "title": "Sangaku",
+ "hook": "Sangaku are wooden tablets carrying geometry problems, hung as offerings at Shinto shrines and Buddhist temples in Japan",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1603",
+     "label": "the Edo period, from to 1868, when Japan restricted"
+    },
+    {
+     "value": "1683",
+     "label": "of Tenna, which is"
+    },
+    {
+     "value": "1790",
+     "label": "problems, Shimpeki Sampo, in , with a sequel in"
+    },
+    {
+     "value": "1824",
+     "label": "An tablet from Gunma Prefecture concerns"
+    },
+    {
+     "value": "1822",
+     "label": "spheres, appeared on an sangaku, earlier than its discovery"
+    }
+   ],
+   "narration": "Sangaku are wooden tablets carrying geometry problems, hung as offerings at Shinto shrines and Buddhist temples in Japan. The word means calculation tablet. The practice flourished during the Edo period, from 1603 to 1868, when Japan restricted foreign relations."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Sangaku",
+   "text": "Sangaku are wooden tablets carrying geometry problems, hung as offerings at Shinto shrines and Buddhist temples in Japan",
+   "src": "",
+   "narration": "Sangaku are wooden tablets carrying geometry problems, hung as offerings at Shinto shrines and Buddhist temples in Japan. The word means calculation tablet. The practice flourished during the Edo period, from 1603 to 1868, when Japan restricted foreign relations."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1603",
+     "what": "The practice flourished during the Edo period, from 1603 to 1868, when Japan restricted foreign relations"
+    },
+    {
+     "when": "1683",
+     "what": "The National Diet Library of Japan says that the oldest existing sangaku is the one dedicated to the…"
+    },
+    {
+     "when": "1790",
+     "what": "Fujita Kagen published the first collection of sangaku problems, Shimpeki Sampo, in 1790, with a sequel in 1806…"
+    },
+    {
+     "when": "1824",
+     "what": "An 1824 tablet from Gunma Prefecture concerns three mutually tangent circles that share a common tangent line…"
+    },
+    {
+     "when": "1822",
+     "what": "Soddy's hexlet, a chain of six spheres, appeared on an 1822 sangaku…"
+    },
+    {
+     "when": "1868",
+     "what": "After the Meiji Restoration of 1868, Western mathematics replaced wasan in schools…"
+    }
+   ],
+   "narration": "Sangaku are wooden tablets carrying geometry problems, hung as offerings at Shinto shrines and Buddhist temples in Japan. The word means calculation tablet. The practice flourished during the Edo period, from 1603 to 1868, when Japan restricted foreign relations."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Sangaku",
+     "text": "Sangaku are wooden tablets carrying geometry problems, hung as offerings at Shinto shrines and Buddhist temples in Japan"
+    },
+    {
+     "term": "calculation",
+     "text": "The word means calculation tablet"
+    },
+    {
+     "term": "Edo",
+     "text": "The practice flourished during the Edo period, from 1603 to 1868, when Japan restricted foreign relations"
+    },
+    {
+     "term": "People",
+     "text": "People from all social classes hung them, and some tablets served as challenges to worshippers while others displayed solutions"
+    }
+   ],
+   "src": "",
+   "narration": "Sangaku are wooden tablets carrying geometry problems, hung as offerings at Shinto shrines and Buddhist temples in Japan. The word means calculation tablet. The practice flourished during the Edo period, from 1603 to 1868, when Japan restricted foreign relations."
+  },
+  {
+   "type": "bullets",
+   "title": "The tablets and their setting",
+   "bullets": [
+    {
+     "term": "sangaku",
+     "text": "A sangaku was usually made of wood and painted, with the figures drawn in colour and the text added beside them"
+    },
+    {
+     "term": "Worshippers",
+     "text": "Worshippers, priests and local scholars hung them in shrine halls or temple corridors, where they were exposed to weather and time"
+    },
+    {
+     "term": "mathematical",
+     "text": "The problems were mathematical gifts to the gods, meant to show skill and devotion"
+    },
+    {
+     "term": "Edo",
+     "text": "Many tablets were lost during the modernisation that followed the Edo period, and around nine hundred are known to survive"
+    }
+   ],
+   "src": "The tablets and their setting",
+   "narration": "A sangaku was usually made of wood and painted, with the figures drawn in colour and the text added beside them. Worshippers, priests and local scholars hung them in shrine halls or temple corridors, where they were exposed to weather and time."
+  },
+  {
+   "type": "bullets",
+   "title": "The oldest tablet and the books",
+   "bullets": [
+    {
+     "term": "Hoshinomiya Shrine",
+     "text": "The National Diet Library of Japan says that the oldest existing sangaku is the one dedicated to the Hoshinomiya Shrine in present-day…"
+    },
+    {
+     "term": "Fujita Kagen",
+     "text": "Fujita Kagen published the first collection of sangaku problems, Shimpeki Sampo, in 1790, with a sequel in 1806…"
+    },
+    {
+     "term": "Printed",
+     "text": "Printed collections allowed problems to travel between regions and to be copied onto tablets"
+    }
+   ],
+   "src": "The oldest tablet and the books",
+   "narration": "The National Diet Library of Japan says that the oldest existing sangaku is the one dedicated to the Hoshinomiya Shrine in present-day Sano City in Tochigi Prefecture in the third year of Tenna, which is 1683."
+  },
+  {
+   "type": "bullets",
+   "title": "What the problems ask",
+   "bullets": [
+    {
+     "term": "triangles",
+     "text": "Most sangaku problems concern circles, triangles and spheres arranged inside one another"
+    },
+    {
+     "term": "solution",
+     "text": "Some tablets state only the problem, leaving the proof to the reader, and others include a solution"
+    },
+    {
+     "term": "Gunma Prefecture",
+     "text": "An 1824 tablet from Gunma Prefecture concerns three mutually tangent circles that share a common tangent line…"
+    },
+    {
+     "term": "Soddy's",
+     "text": "Soddy's hexlet, a chain of six spheres, appeared on an 1822 sangaku, earlier than its discovery in the West in 1937…"
+    }
+   ],
+   "src": "What the problems ask",
+   "narration": "Most sangaku problems concern circles, triangles and spheres arranged inside one another. Some tablets state only the problem, leaving the proof to the reader, and others include a solution."
+  },
+  {
+   "type": "bullets",
+   "title": "Reading a tablet",
+   "bullets": [
+    {
+     "term": "typical",
+     "text": "A typical tablet shows a drawing and a short text that states the problem, often in the form: given these circles…"
+    },
+    {
+     "term": "Solving",
+     "text": "Solving it is a matter of finding relations between the lengths in the drawing…"
+    },
+    {
+     "term": "Because",
+     "text": "Because many tablets give only the problem, a modern reader must reconstruct the method…"
+    }
+   ],
+   "src": "Reading a tablet",
+   "narration": "A typical tablet shows a drawing and a short text that states the problem, often in the form: given these circles, find the radius of another."
+  },
+  {
+   "type": "bullets",
+   "title": "Who made them and why",
+   "bullets": [
+    {
+     "term": "writers",
+     "text": "The writers came from many walks of life"
+    },
+    {
+     "term": "Private",
+     "text": "Private mathematics schools spread through towns in the Edo period, and wasan, the native Japanese mathematics, became a popular accomplishment"
+    },
+    {
+     "term": "mathematics",
+     "text": "A tablet combined public display with religious offering, so that mathematics became visible to the whole community instead of staying in a…"
+    },
+    {
+     "term": "Seki Takakazu",
+     "text": "Seki Takakazu, active in the late seventeenth century, is the best-known figure of wasan…"
+    }
+   ],
+   "src": "Who made them and why",
+   "narration": "The writers came from many walks of life. Private mathematics schools spread through towns in the Edo period, and wasan, the native Japanese mathematics, became a popular accomplishment."
+  },
+  {
+   "type": "bullets",
+   "title": "Decline and study",
+   "bullets": [
+    {
+     "term": "Western",
+     "text": "After the Meiji Restoration of 1868, Western mathematics replaced wasan in schools, and the custom of hanging sangaku faded"
+    },
+    {
+     "term": "Collectors",
+     "text": "Collectors and scholars began to preserve and translate the tablets in the twentieth century"
+    },
+    {
+     "term": "Sawa Masayoshi and Jihei Morikawa",
+     "text": "Some problems, among them those of Sawa Masayoshi and Jihei Morikawa, were solved only recently"
+    },
+    {
+     "term": "Modern",
+     "text": "Modern geometers have solved many others with the techniques available to Edo mathematicians…"
+    }
+   ],
+   "src": "Decline and study",
+   "narration": "After the Meiji Restoration of 1868, Western mathematics replaced wasan in schools, and the custom of hanging sangaku faded. Collectors and scholars began to preserve and translate the tablets in the twentieth century."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The National Diet Library of Japan says that the oldest existing sangaku is the one dedicated to the Hoshinomiya Shrine in present-day Sano City in Tochigi Prefecture in the third year of Tenna, which is ____.",
+   "answer": "1683 - The National Diet Library of Japan says that the oldest existing sangaku is the one dedicated to the Hoshinomiya Shrine in present-day Sano City in Tochigi Prefecture in the third…",
+   "src": "The oldest tablet and the books",
+   "narration": "The National Diet Library of Japan says that the oldest existing sangaku is the one dedicated to the Hoshinomiya Shrine in present-day Sano City in Tochigi Prefecture in the third year of Tenna, which is 1683."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Sangaku are wooden tablets carrying geometry problems, hung as offerings at Shinto shrines and Buddhist temples in Japan",
+    "A sangaku was usually made of wood and painted, with the figures drawn in colour and the text added beside them",
+    "The National Diet Library of Japan says that the oldest existing sangaku is the one dedicated to the Hoshinomiya Shrine in present-day…"
+   ],
+   "narration": "Sangaku are wooden tablets carrying geometry problems, hung as offerings at Shinto shrines and Buddhist temples in Japan. The word means calculation tablet. The practice flourished during the Edo period, from 1603 to 1868, when Japan restricted foreign relations."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:44:16",
+  "tries": 0
+ }
+}

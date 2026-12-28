@@ -1,0 +1,185 @@
+{
+ "v": 1,
+ "id": "minerals-and-rocks-itacolumite",
+ "title": "Itacolumite",
+ "hook": "A sandstone that bends under its own weight when cut into thin slabs.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "Minas Gerais",
+     "label": "main place where itacolumite occurs"
+    },
+    {
+     "value": "Brazil",
+     "label": "country where Minas Gerais is located"
+    },
+    {
+     "value": "India",
+     "label": "country with similar flexible sandstones"
+    },
+    {
+     "value": "United States",
+     "label": "country with similar flexible sandstones"
+    },
+    {
+     "value": "Ouro Preto",
+     "label": "place near the Itacolumi mountains"
+    },
+    {
+     "value": "nineteenth century",
+     "label": "time when it was a favourite in cabinets of natural history"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "What makes it bend",
+   "bullets": [
+    {
+     "term": "flexibility",
+     "text": "The flexibility comes from the rock’s structure rather than from any elastic mineral."
+    },
+    {
+     "term": "cement",
+     "text": "Quartz grains are cemented by a thin layer of clay, mica and iron oxides."
+    },
+    {
+     "term": "gaps",
+     "text": "Narrow gaps between the grains allow slight movement instead of cracking."
+    },
+    {
+     "term": "support",
+     "text": "The bend disappears when the slab is supported along its full length."
+    }
+   ],
+   "src": "What makes it bend"
+  },
+  {
+   "type": "bullets",
+   "title": "Where it was found",
+   "bullets": [
+    {
+     "term": "Itacolumi range",
+     "text": "The rock takes its name from the Itacolumi range in Minas Gerais."
+    },
+    {
+     "term": "José Bonifácio de Andrada e Silva",
+     "text": "The Brazilian geologist and statesman described it in the early nineteenth century."
+    },
+    {
+     "term": "Vindhyan range",
+     "text": "Similar rocks have been reported from the Vindhyan range in India."
+    },
+    {
+     "term": "Georgia",
+     "text": "Similar rocks have been reported from Georgia in the United States."
+    }
+   ],
+   "src": "Where it was found"
+  },
+  {
+   "type": "bullets",
+   "title": "How geologists explain it",
+   "bullets": [
+    {
+     "term": "quartz",
+     "text": "Later work showed that quartz itself is rigid."
+    },
+    {
+     "term": "cement",
+     "text": "The accepted explanation is that the cement is weak and the grains are not tightly locked."
+    },
+    {
+     "term": "water",
+     "text": "Some researchers have suggested that thin films of water between grains help the movement."
+    },
+    {
+     "term": "elasticity",
+     "text": "The flexibility is limited and should not be confused with true elasticity."
+    }
+   ],
+   "src": "How geologists explain it"
+  },
+  {
+   "type": "bullets",
+   "title": "Uses and stories",
+   "bullets": [
+    {
+     "term": "paving",
+     "text": "Itacolumite was used for paving and for decorative slabs in churches and houses during the colonial period."
+    },
+    {
+     "term": "cabinets",
+     "text": "Its odd behaviour made it a favourite in European cabinets of natural history in the nineteenth century."
+    },
+    {
+     "term": "petrology",
+     "text": "Today it is mainly a teaching example in petrology."
+    },
+    {
+     "term": "industrial use",
+     "text": "It has no major industrial use, and no protected quarries are known."
+    }
+   ],
+   "src": "Uses and stories"
+  },
+  {
+   "type": "compare",
+   "title": "Similar rocks and limits",
+   "columns": [
+    {
+     "head": "Itacolumite",
+     "points": [
+      "Bends readily under its own weight",
+      "Made of quartz grains with weak cement"
+     ]
+    },
+    {
+     "head": "Schist",
+     "points": [
+      "Splits into thin sheets along flat planes",
+      "Different rock type"
+     ]
+    },
+    {
+     "head": "Itacolumite-like quartzite",
+     "points": [
+      "Harder and less flexible",
+      "Should not be confused with itacolumite"
+     ]
+    }
+   ],
+   "src": "Similar rocks and limits"
+  },
+  {
+   "type": "quiz",
+   "question": "Why does itacolumite bend under its own weight?",
+   "choices": [
+    "Because it contains a flexible mineral",
+    "Because quartz grains can shift across narrow gaps",
+    "Because it is made of soft clay only",
+    "Because it is always wet"
+   ],
+   "answer": "It bends because its quartz grains are held by weak cement with narrow gaps between them, allowing the grains to shift slightly instead of cracking.",
+   "src": "How geologists explain it"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Itacolumite is a sandstone from Minas Gerais that bends because of its grain structure, not an elastic mineral.",
+    "It was found in Brazil, India and the United States, and described by José Bonifácio de Andrada e Silva.",
+    "It is used today mainly as a teaching example in petrology and has no major industrial use."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:35:35",
+  "tries": 1
+ }
+}

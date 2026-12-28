@@ -1,0 +1,197 @@
+{
+ "v": 1,
+ "id": "literature-and-arts-poetry",
+ "title": "Poetry",
+ "hook": "Poetry is a form of literary art that uses language for its aesthetic and evocative qualities in addition to, or instead of, its apparent meaning",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Poetry",
+   "text": "Poetry is a form of literary art that uses language for its aesthetic and evocative qualities in addition to, or instead of, its apparent meaning",
+   "src": "",
+   "narration": "Poetry is a form of literary art that uses language for its aesthetic and evocative qualities in addition to, or instead of, its apparent meaning."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Poetry",
+     "text": "Poetry is a form of literary art that uses language for its aesthetic and evocative qualities in addition to, or instead of…"
+    },
+    {
+     "term": "distinguished",
+     "text": "It is distinguished from prose by features such as rhythm, meter, sound patterns, and condensed expression"
+    },
+    {
+     "term": "Poetry",
+     "text": "Poetry has existed in oral and written traditions across cultures for thousands of years and continues to be practiced in diverse forms…"
+    }
+   ],
+   "src": "",
+   "narration": "Poetry is a form of literary art that uses language for its aesthetic and evocative qualities in addition to, or instead of, its apparent meaning."
+  },
+  {
+   "type": "bullets",
+   "title": "Origins and oral tradition",
+   "bullets": [
+    {
+     "term": "transmitted",
+     "text": "The earliest poetry was composed and transmitted orally, often in connection with ritual, memory, and communal performance"
+    },
+    {
+     "term": "Ancient",
+     "text": "Ancient examples include the Epic of Gilgamesh from Mesopotamia, the Homeric epics of ancient Greece, and the Vedic hymns of India"
+    },
+    {
+     "term": "Oral",
+     "text": "Oral poets relied on formulaic phrases, repetition, and mnemonic structures to preserve and recite long works without writing"
+    },
+    {
+     "term": "development",
+     "text": "The development of writing systems allowed poems to be fixed in texts, though oral performance remained central in many traditions"
+    }
+   ],
+   "src": "Origins and oral tradition",
+   "narration": "The earliest poetry was composed and transmitted orally, often in connection with ritual, memory, and communal performance. Ancient examples include the Epic of Gilgamesh from Mesopotamia, the Homeric epics of ancient Greece, and the Vedic hymns of India."
+  },
+  {
+   "type": "bullets",
+   "title": "Form and structure",
+   "bullets": [
+    {
+     "term": "Poetry",
+     "text": "Poetry is organized through formal elements that shape sound and meaning"
+    },
+    {
+     "term": "Meter",
+     "text": "Meter refers to the pattern of stressed and unstressed syllables in a line, as in iambic pentameter in English verse"
+    },
+    {
+     "term": "Rhyme",
+     "text": "Rhyme involves the repetition of similar sounds, typically at the ends of lines"
+    },
+    {
+     "term": "Stanza",
+     "text": "Stanza forms group lines into units, such as the couplet, quatrain, or tercet"
+    }
+   ],
+   "src": "Form and structure",
+   "narration": "Poetry is organized through formal elements that shape sound and meaning. Meter refers to the pattern of stressed and unstressed syllables in a line, as in iambic pentameter in English verse."
+  },
+  {
+   "type": "bullets",
+   "title": "Language and devices",
+   "bullets": [
+    {
+     "term": "Poets",
+     "text": "Poets use figurative language and sound devices to create effects beyond literal statement"
+    },
+    {
+     "term": "Metaphor",
+     "text": "Metaphor and simile establish comparisons between unlike things"
+    },
+    {
+     "term": "Personification",
+     "text": "Personification attributes human qualities to nonhuman entities"
+    },
+    {
+     "term": "Alliteration",
+     "text": "Alliteration, assonance, and consonance manipulate consonant and vowel sounds for musicality"
+    }
+   ],
+   "src": "Language and devices",
+   "narration": "Poets use figurative language and sound devices to create effects beyond literal statement. Metaphor and simile establish comparisons between unlike things. Personification attributes human qualities to nonhuman entities."
+  },
+  {
+   "type": "bullets",
+   "title": "Major traditions",
+   "bullets": [
+    {
+     "term": "Classical Chinese",
+     "text": "Classical Chinese poetry, associated with figures such as Li Bai and Du Fu, often emphasizes brevity, nature, and allusion…"
+    },
+    {
+     "term": "Persian",
+     "text": "Persian poetry developed sophisticated forms including the rubaiyat and the ghazal, with major poets such as Rumi, Hafez, and Ferdowsi"
+    },
+    {
+     "term": "Arabic",
+     "text": "Arabic poetry has a long tradition of the qasida, a formal ode with roots in pre-Islamic tribal culture"
+    },
+    {
+     "term": "Japanese",
+     "text": "Japanese poetry includes the tanka and haiku, the latter famously associated with Matsuo Basho"
+    }
+   ],
+   "src": "Major traditions",
+   "narration": "Classical Chinese poetry, associated with figures such as Li Bai and Du Fu, often emphasizes brevity, nature, and allusion, with forms such as the shi and ci."
+  },
+  {
+   "type": "bullets",
+   "title": "Themes and functions",
+   "bullets": [
+    {
+     "term": "Poetry",
+     "text": "Poetry addresses a wide range of subjects, including love, death, nature, war, spirituality, and personal identity"
+    },
+    {
+     "term": "expression",
+     "text": "It has served religious functions in hymns and psalms, political functions in satire and protest verse, and personal functions in lyric expression"
+    },
+    {
+     "term": "Narrative",
+     "text": "Narrative poetry tells stories, as in epics and ballads, while lyric poetry focuses on emotion and perception"
+    },
+    {
+     "term": "Dramatic",
+     "text": "Dramatic poetry is written for performance, as in verse drama and closet drama"
+    }
+   ],
+   "src": "Themes and functions",
+   "narration": "Poetry addresses a wide range of subjects, including love, death, nature, war, spirituality, and personal identity. It has served religious functions in hymns and psalms, political functions in satire and protest verse, and personal functions in lyric expression."
+  },
+  {
+   "type": "bullets",
+   "title": "Poetry in print and performance",
+   "bullets": [
+    {
+     "term": "circulation",
+     "text": "The invention of printing enabled wider circulation of poems and the growth of published collections"
+    },
+    {
+     "term": "Poetry",
+     "text": "Poetry anthologies and literary journals became important venues for new work"
+    },
+    {
+     "term": "twenty-first",
+     "text": "In the twentieth and twenty-first centuries, poetry readings, slams, and spoken word events have emphasized performance and oral delivery alongside the printed…"
+    },
+    {
+     "term": "Poetry",
+     "text": "Poetry is taught in schools and universities, translated across languages, and supported by prizes, fellowships, and literary organizations"
+    }
+   ],
+   "src": "Poetry in print and performance",
+   "narration": "The invention of printing enabled wider circulation of poems and the growth of published collections. Poetry anthologies and literary journals became important venues for new work."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Poetry is a form of literary art that uses language for its aesthetic and evocative qualities in addition to, or instead of…",
+    "The earliest poetry was composed and transmitted orally, often in connection with ritual, memory, and communal performance",
+    "Poetry is organized through formal elements that shape sound and meaning"
+   ],
+   "narration": "Poetry is a form of literary art that uses language for its aesthetic and evocative qualities in addition to, or instead of, its apparent meaning."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:42",
+  "tries": 0,
+  "noquiz": true
+ }
+}

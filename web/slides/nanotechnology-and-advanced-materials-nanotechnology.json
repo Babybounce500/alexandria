@@ -1,0 +1,198 @@
+{
+ "v": 1,
+ "id": "nanotechnology-and-advanced-materials-nanotechnology",
+ "title": "Nanotechnology",
+ "hook": "Nanotechnology is the design and use of materials and devices with at least one dimension between one and one hundred nanometres",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1981",
+     "label": "tunnelling microscope, invented in , lets researchers image individual"
+    },
+    {
+     "value": "1989",
+     "label": "In , researchers arranged thirty-five xenon"
+    },
+    {
+     "value": "Nanotechnology",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "Nanotechnology is the design and use of materials and devices with at least one dimension between one and one hundred nanometres. A nanometre is one billionth of a metre, roughly the width of a few atoms."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Nanotechnology",
+   "text": "Nanotechnology is the design and use of materials and devices with at least one dimension between one and one hundred nanometres",
+   "src": "",
+   "narration": "Nanotechnology is the design and use of materials and devices with at least one dimension between one and one hundred nanometres. A nanometre is one billionth of a metre, roughly the width of a few atoms."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Nanotechnology",
+     "text": "Nanotechnology is the design and use of materials and devices with at least one dimension between one and one hundred nanometres"
+    },
+    {
+     "term": "nanometre",
+     "text": "A nanometre is one billionth of a metre, roughly the width of a few atoms"
+    },
+    {
+     "term": "differently",
+     "text": "At this scale, materials can behave differently from the same substances in bulk form, and engineers exploit those changes in electronics…"
+    }
+   ],
+   "src": "",
+   "narration": "Nanotechnology is the design and use of materials and devices with at least one dimension between one and one hundred nanometres. A nanometre is one billionth of a metre, roughly the width of a few atoms."
+  },
+  {
+   "type": "bullets",
+   "title": "Working at atomic scale",
+   "bullets": [
+    {
+     "term": "fingernail",
+     "text": "One nanometre is about the length that a fingernail grows in one second"
+    },
+    {
+     "term": "nanometres",
+     "text": "A human hair is roughly eighty thousand to one hundred thousand nanometres wide"
+    },
+    {
+     "term": "particle",
+     "text": "At this size, the surface of a particle makes up a large share of its atoms…"
+    },
+    {
+     "term": "Gold",
+     "text": "Gold, for example, is chemically inactive in bulk but becomes reactive at nanometre size"
+    }
+   ],
+   "src": "Working at atomic scale",
+   "narration": "One nanometre is about the length that a fingernail grows in one second. A human hair is roughly eighty thousand to one hundred thousand nanometres wide."
+  },
+  {
+   "type": "bullets",
+   "title": "Tools that see and move atoms",
+   "bullets": [
+    {
+     "term": "1981",
+     "text": "The scanning tunnelling microscope, invented in 1981, lets researchers image individual atoms by measuring a tiny electric current between a sharp tip…"
+    },
+    {
+     "term": "microscope",
+     "text": "The atomic force microscope, developed soon after, uses a cantilever to feel surface forces and works on materials that do not conduct…"
+    },
+    {
+     "term": "instruments",
+     "text": "These instruments can also push atoms into place"
+    },
+    {
+     "term": "1989",
+     "text": "In 1989, researchers arranged thirty-five xenon atoms to spell out the letters of a company logo, showing that precise placement was possible"
+    }
+   ],
+   "src": "Tools that see and move atoms",
+   "narration": "The scanning tunnelling microscope, invented in 1981, lets researchers image individual atoms by measuring a tiny electric current between a sharp tip and a surface."
+  },
+  {
+   "type": "bullets",
+   "title": "Carbon tubes and medical particles",
+   "bullets": [
+    {
+     "term": "Carbon",
+     "text": "Carbon nanotubes are sheets of carbon atoms rolled into cylinders about one nanometre across"
+    },
+    {
+     "term": "Depending",
+     "text": "Depending on how the sheet is rolled, a nanotube can conduct electricity like a metal or act like a semiconductor"
+    },
+    {
+     "term": "exceptionally",
+     "text": "They are also exceptionally strong for their weight"
+    },
+    {
+     "term": "nanoparticles",
+     "text": "In medicine, nanoparticles are used to carry drugs through the bloodstream and release them near diseased tissue"
+    }
+   ],
+   "src": "Carbon tubes and medical particles",
+   "narration": "Carbon nanotubes are sheets of carbon atoms rolled into cylinders about one nanometre across. Depending on how the sheet is rolled, a nanotube can conduct electricity like a metal or act like a semiconductor."
+  },
+  {
+   "type": "bullets",
+   "title": "Where nanotechnology appears",
+   "bullets": [
+    {
+     "term": "Computer",
+     "text": "Computer chips have been made with features measured in nanometres for decades, allowing billions of transistors on a single piece of silicon"
+    },
+    {
+     "term": "Sunscreens",
+     "text": "Sunscreens often contain zinc oxide or titanium dioxide nanoparticles that block ultraviolet light while appearing transparent on skin"
+    },
+    {
+     "term": "Stain-resistant",
+     "text": "Stain-resistant clothing and coatings use nanometre-scale layers to repel water and dirt"
+    },
+    {
+     "term": "nanotechnology",
+     "text": "In energy, nanotechnology appears in battery electrodes and in thin-film solar cells, where small structures increase the surface available for chemical reactions…"
+    }
+   ],
+   "src": "Where nanotechnology appears",
+   "narration": "Computer chips have been made with features measured in nanometres for decades, allowing billions of transistors on a single piece of silicon. Sunscreens often contain zinc oxide or titanium dioxide nanoparticles that block ultraviolet light while appearing transparent on skin."
+  },
+  {
+   "type": "bullets",
+   "title": "Questions and concerns",
+   "bullets": [
+    {
+     "term": "Because",
+     "text": "Because nanoparticles can enter cells more easily than larger particles, their long-term effects in the body and the environment are not fully…"
+    },
+    {
+     "term": "inflammation",
+     "text": "Some studies have shown inflammation in the lungs of animals exposed to high doses of certain nanotubes…"
+    },
+    {
+     "term": "manufactured",
+     "text": "There is no agreed global definition of what counts as a manufactured nanomaterial, which makes regulation inconsistent"
+    },
+    {
+     "term": "Speculative",
+     "text": "Speculative ideas about self-replicating machines remain outside current engineering capability, but they shape public debate more than laboratory work does"
+    }
+   ],
+   "src": "Questions and concerns",
+   "narration": "Because nanoparticles can enter cells more easily than larger particles, their long-term effects in the body and the environment are not fully understood. Some studies have shown inflammation in the lungs of animals exposed to high doses of certain nanotubes, though results vary by material and dose."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The scanning tunnelling microscope, invented in ____, lets researchers image individual atoms by measuring a tiny electric current between a sharp tip and a surface.",
+   "answer": "1981 - The scanning tunnelling microscope, invented in 1981, lets researchers image individual atoms by measuring a tiny electric current between a sharp tip and a surface",
+   "src": "Tools that see and move atoms",
+   "narration": "The scanning tunnelling microscope, invented in 1981, lets researchers image individual atoms by measuring a tiny electric current between a sharp tip and a surface."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Nanotechnology is the design and use of materials and devices with at least one dimension between one and one hundred nanometres",
+    "One nanometre is about the length that a fingernail grows in one second",
+    "The scanning tunnelling microscope, invented in 1981, lets researchers image individual atoms by measuring a tiny electric current between a sharp tip…"
+   ],
+   "narration": "Nanotechnology is the design and use of materials and devices with at least one dimension between one and one hundred nanometres. A nanometre is one billionth of a metre, roughly the width of a few atoms."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:12",
+  "tries": 0
+ }
+}

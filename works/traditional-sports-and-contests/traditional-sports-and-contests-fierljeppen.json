@@ -1,0 +1,27 @@
+{
+ "id": "traditional-sports-and-contests-fierljeppen",
+ "title": "Fierljeppen",
+ "path": [
+  "Traditional Sports and Contests",
+  "Strength and Wrestling",
+  "Fierljeppen"
+ ],
+ "tier": "normal",
+ "markdown": "Fierljeppen is a Frisian sport in which athletes vault across a canal using a long pole. It is practised mainly in the province of Friesland in the northern Netherlands, where flat land and many waterways made jumping a practical skill. Competitors run, grip the pole, climb it as it leans forward, and land on a sand bed on the far side. The winner is the person who clears the greatest distance.\n\n## How the jump works\n\nA competitor runs along a grassy bank toward a pole fixed upright in the canal bed. The pole is between eight and thirteen metres long and made of fibreglass in modern competition. The athlete grips the pole, vaults onto it, and climbs upward as the pole tilts forward over the water. At the highest point, the vaulter lets go and lands on a sand pit on the opposite bank. Judges measure the distance from the pole to the mark in the sand. The farthest jump wins, and a fall into the water means no score.\n\n## Training and competition\n\nFierljeppen takes place from spring to early autumn, when the weather is dry enough for the sand landing area. Clubs in Friesland hold local contests, and the best jumpers meet at the national championship, which rotates among villages. Athletes train their grip strength, timing, and the ability to climb a moving pole. Women and men compete in separate classes, and children use shorter poles. The sport is organised by a national association that sets rules for pole length, run-up distance, and landing measurements.\n\n## History and meaning\n\nThe practice began as a way for farmers and messengers to cross Friesland's many drainage canals without walking to a bridge. Organised contests are recorded from the early twentieth century, and the sport became more formal after the Second World War. For participants it marks a connection to the Frisian landscape and to a time when poles were everyday tools rather than sporting equipment. Some jumpers say the sport keeps a rural skill alive, while others treat it simply as a contest of distance.\n\n## Present state and variation\n\nFierljeppen remains strongest in Friesland, though a few clubs exist in neighbouring Groningen. Demonstrations sometimes appear at agricultural shows and village festivals, where spectators stand on the bank and watch jumpers land in the sand. The sport has not spread widely outside the Netherlands because it needs canals, poles, and a prepared landing area. Injuries are uncommon but can happen if a vaulter slips from the pole or lands awkwardly. The national association keeps the rules and records, and local clubs continue to teach new jumpers each season.",
+ "related": [
+  "Highland Games",
+  "Basque Rural Sports",
+  "Lumberjack Sports",
+  "Schwingen",
+  "Cornish Wrestling"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 0,
+ "endpoint": "default-endpoint",
+ "prompt_version": "v3.0/culture-practice",
+ "created": "2026-12-27 23:55:30",
+ "gate_problems": []
+}

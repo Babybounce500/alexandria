@@ -1,0 +1,177 @@
+{
+ "v": 1,
+ "id": "mathematics-quadratic-formula",
+ "title": "Quadratic Formula",
+ "hook": "The quadratic formula gives the values of x that solve any equation written as ax squared plus bx plus c equals zero, where a is not zero",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Quadratic Formula",
+   "text": "The quadratic formula gives the values of x that solve any equation written as ax squared plus bx plus c equals zero, where a is not zero",
+   "src": "",
+   "narration": "The quadratic formula gives the values of x that solve any equation written as ax squared plus bx plus c equals zero, where a is not zero."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "quadratic",
+     "text": "The quadratic formula gives the values of x that solve any equation written as ax squared plus bx plus c equals zero…"
+    },
+    {
+     "term": "closed-form",
+     "text": "It is a closed-form solution: a single expression using only arithmetic and a square root…"
+    },
+    {
+     "term": "coefficients",
+     "text": "The formula applies to equations whose coefficients are real numbers, and it also works when those coefficients are complex numbers"
+    },
+    {
+     "term": "whole-number",
+     "text": "It is often confused with factoring, which finds solutions only when the equation splits neatly into whole-number factors"
+    }
+   ],
+   "src": "",
+   "narration": "The quadratic formula gives the values of x that solve any equation written as ax squared plus bx plus c equals zero, where a is not zero."
+  },
+  {
+   "type": "bullets",
+   "title": "What the formula says",
+   "bullets": [
+    {
+     "term": "negative",
+     "text": "The formula states that x equals negative b plus or minus the square root of b squared minus four a c…"
+    },
+    {
+     "term": "discriminant",
+     "text": "The expression under the square root, b squared minus four a c, is called the discriminant"
+    },
+    {
+     "term": "different",
+     "text": "When it is positive, there are two different real solutions; when it is zero, there is exactly one real solution…"
+    },
+    {
+     "term": "quadratic",
+     "text": "The symbol a must not be zero, because then the equation is linear rather than quadratic and division by two a would…"
+    }
+   ],
+   "src": "What the formula says",
+   "narration": "The formula states that x equals negative b plus or minus the square root of b squared minus four a c, all divided by two a."
+  },
+  {
+   "type": "bullets",
+   "title": "Working through one equation",
+   "bullets": [
+    {
+     "term": "Take",
+     "text": "Take two x squared plus four x minus six equals zero"
+    },
+    {
+     "term": "Here",
+     "text": "Here a equals two, b equals four and c equals negative six"
+    },
+    {
+     "term": "Substituting",
+     "text": "Substituting these values gives x equals negative four plus or minus the square root of four squared minus four times two times…"
+    },
+    {
+     "term": "discriminant",
+     "text": "The discriminant is sixteen plus forty-eight, which is sixty-four, and its square root is eight"
+    }
+   ],
+   "src": "Working through one equation",
+   "narration": "Take two x squared plus four x minus six equals zero. Here a equals two, b equals four and c equals negative six. Substituting these values gives x equals negative four plus or minus the square root of four squared minus four times two times negative six, all divided by four."
+  },
+  {
+   "type": "bullets",
+   "title": "Where it came from",
+   "bullets": [
+    {
+     "term": "Babylonian",
+     "text": "Babylonian scribes solved problems equivalent to quadratic equations as early as the second millennium BCE, using geometric steps rather than symbols"
+    },
+    {
+     "term": "CE",
+     "text": "In the ninth century CE, the Persian mathematician al-Khwarizmi wrote a treatise in Baghdad that classified quadratic equations into types and solved…"
+    },
+    {
+     "term": "Europe",
+     "text": "The modern symbolic form emerged in Europe after the sixteenth century, when algebraists adopted symbols for unknowns and operations"
+    },
+    {
+     "term": "François Viète",
+     "text": "François Viète introduced letter coefficients in the late 1500s, and René Descartes helped establish the notation still used today"
+    }
+   ],
+   "src": "Where it came from",
+   "narration": "Babylonian scribes solved problems equivalent to quadratic equations as early as the second millennium BCE, using geometric steps rather than symbols. In the ninth century CE, the Persian mathematician al-Khwarizmi wrote a treatise in Baghdad that classified quadratic equations into types and solved each by completing the square, though he did not use negative numbers or a single general formula."
+  },
+  {
+   "type": "bullets",
+   "title": "Three examples compared",
+   "bullets": [
+    {
+     "term": "discriminant",
+     "text": "The equation x squared minus five x plus six equals zero has a discriminant of twenty-five minus twenty-four, which is one…"
+    },
+    {
+     "term": "discriminant",
+     "text": "The equation x squared minus four x plus four equals zero has a discriminant of sixteen minus sixteen, which is zero…"
+    },
+    {
+     "term": "discriminant",
+     "text": "The equation x squared plus x plus one equals zero has a discriminant of one minus four, which is negative three…"
+    },
+    {
+     "term": "inspection",
+     "text": "These cases show that the same formula covers every outcome, while factoring by inspection would fail on the third equation and give…"
+    }
+   ],
+   "src": "Three examples compared",
+   "narration": "The equation x squared minus five x plus six equals zero has a discriminant of twenty-five minus twenty-four, which is one, so it yields two real solutions, two and three."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and misunderstandings",
+   "bullets": [
+    {
+     "term": "equations",
+     "text": "The formula does not apply to equations of higher degree, such as x cubed minus x equals zero…"
+    },
+    {
+     "term": "numerator",
+     "text": "A common error is to forget that the entire numerator, including negative b, is divided by two a…"
+    },
+    {
+     "term": "Another",
+     "text": "Another is to treat a negative discriminant as meaning there are no solutions at all…"
+    },
+    {
+     "term": "numerical",
+     "text": "In numerical computing, the formula can lose precision when b squared is much larger than four a c…"
+    }
+   ],
+   "src": "Limits and misunderstandings",
+   "narration": "The formula does not apply to equations of higher degree, such as x cubed minus x equals zero, and no similar universal formula exists for general equations of degree five or above, as shown by Niels Henrik Abel in the 1820s."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The quadratic formula gives the values of x that solve any equation written as ax squared plus bx plus c equals zero…",
+    "The formula states that x equals negative b plus or minus the square root of b squared minus four a c…",
+    "Take two x squared plus four x minus six equals zero"
+   ],
+   "narration": "The quadratic formula gives the values of x that solve any equation written as ax squared plus bx plus c equals zero, where a is not zero."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 01:13:24",
+  "tries": 0,
+  "noquiz": true
+ }
+}

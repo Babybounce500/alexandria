@@ -1,0 +1,17 @@
+{
+ "id": "artificial-intelligence-language-models-word-embeddings",
+ "title": "Word Embeddings",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T17:01:27Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Word_embedding",
+ "wikipediaTitle": "Word embedding",
+ "status": "rejected",
+ "rejected": [
+  {
+   "file": "File:Word embedding illustration.svg",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,153 @@
+{
+ "v": 1,
+ "id": "economics-finance-business-accounting",
+ "title": "Accounting",
+ "hook": "Accounting records every transaction with equal debits and credits, so errors can be detected.",
+ "slides": [
+  {
+   "type": "process",
+   "title": "History",
+   "steps": [
+    {
+     "head": "Mesopotamia",
+     "text": "Clay tablets documented crop yields, livestock, and temple inventories."
+    },
+    {
+     "head": "Ancient Egypt",
+     "text": "Scribes maintained records of grain stores and labor for state projects."
+    },
+    {
+     "head": "Pacioli",
+     "text": "Published a description of double-entry bookkeeping used by Venetian merchants in 1494."
+    },
+    {
+     "head": "Spread",
+     "text": "Double-entry bookkeeping spread across Europe in later centuries."
+    }
+   ],
+   "src": "History",
+   "narration": "Early accounting records date back to ancient Mesopotamia, where clay tablets documented crop yields. In ancient Egypt, scribes maintained records of grain stores. In 1494 Luca Pacioli published a description of the double-entry system used by Venetian merchants. The system spread across Europe in later centuries."
+  },
+  {
+   "type": "bullets",
+   "title": "Core Principles and Methods",
+   "bullets": [
+    {
+     "term": "Accounting equation",
+     "text": "Assets equal liabilities plus owners' equity."
+    },
+    {
+     "term": "Accrual basis",
+     "text": "Revenues are recognized when earned and expenses when incurred."
+    },
+    {
+     "term": "Matching principle",
+     "text": "Expenses are recognized in the same period as the related revenues."
+    }
+   ],
+   "src": "Core Principles and Methods",
+   "narration": "The double-entry system rests on the accounting equation. Assets equal liabilities plus owners' equity. The accrual basis recognizes revenues when earned and expenses when incurred. The matching principle recognizes expenses in the same period as the related revenues."
+  },
+  {
+   "type": "list",
+   "title": "Financial Statements",
+   "items": [
+    {
+     "label": "Balance sheet",
+     "text": "Presents assets, liabilities, and equity at a specific point in time."
+    },
+    {
+     "label": "Income statement",
+     "text": "Reports revenues, expenses, and net income or loss over a period."
+    },
+    {
+     "label": "Statement of cash flows",
+     "text": "Categorizes receipts and payments into operating, investing, and financing."
+    },
+    {
+     "label": "Statement of changes in equity",
+     "text": "Details movements in owners' equity."
+    }
+   ],
+   "src": "Financial Statements",
+   "narration": "The primary financial statements include the balance sheet and the income statement. The balance sheet presents assets, liabilities, and equity at a point in time. The income statement reports revenues and expenses over a period. The statement of cash flows categorizes cash receipts and payments."
+  },
+  {
+   "type": "bullets",
+   "title": "Managerial and Cost Accounting",
+   "bullets": [
+    {
+     "term": "Managerial accounting",
+     "text": "Provides internal reports for planning, decision-making, and control."
+    },
+    {
+     "term": "Cost accounting",
+     "text": "Determines the cost of products, services, or processes."
+    },
+    {
+     "term": "Activity-based costing",
+     "text": "Allocates overhead based on the activities that drive costs."
+    }
+   ],
+   "src": "Managerial and Cost Accounting",
+   "narration": "Managerial accounting provides internal reports for planning, decision-making, and control. Cost accounting determines the cost of products, services, or processes. Activity-based costing allocates overhead based on the activities that drive costs."
+  },
+  {
+   "type": "definition",
+   "title": "Auditing and Assurance",
+   "term": "Auditing",
+   "text": "The independent examination of financial statements to express an opinion on whether they present fairly.",
+   "src": "Auditing and Assurance",
+   "narration": "Auditing is the independent examination of financial statements and underlying records. External auditors are typically certified public accountants or chartered accountants. Internal auditors work within an organization to evaluate risk management. Assurance services extend beyond traditional audits."
+  },
+  {
+   "type": "compare",
+   "title": "Regulation and Professional Bodies",
+   "columns": [
+    {
+     "head": "United States",
+     "points": [
+      "SEC oversees financial reporting for public companies",
+      "PCAOB oversees auditors of public companies"
+     ]
+    },
+    {
+     "head": "United Kingdom",
+     "points": [
+      "Financial Reporting Council sets accounting and auditing standards"
+     ]
+    }
+   ],
+   "src": "Regulation and Professional Bodies",
+   "narration": "Accounting practice is regulated through private standard-setting bodies and government oversight. In the United States, the Securities and Exchange Commission has authority over financial reporting. In the United Kingdom, the Financial Reporting Council sets standards. Professional accountants may hold credentials such as Certified Public Accountant."
+  },
+  {
+   "type": "quiz",
+   "question": "What does the accrual basis do that the cash basis does not?",
+   "choices": [
+    "Recognizes revenues when earned and expenses when incurred",
+    "Records only when cash changes hands",
+    "Ignores revenues until the year ends"
+   ],
+   "answer": "The accrual basis recognizes revenues when earned and expenses when incurred, regardless of cash timing.",
+   "src": "Core Principles and Methods",
+   "narration": "The accrual basis recognizes revenues when earned and expenses when incurred. The contrast is the cash basis, which records transactions only when cash changes hands. Accrual accounting is generally required for public companies."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Accounting records economic activity in monetary terms according to established standards.",
+    "Double-entry bookkeeping keeps the accounting equation in balance.",
+    "Auditing gives investors and creditors confidence in financial statements."
+   ],
+   "narration": "Accounting identifies, measures, and communicates financial information about economic entities. Double-entry bookkeeping keeps the accounting equation in balance. Auditing gives investors and creditors confidence in financial statements."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:51:43",
+  "tries": 1
+ }
+}

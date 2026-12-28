@@ -1,0 +1,206 @@
+{
+ "v": 1,
+ "id": "frontier-physics-experiments-future-circular-collider",
+ "title": "Future Circular Collider",
+ "hook": "The Future Circular Collider is a proposed particle accelerator ring about 91 kilometres long, planned by CERN near Geneva, Switzerland",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "91 kilometres",
+     "label": "particle accelerator ring about long, planned by CERN near"
+    },
+    {
+     "value": "100",
+     "label": "collision energies of around teraelectronvolts, roughly seven times the"
+    },
+    {
+     "value": "27",
+     "label": "CERN already operates the -kilometre Large Hadron Collider tunnel"
+    },
+    {
+     "value": "20 kilometres",
+     "label": "a straight tunnel about long"
+    },
+    {
+     "value": "100 kilometres",
+     "label": "electron-positron collider of about , and the United States"
+    }
+   ],
+   "narration": "The Future Circular Collider is a proposed particle accelerator ring about 91 kilometres long, planned by CERN near Geneva, Switzerland. It would smash beams of particles together at energies far beyond those of today's machines, creating conditions that reveal how matter behaves at the smallest scales."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Future Circular Collider",
+   "text": "The Future Circular Collider is a proposed particle accelerator ring about 91 kilometres long, planned by CERN near Geneva, Switzerland",
+   "src": "",
+   "narration": "The Future Circular Collider is a proposed particle accelerator ring about 91 kilometres long, planned by CERN near Geneva, Switzerland. It would smash beams of particles together at energies far beyond those of today's machines, creating conditions that reveal how matter behaves at the smallest scales."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "CERN",
+     "text": "The Future Circular Collider is a proposed particle accelerator ring about 91 kilometres long, planned by CERN near Geneva, Switzerland"
+    },
+    {
+     "term": "particles",
+     "text": "It would smash beams of particles together at energies far beyond those of today's machines…"
+    },
+    {
+     "term": "CERN",
+     "text": "CERN hopes to decide whether to build it in the mid-2020s"
+    }
+   ],
+   "src": "",
+   "narration": "The Future Circular Collider is a proposed particle accelerator ring about 91 kilometres long, planned by CERN near Geneva, Switzerland. It would smash beams of particles together at energies far beyond those of today's machines, creating conditions that reveal how matter behaves at the smallest scales."
+  },
+  {
+   "type": "bullets",
+   "title": "What the machine would do",
+   "bullets": [
+    {
+     "term": "accelerates",
+     "text": "A particle collider accelerates beams of particles to nearly the speed of light and brings them into head-on collision inside detectors"
+    },
+    {
+     "term": "conditions",
+     "text": "The energy released in each collision briefly recreates the hot, dense conditions of the early universe…"
+    },
+    {
+     "term": "superconducting",
+     "text": "The FCC would use superconducting magnets, coils of wire that carry electricity without resistance when cooled to very low temperatures…"
+    },
+    {
+     "term": "reaching",
+     "text": "A larger ring means weaker magnets can keep the beam on course while still reaching higher energy"
+    }
+   ],
+   "src": "What the machine would do",
+   "narration": "A particle collider accelerates beams of particles to nearly the speed of light and brings them into head-on collision inside detectors. The energy released in each collision briefly recreates the hot, dense conditions of the early universe, allowing physicists to study particles that do not survive in ordinary matter."
+  },
+  {
+   "type": "bullets",
+   "title": "The staged plan",
+   "bullets": [
+    {
+     "term": "CERN's",
+     "text": "CERN's plan unfolds in two stages"
+    },
+    {
+     "term": "FCC-ee",
+     "text": "The first stage, called FCC-ee, would collide electrons with their antimatter partners, positrons, at energies tuned to study the Higgs boson…"
+    },
+    {
+     "term": "Because",
+     "text": "Because electrons are elementary particles, their collisions are clean and easy to interpret"
+    },
+    {
+     "term": "FCC-hh",
+     "text": "The second stage, FCC-hh, would replace the electron machine in the same tunnel and collide protons…"
+    }
+   ],
+   "src": "The staged plan",
+   "narration": "CERN's plan unfolds in two stages. The first stage, called FCC-ee, would collide electrons with their antimatter partners, positrons, at energies tuned to study the Higgs boson, the Z boson and the W boson with extreme precision."
+  },
+  {
+   "type": "bullets",
+   "title": "The tunnel and the site",
+   "bullets": [
+    {
+     "term": "Geneva",
+     "text": "The proposed tunnel would run beneath the Geneva region, crossing the border between Switzerland and France…"
+    },
+    {
+     "term": "Lake Geneva",
+     "text": "It would pass under Lake Geneva and the Jura mountains, linking several surface sites for shafts, cryogenics and experiments"
+    },
+    {
+     "term": "CERN",
+     "text": "CERN already operates the 27-kilometre Large Hadron Collider tunnel, and the FCC would reuse some of the existing infrastructure and expertise"
+    },
+    {
+     "term": "Excavating",
+     "text": "Excavating a tunnel more than three times as long presents major civil-engineering challenges, including groundwater control and the removal of millions of…"
+    }
+   ],
+   "src": "The tunnel and the site",
+   "narration": "The proposed tunnel would run beneath the Geneva region, crossing the border between Switzerland and France, with a circumference of about 91 kilometres. It would pass under Lake Geneva and the Jura mountains, linking several surface sites for shafts, cryogenics and experiments."
+  },
+  {
+   "type": "bullets",
+   "title": "Why build it",
+   "bullets": [
+    {
+     "term": "Physicists",
+     "text": "Physicists want the FCC to measure the properties of the Higgs boson far more precisely than the Large Hadron Collider can…"
+    },
+    {
+     "term": "candidates",
+     "text": "The machine could also search for dark matter candidates, study the imbalance between matter and antimatter in the universe…"
+    },
+    {
+     "term": "Critics",
+     "text": "Critics note that the project would cost tens of billions of euros and might find nothing beyond known physics"
+    },
+    {
+     "term": "Supporters",
+     "text": "Supporters argue that previous colliders have repeatedly revealed unexpected phenomena, and that a precision machine can test theories that smaller instruments cannot…"
+    }
+   ],
+   "src": "Why build it",
+   "narration": "Physicists want the FCC to measure the properties of the Higgs boson far more precisely than the Large Hadron Collider can, because small deviations from the Standard Model could point to new forces or particles."
+  },
+  {
+   "type": "bullets",
+   "title": "Rivals and context",
+   "bullets": [
+    {
+     "term": "Other",
+     "text": "Other projects compete for the same scientific goals and funding"
+    },
+    {
+     "term": "Japan",
+     "text": "The International Linear Collider, proposed in Japan, would collide electrons and positrons in a straight tunnel about 20 kilometres long"
+    },
+    {
+     "term": "China",
+     "text": "China has studied a circular electron-positron collider of about 100 kilometres, and the United States cancelled the Superconducting Super Collider in 1993…"
+    },
+    {
+     "term": "FCC",
+     "text": "Unlike those machines, the FCC would occupy the same laboratory that discovered the Higgs boson in 2012 and would build on decades…"
+    }
+   ],
+   "src": "Rivals and context",
+   "narration": "Other projects compete for the same scientific goals and funding. The International Linear Collider, proposed in Japan, would collide electrons and positrons in a straight tunnel about 20 kilometres long."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: China has studied a circular electron-positron collider of about 100 kilometres, and the United States cancelled the Superconducting Super Collider in ____ after spending about two billion dollars on a tunnel in Texas.",
+   "answer": "1993 - China has studied a circular electron-positron collider of about 100 kilometres, and the United States cancelled the Superconducting Super Collider in 1993 after spending about two billion dollars on a…",
+   "src": "Rivals and context",
+   "narration": "Other projects compete for the same scientific goals and funding. The International Linear Collider, proposed in Japan, would collide electrons and positrons in a straight tunnel about 20 kilometres long."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Future Circular Collider is a proposed particle accelerator ring about 91 kilometres long, planned by CERN near Geneva, Switzerland",
+    "A particle collider accelerates beams of particles to nearly the speed of light and brings them into head-on collision inside detectors",
+    "CERN's plan unfolds in two stages"
+   ],
+   "narration": "The Future Circular Collider is a proposed particle accelerator ring about 91 kilometres long, planned by CERN near Geneva, Switzerland. It would smash beams of particles together at energies far beyond those of today's machines, creating conditions that reveal how matter behaves at the smallest scales."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:06",
+  "tries": 0
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "v": 1,
+ "id": "algorithms-and-data-structures-core-sorting-algorithm",
+ "title": "Sorting algorithm",
+ "hook": "A sorting algorithm takes an unordered list of items and arranges them in a chosen order, usually numerical or alphabetical",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1945",
+     "label": "Neumann described it in"
+    },
+    {
+     "value": "1961",
+     "label": "by Tony Hoare in , also divides the list"
+    },
+    {
+     "value": "Sorting",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "A sorting algorithm takes an unordered list of items and arranges them in a chosen order, usually numerical or alphabetical. It works by comparing pairs of items and swapping them until no pair is out of place."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Sorting algorithm",
+   "text": "A sorting algorithm takes an unordered list of items and arranges them in a chosen order, usually numerical or alphabetical",
+   "src": "",
+   "narration": "A sorting algorithm takes an unordered list of items and arranges them in a chosen order, usually numerical or alphabetical. It works by comparing pairs of items and swapping them until no pair is out of place."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "alphabetical",
+     "text": "A sorting algorithm takes an unordered list of items and arranges them in a chosen order, usually numerical or alphabetical"
+    },
+    {
+     "term": "comparing",
+     "text": "It works by comparing pairs of items and swapping them until no pair is out of place"
+    },
+    {
+     "term": "Sorting",
+     "text": "Sorting is one of the oldest and most studied problems in computer science, because ordered data makes searching…"
+    }
+   ],
+   "src": "",
+   "narration": "A sorting algorithm takes an unordered list of items and arranges them in a chosen order, usually numerical or alphabetical. It works by comparing pairs of items and swapping them until no pair is out of place."
+  },
+  {
+   "type": "bullets",
+   "title": "Insertion and exchange methods",
+   "bullets": [
+    {
+     "term": "Insertion",
+     "text": "Insertion sort builds a sorted section one item at a time"
+    },
+    {
+     "term": "leftward",
+     "text": "The worker takes the next item and moves it leftward through the sorted section until it finds its correct place…"
+    },
+    {
+     "term": "performs",
+     "text": "It performs well on small lists or lists that are already nearly sorted…"
+    },
+    {
+     "term": "Bubble",
+     "text": "Bubble sort repeatedly passes through the list, comparing each neighbouring pair and swapping them if they are out of order"
+    }
+   ],
+   "src": "Insertion and exchange methods",
+   "narration": "Insertion sort builds a sorted section one item at a time. The worker takes the next item and moves it leftward through the sorted section until it finds its correct place, shifting larger items one position to the right."
+  },
+  {
+   "type": "bullets",
+   "title": "Divide and merge",
+   "bullets": [
+    {
+     "term": "Merge",
+     "text": "Merge sort splits the list into two halves, sorts each half recursively, and then merges the two sorted halves into one"
+    },
+    {
+     "term": "through",
+     "text": "The merge step walks through both halves at once, always taking the smaller current item"
+    },
+    {
+     "term": "comparisons",
+     "text": "It guarantees n log n comparisons in every case, but it needs extra memory equal to the size of the list"
+    },
+    {
+     "term": "John",
+     "text": "John von Neumann described it in 1945"
+    }
+   ],
+   "src": "Divide and merge",
+   "narration": "Merge sort splits the list into two halves, sorts each half recursively, and then merges the two sorted halves into one. The merge step walks through both halves at once, always taking the smaller current item."
+  },
+  {
+   "type": "bullets",
+   "title": "Heaps and distribution",
+   "bullets": [
+    {
+     "term": "Heapsort",
+     "text": "Heapsort turns the list into a heap, a tree-like structure in which each parent is larger than its children"
+    },
+    {
+     "term": "repeatedly",
+     "text": "It repeatedly removes the largest item from the top of the heap and places it at the end of the list"
+    },
+    {
+     "term": "Like",
+     "text": "Like merge sort it always takes n log n time and needs no extra memory…"
+    },
+    {
+     "term": "Radix",
+     "text": "Radix sort does not compare items directly"
+    }
+   ],
+   "src": "Heaps and distribution",
+   "narration": "Heapsort turns the list into a heap, a tree-like structure in which each parent is larger than its children. It repeatedly removes the largest item from the top of the heap and places it at the end of the list."
+  },
+  {
+   "type": "bullets",
+   "title": "Choosing and limits",
+   "bullets": [
+    {
+     "term": "algorithm",
+     "text": "The right algorithm depends on the data and the machine"
+    },
+    {
+     "term": "Insertion",
+     "text": "Insertion sort beats the others on tiny lists, which is why many library routines switch to it once a recursive method has…"
+    },
+    {
+     "term": "Merge",
+     "text": "Merge sort suits linked lists and external data too large for memory"
+    },
+    {
+     "term": "Radix",
+     "text": "Radix sort wins on long runs of fixed-length integers"
+    }
+   ],
+   "src": "Choosing and limits",
+   "narration": "The right algorithm depends on the data and the machine. Insertion sort beats the others on tiny lists, which is why many library routines switch to it once a recursive method has divided the list small enough."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: John von Neumann described it in ____.",
+   "answer": "1945 - John von Neumann described it in 1945",
+   "src": "Divide and merge",
+   "narration": "Merge sort splits the list into two halves, sorts each half recursively, and then merges the two sorted halves into one. The merge step walks through both halves at once, always taking the smaller current item."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A sorting algorithm takes an unordered list of items and arranges them in a chosen order, usually numerical or alphabetical",
+    "Insertion sort builds a sorted section one item at a time",
+    "Merge sort splits the list into two halves, sorts each half recursively, and then merges the two sorted halves into one"
+   ],
+   "narration": "A sorting algorithm takes an unordered list of items and arranges them in a chosen order, usually numerical or alphabetical. It works by comparing pairs of items and swapping them until no pair is out of place."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 01:13:17",
+  "tries": 0,
+  "noquiz": false
+ }
+}

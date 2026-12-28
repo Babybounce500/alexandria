@@ -1,0 +1,230 @@
+{
+ "v": 1,
+ "id": "programming-languages-and-compilers-c-plus-plus",
+ "title": "C++",
+ "hook": "C++ is a compiled programming language that extends C with classes, templates and other features for building large programs",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1979",
+     "label": "Bell Labs starting in"
+    },
+    {
+     "value": "1985",
+     "label": "commercial release appeared in , and the name C++"
+    },
+    {
+     "value": "98",
+     "label": "first international standard, C++ , fixed the language in"
+    },
+    {
+     "value": "2003",
+     "label": "Later revisions arrived in , 2011, 2014, 2017, 2020"
+    },
+    {
+     "value": "17",
+     "label": "code written for C++ may not compile under older"
+    }
+   ],
+   "narration": "C++ is a compiled programming language that extends C with classes, templates and other features for building large programs. It was designed by Bjarne Stroustrup at Bell Labs starting in 1979."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "C++",
+   "text": "C++ is a compiled programming language that extends C with classes, templates and other features for building large programs",
+   "src": "",
+   "narration": "C++ is a compiled programming language that extends C with classes, templates and other features for building large programs. It was designed by Bjarne Stroustrup at Bell Labs starting in 1979."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1979",
+     "what": "It was designed by Bjarne Stroustrup at Bell Labs starting in 1979"
+    },
+    {
+     "when": "1985",
+     "what": "The first commercial release appeared in 1985, and the name C++ was adopted the same year…"
+    },
+    {
+     "when": "1998",
+     "what": "The first international standard, C++98, fixed the language in 1998 after work by a committee under the International…"
+    },
+    {
+     "when": "2003",
+     "what": "Later revisions arrived in 2003, 2011, 2014, 2017, 2020 and 2023, each adding features such as automatic type…"
+    }
+   ],
+   "narration": "C++ is a compiled programming language that extends C with classes, templates and other features for building large programs. It was designed by Bjarne Stroustrup at Bell Labs starting in 1979."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "programming",
+     "text": "C++ is a compiled programming language that extends C with classes, templates and other features for building large programs"
+    },
+    {
+     "term": "Bjarne Stroustrup",
+     "text": "It was designed by Bjarne Stroustrup at Bell Labs starting in 1979"
+    },
+    {
+     "term": "translated",
+     "text": "A program written in C++ is translated into machine code before it runs…"
+    }
+   ],
+   "src": "",
+   "narration": "C++ is a compiled programming language that extends C with classes, templates and other features for building large programs. It was designed by Bjarne Stroustrup at Bell Labs starting in 1979."
+  },
+  {
+   "type": "bullets",
+   "title": "From C with classes to C++",
+   "bullets": [
+    {
+     "term": "Stroustrup",
+     "text": "Stroustrup began work on \"C with Classes\" in 1979 while working at Bell Labs in Murray Hill, New Jersey"
+    },
+    {
+     "term": "C's",
+     "text": "He wanted to combine C's efficiency with Simula's support for classes, which let a programmer define data and the operations on it…"
+    },
+    {
+     "term": "C's",
+     "text": "The first commercial release appeared in 1985, and the name C++ was adopted the same year, playing on C's increment operator"
+    },
+    {
+     "term": "Early",
+     "text": "Early versions added classes, derived classes and strong type checking to C. The language was not created by a committee…"
+    }
+   ],
+   "src": "From C with classes to C++",
+   "narration": "Stroustrup began work on \"C with Classes\" in 1979 while working at Bell Labs in Murray Hill, New Jersey. He wanted to combine C's efficiency with Simula's support for classes, which let a programmer define data and the operations on it together."
+  },
+  {
+   "type": "bullets",
+   "title": "How the language is built",
+   "bullets": [
+    {
+     "term": "functions",
+     "text": "A C++ program consists of functions and classes"
+    },
+    {
+     "term": "information",
+     "text": "A class defines an object's data and the member functions that act on it, so related information and behaviour stay together"
+    },
+    {
+     "term": "Templates",
+     "text": "Templates let one piece of code work with many types; a vector template, for example…"
+    },
+    {
+     "term": "processor",
+     "text": "The language compiles to machine code for a specific processor, which makes it fast but means a program compiled for one kind…"
+    }
+   ],
+   "src": "How the language is built",
+   "narration": "A C++ program consists of functions and classes. A class defines an object's data and the member functions that act on it, so related information and behaviour stay together."
+  },
+  {
+   "type": "bullets",
+   "title": "Standardisation and change",
+   "bullets": [
+    {
+     "term": "International Organization",
+     "text": "The first international standard, C++98, fixed the language in 1998 after work by a committee under the International Organization for Standardization"
+    },
+    {
+     "term": "2003",
+     "text": "Later revisions arrived in 2003, 2011, 2014, 2017, 2020 and 2023, each adding features such as automatic type deduction…"
+    },
+    {
+     "term": "Compilers",
+     "text": "Compilers such as GCC, Clang and Microsoft Visual C++ implement the standard, though none supports every part at once"
+    },
+    {
+     "term": "Programmers",
+     "text": "Programmers choose which standard version to target, so code written for C++17 may not compile under older settings"
+    }
+   ],
+   "src": "Standardisation and change",
+   "narration": "The first international standard, C++98, fixed the language in 1998 after work by a committee under the International Organization for Standardization. Later revisions arrived in 2003, 2011, 2014, 2017, 2020 and 2023, each adding features such as automatic type deduction, lambda expressions and modules."
+  },
+  {
+   "type": "bullets",
+   "title": "Where it is used",
+   "bullets": [
+    {
+     "term": "control",
+     "text": "C++ is common where speed and control over memory matter"
+    },
+    {
+     "term": "underlies",
+     "text": "It underlies major web browsers, operating systems, game engines and financial trading systems"
+    },
+    {
+     "term": "Adobe Photoshop",
+     "text": "Adobe Photoshop, parts of Microsoft Office and the Unreal Engine are written in C++"
+    },
+    {
+     "term": "Because",
+     "text": "Because it allows direct manipulation of memory, it can be faster than languages with automatic memory management…"
+    }
+   ],
+   "src": "Where it is used",
+   "narration": "C++ is common where speed and control over memory matter. It underlies major web browsers, operating systems, game engines and financial trading systems. Adobe Photoshop, parts of Microsoft Office and the Unreal Engine are written in C++."
+  },
+  {
+   "type": "bullets",
+   "title": "Successors and neighbours",
+   "bullets": [
+    {
+     "term": "Java",
+     "text": "C influenced C++, and C++ influenced later languages such as Java and C#"
+    },
+    {
+     "term": "Rust",
+     "text": "Rust offers memory safety without a garbage collector and is sometimes chosen for new systems code where C++ was once the default"
+    },
+    {
+     "term": "None",
+     "text": "None of these has replaced C++; existing codebases are too large to rewrite, and new standards keep the language evolving"
+    },
+    {
+     "term": "Compilers",
+     "text": "Compilers remain the gatekeepers: a program must pass through one before the processor can execute it…"
+    }
+   ],
+   "src": "Successors and neighbours",
+   "narration": "C influenced C++, and C++ influenced later languages such as Java and C#. Rust offers memory safety without a garbage collector and is sometimes chosen for new systems code where C++ was once the default."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Stroustrup began work on \"C with Classes\" in ____ while working at Bell Labs in Murray Hill, New Jersey.",
+   "answer": "1979 - Stroustrup began work on \"C with Classes\" in 1979 while working at Bell Labs in Murray Hill, New Jersey",
+   "src": "From C with classes to C++",
+   "narration": "Stroustrup began work on \"C with Classes\" in 1979 while working at Bell Labs in Murray Hill, New Jersey. He wanted to combine C's efficiency with Simula's support for classes, which let a programmer define data and the operations on it together."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "C++ is a compiled programming language that extends C with classes, templates and other features for building large programs",
+    "Stroustrup began work on \"C with Classes\" in 1979 while working at Bell Labs in Murray Hill, New Jersey",
+    "A C++ program consists of functions and classes"
+   ],
+   "narration": "C++ is a compiled programming language that extends C with classes, templates and other features for building large programs. It was designed by Bjarne Stroustrup at Bell Labs starting in 1979."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 01:13:27",
+  "tries": 0,
+  "noquiz": false
+ }
+}

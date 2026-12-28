@@ -1,0 +1,181 @@
+{
+ "v": 1,
+ "id": "mathematics-trigonometry",
+ "title": "Trigonometry",
+ "hook": "Trigonometry relates the angles and side lengths of triangles, especially right-angled triangles.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Key facts",
+   "facts": [
+    {
+     "value": "1533",
+     "label": "Year Regiomontanus published De triangulis omnimodis"
+    },
+    {
+     "value": "1595",
+     "label": "Year Pitiscus published Trigonometria"
+    },
+    {
+     "value": "3.75",
+     "label": "Degrees between the angle intervals in the Aryabhatiya sine table"
+    }
+   ],
+   "narration": "Trigonometry has a rich history with several dated milestones. Regiomontanus published De triangulis omnimodis in 1533. Bartholomaeus Pitiscus published Trigonometria in 1595, and the term trigonometry came from that title."
+  },
+  {
+   "type": "timeline",
+   "title": "Origins and early development",
+   "events": [
+    {
+     "when": "Second millennium BCE",
+     "what": "Babylonian clay tablets contain tables related to right triangles"
+    },
+    {
+     "when": "Second century BCE",
+     "what": "Hipparchus of Nicaea is credited with the first table of chords"
+    },
+    {
+     "when": "Second century CE",
+     "what": "Ptolemy expanded the table of chords in the Almagest"
+    }
+   ],
+   "src": "Origins and early development",
+   "narration": "The earliest known trigonometric work comes from ancient Babylonian mathematics. Hipparchus of Nicaea compiled the first table of chords in the second century BCE. Ptolemy expanded this work in the second century CE, in the Almagest."
+  },
+  {
+   "type": "bullets",
+   "title": "Indian and Islamic contributions",
+   "bullets": [
+    {
+     "term": "Aryabhata",
+     "text": "The Aryabhatiya contains a table of sine differences in the fifth century CE."
+    },
+    {
+     "term": "Al-Battani",
+     "text": "He introduced the use of sine and cosine in place of chords."
+    },
+    {
+     "term": "Al-Tusi",
+     "text": "He treated trigonometry as a subject independent of astronomy."
+    }
+   ],
+   "src": "Indian and Islamic contributions",
+   "narration": "Indian mathematicians transformed Greek chord theory into the modern sine function. Aryabhata composed the Aryabhatiya in the fifth century CE. Islamic scholars then expanded trigonometry, and Al-Battani introduced the use of sine and cosine in place of chords."
+  },
+  {
+   "type": "bullets",
+   "title": "Medieval European transmission",
+   "bullets": [
+    {
+     "term": "Regiomontanus",
+     "text": "He published De triangulis omnimodis in 1533 as a distinct discipline."
+    },
+    {
+     "term": "Pitiscus",
+     "text": "Bartholomaeus Pitiscus introduced the title Trigonometria in 1595."
+    },
+    {
+     "term": "Translation",
+     "text": "Trigonometric knowledge reached Europe through translations of Arabic works into Latin."
+    }
+   ],
+   "src": "Medieval European transmission",
+   "narration": "Trigonometric knowledge reached medieval Europe through translations of Arabic works into Latin. Regiomontanus published De triangulis omnimodis in 1533. Bartholomaeus Pitiscus introduced the title Trigonometria, published in 1595."
+  },
+  {
+   "type": "bullets",
+   "title": "Analytic trigonometry",
+   "bullets": [
+    {
+     "term": "Logarithms",
+     "text": "John Napier invented logarithms, which greatly simplified trigonometric computation."
+    },
+    {
+     "term": "Euler",
+     "text": "Leonhard Euler established the relationship with the exponential function."
+    },
+    {
+     "term": "Analysis",
+     "text": "This foundation extended trigonometric functions to real and complex variables."
+    }
+   ],
+   "src": "Analytic trigonometry",
+   "narration": "Trigonometry became integrated with algebra and analytic geometry. John Napier invented logarithms, which greatly simplified trigonometric computation. Leonhard Euler then established the relationship between trigonometric functions and the exponential function."
+  },
+  {
+   "type": "compare",
+   "title": "Right-triangle ratios",
+   "columns": [
+    {
+     "head": "Sine",
+     "points": [
+      "Ratio of the opposite side to the hypotenuse"
+     ]
+    },
+    {
+     "head": "Cosine",
+     "points": [
+      "Ratio of the adjacent side to the hypotenuse"
+     ]
+    },
+    {
+     "head": "Tangent",
+     "points": [
+      "Ratio of the opposite side to the adjacent side"
+     ]
+    }
+   ],
+   "src": "Core concepts and formulas",
+   "narration": "For a right triangle, the sine of an angle is the ratio of the opposite side to the hypotenuse. The cosine is the ratio of the adjacent side to the hypotenuse. The tangent is the ratio of the opposite side to the adjacent side."
+  },
+  {
+   "type": "list",
+   "title": "Applications",
+   "items": [
+    {
+     "label": "Astronomy",
+     "text": "Trigonometry allowed astronomers to calculate the positions of celestial bodies."
+    },
+    {
+     "label": "Navigation",
+     "text": "It enabled the determination of latitude and longitude through observations."
+    },
+    {
+     "label": "Surveying",
+     "text": "Surveyors use trigonometric triangulation to measure distances and elevations."
+    }
+   ],
+   "src": "Applications",
+   "narration": "Trigonometry was essential for astronomical prediction and navigation. Surveyors use trigonometric triangulation to measure distances and elevations across terrain. In modern physics and engineering, trigonometric functions model oscillatory motion and waves."
+  },
+  {
+   "type": "quiz",
+   "question": "Which ratio does the cosine of an angle describe in a right triangle?",
+   "answer": "The cosine is the ratio of the adjacent side to the hypotenuse.",
+   "choices": [
+    "Adjacent side to hypotenuse",
+    "Opposite side to hypotenuse",
+    "Opposite side to adjacent side"
+   ],
+   "src": "Core concepts and formulas",
+   "narration": "For a right triangle, the sine of an angle is the ratio of the opposite side to the hypotenuse. The cosine is the ratio of the adjacent side to the hypotenuse. The tangent is the ratio of the opposite side to the adjacent side."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Trigonometry relates angles and side lengths of triangles.",
+    "Its functions were refined across Babylonian, Greek, Indian, and Islamic work.",
+    "Trigonometry supports astronomy, navigation, surveying, and signal processing."
+   ],
+   "narration": "Trigonometry is a branch of mathematics concerned with the relationships between angles and side lengths of triangles. Its functions were refined across Babylonian, Greek, Indian, and Islamic work. It supports astronomy, navigation, surveying, and signal processing."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:13",
+  "tries": 1
+ }
+}

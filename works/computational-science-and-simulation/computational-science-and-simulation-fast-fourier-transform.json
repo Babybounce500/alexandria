@@ -1,0 +1,25 @@
+{
+ "id": "computational-science-and-simulation-fast-fourier-transform",
+ "title": "Fast Fourier transform",
+ "path": [
+  "Computational Science and Simulation",
+  "Fast Fourier transform"
+ ],
+ "tier": "normal",
+ "markdown": "The fast Fourier transform is an algorithm that converts a sequence of samples into its frequency components much faster than the direct method. It lies at the heart of digital signal processing, audio compression, image filtering and spectral analysis. The method exploits symmetries in the Fourier transform to reuse intermediate results instead of recomputing them.\n\n## What the transform does\n\nA signal recorded over time can be expressed as a sum of sine waves at different frequencies. The Fourier transform finds the strength of each frequency present in the signal. The direct calculation for N samples requires N squared multiplications and additions, because each output frequency examines every input sample. For one thousand samples that is about one million operations; for one million samples it is about one trillion. The fast Fourier transform reduces this to roughly N times the logarithm base two of N operations, bringing the million-sample case down to about twenty million operations, a saving of roughly fifty thousand times.\n\n## How the recursion works\n\nThe best-known version, the Cooley–Tukey algorithm, assumes the number of samples is a power of two. It splits the input into even-numbered and odd-numbered samples, computes smaller transforms of each half, and combines them using roots of unity, which are complex numbers on the unit circle. Because the same sub-transforms appear in multiple output frequencies, the algorithm stores them once and reuses them. Repeating the halving until each piece contains one sample turns the nested work into a tree with logarithm base two of N levels, each level touching all N samples once. The result is the same set of frequency coefficients as the direct transform, only arranged in a different order unless the output is reordered afterward.\n\n## History and early use\n\nDaniel Lanczos described a related method in 1956, and James Cooley and John Tukey published the general algorithm in 1965. Their paper grew out of work at IBM and Princeton, motivated by the need to detect nuclear tests from seismic recordings. Cooley later said the key idea came from discussions with Richard Garwin, who needed fast spectral analysis for verifying a treaty with the Soviet Union. A version of the same algorithm had actually been used by Carl Friedrich Gauss in unpublished work around 1805 to interpolate the orbit of the asteroid Pallas, though Gauss did not present it as a general method and it remained unknown until historians found his notes.\n\n## Where it is used\n\nAudio codecs such as MP3 and AAC split sound into short blocks and transform each block to decide which frequencies can be removed because the ear is unlikely to hear them. Image compression in JPEG transforms small square patches of pixels to concentrate energy into a few low-frequency coefficients. In wireless standards such as LTE and Wi-Fi, the transform turns a radio wave carrying many subcarriers into separate frequency channels. It also speeds up multiplying very large integers, because convolution in the time domain becomes multiplication in the frequency domain, and it underlies spectral methods for solving differential equations in physics and engineering.\n\n## Accuracy and limits\n\nThe transform assumes the input repeats periodically, so a sharp jump between the end and the beginning of a block creates false frequencies called spectral leakage. Applying a window function that fades the block to zero at both edges reduces this leakage at the cost of smearing nearby frequencies. Rounding errors grow slowly with the number of samples, and the fixed precision of floating-point arithmetic can hide very small coefficients. When the number of samples is not a power of two, algorithms such as Bluestein's or Rader's handle prime lengths, while mixed-radix methods combine factors such as two, three and five. For signals where only a few frequencies matter, newer sparse Fourier methods can be faster still by examining only part of the input.",
+ "related": [
+  "Frequency analysis",
+  "Fourier Transform",
+  "Quantum Fourier transform",
+  "Sorting algorithm"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/science-method",
+ "created": "2026-12-28 00:39:58",
+ "gate_problems": []
+}

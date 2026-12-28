@@ -1,0 +1,26 @@
+{
+ "id": "fusion-and-advanced-energy-tokamak",
+ "title": "Tokamak",
+ "path": [
+  "Fusion and Advanced Energy",
+  "Tokamak"
+ ],
+ "tier": "normal",
+ "markdown": "A tokamak is a doughnut-shaped device that uses powerful magnetic fields to hold a hot gas of hydrogen isotopes so that they fuse and release energy. The name comes from Russian words meaning toroidal chamber with magnetic coils. It is the most studied design for controlled nuclear fusion, the process that powers stars.\n\n## How the plasma is held\n\nInside the vacuum vessel, hydrogen gas is heated until electrons separate from atomic nuclei, forming plasma. A strong electric current driven through the plasma creates one magnetic field, while external coils create others. Together they twist the field lines into nested surfaces that keep the charged particles away from the walls. If the plasma touches the wall it cools instantly and the reaction stops.\n\n## Heating the fuel\n\nOhmic heating from the plasma current alone cannot reach fusion temperatures, so tokamaks add energy with neutral beam injection and radiofrequency waves. Deuterium and tritium, two isotopes of hydrogen, are the usual fuel. When they fuse they form helium and release a neutron carrying most of the energy. The neutron escapes the magnetic field and strikes a surrounding blanket, where its energy becomes heat.\n\n## From Soviet labs to international projects\n\nThe tokamak concept was developed by Andrei Sakharov and Igor Tamm in the Soviet Union in the early 1950s. The T-3 tokamak in Moscow showed much better plasma confinement than other machines in 1968, and British and American teams confirmed the results. That success made the tokamak the leading fusion approach. The Joint European Torus in England produced 16 megawatts of fusion power in 1997, a record for its time.\n\n## ITER and what comes next\n\nITER, under construction in southern France, is an international tokamak designed to produce 500 megawatts of fusion power from 50 megawatts of heating input. It will test burning plasma, superconducting magnets and remote maintenance. Smaller spherical tokamaks, such as the UK's MAST Upgrade, place the magnets closer to the plasma and aim for a more compact design. No tokamak has yet produced more power than it consumes.",
+ "related": [
+  "Magnetic confinement fusion",
+  "Nuclear fusion",
+  "Spherical tokamak",
+  "Stellarator",
+  "Generation IV reactor"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 22:24:26",
+ "gate_problems": [
+  "zu kurz (341)"
+ ]
+}

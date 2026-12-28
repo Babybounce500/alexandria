@@ -1,0 +1,162 @@
+{
+ "v": 1,
+ "id": "religions-and-philosophy-christianity",
+ "title": "Christianity",
+ "hook": "Christianity is a monotheistic Abrahamic religion based on the life and teachings of Jesus of Nazareth.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Christianity at a glance",
+   "facts": [
+    {
+     "value": "313",
+     "label": "Edict of Milan granted legal tolerance to Christianity"
+    },
+    {
+     "value": "380",
+     "label": "Edict of Thessalonica made Nicene Christianity the state religion"
+    },
+    {
+     "value": "1054",
+     "label": "East-West Schism separated Orthodoxy from Catholicism"
+    }
+   ],
+   "narration": "Three dates mark key moments in the history of Christianity. The Edict of Milan in 313 CE granted legal tolerance to Christianity. The Edict of Thessalonica in 380 CE made Nicene Christianity the state religion of the Roman Empire. The East-West Schism of 1054 separated Orthodoxy from Catholicism."
+  },
+  {
+   "type": "timeline",
+   "title": "Origins and Early History",
+   "events": [
+    {
+     "when": "first century CE",
+     "what": "Jesus was executed by crucifixion under the Roman governor Pontius Pilate."
+    },
+    {
+     "when": "313 CE",
+     "what": "Emperor Constantine I issued the Edict of Milan, granting legal tolerance."
+    },
+    {
+     "when": "380 CE",
+     "what": "Emperor Theodosius I made Nicene Christianity the state religion."
+    }
+   ],
+   "narration": "Christianity originated among Jewish followers of Jesus in Jerusalem during the first century CE. Jesus was executed by crucifixion under the Roman governor Pontius Pilate. Emperor Constantine I issued the Edict of Milan in 313 CE, granting legal tolerance to Christianity. In 380 CE, Emperor Theodosius I made Nicene Christianity the state religion.",
+   "src": "Origins and Early History"
+  },
+  {
+   "type": "bullets",
+   "title": "Core Beliefs",
+   "bullets": [
+    {
+     "term": "Trinity",
+     "text": "The doctrine of the Trinity holds that God exists as Father, Son, and Holy Spirit."
+    },
+    {
+     "term": "Eucharist",
+     "text": "The Eucharist or Holy Communion commemorates the Last Supper."
+    },
+    {
+     "term": "Sermon on the Mount",
+     "text": "Ethical teachings derived from the Sermon on the Mount shape Christian moral life."
+    }
+   ],
+   "narration": "Christian theology centers on the doctrine of the Trinity, which holds that God exists as three persons. Jesus is understood as the incarnate Son of God, fully divine and fully human. Central practices include baptism and the Eucharist or Holy Communion, a ritual meal commemorating the Last Supper.",
+   "src": "Core Beliefs"
+  },
+  {
+   "type": "compare",
+   "title": "Major Branches",
+   "columns": [
+    {
+     "head": "Catholic Church",
+     "points": [
+      "Headed by the Bishop of Rome, known as the Pope."
+     ]
+    },
+    {
+     "head": "Eastern Orthodoxy",
+     "points": [
+      "Separated from Catholicism in the East-West Schism of 1054."
+     ]
+    },
+    {
+     "head": "Protestantism",
+     "points": [
+      "Emerged in the sixteenth century, initiated by Martin Luther and John Calvin."
+     ]
+    }
+   ],
+   "narration": "Christianity is divided into several major branches. The Catholic Church is headed by the Bishop of Rome, known as the Pope. Eastern Orthodoxy separated from Catholicism in the East-West Schism of 1054. Protestantism emerged in the sixteenth century during the Reformation, initiated by figures such as Martin Luther and John Calvin.",
+   "src": "Major Branches"
+  },
+  {
+   "type": "timeline",
+   "title": "History and Expansion",
+   "events": [
+    {
+     "when": "ninth century",
+     "what": "Saints Cyril and Methodius evangelized the Slavic peoples."
+    },
+    {
+     "when": "eleventh to thirteenth centuries",
+     "what": "The Crusades sought to reclaim Jerusalem from Muslim control."
+    },
+    {
+     "when": "fifteenth century",
+     "what": "European exploration carried Christianity to the Americas, sub-Saharan Africa, and parts of Asia."
+    }
+   ],
+   "narration": "After becoming the religion of the Roman Empire, Christianity became dominant in Europe during the Middle Ages. Saints Cyril and Methodius evangelized the Slavic peoples in the ninth century. The Crusades sought to reclaim Jerusalem between the eleventh and thirteenth centuries. European exploration carried Christianity to the Americas from the fifteenth century onward.",
+   "src": "History and Expansion"
+  },
+  {
+   "type": "bullets",
+   "title": "Worship and Practice",
+   "bullets": [
+    {
+     "term": "Sunday",
+     "text": "Christian worship typically occurs on Sunday, the day commemorating Jesus's resurrection."
+    },
+    {
+     "term": "Monasticism",
+     "text": "Monasticism involves communal life under vows of poverty, chastity, and obedience."
+    },
+    {
+     "term": "Christian ethics",
+     "text": "Christian ethics emphasize love of neighbor, forgiveness, justice, and care for the poor."
+    }
+   ],
+   "narration": "Christian worship typically occurs on Sunday, the day commemorating Jesus's resurrection. Services generally include scripture readings, preaching, prayer, and singing. Monasticism involves communal life under vows of poverty, chastity, and obedience. Christian ethics emphasize love of neighbor, forgiveness, justice, and care for the poor.",
+   "src": "Worship and Practice"
+  },
+  {
+   "type": "quiz",
+   "question": "Which emperor issued the Edict of Milan in 313 CE?",
+   "choices": [
+    "Constantine I",
+    "Theodosius I",
+    "Pontius Pilate",
+    "Martin Luther"
+   ],
+   "answer": "Emperor Constantine I issued the Edict of Milan, granting legal tolerance to Christianity.",
+   "narration": "Early Christians faced periodic persecution under Roman authorities, and that situation changed in the fourth century. Emperor Constantine I issued the Edict of Milan, granting legal tolerance to Christianity. The quiz asks which emperor issued it. The answer is Constantine I, whose edict ended official persecution of the faith.",
+   "src": "Origins and Early History"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Christianity emerged in the first century CE in the Roman province of Judea.",
+    "The Catholic Church, Eastern Orthodoxy, and Protestantism are its largest branches.",
+    "Worship, baptism, and the Eucharist shape Christian practice across many denominations."
+   ],
+   "narration": "Christianity emerged in the first century CE in the Roman province of Judea. The Catholic Church, Eastern Orthodoxy, and Protestantism are its largest branches. Worship, baptism, and the Eucharist shape Christian practice across many denominations."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:15",
+  "tries": 1
+ }
+}

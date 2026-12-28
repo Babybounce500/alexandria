@@ -1,0 +1,163 @@
+{
+ "v": 1,
+ "id": "fishes-and-ichthyology-cookiecutter-shark",
+ "title": "Cookiecutter Shark",
+ "hook": "A tiny shark leaves cookie-shaped wounds on animals far larger than itself.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "42 to 56",
+     "label": "centimetres in length"
+    },
+    {
+     "value": "36 to 40",
+     "label": "centimetres at sexual maturity"
+    },
+    {
+     "value": "six to twelve",
+     "label": "pups per litter"
+    },
+    {
+     "value": "14 to 17",
+     "label": "centimetres long at birth"
+    },
+    {
+     "value": "one thousand",
+     "label": "metres below by day"
+    },
+    {
+     "value": "1837",
+     "label": "first scientific description"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "A small shark with a big mouth",
+   "bullets": [
+    {
+     "term": "body",
+     "text": "Dark brown body fades to black on the underside with a pale band around the gills."
+    },
+    {
+     "term": "teeth",
+     "text": "Upper teeth are small and narrow; lower teeth are large, triangular and interlock like a saw."
+    },
+    {
+     "term": "jaw",
+     "text": "The lower jaw can swing forward independently of the upper jaw to grip before cutting."
+    },
+    {
+     "term": "belly",
+     "text": "Bioluminescent organs cover the belly and glow greenish light except a dark throat patch."
+    }
+   ],
+   "src": "A small shark with a big mouth"
+  },
+  {
+   "type": "process",
+   "title": "How it cuts its prey",
+   "steps": [
+    {
+     "head": "Latch on",
+     "text": "The shark latches onto its victim with lips and upper teeth."
+    },
+    {
+     "head": "Twist",
+     "text": "It twists its body while saw-like lower teeth carve out a plug of flesh."
+    },
+    {
+     "head": "Wound",
+     "text": "The wound is usually about five centimetres across and several centimetres deep."
+    },
+    {
+     "head": "Feed",
+     "text": "The shark feeds at night, rising from deep water toward the surface to hunt."
+    }
+   ],
+   "src": "How it cuts its prey"
+  },
+  {
+   "type": "list",
+   "title": "Life in the deep ocean",
+   "items": [
+    {
+     "label": "Day depth",
+     "text": "Cookiecutter sharks spend the day below one thousand metres."
+    },
+    {
+     "label": "Night depth",
+     "text": "They rise toward the surface at night in daily vertical migration."
+    },
+    {
+     "label": "Oceans",
+     "text": "They are found in tropical and subtropical waters of the Atlantic, Pacific and Indian Oceans."
+    },
+    {
+     "label": "Litter",
+     "text": "Females give birth to litters of six to twelve pups."
+    },
+    {
+     "label": "Pup size",
+     "text": "Each pup is about 14 to 17 centimetres long at birth."
+    }
+   ],
+   "src": "Life in the deep ocean"
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "The glowing belly may hide the shark’s silhouette from predators below, while the dark throat patch may mimic a small fish.",
+   "src": "Life in the deep ocean"
+  },
+  {
+   "type": "bullets",
+   "title": "Encounters with people",
+   "bullets": [
+    {
+     "term": "description",
+     "text": "The first scientific description of the species appeared in 1837, based on a specimen from Brazil."
+    },
+    {
+     "term": "bites",
+     "text": "They have bitten neoprene wetsuits and the bodies of long-distance swimmers in open water."
+    },
+    {
+     "term": "status",
+     "text": "The International Union for Conservation of Nature lists the species as least concern."
+    }
+   ],
+   "src": "Encounters with people"
+  },
+  {
+   "type": "quiz",
+   "question": "How does the cookiecutter shark remove flesh from its prey?",
+   "choices": [
+    "It swallows the prey whole",
+    "It twists its body while saw-like lower teeth carve out a plug",
+    "It uses its upper teeth to slice long strips",
+    "It waits for the prey to die and then scavenges"
+   ],
+   "answer": "The shark latches on with its lips and upper teeth, then twists its body while the saw-like lower teeth carve out a plug of flesh.",
+   "src": "How it cuts its prey"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The cookiecutter shark is small but takes circular bites from much larger animals.",
+    "It lives deep by day and rises toward the surface at night to feed.",
+    "It is listed as least concern and is not targeted by fisheries."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:02:27",
+  "tries": 1
+ }
+}

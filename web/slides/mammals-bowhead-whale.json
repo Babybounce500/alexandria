@@ -1,0 +1,200 @@
+{
+ "v": 1,
+ "id": "mammals-bowhead-whale",
+ "title": "Bowhead Whale",
+ "hook": "Some bowhead whales live more than two centuries, making them among the longest-lived mammals known.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "fourteen to eighteen metres",
+     "label": "adult body length"
+    },
+    {
+     "value": "seventy-five to one hundred tonnes",
+     "label": "adult body weight"
+    },
+    {
+     "value": "three hundred and fifty",
+     "label": "baleen plates on each side"
+    },
+    {
+     "value": "four metres",
+     "label": "length of each baleen plate"
+    },
+    {
+     "value": "half a metre",
+     "label": "blubber thickness"
+    },
+    {
+     "value": "two hundred years",
+     "label": "possible lifespan"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Body and baleen",
+   "items": [
+    {
+     "label": "Body size",
+     "text": "Adults measure fourteen to eighteen metres and weigh seventy-five to one hundred tonnes."
+    },
+    {
+     "label": "Head and jaw",
+     "text": "The head takes up about a third of the body and carries a strongly arched jawline."
+    },
+    {
+     "label": "Baleen plates",
+     "text": "Up to three hundred and fifty plates on each side, each reaching four metres long."
+    },
+    {
+     "label": "Baleen material",
+     "text": "Plates are made of keratin, the same protein as hair and nails."
+    },
+    {
+     "label": "Dorsal fin",
+     "text": "The whale has no dorsal fin, which helps it move beneath sea ice."
+    },
+    {
+     "label": "Blubber",
+     "text": "Blubber can reach half a metre thick, the thickest of any whale."
+    }
+   ],
+   "src": "Body and baleen"
+  },
+  {
+   "type": "process",
+   "title": "Feeding and movement",
+   "steps": [
+    {
+     "head": "Swim",
+     "text": "Bowheads swim slowly at two to five kilometres per hour with mouths partly open."
+    },
+    {
+     "head": "Filter",
+     "text": "Water flows in at the front and out at the sides while prey stays on the baleen."
+    },
+    {
+     "head": "Eat",
+     "text": "A single whale may eat more than a hundred kilograms of prey in a day."
+    },
+    {
+     "head": "Dive",
+     "text": "They dive for up to forty minutes and reach depths of two hundred metres."
+    },
+    {
+     "head": "Travel",
+     "text": "They travel in small groups and follow the shifting edge of the sea ice."
+    }
+   ],
+   "src": "Feeding and movement"
+  },
+  {
+   "type": "bullets",
+   "title": "Ice and voice",
+   "bullets": [
+    {
+     "term": "Ice",
+     "text": "The bowhead uses its broad head to push up through ice and create breathing holes."
+    },
+    {
+     "term": "Voice",
+     "text": "Bowheads produce calls, moans and songs that can travel for kilometres."
+    },
+    {
+     "term": "Songs",
+     "text": "They sing most in winter and their songs change from year to year."
+    }
+   ],
+   "src": "Ice and voice"
+  },
+  {
+   "type": "timeline",
+   "title": "Age and reproduction",
+   "events": [
+    {
+     "when": "nineteenth century",
+     "what": "Harpoon tips made of stone and metal date from this period."
+    },
+    {
+     "when": "late twentieth and early twenty-first centuries",
+     "what": "Whales caught with embedded harpoon tips from the nineteenth century."
+    },
+    {
+     "when": "beyond two hundred years",
+     "what": "Analysis of eye lens proteins suggests some individuals lived this long."
+    },
+    {
+     "when": "thirteen to fourteen months",
+     "what": "Pregnancy lasts about this long before a single calf is born."
+    },
+    {
+     "when": "spring",
+     "text": "Calves are usually born in spring."
+    },
+    {
+     "when": "six months to a year",
+     "what": "Calves nurse on rich milk for this period."
+    },
+    {
+     "when": "three to four years",
+     "what": "Females may calve only every three to four years."
+    }
+   ],
+   "src": "Age and reproduction"
+  },
+  {
+   "type": "bullets",
+   "title": "Hunting and protection",
+   "bullets": [
+    {
+     "term": "Commercial whaling",
+     "text": "Commercial whalers hunted bowheads from the sixteenth century."
+    },
+    {
+     "term": "Whale oil and baleen",
+     "text": "Whale oil lit lamps and baleen stiffened corsets and umbrella ribs."
+    },
+    {
+     "term": "International ban",
+     "text": "International commercial whaling ended in 1986."
+    },
+    {
+     "term": "Subsistence hunting",
+     "text": "Limited subsistence hunting by Indigenous communities continues under quota."
+    }
+   ],
+   "src": "Hunting and protection"
+  },
+  {
+   "type": "quiz",
+   "question": "Why do bowhead whale populations grow slowly?",
+   "choices": [
+    "They have many calves every year.",
+    "Females may calve only every three to four years.",
+    "They do not nurse their young.",
+    "Calves are born at twenty metres long."
+   ],
+   "answer": "Females give birth to a single calf and may calve only every three to four years, so populations grow slowly.",
+   "src": "Age and reproduction"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Bowheads are massive Arctic baleen whales with thick blubber and no dorsal fin.",
+    "They filter tiny crustaceans through long baleen plates and can live beyond two hundred years.",
+    "Commercial whaling reduced their stocks, and some populations remain threatened today."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:00:52",
+  "tries": 1
+ }
+}

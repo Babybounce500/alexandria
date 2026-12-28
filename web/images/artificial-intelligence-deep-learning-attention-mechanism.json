@@ -1,0 +1,57 @@
+{
+ "id": "artificial-intelligence-deep-learning-attention-mechanism",
+ "title": "Attention Mechanism",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T16:56:35Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/Attention_%28machine_learning%29",
+ "wikipediaTitle": "Attention (machine learning)",
+ "file": "File:Decoder self-attention with causal masking, detailed diagram.png",
+ "w": 960,
+ "h": 673,
+ "license": "CC BY 4.0",
+ "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Decoder_self-attention_with_causal_masking%2C_detailed_diagram.png/960px-Decoder_self-attention_with_causal_masking%2C_detailed_diagram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/7/72/Decoder_self-attention_with_causal_masking%2C_detailed_diagram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+ "usageTerms": "Creative Commons Attribution 4.0",
+ "author": "dvgodoy",
+ "credit": "https://github.com/dvgodoy/dl-visuals/?tab=readme-ov-file",
+ "description": "Illustrations for the Transformer, and attention mechanism. Decoder self-attention with causal masking, detailed diagram.",
+ "date": "2021-06-06",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: dvgodoy, CC BY 4.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:Decoder_self-attention_with_causal_masking,_detailed_diagram.png",
+ "origW": 1426,
+ "origH": 1000,
+ "mime": "image/png",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [
+  {
+   "file": "File:Encoder cross-attention, multiheaded version.png",
+   "w": 960,
+   "h": 774,
+   "license": "CC BY 4.0",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Encoder_cross-attention%2C_multiheaded_version.png/960px-Encoder_cross-attention%2C_multiheaded_version.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Encoder_cross-attention%2C_multiheaded_version.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "usageTerms": "Creative Commons Attribution 4.0",
+   "author": "dvgodoy",
+   "credit": "https://github.com/dvgodoy/dl-visuals/?tab=readme-ov-file",
+   "description": "Illustrations for the Transformer, and attention mechanism. Encoder cross-attention, multiheaded version.",
+   "date": "2021-06-06",
+   "attributionRequired": "true",
+   "attributionText": "Foto/Bild: dvgodoy, CC BY 4.0, via Wikimedia Commons",
+   "commonsUrl": "https://commons.wikimedia.org/wiki/File:Encoder_cross-attention,_multiheaded_version.png",
+   "origW": 1426,
+   "origH": 1150,
+   "mime": "image/png"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "File:Attention mechanism overview.svg",
+   "reason": "unter 400 px Breite",
+   "license": "CC BY-SA 4.0"
+  }
+ ]
+}

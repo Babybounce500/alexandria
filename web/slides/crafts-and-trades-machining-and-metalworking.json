@@ -1,0 +1,182 @@
+{
+ "v": 1,
+ "id": "crafts-and-trades-machining-and-metalworking",
+ "title": "Machining and Metalworking",
+ "hook": "Machining and metalworking shape metal into the parts that build machinery, vehicles, and buildings.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1800",
+     "label": "Henry Maudslay screw-cutting lathe around that time"
+    },
+    {
+     "value": "1810s",
+     "label": "Eli Whitney's arms factory and the milling machine"
+    },
+    {
+     "value": "1817",
+     "label": "Richard Roberts patented the planer"
+    }
+   ],
+   "narration": "Machine tools transformed metalworking during the Industrial Revolution. Henry Maudslay developed the screw-cutting lathe around 1800. The milling machine is associated with Eli Whitney's arms factory in the 1810s. Richard Roberts patented the planer in 1817."
+  },
+  {
+   "type": "timeline",
+   "title": "Historical development",
+   "events": [
+    {
+     "when": "prehistoric periods",
+     "what": "Humans first shape native copper and later smelt ores into bronze"
+    },
+    {
+     "when": "Iron Age",
+     "what": "Forge-based techniques shape heated metal into tools and weapons"
+    },
+    {
+     "when": "medieval and early modern periods",
+     "what": "Water-powered trip hammers expand iron production"
+    },
+    {
+     "when": "around 1800",
+     "what": "Henry Maudslay develops the screw-cutting lathe"
+    },
+    {
+     "when": "1817",
+     "what": "Richard Roberts patents the planer"
+    },
+    {
+     "when": "early 1950s",
+     "what": "Numerical control is developed in the United States"
+    }
+   ],
+   "src": "Historical development",
+   "narration": "Early metalworking dates to prehistoric periods when humans first shaped native copper. The Iron Age introduced forge-based techniques for tools and weapons. Henry Maudslay developed the screw-cutting lathe around 1800. Numerical control was developed in the United States in the early 1950s."
+  },
+  {
+   "type": "bullets",
+   "title": "Machining processes",
+   "bullets": [
+    {
+     "term": "Turning",
+     "text": "Turning is performed on a lathe, where the workpiece rotates against a stationary cutting tool."
+    },
+    {
+     "term": "Milling",
+     "text": "Milling uses a rotating multi-point cutter to remove material."
+    },
+    {
+     "term": "computer numerical control",
+     "text": "Modern machining frequently uses computer numerical control for complex parts."
+    }
+   ],
+   "src": "Machining processes",
+   "narration": "Machining removes material from a workpiece using a harder cutting tool. Turning is performed on a lathe. Milling uses a rotating multi-point cutter to remove material. Modern machining frequently uses computer numerical control."
+  },
+  {
+   "type": "bullets",
+   "title": "Forming and casting",
+   "bullets": [
+    {
+     "term": "Forging",
+     "text": "Forging uses compressive forces, delivered by hammers or presses, to shape heated metal."
+    },
+    {
+     "term": "Die casting",
+     "text": "Die casting injects molten metal under pressure into reusable metal molds."
+    },
+    {
+     "term": "Investment casting",
+     "text": "Investment casting, also known as lost-wax casting, creates intricate components."
+    }
+   ],
+   "src": "Forming and casting",
+   "narration": "Forging uses compressive forces, delivered by hammers or presses, to shape heated metal. Die casting injects molten metal under pressure into reusable molds. Investment casting, also known as lost-wax casting, creates intricate components. Sand casting suits large or complex parts."
+  },
+  {
+   "type": "bullets",
+   "title": "Joining and surface treatment",
+   "bullets": [
+    {
+     "term": "Brazing",
+     "text": "Brazing and soldering join materials with a lower-melting-point filler."
+    },
+    {
+     "term": "Anodizing",
+     "text": "Anodizing thickens the natural oxide layer on aluminum."
+    },
+    {
+     "term": "Heat treatment",
+     "text": "Heat treatment, including annealing, quenching, and tempering, alters the microstructure."
+    }
+   ],
+   "src": "Joining and surface treatment",
+   "narration": "Joining processes assemble metal parts into larger structures. Brazing and soldering join materials with a lower-melting-point filler. Anodizing thickens the natural oxide layer on aluminum. Heat treatment alters the microstructure and mechanical properties of steel."
+  },
+  {
+   "type": "list",
+   "title": "Materials and tooling",
+   "items": [
+    {
+     "label": "Ferrous metals",
+     "text": "Ferrous metals, including carbon steel and cast iron, dominate structural applications."
+    },
+    {
+     "label": "Non-ferrous metals",
+     "text": "Non-ferrous metals such as aluminum and titanium are selected for light weight."
+    },
+    {
+     "label": "Tool steels",
+     "text": "Tool steels are engineered for hardness and wear resistance."
+    }
+   ],
+   "src": "Materials and tooling",
+   "narration": "Ferrous metals, including carbon steel and cast iron, dominate structural applications. Non-ferrous metals such as aluminum and titanium are selected for light weight. Tool steels are engineered for hardness and wear resistance. Machine tools consist of several components."
+  },
+  {
+   "type": "bullets",
+   "title": "Safety and environmental considerations",
+   "bullets": [
+    {
+     "term": "Machine guarding",
+     "text": "Machine guarding, personal protective equipment, and ventilation are standard controls."
+    },
+    {
+     "term": "swarf",
+     "text": "Waste streams include metal chips and swarf, used cutting fluids, and slag."
+    },
+    {
+     "term": "high-efficiency motors",
+     "text": "Energy use is reduced by high-efficiency motors, regenerative drives, and process optimization."
+    }
+   ],
+   "src": "Safety and environmental considerations",
+   "narration": "Metalworking presents hazards from moving machinery, sharp tools, hot metal, and noise. Machine guarding and ventilation are standard controls in shops. Chips are often collected and recycled as scrap metal. Energy consumption is significant in melting, forming, and machining."
+  },
+  {
+   "type": "quiz",
+   "question": "In machining, what is swarf?",
+   "answer": "Metal chips and waste, often collected and recycled as scrap metal.",
+   "src": "Safety and environmental considerations",
+   "narration": "In machining, swarf is waste produced during cutting. Metal chips are often collected and recycled as scrap metal. Used fluids may be filtered, treated, or disposed of according to environmental regulations."
+  },
+  {
+   "type": "summary",
+   "title": "Machining and metalworking",
+   "points": [
+    "Machining removes material to reach precise dimensions.",
+    "Forging, casting, and rolling reshape metal without cutting.",
+    "Surface treatment and heat treatment improve metal properties."
+   ],
+   "narration": "Machining and metalworking shape metals into parts, tools, and structures. Machining removes material with machine tools to reach precise dimensions. Surface treatment and heat treatment improve corrosion resistance and wear resistance."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:42",
+  "tries": 1
+ }
+}

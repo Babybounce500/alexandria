@@ -1,0 +1,27 @@
+{
+ "id": "science-fiction-and-fantastic-literature-the-machine-stops",
+ "title": "The Machine Stops",
+ "path": [
+  "Science Fiction and Fantastic Literature",
+  "Works",
+  "The Machine Stops"
+ ],
+ "tier": "normal",
+ "markdown": "The Machine Stops is a science fiction novella by E. M. Forster, first published in 1909 in The Oxford and Cambridge Review. It describes a future in which humanity lives in isolated underground cells, every bodily need met by a vast automated network called the Machine, while direct contact with other people and the earth's surface is rare and feared. The story is an early warning about technological dependence and social withdrawal.\n\n## The world under the Machine\n\nIn Forster's future, people live in hexagonal rooms, each with buttons that summon food, music, clothing and conversation through tubes and wires. The surface of the earth is uninhabitable air, and no one goes outside. The Machine provides light, heat and communication, and its Book of the Machine contains instructions for every act of daily life. To question the Machine is heresy, and to touch another person is strange and almost obscene. Forster imagines a civilisation that has traded freedom for comfort, and comfort for immobility.\n\n## Vashti and Kuno\n\nThe story follows Vashti, a lecturer who lives in a room in what was once England, and her son Kuno, who lives elsewhere in the same system. Vashti travels by airship to visit him because Kuno asks to see her face to face, a request she finds disturbing. Kuno confesses that he has been to the surface, that he has seen the stars and felt the wind, and that he believes the Machine is failing. Vashti dismisses him as a rebel and returns to her room, where she continues to give talks to audiences she cannot see.\n\n## The breakdown\n\nThe Machine begins to fail in small ways: music stops, rooms grow cold, and the air turns foul. People gather in public rooms to hear the Machine hum, treating its noise as a kind of prayer. When the system collapses completely, the underground population has no skills to feed itself, warm itself or leave its cells. Vashti and Kuno meet briefly as the lights go out, and both die among the ruins of a world they no longer know how to inhabit. Forster makes the end physical as well as social: the humans cannot survive without the apparatus that replaced their own bodies.\n\n## Print history and influence\n\nForster wrote the story in 1909, at a time when the telephone, the telegraph and centralised power grids were new. It appeared in The Oxford and Cambridge Review and was later collected in The Eternal Moment and Other Stories in 1928. The tale has been reprinted in many science fiction anthologies and adapted for stage and radio. Readers have compared its image of isolated people communicating through screens to later dystopias, though Forster's target is less a political state than a habit of mind: the preference for a mediated image over a present person.",
+ "related": [
+  "The Time Machine",
+  "Sultana's Dream",
+  "We (Novel)",
+  "Brave New World",
+  "The Hitchhiker's Guide to the Galaxy"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/work-text",
+ "created": "2026-12-27 23:49:15",
+ "gate_problems": []
+}

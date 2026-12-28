@@ -1,0 +1,179 @@
+{
+ "v": 1,
+ "id": "scientific-instruments-kipps-apparatus",
+ "title": "Kipp's Apparatus",
+ "hook": "Kipp's apparatus is a glass laboratory instrument for making a small gas on demand from a solid and a liquid without heating",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Kipp's Apparatus",
+   "text": "Kipp's apparatus is a glass laboratory instrument for making a small gas on demand from a solid and a liquid without heating",
+   "src": "",
+   "narration": "Kipp's apparatus is a glass laboratory instrument for making a small gas on demand from a solid and a liquid without heating. It was introduced in the Netherlands around 1844."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Kipp's",
+     "text": "Kipp's apparatus is a glass laboratory instrument for making a small gas on demand from a solid and a liquid without heating"
+    },
+    {
+     "term": "Netherlands",
+     "text": "It was introduced in the Netherlands around 1844"
+    },
+    {
+     "term": "stopcock",
+     "text": "A stopcock lets the user start and stop the reaction whenever needed"
+    }
+   ],
+   "src": "",
+   "narration": "Kipp's apparatus is a glass laboratory instrument for making a small gas on demand from a solid and a liquid without heating. It was introduced in the Netherlands around 1844."
+  },
+  {
+   "type": "bullets",
+   "title": "Glass chambers and a stopcock",
+   "bullets": [
+    {
+     "term": "instrument",
+     "text": "The instrument has three stacked glass sections"
+    },
+    {
+     "term": "section",
+     "text": "The top section is a bulb with a long tube that reaches down into the middle section"
+    },
+    {
+     "term": "perforated",
+     "text": "The middle section holds the solid, usually lumps of zinc or marble, on a perforated shelf"
+    },
+    {
+     "term": "hydrochloric",
+     "text": "The bottom section holds the liquid, commonly dilute hydrochloric acid or sulfuric acid"
+    }
+   ],
+   "src": "Glass chambers and a stopcock",
+   "narration": "The instrument has three stacked glass sections. The top section is a bulb with a long tube that reaches down into the middle section. The middle section holds the solid, usually lumps of zinc or marble, on a perforated shelf."
+  },
+  {
+   "type": "bullets",
+   "title": "The reaction inside",
+   "bullets": [
+    {
+     "term": "insoluble",
+     "text": "The solid must be insoluble in water and able to react with the acid to release a gas"
+    },
+    {
+     "term": "Zinc",
+     "text": "Zinc with dilute hydrochloric acid yields hydrogen gas and zinc chloride"
+    },
+    {
+     "term": "Marble",
+     "text": "Marble or limestone with acid yields carbon dioxide and calcium chloride"
+    },
+    {
+     "term": "Iron",
+     "text": "Iron filings with acid also produce hydrogen"
+    }
+   ],
+   "src": "The reaction inside",
+   "narration": "The solid must be insoluble in water and able to react with the acid to release a gas. Zinc with dilute hydrochloric acid yields hydrogen gas and zinc chloride."
+  },
+  {
+   "type": "bullets",
+   "title": "A Dutch invention and its spread",
+   "bullets": [
+    {
+     "term": "Petrus Jacobus Kipp",
+     "text": "Petrus Jacobus Kipp, a pharmacist and instrument maker in Delft, described the apparatus in 1844"
+    },
+    {
+     "term": "glassblowers",
+     "text": "He sold it through his workshop, and glassblowers in other countries soon copied it"
+    },
+    {
+     "term": "Europe and North America",
+     "text": "By the late nineteenth century it appeared in chemistry teaching laboratories across Europe and North America"
+    },
+    {
+     "term": "Textbooks",
+     "text": "Textbooks of the period show it beside retorts and bell jars as standard equipment for preparing gases in small quantities"
+    }
+   ],
+   "src": "A Dutch invention and its spread",
+   "narration": "Petrus Jacobus Kipp, a pharmacist and instrument maker in Delft, described the apparatus in 1844. He sold it through his workshop, and glassblowers in other countries soon copied it."
+  },
+  {
+   "type": "bullets",
+   "title": "What it was used for",
+   "bullets": [
+    {
+     "term": "Teachers",
+     "text": "Teachers used it to fill gas jars with hydrogen or carbon dioxide for demonstrations of density, combustion and solubility"
+    },
+    {
+     "term": "Analytical",
+     "text": "Analytical chemists generated hydrogen to reduce metallic ores in test tubes, and carbon dioxide to test for carbonate minerals"
+    },
+    {
+     "term": "Because",
+     "text": "Because the flow could be paused, a lecturer could collect several samples from one charge of solid and acid"
+    },
+    {
+     "term": "temperature",
+     "text": "The apparatus worked best with reactions that proceed at room temperature and stop cleanly when the acid is withdrawn"
+    }
+   ],
+   "src": "What it was used for",
+   "narration": "Teachers used it to fill gas jars with hydrogen or carbon dioxide for demonstrations of density, combustion and solubility. Analytical chemists generated hydrogen to reduce metallic ores in test tubes, and carbon dioxide to test for carbonate minerals."
+  },
+  {
+   "type": "bullets",
+   "title": "Successors and decline",
+   "bullets": [
+    {
+     "term": "Kipp's",
+     "text": "From the early twentieth century, compressed gas cylinders gradually replaced Kipp's apparatus in many laboratories"
+    },
+    {
+     "term": "assembling",
+     "text": "A cylinder gives an immediate flow without assembling glassware, and it can supply gases that the apparatus cannot make safely"
+    },
+    {
+     "term": "Small",
+     "text": "Small plastic gas-generation kits later took over some teaching roles"
+    },
+    {
+     "term": "collections",
+     "text": "The apparatus survives today mainly in historic chemistry collections and in schools that still demonstrate gas preparation by hand"
+    }
+   ],
+   "src": "Successors and decline",
+   "narration": "From the early twentieth century, compressed gas cylinders gradually replaced Kipp's apparatus in many laboratories. A cylinder gives an immediate flow without assembling glassware, and it can supply gases that the apparatus cannot make safely."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: Petrus Jacobus Kipp, a pharmacist and instrument maker in Delft, described the apparatus in ____.",
+   "answer": "1844 - Petrus Jacobus Kipp, a pharmacist and instrument maker in Delft, described the apparatus in 1844",
+   "src": "A Dutch invention and its spread",
+   "narration": "Petrus Jacobus Kipp, a pharmacist and instrument maker in Delft, described the apparatus in 1844. He sold it through his workshop, and glassblowers in other countries soon copied it."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Kipp's apparatus is a glass laboratory instrument for making a small gas on demand from a solid and a liquid without heating",
+    "The instrument has three stacked glass sections",
+    "The solid must be insoluble in water and able to react with the acid to release a gas"
+   ],
+   "narration": "Kipp's apparatus is a glass laboratory instrument for making a small gas on demand from a solid and a liquid without heating. It was introduced in the Netherlands around 1844."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-27 21:44:15",
+  "tries": 3
+ }
+}

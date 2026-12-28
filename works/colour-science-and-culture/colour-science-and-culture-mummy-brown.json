@@ -1,0 +1,25 @@
+{
+ "id": "colour-science-and-culture-mummy-brown",
+ "title": "Mummy Brown",
+ "path": [
+  "Colour: Science and Culture",
+  "Pigments and Dyes",
+  "Mummy Brown"
+ ],
+ "tier": "normal",
+ "markdown": "Mummy Brown is a brown pigment once made by grinding Egyptian human and animal mummies with pitch and myrrh. It was sold to artists from the sixteenth century until the early twentieth century. The pigment was valued for its transparency and warm tone, though its composition made it controversial even in its own time.\n\n## Colour from the dead\n\nThe pigment was made from mummified bodies excavated in Egypt, ground into powder and mixed with a binding medium such as pitch or myrrh. It produced a transparent brown useful for shadows and glazes in oil painting. Artists could buy it ready-made from colourmen, the merchants who supplied paints and materials. The practice drew on a long European habit of using mummies as medicine, but here the bodies were turned into colour instead of cures. Supplies were never steady, because the number of mummies reaching Europe depended on trade and excavation.\n\n## Who used it\n\nThe Pre-Raphaelite painters used Mummy Brown in the nineteenth century. Edward Burne-Jones is recorded as having bought tubes of the colour, and he later buried his supply after learning what it contained. Lawrence Alma-Tadema also used it, according to accounts of his studio practice. The pigment appears in lists of artists' materials from the eighteenth century, when it was already an established, if unusual, item in colourmen's shops. Its transparency made it suitable for laying thin glazes over underpaintings, a technique that builds depth without hiding the layers beneath.\n\n## Objections and decline\n\nSome artists objected to the pigment on moral grounds once they learned its origin. Burne-Jones's wife reported that he insisted on interring his remaining tubes in the garden. The supply also faltered as genuine Egyptian mummies became harder to obtain and as the trade in antiquities came under tighter control. By the early twentieth century manufacturers had replaced it with earth pigments and synthetic browns that imitated the colour without using human remains. The pigment is no longer sold by reputable artists' colourmen.\n\n## What survives\n\nPaintings that contain Mummy Brown cannot easily be identified by eye, because the colour looks like other transparent browns. Scientific analysis of paint samples can sometimes detect traces consistent with organic material from mummified tissue, though such tests are not routine. The pigment is mentioned in artists' manuals and in the correspondence of nineteenth-century painters, which preserves the memory of its use. Museums that hold works by Burne-Jones and Alma-Tadema sometimes discuss the material in their catalogues, but few paintings are labelled as containing it.\n\n## The story today\n\nMummy Brown is now cited as an example of how artists' materials have drawn on human remains, and it appears in books about the history of colour. Its story is sometimes repeated with details that cannot be checked, such as claims that entire mummies were shipped in bulk to London colourmen. The pigment belongs to a wider history in which Egyptian antiquities were treated as raw material for European industry and art. Modern artists who want a similar colour use synthetic iron oxides or other earth pigments.",
+ "related": [
+  "Fayum Mummy Portraits",
+  "Tarim Mummies",
+  "Ochre",
+  "Indian Yellow",
+  "Scheele's Green"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/curiosity-legend",
+ "created": "2026-12-27 22:01:31",
+ "gate_problems": []
+}

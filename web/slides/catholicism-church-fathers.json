@@ -1,0 +1,173 @@
+{
+ "v": 1,
+ "id": "catholicism-church-fathers",
+ "title": "Church Fathers",
+ "hook": "The Church Fathers were early Christian theologians whose writings shaped doctrine and liturgy.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "Church Fathers in brief",
+   "facts": [
+    {
+     "value": "325",
+     "label": "Athanasius defended the Trinity at Nicaea in 325"
+    },
+    {
+     "value": "Vulgate",
+     "label": "Jerome produced the Vulgate"
+    },
+    {
+     "value": "Hexapla",
+     "label": "Origen produced the Hexapla"
+    }
+   ],
+   "narration": "Athanasius defended the doctrine of the Trinity against Arianism at the First Council of Nicaea in 325. Origen produced the Hexapla, a critical edition of the Old Testament in multiple versions. Jerome translated the Bible into Latin, producing the Vulgate, and wrote extensive commentaries."
+  },
+  {
+   "type": "definition",
+   "title": "Patristic period and historical context",
+   "term": "Arianism",
+   "text": "Arianism was one of the movements deemed heretical and opposed in treatises by Christian writers.",
+   "example": "Treatises also opposed Gnosticism and Pelagianism.",
+   "src": "Patristic period and historical context",
+   "narration": "The era of the Church Fathers spans roughly from the first century to the eighth century. Christian writers produced apologetic works, commentaries on scripture, and treatises against movements such as Gnosticism, Arianism, and Pelagianism. The movements were deemed heretical."
+  },
+  {
+   "type": "bullets",
+   "title": "Greek Fathers",
+   "bullets": [
+    {
+     "term": "Origen",
+     "text": "Origen of Alexandria developed allegorical methods of scriptural interpretation."
+    },
+    {
+     "term": "Irenaeus",
+     "text": "Irenaeus composed Against Heresies, a systematic refutation of Gnostic teachings."
+    },
+    {
+     "term": "Cappadocian Fathers",
+     "text": "The Cappadocian Fathers refined Trinitarian terminology and monastic rules."
+    }
+   ],
+   "src": "Greek Fathers",
+   "narration": "Among the most influential Greek-speaking Fathers are Ignatius of Antioch, Irenaeus of Lyons, and Origen of Alexandria. Irenaeus composed Against Heresies, a systematic refutation of Gnostic teachings. The Cappadocian Fathers refined Trinitarian terminology and monastic rules."
+  },
+  {
+   "type": "bullets",
+   "title": "Latin Fathers",
+   "bullets": [
+    {
+     "term": "Augustine of Hippo",
+     "text": "Augustine of Hippo authored Confessions and City of God and shaped Western doctrines of grace."
+    },
+    {
+     "term": "Jerome",
+     "text": "Jerome translated the Bible into Latin, producing the Vulgate."
+    },
+    {
+     "term": "Ambrose of Milan",
+     "text": "Ambrose of Milan introduced antiphonal chanting into the Western liturgy."
+    }
+   ],
+   "src": "Latin Fathers",
+   "narration": "Latin-speaking Fathers include Tertullian, Cyprian of Carthage, Ambrose of Milan, and Jerome. Augustine of Hippo authored Confessions and City of God. Jerome translated the Bible into Latin, producing the Vulgate."
+  },
+  {
+   "type": "compare",
+   "title": "Syriac and other Eastern traditions",
+   "columns": [
+    {
+     "head": "Syriac",
+     "points": [
+      "Ephrem the Syrian wrote hymns and commentaries in Syriac",
+      "Isaac of Nineveh and Jacob of Serugh were also Syriac Fathers"
+     ]
+    },
+    {
+     "head": "Armenian",
+     "points": [
+      "Mesrop Mashtots created the Armenian alphabet",
+      "Gregory the Illuminator is recognized in this tradition"
+     ]
+    }
+   ],
+   "src": "Syriac and other Eastern traditions",
+   "narration": "Syriac Christianity produced Fathers such as Ephrem the Syrian, Isaac of Nineveh, and Jacob of Serugh. Ephrem wrote hymns and commentaries in Syriac that combined theological instruction with poetic expression. The Armenian tradition recognizes Mesrop Mashtots, who created the Armenian alphabet."
+  },
+  {
+   "type": "bullets",
+   "title": "Criteria and recognition",
+   "bullets": [
+    {
+     "term": "Father of the Church",
+     "text": "The designation Father of the Church emerged through sustained usage and acceptance."
+    },
+    {
+     "term": "Origen",
+     "text": "Origen is venerated in certain Eastern traditions but remains controversial in the West."
+    },
+    {
+     "term": "doctors of the Church",
+     "text": "The Catholic Church distinguishes the Fathers from later doctors of the Church."
+    }
+   ],
+   "src": "Criteria and recognition",
+   "narration": "The designation Father of the Church emerged through sustained usage and acceptance within Christian communities. The Catholic Church distinguishes the Fathers from later ecclesiastical writers and doctors of the Church. Origen is venerated in certain Eastern traditions but remains controversial in the West."
+  },
+  {
+   "type": "bullets",
+   "title": "Themes and literary forms",
+   "bullets": [
+    {
+     "term": "martyrologies",
+     "text": "Patristic literature encompasses apologetics, catecheses, homilies, letters, and martyrologies."
+    },
+    {
+     "term": "Trinity",
+     "text": "Common theological themes include the incarnation, the Trinity, and the nature of Christ."
+    },
+    {
+     "term": "Easter",
+     "text": "Many works were composed in response to controversies, such as the date of Easter."
+    }
+   ],
+   "src": "Themes and literary forms",
+   "narration": "Patristic literature encompasses apologetics, catecheses, homilies, letters, and martyrologies. Common theological themes include the incarnation, the Trinity, and the nature of Christ. Many works were composed in response to controversies, such as the date of Easter."
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "The Patrologia Latina and Patrologia Graeca were compiled in the nineteenth century.",
+   "src": "Legacy",
+   "narration": "The Church Fathers provided the doctrinal vocabulary and canonical foundations for later ecumenical councils. Editions such as the Patrologia Latina and Patrologia Graeca made patristic texts widely available to scholars. Modern critical editions continue to be produced by academic projects."
+  },
+  {
+   "type": "quiz",
+   "question": "Which Father produced the Hexapla?",
+   "choices": [
+    "Origen",
+    "Jerome",
+    "Irenaeus"
+   ],
+   "answer": "Origen produced the Hexapla, a critical edition of the Old Testament in multiple versions.",
+   "src": "Greek Fathers",
+   "narration": "The question asks which Father produced the Hexapla. Origen of Alexandria developed allegorical methods of scriptural interpretation. Jerome, by contrast, translated the Bible into Latin."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Church Fathers shaped doctrine, liturgy, and ecclesiastical organization.",
+    "Augustine of Hippo shaped Western doctrines of grace and original sin.",
+    "The Patrologia Latina and Patrologia Graeca made patristic texts widely available."
+   ],
+   "narration": "The Church Fathers shaped doctrine, liturgy, and ecclesiastical organization. Augustine of Hippo shaped Western doctrines of grace and original sin. The Patrologia Latina and Patrologia Graeca made patristic texts widely available."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:35:11",
+  "tries": 1
+ }
+}

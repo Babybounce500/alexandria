@@ -1,0 +1,179 @@
+{
+ "v": 1,
+ "id": "biology-and-nature-paleontology",
+ "title": "Paleontology",
+ "hook": "Paleontology studies ancient life by examining fossils, their origins, and their environments.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "Steno",
+     "label": "Nicolas Steno linked fossilized objects to organic remains"
+    },
+    {
+     "value": "Cuvier",
+     "label": "Georges Cuvier demonstrated that fossils represented extinct species"
+    },
+    {
+     "value": "Holocene",
+     "label": "Paleontology covers life that existed before the Holocene epoch"
+    }
+   ],
+   "narration": "The facts below place the field in history. Nicolas Steno linked fossilized objects to organic remains. Georges Cuvier demonstrated that fossils represented extinct species. Paleontology covers life that existed before the Holocene epoch."
+  },
+  {
+   "type": "bullets",
+   "title": "History of the discipline",
+   "bullets": [
+    {
+     "term": "Steno",
+     "text": "Nicolas Steno established principles linking fossilized objects to organic remains."
+    },
+    {
+     "term": "Cuvier",
+     "text": "Georges Cuvier demonstrated that fossils represented extinct species."
+    },
+    {
+     "term": "Darwin",
+     "text": "Charles Darwin provided a framework for interpreting fossil succession as evidence of descent."
+    }
+   ],
+   "src": "History of the discipline",
+   "narration": "Early observations of fossils date to classical antiquity. Nicolas Steno established principles linking fossilized objects to organic remains. Georges Cuvier demonstrated that fossils represented extinct species. Charles Darwin provided a framework for interpreting fossil succession as evidence of descent."
+  },
+  {
+   "type": "bullets",
+   "title": "Fossilization and preservation",
+   "bullets": [
+    {
+     "term": "mineralization",
+     "text": "Most fossils form when hard parts are buried by sediment and undergo mineralization."
+    },
+    {
+     "term": "carbonization",
+     "text": "Other preservation modes include carbonization, in which organic material leaves a thin carbon film."
+    },
+    {
+     "term": "Trace fossils",
+     "text": "Trace fossils record biological activity and include footprints, burrows, and coprolites."
+    }
+   ],
+   "src": "Fossilization and preservation",
+   "narration": "Fossils are the preserved remains or traces of organisms from past geological periods. Most fossils form when hard parts are buried by sediment and undergo mineralization. Other preservation modes include carbonization, in which organic material leaves a thin carbon film. Trace fossils record biological activity and include footprints, burrows, and coprolites."
+  },
+  {
+   "type": "list",
+   "title": "Major subdisciplines",
+   "items": [
+    {
+     "label": "Vertebrate paleontology",
+     "text": "Vertebrate paleontology concerns animals with backbones, including fish, amphibians, reptiles, birds, and mammals."
+    },
+    {
+     "label": "Invertebrate paleontology",
+     "text": "Invertebrate paleontology covers animals without backbones, such as mollusks, arthropods, echinoderms, and corals."
+    },
+    {
+     "label": "Micropaleontology",
+     "text": "Micropaleontology examines microscopic fossils, particularly foraminifera and radiolarians."
+    },
+    {
+     "label": "Paleoecology",
+     "text": "Paleoecology reconstructs ancient ecosystems, while taphonomy investigates what happens after death."
+    }
+   ],
+   "src": "Major subdisciplines",
+   "narration": "Vertebrate paleontology concerns animals with backbones, including fish, amphibians, reptiles, birds, and mammals. Invertebrate paleontology covers animals without backbones. Micropaleontology examines microscopic fossils, particularly foraminifera and radiolarians. Paleoecology reconstructs ancient ecosystems."
+  },
+  {
+   "type": "bullets",
+   "title": "Methods and dating",
+   "bullets": [
+    {
+     "term": "Relative dating",
+     "text": "Relative dating uses the principle of superposition to establish whether one layer is older."
+    },
+    {
+     "term": "Absolute dating",
+     "text": "Absolute dating relies on radiometric techniques applied to igneous rocks."
+    },
+    {
+     "term": "computed tomography",
+     "text": "In recent decades, computed tomography scanning has supplemented traditional morphological work."
+    }
+   ],
+   "src": "Methods and dating",
+   "narration": "Paleontologists collect fossils from sedimentary rock outcrops, quarries, and borehole cores. Relative dating uses the principle of superposition to establish whether one layer is older. Absolute dating relies on radiometric techniques applied to igneous rocks. In recent decades, computed tomography scanning has supplemented traditional morphological work."
+  },
+  {
+   "type": "bullets",
+   "title": "Evolution and extinction",
+   "bullets": [
+    {
+     "term": "major transitions",
+     "text": "The fossil record documents major transitions in the history of life, including the colonization of land."
+    },
+    {
+     "term": "mass extinction events",
+     "text": "The fossil record also records mass extinction events in which a large proportion of species disappeared."
+    },
+    {
+     "term": "theropod dinosaurs",
+     "text": "The origin of birds from theropod dinosaurs is recorded in the fossil record."
+    }
+   ],
+   "src": "Evolution and extinction",
+   "narration": "The fossil record documents major transitions in the history of life. It also records mass extinction events in which a large proportion of species disappeared. The origin of birds from theropod dinosaurs is recorded in the fossil record. Fossil evidence also shows patterns of stasis and gradual change."
+  },
+  {
+   "type": "bullets",
+   "title": "Society and applications",
+   "bullets": [
+    {
+     "term": "biostratigraphy",
+     "text": "Paleontology contributes to biostratigraphy, helping geologists correlate rock layers."
+    },
+    {
+     "term": "climate change",
+     "text": "It informs understanding of climate change by revealing how ecosystems responded to past shifts."
+    },
+    {
+     "term": "fossils",
+     "text": "The collection and trade of fossils are regulated in many countries to protect important sites."
+    }
+   ],
+   "src": "Society and applications",
+   "narration": "Paleontology contributes to biostratigraphy, helping geologists correlate rock layers and locate natural resources. It informs understanding of climate change by revealing how ecosystems responded to past shifts in temperature. Public engagement occurs through museum exhibitions, fossil parks, and popular science. The collection and trade of fossils are regulated in many countries."
+  },
+  {
+   "type": "quiz",
+   "question": "Micropaleontology examines which kind of fossils?",
+   "choices": [
+    "microscopic fossils",
+    "trace fossils",
+    "fossil plants"
+   ],
+   "answer": "Micropaleontology examines microscopic fossils, particularly foraminifera and radiolarians.",
+   "src": "Major subdisciplines",
+   "narration": "Micropaleontology examines microscopic fossils, particularly foraminifera and radiolarians. Trace fossils record biological activity, including footprints and burrows. Paleobotany studies fossil plants, including spores, pollen, leaves, and wood."
+  },
+  {
+   "type": "summary",
+   "title": "Key takeaways",
+   "points": [
+    "Paleontology studies life that existed before the Holocene epoch.",
+    "Fossils are preserved remains or traces of organisms from past geological periods.",
+    "Paleontology also informs understanding of climate change."
+   ],
+   "narration": "Paleontology studies life that existed before the Holocene epoch. Fossils are preserved remains or traces of organisms from past geological periods. Paleontology also informs understanding of climate change. The collection and trade of fossils are regulated to protect scientifically important sites."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:40",
+  "tries": 1
+ }
+}

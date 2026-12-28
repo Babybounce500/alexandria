@@ -1,0 +1,49 @@
+name: Propose a topic
+description: Suggest a new encyclopedia article (English)
+title: "[Topic] "
+labels: ["topic-proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please check first whether the topic already exists (search the site or `catalog.json`). Articles are in English.
+  - type: input
+    id: title
+    attributes:
+      label: Proposed article title
+      description: A neutral Wikipedia-style title, e.g. "Draisine"
+    validations:
+      required: true
+  - type: input
+    id: domain
+    attributes:
+      label: Domain
+      description: One of the domains in tools/taxonomy.js, e.g. "Middle Ages", or "new domain" with a reason
+    validations:
+      required: true
+  - type: dropdown
+    id: sensitive
+    attributes:
+      label: Sensitive topic?
+      description: Religion, medicine, law, finance, politics, violence. Such topics need extra human review.
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources you plan to use
+      description: Books, papers, official sites. Links are welcome; they must be real and opened by you.
+    validations:
+      required: false
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Confirmation
+      options:
+        - label: I will write the text with my own AI model and disclose that in the pull request.
+          required: true
+        - label: I will not copy text from Wikipedia or other sources.
+          required: true

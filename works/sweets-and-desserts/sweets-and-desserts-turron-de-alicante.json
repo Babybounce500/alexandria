@@ -1,0 +1,27 @@
+{
+ "id": "sweets-and-desserts-turron-de-alicante",
+ "title": "Turrón de Alicante",
+ "path": [
+  "Sweets and Desserts",
+  "Confectionery",
+  "Turrón de Alicante"
+ ],
+ "tier": "normal",
+ "markdown": "Turrón de Alicante is a hard almond nougat from the province of Alicante in southeastern Spain. It is made from whole blanched almonds bound with honey and sugar syrup, then stiffened with egg white. It is one of the two classic Spanish turrónes, alongside the softer turrón de Jijona, and it is a staple of Spanish Christmas tables.\n\n## Ingredients and texture\n\nThe defining ingredient is the Marcona almond, a round, plump variety grown around Alicante and valued for its mild, buttery flavour. The almonds are blanched to remove their skins and then toasted until golden. Honey, usually orange blossom or multifloral honey from the region, is heated with sugar to a hard-crack syrup. Egg white is whipped and folded into the hot syrup to trap air and bind the nuts. The mixture is poured into wooden frames, pressed flat, and left to cool into a rigid slab that snaps cleanly when broken.\n\n## How it is made\n\nAlicante turrón is cooked to a higher temperature than Jijona turrón, which is why it stays hard rather than becoming soft and paste-like. The syrup must reach the correct stage before the egg white is added, or the nougat will not set. Once the almonds are mixed in, the mass is spread into moulds and covered with a thin wafer of rice paper or hostia on top and bottom. The wafer keeps the sticky surface from adhering to wrapping paper. The blocks are cut by hand or machine and stored in dry conditions, because humidity softens the crisp texture.\n\n## History and protection\n\nHoney-and-nut sweets reached the Iberian Peninsula under Muslim rule, and confectioners in Jijona were making turrón by the sixteenth century. Alicante developed its own hard version using local Marcona almonds and regional honey. In 1991, Turrón de Alicante and Turrón de Jijona received a protected geographical indication, meaning that only nougat made in the designated area according to the traditional recipe may carry the name. The regulation sets minimum almond content and bans artificial colouring.\n\n## Christmas and trade\n\nTurrón de Alicante is sold in rigid rectangular blocks, often wrapped in clear cellophane and presented in decorative tins. Spanish families buy it in late autumn and serve it after the Christmas Eve meal, usually with a small glass of sweet wine. It is exported across Europe and Latin America, where it is associated with Spanish holiday customs. Because whole almonds make up more than half the finished weight, the price follows the almond harvest, and poor crops raise the cost for bakers and confectioners.",
+ "related": [
+  "Sweets and Desserts",
+  "Almond",
+  "Nougat",
+  "Christmas Tree",
+  "Spanish"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 23:33:29",
+ "gate_problems": []
+}

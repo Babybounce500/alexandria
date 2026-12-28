@@ -1,0 +1,23 @@
+{
+ "id": "fusion-and-advanced-energy-national-ignition-facility",
+ "title": "National Ignition Facility",
+ "path": [
+  "Fusion and Advanced Energy",
+  "National Ignition Facility"
+ ],
+ "tier": "normal",
+ "markdown": "The National Ignition Facility is a laser-driven fusion research centre at Lawrence Livermore National Laboratory in Livermore, California, about 65 kilometres east of San Francisco. It uses 192 powerful laser beams to compress a tiny capsule of hydrogen fuel until its nuclei fuse and release energy. In December 2022 it became the first laboratory experiment to produce more fusion energy than the laser energy delivered to the target.\n\n## Building the machine\n\nConstruction began in 1997 at Lawrence Livermore National Laboratory, and the facility was dedicated in 2009. It cost about 3.5 billion dollars and was designed to support the United States nuclear stockpile stewardship programme, which maintains weapons without underground testing. The laser occupies a building the size of a sports stadium. Its 192 beams start as a single low-energy pulse and are amplified through glass slabs until they carry roughly two megajoules of ultraviolet light. The target chamber is ten metres across and lined with concrete and boron-impregnated panels to absorb neutrons.\n\n## How the beams compress fuel\n\nThe facility uses inertial confinement fusion, in which fuel is squeezed so quickly that its own inertia holds it together long enough for reactions to occur. A capsule about two millimetres wide holds deuterium and tritium, two heavy forms of hydrogen. The lasers strike the inside walls of a small gold cylinder called a hohlraum, which converts the light into X-rays. Those X-rays heat the capsule surface, which blows outward and drives the remaining fuel inward at hundreds of kilometres per second. When the centre reaches about 100 million degrees Celsius, deuterium and tritium nuclei fuse into helium and release a neutron.\n\n## Ignition and what it means\n\nIgnition means that the fusion reactions release at least as much energy as the laser energy deposited in the fuel. On 5 December 2022, the facility delivered 2.05 megajoules of laser energy to a target and recorded 3.15 megajoules of fusion energy output. The experiment used a diamond capsule and a carefully shaped laser pulse to keep the implosion symmetrical. Repeating the result has proved difficult because tiny imperfections in the target or beam alignment can spoil the compression. The energy gain does not count the electricity needed to run the lasers, which is far greater than the laser output.\n\n## Stockpile stewardship and basic science\n\nCongress authorised the facility mainly to verify computer models of ageing nuclear weapons without full-scale explosions. Each shot creates conditions similar to those inside a detonating warhead, so physicists can study material behaviour under extreme pressure. The same shots also produce plasma, an ionised gas in which electrons separate from atomic nuclei, allowing researchers to test theories of matter at densities found in giant planets. Experiments are scheduled months in advance, and only a small fraction of shots attempt ignition.\n\n## Limits and the path ahead\n\nThe facility fires its lasers no more than once a day, because optics must be inspected and targets assembled by hand. A practical power plant would need many shots per minute and a way to capture the heat and neutrons for electricity. The facility does not generate power for the grid, and its lasers convert only a small fraction of input electricity into beam energy. Researchers continue to improve target quality and laser precision, but inertial confinement remains far from commercial energy production.",
+ "related": [
+  "Inertial confinement fusion",
+  "Nuclear fusion",
+  "Plasma (physics)",
+  "Magnetic confinement fusion"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/place",
+ "created": "2026-12-27 22:25:25",
+ "gate_problems": []
+}

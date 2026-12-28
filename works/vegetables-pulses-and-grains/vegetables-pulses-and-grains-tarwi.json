@@ -1,0 +1,26 @@
+{
+ "id": "vegetables-pulses-and-grains-tarwi",
+ "title": "Tarwi",
+ "path": [
+  "Vegetables, Pulses and Grains",
+  "Pulses and Grains",
+  "Tarwi"
+ ],
+ "tier": "normal",
+ "markdown": "Tarwi (*Lupinus mutabilis*) is a pulse grown in the Andes of Peru, Bolivia and Ecuador. Its seeds are rich in protein and oil, but they carry bitter alkaloids that must be washed away before eating. Farmers have cultivated it for thousands of years alongside potatoes and quinoa.\n\n## Appearance and growth\n\nTarwi is an annual herb that reaches about one to two metres in height. Its leaves are palmate, with several narrow leaflets spreading from a single point like fingers from a palm. The flowers form upright spikes and are blue, purple or white, depending on the variety. Each fertilised flower produces a hairy pod containing several flat, pale seeds. The plant grows well in cool, high-altitude fields where many other pulses fail, and it fixes nitrogen from the air through bacteria in nodules on its roots, leaving fertility in the soil for the next crop.\n\n## Bitter seeds and their preparation\n\nThe seeds contain alkaloids such as lupinine and sparteine, which make raw tarwi intensely bitter and toxic. Traditional preparation begins by boiling the seeds, then soaking them in running water or changing the water daily for several days until the bitterness disappears. After rinsing, the seeds are often toasted, ground into flour, or pressed for oil. The leftover cake can be fed to livestock once the alkaloids are removed. Some modern varieties have been bred with lower alkaloid levels, but they still require processing before they are safe to eat.\n\n## Place in Andean farming\n\nTarwi has been grown in the Andes for at least two thousand years, appearing in archaeological remains and in colonial accounts from the sixteenth century. It is commonly planted in rotation with potatoes, quinoa and maize, and its nitrogen-fixing roots reduce the need for manure or other inputs on poor mountain soils. Harvest takes place when the pods turn dry and rattle, after which the plants are pulled and threshed by hand. Because the crop tolerates frost and marginal land, it remains a food reserve in years when other harvests fail.\n\n## Food and tradition\n\nOnce the bitterness is removed, cooked tarwi has a firm texture and a nutty taste. It is eaten whole in soups and stews, ground into flour for breads and porridges, or pressed to yield cooking oil. In some communities the toasted seeds are sold as a snack. The crop has never been a major export, and most tarwi is still grown by smallholders for household use and local markets. Its high protein content has drawn research interest as a plant-based food source, though the labour of debittering limits its spread beyond the Andes.\n\n## Present status\n\nTarwi is not listed as threatened, but its cultivation has declined as farmers turn to more marketable crops such as the common bean and potato. Breeding programmes in Peru and Bolivia work on varieties with lower bitterness, higher yield and resistance to anthracnose, a fungal disease that can destroy the crop. Seed saving remains the usual practice, with farmers keeping part of each harvest for the next planting. Interest in underused Andean foods has brought tarwi to some urban restaurants and health-food shops, but it remains a minor pulse on the world stage.",
+ "related": [
+  "Chickpea",
+  "Common Bean",
+  "Broad Bean",
+  "Soybean",
+  "Amaranth Grain",
+  "Oca"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/species-nature",
+ "created": "2026-12-27 23:31:04",
+ "gate_problems": []
+}

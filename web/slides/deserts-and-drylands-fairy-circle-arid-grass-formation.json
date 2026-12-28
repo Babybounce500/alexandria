@@ -1,0 +1,156 @@
+{
+ "v": 1,
+ "id": "deserts-and-drylands-fairy-circle-arid-grass-formation",
+ "title": "Fairy Circle (Arid Grass Formation)",
+ "hook": "Bare circular patches in arid grassland can last for decades and appear and disappear over time.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "two to fifteen metres",
+     "label": "typical width across"
+    },
+    {
+     "value": "thirty to sixty years",
+     "label": "Namibian circles can persist"
+    },
+    {
+     "value": "Namibia",
+     "label": "Namib Desert location"
+    },
+    {
+     "value": "Western Australia",
+     "label": "Pilbara location near Newman"
+    },
+    {
+     "value": "sand termites",
+     "label": "one proposed cause"
+    }
+   ]
+  },
+  {
+   "type": "definition",
+   "title": "What counts as a fairy circle",
+   "term": "fairy circle",
+   "text": "A persistent, unvegetated disc in continuous grassy cover with sharply defined edges and no obvious central plant.",
+   "src": "What counts as a fairy circle"
+  },
+  {
+   "type": "process",
+   "title": "How the rings form",
+   "steps": [
+    {
+     "head": "Water competition",
+     "text": "Grass roots draw moisture from a wide area, leaving a bare gap where seedlings cannot establish."
+    },
+    {
+     "head": "Water runoff",
+     "text": "Water runs laterally from the bare centre to the grass at the edge, reinforcing the ring."
+    },
+    {
+     "head": "Termites",
+     "text": "Sand termites eat roots and clear vegetation around their nests, creating the bare disc."
+    },
+    {
+     "head": "Combined view",
+     "text": "Termites start the gap and vegetation patterns keep it open."
+    }
+   ],
+   "src": "How the rings form"
+  },
+  {
+   "type": "compare",
+   "title": "Cases in Namibia and Australia",
+   "columns": [
+    {
+     "head": "Namibia",
+     "points": [
+      "Narrow belt from Angola border to Northern Cape",
+      "Near Giribes and Kuiseb River valley",
+      "Persist thirty to sixty years",
+      "More uniform rings"
+     ]
+    },
+    {
+     "head": "Western Australia",
+     "points": [
+      "Near Newman in the Pilbara",
+      "Red clay soils rather than sand",
+      "More irregular in shape",
+      "Form where water runs off hard surface crusts"
+     ]
+    }
+   ],
+   "src": "Cases in Namibia and Australia"
+  },
+  {
+   "type": "bullets",
+   "title": "What researchers disagree about",
+   "bullets": [
+    {
+     "term": "termites",
+     "text": "Insects appear inside some Namibian circles but not others, and Australian circles lack the same termite species."
+    },
+    {
+     "term": "water competition",
+     "text": "Models reproduce spacing in simulations, but field soil moisture does not always match predictions."
+    },
+    {
+     "term": "debate",
+     "text": "Circles form slowly and remote sites make long-term observation difficult."
+    }
+   ],
+   "src": "What researchers disagree about"
+  },
+  {
+   "type": "callout",
+   "variant": "didyouknow",
+   "text": "Fairy circles are not caused by UFOs, meteorites or ancient rituals, and they are not a form of desertification.",
+   "src": "Common misunderstandings"
+  },
+  {
+   "type": "bullets",
+   "title": "Common misunderstandings",
+   "bullets": [
+    {
+     "term": "fairy rings",
+     "text": "Fairy circles are confused with fairy rings, which are produced by fungal mycelium and often show mushrooms at the edge."
+    },
+    {
+     "term": "toxin",
+     "text": "No consistent toxin has been found in fairy circles, so they are not signs of poisoned soil."
+    }
+   ],
+   "src": "Common misunderstandings"
+  },
+  {
+   "type": "quiz",
+   "question": "Why do researchers say no single cause explains every fairy circle?",
+   "choices": [
+    "Termites are found in all circles",
+    "Some circles lack termites and soil moisture does not always match water models",
+    "Fairy circles are caused by UFOs",
+    "All circles form in the same type of soil"
+   ],
+   "answer": "Termites appear inside some Namibian circles but not all, Australian circles lack the same termite species, and water-competition predictions do not always match field measurements.",
+   "src": "What researchers disagree about"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Fairy circles are bare, circular patches in arid grassland with taller grass at the edge.",
+    "Proposed causes include water competition, sand termites, or a combination of both.",
+    "Researchers disagree because evidence is mixed and long-term observation at remote sites is difficult."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:56:52",
+  "tries": 1
+ }
+}

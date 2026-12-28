@@ -1,0 +1,147 @@
+{
+ "v": 1,
+ "id": "crafts-and-trades-masonry-and-stonework",
+ "title": "Masonry and Stonework",
+ "hook": "Masonry joins stone, brick, and similar units with mortar to build walls, arches, and vaults.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Materials and units",
+   "src": "Materials and units",
+   "bullets": [
+    {
+     "term": "granite",
+     "text": "Natural stone includes granite, limestone, sandstone, marble, and slate."
+    },
+    {
+     "term": "Portland cement",
+     "text": "Modern formulations often add Portland cement to increase strength."
+    },
+    {
+     "term": "spalling",
+     "text": "A mortar harder than the stone or brick can cause spalling."
+    }
+   ],
+   "narration": "Natural stone includes granite, limestone, sandstone, marble, and slate, each selected for hardness and durability. Mortar traditionally consists of lime, sand, and water, while modern formulations often add Portland cement. The mortar must match the masonry unit, because a harder mortar can cause spalling."
+  },
+  {
+   "type": "compare",
+   "title": "Dressing and finishing stone",
+   "src": "Dressing and finishing stone",
+   "columns": [
+    {
+     "head": "Ashlar masonry",
+     "points": [
+      "The cut stone blocks have dressed beds and joints",
+      "The blocks are laid in regular courses"
+     ]
+    },
+    {
+     "head": "Rubble masonry",
+     "points": [
+      "The stones are irregular or roughly dressed",
+      "The mortar joints are wider"
+     ]
+    }
+   ],
+   "narration": "Stone dressing refers to the shaping of stone blocks before laying. Ashlar masonry uses cut stone blocks with dressed beds and joints laid in regular courses. Rubble masonry employs irregular or roughly dressed stones with wider mortar joints."
+  },
+  {
+   "type": "bullets",
+   "title": "Laying and bonding",
+   "src": "Laying and bonding",
+   "bullets": [
+    {
+     "term": "stretcher bond",
+     "text": "Common brick bonds include stretcher bond, English bond, and Flemish bond."
+    },
+    {
+     "term": "Dry-stone masonry",
+     "text": "Dry-stone masonry omits mortar entirely."
+    },
+    {
+     "term": "buttresses",
+     "text": "Walls are thickened or reinforced with buttresses, piers, or steel ties."
+    }
+   ],
+   "narration": "Masonry units are laid in courses with mortar spread on the bed and head joints. Common brick bonds include stretcher bond, English bond, and Flemish bond. Dry-stone masonry omits mortar entirely, relying on careful selection and interlocking of stones."
+  },
+  {
+   "type": "definition",
+   "title": "Arches, vaults, and structural forms",
+   "src": "Arches, vaults, and structural forms",
+   "term": "Voussoirs",
+   "text": "Voussoirs are the wedge-shaped stones or bricks of an arch.",
+   "example": "The masonry arch converts vertical loads into compression.",
+   "narration": "Masonry arches span openings by converting vertical loads into compressive forces along the curve. Voussoirs, the wedge-shaped stones or bricks of an arch, are cut so that their radial joints align with the center of the circle. Vaults extend the arch principle over rectangular or polygonal spaces."
+  },
+  {
+   "type": "bullets",
+   "title": "Tools and processes",
+   "src": "Tools and processes",
+   "bullets": [
+    {
+     "term": "trowel",
+     "text": "The trowel spreads mortar, while the level and plumb line check alignment."
+    },
+    {
+     "term": "point chisel",
+     "text": "The point chisel is used for roughing out blocks."
+    },
+    {
+     "term": "lewis holes",
+     "text": "Setting large stones may require lewis holes, lifting irons, or cranes."
+    }
+   ],
+   "narration": "Basic masonry tools include the trowel for spreading mortar, the level and plumb line for alignment, and the jointer for finishing mortar joints. Stoneworkers also use the point chisel, claw chisel, and mallet for roughing out blocks. Setting large stones may require lewis holes, lifting irons, cranes, or traditional sheer legs."
+  },
+  {
+   "type": "bullets",
+   "title": "Conservation and repair",
+   "src": "Conservation and repair",
+   "bullets": [
+    {
+     "term": "Repointing",
+     "text": "Repointing removes deteriorated mortar and replaces it with a compatible lime-based mortar."
+    },
+    {
+     "term": "stone indenting",
+     "text": "Cracked or spalled units may be repaired with stone indenting."
+    },
+    {
+     "term": "Replacement stone",
+     "text": "Replacement stone is ideally sourced from the original quarry."
+    }
+   ],
+   "narration": "Historic masonry conservation emphasizes matching original materials and techniques. Repointing removes deteriorated mortar and replaces it with a compatible lime-based mortar, avoiding hard cement mortars. Replacement stone is ideally sourced from the original quarry or a geologically similar deposit."
+  },
+  {
+   "type": "quiz",
+   "question": "The article says repointing should use what kind of mortar?",
+   "choices": [
+    "lime-based mortar",
+    "hard cement mortar",
+    "Portland cement mortar"
+   ],
+   "answer": "The answer is a compatible lime-based mortar, because hard cement mortars trap moisture and accelerate decay.",
+   "src": "Conservation and repair",
+   "narration": "This question checks the conservation principle. Repointing uses a compatible lime-based mortar. Hard cement mortars trap moisture and speed up the decay of adjacent stone or brick."
+  },
+  {
+   "type": "summary",
+   "title": "Masonry and Stonework",
+   "points": [
+    "Mortar must match the masonry unit, or stone or brick can be damaged.",
+    "Arches convert vertical loads into compression along the curve.",
+    "Conservation favors compatible lime-based mortar and replacement stone from the original quarry."
+   ],
+   "narration": "Masonry and stonework combine structural engineering with decorative surface treatment. Mortar must match the masonry unit, because a harder mortar can damage stone or brick. Conservation favors compatible lime-based mortar and replacement stone from the original quarry."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:24:42",
+  "tries": 1
+ }
+}

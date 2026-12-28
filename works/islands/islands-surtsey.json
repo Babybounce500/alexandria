@@ -1,0 +1,24 @@
+{
+ "id": "islands-surtsey",
+ "title": "Surtsey",
+ "path": [
+  "Islands",
+  "Nature Islands",
+  "Surtsey"
+ ],
+ "tier": "normal",
+ "markdown": "Surtsey is a volcanic island off the south coast of Iceland that rose from the sea in 1963. It lies about 32 kilometres from the mainland, near the Westman Islands, and was formed by an eruption that lasted nearly four years. Since 1965 it has been protected as a nature reserve, closed to ordinary visitors so scientists can watch how life colonises new land without human interference.\n\n## Birth from the sea\n\nThe eruption began on 14 November 1963, about 18 kilometres south-west of Heimaey, the largest island of the Westman Islands archipelago. A fishing crew first saw smoke rising from the water, and within days a new cone of ash and rock broke the surface. Explosions threw steam and fragments high into the air as magma met cold seawater, building the island in pulses. By June 1967, when the eruption ended, Surtsey covered about 2.7 square kilometres and stood 170 metres above sea level.\n\n## Shrinking shores\n\nWave action has worn the island down since the eruption stopped. Loose ash and tephra on the coast erode faster than the harder lava flows, and the shoreline has retreated by tens of metres in places. The island's area fell to about 1.4 square kilometres by the early 2020s. Scientists monitor the loss with aerial photographs and satellite images, and they estimate that only the most resistant parts may remain above water in several centuries.\n\n## Life arrives on its own\n\nThe first living things appeared within months of the eruption's end. Bacteria and moulds were found in samples taken in 1964, and vascular plants took root by 1965. Seabirds began nesting soon afterwards, and their droppings enriched the thin soil. By the early 2020s researchers had recorded more than 70 species of vascular plants and about 15 breeding bird species. Insects and spiders arrived on the wind or floating on driftwood, and each new species is logged in long-term studies.\n\n## A laboratory for scientists\n\nAccess is restricted to a small number of researchers who visit under permit from Iceland's Environment Agency. They walk set routes to avoid trampling fragile vegetation and leave no equipment behind unless it is part of an approved project. Studies track soil formation, plant succession and the arrival of invertebrates, creating one of the world's longest records of colonisation on sterile ground. The island is also a UNESCO World Heritage Site, listed in 2008 for its value to science.\n\n## Protection and limits\n\nIceland declared Surtsey a nature reserve in 1965, and landing without permission remains illegal. Tour boats may circle the island but cannot put passengers ashore. The rules exist to keep the island free of introduced species and human disturbance, so the record of natural arrival stays intact. Scientists continue to visit, but their work is shaped by the same restrictions that protect the island from casual use.",
+ "related": [
+  "Krakatoa Recolonisation",
+  "Island Biogeography",
+  "Whakaari / White Island",
+  "Westman Islands"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/place",
+ "created": "2026-12-27 19:41:07",
+ "gate_problems": []
+}

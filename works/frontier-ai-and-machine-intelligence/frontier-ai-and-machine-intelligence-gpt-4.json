@@ -1,0 +1,26 @@
+{
+ "id": "frontier-ai-and-machine-intelligence-gpt-4",
+ "title": "GPT-4",
+ "path": [
+  "Frontier AI and Machine Intelligence",
+  "GPT-4"
+ ],
+ "tier": "normal",
+ "markdown": "GPT-4 is a large language model developed by OpenAI, released to paying users in March 2023. It processes text and images as input and generates text as output, which makes it multimodal. The model predicts the next word in a sequence by drawing on patterns learned from vast amounts of text and code, then refined through human feedback.\n\n## Training and architecture\n\nOpenAI trained GPT-4 on Microsoft Azure supercomputers using thousands of Nvidia GPUs. The company has not disclosed the number of parameters, the training data mix, or the compute cost. The base model learned to predict the next token from internet text, books and code. After that, human testers ranked model answers, and reinforcement learning from human feedback adjusted the model so its replies better match instructions and safety rules. OpenAI reported that GPT-4 scored in the top ten percent on a simulated bar exam and performed well on several Advanced Placement tests. These benchmark results measure performance on fixed tasks, not general understanding.\n\n## Multimodal input and vision\n\nUnlike GPT-3.5, which accepted only text, GPT-4 can read images as well as words. A user can upload a photograph of a refrigerator's contents and ask what meals can be made, or paste a chart and request an explanation of its trend. The model converts image regions into visual tokens that the same transformer network processes alongside text tokens. This shared processing lets it describe a meme, read a handwritten note, or reason about a diagram. OpenAI initially limited image input to a small group of partners, citing privacy risks from facial recognition and the potential for the model to infer private details from photos.\n\n## Safety work and known failures\n\nBefore release, more than fifty experts in areas such as biosecurity and cybersecurity tested early versions for dangerous capabilities. OpenAI added filters that block instructions for self-harm, weapons and illicit acts, and the model refuses many requests to generate hate speech or sexual content. Despite these measures, GPT-4 still invents facts, a behavior called hallucination, and it can be coaxed around its rules through carefully worded prompts known as jailbreaks. It also struggles with very long reasoning chains and with arithmetic on large numbers. OpenAI publishes a system card that lists these limitations and the steps taken to reduce them.\n\n## Use and access\n\nChatGPT Plus subscribers gained access to GPT-4 in March 2023, followed by an API for developers. Microsoft integrated the model into its Bing search engine and its Copilot products for Office applications. Organizations have used it to draft legal documents, summarize medical records, write software and power customer-service bots. Because running the model requires substantial computing power, OpenAI charges by the number of input and output tokens, with a larger context window available at a higher price. A smaller, cheaper variant called GPT-4o was released in May 2024 and handles text, audio and image input in a single model.\n\n## Successors and place in the field\n\nOpenAI released GPT-4 Turbo in late 2023, with a knowledge cutoff extended to April 2023 and a larger context window. GPT-4o followed in May 2024, and OpenAI announced a new series of reasoning-focused models later that year. Competing multimodal models include Google's Gemini and Anthropic's Claude. Researchers debate whether scaling up data and compute will keep producing large gains or whether progress will depend on new architectures. GPT-4 remains one of the most widely used foundation models, meaning a model trained on broad data that can be adapted to many specific tasks.",
+ "related": [
+  "Large Language Model",
+  "GPT (language model)",
+  "Gemini (language model)",
+  "BERT (language model)",
+  "OpenAI",
+  "Multimodal learning",
+  "Foundation model"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-27 22:16:15",
+ "gate_problems": []
+}

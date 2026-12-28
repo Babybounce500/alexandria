@@ -1,0 +1,157 @@
+{
+ "v": 1,
+ "id": "law-and-politics-history-of-law",
+ "title": "History of Law",
+ "hook": "The history of law traces how legal systems, norms, and institutions developed across human societies from antiquity to today.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1215",
+     "label": "Magna Carta constrained royal power"
+    },
+    {
+     "value": "1804",
+     "label": "French Civil Code systematized private law"
+    },
+    {
+     "value": "1896",
+     "label": "German Civil Code followed with a systematic structure"
+    }
+   ],
+   "narration": "The article highlights three key dates. Magna Carta, issued in 1215, constrained royal power. The French Civil Code, enacted under Napoleon in 1804, systematized private law. The German Civil Code followed in 1896."
+  },
+  {
+   "type": "bullets",
+   "title": "Ancient legal codes",
+   "bullets": [
+    {
+     "term": "Code of Hammurabi",
+     "text": "The Code of Hammurabi was issued in the eighteenth century BCE and preserved on a stele."
+    },
+    {
+     "term": "Twelve Tables",
+     "text": "Roman law began with the Twelve Tables in the mid-fifth century BCE."
+    },
+    {
+     "term": "Draco",
+     "text": "Draco's laws in Athens were noted for severity."
+    }
+   ],
+   "narration": "The Code of Hammurabi was issued in the eighteenth century BCE and preserved on a stele. Roman law began with the Twelve Tables in the mid-fifth century BCE. Draco's laws in Athens were noted for their severity.",
+   "src": "Ancient legal codes"
+  },
+  {
+   "type": "compare",
+   "title": "Religious and customary law",
+   "columns": [
+    {
+     "head": "Jewish law",
+     "points": [
+      "Halakha developed through the Torah, Talmud, and rabbinic literature.",
+      "Addresses dietary rules, Sabbath observance, and marriage."
+     ]
+    },
+    {
+     "head": "Islamic law",
+     "points": [
+      "Sharia is derived from the Quran and hadith.",
+      "Was elaborated by legal schools including the Hanafi and Maliki traditions."
+     ]
+    }
+   ],
+   "narration": "Jewish law, or Halakha, developed through the Torah, Talmud, and rabbinic literature. Islamic law, or Sharia, is derived from the Quran and hadith. Customary law operated alongside formal codes in many societies.",
+   "src": "Religious and customary law"
+  },
+  {
+   "type": "timeline",
+   "title": "Medieval and early modern developments",
+   "events": [
+    {
+     "when": "Norman and Angevin kings",
+     "what": "English common law emerged through royal writs and judicial decisions."
+    },
+    {
+     "when": "medieval universities",
+     "what": "Roman law was revived, particularly at Bologna."
+    },
+    {
+     "when": "1215",
+     "what": "Magna Carta constrained royal power and became a reference point for constitutional arguments."
+    }
+   ],
+   "narration": "English common law emerged under the Norman and Angevin kings through royal writs and judicial decisions. Roman law was revived in medieval universities, particularly at Bologna. Magna Carta, issued in 1215, constrained royal power.",
+   "src": "Medieval and early modern developments"
+  },
+  {
+   "type": "bullets",
+   "title": "Codification and legal professionalism",
+   "bullets": [
+    {
+     "term": "French Civil Code",
+     "text": "The French Civil Code, enacted under Napoleon in 1804, systematized private law."
+    },
+    {
+     "term": "German Civil Code",
+     "text": "The German Civil Code followed in 1896, reflecting pandectist scholarship."
+    },
+    {
+     "term": "printing press",
+     "text": "The printing press facilitated the dissemination of statutes and legal commentaries."
+    }
+   ],
+   "narration": "The French Civil Code, enacted under Napoleon in 1804, systematized private law. The German Civil Code followed in 1896 with a systematic structure. The printing press increased the accessibility and standardization of legal texts.",
+   "src": "Codification and legal professionalism"
+  },
+  {
+   "type": "list",
+   "title": "Modern legal systems",
+   "items": [
+    {
+     "label": "Public and private law",
+     "text": "Public law includes constitutional, administrative, and criminal law; private law covers contracts and property."
+    },
+    {
+     "label": "Common law and civil law",
+     "text": "Two traditions among the legal systems commonly classified today."
+    },
+    {
+     "label": "New fields",
+     "text": "Intellectual property law, environmental law, and data protection law."
+    }
+   ],
+   "narration": "Contemporary law is generally divided into public law and private law. Legal systems today are commonly classified into common law and civil law traditions. Technological and social changes have generated new fields such as data protection law.",
+   "src": "Modern legal systems"
+  },
+  {
+   "type": "quiz",
+   "question": "Which code addresses contracts, property, family relations, and personal injury?",
+   "choices": [
+    "Code of Hammurabi",
+    "Magna Carta",
+    "French Civil Code"
+   ],
+   "answer": "The Code of Hammurabi addresses contracts, property, family relations, and personal injury.",
+   "narration": "The article describes several early legal collections. The Code of Hammurabi addresses matters such as contracts, property, family relations, and personal injury. The correct option names this code.",
+   "src": "Ancient legal codes"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Written legal collections appeared in Mesopotamia early in history.",
+    "Religious and customary law shaped many societies alongside formal codes.",
+    "Legal history remains an ongoing process of reinterpretation."
+   ],
+   "narration": "Written legal collections appeared in Mesopotamia early in history. Religious and customary law shaped many societies alongside formal codes. Legal history remains an ongoing process of reinterpretation as courts and legislatures apply older principles to contemporary values."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:49:31",
+  "tries": 1
+ }
+}

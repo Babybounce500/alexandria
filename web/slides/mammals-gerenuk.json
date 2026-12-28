@@ -1,0 +1,184 @@
+{
+ "v": 1,
+ "id": "mammals-gerenuk",
+ "title": "Gerenuk",
+ "hook": "This long-necked antelope stands on its hind legs to reach leaves other antelopes cannot reach and can live without drinking free water.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "30 to 50 kilograms",
+     "label": "weight range"
+    },
+    {
+     "value": "one metre",
+     "label": "shoulder height"
+    },
+    {
+     "value": "25 to 45 centimetres",
+     "label": "male horn length"
+    },
+    {
+     "value": "two metres",
+     "label": "feeding height"
+    },
+    {
+     "value": "about seven months",
+     "label": "gestation"
+    },
+    {
+     "value": "near threatened",
+     "label": "classification"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Appearance and body",
+   "bullets": [
+    {
+     "term": "shoulder",
+     "text": "The gerenuk stands about one metre at the shoulder."
+    },
+    {
+     "term": "horns",
+     "text": "Only males carry horns, which are ridged, lyre-shaped and measure roughly 25 to 45 centimetres."
+    },
+    {
+     "term": "coat",
+     "text": "The coat is reddish brown on the back and sides and pale underneath."
+    },
+    {
+     "term": "legs",
+     "text": "Long, slender legs support the upright stance."
+    }
+   ],
+   "src": "Appearance and body"
+  },
+  {
+   "type": "process",
+   "title": "Feeding upright",
+   "steps": [
+    {
+     "head": "Rear up",
+     "text": "It rears up on its hind legs."
+    },
+    {
+     "head": "Brace",
+     "text": "It braces its forelegs against the branches."
+    },
+    {
+     "head": "Stretch",
+     "text": "It stretches its neck to reach foliage up to two metres above the ground."
+    },
+    {
+     "head": "Feed",
+     "text": "It browses on leaves, shoots, flowers and buds from thorny shrubs and small trees."
+    }
+   ],
+   "src": "Feeding upright"
+  },
+  {
+   "type": "bullets",
+   "title": "Movement and defence",
+   "bullets": [
+    {
+     "term": "groups",
+     "text": "Gerenuks move in small groups, usually females with their young."
+    },
+    {
+     "term": "gait",
+     "text": "They walk with a high-stepping gait."
+    },
+    {
+     "term": "freeze",
+     "text": "They often freeze when danger approaches."
+    },
+    {
+     "term": "predators",
+     "text": "Lions, leopards, cheetahs, wild dogs and spotted hyenas hunt them."
+    }
+   ],
+   "src": "Movement and defence"
+  },
+  {
+   "type": "bullets",
+   "title": "Reproduction and life",
+   "bullets": [
+    {
+     "term": "calf",
+     "text": "A female gives birth to a single calf after a gestation of about seven months."
+    },
+    {
+     "term": "hidden",
+     "text": "The newborn lies hidden in thick cover for its first weeks."
+    },
+    {
+     "term": "maturity",
+     "text": "Sexual maturity is reached at roughly one to two years."
+    },
+    {
+     "term": "decade",
+     "text": "Individuals can live for more than a decade in the wild."
+    }
+   ],
+   "src": "Reproduction and life"
+  },
+  {
+   "type": "list",
+   "title": "People and the species",
+   "items": [
+    {
+     "label": "Ethiopia",
+     "text": "The gerenuk lives in Ethiopia."
+    },
+    {
+     "label": "Kenya",
+     "text": "The gerenuk lives in Kenya."
+    },
+    {
+     "label": "Somalia",
+     "text": "The gerenuk lives in Somalia."
+    },
+    {
+     "label": "Tanzania",
+     "text": "The gerenuk lives in Tanzania."
+    },
+    {
+     "label": "near threatened",
+     "text": "It is classified as near threatened."
+    }
+   ],
+   "src": "People and the species"
+  },
+  {
+   "type": "quiz",
+   "question": "Why can the gerenuk remain in dry country far from permanent waterholes?",
+   "choices": [
+    "It stores water in its body",
+    "It obtains most of its water from the plants it eats",
+    "It digs for underground water",
+    "It only feeds during the rainy season"
+   ],
+   "answer": "It obtains most of its water from the plants it eats.",
+   "src": "Feeding upright"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The gerenuk stands on its hind legs to reach high foliage other antelopes cannot reach.",
+    "It gets most of its water from plants and can live without drinking free water.",
+    "It is classified as near threatened due to habitat loss."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 18:56:54",
+  "tries": 1
+ }
+}

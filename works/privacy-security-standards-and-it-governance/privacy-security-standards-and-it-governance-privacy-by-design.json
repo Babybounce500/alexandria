@@ -1,0 +1,27 @@
+{
+ "id": "privacy-security-standards-and-it-governance-privacy-by-design",
+ "title": "Privacy by design",
+ "path": [
+  "Privacy, Security Standards and IT Governance",
+  "Privacy by design"
+ ],
+ "tier": "normal",
+ "markdown": "Privacy by design is an approach to building systems that treats personal data protection as a core engineering requirement rather than an afterthought. It requires developers to consider how data is collected, stored and shared before writing code or choosing hardware. The concept was developed in the 1990s by Ann Cavoukian, then Information and Privacy Commissioner of Ontario, Canada, and later became part of European data-protection law.\n\n## Seven principles\n\nCavoukian set out seven principles: proactive not reactive; privacy as the default; privacy embedded into design and processes; full functionality; end-to-end security; visibility and transparency; and respect for user privacy. Proactive means preventing privacy harms before they occur instead of fixing them after a breach. Privacy as the default means systems should collect only the data they need and should not require users to opt out of tracking. Full functionality rejects the idea that privacy must be traded against security or performance. End-to-end security covers data from collection to deletion. Visibility and transparency require that data practices be documented and open to review. Respect for user privacy means keeping data accurate and letting individuals correct or erase it.\n\n## How it works in one product\n\nA team designing a mobile health app begins by mapping every piece of personal data the app will handle: name, date of birth, symptoms, medication list and location. They decide that symptom entries are stored on the device unless the user explicitly sends them to a clinic, and that the app never asks for the user's address book. The database encrypts records with a key held by the user, so the service operator cannot read them. The team writes a data-retention rule that deletes inactive accounts after twelve months. Before launch, an internal review checks each screen against the seven principles, and the privacy notice lists the data categories in plain language. After launch, any new feature, such as sharing data with a research partner, must pass the same review before it is released.\n\n## From Ontario to European law\n\nAnn Cavoukian published her framework in the 1990s while serving as Ontario's Information and Privacy Commissioner. Her work built on earlier ideas about data protection but gave engineers a concrete set of goals. The European Union's General Data Protection Regulation, which took effect in May 2018, made data protection by design and by default a legal obligation for organisations handling the personal data of people in the EU. Article 25 requires controllers to implement appropriate technical and organisational measures from the moment they determine the purposes of processing. The regulation does not mandate any single technology, so companies choose encryption, pseudonymisation or access controls according to the risk. Failure to comply can bring fines of up to four per cent of global annual turnover.\n\n## Real cases compared\n\nApple's App Tracking Transparency, introduced with iOS 14.5 in April 2021, asks users for permission before apps can track them across other companies' apps and websites. The setting is off by default, which reflects privacy as the default. Google's Privacy Sandbox, announced in 2019, aims to replace third-party cookies in the Chrome browser with browser-based tools that limit individual tracking while still allowing advertising. Critics say it keeps Google at the centre of data collection. The Netherlands' contact-tracing app CoronaMelder, launched in 2020, used Bluetooth to estimate proximity without recording location or identity, and its source code was published for public review. Apple's approach covers a whole device ecosystem, Google's covers one browser channel, and the Dutch app covers a single public-health purpose, showing how the same principles take different shapes depending on the setting.\n\n## Limits and criticism\n\nPrivacy by design does not guarantee privacy. A system can follow the principles and still suffer a breach, misuse data internally or face demands from law enforcement. The framework also places much of the burden on engineers, while users may not understand the choices offered to them. Some scholars argue that \"privacy by default\" settings can be overridden by complex consent screens, and that legal compliance is easier to measure than genuine respect for users. Differential privacy, a mathematical technique that adds statistical noise to data, can help analyse large datasets without identifying individuals, but it reduces the precision of the results. These tensions mean the approach works best alongside law, oversight and user education rather than as a substitute for them.",
+ "related": [
+  "Privacy",
+  "Privacy law",
+  "Information privacy",
+  "Privacy-enhancing technologies",
+  "Differential privacy",
+  "Pretty Good Privacy"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-28 01:03:45",
+ "gate_problems": []
+}

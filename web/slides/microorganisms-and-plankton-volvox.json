@@ -1,0 +1,198 @@
+{
+ "v": 1,
+ "id": "microorganisms-and-plankton-volvox",
+ "title": "Volvox",
+ "hook": "Volvox is a hollow sphere of up to fifty thousand cells that rolls through fresh water.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "fifty thousand",
+     "label": "cells in a Volvox colony"
+    },
+    {
+     "value": "two millimetres",
+     "label": "largest colony size"
+    },
+    {
+     "value": "half a millimetre",
+     "label": "small colony size"
+    },
+    {
+     "value": "1670s",
+     "label": "Leeuwenhoek described rolling green spheres"
+    },
+    {
+     "value": "2010",
+     "label": "genetic code of Volvox carteri published"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "A sphere of cells",
+   "bullets": [
+    {
+     "term": "colony",
+     "text": "A Volvox colony is a hollow ball made of up to fifty thousand cells embedded in clear jelly."
+    },
+    {
+     "term": "flagella",
+     "text": "Each cell bears two whip-like tails called flagella that beat together so the sphere rolls."
+    },
+    {
+     "term": "layer",
+     "text": "The cells are arranged in a single layer with their flagella pointing outward."
+    },
+    {
+     "term": "Leeuwenhoek",
+     "text": "Antonie van Leeuwenhoek described these rolling green spheres in letters from the 1670s."
+    }
+   ],
+   "src": "A sphere of cells"
+  },
+  {
+   "type": "process",
+   "title": "How it feeds and moves",
+   "steps": [
+    {
+     "head": "Food",
+     "text": "Every cell contains chlorophyll and makes its own food from sunlight."
+    },
+    {
+     "head": "Movement",
+     "text": "Flagella beat in the same direction, pushing the sphere forward and spinning it."
+    },
+    {
+     "head": "Steering",
+     "text": "A colony steers toward light by beating flagella harder on one side than the other."
+    },
+    {
+     "head": "Daily motion",
+     "text": "It rises and sinks through the water over the course of a day."
+    }
+   ],
+   "src": "How it feeds and moves"
+  },
+  {
+   "type": "compare",
+   "title": "Two kinds of cells",
+   "columns": [
+    {
+     "head": "Ordinary cells",
+     "points": [
+      "Most cells in the colony are ordinary.",
+      "They cannot divide again."
+     ]
+    },
+    {
+     "head": "Gonidia",
+     "text": "A few larger cells called gonidia sit toward the inside and keep the power to divide."
+    }
+   ],
+   "src": "Two kinds of cells"
+  },
+  {
+   "type": "process",
+   "title": "Two kinds of cells",
+   "steps": [
+    {
+     "head": "Division",
+     "text": "When a gonidium divides, its daughter cells form a small cup."
+    },
+    {
+     "head": "Turning",
+     "text": "The cup turns itself inside out until the flagella face outward."
+    },
+    {
+     "head": "Growth",
+     "text": "A new daughter colony grows inside the parent sphere."
+    },
+    {
+     "head": "Release",
+     "text": "It is released when the parent wall breaks."
+    }
+   ],
+   "src": "Two kinds of cells"
+  },
+  {
+   "type": "list",
+   "title": "Life in ponds and puddles",
+   "items": [
+    {
+     "label": "Habitat",
+     "text": "Still or slow-moving fresh water such as ponds, ditches and temporary pools."
+    },
+    {
+     "label": "Nutrients",
+     "text": "Especially where nitrogen and phosphorus are rich."
+    },
+    {
+     "label": "Predators",
+     "text": "Eaten by tiny animals such as rotifers and copepods."
+    },
+    {
+     "label": "Avoids",
+     "text": "Rivers and wave-swept shores because it cannot tolerate strong currents."
+    },
+    {
+     "label": "Range",
+     "text": "Found worldwide in temperate regions but absent from salt water."
+    }
+   ],
+   "src": "Life in ponds and puddles"
+  },
+  {
+   "type": "bullets",
+   "title": "A step toward many-celled life",
+   "bullets": [
+    {
+     "term": "division of labour",
+     "text": "Some cells give up reproduction to serve the whole colony."
+    },
+    {
+     "term": "Volvox carteri",
+     "text": "The complete genetic code of Volvox carteri was published in 2010."
+    },
+    {
+     "term": "Chlamydomonas",
+     "text": "Comparisons with its single-celled relative Chlamydomonas show few genetic changes are needed."
+    },
+    {
+     "term": "ancestor",
+     "text": "It is not an ancestor of animals, but it illustrates how such a transition can begin."
+    }
+   ],
+   "src": "A step toward many-celled life"
+  },
+  {
+   "type": "quiz",
+   "question": "Why do scientists study Volvox?",
+   "choices": [
+    "It is an ancestor of animals.",
+    "It shows an early stage in the evolution of multicellular organisms.",
+    "It lives in salt water.",
+    "It hunts other organisms."
+   ],
+   "answer": "Scientists study Volvox because it shows an early stage in the evolution of multicellular organisms.",
+   "src": "A step toward many-celled life"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Volvox is a hollow colony of up to fifty thousand cells that rolls through fresh water.",
+    "Ordinary cells cannot divide, while gonidia keep the power to divide and form daughter colonies.",
+    "Volvox helps scientists understand how single cells can begin to act as one organism."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:26:28",
+  "tries": 1
+ }
+}

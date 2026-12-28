@@ -1,0 +1,27 @@
+{
+ "id": "operating-systems-and-computer-architecture-kernel-operating-system",
+ "title": "Kernel (operating system)",
+ "path": [
+  "Operating Systems and Computer Architecture",
+  "Kernel (operating system)"
+ ],
+ "tier": "normal",
+ "markdown": "The kernel is the core program of an operating system that manages hardware and lets applications share a computer safely. It runs with full access to the processor, memory and devices, while ordinary programs run with restricted access and must ask the kernel for help. The kernel decides which program runs when, how memory is divided, and how data reaches a disk or network card.\n\n## What the kernel controls\n\nThe kernel sits between application software and the physical hardware. It schedules tasks on the processor, allocates memory to each program, and handles requests to read or write files, send network packets or print a page. Programs do not touch hardware directly; they make a system call, a formal request that the kernel checks before acting. If a program tries to read memory belonging to another program, the kernel stops it. This separation means a crash in one application does not automatically bring down the whole computer. The kernel also manages interrupts, signals from hardware that need immediate attention, such as a keystroke or a packet arriving over a network.\n\n## A program reads a file\n\nWhen a user opens a text file, the application sends a system call asking the kernel to read it. The kernel checks whether the user has permission, finds where the file lives on the disk, and asks the disk controller to fetch the data. While waiting, the kernel may let another program use the processor. Once the data arrives in memory, the kernel copies it into a buffer owned by the requesting program and returns control. Each step involves a switch between the restricted mode in which applications run and the privileged mode of the kernel. A modern desktop kernel performs thousands of these switches every second.\n\n## Monolithic, microkernel and hybrid designs\n\nA monolithic kernel, such as Linux, runs most services including device drivers and file systems inside the same privileged block of code. This makes calls fast but means a bug in a graphics driver can crash the whole system. A microkernel, such as QNX, keeps only the essentials—scheduling, memory management and inter-process communication—in the privileged core, and runs drivers and file systems as separate programs with limited privileges. A failure in one service can often be restarted without rebooting. Hybrid kernels, used in Windows NT and Apple's XNU, combine ideas from both approaches, keeping some services inside the kernel for speed while running others outside for stability.\n\n## Kernels in real systems\n\nLinux, first released by Linus Torvalds in 1991, is a monolithic kernel used in Android phones, most web servers and the majority of the world's fastest supercomputers. Microsoft Windows NT, developed beginning in the late 1980s by a team led by Dave Cutler, uses a hybrid kernel and underlies Windows desktops and servers. Apple's XNU kernel, used in macOS and iOS, mixes code from the Mach microkernel with elements from BSD Unix. QNX, a microkernel built for real-time work, runs in car infotainment systems, medical devices and some railway signalling equipment. These kernels differ in size, licensing and how they handle faults, but all perform the same basic job of sharing hardware among many programs.\n\n## Limits and misunderstandings\n\nThe kernel is not the whole operating system. It does not include the desktop, web browser or command shell that users see, though those programs cannot work without it. A larger kernel is not automatically better; more code running in privileged mode means more ways for a single bug to damage the system. Security researchers keep finding flaws in widely used kernels, and fixing them requires updates to millions of devices. Real-time kernels must answer interrupts within a strict time limit, which is why general-purpose kernels such as Linux are not always suitable for factory machinery or aircraft controls.",
+ "related": [
+  "Android (operating system)",
+  "Operating Systems",
+  "System call",
+  "File system",
+  "Multi-core processor",
+  "IBM System/360"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-28 00:53:30",
+ "gate_problems": []
+}

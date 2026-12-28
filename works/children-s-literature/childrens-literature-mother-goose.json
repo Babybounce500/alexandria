@@ -1,0 +1,27 @@
+{
+ "id": "childrens-literature-mother-goose",
+ "title": "Mother Goose",
+ "path": [
+  "Children's Literature",
+  "Forms and People",
+  "Mother Goose"
+ ],
+ "tier": "normal",
+ "markdown": "Mother Goose is the imaginary author of a body of English-language nursery rhymes, lullabies and children's songs. She is not a real person but a personification of oral tradition, first named in print in the seventeenth century. The rhymes attributed to her were passed down by adults to children long before they were collected in books.\n\n## The name and its first appearance\n\nThe figure of Mother Goose entered English print in 1697, when Charles Perrault published his collection of French fairy tales under the subtitle Contes de ma mère l'Oie, meaning Tales of My Mother Goose. Perrault was a Parisian civil servant and member of the Académie française, and his stories included Sleeping Beauty and Cinderella. The phrase already existed in French as a way of describing an old woman telling stories by the fire. No earlier writer is known to have used Mother Goose as the author of children's verses.\n\n## From French tales to English rhymes\n\nIn 1780 the London printer John Carnan issued a small book called Mother Goose's Melody: or Sonnets for the Cradle. It gathered fifty-one short verses, including \"Hush-a-bye baby\" and \"Little Tommy Tucker,\" and paired them with footnotes that mocked politicians and fashions of the day. Carnan was the stepson of John Newbery, the publisher credited with making children's books a commercial trade in eighteenth-century England. The book treated the rhymes as ancient and anonymous, even though many had circulated in broadsides and songbooks for decades.\n\n## American collections and the Boston claim\n\nIn 1825 the Boston firm of Munroe and Francis published The Only True Mother Goose Melodies, an American reprint of an English collection. A later Boston story held that a woman named Mary Goose, who died in 1690, was the real Mother Goose and that her grave in the Granary Burying Ground proved it. No record connects Mary Goose to any rhyme, and the tale appears to have been invented to attract visitors. The American editions nonetheless fixed Mother Goose in the United States as a symbol of nursery verse.\n\n## What the rhymes contain\n\nThe body of verse called Mother Goose includes lullabies such as \"Rock-a-bye Baby,\" counting games such as \"One, Two, Buckle My Shoe,\" riddles, jingles and narrative rhymes such as \"Jack and Jill.\" Some verses refer to historical events, though most of these links are guesses made long after the rhymes were first printed. Others preserve street cries, food prices and courtship games from centuries past. The words vary from one edition to another because the rhymes existed in speech before any printer fixed them.\n\n## Pictures and lasting use\n\nIllustrators have reshaped how readers picture Mother Goose. Kate Greenaway's 1881 edition, Mother Goose or the Old Nursery Rhymes, showed children in smocks and bonnets in idealised gardens, while Randolph Caldecott's picture books turned rhymes into sequences of comic action. In the twentieth century, Mother Goose rhymes were used to teach reading because their short lines, repetition and strong rhythms help children hear the sounds of words. Scholars still debate which verses are genuinely old and which were written for books, but the name remains a shorthand for the shared nursery repertoire of English-speaking childhood.",
+ "related": [
+  "Nursery Rhyme",
+  "Randolph Caldecott",
+  "Lullaby",
+  "Picture Book",
+  "Beatrix Potter"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/concept",
+ "created": "2026-12-27 23:47:19",
+ "gate_problems": []
+}

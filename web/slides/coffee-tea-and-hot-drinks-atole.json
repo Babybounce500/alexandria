@@ -1,0 +1,149 @@
+{
+ "v": 1,
+ "id": "coffee-tea-and-hot-drinks-atole",
+ "title": "Atole",
+ "hook": "Atole is a warm, thick drink made from maize, water and sometimes milk, consumed across Mexico and Central America",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Atole",
+   "text": "Atole is a warm, thick drink made from maize, water and sometimes milk, consumed across Mexico and Central America",
+   "src": "",
+   "narration": "Atole is a warm, thick drink made from maize, water and sometimes milk, consumed across Mexico and Central America. It belongs to the culinary traditions of Mesoamerica, where maize has been a staple food for thousands of years."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Atole",
+     "text": "Atole is a warm, thick drink made from maize, water and sometimes milk, consumed across Mexico and Central America"
+    },
+    {
+     "term": "Mesoamerica",
+     "text": "It belongs to the culinary traditions of Mesoamerica, where maize has been a staple food for thousands of years"
+    },
+    {
+     "term": "flavoured",
+     "text": "The drink is served plain or flavoured with fruit, chocolate, cinnamon or vanilla"
+    }
+   ],
+   "src": "",
+   "narration": "Atole is a warm, thick drink made from maize, water and sometimes milk, consumed across Mexico and Central America. It belongs to the culinary traditions of Mesoamerica, where maize has been a staple food for thousands of years."
+  },
+  {
+   "type": "bullets",
+   "title": "Ingredients and preparation",
+   "bullets": [
+    {
+     "term": "nixtamalisation",
+     "text": "The base is masa harina, maize flour treated with lime in the process called nixtamalisation…"
+    },
+    {
+     "term": "Cooks",
+     "text": "Cooks whisk the flour into water or milk and heat the mixture until the starch swells and the liquid thickens"
+    },
+    {
+     "term": "Sweetening",
+     "text": "Sweetening comes from piloncillo, an unrefined cane sugar, or plain sugar"
+    },
+    {
+     "term": "Vanilla",
+     "text": "Vanilla, cinnamon, orange peel or toasted ground cocoa may be added, and fruit versions blend in guava, strawberry or pineapple"
+    }
+   ],
+   "src": "Ingredients and preparation",
+   "narration": "The base is masa harina, maize flour treated with lime in the process called nixtamalisation, which loosens the hull and makes the grain easier to grind and digest."
+  },
+  {
+   "type": "bullets",
+   "title": "History and setting",
+   "bullets": [
+    {
+     "term": "Maize",
+     "text": "Maize was domesticated in southern Mexico roughly nine thousand years ago, and cooked maize gruels are among the oldest prepared foods in…"
+    },
+    {
+     "term": "Spanish",
+     "text": "Spanish chroniclers in the sixteenth century recorded that indigenous peoples drank maize-based beverages both hot and cold…"
+    },
+    {
+     "term": "colonisation",
+     "text": "After colonisation, milk, sugar and cinnamon entered the recipe, creating the form most common today"
+    },
+    {
+     "term": "Atole",
+     "text": "Atole is still sold at street stalls and markets, and it is a standard offering at religious festivals…"
+    }
+   ],
+   "src": "History and setting",
+   "narration": "Maize was domesticated in southern Mexico roughly nine thousand years ago, and cooked maize gruels are among the oldest prepared foods in the region. Spanish chroniclers in the sixteenth century recorded that indigenous peoples drank maize-based beverages both hot and cold, often flavoured with chilli or honey."
+  },
+  {
+   "type": "bullets",
+   "title": "Regional forms",
+   "bullets": [
+    {
+     "term": "Mexico",
+     "text": "In central Mexico, atole de elote uses fresh maize kernels rather than flour, giving the drink body and sweetness from the grain…"
+    },
+    {
+     "term": "Oaxacan",
+     "text": "Oaxacan versions often include chocolate, producing champurrado, a thicker drink served with churros or pan dulce"
+    },
+    {
+     "term": "Yucatán",
+     "text": "In some communities cooks add rice, oats or beans to the pot, while in the Yucatán the drink may be flavoured with…"
+    },
+    {
+     "term": "Consistency",
+     "text": "Consistency varies by village and household, and no single recipe defines the drink"
+    }
+   ],
+   "src": "Regional forms",
+   "narration": "In central Mexico, atole de elote uses fresh maize kernels rather than flour, giving the drink body and sweetness from the grain itself. Oaxacan versions often include chocolate, producing champurrado, a thicker drink served with churros or pan dulce."
+  },
+  {
+   "type": "bullets",
+   "title": "Place in daily life",
+   "bullets": [
+    {
+     "term": "Vendors",
+     "text": "Vendors keep atole warm in large metal or clay pots and ladle it into cups or disposable containers for passers-by…"
+    },
+    {
+     "term": "Families",
+     "text": "Families make it at home for breakfast or supper, and it is considered comforting food for children and people who are unwell"
+    },
+    {
+     "term": "Because",
+     "text": "Because maize is inexpensive and the equipment needed is only a pot and a spoon…"
+    },
+    {
+     "term": "Factory-made",
+     "text": "Factory-made powdered mixes now compete with the handmade version in supermarkets, but the freshly cooked drink still marks many local celebrations"
+    }
+   ],
+   "src": "Place in daily life",
+   "narration": "Vendors keep atole warm in large metal or clay pots and ladle it into cups or disposable containers for passers-by, especially in the cool hours of early morning."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Atole is a warm, thick drink made from maize, water and sometimes milk, consumed across Mexico and Central America",
+    "The base is masa harina, maize flour treated with lime in the process called nixtamalisation…",
+    "Maize was domesticated in southern Mexico roughly nine thousand years ago, and cooked maize gruels are among the oldest prepared foods in…"
+   ],
+   "narration": "Atole is a warm, thick drink made from maize, water and sometimes milk, consumed across Mexico and Central America. It belongs to the culinary traditions of Mesoamerica, where maize has been a staple food for thousands of years."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:33",
+  "tries": 0,
+  "noquiz": true
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "v": 1,
+ "id": "longevity-and-biomedical-engineering-senescence",
+ "title": "Senescence",
+ "hook": "Senescence is the biological process of ageing at the level of cells, tissues and whole organisms",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Senescence",
+   "text": "Senescence is the biological process of ageing at the level of cells, tissues and whole organisms",
+   "src": "",
+   "narration": "Senescence is the biological process of ageing at the level of cells, tissues and whole organisms. Cells stop dividing but remain alive, while organs lose function and the risk of disease rises."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Senescence",
+     "text": "Senescence is the biological process of ageing at the level of cells, tissues and whole organisms"
+    },
+    {
+     "term": "Cells",
+     "text": "Cells stop dividing but remain alive, while organs lose function and the risk of disease rises"
+    },
+    {
+     "term": "gerontology",
+     "text": "It is studied in gerontology and molecular biology to understand why bodies deteriorate over time"
+    }
+   ],
+   "src": "",
+   "narration": "Senescence is the biological process of ageing at the level of cells, tissues and whole organisms. Cells stop dividing but remain alive, while organs lose function and the risk of disease rises."
+  },
+  {
+   "type": "bullets",
+   "title": "What happens inside a cell",
+   "bullets": [
+    {
+     "term": "metabolically",
+     "text": "A senescent cell stops dividing but stays metabolically active"
+    },
+    {
+     "term": "senescence-associated",
+     "text": "It often enlarges and flattens, and it releases a mixture of signalling proteins called the senescence-associated secretory phenotype…"
+    },
+    {
+     "term": "DNA",
+     "text": "DNA damage, shortened telomeres and activated tumour-suppressor pathways such as p53 and p16 can all push a cell into this state"
+    },
+    {
+     "term": "Senescence",
+     "text": "Senescence acts as a barrier against cancer by halting damaged cells before they multiply…"
+    }
+   ],
+   "src": "What happens inside a cell",
+   "narration": "A senescent cell stops dividing but stays metabolically active. It often enlarges and flattens, and it releases a mixture of signalling proteins called the senescence-associated secretory phenotype, which can summon immune cells and inflame nearby tissue."
+  },
+  {
+   "type": "bullets",
+   "title": "From cells to bodies",
+   "bullets": [
+    {
+     "term": "senescent",
+     "text": "In young animals the immune system clears most senescent cells quickly"
+    },
+    {
+     "term": "clearance",
+     "text": "With age that clearance slows, and senescent cells build up in skin, fat, arteries and joints"
+    },
+    {
+     "term": "Experiments",
+     "text": "Experiments in mice show that removing these cells with drugs called senolytics can improve physical function and delay some age-related conditions"
+    },
+    {
+     "term": "atherosclerotic",
+     "text": "In humans, senescent cells are found in atherosclerotic plaques, arthritic cartilage and fibrotic lungs"
+    }
+   ],
+   "src": "From cells to bodies",
+   "narration": "In young animals the immune system clears most senescent cells quickly. With age that clearance slows, and senescent cells build up in skin, fat, arteries and joints."
+  },
+  {
+   "type": "bullets",
+   "title": "Hayflick and the division limit",
+   "bullets": [
+    {
+     "term": "Leonard Hayflick",
+     "text": "Leonard Hayflick showed in the early 1960s that normal human cells grown in laboratory dishes divide only a finite number of times…"
+    },
+    {
+     "term": "Human",
+     "text": "Human fetal fibroblasts typically divide around 40 to 60 times, depending on the donor and conditions, after which they enter senescence"
+    },
+    {
+     "term": "protective",
+     "text": "This limit is now linked to telomeres, the protective repeats at chromosome ends that shorten with each division"
+    },
+    {
+     "term": "DNA",
+     "text": "When telomeres become too short, the cell senses DNA damage and arrests"
+    }
+   ],
+   "src": "Hayflick and the division limit",
+   "narration": "Leonard Hayflick showed in the early 1960s that normal human cells grown in laboratory dishes divide only a finite number of times before stopping. Human fetal fibroblasts typically divide around 40 to 60 times, depending on the donor and conditions, after which they enter senescence."
+  },
+  {
+   "type": "bullets",
+   "title": "Ageing without division",
+   "bullets": [
+    {
+     "term": "Not",
+     "text": "Not all ageing comes from senescent cells"
+    },
+    {
+     "term": "Post-mitotic",
+     "text": "Post-mitotic tissues such as neurons and heart muscle rarely divide, yet they still decline through protein misfolding…"
+    },
+    {
+     "term": "negligible",
+     "text": "Some organisms show negligible senescence, meaning their mortality rate does not rise measurably with age; examples include certain turtles, clams and hydra"
+    },
+    {
+     "term": "Researchers",
+     "text": "Researchers studying these species hope to find mechanisms that could one day inform therapies, though no treatment has yet halted human ageing"
+    }
+   ],
+   "src": "Ageing without division",
+   "narration": "Not all ageing comes from senescent cells. Post-mitotic tissues such as neurons and heart muscle rarely divide, yet they still decline through protein misfolding, mitochondrial damage and loss of cellular waste clearance."
+  },
+  {
+   "type": "bullets",
+   "title": "What researchers target now",
+   "bullets": [
+    {
+     "term": "Laboratory",
+     "text": "Laboratory work focuses on senolytics that kill senescent cells and senomorphics that calm their secretions without removing them"
+    },
+    {
+     "term": "Clinical",
+     "text": "Clinical trials have tested these compounds in conditions such as idiopathic pulmonary fibrosis and diabetic kidney disease, with mixed early results"
+    },
+    {
+     "term": "Clearing",
+     "text": "Clearing senescent cells carries risks, because they also help wound healing and embryonic development"
+    },
+    {
+     "term": "Scientists",
+     "text": "Scientists therefore aim to remove only harmful cells at the right time, rather than suppress senescence entirely"
+    }
+   ],
+   "src": "What researchers target now",
+   "narration": "Laboratory work focuses on senolytics that kill senescent cells and senomorphics that calm their secretions without removing them. Clinical trials have tested these compounds in conditions such as idiopathic pulmonary fibrosis and diabetic kidney disease, with mixed early results."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Senescence is the biological process of ageing at the level of cells, tissues and whole organisms",
+    "A senescent cell stops dividing but stays metabolically active",
+    "In young animals the immune system clears most senescent cells quickly"
+   ],
+   "narration": "Senescence is the biological process of ageing at the level of cells, tissues and whole organisms. Cells stop dividing but remain alive, while organs lose function and the risk of disease rises."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:43",
+  "tries": 0,
+  "noquiz": true
+ }
+}

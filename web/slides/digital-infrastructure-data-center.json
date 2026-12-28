@@ -1,0 +1,163 @@
+{
+ "v": 1,
+ "id": "digital-infrastructure-data-center",
+ "title": "Data center",
+ "hook": "A data center houses servers, storage and networking equipment that keep digital services available around the clock.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "19",
+     "label": "Inches wide, usually, for standard server racks"
+    },
+    {
+     "value": "tens",
+     "label": "Large center may hold tens of thousands of computers"
+    },
+    {
+     "value": "two",
+     "label": "Score above which older centers use as much energy on support systems"
+    }
+   ],
+   "narration": "Server racks usually follow a standard width of 19 inches. A large center may contain tens of thousands of computers. Older centers often score above two on power usage effectiveness."
+  },
+  {
+   "type": "bullets",
+   "title": "What goes inside",
+   "bullets": [
+    {
+     "term": "Server racks",
+     "text": "Server racks hold computers in standard units, usually 19 inches wide."
+    },
+    {
+     "term": "Storage arrays",
+     "text": "Storage arrays keep copies of files so a single disk failure does not lose information."
+    },
+    {
+     "term": "Uninterruptible power supplies",
+     "text": "Uninterruptible power supplies and diesel generators provide backup electricity when the grid fails."
+    }
+   ],
+   "src": "What goes inside",
+   "narration": "Server racks hold computers in standard units, usually 19 inches wide. Storage arrays keep copies of files, so a single disk failure does not lose information. Uninterruptible power supplies and diesel generators provide backup electricity when the grid fails. Fire suppression uses inert gas or fine water mist."
+  },
+  {
+   "type": "process",
+   "title": "Power and cooling",
+   "steps": [
+    {
+     "head": "Heat",
+     "text": "Servers convert most of the electricity they draw into heat."
+    },
+    {
+     "head": "Air",
+     "text": "Computer room air handlers blow cooled air through the aisles between racks."
+    },
+    {
+     "head": "Water",
+     "text": "Chillers cool water that circulates through pipes."
+    }
+   ],
+   "src": "Power and cooling",
+   "narration": "Servers convert most of the electricity they draw into heat, so a center must remove that heat continuously. Computer room air handlers blow cooled air through the aisles between racks. Chillers cool water that circulates through pipes. Some facilities place water-cooled plates directly on processors."
+  },
+  {
+   "type": "compare",
+   "title": "Sites and sizes",
+   "columns": [
+    {
+     "head": "Hyperscale",
+     "points": [
+      "Built by cloud providers such as Amazon, Google and Microsoft",
+      "Can draw more than one hundred megawatts"
+     ]
+    },
+    {
+     "head": "Edge",
+     "points": [
+      "Much smaller and closer to users",
+      "Sits in a telephone exchange or on the base of a mobile tower"
+     ]
+    },
+    {
+     "head": "Hubs",
+     "points": [
+      "Northern Virginia hosts one of the largest concentrations",
+      "Ireland, Singapore and Frankfurt are major hubs"
+     ]
+    }
+   ],
+   "src": "Sites and sizes",
+   "narration": "Hyperscale data centers are built by cloud providers such as Amazon, Google and Microsoft. They can draw more than one hundred megawatts. Edge sites are much smaller and sit closer to users. Northern Virginia hosts one of the largest concentrations, while Ireland, Singapore and Frankfurt are major hubs."
+  },
+  {
+   "type": "bullets",
+   "title": "Security and design",
+   "bullets": [
+    {
+     "term": "mantraps",
+     "text": "Physical security includes fences, guards, biometric scanners and mantraps."
+    },
+    {
+     "term": "virtual local area networks",
+     "text": "Network security separates customer traffic with virtual local area networks and firewalls."
+    },
+    {
+     "term": "fire compartments",
+     "text": "Facilities are often divided into fire compartments so a problem in one room does not spread."
+    }
+   ],
+   "src": "Security and design",
+   "narration": "Physical security includes fences, guards, biometric scanners and mantraps. Network security separates customer traffic with virtual local area networks and firewalls. Facilities are often divided into fire compartments. Location choices balance land and electricity costs against the risk of floods and earthquakes."
+  },
+  {
+   "type": "list",
+   "title": "What runs there",
+   "items": [
+    {
+     "label": "Workloads",
+     "text": "Web search, email, video streaming, corporate databases and artificial intelligence training."
+    },
+    {
+     "label": "Scientific",
+     "text": "High-performance computing centers solve problems such as weather forecasting or protein folding."
+    },
+    {
+     "label": "Cloud",
+     "text": "Cloud computing lets customers rent computing power by the hour."
+    },
+    {
+     "label": "Outages",
+     "text": "When a center goes offline, dependent services can become unavailable across regions."
+    }
+   ],
+   "src": "What runs there",
+   "narration": "Workloads include web search, email, video streaming and corporate databases. High-performance computing centers solve problems such as weather forecasting or protein folding. Cloud computing lets customers rent computing power by the hour. When a center goes offline, dependent services can become unavailable across regions."
+  },
+  {
+   "type": "quiz",
+   "question": "What does a power usage effectiveness score above two mean?",
+   "answer": "Support systems use as much energy as the computing equipment does.",
+   "src": "Power and cooling",
+   "narration": "Consider what this score compares. It sets the total energy of the building against the energy used by computing equipment. A score above two means cooling and other support systems use as much energy as the computers."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A data center houses servers, storage and networking equipment.",
+    "Power and cooling systems must run without interruption.",
+    "Hyperscale sites can draw more than one hundred megawatts."
+   ],
+   "narration": "A data center houses servers, storage and networking equipment. Power and cooling systems must run without interruption. Hyperscale sites can draw more than one hundred megawatts."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 01:18:52",
+  "tries": 1
+ }
+}

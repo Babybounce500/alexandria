@@ -1,0 +1,217 @@
+{
+ "v": 1,
+ "id": "planetary-science-and-astrobiology-astrobiology",
+ "title": "Astrobiology",
+ "hook": "Astrobiology is the scientific study of life in the universe, including its origin, evolution, distribution and future",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1976",
+     "label": "NASA's Viking landers in carried the first dedicated life-detection"
+    },
+    {
+     "value": "2021",
+     "label": "in Jezero crater since , is collecting rock samples"
+    },
+    {
+     "value": "2024",
+     "label": "Clipper mission, launched in , will fly by Europa"
+    }
+   ],
+   "narration": "Astrobiology is the scientific study of life in the universe, including its origin, evolution, distribution and future. It brings together astronomy, biology, chemistry and geology to ask whether life exists beyond Earth and how to recognize it."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Astrobiology",
+   "text": "Astrobiology is the scientific study of life in the universe, including its origin, evolution, distribution and future",
+   "src": "",
+   "narration": "Astrobiology is the scientific study of life in the universe, including its origin, evolution, distribution and future. It brings together astronomy, biology, chemistry and geology to ask whether life exists beyond Earth and how to recognize it."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1976",
+     "what": "NASA's Viking landers in 1976 carried the first dedicated life-detection experiments to Mars, testing soil for metabolic activity…"
+    },
+    {
+     "when": "2021",
+     "what": "The Perseverance rover, operating in Jezero crater since 2021, is collecting rock samples for return to Earth because…"
+    },
+    {
+     "when": "2024",
+     "what": "The Europa Clipper mission, launched in 2024, will fly by Europa to assess whether its hidden ocean could…"
+    }
+   ],
+   "narration": "Astrobiology is the scientific study of life in the universe, including its origin, evolution, distribution and future. It brings together astronomy, biology, chemistry and geology to ask whether life exists beyond Earth and how to recognize it."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Astrobiology",
+     "text": "Astrobiology is the scientific study of life in the universe, including its origin, evolution, distribution and future"
+    },
+    {
+     "term": "Earth",
+     "text": "It brings together astronomy, biology, chemistry and geology to ask whether life exists beyond Earth and how to recognize it"
+    },
+    {
+     "term": "throughout",
+     "text": "The field rests on the idea that the same physical laws and chemical elements operate throughout the cosmos"
+    }
+   ],
+   "src": "",
+   "narration": "Astrobiology is the scientific study of life in the universe, including its origin, evolution, distribution and future. It brings together astronomy, biology, chemistry and geology to ask whether life exists beyond Earth and how to recognize it."
+  },
+  {
+   "type": "bullets",
+   "title": "Where life could begin",
+   "bullets": [
+    {
+     "term": "Life",
+     "text": "Life as it is known on Earth needs liquid water, a source of energy and a set of chemical elements, chiefly carbon…"
+    },
+    {
+     "term": "interstellar",
+     "text": "These ingredients occur in interstellar clouds, comets and meteorites, suggesting that the raw materials are widespread"
+    },
+    {
+     "term": "habitable",
+     "text": "A habitable zone around a star is the range of orbits where a planet's surface could hold liquid water…"
+    },
+    {
+     "term": "Earth",
+     "text": "Earth itself shows that life can arise quickly: the oldest widely accepted fossils date to about 3.5 billion years ago…"
+    }
+   ],
+   "src": "Where life could begin",
+   "narration": "Life as it is known on Earth needs liquid water, a source of energy and a set of chemical elements, chiefly carbon, hydrogen, nitrogen, oxygen, phosphorus and sulfur."
+  },
+  {
+   "type": "bullets",
+   "title": "Searching other worlds",
+   "bullets": [
+    {
+     "term": "Astronomers",
+     "text": "Astronomers have confirmed more than five thousand planets orbiting other stars, called exoplanets"
+    },
+    {
+     "term": "Small",
+     "text": "Small, rocky planets in their star's habitable zone are the main targets"
+    },
+    {
+     "term": "exoplanet's",
+     "text": "The James Webb Space Telescope can study starlight filtered through an exoplanet's atmosphere and look for gases such as oxygen…"
+    },
+    {
+     "term": "Mars",
+     "text": "In our own solar system, Mars once had rivers and lakes, and its subsurface may still hold briny water"
+    }
+   ],
+   "src": "Searching other worlds",
+   "narration": "Astronomers have confirmed more than five thousand planets orbiting other stars, called exoplanets. Small, rocky planets in their star's habitable zone are the main targets."
+  },
+  {
+   "type": "bullets",
+   "title": "Signs to look for",
+   "bullets": [
+    {
+     "term": "biosignature",
+     "text": "A biosignature is any feature that points to life, such as a fossil, a distinctive molecule or an unusual mix of atmospheric…"
+    },
+    {
+     "term": "Oxygen",
+     "text": "Oxygen alone is not proof, because non-biological processes can release it, but oxygen together with methane in the same atmosphere is harder…"
+    },
+    {
+     "term": "Martian",
+     "text": "On Earth, some microbes leave layered rock structures called stromatolites, which provide a model for what Martian fossils might resemble"
+    },
+    {
+     "term": "Scientists",
+     "text": "Scientists also consider technosignatures, such as radio signals or industrial pollutants, as evidence of technological civilizations"
+    }
+   ],
+   "src": "Signs to look for",
+   "narration": "A biosignature is any feature that points to life, such as a fossil, a distinctive molecule or an unusual mix of atmospheric gases. Oxygen alone is not proof, because non-biological processes can release it, but oxygen together with methane in the same atmosphere is harder to explain without life, since the two gases react and destroy each other."
+  },
+  {
+   "type": "bullets",
+   "title": "Missions and methods",
+   "bullets": [
+    {
+     "term": "NASA's Viking",
+     "text": "NASA's Viking landers in 1976 carried the first dedicated life-detection experiments to Mars, testing soil for metabolic activity; the results remain debated"
+    },
+    {
+     "term": "Jezero",
+     "text": "The Perseverance rover, operating in Jezero crater since 2021, is collecting rock samples for return to Earth because a crater lake is…"
+    },
+    {
+     "term": "Europa",
+     "text": "The Europa Clipper mission, launched in 2024, will fly by Europa to assess whether its hidden ocean could support life"
+    },
+    {
+     "term": "Future",
+     "text": "Future concepts include drilling through ice or sending balloons through the atmosphere of Venus…"
+    }
+   ],
+   "src": "Missions and methods",
+   "narration": "NASA's Viking landers in 1976 carried the first dedicated life-detection experiments to Mars, testing soil for metabolic activity; the results remain debated. The Perseverance rover, operating in Jezero crater since 2021, is collecting rock samples for return to Earth because a crater lake is a promising place to preserve ancient microbes."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits and open questions",
+   "bullets": [
+    {
+     "term": "No",
+     "text": "No confirmed evidence of extraterrestrial life has ever been found, and every claimed biosignature from another world remains disputed"
+    },
+    {
+     "term": "Earth's",
+     "text": "The definition of life itself is unsettled, which makes it hard to design a test that would recognize biology unlike Earth's"
+    },
+    {
+     "term": "Contamination",
+     "text": "Contamination is a serious concern: spacecraft must be cleaned so thoroughly that Earth microbes are not carried to another planet and mistaken…"
+    },
+    {
+     "term": "Until",
+     "text": "Until a second example of life is discovered, astrobiology can describe where life might exist but cannot say how common it is"
+    }
+   ],
+   "src": "Limits and open questions",
+   "narration": "No confirmed evidence of extraterrestrial life has ever been found, and every claimed biosignature from another world remains disputed. The definition of life itself is unsettled, which makes it hard to design a test that would recognize biology unlike Earth's."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: NASA's Viking landers in ____ carried the first dedicated life-detection experiments to Mars, testing soil for metabolic activity; the results remain debated.",
+   "answer": "1976 - NASA's Viking landers in 1976 carried the first dedicated life-detection experiments to Mars, testing soil for metabolic activity; the results remain debated",
+   "src": "Missions and methods",
+   "narration": "NASA's Viking landers in 1976 carried the first dedicated life-detection experiments to Mars, testing soil for metabolic activity; the results remain debated. The Perseverance rover, operating in Jezero crater since 2021, is collecting rock samples for return to Earth because a crater lake is a promising place to preserve ancient microbes."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Astrobiology is the scientific study of life in the universe, including its origin, evolution, distribution and future",
+    "Life as it is known on Earth needs liquid water, a source of energy and a set of chemical elements, chiefly carbon…",
+    "Astronomers have confirmed more than five thousand planets orbiting other stars, called exoplanets"
+   ],
+   "narration": "Astrobiology is the scientific study of life in the universe, including its origin, evolution, distribution and future. It brings together astronomy, biology, chemistry and geology to ask whether life exists beyond Earth and how to recognize it."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:14",
+  "tries": 0
+ }
+}

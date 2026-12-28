@@ -2,12 +2,306 @@
  * createElement/textContent; the Markdown renderer only emits whitelisted elements. */
 (function () {
   'use strict';
+  // ---------- UI strings (English core) ----------
+  // All user-visible text lives here, keyed by name. Later translations: see docs/I18N.md.
+  var T = {
+    q0: "AI draft",
+    q1: "Mechanically cleaned",
+    q2: "AI review (Sonnet)",
+    q3: "Review + fact check",
+    q0s: "Draft",
+    q1s: "Cleaned",
+    q2s: "Review",
+    q3s: "Fact check",
+    stPlanned: "Planned",
+    stDrafted: "Drafted",
+    stGateFailed: "Check failed",
+    stReviewed: "Reviewed",
+    stApproved: "Approved",
+    stPublished: "Published",
+    lenShort: "Short (< 720 words)",
+    lenMedium: "Medium (720–860)",
+    lenLong: "Long (> 860)",
+    imgRead: "Read on Wikipedia ↗",
+    imgNote: "Image matched automatically – ",
+    imgReport: "report an error",
+    reportError: "Report an error",
+    opensGitHub: "opens GitHub",
+    imgEnlarge: "Enlarge image",
+    close: "Close",
+    imgThanks: "Images from Wikimedia Commons, background from Wikipedia. Thanks to the Wikimedia volunteers. Support Wikipedia: ",
+    imgPre: "Photo/image: ",
+    imgPrePd: "Image: ",
+    imageDialog: "Image: ",
+    imageOfArticle: "Article image",
+    imgOwn: "Image: \u00a9 Domvs Avrea O.P.N GmbH",
+    openFactCheck: "Open fact check",
+    loadErr: "Could not load data: ",
+    loadErrHint: ". Please run tools/alex_site.py.",
+    qb2: "AI review",
+    sensitive: "Sensitive",
+    sensitiveTip: "Sensitive area: needs human review",
+    openChecks: "Open fact checks",
+    moreTopics: "More topics",
+    minShort: " min",
+    minRead: " min read",
+    wordsSfx: " words",
+    navOpen: "Open navigation",
+    navClose: "Close navigation",
+    home: "Home",
+    domains: "Domains",
+    statistics: "Statistics",
+    search: "Search",
+    knowledgeTree: "Knowledge tree",
+    domainsAria: "Domains",
+    toggleSfx: " expand/collapse",
+    overview: "Overview",
+    error: "Error: ",
+    notFound: "Not found",
+    err404: "Error 404",
+    noSuchPage: "This page does not exist. ",
+    toHome: "Back to home",
+    breadcrumb: "Breadcrumb",
+    articlesLow: "articles",
+    pctReviewed: " % reviewed",
+    readArticle: "Read article",
+    showAnother: "Show another",
+    searchHero: "Search knowledge …",
+    searchKnowledge: "Search knowledge",
+    searchBtn: "Search",
+    heroEyebrow: "AI encyclopedia · ",
+    heroLead: "An encyclopedia written by AI. Every text is an AI draft and not yet approved by humans; every page shows openly how far it has been checked.",
+    popular: "Popular:",
+    allDomains: "All domains",
+    viewStatus: "View review status",
+    keyFigures: "Key figures",
+    articles: "Articles",
+    words: "Words",
+    aiReview: "AI review",
+    withFactCheck: "with fact check",
+    openVerify: "open [VERIFY]",
+    humanApproved: "human-approved",
+    overviewEyebrow: "Overview",
+    domainsLead: "Each domain shows its article count, review status and three entry points.",
+    freshEyebrow: "Freshly checked",
+    freshTitle: "Recently improved",
+    freshLead: "Articles that recently received a review, fact check or corrections.",
+    browseEyebrow: "Browse",
+    discoverTitle: "Discover",
+    discoverLead: "A random article, plus entry points via search.",
+    popularSearches: "Popular searches",
+    tip: "Tip: ",
+    tipText: " focuses the search. Typos, synonyms and abbreviations are understood.",
+    directory: "Directory",
+    azIndex: "A–Z index",
+    chooseLetter: "Choose a letter",
+    filterDomains: "Filter domains",
+    filterDomainsAria: "Filter domains",
+    overviewCap: "Overview",
+    domainsWith: " domains with ",
+    domainsLead2: " articles. Each domain is divided into subtopics; each article shows its review status.",
+    of: " of ",
+    domainsSfx: " domains",
+    domainEyebrow: "Domain",
+    sensDomainNote: ". Sensitive area: human review required.",
+    articlesCap: "Articles",
+    subtopics: "Subtopics",
+    startHere: "Start here",
+    subtopicsAria: "Subtopics",
+    jumpTo: "Jump to:",
+    articlesSfx: " articles",
+    statusColon: "Status: ",
+    reviewStatusOfArticle: "Review status of this article",
+    q0Tip: "First text produced by a language model (NVIDIA Nemotron)",
+    q1Tip: "Formal gate check and automatic corrections",
+    q2Tip: "Revised by Claude Sonnet",
+    assessment: " · Assessment: ",
+    readyApproval: "ready for approval",
+    pendingSource: "pending source check",
+    factCheck: "Fact check",
+    confirmed: " confirmed, ",
+    partly: " partly, ",
+    refuted: " refuted",
+    factCheckTip: "Automated comparison against web search (AI-assisted)",
+    factsFixed: "Facts corrected",
+    factsFixedTip: "Statements were corrected after the fact check",
+    sensTipFull: "Religion, law, medicine or finance: 100 % human review planned",
+    verifyTip: "Flagged statements could not be confirmed",
+    noticeStrong: "AI-generated, not approved by humans. ",
+    noticeText: "This text was written by a language model and has not been reviewed by humans. Mistakes are possible",
+    noticeSens: "; please do not use it for medical, legal, financial or religious decisions.",
+    slidesBtnTip: "Read the article as slides (key S)",
+    readAsSlides: "Read as slides ",
+    toc: "Table of contents",
+    contents: "Contents",
+    reviewNotes: "Review and correction notes",
+    sourcesChecks: "Sources & checks",
+    sourcesChecksLead: "AI-written, reviewed by AI agents against web sources; not human-verified",
+    lastReviewed: "Last reviewed/check",
+    reviewNotRecorded: "not recorded",
+    changelog: "Changelog",
+    reviewKindFactcheck: "fact check",
+    reviewKindReview: "AI review",
+    reviewKindFix: "mechanical corrections",
+    glossaryTerm: "Glossary term",
+    glossarySource: "Source",
+    glossaryClose: "Close glossary",
+    glossaryNotice: "AI-written glossary; reviewed source mapping, not human-verified",
+    nextInPath: "Next in path",
+    statusChecked: "checked",
+    statusCorrected: "corrected",
+    statusRemoved: "removed as unverified",
+    noStatementChecks: "No statement-level check data is available for this article.",
+    noSource: "No source",
+    reviewNotesCount: "Review notes (count only): ",
+    fixNotesCount: "Corrections (count only): ",
+    nonEnglishExcluded: "Non-English notes excluded: ",
+    mechFixes: "Mechanical corrections",
+    sources: "Sources",
+    fcSites: "Websites consulted in the fact check (",
+    fcSitesEnd: " statements checked):",
+    noSources: "No sources in the text. Evidence is still missing and must be added before approval.",
+    keepReading: "Keep reading",
+    relatedArticles: "Related articles",
+    prevNextAria: "Previous and next article in ",
+    prev: "← Previous",
+    next: "Next →",
+    offlineNote: "Offline view (file://): review notes and sources are only loaded through a web server.",
+    slKeyfacts: "Key facts",
+    timeline: "Timeline",
+    slBullets: "Key points",
+    slDefinition: "Definition",
+    slCompare: "Comparison",
+    slProcess: "Process",
+    slCallout: "Remember",
+    slQuiz: "Quiz",
+    slSummary: "Summary",
+    didYouKnow: "Did you know?",
+    quote: "Quote",
+    title: "Title",
+    tocEnd: "Related articles and review notice",
+    keyTermInText: "Key term in the text",
+    atAGlance: "At a glance",
+    whatIsIt: "What is it?",
+    fillBlank: "Fill in the blank: ",
+    takeAway: "Take away",
+    testYourself: "Test yourself",
+    example: "Example: ",
+    answer: "Answer",
+    revealAnswer: "Reveal answer",
+    inArticle: "In the article: ",
+    progressRing: "Progress ring",
+    slidesToc: "Slides table of contents",
+    tocClose: "Close table of contents",
+    switchMode: "Switch between teaching slides and full-text slides",
+    slideView: "Slide view: ",
+    backToArticle: "Back to article",
+    textSmaller: "Smaller text",
+    textLarger: "Larger text",
+    fullscreen: "Fullscreen",
+    lightDark: "Light/dark",
+    prevSlide: "Previous slide",
+    nextStep: "Next step or next slide",
+    progress: "Progress",
+    slidesTitleSfx: " – Slides – Alexandria",
+    slidesSfx: " slides",
+    teachAi: "Teaching slides: AI-generated, checked against the text",
+    teachAuto: "Teaching slides: generated automatically from the text",
+    teachTip: "Teaching slides are a short version; the article is authoritative",
+    fullTextSlides: "Full-text slides",
+    hBrowse: " browse · ",
+    hShowAll: " show all · ",
+    hFullText: " full text · ",
+    hContents: " contents · ",
+    hFullscreen: " fullscreen · ",
+    hTextSize: " text size · ",
+    hBack: " back",
+    startSlides: "Start slides",
+    slNoticeStrong: "Review notice: AI draft, not approved by humans. ",
+    reviewStatusColon: "Review status: ",
+    slSensNote: " Sensitive area, please do not use for medical, legal, financial or religious decisions.",
+    statement: " statement",
+    statements: " statements",
+    verifyMarked: " marked [VERIFY]: not confirmed, please check yourself.",
+    slTeachNote: " Teaching slides are a shortened version; when in doubt, the article text applies.",
+    fullArticle: "Read the full article",
+    startOver: "Start over",
+    article: "Article",
+    term: "Term",
+    searchMobile: "Search (mobile)",
+    smartSearch: "Smart search",
+    searchColon: "Search: ",
+    tryThese: "Try:",
+    searchHelp: "Typos, prefixes, synonyms and abbreviations are understood.",
+    hExact: " – exact phrase",
+    hExclude: " – exclude a word",
+    hSyn: " – synonyms and abbreviations",
+    hTypo: " – typo",
+    hFocus: " focus search · ",
+    hResults: " result list · ",
+    hClear: " clear",
+    searching: "Searching …",
+    results: " results",
+    sortOrder: "Sort order",
+    relevance: "Relevance",
+    length: "Length",
+    qualityStatus: "Quality/status",
+    sortBy: "Sort by: ",
+    didYouMean: "Did you mean: ",
+    showMore: "Show more",
+    noResults: "No results.",
+    noResultsHelp: "Try fewer words, remove filters or check the spelling.",
+    suggestions: "Suggestions:",
+    filter: "Filter",
+    active: " active)",
+    quality: "Quality",
+    status: "Status",
+    more: "More",
+    sensOnly: "Sensitive articles only",
+    withOpenVerify: "With open [VERIFY]",
+    resetFilters: "Reset filters",
+    qualityLevelsColon: "Quality levels: ",
+    sensNoReview: "sensitive without review",
+    reviewStatus: "Review status",
+    progressAndStatus: "Progress and review status",
+    asOf: "As of ",
+    noneApprovedA: ". None of the ",
+    noneApprovedB: " articles has been approved by humans.",
+    qualityLevels: "Quality levels",
+    byLevel: "Distribution by level",
+    statusPerCatalog: "Status per catalog.json",
+    progressByDomain: "Progress by domain",
+    barLead: "Bar length = number of articles, colors = quality levels.",
+    tableByDomain: "Table by domain",
+    details: "Details",
+    progressByDomainCap: "Progress by domain",
+    sensNoReviewCap: "Sensitive without review",
+    openItems: "Open items",
+    openVerifyCap: "Open [VERIFY] (",
+    articlesClose: " articles)",
+    verifyLead: "Statements the fact check could not confirm.",
+    humanReview: "Human review",
+    sensNoReviewList: "Sensitive articles without review (",
+    humanReviewLead: "Religion, law, medicine, finance: 100 % human review before approval.",
+    toLight: "Switch to light theme",
+    toDark: "Switch to dark theme",
+    narrPlay: "Play narrated",
+    narrPause: "Pause",
+    narrResume: "Resume",
+    narrStop: "Stop",
+    narrVoice: "Voice",
+    narrTempo: "Tempo",
+    narrNoVoice: "No English voice installed on this device",
+    narrError: "Speech error. Paused.",
+    narrPaused: "Narration paused",
+    narrEnded: "Narration finished"
+  };
   var BASE = (function () { var s = document.currentScript && document.currentScript.src; return s ? s.replace(/[^/]*$/, '') : 'web/'; })();
   var FILE = location.protocol === 'file:';
-  var Q_LABEL = ['KI-Entwurf', 'Mechanisch bereinigt', 'KI-Review (Sonnet)', 'Review + Faktencheck'];
-  var Q_SHORT = ['Entwurf', 'Bereinigt', 'Review', 'Faktencheck'];
-  var ST_LABEL = { planned: 'Geplant', drafted: 'Entworfen', gate_failed: 'Prüfung fehlgeschlagen', reviewed: 'Reviewt', approved: 'Freigegeben', published: 'Veröffentlicht' };
-  var LEN_LABEL = { short: 'Kurz (< 720 Wörter)', medium: 'Mittel (720–860)', long: 'Lang (> 860)' };
+  var Q_LABEL = [T.q0, T.q1, T.q2, T.q3];
+  var Q_SHORT = [T.q0s, T.q1s, T.q2s, T.q3s];
+  var ST_LABEL = { planned: T.stPlanned, drafted: T.stDrafted, gate_failed: T.stGateFailed, reviewed: T.stReviewed, approved: T.stApproved, published: T.stPublished };
+  var LEN_LABEL = { short: T.lenShort, medium: T.lenMedium, long: T.lenLong };
   var APP = { cache: {}, engine: null, enginePromise: null };
 
   // ---------- helpers ----------
@@ -32,9 +326,14 @@
   function clear(n) { while (n.firstChild) n.removeChild(n.firstChild); }
   function $(s, r) { return (r || document).querySelector(s); }
   function parts(list) { return list.map(function (p) { return p.m ? el('mark', { text: p.t }) : document.createTextNode(p.t); }); }
-  function nf(n) { return Number(n).toLocaleString('de-DE'); }
+  function nf(n) { return Number(n).toLocaleString('en-US'); }
   function pct(a, b) { return b ? Math.round(100 * a / b) : 0; }
   function A(href, text, cls, extra) { var o = { href: href, text: text, class: cls }; if (extra) for (var k in extra) o[k] = extra[k]; return el('a', o); }
+  function reportIssueHref(a) {
+    var title = '[Alexandria] ' + a.t;
+    var body = 'Article ID: ' + a.id + '\nTitle: ' + a.t + '\nURL: ' + location.href + '\n\n';
+    return 'https://github.com/Babybounce500/alexandria/issues/new?title=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(body);
+  }
 
   function loadScript(src) {
     return new Promise(function (res, rej) {
@@ -56,17 +355,27 @@
   // ---------- Wikimedia-Commons-Bilder (Daten: web/data/images.json, nur status ok) ----------
   // Nur Thumbs von upload.wikimedia.org; alles andere wird nie geladen. Texte nur per textContent.
   var IMG_HOSTS = { 'upload.wikimedia.org': 1 };
+  // Eigenbilder (own: true, Daniels Bilder): nur relativer Pfad images/own/<datei> von derselben Origin (BASE), nie ein externer Host. Alles andere wird verworfen.
+  var OWN_RE = /^images\/own\/[a-z0-9][a-z0-9._-]*\.(jpg|jpeg|png|webp)$/;
   var IMG_TXT = {
-    read: 'Auf Wikipedia lesen \u2197', note: 'Bildzuordnung automatisch \u2013 ',
-    report: 'Fehler melden', open: 'Bild vergr\u00f6\u00dfern', close: 'Schlie\u00dfen',
-    thx: 'Bilder aus Wikimedia Commons, Hintergrund aus Wikipedia. Danke an die Freiwilligen der Wikimedia-Projekte. Wikipedia unterst\u00fctzen: ',
-    pre: 'Foto/Bild: ', prePd: 'Bild: '
+    read: T.imgRead, note: T.imgNote,
+    report: T.imgReport, open: T.imgEnlarge, close: T.close,
+    thx: T.imgThanks,
+    pre: T.imgPre, prePd: T.imgPrePd
   };
   var ISSUES_URL = 'https://github.com/Babybounce500/alexandria/issues';
   var DONATE_URL = 'https://donate.wikimedia.org';
   function loadImages() {
     if (!APP.imgP) APP.imgP = loadData('images').then(function (d) { return d && typeof d === 'object' ? d : {}; }).catch(function () { return {}; });
     return APP.imgP;
+  }
+  function loadGlossary() {
+    if (!APP.glossaryP) APP.glossaryP = loadData('glossary').then(function (d) { return d && Array.isArray(d.items) ? d : { items: [] }; }).catch(function () { return { items: [] }; });
+    return APP.glossaryP;
+  }
+  function loadPaths() {
+    if (!APP.pathsP) APP.pathsP = loadData('paths').then(function (d) { return d && Array.isArray(d.items) ? d : { items: [] }; }).catch(function () { return { items: [] }; });
+    return APP.pathsP;
   }
   function safeThumb(u, px) {
     try {
@@ -81,7 +390,13 @@
   function safeLink(u, re) { try { var x = new URL(String(u || '')); if (x.protocol === 'http:' && /creativecommons\.org$/.test(x.hostname)) x.protocol = 'https:'; return x.protocol === 'https:' && re.test(x.hostname) ? x.href : ''; } catch (e) { return ''; } }
   function normImg(e) {
     if (!e || typeof e !== 'object' || (e.status && e.status !== 'ok')) return null;
-    var w = +e.w, h = +e.h, th = safeThumb(e.thumb);
+    var w = +e.w, h = +e.h;
+    if (e.own === true) {
+      var rp = String(e.thumb || '');
+      if (!OWN_RE.test(rp) || !(w >= 50 && w <= 6000 && h >= 50 && h <= 6000)) return null;
+      return { own: true, thumb: BASE + rp, raw: rp, w: Math.round(w), h: Math.round(h), license: S_(e.license, 40), author: S_(e.author, 110), licenseUrl: '', commonsUrl: '', wikipediaUrl: '' };
+    }
+    var th = safeThumb(e.thumb);
     if (!th || !(w >= 50 && w <= 6000 && h >= 50 && h <= 6000)) return null;
     return { thumb: th, raw: e.thumb, w: Math.round(w), h: Math.round(h), license: S_(e.license, 40), author: S_(e.author, 110), 
       licenseUrl: safeLink(e.licenseUrl, /(^|\.)creativecommons\.org$/),
@@ -94,6 +409,7 @@
   function extA(href, text, cls) { return el('a', { href: href, class: cls, target: '_blank', rel: 'noopener noreferrer', text: text }); }
   // Urheber, Lizenz (verlinkt), Wikimedia Commons (verlinkt). sep: ', ' (Artikel) oder ' \u00b7 ' (Folien)
   function imgCaptionParts(im, slide) {
+    if (im.own) return [document.createTextNode(T.imgOwn)];
     var p = [], sep = slide ? ' \u00b7 ' : ', ';
     if (slide) { if (im.author) { p.push(document.createTextNode(im.author)); p.push(document.createTextNode(sep)); } }
     else p.push(document.createTextNode(im.author ? IMG_TXT.pre + im.author + ', ' : IMG_TXT.prePd));
@@ -102,7 +418,7 @@
     return p;
   }
   function imgEl(im, title, cls, opts) {
-    var n = el('img', { src: safeThumb(im.raw, opts && opts.px), alt: title, width: im.w, height: im.h, loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer-when-downgrade', class: cls });
+    var n = el('img', { src: im.own ? im.thumb : safeThumb(im.raw, opts && opts.px), alt: title, width: im.w, height: im.h, loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer-when-downgrade', class: cls });
     return n;
   }
   function fitPx(im, maxW, maxH) { var s = Math.min(maxW / im.w, maxH / im.h, 1); return Math.max(60, Math.round(im.w * s)); }
@@ -121,7 +437,7 @@
     var img = imgEl(im, title, 'lb-img'); img.removeAttribute('loading');
     var cap = el('figcaption', { class: 'lb-cap' }, imgCaptionParts(im));
     var close = el('button', { type: 'button', class: 'icon lb-x', 'aria-label': IMG_TXT.close + ' (Esc)', onclick: closeLightbox }, svgIcon('<path d="M6 6l12 12M18 6L6 18"/>'));
-    var root = el('div', { class: 'lb', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Bild: ' + title, onclick: function (e) { if (e.target === root || e.target.classList.contains('lb-fig')) closeLightbox(); } },
+    var root = el('div', { class: 'lb', role: 'dialog', 'aria-modal': 'true', 'aria-label': T.imageDialog + title, onclick: function (e) { if (e.target === root || e.target.classList.contains('lb-fig')) closeLightbox(); } },
       close, el('figure', { class: 'lb-fig' }, img, cap));
     img.addEventListener('error', function () { closeLightbox(); });
     LB = { root: root, from: from };
@@ -135,8 +451,8 @@
     var img = imgEl(im, title, 'aimg-i');
     var open = el('button', { type: 'button', class: 'aimg-open', 'aria-label': IMG_TXT.open + ': ' + title, title: IMG_TXT.open, onclick: function () { openLightbox(im, title, open); } }, img);
     var fig = el('figure', { class: 'aimg-fig' }, open, el('figcaption', null, imgCaptionParts(im)));
-    var act = el('div', { class: 'aimg-act' }, wpButton(im), el('p', { class: 'aimg-note' }, IMG_TXT.note, extA(ISSUES_URL, IMG_TXT.report)));
-    var box = el('aside', { class: 'aimg', 'aria-label': 'Bild zum Artikel', style: '--iw:' + px + 'px' }, fig, act);
+    var act = im.own ? null : el('div', { class: 'aimg-act' }, wpButton(im), el('p', { class: 'aimg-note' }, IMG_TXT.note, extA(ISSUES_URL, IMG_TXT.report)));
+    var box = el('aside', { class: 'aimg', 'aria-label': T.imageOfArticle, style: '--iw:' + px + 'px' }, fig, act);
     img.addEventListener('error', function () { fig.hidden = true; box.classList.add('noimg'); });
     return box;
   }
@@ -147,6 +463,8 @@
     img.addEventListener('error', function () { fig.hidden = true; if (fig.parentNode) { fig.parentNode.classList.remove('has-img'); fig.parentNode.classList.remove('has-fig'); } });
     return fig;
   }
+  // Older builds of tree/index/article data may still carry the German group name.
+  function subName(s) { return s === 'Weitere Themen' ? T.moreTopics : s; }
   function loadArticle(id) {
     var key = 'a:' + id;
     if (APP.cache[key]) return APP.cache[key];
@@ -160,6 +478,7 @@
     }
     if (FILE) p = fallback();
     else p = fetch(BASE + 'a/' + id + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(fallback);
+    p = p.then(function (a) { if (a && a.sub) a.sub = subName(a.sub); return a; });
     APP.cache[key] = p; return p;
   }
   function getEngine() {
@@ -172,6 +491,79 @@
 
   // ---------- markdown ----------
   var SAFE_URL = /^(https?:\/\/|mailto:)/i;
+  var GLOSS_POPUP = null;
+  function closeGlossPopup(restore) {
+    var p = GLOSS_POPUP; if (!p) return;
+    GLOSS_POPUP = null;
+    document.removeEventListener('keydown', p.onkey, true);
+    document.removeEventListener('click', p.onoutside, true);
+    if (p.root.parentNode) p.root.parentNode.removeChild(p.root);
+    if (p.button) {
+      p.button.setAttribute('aria-expanded', 'false');
+      if (restore !== false) { try { p.button.focus(); } catch (e) {} }
+    }
+  }
+  function openGlossPopup(button, item) {
+    closeGlossPopup(false);
+    var root = el('div', { class: 'gloss-popup', role: 'dialog', 'aria-modal': 'false', 'aria-label': item.term, id: 'gloss-popup' });
+    var close = el('button', { type: 'button', class: 'gloss-close', 'aria-label': T.glossaryClose, text: T.close, onclick: function () { closeGlossPopup(); } });
+    root.appendChild(el('div', { class: 'gloss-pop-head' }, el('strong', { text: item.term }), close));
+    root.appendChild(el('p', { text: item.definition }));
+    if (/^https?:\/\//i.test(item.source || '')) root.appendChild(el('a', { href: item.source, rel: 'noopener noreferrer nofollow', target: '_blank', text: item.source }));
+    root.appendChild(el('p', { class: 'meta', text: T.glossaryNotice }));
+    document.body.appendChild(root);
+    button.setAttribute('aria-expanded', 'true'); button.setAttribute('aria-controls', 'gloss-popup');
+    var rect = button.getBoundingClientRect(), w = root.offsetWidth || 280, h = root.offsetHeight || 160;
+    var left = Math.max(8, Math.min(rect.left, window.innerWidth - w - 8));
+    var top = rect.bottom + 6; if (top + h > window.innerHeight - 8) top = Math.max(8, rect.top - h - 6);
+    root.style.left = left + 'px'; root.style.top = top + 'px';
+    var onkey = function (e) { if (e.key === 'Escape') { e.preventDefault(); closeGlossPopup(); } };
+    var onoutside = function (e) { if (!root.contains(e.target) && e.target !== button) closeGlossPopup(false); };
+    GLOSS_POPUP = { root: root, button: button, onkey: onkey, onoutside: onoutside };
+    document.addEventListener('keydown', onkey, true);
+    setTimeout(function () { if (GLOSS_POPUP && GLOSS_POPUP.root === root) document.addEventListener('click', onoutside, true); }, 0);
+    close.focus();
+  }
+  function glossaryButton(item, key) {
+    return el('button', { type: 'button', 'class': 'gloss-term', 'data-term': key, 'aria-expanded': 'false',
+      'aria-label': T.glossaryTerm + ': ' + item.term,
+      onclick: function (e) { e.preventDefault(); e.stopPropagation(); openGlossPopup(this, item); } }, item.term);
+  }
+  function escapeRegExp(s) { return String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+  function linkGlossaryTerms(root, items) {
+    var map = {}, choices = [];
+    (items || []).forEach(function (item) {
+      if (!item || !item.term || !item.definition) return;
+      var key = String(item.term).toLowerCase().replace(/\s+/g, ' ').trim();
+      if (map[key]) return;
+      map[key] = item; choices.push({ key: key, term: String(item.term) });
+    });
+    if (!choices.length) return;
+    choices.sort(function (a, b) { return b.term.length - a.term.length; });
+    var re = new RegExp('(^|[^A-Za-z0-9_])(' + choices.map(function (x) { return escapeRegExp(x.term); }).join('|') + ')(?=$|[^A-Za-z0-9_])', 'gi');
+    var used = {}, nodes = [], walker = document.createTreeWalker(root, 4, null);
+    while (walker.nextNode()) {
+      var n = walker.currentNode, p = n.parentNode, skip = false;
+      while (p && p !== root) {
+        if (/^(A|H[1-6]|CODE|PRE|SCRIPT|STYLE|BUTTON|TEXTAREA)$/.test(p.tagName)) { skip = true; break; }
+        p = p.parentNode;
+      }
+      if (!skip && n.nodeValue) nodes.push(n);
+    }
+    nodes.forEach(function (n) {
+      var text = n.nodeValue, last = 0, matched = false, frag = document.createDocumentFragment(), m;
+      re.lastIndex = 0;
+      while ((m = re.exec(text))) {
+        var key = m[2].toLowerCase().replace(/\s+/g, ' ').trim(), item = map[key];
+        if (!item || used[key]) continue;
+        frag.appendChild(document.createTextNode(text.slice(last, m.index)));
+        frag.appendChild(document.createTextNode(m[1]));
+        frag.appendChild(glossaryButton(item, key));
+        used[key] = true; matched = true; last = m.index + m[0].length;
+      }
+      if (matched) { frag.appendChild(document.createTextNode(text.slice(last))); n.parentNode.replaceChild(frag, n); }
+    });
+  }
   function inline(str, ctx) {
     var out = [], re = /(`[^`\n]+`)|(\*\*[^*\n]+\*\*)|(\*[^*\n]+\*)|((?<![\w])_[^_\n]+_(?![\w]))|(\[[^\]\n]+\]\([^)\s]+\))|(\[VERIFY\])/g, last = 0, m;
     while ((m = re.exec(str))) {
@@ -185,13 +577,13 @@
         var mm = /^\[([^\]]+)\]\(([^)\s]+)\)$/.exec(t);
         if (SAFE_URL.test(mm[2])) out.push(el('a', { href: mm[2], rel: 'noopener noreferrer nofollow', target: '_blank' }, inline(mm[1], ctx)));
         else out.push(mm[1]);
-      } else if (m[6]) out.push(el('mark', { class: 'verify', title: 'Offene Faktenprüfung', text: '[VERIFY]' }));
+      } else if (m[6]) out.push(el('mark', { class: 'verify', title: T.openFactCheck, text: '[VERIFY]' }));
       last = m.index + t.length;
     }
     if (last < str.length) out.push(str.slice(last));
     return out;
   }
-  function slugify(s) { return window.AlexSearch.norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'abschnitt'; }
+  function slugify(s) { return window.AlexSearch.norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'section'; }
   function plainInline(s) { return s.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/[*_`]/g, ''); }
 
   function renderMarkdown(md, ctx) {
@@ -269,11 +661,11 @@
 
   // ---------- badges ----------
   function badge(text, cls, title) { return el('span', { class: 'badge ' + (cls || ''), title: title }, text); }
-  function qBadge(q) { return badge(['KI-Entwurf', 'Mechanisch bereinigt', 'KI-Review', 'Review + Faktencheck'][q], 'q' + q, Q_LABEL[q]); }
+  function qBadge(q) { return badge([T.q0, T.q1, T.qb2, T.q3][q], 'q' + q, Q_LABEL[q]); }
   function miniBadges(it) {
     var b = [qBadge(it.q)];
-    if (it.s) b.push(badge('Sensibel', 'warn', 'Sensibler Bereich: braucht menschliche Prüfung'));
-    if (it.v) b.push(badge(it.v + ' [VERIFY]', 'warn', 'Offene Faktenprüfungen'));
+    if (it.s) b.push(badge(T.sensitive, 'warn', T.sensitiveTip));
+    if (it.v) b.push(badge(it.v + ' [VERIFY]', 'warn', T.openChecks));
     return b;
   }
 
@@ -281,6 +673,8 @@
   function boot() {
     Promise.all([loadData('index'), loadData('tree'), loadData('stats')]).then(function (r) {
       APP.index = r[0]; APP.tree = r[1]; APP.stats = r[2];
+      r[0].items.forEach(function (it) { if (it.sub) it.sub = subName(it.sub); });
+      r[1].forEach(function (d) { d.subs.forEach(function (g) { g.name = subName(g.name); }); });
       APP.byId = {}; APP.titleMap = {};
       r[0].items.forEach(function (it) {
         APP.byId[it.id] = it;
@@ -298,7 +692,7 @@
       window.addEventListener('hashchange', route);
       route();
     }).catch(function (e) {
-      $('#main').appendChild(el('p', { class: 'err', role: 'alert', text: 'Daten konnten nicht geladen werden: ' + e.message + '. Bitte tools/alex_site.py ausführen.' }));
+      $('#main').appendChild(el('p', { class: 'err', role: 'alert', text: T.loadErr + e.message + T.loadErrHint }));
     });
   }
 
@@ -361,14 +755,14 @@
     all.sort(function (a, b) { return (b.q - a.q) || (b.w - a.w); });
     return all.slice(0, 3);
   }
-  function subNames(slug) { return APP.domTree[slug].subs.map(function (g) { return g.name; }).filter(function (n) { return !/^Weitere Themen$/i.test(n); }); }
+  function subNames(slug) { return APP.domTree[slug].subs.map(function (g) { return g.name; }).filter(function (n) { return !/^More topics$/i.test(n); }); }
   function acard(it, extra) {
     var x = APP.byId[it.id] || it;
     return el('article', { class: 'acard' + (extra ? ' ' + extra : ''), style: domStyle(x.d) },
       el('span', { class: 'dom', text: x.dn }),
       el('h3', null, A('#/a/' + x.id, x.t, 'stretch')),
       x.sum ? el('p', { class: 'sum', text: x.sum }) : null,
-      el('div', { class: 'afoot' }, miniBadges(x), el('span', { class: 'lz', text: readMin(x.w) + ' Min.' })));
+      el('div', { class: 'afoot' }, miniBadges(x), el('span', { class: 'lz', text: readMin(x.w) + T.minShort })));
   }
   function svgIcon(d) {
     var s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
@@ -378,27 +772,27 @@
   // ---------- navigation tree ----------
   function closeNav() {
     document.body.classList.remove('navopen');
-    var b = $('#burger'); b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-label', 'Navigation öffnen');
+    var b = $('#burger'); b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-label', T.navOpen);
   }
   function buildNav() {
     var nav = $('#nav'); clear(nav);
     nav.appendChild(el('div', { class: 'navtop' }, el('span', { class: 'navtitle', text: 'Navigation' }),
-      el('button', { id: 'navclose', class: 'icon', type: 'button', 'aria-label': 'Navigation schließen', onclick: function () { closeNav(); $('#burger').focus(); } }, svgIcon('<path d="M6 6l12 12M18 6L6 18"/>'))));
-    nav.appendChild(el('div', { class: 'navhead' }, A('#/', 'Start', null, { 'data-nav': 'home' }), A('#/domains', 'Wissensgebiete', null, { 'data-nav': 'domains' }),
-      A('#/stats', 'Statistik', null, { 'data-nav': 'stats' }), A('#/search?q=', 'Suche', null, { 'data-nav': 'search' }), A(AIC, 'AI Course ↗', null, { rel: 'noopener' })));
-    nav.appendChild(el('h2', { class: 'navh', text: 'Wissensbaum' }));
-    var ul = el('ul', { class: 'tree', role: 'tree', 'aria-label': 'Domänen' });
+      el('button', { id: 'navclose', class: 'icon', type: 'button', 'aria-label': T.navClose, onclick: function () { closeNav(); $('#burger').focus(); } }, svgIcon('<path d="M6 6l12 12M18 6L6 18"/>'))));
+    nav.appendChild(el('div', { class: 'navhead' }, A('#/', T.home, null, { 'data-nav': 'home' }), A('#/domains', T.domains, null, { 'data-nav': 'domains' }),
+      A('#/stats', T.statistics, null, { 'data-nav': 'stats' }), A('#/search?q=', T.search, null, { 'data-nav': 'search' }), A(AIC, 'AI Course ↗', null, { rel: 'noopener' })));
+    nav.appendChild(el('h2', { class: 'navh', text: T.knowledgeTree }));
+    var ul = el('ul', { class: 'tree', role: 'tree', 'aria-label': T.domainsAria });
     APP.tree.forEach(function (d) {
       var sub = el('ul', { role: 'group', hidden: true });
       var li = el('li', { role: 'treeitem', 'aria-expanded': 'false', 'data-dom': d.slug, style: domStyle(d.slug) },
         el('div', { class: 'row' },
-          el('button', { class: 'tog', type: 'button', 'aria-label': d.name + ' ein-/ausklappen', onclick: function () { toggle(li); } }, '\u25B8'),
+          el('button', { class: 'tog', type: 'button', 'aria-label': d.name + T.toggleSfx, onclick: function () { toggle(li); } }, '\u25B8'),
           A('#/d/' + d.slug, d.name, 'dl'), el('span', { class: 'cnt', text: String(d.count) })), sub);
-      if (d.overview) sub.appendChild(el('li', { role: 'none' }, A('#/a/' + d.overview, 'Überblick', 'al', { 'data-id': d.overview, role: 'treeitem' })));
+      if (d.overview) sub.appendChild(el('li', { role: 'none' }, A('#/a/' + d.overview, T.overview, 'al', { 'data-id': d.overview, role: 'treeitem' })));
       d.subs.forEach(function (g) {
         var items = el('ul', { role: 'group', hidden: true });
         var sli = el('li', { role: 'treeitem', 'aria-expanded': 'false', 'data-sub': g.name },
-          el('div', { class: 'row' }, el('button', { class: 'tog', type: 'button', 'aria-label': g.name + ' ein-/ausklappen', onclick: function () { toggle(sli); } }, '\u25B8'),
+          el('div', { class: 'row' }, el('button', { class: 'tog', type: 'button', 'aria-label': g.name + T.toggleSfx, onclick: function () { toggle(sli); } }, '\u25B8'),
             el('span', { class: 'sl', text: g.name, onclick: function () { toggle(sli); } }), el('span', { class: 'cnt', text: String(g.count) })), items);
         g.items.forEach(function (it) { items.appendChild(el('li', { role: 'none' }, A('#/a/' + it.id, it.t, 'al' + (it.head ? ' head' : ''), { 'data-id': it.id, role: 'treeitem' }))); });
         sub.appendChild(sli);
@@ -440,6 +834,7 @@
     var path = qi >= 0 ? h.slice(0, qi) : h, qs = new URLSearchParams(qi >= 0 ? h.slice(qi + 1) : '');
     var main = $('#main'), m;
     closeNav();
+    closeGlossPopup(false);
     var sq = $('#sq'); if (path.indexOf('/search') !== 0) { $('#q').value = ''; }
     if (!/^\/a\/[^/]+\/slides/.test(path)) closeSlides();
     var out;
@@ -452,7 +847,7 @@
       else if (path === '/domains') out = viewDomains();
       else if (path === '/' || path === '') out = viewHome();
       else out = notFound();
-    } catch (e) { out = Promise.resolve(); main.textContent = 'Fehler: ' + e.message; if (window.console) console.error(e); }
+    } catch (e) { out = Promise.resolve(); main.textContent = T.error + e.message; if (window.console) console.error(e); }
     return out;
   }
   function setPage(title, node, dom, id, keepScroll, section) {
@@ -467,9 +862,9 @@
     markNav(section || (dom ? 'domains' : ''));
     scrollUI();
   }
-  function notFound() { setPage('Nicht gefunden', el('div', { class: 'page' }, el('span', { class: 'augenbraue', text: 'Fehler 404' }), el('h1', { text: 'Nicht gefunden' }), el('p', null, 'Diese Seite gibt es nicht. ', A('#/', 'Zur Startseite'))), null, null); return Promise.resolve(); }
+  function notFound() { setPage(T.notFound, el('div', { class: 'page' }, el('span', { class: 'augenbraue', text: T.err404 }), el('h1', { text: T.notFound }), el('p', null, T.noSuchPage, A('#/', T.toHome))), null, null); return Promise.resolve(); }
   function crumbs(list) {
-    return el('nav', { class: 'crumbs', 'aria-label': 'Brotkrumen' }, el('ol', null, list.map(function (c, i) {
+    return el('nav', { class: 'crumbs', 'aria-label': T.breadcrumb }, el('ol', null, list.map(function (c, i) {
       return el('li', null, c[1] ? A(c[1], c[0]) : el('span', { 'aria-current': 'page', text: c[0] }));
     })));
   }
@@ -490,12 +885,12 @@
     var done = d.q[2] + d.q[3], ex = examples(d.slug), subs = subNames(d.slug);
     return el('article', { class: 'card', style: domStyle(d.slug), 'data-find': (d.name + ' ' + subs.join(' ')).toLowerCase() },
       el('div', { class: 'cbody' },
-        el('div', { class: 'ctop' }, el('span', { class: 'glyph' }, icon(d.slug)), el('span', { class: 'cnum' }, el('strong', { text: String(d.total) }), 'Artikel')),
+        el('div', { class: 'ctop' }, el('span', { class: 'glyph' }, icon(d.slug)), el('span', { class: 'cnum' }, el('strong', { text: String(d.total) }), T.articlesLow)),
         el('h3', null, A('#/d/' + d.slug, d.name, 'stretch')),
         el('p', { class: 'desc', text: subs.slice(0, 4).join(' · ') }),
         el('div', { class: 'pbar' }, stackBar(d.q, d.total, d.name + ': ' + d.q.map(function (n, i) { return n + ' ' + Q_SHORT[i]; }).join(', ')),
-          el('span', { text: pct(done, d.total) + ' % reviewt' })),
-        d.sensitive ? el('div', { class: 'badges small' }, badge('Sensibel', 'warn', 'Sensibler Bereich: braucht menschliche Prüfung')) : null),
+          el('span', { text: pct(done, d.total) + T.pctReviewed })),
+        d.sensitive ? el('div', { class: 'badges small' }, badge(T.sensitive, 'warn', T.sensitiveTip)) : null),
       el('ul', { class: 'ex' }, ex.map(function (it) { return el('li', null, A('#/a/' + it.id, it.t, null, { title: it.t })); })));
   }
   var POP = ['neural network', 'Roman Empire', 'Black Death', 'blacksmithing', 'Transformer', 'Vikings', 'RAG', 'history of mathematics'];
@@ -508,52 +903,52 @@
     var box = el('div', { class: 'disc-main', style: domStyle(it.d) },
       el('span', { class: 'augenbraue', text: it.dn + (it.sub && it.sub !== it.t ? ' · ' + it.sub : '') }),
       el('h3', null, A('#/a/' + it.id, it.t)), it.sum ? el('p', { class: 'sum', text: it.sum }) : null,
-      el('div', { class: 'afoot badges' }, miniBadges(it), badge(readMin(it.w) + ' Min. Lesezeit', 'plain')),
-      el('div', { class: 'knopf-reihe' }, A('#/a/' + it.id, 'Artikel lesen', 'knopf'),
-        el('button', { type: 'button', class: 'knopf knopf-zweit', text: 'Anderen zeigen', onclick: function () { var n = randomCard(); box.parentNode.replaceChild(n, box); } })));
+      el('div', { class: 'afoot badges' }, miniBadges(it), badge(readMin(it.w) + T.minRead, 'plain')),
+      el('div', { class: 'knopf-reihe' }, A('#/a/' + it.id, T.readArticle, 'knopf'),
+        el('button', { type: 'button', class: 'knopf knopf-zweit', text: T.showAnother, onclick: function () { var n = randomCard(); box.parentNode.replaceChild(n, box); } })));
     return box;
   }
   function viewHome() {
     var S = APP.stats, page = el('div', { class: 'page home' });
-    var big = el('input', { type: 'search', id: 'bigq', class: 'bigq', placeholder: 'Wissen durchsuchen …', 'aria-label': 'Suche', autocomplete: 'off', role: 'combobox', 'aria-expanded': 'false', 'aria-controls': 'bigsugg', 'aria-autocomplete': 'list' });
+    var big = el('input', { type: 'search', id: 'bigq', class: 'bigq', placeholder: T.searchHero, 'aria-label': T.search, autocomplete: 'off', role: 'combobox', 'aria-expanded': 'false', 'aria-controls': 'bigsugg', 'aria-autocomplete': 'list' });
     var bs = el('ul', { id: 'bigsugg', class: 'sugg', role: 'listbox', hidden: true });
-    var form = el('form', { class: 'hero-form', role: 'search' }, big, bs, el('button', { type: 'submit', class: 'btn', text: 'Suchen' }));
+    var form = el('form', { class: 'hero-form', role: 'search' }, big, bs, el('button', { type: 'submit', class: 'btn', text: T.searchBtn }));
     page.appendChild(el('section', { class: 'hero', 'aria-labelledby': 'h-hero' },
-      el('span', { class: 'augenbraue', text: 'KI-Enzyklopädie · ' + S.total + ' Werke · ' + S.domains.length + ' Wissensgebiete' }),
+      el('span', { class: 'augenbraue', text: T.heroEyebrow + S.total + ' articles · ' + S.domains.length + ' domains' }),
       el('h1', { id: 'h-hero' }, el('span', { class: 'glow', text: 'Alexandria' })),
-      el('p', { class: 'lead', text: 'Eine von KI geschriebene Enzyklopädie. Jeder Text ist ein KI-Entwurf und noch nicht menschlich freigegeben, jede Seite zeigt offen, wie weit sie geprüft ist.' }),
-      form, chipRow('Beliebt:', POP),
-      el('div', { class: 'knopf-reihe' }, A('#/domains', 'Alle Wissensgebiete', 'knopf'), A('#/stats', 'Prüfstand ansehen', 'knopf knopf-zweit'))));
+      el('p', { class: 'lead', text: T.heroLead }),
+      form, chipRow(T.popular, POP),
+      el('div', { class: 'knopf-reihe' }, A('#/domains', T.allDomains, 'knopf'), A('#/stats', T.viewStatus, 'knopf knopf-zweit'))));
     initSearchBox(big, bs, form);
     var rev = S.q[2] + S.q[3];
-    page.appendChild(el('ul', { class: 'kpis', 'aria-label': 'Kennzahlen' },
-      kpi(S.total, 'Werke'), kpi(S.domains.length, 'Wissensgebiete'), kpi(nf(S.words), 'Wörter'),
-      kpi(rev, 'KI-Review (' + pct(rev, S.total) + ' %)'), kpi(S.q[3], 'mit Faktencheck'), kpi(S.verify, 'offene [VERIFY]'), kpi(0, 'menschlich freigegeben', 'leer')));
+    page.appendChild(el('ul', { class: 'kpis', 'aria-label': T.keyFigures },
+      kpi(S.total, T.articles), kpi(S.domains.length, T.domains), kpi(nf(S.words), T.words),
+      kpi(rev, T.aiReview + ' (' + pct(rev, S.total) + ' %)'), kpi(S.q[3], T.withFactCheck), kpi(S.verify, T.openVerify), kpi(0, T.humanApproved, 'leer')));
     var sec = el('section', { class: 'abschnitt', 'aria-labelledby': 'h-dom' });
-    sec.appendChild(secHead('Übersicht', 'Wissensgebiete', 'Jedes Gebiet zeigt Artikelzahl, Prüfstand und drei Einstiege.'));
+    sec.appendChild(secHead(T.overviewEyebrow, T.domains, T.domainsLead));
     sec.lastChild.querySelector('h2').id = 'h-dom';
     sec.appendChild(el('div', { class: 'legendrow' }, legend()));
     sec.appendChild(el('div', { class: 'raster' }, S.domains.map(domainCard)));
     page.appendChild(sec);
     var sec2 = el('section', { class: 'abschnitt', 'aria-labelledby': 'h-new' });
-    sec2.appendChild(secHead('Frisch geprüft', 'Zuletzt verbessert', 'Artikel, die zuletzt Review, Faktencheck oder Korrekturen erhalten haben.'));
+    sec2.appendChild(secHead(T.freshEyebrow, T.freshTitle, T.freshLead));
     sec2.lastChild.querySelector('h2').id = 'h-new';
     sec2.appendChild(el('div', { class: 'raster klein' }, S.recent.slice(0, 8).map(function (r) { return acard(r); })));
     page.appendChild(sec2);
     var sec3 = el('section', { class: 'abschnitt', 'aria-labelledby': 'h-disc' });
-    sec3.appendChild(secHead('Stöbern', 'Entdecken', 'Ein zufälliger Artikel, dazu Einstiege über die Suche.'));
+    sec3.appendChild(secHead(T.browseEyebrow, T.discoverTitle, T.discoverLead));
     sec3.lastChild.querySelector('h2').id = 'h-disc';
-    sec3.appendChild(el('div', { class: 'discover' }, randomCard(), el('div', { class: 'panel' }, el('h2', { text: 'Beliebte Suchen' }), chipRow('', POP.concat(['Ägypten', 'maschinelles Lernen'])),
-      el('p', { class: 'meta', style: 'margin-top:16px', text: 'Tipp: ' }, el('kbd', { text: '/' }), ' fokussiert die Suche. Tippfehler, Deutsch und Abkürzungen werden verstanden.'))));
+    sec3.appendChild(el('div', { class: 'discover' }, randomCard(), el('div', { class: 'panel' }, el('h2', { text: T.popularSearches }), chipRow('', POP.concat(['Egypt', 'machine learning'])),
+      el('p', { class: 'meta', style: 'margin-top:16px', text: T.tip }, el('kbd', { text: '/' }), T.tipText))));
     page.appendChild(sec3);
     var sec4 = el('section', { class: 'abschnitt', 'aria-labelledby': 'h-az' });
-    sec4.appendChild(secHead('Verzeichnis', 'A–Z-Index'));
+    sec4.appendChild(secHead(T.directory, T.azIndex));
     sec4.lastChild.querySelector('h2').id = 'h-az';
     var letters = {};
     APP.index.items.slice().sort(function (a, b) { return a.t.localeCompare(b.t, 'en'); }).forEach(function (it) {
       var L = it.t.charAt(0).toUpperCase(); if (!/[A-Z]/.test(L)) L = '#'; (letters[L] = letters[L] || []).push(it);
     });
-    var keys = Object.keys(letters).sort(), list = el('ul', { class: 'azlist' }), nav = el('div', { class: 'azn', role: 'group', 'aria-label': 'Buchstabe wählen' });
+    var keys = Object.keys(letters).sort(), list = el('ul', { class: 'azlist' }), nav = el('div', { class: 'azn', role: 'group', 'aria-label': T.chooseLetter });
     function show(L) {
       clear(list);
       letters[L].forEach(function (it) { list.appendChild(el('li', null, A('#/a/' + it.id, it.t), el('span', { class: 'meta', text: it.dn }))); });
@@ -570,11 +965,11 @@
   // ---------- domains overview ----------
   function viewDomains() {
     var S = APP.stats, page = el('div', { class: 'page' });
-    page.appendChild(crumbs([['Start', '#/'], ['Wissensgebiete', null]]));
-    var f = el('input', { type: 'search', id: 'dfilter', class: 'bigq', placeholder: 'Wissensgebiet filtern', 'aria-label': 'Wissensgebiete filtern', autocomplete: 'off' });
+    page.appendChild(crumbs([[T.home, '#/'], [T.domains, null]]));
+    var f = el('input', { type: 'search', id: 'dfilter', class: 'bigq', placeholder: T.filterDomains, 'aria-label': T.filterDomainsAria, autocomplete: 'off' });
     var info = el('p', { class: 'meta', role: 'status' });
-    page.appendChild(el('header', { class: 'shead' }, el('span', { class: 'augenbraue', text: 'Übersicht' }), el('h1', null, el('span', { class: 'glow', text: 'Wissensgebiete' })),
-      el('p', { class: 'lead', text: S.domains.length + ' Gebiete mit ' + S.total + ' Artikeln. Jedes Gebiet gliedert sich in Unterthemen, jeder Artikel zeigt seinen Prüfstand.' })));
+    page.appendChild(el('header', { class: 'shead' }, el('span', { class: 'augenbraue', text: T.overviewCap }), el('h1', null, el('span', { class: 'glow', text: T.domains })),
+      el('p', { class: 'lead', text: S.domains.length + T.domainsWith + S.total + T.domainsLead2 })));
     page.appendChild(el('div', { class: 'dfwrap', style: 'max-width:520px;margin:18px 0' }, f));
     page.appendChild(el('div', { class: 'legendrow' }, legend()));
     var grid = el('div', { class: 'raster' }, S.domains.map(domainCard));
@@ -582,9 +977,9 @@
     f.addEventListener('input', function () {
       var v = f.value.trim().toLowerCase(), n = 0;
       grid.querySelectorAll('.card').forEach(function (c) { var hit = !v || c.getAttribute('data-find').indexOf(v) >= 0; c.hidden = !hit; if (hit) n++; });
-      info.textContent = v ? n + ' von ' + S.domains.length + ' Gebieten' : '';
+      info.textContent = v ? n + T.of + S.domains.length + T.domainsSfx : '';
     });
-    setPage('Wissensgebiete', page, null, null, false, 'domains');
+    setPage(T.domains, page, null, null, false, 'domains');
     return Promise.resolve();
   }
 
@@ -593,23 +988,23 @@
     var d = APP.domTree[slug]; if (!d) return notFound();
     var st = APP.stats.domains.filter(function (x) { return x.slug === slug; })[0], done = st.q[2] + st.q[3];
     var page = el('div', { class: 'page', style: domStyle(slug) });
-    page.appendChild(crumbs([['Start', '#/'], ['Wissensgebiete', '#/domains'], [d.name, null]]));
-    var head = el('header', { class: 'dhead' }, el('span', { class: 'glyph' }, icon(slug)), el('span', { class: 'augenbraue', text: 'Wissensgebiet' }), el('h1', { text: d.name }),
-      el('p', { class: 'lead', text: subNames(slug).slice(0, 6).join(' · ') + (st.sensitive ? '. Sensibler Bereich: menschliche Prüfung nötig.' : '') }),
-      el('div', { class: 'dstats' }, [[st.total, 'Artikel'], [d.subs.length, 'Unterthemen'], [nf(st.words), 'Wörter'], [pct(done, st.total) + ' %', 'KI-Review'], [st.verify, 'offene [VERIFY]']].map(function (x) { return el('div', null, el('strong', { text: String(x[0]) }), el('span', { text: x[1] })); })),
+    page.appendChild(crumbs([[T.home, '#/'], [T.domains, '#/domains'], [d.name, null]]));
+    var head = el('header', { class: 'dhead' }, el('span', { class: 'glyph' }, icon(slug)), el('span', { class: 'augenbraue', text: T.domainEyebrow }), el('h1', { text: d.name }),
+      el('p', { class: 'lead', text: subNames(slug).slice(0, 6).join(' · ') + (st.sensitive ? T.sensDomainNote : '') }),
+      el('div', { class: 'dstats' }, [[st.total, T.articlesCap], [d.subs.length, T.subtopics], [nf(st.words), T.words], [pct(done, st.total) + ' %', T.aiReview], [st.verify, T.openVerify]].map(function (x) { return el('div', null, el('strong', { text: String(x[0]) }), el('span', { text: x[1] })); })),
       stackBar(st.q, st.total, d.name + ': ' + st.q.map(function (n, i) { return n + ' ' + Q_SHORT[i]; }).join(', ')), legend());
     page.appendChild(head);
     if (d.overview) {
       var o = APP.byId[d.overview];
-      page.appendChild(el('div', { class: 'overview', style: 'margin-top:22px' }, el('span', { class: 'augenbraue', text: 'Einstieg' }), acard(o, 'haupt')));
+      page.appendChild(el('div', { class: 'overview', style: 'margin-top:22px' }, el('span', { class: 'augenbraue', text: T.startHere }), acard(o, 'haupt')));
     }
     if (d.subs.length > 1) {
-      var jump = el('nav', { class: 'chips jump', 'aria-label': 'Unterthemen' }, el('span', { class: 'chips-label', text: 'Springe zu:' }));
+      var jump = el('nav', { class: 'chips jump', 'aria-label': T.subtopicsAria }, el('span', { class: 'chips-label', text: T.jumpTo }));
       d.subs.forEach(function (g, i) { jump.appendChild(el('button', { type: 'button', class: 'chip', text: g.name, onclick: function () { var n = document.getElementById('g' + i); if (n) { n.scrollIntoView({ behavior: 'smooth', block: 'start' }); n.focus({ preventScroll: true }); } } })); });
       page.appendChild(jump);
     }
     d.subs.forEach(function (g, i) {
-      var sec = el('section', { class: 'group', id: 'g' + i, tabindex: '-1', 'aria-labelledby': 'gh' + i }, el('h2', { id: 'gh' + i }, g.name, el('span', { class: 'meta', text: g.count + ' Artikel' })));
+      var sec = el('section', { class: 'group', id: 'g' + i, tabindex: '-1', 'aria-labelledby': 'gh' + i }, el('h2', { id: 'gh' + i }, g.name, el('span', { class: 'meta', text: g.count + T.articlesSfx })));
       sec.appendChild(el('div', { class: 'raster klein' }, g.items.map(function (it) { return acard(it); })));
       page.appendChild(sec);
     });
@@ -618,48 +1013,97 @@
   }
 
   // ---------- article ----------
+  function publicEnglish(value) {
+    var s = String(value || '').trim();
+    return s && !/[äöüÄÖÜß]/.test(s) && !/\b(der|die|das|und|mit|von|ist|sind|nicht|gestrichen|belegt|ohne|beleg)\b/i.test(s);
+  }
+  function sourceTitle(s) {
+    var title = String((s && (s.t || s.title)) || '');
+    return publicEnglish(title) ? title : String((s && (s.u || s.url)) || '');
+  }
+  function sourcesChecksPanel(a) {
+    var det = el('details', { class: 'box sources-checks' }, el('summary', { text: T.sourcesChecks }));
+    det.appendChild(el('p', { class: 'meta', text: T.sourcesChecksLead }));
+    var checks = Array.isArray(a.checks) ? a.checks : [], list = el('ul', { class: 'check-list' }), labels = {
+      checked: T.statusChecked, corrected: T.statusCorrected, 'removed-as-unverified': T.statusRemoved
+    };
+    checks.forEach(function (c) {
+      if (!c || !publicEnglish(c.text) || !labels[c.status]) return;
+      var item = el('li', { class: 'check-item' });
+      item.appendChild(el('p', { text: c.text }));
+      item.appendChild(el('span', { class: 'check-status ' + c.status, text: labels[c.status] }));
+      if (publicEnglish(c.correction)) item.appendChild(el('p', { class: 'check-correction', text: c.correction }));
+      var sources = Array.isArray(c.sources) ? c.sources : [];
+      if (!sources.length) item.appendChild(el('span', { class: 'meta', text: T.noSource }));
+      sources.forEach(function (s) {
+        if (!s || !/^https?:\/\//i.test(s.url || '')) return;
+        item.appendChild(el('a', { href: s.url, rel: 'noopener noreferrer nofollow', target: '_blank', text: sourceTitle(s) }));
+      });
+      list.appendChild(item);
+    });
+    if (list.children.length) det.appendChild(list);
+    else det.appendChild(el('p', { class: 'meta', text: T.noStatementChecks }));
+    var counts = a.review_counts || {}, countText = [];
+    if (counts.notes) countText.push(T.reviewNotesCount + counts.notes);
+    if (counts.fixes) countText.push(T.fixNotesCount + counts.fixes);
+    if (counts.non_english_excluded) countText.push(T.nonEnglishExcluded + counts.non_english_excluded);
+    if (countText.length) det.appendChild(el('p', { class: 'meta', text: countText.join(' · ') }));
+    return det;
+  }
+  function nextPathElement(id) {
+    var paths = APP.paths && Array.isArray(APP.paths.items) ? APP.paths.items : [];
+    for (var i = 0; i < paths.length; i++) {
+      var p = paths[i], at = (p.articles || []).indexOf(id);
+      if (at < 0 || at + 1 >= (p.steps || []).length) continue;
+      var next = p.steps[at + 1];
+      if (!next || !next.id) continue;
+      return el('p', { class: 'meta next-path' }, T.nextInPath + ': ', A('#/a/' + encodeURIComponent(next.id), next.title), el('span', { class: 'meta', text: ' · ' + p.title }));
+    }
+    return null;
+  }
   function viewArticle(id) {
     var it = APP.byId[id]; if (!it) return notFound();
     navSelect(it.d, id);
     $('#main').setAttribute('aria-busy', 'true');
-    return Promise.all([loadArticle(id), loadImages()]).then(function (res) {
-      var a = res[0]; APP.images = res[1];
+    return Promise.all([loadArticle(id), loadImages(), loadGlossary(), loadPaths()]).then(function (res) {
+      var a = res[0]; APP.images = res[1]; APP.glossary = res[2]; APP.paths = res[3];
       $('#main').removeAttribute('aria-busy');
       var ctx = { linkTitle: linkTitleFor(a.d) };
       var r = renderMarkdown(a.md, ctx);
       var page = el('div', { class: 'page article', style: domStyle(a.d) });
-      var cr = [['Start', '#/'], [a.dn, '#/d/' + a.d]];
+      var cr = [[T.home, '#/'], [a.dn, '#/d/' + a.d]];
       if (a.sub && a.sub !== a.t) cr.push([a.sub, null]);
       cr.push([a.t, null]);
       page.appendChild(crumbs(cr));
       var head = el('header', { class: 'ahead' });
       head.appendChild(el('span', { class: 'augenbraue', text: a.dn + (a.sub && a.sub !== a.t ? ' · ' + a.sub : '') }));
       head.appendChild(el('h1', { text: a.t }));
-      head.appendChild(el('div', { class: 'ameta' }, el('span', { class: 'lz', text: readMin(a.w) + ' Min. Lesezeit' }), el('span', { text: nf(a.w) + ' Wörter' }), el('span', { text: 'Status: ' + (ST_LABEL[a.st] || a.st) })));
-      var b = el('div', { class: 'badges', role: 'list', 'aria-label': 'Prüfstand dieses Artikels' });
+      head.appendChild(el('div', { class: 'ameta' }, el('span', { class: 'lz', text: readMin(a.w) + T.minRead }), el('span', { text: nf(a.w) + T.wordsSfx }), el('span', { text: T.statusColon + (ST_LABEL[a.st] || a.st) })));
+      var b = el('div', { class: 'badges', role: 'list', 'aria-label': T.reviewStatusOfArticle });
       function add(x) { x.setAttribute('role', 'listitem'); b.appendChild(x); }
-      add(badge('KI-Entwurf', 'q0', 'Erster Text von einem Sprachmodell (NVIDIA Nemotron)'));
-      if (a.stg.indexOf('fixed') >= 0) add(badge('Mechanisch bereinigt', 'q1', 'Formale Gate-Prüfung und automatische Korrekturen'));
-      if (a.stg.indexOf('review') >= 0) add(badge('KI-Review (Sonnet)', 'q2', 'Von Claude Sonnet überarbeitet' + (a.rq ? ' · Einschätzung: ' + a.rq : '')));
+      add(badge(T.q0, 'q0', T.q0Tip));
+      if (a.stg.indexOf('fixed') >= 0) add(badge(T.q1, 'q1', T.q1Tip));
+      if (a.stg.indexOf('review') >= 0) add(badge(T.q2, 'q2', T.q2Tip + (a.rq ? T.assessment + (/freigabe/.test(a.rq) ? T.readyApproval : T.pendingSource) : '')));
       if (a.stg.indexOf('factcheck') >= 0) {
         var c = a.fc && a.fc.counts || {};
-        add(badge('Faktencheck' + (a.fc ? ': ' + (c.CONFIRMED || 0) + ' bestätigt, ' + (c.PARTLY || 0) + ' teils, ' + (c.CONTRADICTED || 0) + ' widerlegt' : ''), c.CONTRADICTED ? 'bad' : 'q3', 'Automatischer Abgleich mit Websuche (KI-gestützt)'));
+        add(badge(T.factCheck + (a.fc ? ': ' + (c.CONFIRMED || 0) + T.confirmed + (c.PARTLY || 0) + T.partly + (c.CONTRADICTED || 0) + T.refuted : ''), c.CONTRADICTED ? 'bad' : 'q3', T.factCheckTip));
       }
-      if (a.stg.indexOf('factfix') >= 0) add(badge('Fakten korrigiert', 'q3', 'Nach dem Faktencheck wurden Aussagen korrigiert'));
-      if (a.s) add(badge('Sensibel', 'warn', 'Religion, Recht, Medizin oder Finanzen: 100 % menschliche Prüfung vorgesehen'));
-      if (a.v) add(badge(a.v + ' offene [VERIFY]', 'warn', 'Markierte Aussagen konnten nicht bestätigt werden'));
+      if (a.stg.indexOf('factfix') >= 0) add(badge(T.factsFixed, 'q3', T.factsFixedTip));
+      if (a.s) add(badge(T.sensitive, 'warn', T.sensTipFull));
+      if (a.v) add(badge(a.v + ' ' + T.openVerify, 'warn', T.verifyTip));
       head.appendChild(b);
-      head.appendChild(el('div', { class: 'notice', role: 'note' }, el('span', null, el('strong', { text: 'KI-generiert, nicht menschlich freigegeben. ' }),
-        'Dieser Text wurde von einem Sprachmodell geschrieben und ist nicht von Menschen geprüft. Fehler sind möglich' + (a.s ? '; für medizinische, rechtliche, finanzielle oder religiöse Entscheidungen bitte nicht verwenden.' : '.'))));
-      head.appendChild(el('div', { class: 'knopf-reihe slbtn' }, el('a', { class: 'knopf', id: 'slbtn', href: '#/a/' + id + '/slides/1', title: 'Artikel als Folien lesen (Taste S)' }, svgIcon('<rect x="3" y="5" width="18" height="13" rx="2"/><path d="M8 21h8M12 18v3"/>'), 'Als Slides lesen ', el('kbd', { text: 'S' }))));
+      head.appendChild(el('div', { class: 'notice', role: 'note' }, el('span', null, el('strong', { text: T.noticeStrong }),
+        T.noticeText + (a.s ? T.noticeSens : '.'))));
+      head.appendChild(el('div', { class: 'knopf-reihe slbtn' }, el('a', { class: 'knopf', id: 'slbtn', href: '#/a/' + id + '/slides/1', title: T.slidesBtnTip }, svgIcon('<rect x="3" y="5" width="18" height="13" rx="2"/><path d="M8 21h8M12 18v3"/>'), T.readAsSlides, el('kbd', { text: 'S' }))));
       page.appendChild(head);
       var layout = el('div', { class: 'alayout' });
       var body = el('div', { class: 'abody' });
       var aim = imgFor(id); if (aim) body.appendChild(articleFigure(aim, a.t));
+      linkGlossaryTerms(r.node, APP.glossary && APP.glossary.items);
       body.appendChild(r.node);
       var tocLinks = [];
       if (r.toc.length > 1) {
-        var tocn = el('nav', { class: 'toc', 'aria-label': 'Inhaltsverzeichnis' }, el('h2', { text: 'Inhalt' }),
+        var tocn = el('nav', { class: 'toc', 'aria-label': T.toc }, el('h2', { text: T.contents }),
           el('ol', null, r.toc.map(function (t) {
             var link = el('a', { href: '#/a/' + id + '?s=' + t.id, text: t.text, 'data-sec': t.id, onclick: function (e) { e.preventDefault(); var n = document.getElementById(t.id); if (n) { n.scrollIntoView({ behavior: 'smooth', block: 'start' }); n.setAttribute('tabindex', '-1'); n.focus({ preventScroll: true }); } } });
             tocLinks.push(link);
@@ -669,36 +1113,40 @@
       }
       layout.appendChild(body);
       page.appendChild(layout);
-      // review info
-      if ((a.rn && a.rn.length) || (a.fn && a.fn.length)) {
-        var det = el('details', { class: 'box' }, el('summary', { text: 'Review- und Korrekturnotizen' }));
-        if (a.rn && a.rn.length) { det.appendChild(el('h3', { text: 'Review (Sonnet)' })); det.appendChild(el('ul', null, a.rn.map(function (x) { return el('li', { text: String(x) }); }))); }
-        if (a.fn && a.fn.length) { det.appendChild(el('h3', { text: 'Mechanische Korrekturen' })); det.appendChild(el('ul', null, a.fn.map(function (x) { return el('li', { text: String(x) }); }))); }
-        page.appendChild(det);
-      }
+      // Public, English-only review information. Raw rn/fn notes stay private.
+      page.appendChild(sourcesChecksPanel(a));
       // sources
-      var src = el('section', { class: 'box' }, el('h2', { text: 'Quellen' }));
+      var src = el('section', { class: 'box' }, el('h2', { text: T.sources }));
       var has = false;
       if (a.urls && a.urls.length) { has = true; src.appendChild(el('ul', null, a.urls.map(function (u) { return el('li', null, SAFE_URL.test(u) ? el('a', { href: u, rel: 'noopener noreferrer nofollow', target: '_blank', text: u }) : u); }))); }
       if (a.fcs && a.fcs.length) {
-        has = true; src.appendChild(el('p', { class: 'meta', text: 'Beim Faktencheck herangezogene Websites (' + (a.fc ? a.fc.n : '') + ' geprüfte Aussagen):' }));
-        src.appendChild(el('ul', { class: 'inline' }, a.fcs.map(function (s) { return el('li', null, SAFE_URL.test(s.u || '') ? el('a', { href: s.u, rel: 'noopener noreferrer nofollow', target: '_blank', text: s.t }) : s.t); })));
+        has = true; src.appendChild(el('p', { class: 'meta', text: T.fcSites + (a.fc ? a.fc.n : '') + T.fcSitesEnd }));
+        src.appendChild(el('ul', { class: 'inline' }, a.fcs.map(function (s) { var label = sourceTitle(s); return el('li', null, SAFE_URL.test(s.u || '') ? el('a', { href: s.u, rel: 'noopener noreferrer nofollow', target: '_blank', text: label }) : label); })));
       }
-      if (!has) src.appendChild(el('p', { class: 'meta', text: 'Keine Quellen im Text. Belege fehlen noch und müssen vor einer Freigabe ergänzt werden.' }));
+      if (!has) src.appendChild(el('p', { class: 'meta', text: T.noSources }));
       page.appendChild(src);
-      if (aim) page.appendChild(thxLine('aimg-thx'));
+      if (aim && !aim.own) page.appendChild(thxLine('aimg-thx'));
       // related
       if (a.rel && a.rel.length) {
-        page.appendChild(el('section', { class: 'relsec', 'aria-labelledby': 'h-rel' }, secHead('Weiterlesen', 'Verwandte Artikel'),
+        page.appendChild(el('section', { class: 'relsec', 'aria-labelledby': 'h-rel' }, secHead(T.keepReading, T.relatedArticles),
           el('div', { class: 'raster klein rel-grid' }, a.rel.map(function (x) { var y = APP.byId[x.id]; return acard(y); }))));
         page.querySelector('.relsec h2').id = 'h-rel';
       }
       var pn = APP.order[id] || {};
-      var nv = el('nav', { class: 'pn', 'aria-label': 'Vorheriger und nächster Artikel in ' + a.dn });
-      if (pn.prev) nv.appendChild(el('a', { class: 'prev', href: '#/a/' + pn.prev }, el('small', { text: '\u2190 Vorheriger' }), el('span', { text: APP.byId[pn.prev].t })));
-      if (pn.next) nv.appendChild(el('a', { class: 'next', href: '#/a/' + pn.next }, el('small', { text: 'Nächster \u2192' }), el('span', { text: APP.byId[pn.next].t })));
+      var nv = el('nav', { class: 'pn', 'aria-label': T.prevNextAria + a.dn });
+      if (pn.prev) nv.appendChild(el('a', { class: 'prev', href: '#/a/' + pn.prev }, el('small', { text: T.prev }), el('span', { text: APP.byId[pn.prev].t })));
+      if (pn.next) nv.appendChild(el('a', { class: 'next', href: '#/a/' + pn.next }, el('small', { text: T.next }), el('span', { text: APP.byId[pn.next].t })));
       page.appendChild(nv);
-      if (a.partial) page.appendChild(el('p', { class: 'meta', text: 'Offline-Ansicht (file://): Review-Notizen und Quellen werden nur über einen Webserver geladen.' }));
+      var nextPath = nextPathElement(id); if (nextPath) page.appendChild(nextPath);
+      var reviewKinds = { factcheck: T.reviewKindFactcheck, review: T.reviewKindReview, fix: T.reviewKindFix };
+      page.appendChild(el('p', { class: 'meta article-reviewed' },
+        T.lastReviewed + ': ' + (a.reviewed || T.reviewNotRecorded),
+        a.reviewed_kind ? ' · ' + (reviewKinds[a.reviewed_kind] || reviewKinds.review) : null,
+        ' · ' + T.statusColon + (ST_LABEL[a.st] || a.st), ' · ', A('web/changelog.html', T.changelog)));
+      page.appendChild(el('div', { class: 'knopf-reihe article-report' },
+        el('a', { class: 'knopf knopf-zweit', href: reportIssueHref(a), target: '_blank', rel: 'noopener noreferrer', text: T.reportError }),
+        el('span', { class: 'meta', text: T.opensGitHub })));
+      if (a.partial) page.appendChild(el('p', { class: 'meta', text: T.offlineNote }));
       setPage(a.t, page, a.d, id, false, 'domains');
       var heads = tocLinks.map(function (l) { return document.getElementById(l.getAttribute('data-sec')); });
       APP.art = { body: body, links: tocLinks, heads: heads };
@@ -709,15 +1157,15 @@
 
   // ---------- slides reader (Lehr-Folien + Volltext-Folien) ----------
   var SL_SCALE_KEY = 'alex-sl-scale', SL_MODE_KEY = 'alex-sl-mode';
-  var SL_TYPES = { keyfacts: 'Key Facts', timeline: 'Zeitstrahl', bullets: 'Kernpunkte', definition: 'Definition', compare: 'Vergleich', process: 'Ablauf', callout: 'Merksatz', list: 'Übersicht', quiz: 'Quiz', summary: 'Zusammenfassung' };
-  var CALLOUT_LABEL = { didyouknow: 'Wusstest du?', remember: 'Merksatz', quote: 'Zitat' };
+  var SL_TYPES = { keyfacts: T.slKeyfacts, timeline: T.timeline, bullets: T.slBullets, definition: T.slDefinition, compare: T.slCompare, process: T.slProcess, callout: T.slCallout, list: T.overviewCap, quiz: T.slQuiz, summary: T.slSummary };
+  var CALLOUT_LABEL = { didyouknow: T.didYouKnow, remember: T.slCallout, quote: T.quote };
   function reduced() { return !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches); }
   function wc(t) { var m = String(t || '').trim().match(/\S+/g); return m ? m.length : 0; }
 
   // --- Volltext-Zerlegung (bisheriger Modus, bleibt als Rueckfall) ---
   function buildTextDeck(a) {
     var r = renderMarkdown(a.md, { linkTitle: linkTitleFor(a.d) });
-    var kids = Array.prototype.slice.call(r.node.childNodes), secs = [], cur = { title: 'Einleitung', eyebrow: '', nodes: [] }, h2 = '';
+    var kids = Array.prototype.slice.call(r.node.childNodes), secs = [], cur = { title: 'Introduction', eyebrow: '', nodes: [] }, h2 = '';
     secs.push(cur);
     kids.forEach(function (n) {
       var tg = n.nodeName;
@@ -729,7 +1177,7 @@
       if (tg === 'HR' || (tg === 'P' && n.className === 'related-line')) return;
       cur.nodes.push(n);
     });
-    var slides = [{ kind: 'title' }], toc = [{ title: 'Titel', at: 0 }];
+    var slides = [{ kind: 'title' }], toc = [{ title: T.title, at: 0 }];
     secs.forEach(function (s) {
       if (s.see || !s.nodes.length) return;
       var first = slides.length, group = [], gw = 0, made = [];
@@ -744,7 +1192,7 @@
       made.forEach(function (o, i) { if (made.length > 1) o.part = (i + 1) + '/' + made.length; });
       if (made.length) toc.push({ title: s.title, at: first });
     });
-    slides.push({ kind: 'end' }); toc.push({ title: 'Verwandte Artikel und Prüfhinweis', at: slides.length - 1 });
+    slides.push({ kind: 'end' }); toc.push({ title: T.tocEnd, at: slides.length - 1 });
     return { slides: slides, toc: toc, mode: 'text' };
   }
 
@@ -753,7 +1201,7 @@
   function arr(v, n) { return Array.isArray(v) ? v.slice(0, n) : []; }
   function normSlide(s) {
     if (!s || typeof s !== 'object') return null;
-    var t = String(s.type || ''), o = { type: t, title: S_(s.title, 90), src: S_(s.src, 90) };
+    var t = String(s.type || ''), o = { type: t, title: S_(s.title, 90), src: S_(s.src, 90), narration: S_(s.narration, 500) };
     if (t === 'keyfacts') { o.facts = arr(s.facts, 6).map(function (f) { return f && { v: S_(f.value, 24), l: S_(f.label, 80) }; }).filter(function (f) { return f && f.v; }); if (o.facts.length < 2) return null; }
     else if (t === 'timeline') { o.ev = arr(s.events, 7).map(function (e) { return e && { w: S_(e.when, 24), t: S_(e.what, 160) }; }).filter(function (e) { return e && e.w && e.t; }); if (o.ev.length < 2) return null; }
     else if (t === 'bullets') { o.items = arr(s.bullets, 4).map(function (b) { return b && { term: S_(b.term, 40), text: S_(b.text, 200) }; }).filter(function (b) { return b && b.text; }); if (!o.items.length) return null; }
@@ -815,9 +1263,9 @@
       var s = all[i].t, re = new RegExp(NUM_RE.source + '|' + YEAR_RE.source, 'g'), m = re.exec(s);
       if (m && !seenV[m[0]]) { seenV[m[0]] = 1; var lab = windowAround(s, m.index, m[0].length, 4, 5); if (lab) facts.push({ value: m[0].trim(), label: clipWords(lab, 9) }); }
     }
-    if (facts.length < 3 && all.length) { var nm = termOf(all.slice(0, 3).map(function (x) { return x.t; }).join(' ')); if (nm && !seenV[nm]) facts.push({ value: nm, label: 'Zentraler Begriff im Text' }); }
-    if (facts.length >= 3) slides.push({ type: 'keyfacts', title: 'Auf einen Blick', facts: facts.slice(0, 6) });
-    if (all.length) slides.push({ type: 'definition', title: 'Worum geht es?', term: a.t, text: clipWords(first, 32), src: secs[0] && secs[0].title || '' });
+    if (facts.length < 3 && all.length) { var nm = termOf(all.slice(0, 3).map(function (x) { return x.t; }).join(' ')); if (nm && !seenV[nm]) facts.push({ value: nm, label: T.keyTermInText }); }
+    if (facts.length >= 3) slides.push({ type: 'keyfacts', title: T.atAGlance, facts: facts.slice(0, 6) });
+    if (all.length) slides.push({ type: 'definition', title: T.whatIsIt, term: a.t, text: clipWords(first, 32), src: secs[0] && secs[0].title || '' });
     var ev = [], ys = {};
     all.forEach(function (x) {
       var m = /\b(\d{3,4})(\s?(?:BC|BCE|AD|CE))?\b/.exec(x.t); if (!m) return;
@@ -825,18 +1273,18 @@
       if (ys[m[0]]) return; ys[m[0]] = 1;
       ev.push({ when: m[0].trim(), what: clipWords(x.t, 18) });
     });
-    ev = ev.slice(0, 6); if (ev.length >= 3) slides.push({ type: 'timeline', title: 'Zeitstrahl', events: ev });
+    ev = ev.slice(0, 6); if (ev.length >= 3) slides.push({ type: 'timeline', title: T.timeline, events: ev });
     secs.forEach(function (s) {
       var ss = sentencesOf(s.paras.join(' ')).filter(function (x) { return wc(x) >= 5; }); if (ss.length < 2) return;
-      slides.push({ type: 'bullets', title: s.title || 'Einleitung', bullets: ss.slice(0, 4).map(function (x) { var t = clipWords(x, 22); return { term: termOf(t), text: t }; }), src: s.title });
+      slides.push({ type: 'bullets', title: s.title || 'Introduction', bullets: ss.slice(0, 4).map(function (x) { var t = clipWords(x, 22); return { term: termOf(t), text: t }; }), src: s.title });
     });
     for (var q = 0; q < all.length; q++) {
       var mq = /\b(\d{4})\b/.exec(all[q].t);
-      if (mq && wc(all[q].t) <= 40 && all[q].sec > 0) { slides.push({ type: 'quiz', question: 'Ergänze die Lücke: ' + all[q].t.replace(mq[0], '____'), answer: mq[0] + ' – ' + clipWords(all[q].t, 30), src: all[q].title }); break; }
+      if (mq && wc(all[q].t) <= 40 && all[q].sec > 0) { slides.push({ type: 'quiz', question: T.fillBlank + all[q].t.replace(mq[0], '____'), answer: mq[0] + ' – ' + clipWords(all[q].t, 30), src: all[q].title }); break; }
     }
     var sum = [], used = {};
     secs.forEach(function (s) { var ss = sentencesOf(s.paras.join(' ')); if (ss.length && sum.length < 3 && wc(ss[0]) >= 5 && !used[ss[0]]) { used[ss[0]] = 1; sum.push(clipWords(ss[0], 22)); } });
-    if (sum.length >= 2) slides.push({ type: 'summary', title: 'Das solltest du mitnehmen', points: sum });
+    if (sum.length >= 2) slides.push({ type: 'summary', title: T.takeAway, points: sum });
     return { hook: hook, slides: slides };
   }
   function loadSlides(id) {
@@ -850,11 +1298,11 @@
     var src = sj && Array.isArray(sj.slides) ? sj : null, slides = [], hook = '', gen = 'ai';
     if (src) { slides = src.slides.map(normSlide).filter(Boolean); hook = S_(src.hook, 220); }
     if (slides.length < 3) { src = autoSlides(a); slides = src.slides.map(normSlide).filter(Boolean); hook = src.hook; gen = 'auto'; }
-    var out = [{ kind: 'title', hook: hook, gen: gen }], toc = [{ title: 'Titel', at: 0 }];
+    var out = [{ kind: 'title', hook: hook, gen: gen }], toc = [{ title: T.title, at: 0 }];
     slides.forEach(function (s) { out.push({ kind: 'teach', d: s }); toc.push({ title: s.title || (s.type === 'quiz' ? 'Quiz' : SL_TYPES[s.type]), at: out.length - 1 }); });
     var im = imgFor(a.id), el_ = out.filter(function (s) { return s.kind === 'teach' && /^(definition|bullets|process|list|callout)$/.test(s.d.type); });
     if (im && im.more.length && el_.length) im.more.forEach(function (m, k) { var x = el_[Math.min(el_.length - 1, Math.floor((k + 0.5) * el_.length / im.more.length))]; if (x && !x.fig) x.fig = k + 1; });
-    out.push({ kind: 'end' }); toc.push({ title: 'Verwandte Artikel und Prüfhinweis', at: out.length - 1 });
+    out.push({ kind: 'end' }); toc.push({ title: T.tocEnd, at: out.length - 1 });
     return { slides: out, toc: toc, mode: 'teach', gen: gen };
   }
 
@@ -871,7 +1319,7 @@
     c.setAttribute('data-type', t);
     c.appendChild(el('span', { class: 'augenbraue', text: a.dn + ' · ' + SL_TYPES[t] }));
     if (t === 'callout') c.appendChild(el('h2', { class: 'sl-h', text: CALLOUT_LABEL[d.variant] }));
-    else if (t === 'quiz') c.appendChild(el('h2', { class: 'sl-h', text: 'Teste dich' }));
+    else if (t === 'quiz') c.appendChild(el('h2', { class: 'sl-h', text: T.testYourself }));
     else c.appendChild(el('h2', { class: 'sl-h', text: d.title || SL_TYPES[t] }));
     if (t === 'keyfacts') {
       body = el('div', { class: 'sl-facts n' + d.facts.length });
@@ -883,7 +1331,7 @@
       body = el('ul', { class: 'sl-bul' });
       d.items.forEach(function (b, i) { body.appendChild(el('li', { class: fr(), style: '--i:' + i }, el('span', { class: 'no', text: String(i + 1) }), el('span', { class: 'tx' }, hl(b.text, b.term)))); });
     } else if (t === 'definition') {
-      body = el('div', { class: 'sl-def' }, el('div', { class: 'term', text: d.term }), el('p', { class: 'dtx', text: d.text }), d.example ? el('p', { class: 'ex' }, el('b', { text: 'Beispiel: ' }), d.example) : null);
+      body = el('div', { class: 'sl-def' }, el('div', { class: 'term', text: d.term }), el('p', { class: 'dtx', text: d.text }), d.example ? el('p', { class: 'ex' }, el('b', { text: T.example }), d.example) : null);
     } else if (t === 'compare') {
       body = el('div', { class: 'sl-cmp n' + d.cols.length });
       d.cols.forEach(function (col, i) { body.appendChild(el('div', { class: 'col', style: '--i:' + i }, el('h3', { text: col.head }), el('ul', null, col.pts.map(function (p) { return el('li', { text: p }); })))); });
@@ -898,8 +1346,8 @@
     } else if (t === 'quiz') {
       body = el('div', { class: 'sl-quiz' }, el('p', { class: 'qq', text: d.q }),
         d.choices.length ? el('ol', { class: 'qc' }, d.choices.map(function (x) { return el('li', { text: x }); })) : null);
-      var ans = el('div', { class: fr('qa'), role: 'region', 'aria-label': 'Antwort' }, el('b', { text: 'Antwort: ' }), d.a);
-      var btn = el('button', { type: 'button', class: 'knopf knopf-zweit qbtn', 'aria-expanded': 'false', text: 'Antwort aufdecken', onclick: function () { slReveal(true); } });
+      var ans = el('div', { class: fr('qa'), role: 'region', 'aria-label': T.answer }, el('b', { text: T.answer + ': ' }), d.a);
+      var btn = el('button', { type: 'button', class: 'knopf knopf-zweit qbtn', 'aria-expanded': 'false', text: T.revealAnswer, onclick: function () { slReveal(true); } });
       body.appendChild(btn); body.appendChild(ans);
     } else if (t === 'summary') {
       body = el('ol', { class: 'sl-sum' });
@@ -908,7 +1356,7 @@
     var sfig = s.fig && APP.sl && APP.sl.im && APP.sl.im.more[s.fig - 1];
     if (sfig) { var row = el('div', { class: 'sl-row has-fig' }, el('div', { class: 'sl-rowmain' }, body), slideFigure(sfig, a.t, true)); c.appendChild(row); }
     else c.appendChild(body);
-    if (d.src) c.appendChild(el('p', { class: 'sl-src', text: 'Im Artikel: ' + d.src }));
+    if (d.src) c.appendChild(el('p', { class: 'sl-src', text: T.inArticle + d.src }));
   }
   function slFillToc(S) {
     var tl = S.tocList; clear(tl);
@@ -919,6 +1367,8 @@
   var RING_C = 2 * Math.PI * 9;
   function closeSlides() {
     var S = APP.sl; if (!S) return;
+    narrCancel();
+    NARR.ui = null;
     document.removeEventListener('keydown', S.onkey, true);
     cancelAnimationFrame(S.raf);
     if (S.root.parentNode) S.root.parentNode.removeChild(S.root);
@@ -942,29 +1392,31 @@
       var card = el('div', { class: 'sl-card', tabindex: '-1' });
       var count = el('span', { class: 'sl-count', 'aria-live': 'polite' }), bar = el('i'), stepEl = el('span', { class: 'sl-step', hidden: true });
       var ringSvg = svgIcon('<circle class="bg" cx="12" cy="12" r="9"/><circle class="fg" cx="12" cy="12" r="9" transform="rotate(-90 12 12)"/>');
-      ringSvg.setAttribute('class', 'sl-ring'); ringSvg.setAttribute('role', 'img'); ringSvg.removeAttribute('aria-hidden'); ringSvg.setAttribute('aria-label', 'Fortschrittsring');
+      ringSvg.setAttribute('class', 'sl-ring'); ringSvg.setAttribute('role', 'img'); ringSvg.removeAttribute('aria-hidden'); ringSvg.setAttribute('aria-label', T.progressRing);
       var ring = ringSvg.querySelector('.fg'); ring.setAttribute('stroke-dasharray', RING_C.toFixed(2)); ring.setAttribute('stroke-dashoffset', RING_C.toFixed(2));
       var tocList = el('ol', { class: 'sl-tocl' });
-      var tocBox = el('div', { class: 'sl-toc', hidden: true, role: 'dialog', 'aria-label': 'Inhaltsverzeichnis der Folien' },
-        el('div', { class: 'sl-tochead' }, el('strong', { text: 'Inhalt' }), el('button', { type: 'button', class: 'icon', 'aria-label': 'Inhaltsverzeichnis schließen', onclick: function () { slToc(false); } }, svgIcon('<path d="M6 6l12 12M18 6L6 18"/>'))), tocList);
+      var tocBox = el('div', { class: 'sl-toc', hidden: true, role: 'dialog', 'aria-label': T.slidesToc },
+        el('div', { class: 'sl-tochead' }, el('strong', { text: T.contents }), el('button', { type: 'button', class: 'icon', 'aria-label': T.tocClose, onclick: function () { slToc(false); } }, svgIcon('<path d="M6 6l12 12M18 6L6 18"/>'))), tocList);
       S.tocList = tocList; slFillToc(S);
       function ib(label, path, fn, key, cls) { return el('button', { type: 'button', class: 'icon sl-b' + (cls ? ' ' + cls : ''), 'aria-label': label, title: label + (key ? ' (' + key + ')' : ''), onclick: fn }, svgIcon(path)); }
-      var modeBtn = ib('Zwischen Lehr-Folien und Volltext-Folien wechseln', '<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/>', function () { slMode(); }, 'V', 'sl-mode');
-      var root = el('div', { class: 'slv', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Folienansicht: ' + a.t, style: domStyle(a.d) },
+      var modeBtn = ib(T.switchMode, '<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/>', function () { slMode(); }, 'V', 'sl-mode');
+      var narrUI = narrBuildUI(S);
+      var root = el('div', { class: 'slv', role: 'dialog', 'aria-modal': 'true', 'aria-label': T.slideView + a.t, style: domStyle(a.d) },
         el('div', { class: 'sl-top' },
-          ib('Zurück zum Artikel', '<path d="M15 5l-7 7 7 7"/>', function () { slExit(); }, 'Esc'),
+          ib(T.backToArticle, '<path d="M15 5l-7 7 7 7"/>', function () { slExit(); }, 'Esc'),
           el('span', { class: 'sl-name', text: a.t }), stepEl, ringSvg, count,
-          ib('Inhaltsverzeichnis', '<path d="M4 6h16M4 12h16M4 18h10"/>', function () { slToc(); }, 'G'),
+          ib(T.toc, '<path d="M4 6h16M4 12h16M4 18h10"/>', function () { slToc(); }, 'G'),
           modeBtn,
-          ib('Schrift kleiner', '<path d="M5 19l5-14 5 14M7 14h6M17 6h4"/>', function () { slScale(-0.1); }, '-'),
-          ib('Schrift größer', '<path d="M5 19l5-14 5 14M7 14h6M18 3v6M15 6h6"/>', function () { slScale(0.1); }, '+'),
-          ib('Vollbild', '<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>', function () { slFull(); }, 'F'),
-          ib('Hell/Dunkel', '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/>', function () { $('#theme').click(); })),
+          ib(T.textSmaller, '<path d="M5 19l5-14 5 14M7 14h6M17 6h4"/>', function () { slScale(-0.1); }, '-'),
+          ib(T.textLarger, '<path d="M5 19l5-14 5 14M7 14h6M18 3v6M15 6h6"/>', function () { slScale(0.1); }, '+'),
+          ib(T.fullscreen, '<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>', function () { slFull(); }, 'F'),
+          ib(T.lightDark, '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/>', function () { $('#theme').click(); })),
+        narrUI,
         el('div', { class: 'sl-stage' },
-          el('button', { type: 'button', class: 'sl-edge prev', 'aria-label': 'Vorherige Folie', onclick: function () { slPrev(); } }, svgIcon('<path d="M15 5l-7 7 7 7"/>')),
+          el('button', { type: 'button', class: 'sl-edge prev', 'aria-label': T.prevSlide, onclick: function () { slPrev(); } }, svgIcon('<path d="M15 5l-7 7 7 7"/>')),
           card,
-          el('button', { type: 'button', class: 'sl-edge next', 'aria-label': 'Nächster Schritt oder nächste Folie', onclick: function () { slNext(); } }, svgIcon('<path d="M9 5l7 7-7 7"/>'))),
-        el('div', { class: 'sl-prog', role: 'progressbar', 'aria-label': 'Fortschritt', 'aria-valuemin': '1', 'aria-valuemax': String(S.deck.slides.length) }, bar),
+          el('button', { type: 'button', class: 'sl-edge next', 'aria-label': T.nextStep, onclick: function () { slNext(); } }, svgIcon('<path d="M9 5l7 7-7 7"/>'))),
+        el('div', { class: 'sl-prog', role: 'progressbar', 'aria-label': T.progress, 'aria-valuemin': '1', 'aria-valuemax': String(S.deck.slides.length) }, bar),
         tocBox);
       S.root = root; S.card = card; S.count = count; S.bar = bar; S.tocBox = tocBox; S.ring = ring; S.stepEl = stepEl; S.modeBtn = modeBtn;
       S.onkey = function (e) {
@@ -999,13 +1451,14 @@
       document.body.appendChild(root); document.body.classList.add('slides-on');
       ['.shell', '.top', '.fuss'].forEach(function (q) { var x = $(q); if (x) x.setAttribute('inert', ''); });
       slApplyScale(); slModeUi(); slShow(n - 1, true);
-      document.title = a.t + ' – Folien – Alexandria';
+      document.title = a.t + T.slidesTitleSfx;
       card.focus({ preventScroll: true });
     }).catch(function (e) { if (window.console) console.error(e); notFound(); });
   }
   function slModeUi() { var S = APP.sl; S.modeBtn.setAttribute('aria-pressed', S.mode === 'text' ? 'true' : 'false'); S.modeBtn.classList.toggle('on', S.mode === 'text'); }
   function slMode() {
     var S = APP.sl; if (!S) return;
+    narrCancel();
     S.mode = S.mode === 'teach' ? 'text' : 'teach';
     if (!S.decks[S.mode]) S.decks[S.mode] = S.mode === 'text' ? buildTextDeck(S.a) : buildTeachDeck(S.a, S.sj);
     S.deck = S.decks[S.mode]; S.i = -1; S.initial = true;
@@ -1018,6 +1471,7 @@
   function slGo(i) {
     var S = APP.sl; if (!S) return;
     i = Math.max(0, Math.min(S.deck.slides.length - 1, i)); if (i === S.i) return;
+    if (NARR.playing && !NARR.autoAdvance) narrInterrupt();
     location.hash = slHash(i);
   }
   function slNext() { var S = APP.sl; if (!S) return; if (S.step < S.frags.length) slReveal(false); else slGo(S.i + 1); }
@@ -1049,7 +1503,7 @@
     var S = APP.sl; if (!S) return;
     try { if (document.fullscreenElement) document.exitFullscreen(); else if (S.root.requestFullscreen) S.root.requestFullscreen(); } catch (e) { }
   }
-  function slApplyScale() { var S = APP.sl; if (S) S.root.style.setProperty('--sl-scale', String(S.scale)); }
+  function slApplyScale() { var S = APP.sl; if (S) { S.root.style.setProperty('--sl-scale', String(S.scale)); slFit(); } }
   function slScale(d) {
     var S = APP.sl; if (!S) return;
     S.scale = Math.max(0.7, Math.min(2, Math.round((S.scale + d) * 10) / 10)); slApplyScale();
@@ -1086,22 +1540,22 @@
       c.appendChild(el('span', { class: 'augenbraue', text: a.dn + (a.sub && a.sub !== a.t ? ' · ' + a.sub : '') }));
       c.appendChild(el('h1', { class: 'sl-title', text: a.t }));
       if (s.hook) c.appendChild(el('p', { class: 'sl-hook', text: s.hook }));
-      c.appendChild(el('div', { class: 'ameta' }, el('span', { class: 'lz', text: readMin(a.w) + ' Min. Lesezeit' }), el('span', { text: nf(a.w) + ' Wörter' }), el('span', { text: (N - 2) + ' Folien' }), qBadge(a.q),
-        S.deck.mode === 'teach' ? badge(s.gen === 'ai' ? 'Lehr-Folien: KI-erstellt, gegen den Text geprüft' : 'Lehr-Folien: automatisch aus dem Text', 'plain', 'Lehr-Folien sind eine Kurzfassung; maßgeblich ist der Artikel') : badge('Volltext-Folien', 'plain'),
-        a.s ? badge('Sensibel', 'warn', 'Sensibler Bereich: braucht menschliche Prüfung') : null, a.v ? badge(a.v + ' [VERIFY]', 'warn', 'Offene Faktenprüfungen') : null));
-      c.appendChild(el('p', { class: 'sl-hint' }, el('kbd', { text: '\u2190' }), ' ', el('kbd', { text: '\u2192' }), ' blättern · ', el('kbd', { text: 'A' }), ' alles zeigen · ', el('kbd', { text: 'V' }), ' Volltext · ', el('kbd', { text: 'G' }), ' Inhalt · ', el('kbd', { text: 'F' }), ' Vollbild · ', el('kbd', { text: '+' }), ' ', el('kbd', { text: '-' }), ' Schrift · ', el('kbd', { text: 'Esc' }), ' zurück'));
-      c.appendChild(el('div', { class: 'knopf-reihe' }, el('button', { type: 'button', class: 'knopf', text: 'Folien starten', onclick: function () { slGo(1); } })));
+      c.appendChild(el('div', { class: 'ameta' }, el('span', { class: 'lz', text: readMin(a.w) + T.minRead }), el('span', { text: nf(a.w) + T.wordsSfx }), el('span', { text: (N - 2) + T.slidesSfx }), qBadge(a.q),
+        S.deck.mode === 'teach' ? badge(s.gen === 'ai' ? T.teachAi : T.teachAuto, 'plain', T.teachTip) : badge(T.fullTextSlides, 'plain'),
+        a.s ? badge(T.sensitive, 'warn', T.sensitiveTip) : null, a.v ? badge(a.v + ' [VERIFY]', 'warn', T.openChecks) : null));
+      c.appendChild(el('p', { class: 'sl-hint' }, el('kbd', { text: '\u2190' }), ' ', el('kbd', { text: '\u2192' }), T.hBrowse, el('kbd', { text: 'A' }), T.hShowAll, el('kbd', { text: 'V' }), T.hFullText, el('kbd', { text: 'G' }), T.hContents, el('kbd', { text: 'F' }), T.hFullscreen, el('kbd', { text: '+' }), ' ', el('kbd', { text: '-' }), T.hTextSize, el('kbd', { text: 'Esc' }), T.hBack));
+      c.appendChild(el('div', { class: 'knopf-reihe' }, el('button', { type: 'button', class: 'knopf', text: T.startSlides, onclick: function () { slGo(1); } })));
       if (S.im) { c.classList.add('has-img'); c.appendChild(slideFigure(S.im, a.t, false)); }
     } else if (s.kind === 'end') {
-      c.appendChild(el('span', { class: 'augenbraue', text: 'Weiterlesen' }));
-      c.appendChild(el('h2', { class: 'sl-h', text: 'Verwandte Artikel' }));
+      c.appendChild(el('span', { class: 'augenbraue', text: T.keepReading }));
+      c.appendChild(el('h2', { class: 'sl-h', text: T.relatedArticles }));
       if (a.rel && a.rel.length) c.appendChild(el('ul', { class: 'sl-rel' }, a.rel.map(function (x) { var y = APP.byId[x.id]; return y ? el('li', null, A('#/a/' + y.id, y.t), el('span', { class: 'meta', text: y.dn })) : null; })));
-      c.appendChild(el('div', { class: 'notice', role: 'note' }, el('span', null, el('strong', { text: 'Prüfhinweis: KI-Entwurf, nicht menschlich freigegeben. ' }),
-        'Prüfstand: ' + Q_LABEL[a.q] + '.' + (a.s ? ' Sensibler Bereich, bitte nicht für medizinische, rechtliche, finanzielle oder religiöse Entscheidungen verwenden.' : '') +
-        (a.v ? ' ' + a.v + ' Aussage' + (a.v === 1 ? '' : 'n') + ' mit [VERIFY]: nicht bestätigt, bitte selbst prüfen.' : '') +
-        (S.deck.mode === 'teach' ? ' Lehr-Folien sind eine gekürzte Fassung; im Zweifel gilt der Artikeltext.' : ''))));
-      c.appendChild(el('div', { class: 'knopf-reihe' }, A('#/a/' + a.id, 'Zum ganzen Artikel', 'knopf'), el('button', { type: 'button', class: 'knopf knopf-zweit', text: 'Von vorn', onclick: function () { slGo(0); } }), S.im ? wpButton(S.im, 'knopf knopf-zweit wpbtn') : null));
-      if (S.im) c.appendChild(el('p', { class: 'sl-thx' }, IMG_TXT.thx, extA(DONATE_URL, 'donate.wikimedia.org'), ' \u00b7 ', IMG_TXT.note, extA(ISSUES_URL, IMG_TXT.report)));
+      c.appendChild(el('div', { class: 'notice', role: 'note' }, el('span', null, el('strong', { text: T.slNoticeStrong }),
+        T.reviewStatusColon + Q_LABEL[a.q] + '.' + (a.s ? T.slSensNote : '') +
+        (a.v ? ' ' + a.v + (a.v === 1 ? T.statement : T.statements) + T.verifyMarked : '') +
+        (S.deck.mode === 'teach' ? T.slTeachNote : ''))));
+      c.appendChild(el('div', { class: 'knopf-reihe' }, A('#/a/' + a.id, T.fullArticle, 'knopf'), el('button', { type: 'button', class: 'knopf knopf-zweit', text: T.startOver, onclick: function () { slGo(0); } }), S.im ? wpButton(S.im, 'knopf knopf-zweit wpbtn') : null));
+      if (S.im && !S.im.own) c.appendChild(el('p', { class: 'sl-thx' }, IMG_TXT.thx, extA(DONATE_URL, 'donate.wikimedia.org'), ' \u00b7 ', IMG_TXT.note, extA(ISSUES_URL, IMG_TXT.report)));
     } else if (s.kind === 'teach') {
       renderTeach(c, s, a);
     } else {
@@ -1121,8 +1575,285 @@
     S.ring.setAttribute('stroke-dashoffset', (RING_C * (1 - (i + 1) / N)).toFixed(2));
     S.root.querySelector('.sl-prog').setAttribute('aria-valuenow', String(i + 1));
     S.root.querySelector('.sl-edge.prev').disabled = i === 0; S.root.querySelector('.sl-edge.next').disabled = i === N - 1;
-    c.scrollTop = 0; slStepUi(); countUp(S);
+    c.scrollTop = 0; slStepUi(); countUp(S); slFit();
+    if (NARR.playing && !NARR.paused && i !== prev) narrStartSlide(i);
   }
+  function slFit() {
+    var S = APP.sl; if (!S) return; var c = S.card, r = S.root, f = 1;
+    r.style.setProperty('--sl-fit', '1');
+    while (f > 0.42 && c.scrollHeight > c.clientHeight + 2) { f = Math.round((f - 0.04) * 100) / 100; r.style.setProperty('--sl-fit', String(f)); }
+    c.scrollTop = 0;
+  }
+  window.addEventListener('resize', function () { if (APP.sl) slFit(); });
+
+  // ---------- narrated live mode (Web Speech API) ----------
+  var NARR = {
+    supported: !!(window.speechSynthesis && window.SpeechSynthesisUtterance),
+    voices: [], voiceURI: '', rate: 1, gen: 0, playing: false, paused: false,
+    currentSlide: -1, sentenceQueue: [], currentSentence: 0, watchdog: null,
+    onEnd: null, onError: null, ui: null, autoAdvance: false
+  };
+  var NARR_VOICE_KEY = 'alex-narr-voice', NARR_RATE_KEY = 'alex-narr-rate';
+  function narrLoadPrefs() {
+    try {
+      var v = localStorage.getItem(NARR_VOICE_KEY); if (v) NARR.voiceURI = v;
+      var r = parseFloat(localStorage.getItem(NARR_RATE_KEY)); if (r >= 0.75 && r <= 1.5) NARR.rate = r;
+    } catch (e) { }
+  }
+  function narrSavePrefs() {
+    try {
+      if (NARR.voiceURI) localStorage.setItem(NARR_VOICE_KEY, NARR.voiceURI);
+      localStorage.setItem(NARR_RATE_KEY, String(NARR.rate));
+    } catch (e) { }
+  }
+  function narrRefreshVoices() {
+    if (!NARR.supported) return;
+    NARR.voices = speechSynthesis.getVoices().filter(function (v) { return v.lang && v.lang.toLowerCase().indexOf('en') === 0; });
+    if (NARR.ui && NARR.ui.voiceSel) narrFillVoiceSelect();
+  }
+  function narrFillVoiceSelect() {
+    var sel = NARR.ui.voiceSel; if (!sel) return;
+    clear(sel);
+    if (!NARR.voices.length) {
+      sel.appendChild(el('option', { value: '', text: T.narrNoVoice, disabled: true }));
+      return;
+    }
+    NARR.voices.forEach(function (v) {
+      var region = (v.lang || '').split('-')[1] || '';
+      var label = v.name + (region ? ' (' + v.lang + ')' : '');
+      sel.appendChild(el('option', { value: v.voiceURI, text: label, selected: v.voiceURI === NARR.voiceURI }));
+    });
+    if (!NARR.voiceURI && NARR.voices.length) { NARR.voiceURI = NARR.voices[0].voiceURI; sel.value = NARR.voiceURI; narrSavePrefs(); }
+  }
+  function narrInitVoices() {
+    if (!NARR.supported) return;
+    narrLoadPrefs();
+    narrRefreshVoices();
+    speechSynthesis.onvoiceschanged = narrRefreshVoices;
+  }
+  function narrSentences(text) {
+    if (!text) return [];
+    return text.match(/[^.!?]+[.!?]+(?:\s+|$)|[^.!?]+$/g) || [text];
+  }
+  function narrFallbackText(slide, article) {
+    var parts = [];
+    if (slide.title) parts.push(slide.title);
+    if (slide.hook) parts.push(slide.hook);
+    if (slide.kind === 'title' && article) {
+      parts.push(article.t);
+      if (article.d) parts.push(article.d);
+    }
+    if (slide.d) {
+      var d = slide.d;
+      if (d.type === 'keyfacts' && d.facts) d.facts.forEach(function (f) { parts.push(f.v + ' ' + f.l); });
+      else if (d.type === 'bullets' && d.items) d.items.forEach(function (b) { parts.push(b.text); });
+      else if (d.type === 'definition') { parts.push(d.term); parts.push(d.text); if (d.example) parts.push(d.example); }
+      else if (d.type === 'compare' && d.cols) d.cols.forEach(function (c) { parts.push(c.head); c.pts.forEach(function (p) { parts.push(p); }); });
+      else if (d.type === 'process' && d.steps) d.steps.forEach(function (p) { parts.push((p.head ? p.head + ': ' : '') + p.text); });
+      else if (d.type === 'timeline' && d.ev) d.ev.forEach(function (e) { parts.push(e.when + ': ' + e.what); });
+      else if (d.type === 'callout') parts.push(d.text);
+      else if (d.type === 'list' && d.items) d.items.forEach(function (b) { parts.push(b.label + ': ' + (b.text || '')); });
+      else if (d.type === 'quiz') { parts.push(d.q); parts.push(d.a); }
+      else if (d.type === 'summary' && d.pts) d.pts.forEach(function (p) { parts.push(p); });
+    }
+    if (slide.nodes && slide.nodes.length) {
+      slide.nodes.forEach(function (n) { if (n.textContent) parts.push(n.textContent); });
+    }
+    var text = parts.filter(Boolean).join('. ').replace(/\.+/g, '.').trim();
+    var words = text.split(/\s+/).filter(Boolean).length;
+    // Bei kurzen Folien: Artikel-Sätze hinzufuegen, Ziel 25–70 Woerter in ganzen Saetzen
+    if (article && article.md && words < 25) {
+      var artSentences = sentencesOf(plainInline(article.md).replace(/\s+/g, ' '));
+      var extra = [];
+      for (var i = 0; i < artSentences.length && words < 25; i++) {
+        var s = artSentences[i].trim();
+        if (!s || wc(s) < 5) continue;
+        extra.push(s); words += wc(s);
+      }
+      if (extra.length) text = (text ? text + '. ' : '') + extra.join(' ');
+    }
+    // Auf max. 70 Woerter in ganzen Saetzen kuerzen
+    if (words > 70) {
+      var ss = narrSentences(text), kept = [], kw = 0;
+      for (var j = 0; j < ss.length; j++) {
+        var w = wc(ss[j]);
+        if (kw + w > 70) break;
+        kept.push(ss[j]); kw += w;
+      }
+      text = kept.join(' ').trim();
+    }
+    if (wc(text) < 25 || wc(text) > 70) {
+      text = 'This slide presents the topic from the article. The text explains the main idea and gives the relevant context for understanding the subject in this encyclopedia.';
+    }
+    return text;
+  }
+  function narrSlideText(slide, article) {
+    if (slide.narration) return slide.narration;
+    if (slide.d && slide.d.narration) return slide.d.narration;
+    return narrFallbackText(slide, article);
+  }
+  function narrCancel() {
+    NARR.gen++;
+    if (NARR.watchdog) { clearTimeout(NARR.watchdog); NARR.watchdog = null; }
+    if (NARR.supported) { try { speechSynthesis.cancel(); } catch (e) { } }
+    NARR.playing = false; NARR.paused = false;
+    NARR.sentenceQueue = []; NARR.currentSentence = 0; NARR.currentSlide = -1;
+    if (NARR.ui) narrUpdateUI();
+  }
+  function narrInterrupt() {
+    // Wie narrCancel, aber playing bleibt true: Wiedergabe auf neuer Folie fortsetzen
+    NARR.gen++;
+    if (NARR.watchdog) { clearTimeout(NARR.watchdog); NARR.watchdog = null; }
+    if (NARR.supported) { try { speechSynthesis.cancel(); } catch (e) { } }
+    NARR.sentenceQueue = []; NARR.currentSentence = 0; NARR.currentSlide = -1;
+  }
+  function narrWatchdog(words) {
+    if (NARR.watchdog) clearTimeout(NARR.watchdog);
+    var ms = (words / (2.5 * NARR.rate) + 3) * 1000;
+    var gen = NARR.gen;
+    NARR.watchdog = setTimeout(function () {
+      if (gen !== NARR.gen || !NARR.playing || NARR.paused) return;
+      narrNextSentence();
+    }, ms);
+  }
+  function narrSpeakSentence(text, slideIdx, sentenceIdx, totalSentences) {
+    if (!NARR.supported || !NARR.playing || NARR.paused) return;
+    var gen = NARR.gen;
+    var u = new SpeechSynthesisUtterance(text);
+    u.rate = NARR.rate;
+    if (NARR.voiceURI) {
+      var v = NARR.voices.filter(function (x) { return x.voiceURI === NARR.voiceURI; })[0];
+      if (v) u.voice = v;
+    }
+    u.onend = function () {
+      if (gen !== NARR.gen) return;
+      if (NARR.watchdog) { clearTimeout(NARR.watchdog); NARR.watchdog = null; }
+      narrNextSentence();
+    };
+    u.onerror = function (e) {
+      if (gen !== NARR.gen) return;
+      if (e.error === 'interrupted' || e.error === 'canceled') return;
+      narrPause(true);
+      if (NARR.ui && NARR.ui.msg) NARR.ui.msg.textContent = T.narrError;
+    };
+    var words = text.split(/\s+/).filter(Boolean).length;
+    narrWatchdog(words);
+    try { speechSynthesis.speak(u); } catch (e) { narrNextSentence(); }
+  }
+  function narrNextSentence() {
+    if (!NARR.playing || NARR.paused) return;
+    if (NARR.watchdog) { clearTimeout(NARR.watchdog); NARR.watchdog = null; }
+    NARR.currentSentence++;
+    if (NARR.currentSentence >= NARR.sentenceQueue.length) {
+      narrSlideDone();
+    } else {
+      narrSpeakSentence(NARR.sentenceQueue[NARR.currentSentence], NARR.currentSlide, NARR.currentSentence, NARR.sentenceQueue.length);
+    }
+  }
+  function narrSlideDone() {
+    if (!NARR.playing || NARR.paused) return;
+    var gen = NARR.gen;
+    var S = APP.sl;
+    if (!S) { narrStop(); return; }
+    var next = S.i + 1;
+    if (next >= S.deck.slides.length) { narrStop(); return; }
+    NARR.watchdog = setTimeout(function () {
+      if (gen !== NARR.gen || !NARR.playing || NARR.paused) return;
+      NARR.autoAdvance = true;
+      slGo(next);
+      NARR.autoAdvance = false;
+    }, 800);
+  }
+  function narrStartSlide(idx) {
+    var S = APP.sl; if (!S) return;
+    var slide = S.deck.slides[idx]; if (!slide) return;
+    NARR.currentSlide = idx;
+    var text = narrSlideText(slide, S.a);
+    NARR.sentenceQueue = narrSentences(text);
+    NARR.currentSentence = 0;
+    if (!NARR.sentenceQueue.length) { narrSlideDone(); return; }
+    narrSpeakSentence(NARR.sentenceQueue[0], idx, 0, NARR.sentenceQueue.length);
+  }
+  function narrPlay() {
+    if (!NARR.supported) return;
+    if (NARR.playing && !NARR.paused) return;
+    if (NARR.paused) { narrResume(); return; }
+    var S = APP.sl; if (!S) return;
+    if (reduced()) return;
+    NARR.gen++;
+    NARR.playing = true; NARR.paused = false;
+    if (NARR.ui && NARR.ui.msg) NARR.ui.msg.textContent = '';
+    narrStartSlide(S.i);
+    narrUpdateUI();
+  }
+  function narrPause(fromError) {
+    if (!NARR.playing || NARR.paused) return;
+    NARR.paused = true;
+    if (NARR.watchdog) { clearTimeout(NARR.watchdog); NARR.watchdog = null; }
+    if (NARR.supported) { try { speechSynthesis.pause(); } catch (e) { } }
+    narrUpdateUI();
+    if (!fromError && NARR.ui && NARR.ui.msg) NARR.ui.msg.textContent = T.narrPaused;
+  }
+  function narrResume() {
+    if (!NARR.playing || !NARR.paused) return;
+    NARR.paused = false;
+    if (NARR.ui && NARR.ui.msg) NARR.ui.msg.textContent = '';
+    if (NARR.supported) {
+      try { speechSynthesis.resume(); } catch (e) { }
+      if (speechSynthesis.paused) {
+        // Fallback: cancel() und den aktuellen Satz neu starten (nicht die ganze Folie)
+        NARR.gen++;
+        if (NARR.watchdog) { clearTimeout(NARR.watchdog); NARR.watchdog = null; }
+        try { speechSynthesis.cancel(); } catch (e) { }
+        if (NARR.sentenceQueue.length && NARR.currentSentence < NARR.sentenceQueue.length) {
+          narrSpeakSentence(NARR.sentenceQueue[NARR.currentSentence], NARR.currentSlide, NARR.currentSentence, NARR.sentenceQueue.length);
+        } else {
+          narrStartSlide(NARR.currentSlide >= 0 ? NARR.currentSlide : (APP.sl ? APP.sl.i : 0));
+        }
+      }
+    }
+    narrUpdateUI();
+  }
+  function narrStop() {
+    narrCancel();
+    if (NARR.ui && NARR.ui.msg) NARR.ui.msg.textContent = T.narrEnded;
+  }
+  function narrUpdateUI() {
+    if (!NARR.ui) return;
+    var playBtn = NARR.ui.playBtn, pauseBtn = NARR.ui.pauseBtn, stopBtn = NARR.ui.stopBtn;
+    if (playBtn) playBtn.hidden = NARR.playing;
+    if (pauseBtn) { pauseBtn.hidden = !NARR.playing; pauseBtn.textContent = NARR.paused ? T.narrResume : T.narrPause; }
+    if (stopBtn) stopBtn.hidden = !NARR.playing;
+  }
+  function narrBuildUI(S) {
+    if (!NARR.supported) return null;
+    var voiceSel = el('select', { class: 'narr-voice', 'aria-label': T.narrVoice });
+    var rateSel = el('select', { class: 'narr-rate', 'aria-label': T.narrTempo },
+      [0.75, 1, 1.25, 1.5].map(function (r) { return el('option', { value: String(r), text: r + '×', selected: r === NARR.rate }); }));
+    var playBtn = el('button', { type: 'button', class: 'knopf narr-play', text: T.narrPlay, onclick: narrPlay });
+    var pauseBtn = el('button', { type: 'button', class: 'knopf knopf-zweit narr-pause', text: T.narrPause, hidden: true, onclick: function () { if (NARR.paused) narrResume(); else narrPause(); } });
+    var stopBtn = el('button', { type: 'button', class: 'knopf knopf-zweit narr-stop', text: T.narrStop, hidden: true, onclick: narrStop });
+    var msg = el('span', { class: 'narr-msg', role: 'status', 'aria-live': 'polite' });
+    voiceSel.addEventListener('change', function () { NARR.voiceURI = voiceSel.value; narrSavePrefs(); });
+    rateSel.addEventListener('change', function () { NARR.rate = parseFloat(rateSel.value) || 1; narrSavePrefs(); });
+    var ui = el('div', { class: 'sl-narr' },
+      el('div', { class: 'narr-controls' }, playBtn, pauseBtn, stopBtn),
+      el('div', { class: 'narr-settings' },
+        el('label', null, T.narrVoice + ' ', voiceSel),
+        el('label', null, T.narrTempo + ' ', rateSel)),
+      msg);
+    NARR.ui = { root: ui, playBtn: playBtn, pauseBtn: pauseBtn, stopBtn: stopBtn, voiceSel: voiceSel, rateSel: rateSel, msg: msg };
+    narrFillVoiceSelect();
+    return ui;
+  }
+  narrLoadPrefs();
+  narrInitVoices();
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden && NARR.playing && !NARR.paused) {
+      narrPause(true);
+      if (NARR.ui && NARR.ui.msg) NARR.ui.msg.textContent = T.narrPaused;
+    }
+  });
 
   // ---------- search box + suggestions ----------
   function initSearchBox(input, list, form) {
@@ -1134,7 +1865,7 @@
       if (!items.length) return hide();
       items.forEach(function (s, i) {
         list.appendChild(el('li', { id: list.id + '-' + i, role: 'option', 'aria-selected': 'false', onmousedown: function (e) { e.preventDefault(); pick(i); } },
-          el('span', { class: 'stype', text: s.type === 'title' ? 'Artikel' : 'Begriff' }), ' ', s.text));
+          el('span', { class: 'stype', text: s.type === 'title' ? T.article : T.term }), ' ', s.text));
       });
       list.hidden = false; input.setAttribute('aria-expanded', 'true');
     }
@@ -1174,7 +1905,7 @@
 
   // ---------- search page ----------
   function searchField(q) {
-    var inp = el('input', { type: 'search', id: 'sq', class: 'bigq', placeholder: 'Wissen durchsuchen', 'aria-label': 'Suche (mobil)', autocomplete: 'off', spellcheck: 'false', role: 'combobox', 'aria-expanded': 'false', 'aria-controls': 'sqsugg', 'aria-autocomplete': 'list' });
+    var inp = el('input', { type: 'search', id: 'sq', class: 'bigq', placeholder: T.searchKnowledge, 'aria-label': T.searchMobile, autocomplete: 'off', spellcheck: 'false', role: 'combobox', 'aria-expanded': 'false', 'aria-controls': 'sqsugg', 'aria-autocomplete': 'list' });
     inp.value = q;
     var list = el('ul', { id: 'sqsugg', class: 'sugg', role: 'listbox', hidden: true });
     var form = el('form', { class: 'sq-wrap', role: 'search' }, inp, list);
@@ -1187,22 +1918,22 @@
     var filters = { d: split(qs.get('d')), st: split(qs.get('st')), q: split(qs.get('ql')), len: split(qs.get('len')), s: qs.get('s') === '1', v: qs.get('v') === '1' };
     var sort = qs.get('sort') || 'rel';
     var page = el('div', { class: 'page search' });
-    page.appendChild(el('header', { class: 'shead' }, el('span', { class: 'augenbraue', text: 'Intelligente Suche' }),
-      el('h1', null, q ? 'Suche: ' + q : 'Suche')));
+    page.appendChild(el('header', { class: 'shead' }, el('span', { class: 'augenbraue', text: T.smartSearch }),
+      el('h1', null, q ? T.searchColon + q : T.search)));
     if (!window.matchMedia || !matchMedia('(min-width:760px)').matches) page.appendChild(searchField(q));
     var box = el('div', { class: 'sbox' });
     page.appendChild(box);
     if (!q.trim()) {
-      box.appendChild(chipRow('Probier es mit:', POP.concat(['Ägypten', 'maschinelles Lernen'])));
-      box.appendChild(el('div', { class: 'help' }, el('p', { class: 'lead', text: 'Tippfehler, Präfixe, Deutsch und Englisch werden verstanden.' }),
-        el('ul', null, el('li', null, el('code', { text: '"black death"' }), ' – exakte Phrase'), el('li', null, el('code', { text: 'pope -avignon' }), ' – Wort ausschließen'),
-          el('li', null, el('code', { text: 'ML' }), ', ', el('code', { text: 'maschinelles Lernen' }), ' – Synonyme und Abkürzungen'), el('li', null, el('code', { text: 'neural netwrk' }), ' – Tippfehler'),
-          el('li', null, el('kbd', { text: '/' }), ' Suche fokussieren · ', el('kbd', { text: '\u2193' }), ' ', el('kbd', { text: 'Enter' }), ' Trefferliste · ', el('kbd', { text: 'Esc' }), ' leeren'))));
-      setPage('Suche', page, null, null, false, 'search');
+      box.appendChild(chipRow(T.tryThese, POP.concat(['Egypt', 'machine learning'])));
+      box.appendChild(el('div', { class: 'help' }, el('p', { class: 'lead', text: T.searchHelp }),
+        el('ul', null, el('li', null, el('code', { text: '"black death"' }), T.hExact), el('li', null, el('code', { text: 'pope -avignon' }), T.hExclude),
+          el('li', null, el('code', { text: 'ML' }), ', ', el('code', { text: 'machine learning' }), T.hSyn), el('li', null, el('code', { text: 'neural netwrk' }), T.hTypo),
+          el('li', null, el('kbd', { text: '/' }), T.hFocus, el('kbd', { text: '\u2193' }), ' ', el('kbd', { text: 'Enter' }), T.hResults, el('kbd', { text: 'Esc' }), T.hClear))));
+      setPage(T.search, page, null, null, false, 'search');
       return Promise.resolve();
     }
-    box.appendChild(el('p', { class: 'meta', role: 'status', text: 'Suche läuft …' }));
-    setPage('Suche: ' + q, page, null, null, true, 'search');
+    box.appendChild(el('p', { class: 'meta', role: 'status', text: T.searching }));
+    setPage(T.searchColon + q, page, null, null, true, 'search');
     return getEngine().then(function (E) {
       if (location.hash.replace(/^#/, '').indexOf('/search') !== 0) return;
       var t0 = (window.performance || Date).now();
@@ -1213,16 +1944,16 @@
       layout.appendChild(facetPanel(R, filters, qs));
       var res = el('div', { class: 'res', 'aria-live': 'polite' });
       var head = el('div', { class: 'reshead' },
-        el('p', { class: 'meta', role: 'status', text: R.total + ' Treffer' + (R.total !== R.all ? ' von ' + R.all : '') + ' · ' + ms + ' ms' }));
-      var sel = el('select', { id: 'sortsel', 'aria-label': 'Sortierung', onchange: function () { setParam(qs, 'sort', sel.value === 'rel' ? '' : sel.value); } },
-        [['rel', 'Relevanz'], ['az', 'A–Z'], ['len', 'Länge'], ['status', 'Qualität/Status']].map(function (o) { return el('option', { value: o[0], selected: o[0] === sort, text: o[1] }); }));
-      head.appendChild(el('label', { class: 'sortl' }, 'Sortieren: ', sel));
+        el('p', { class: 'meta', role: 'status', text: R.total + T.results + (R.total !== R.all ? T.of + R.all : '') + ' · ' + ms + ' ms' }));
+      var sel = el('select', { id: 'sortsel', 'aria-label': T.sortOrder, onchange: function () { setParam(qs, 'sort', sel.value === 'rel' ? '' : sel.value); } },
+        [['rel', T.relevance], ['az', 'A–Z'], ['len', T.length], ['status', T.qualityStatus]].map(function (o) { return el('option', { value: o[0], selected: o[0] === sort, text: o[1] }); }));
+      head.appendChild(el('label', { class: 'sortl' }, T.sortBy, sel));
       res.appendChild(head);
       if (R.suggestion && R.suggestion.toLowerCase() !== q.toLowerCase()) {
-        res.appendChild(el('p', { class: 'dym' }, 'Meintest du: ', el('a', { href: '#/search?q=' + encodeURIComponent(R.suggestion), text: R.suggestion }), ' ?'));
+        res.appendChild(el('p', { class: 'dym' }, T.didYouMean, el('a', { href: '#/search?q=' + encodeURIComponent(R.suggestion), text: R.suggestion }), ' ?'));
       }
       var ol = el('ol', { class: 'results' }); res.appendChild(ol);
-      var shown = 0, more = el('button', { type: 'button', class: 'btn more', text: 'Mehr anzeigen' });
+      var shown = 0, more = el('button', { type: 'button', class: 'btn more', text: T.showMore });
       function renderMore() {
         R.results.slice(shown, shown + 25).forEach(function (r) {
           var it = r.it;
@@ -1230,14 +1961,14 @@
             el('div', { class: 'path', text: it.dn + (it.sub && it.sub !== it.t ? ' › ' + it.sub : '') }),
             el('h3', null, el('a', { class: 'rt', href: '#/a/' + it.id }, parts(E.highlight(it.t, R.terms)))),
             el('p', { class: 'snip' }, parts(E.snippet(r, R))),
-            el('div', { class: 'badges small' }, miniBadges(it), badge(readMin(it.w) + ' Min. · ' + nf(it.w) + ' Wörter', 'plain'))));
+            el('div', { class: 'badges small' }, miniBadges(it), badge(readMin(it.w) + T.minShort + ' · ' + nf(it.w) + T.wordsSfx, 'plain'))));
         });
         shown = Math.min(R.results.length, shown + 25);
         more.hidden = shown >= R.results.length;
       }
       more.addEventListener('click', renderMore);
       renderMore();
-      if (!R.total) res.insertBefore(el('div', { class: 'empty' }, el('p', { text: 'Keine Treffer.' }), el('p', { class: 'meta', text: 'Versuche weniger Wörter, entferne Filter oder prüfe die Schreibweise.' }), chipRow('Vorschläge:', POP.slice(0, 6))), ol);
+      if (!R.total) res.insertBefore(el('div', { class: 'empty' }, el('p', { text: T.noResults }), el('p', { class: 'meta', text: T.noResultsHelp }), chipRow(T.suggestions, POP.slice(0, 6))), ol);
       res.appendChild(more);
       ol.addEventListener('keydown', function (e) {
         if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
@@ -1258,7 +1989,7 @@
   function facetPanel(R, filters, qs) {
     var active = filters.d.length + filters.q.length + filters.st.length + filters.len.length + (filters.s ? 1 : 0) + (filters.v ? 1 : 0);
     var wide = window.matchMedia && matchMedia('(min-width:1100px)').matches;
-    var p = el('details', { class: 'facets', 'aria-label': 'Filter', open: wide || active > 0 }, el('summary', { class: 'fsum', text: 'Filter' + (active ? ' (' + active + ' aktiv)' : '') }));
+    var p = el('details', { class: 'facets', 'aria-label': T.filter, open: wide || active > 0 }, el('summary', { class: 'fsum', text: T.filter + (active ? ' (' + active + T.active : '') }));
     function group(title, key, counts, labelOf, qkey, order) {
       var keys = (order || Object.keys(counts)).filter(function (k) { return counts[k] || (filters[key] && filters[key].indexOf(k) >= 0); });
       if (!keys.length) return;
@@ -1272,17 +2003,17 @@
       });
       f.appendChild(g); p.appendChild(f);
     }
-    group('Wissensgebiet', 'd', R.facets.d, function (k) { return APP.domName[k] || k; }, 'd');
-    group('Qualität', 'q', R.facets.q, function (k) { return Q_LABEL[k]; }, 'ql', ['0', '1', '2', '3']);
-    group('Status', 'st', R.facets.st, function (k) { return ST_LABEL[k] || k; }, 'st');
-    group('Länge', 'len', R.facets.len, function (k) { return LEN_LABEL[k]; }, 'len', ['short', 'medium', 'long']);
-    var f = el('fieldset', null, el('legend', { text: 'Weitere' })), g2 = el('div', { class: 'fgroup' });
-    [['s', 'Nur sensible Artikel', R.facets.s.ja], ['v', 'Mit offenen [VERIFY]', R.facets.v.ja]].forEach(function (o) {
+    group(T.domainEyebrow, 'd', R.facets.d, function (k) { return APP.domName[k] || k; }, 'd');
+    group(T.quality, 'q', R.facets.q, function (k) { return Q_LABEL[k]; }, 'ql', ['0', '1', '2', '3']);
+    group(T.status, 'st', R.facets.st, function (k) { return ST_LABEL[k] || k; }, 'st');
+    group(T.length, 'len', R.facets.len, function (k) { return LEN_LABEL[k]; }, 'len', ['short', 'medium', 'long']);
+    var f = el('fieldset', null, el('legend', { text: T.more })), g2 = el('div', { class: 'fgroup' });
+    [['s', T.sensOnly, R.facets.s.ja], ['v', T.withOpenVerify, R.facets.v.ja]].forEach(function (o) {
       g2.appendChild(el('label', { class: 'fl' }, el('input', { type: 'checkbox', checked: filters[o[0]], onchange: function (e) { setParam(qs, o[0], e.target.checked ? '1' : ''); } }), el('span', { text: o[1] }), el('span', { class: 'cnt', text: String(o[2] || 0) })));
     });
     f.appendChild(g2); p.appendChild(f);
     if (active) {
-      p.appendChild(el('button', { type: 'button', class: 'btn ghost', text: 'Filter zurücksetzen', onclick: function () { location.hash = '#/search?q=' + encodeURIComponent(qs.get('q') || ''); } }));
+      p.appendChild(el('button', { type: 'button', class: 'btn ghost', text: T.resetFilters, onclick: function () { location.hash = '#/search?q=' + encodeURIComponent(qs.get('q') || ''); } }));
     }
     return p;
   }
@@ -1290,7 +2021,7 @@
   // ---------- stats ----------
   function donut(S) {
     var NS = 'http://www.w3.org/2000/svg', C = 2 * Math.PI * 70, svg = document.createElementNS(NS, 'svg'), off = 0;
-    svg.setAttribute('viewBox', '0 0 190 190'); svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', 'Qualitätsstufen: ' + S.q.map(function (n, i) { return n + ' ' + Q_SHORT[i]; }).join(', '));
+    svg.setAttribute('viewBox', '0 0 190 190'); svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', T.qualityLevelsColon + S.q.map(function (n, i) { return n + ' ' + Q_SHORT[i]; }).join(', '));
     function circ(cls, len, o) {
       var c = document.createElementNS(NS, 'circle'); c.setAttribute('cx', '95'); c.setAttribute('cy', '95'); c.setAttribute('r', '70'); c.setAttribute('class', cls);
       if (len !== null) { c.setAttribute('stroke-dasharray', Math.max(len - 2, 0.1) + ' ' + (C - Math.max(len - 2, 0.1))); c.setAttribute('stroke-dashoffset', String(-o)); }
@@ -1298,25 +2029,25 @@
     }
     circ('trk', null, 0);
     S.q.forEach(function (n, i) { var len = C * n / S.total; if (n) circ('q' + i, len, off); off += len; });
-    return el('div', { class: 'donut' }, svg, el('div', { class: 'mid' }, el('strong', { text: String(S.total) }), el('span', { text: 'Werke' })), legend());
+    return el('div', { class: 'donut' }, svg, el('div', { class: 'mid' }, el('strong', { text: String(S.total) }), el('span', { text: T.articles })), legend());
   }
   function viewStats() {
     var S = APP.stats, page = el('div', { class: 'page stats' });
-    page.appendChild(crumbs([['Start', '#/'], ['Statistik', null]]));
-    page.appendChild(el('header', { class: 'shead' }, el('span', { class: 'augenbraue', text: 'Prüfstand' }), el('h1', { text: 'Fortschritt und Prüfstand' }),
-      el('p', { class: 'lead', text: 'Stand: ' + S.built + '. Keiner der ' + S.total + ' Artikel ist menschlich freigegeben.' })));
-    page.appendChild(el('ul', { class: 'kpis' }, kpi(S.total, 'Werke'), kpi(nf(S.words), 'Wörter'), kpi(S.q[2] + S.q[3], 'KI-Review'), kpi(S.q[3], 'Faktencheck'), kpi(S.verify, 'offene [VERIFY]'), kpi(S.domains.reduce(function (a, d) { return a + d.sens_open; }, 0), 'sensibel ohne Review')));
+    page.appendChild(crumbs([[T.home, '#/'], [T.statistics, null]]));
+    page.appendChild(el('header', { class: 'shead' }, el('span', { class: 'augenbraue', text: T.reviewStatus }), el('h1', { text: T.progressAndStatus }),
+      el('p', { class: 'lead', text: T.asOf + S.built + T.noneApprovedA + S.total + T.noneApprovedB })));
+    page.appendChild(el('ul', { class: 'kpis' }, kpi(S.total, T.articles), kpi(nf(S.words), T.words), kpi(S.q[2] + S.q[3], T.aiReview), kpi(S.q[3], T.factCheck), kpi(S.verify, T.openVerify), kpi(S.domains.reduce(function (a, d) { return a + d.sens_open; }, 0), T.sensNoReview)));
     var qrows = el('div', { class: 'qrows' }, S.q.map(function (n, i) {
       return el('div', { class: 'qrow' }, el('span', null, el('span', { class: 'sw q' + i }), Q_LABEL[i]),
         el('div', { class: 'track', role: 'img', 'aria-label': Q_LABEL[i] + ': ' + n }, el('i', { class: 'seg q' + i, style: 'width:' + pct(n, S.total) + '%' })), el('b', { text: String(n) }));
     }));
     page.appendChild(el('div', { class: 'charts' },
-      el('section', { class: 'panel' }, el('h2', { text: 'Qualitätsstufen' }), donut(S)),
-      el('section', { class: 'panel' }, el('h2', { text: 'Verteilung nach Stufe' }), qrows,
-        el('h2', { style: 'margin-top:26px', text: 'Status laut catalog.json' }),
+      el('section', { class: 'panel' }, el('h2', { text: T.qualityLevels }), donut(S)),
+      el('section', { class: 'panel' }, el('h2', { text: T.byLevel }), qrows,
+        el('h2', { style: 'margin-top:26px', text: T.statusPerCatalog }),
         el('ul', { class: 'inlinekv' }, Object.keys(S.status).map(function (k) { return el('li', { text: (ST_LABEL[k] || k) + ': ' + S.status[k] }); })))));
     var sec = el('section', { class: 'abschnitt', 'aria-labelledby': 'h-fd' });
-    sec.appendChild(secHead('Wissensgebiete', 'Fortschritt je Wissensgebiet', 'Balkenlänge = Artikelzahl, Farben = Qualitätsstufen.'));
+    sec.appendChild(secHead(T.domains, T.progressByDomain, T.barLead));
     sec.lastChild.querySelector('h2').id = 'h-fd';
     var max = Math.max.apply(null, S.domains.map(function (d) { return d.total; }));
     var bars = el('div', { class: 'panel dbars' }, S.domains.slice().sort(function (a, b) { return b.total - a.total; }).map(function (d) {
@@ -1327,7 +2058,7 @@
     sec.appendChild(bars); sec.appendChild(el('div', { class: 'legendrow', style: 'margin-top:14px' }, legend()));
     page.appendChild(sec);
     var sec2 = el('section', { class: 'abschnitt', 'aria-labelledby': 'h-dt' });
-    sec2.appendChild(secHead('Details', 'Tabelle je Wissensgebiet'));
+    sec2.appendChild(secHead(T.details, T.tableByDomain));
     sec2.lastChild.querySelector('h2').id = 'h-dt';
     var rows = S.domains.map(function (d) {
       return el('tr', null, el('th', { scope: 'row' }, A('#/d/' + d.slug, d.name)), el('td', { text: String(d.total) }),
@@ -1335,19 +2066,19 @@
         el('td', { text: d.q.join(' / ') }), el('td', { text: nf(d.words) }), el('td', { text: String(d.verify) }), el('td', { text: String(d.sensitive) }), el('td', { text: String(d.sens_open) }));
     });
     sec2.appendChild(el('div', { class: 'tablewrap' }, el('table', { class: 'dt' },
-      el('caption', { class: 'sr', text: 'Fortschritt je Domäne' }),
-      el('thead', null, el('tr', null, ['Wissensgebiet', 'Werke', 'Qualität', 'Entwurf / Bereinigt / Review / Faktencheck', 'Wörter', 'VERIFY', 'Sensibel', 'Sensibel ohne Review'].map(function (h) { return el('th', { scope: 'col', text: h }); }))),
+      el('caption', { class: 'sr', text: T.progressByDomainCap }),
+      el('thead', null, el('tr', null, [T.domainEyebrow, T.articles, T.quality, T.q0s + ' / ' + T.q1s + ' / ' + T.q2s + ' / ' + T.q3s, T.words, 'VERIFY', T.sensitive, T.sensNoReviewCap].map(function (h) { return el('th', { scope: 'col', text: h }); }))),
       el('tbody', null, rows))));
     page.appendChild(sec2);
     var sec3 = el('section', { class: 'abschnitt', 'aria-labelledby': 'h-vf' });
-    sec3.appendChild(secHead('Offene Punkte', 'Offene [VERIFY] (' + S.verify_list.length + ' Artikel)', 'Aussagen, die der Faktencheck nicht bestätigen konnte.'));
+    sec3.appendChild(secHead(T.openItems, T.openVerifyCap + S.verify_list.length + T.articlesClose, T.verifyLead));
     sec3.lastChild.querySelector('h2').id = 'h-vf';
     sec3.appendChild(el('div', { class: 'box', style: 'max-width:none;margin-top:0' }, el('ul', { class: 'artlist' }, S.verify_list.map(function (v) {
-      return el('li', null, el('div', { class: 'at' }, A('#/a/' + v.id, v.t), el('span', { class: 'meta', text: v.dn + ' · ' + v.n + '×' })), v.ctx.length ? el('p', { class: 'sum', text: '\u201E' + v.ctx[0] + '\u201C' }) : null);
+      return el('li', null, el('div', { class: 'at' }, A('#/a/' + v.id, v.t), el('span', { class: 'meta', text: v.dn + ' · ' + v.n + '×' })), v.ctx.length ? el('p', { class: 'sum', text: '“' + v.ctx[0] + '”' }) : null);
     }))));
     page.appendChild(sec3);
     var sec4 = el('section', { class: 'abschnitt', 'aria-labelledby': 'h-sn' });
-    sec4.appendChild(secHead('Menschliche Prüfung', 'Sensible Artikel ohne Review (' + S.sens_list.length + ')', 'Religion, Recht, Medizin, Finanzen: vor einer Freigabe 100 % menschliche Prüfung.'));
+    sec4.appendChild(secHead(T.humanReview, T.sensNoReviewList + S.sens_list.length + ')', T.humanReviewLead));
     sec4.lastChild.querySelector('h2').id = 'h-sn';
     var byDom = {};
     S.sens_list.forEach(function (x) { (byDom[x.dn] = byDom[x.dn] || []).push(x); });
@@ -1356,7 +2087,7 @@
         el('ul', null, byDom[dn].map(function (x) { return el('li', null, A('#/a/' + x.id, x.t), ' ', qBadge(x.q)); }))));
     });
     page.appendChild(sec4);
-    setPage('Statistik', page, null, null, false, 'stats');
+    setPage(T.statistics, page, null, null, false, 'stats');
     return Promise.resolve();
   }
 
@@ -1381,12 +2112,12 @@
     var burger = $('#burger'), root = document.documentElement, ticking = false;
     burger.addEventListener('click', function () {
       var o = document.body.classList.toggle('navopen');
-      burger.setAttribute('aria-expanded', o ? 'true' : 'false'); burger.setAttribute('aria-label', o ? 'Navigation schließen' : 'Navigation öffnen');
+      burger.setAttribute('aria-expanded', o ? 'true' : 'false'); burger.setAttribute('aria-label', o ? T.navClose : T.navOpen);
       if (o) { var c = $('#navclose'); if (c) c.focus(); }
     });
     function setTheme(t) {
       root.setAttribute('data-theme', t); try { localStorage.setItem('alex-theme', t); } catch (e) { }
-      var th = $('#theme'); th.setAttribute('aria-label', t === 'dark' ? 'Zum hellen Design wechseln' : 'Zum dunklen Design wechseln'); th.setAttribute('aria-pressed', t === 'light' ? 'true' : 'false');
+      var th = $('#theme'); th.setAttribute('aria-label', t === 'dark' ? T.toLight : T.toDark); th.setAttribute('aria-pressed', t === 'light' ? 'true' : 'false');
       var m = document.querySelector('meta[name=theme-color]'); if (m) m.setAttribute('content', t === 'light' ? '#ffffff' : '#0a121c');
     }
     setTheme(root.getAttribute('data-theme') === 'light' ? 'light' : 'dark');

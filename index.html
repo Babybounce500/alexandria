@@ -1,14 +1,14 @@
 <!doctype html>
-<html lang="de" data-theme="dark">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0a121c">
-<!-- NOINDEX: entfernen, sobald Daniel die Seite freigibt (siehe docs/SITE.md) -->
+<!-- NOINDEX: remove once the site is approved for release (see docs/SITE.md) -->
 <meta name="robots" content="noindex">
-<!-- Bilder nur von Wikimedia (Host-Whitelist) -->
+<!-- Images only from Wikimedia (host allow-list) -->
 <meta http-equiv="Content-Security-Policy" content="img-src 'self' data: https://upload.wikimedia.org">
-<meta name="description" content="Alexandria: KI-geschriebene Enzyklopädie mit 522 Werken. Alle Texte sind KI-Entwürfe und nicht menschlich freigegeben.">
+<meta name="description" content="Alexandria: an AI-written encyclopedia. All texts are AI drafts and have not been approved by humans.">
 <title>Alexandria</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a121c'/%3E%3Cpath d='M16 5l10 6v10l-10 6-10-6V11z' fill='none' stroke='%234fe3d0' stroke-width='2'/%3E%3Cpath d='M11 22l5-11 5 11M13 18h6' fill='none' stroke='%238be04e' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="web/style.css">
@@ -19,43 +19,44 @@ var m=document.querySelector('meta[name=theme-color]');if(m)m.setAttribute('cont
 </script>
 </head>
 <body>
-<a class="skip" href="#main">Zum Inhalt springen</a>
+<a class="skip" href="#main">Skip to content</a>
 <div class="rprog" id="rprog" aria-hidden="true"></div>
 <header class="top" id="top">
   <div class="top-in">
-    <a class="logo" href="#/" aria-label="Alexandria, Startseite">
+    <a class="logo" href="#/" aria-label="Alexandria, home">
       <svg viewBox="0 0 32 32" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="l-a" d="M16 3l11 6.5v13L16 29 5 22.500v-13z"/><path class="l-b" d="M11 21l5-11 5 11M13 17.500h6"/></svg>
       <span>Alexandria</span>
     </a>
-    <nav class="mainnav" aria-label="Hauptnavigation">
-      <a href="#/" data-nav="home">Start</a>
-      <a href="#/domains" data-nav="domains">Wissensgebiete</a>
-      <a href="#/stats" data-nav="stats">Statistik</a>
-      <a href="#/search?q=" data-nav="search">Suche</a>
+    <nav class="mainnav" aria-label="Main navigation">
+      <a href="#/" data-nav="home">Home</a>
+      <a href="#/domains" data-nav="domains">Domains</a>
+      <a href="#/stats" data-nav="stats">Statistics</a>
+      <a href="web/netz.html" data-nav="netz">Network</a>
+      <a href="#/search?q=" data-nav="search">Search</a>
     </nav>
     <form id="sform" class="sform" role="search">
       <svg class="si" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.500-3.500"/></svg>
-      <input id="q" type="search" placeholder="Wissen durchsuchen" aria-label="Suche" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list">
+      <input id="q" type="search" placeholder="Search knowledge" aria-label="Search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list">
       <kbd aria-hidden="true">/</kbd>
       <ul id="sugg" class="sugg" role="listbox" hidden></ul>
     </form>
     <a class="ext" href="https://babybounce500.github.io/ai-course-en-preview/" rel="noopener"><span>AI Course</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
-    <a class="icon searchbtn" href="#/search?q=" aria-label="Suche öffnen"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.500-3.500"/></svg></a>
-    <button id="theme" class="icon thema" type="button" aria-label="Zum hellen Design wechseln" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="sonne"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M2 12h2M20 12h2M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"/></g><path class="mond" d="M21 13.200A8.500 8.500 0 1 1 10.800 3a6.800 6.800 0 0 0 10.200 10.200z"/></svg></button>
-    <button id="burger" class="icon burger" type="button" aria-label="Navigation öffnen" aria-controls="nav" aria-expanded="false"><span aria-hidden="true"></span></button>
+    <a class="icon searchbtn" href="#/search?q=" aria-label="Open search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.500-3.500"/></svg></a>
+    <button id="theme" class="icon thema" type="button" aria-label="Switch to light theme" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="sonne"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M2 12h2M20 12h2M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"/></g><path class="mond" d="M21 13.200A8.500 8.500 0 1 1 10.800 3a6.800 6.800 0 0 0 10.200 10.200z"/></svg></button>
+    <button id="burger" class="icon burger" type="button" aria-label="Open navigation" aria-controls="nav" aria-expanded="false"><span aria-hidden="true"></span></button>
   </div>
 </header>
 <div id="scrim"></div>
 <div class="shell">
-  <nav id="nav" aria-label="Wissensbaum"></nav>
-  <main id="main" tabindex="-1"><noscript>Diese Seite benötigt JavaScript.</noscript></main>
+  <nav id="nav" aria-label="Knowledge tree"></nav>
+  <main id="main" tabindex="-1"><noscript>This site requires JavaScript.</noscript></main>
 </div>
 <footer class="fuss">
   <a class="logo" href="#/"><span>Alexandria</span></a>
-  <p>KI-geschriebene Enzyklopädie. Alle Texte sind KI-Entwürfe, nicht menschlich freigegeben. Wikipedia-nahe Inhalte siehe Lizenzhinweise im Repository.</p>
-  <p><a href="https://babybounce500.github.io/ai-course-en-preview/" rel="noopener">AI Course</a> · Schrift Orbitron, SIL OFL 1.1</p>
+  <p>AI-written encyclopedia. All texts are AI drafts, not approved by humans. For Wikipedia-derived content see the license notes in the repository.</p>
+  <p><a href="web/netz.html">Knowledge network</a> · <a href="web/paths.html">Learning paths</a> · <a href="web/changelog.html">Changelog</a> · <a href="https://babybounce500.github.io/ai-course-en-preview/" rel="noopener">AI Course</a> · Font Orbitron, SIL OFL 1.1</p>
 </footer>
-<button id="totop" class="icon" type="button" aria-label="Nach oben"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<button id="totop" class="icon" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <script src="web/search.js"></script>
 <script src="web/app.js"></script>
 </body>

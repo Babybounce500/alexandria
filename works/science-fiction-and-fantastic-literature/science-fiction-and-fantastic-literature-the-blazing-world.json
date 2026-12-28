@@ -1,0 +1,27 @@
+{
+ "id": "science-fiction-and-fantastic-literature-the-blazing-world",
+ "title": "The Blazing World",
+ "path": [
+  "Science Fiction and Fantastic Literature",
+  "Works",
+  "The Blazing World"
+ ],
+ "tier": "normal",
+ "markdown": "The Blazing World is a prose romance by Margaret Cavendish, Duchess of Newcastle, first printed in London in 1666. It follows a woman kidnapped by a ship's crew who passes through a pole into another world, where she becomes empress and meets talking animals, spirits and scientists. The book mixes travel fiction, natural philosophy and utopian fantasy, and is one of the earliest works by a woman to imagine an entire planet.\n\n## A duchess writes in exile\n\nMargaret Lucas Cavendish was born in 1623 into a wealthy family in Colchester, Essex. She married William Cavendish, a royalist commander, in 1645 and followed him into exile in Paris during the English Civil War. There she met the philosopher Thomas Hobbes and read the new science of the day. She returned to England after the Restoration and published under her own name at a time when few women did. She wrote poems, plays, philosophical treatises and this romance, which she issued together with her Observations upon Experimental Philosophy in 1666.\n\n## A journey through the pole\n\nA merchant ship sailing near the North Pole is caught in ice and driven north by a storm. The crew kidnaps a young lady and carries her farther until they reach an opening at the pole. They pass through into another world lit by stars that move in strange courses. All the sailors die of cold except the lady, who is found by bear-men who bring her to their emperor. He makes her empress, and she rules with the help of scholars made of foxes, flies, worms and other creatures. She asks them about the nature of the sun, the stars and the movement of bodies, and the book records their long discussions.\n\n## A world of animal scholars\n\nThe Blazing World is peopled by societies of talking animals, each devoted to one field of learning. Bear-men serve as experimental philosophers, bird-men as astronomers, fly-men and worm-men as naturalists, and spider-men as weavers and mathematicians. The empress holds disputations with them and sends some back to her own world as spirits. She also imagines submarines, flying machines and engines of war, and describes a fleet of ships that sail through the air. The narrative moves between dialogue and long speeches on atoms, vacuums and the nature of knowledge.\n\n## Printed with philosophy\n\nThe Blazing World appeared in 1666 as part of a single volume with Observations upon Experimental Philosophy, printed by A. Maxwell for John Martin and James Allestry in London. Cavendish paid for publication herself and sent copies to the Royal Society and to Oxford and Cambridge. She was the first woman to attend a meeting of the Royal Society, in 1667, though she was not admitted as a member. The book was reprinted in 1668 with corrections and additions, including a new preface in which she defends women's right to write.\n\n## Read as fantasy and as science\n\nEarly readers treated the book as a curiosity rather than a serious work. Samuel Pepys called it foolish in his diary. Twentieth-century scholars revived interest in Cavendish, reading The Blazing World as an early example of science fiction and as a feminist text in which a woman commands a scientific academy. It has been compared with Johannes Kepler's Somnium, written earlier but published later, and with later utopian voyages. Modern editions include those by Kate Lilley for Penguin Classics and by Susan Watanabe for Broadview Press.",
+ "related": [
+  "Somnium (Novel)",
+  "The Left Hand of Darkness",
+  "Sultana's Dream",
+  "Twenty Thousand Leagues Under the Seas",
+  "The Time Machine"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/work-text",
+ "created": "2026-12-27 23:48:48",
+ "gate_problems": []
+}

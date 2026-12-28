@@ -1,0 +1,198 @@
+{
+ "v": 1,
+ "id": "space-economy-and-mega-engineering-megastructure",
+ "title": "Megastructure",
+ "hook": "A megastructure is a hypothetical artificial construction so large that it spans a planet, a star system or a region of space",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1.8 kilometres",
+     "label": "ring-shaped space habitat about in diameter, designed in 1975"
+    },
+    {
+     "value": "1960",
+     "label": "Freeman Dyson, who in described a shell or swarm"
+    },
+    {
+     "value": "No",
+     "label": "Key term in the text"
+    }
+   ],
+   "narration": "A megastructure is a hypothetical artificial construction so large that it spans a planet, a star system or a region of space. No such object has ever been built, and the term does not apply to ordinary skyscrapers, dams or space stations."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Megastructure",
+   "text": "A megastructure is a hypothetical artificial construction so large that it spans a planet, a star system or a region of space",
+   "src": "",
+   "narration": "A megastructure is a hypothetical artificial construction so large that it spans a planet, a star system or a region of space. No such object has ever been built, and the term does not apply to ordinary skyscrapers, dams or space stations."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "megastructure",
+     "text": "A megastructure is a hypothetical artificial construction so large that it spans a planet, a star system or a region of space"
+    },
+    {
+     "term": "No",
+     "text": "No such object has ever been built, and the term does not apply to ordinary skyscrapers, dams or space stations"
+    },
+    {
+     "term": "engineering",
+     "text": "It belongs to engineering thought experiments and science fiction rather than to any completed project"
+    }
+   ],
+   "src": "",
+   "narration": "A megastructure is a hypothetical artificial construction so large that it spans a planet, a star system or a region of space. No such object has ever been built, and the term does not apply to ordinary skyscrapers, dams or space stations."
+  },
+  {
+   "type": "bullets",
+   "title": "What counts as a megastructure",
+   "bullets": [
+    {
+     "term": "megastructure",
+     "text": "A megastructure is defined by scale and by the fact that it is artificial"
+    },
+    {
+     "term": "planetary",
+     "text": "A natural mountain range or a planetary ring does not qualify, even if it is vast"
+    },
+    {
+     "term": "Earth",
+     "text": "A bridge across a strait or a city on Earth does not qualify either, because its size is measured in kilometres rather…"
+    },
+    {
+     "term": "construction",
+     "text": "The concept is used in speculative engineering to ask what construction would become possible if materials…"
+    }
+   ],
+   "src": "What counts as a megastructure",
+   "narration": "A megastructure is defined by scale and by the fact that it is artificial. A natural mountain range or a planetary ring does not qualify, even if it is vast."
+  },
+  {
+   "type": "bullets",
+   "title": "One design examined in detail",
+   "bullets": [
+    {
+     "term": "Stanford University",
+     "text": "The Stanford torus is a ring-shaped space habitat about 1.8 kilometres in diameter, designed in 1975 by researchers at Stanford University and…"
+    },
+    {
+     "term": "Rotation",
+     "text": "Rotation would produce artificial gravity along the inner rim, allowing thousands of people to live in a closed environment with agriculture and…"
+    },
+    {
+     "term": "Sunlight",
+     "text": "Sunlight would be directed inward by mirrors, and the structure would orbit in space rather than rest on a planet"
+    },
+    {
+     "term": "Building",
+     "text": "Building it would require launching or mining millions of tonnes of material, most likely from the Moon, and processing it in orbit"
+    }
+   ],
+   "src": "One design examined in detail",
+   "narration": "The Stanford torus is a ring-shaped space habitat about 1.8 kilometres in diameter, designed in 1975 by researchers at Stanford University and NASA Ames. Rotation would produce artificial gravity along the inner rim, allowing thousands of people to live in a closed environment with agriculture and industry."
+  },
+  {
+   "type": "bullets",
+   "title": "Where the idea came from",
+   "bullets": [
+    {
+     "term": "Freeman Dyson",
+     "text": "The term megastructure entered engineering discussion through the work of physicist Freeman Dyson…"
+    },
+    {
+     "term": "Dyson",
+     "text": "A Dyson sphere, as it became known, would be detectable from afar by its infrared signature…"
+    },
+    {
+     "term": "Earlier",
+     "text": "Earlier writers had imagined vast constructions in fiction, but Dyson gave the concept a physical basis and a possible observational test"
+    },
+    {
+     "term": "twentieth-century",
+     "text": "The idea built on the real history of large construction, from ancient monuments to twentieth-century dams…"
+    }
+   ],
+   "src": "Where the idea came from",
+   "narration": "The term megastructure entered engineering discussion through the work of physicist Freeman Dyson, who in 1960 described a shell or swarm of solar collectors around a star as a way to capture most of its energy output."
+  },
+  {
+   "type": "bullets",
+   "title": "Real cases compared",
+   "bullets": [
+    {
+     "term": "pre-industrial",
+     "text": "The Egyptian pyramids are the largest pre-industrial stone constructions, yet they are not megastructures because their footprint is measured in hundreds of…"
+    },
+    {
+     "term": "construction",
+     "text": "The Stanford torus is a detailed engineering study with a defined diameter, population and orbit, but it was never funded for construction"
+    },
+    {
+     "term": "Dyson",
+     "text": "A Dyson sphere has no blueprint and no known materials that could withstand the stresses involved…"
+    },
+    {
+     "term": "hypothetical",
+     "text": "These three cases show the difference between built monuments, studied designs and purely hypothetical objects"
+    }
+   ],
+   "src": "Real cases compared",
+   "narration": "The Egyptian pyramids are the largest pre-industrial stone constructions, yet they are not megastructures because their footprint is measured in hundreds of metres, not in planetary or stellar terms."
+  },
+  {
+   "type": "bullets",
+   "title": "Criticism and open questions",
+   "bullets": [
+    {
+     "term": "Critics",
+     "text": "Critics point out that no known material has the strength needed for a rigid shell around a star…"
+    },
+    {
+     "term": "Others",
+     "text": "Others argue that a swarm of independent collectors is more plausible than a solid sphere, because it avoids the structural problem altogether"
+    },
+    {
+     "term": "Astronomers",
+     "text": "Astronomers have searched for the infrared waste heat that a Dyson sphere would produce, without confirmed results"
+    },
+    {
+     "term": "Whether",
+     "text": "Whether any civilisation would choose such a project, rather than smaller habitats or planetary engineering, remains an open question in speculative engineering"
+    }
+   ],
+   "src": "Criticism and open questions",
+   "narration": "Critics point out that no known material has the strength needed for a rigid shell around a star, and that the energy cost of lifting millions of tonnes into space would dwarf any plausible return."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The Stanford torus is a ring-shaped space habitat about 1.8 kilometres in diameter, designed in ____ by researchers at Stanford University and NASA Ames.",
+   "answer": "1975 - The Stanford torus is a ring-shaped space habitat about 1.8 kilometres in diameter, designed in 1975 by researchers at Stanford University and NASA Ames",
+   "src": "One design examined in detail",
+   "narration": "The Stanford torus is a ring-shaped space habitat about 1.8 kilometres in diameter, designed in 1975 by researchers at Stanford University and NASA Ames. Rotation would produce artificial gravity along the inner rim, allowing thousands of people to live in a closed environment with agriculture and industry."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A megastructure is a hypothetical artificial construction so large that it spans a planet, a star system or a region of space",
+    "A megastructure is defined by scale and by the fact that it is artificial",
+    "The Stanford torus is a ring-shaped space habitat about 1.8 kilometres in diameter, designed in 1975 by researchers at Stanford University and…"
+   ],
+   "narration": "A megastructure is a hypothetical artificial construction so large that it spans a planet, a star system or a region of space. No such object has ever been built, and the term does not apply to ordinary skyscrapers, dams or space stations."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:45:20",
+  "tries": 0
+ }
+}

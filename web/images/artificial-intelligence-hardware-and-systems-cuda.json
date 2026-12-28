@@ -1,0 +1,36 @@
+{
+ "id": "artificial-intelligence-hardware-and-systems-cuda",
+ "title": "CUDA",
+ "domain": "Artificial Intelligence",
+ "checkedAt": "2026-12-27T17:19:11Z",
+ "wikipediaUrl": "https://en.wikipedia.org/wiki/CUDA",
+ "wikipediaTitle": "CUDA",
+ "file": "File:CUDA processing flow (En).PNG",
+ "w": 960,
+ "h": 928,
+ "license": "CC BY 3.0",
+ "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/59/CUDA_processing_flow_%28En%29.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "original": "https://upload.wikimedia.org/wikipedia/commons/5/59/CUDA_processing_flow_%28En%29.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+ "usageTerms": "Creative Commons Attribution 3.0",
+ "author": "Tosaka",
+ "credit": "Own work",
+ "description": "CUDA processing flow",
+ "date": "2008-11-05",
+ "attributionRequired": "true",
+ "attributionText": "Foto/Bild: Tosaka, CC BY 3.0, via Wikimedia Commons",
+ "commonsUrl": "https://commons.wikimedia.org/wiki/File:CUDA_processing_flow_(En).PNG",
+ "origW": 600,
+ "origH": 580,
+ "mime": "image/png",
+ "status": "ok",
+ "source": "wikipedia",
+ "more": [],
+ "rejected": [
+  {
+   "file": "File:Nvidia CUDA Logo.jpg",
+   "reason": "Restrictions: trademarked",
+   "license": "Apache License 2.0"
+  }
+ ]
+}

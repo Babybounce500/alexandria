@@ -1,0 +1,31 @@
+{
+ "id": "pre-columbian-americas-caral",
+ "title": "Caral",
+ "path": [
+  "Pre-Columbian Americas",
+  "Civilisations",
+  "Caral"
+ ],
+ "tier": "normal",
+ "markdown": "Caral is an ancient urban centre on the central coast of Peru, in the Supe Valley about 180 kilometres north of Lima. Its monumental mounds and plazas date to roughly 2600 BCE, making it one of the earliest known cities in the Americas. The site covers about 65 hectares and lies in a dry river valley between the Andes and the Pacific Ocean.\n\n## The Supe Valley setting\n\nCaral sits on a terrace above the Supe River, which flows only seasonally from the Andes to the sea. The surrounding desert receives almost no rain, so the valley floor is a narrow green strip where irrigation made farming possible. The site occupies about 65 hectares on a raised plain that protected buildings from seasonal flooding. Six large platform mounds rise above sunken circular plazas, arranged around an open central space. The largest mound measures roughly 150 by 160 metres at its base and stands about 18 metres high. Smaller residential compounds cluster between the mounds, separated by narrow passageways and low walls.\n\n## Building the mounds\n\nWorkers built the mounds from stone, earth and plant fibre, using woven bags called shicras to carry fill from the riverbed. The largest structure, known as the Pirámide Mayor, dominates the north side of the site. Its stepped form rises in tiers, with a flat summit where ceremonies may have taken place. Walls were plastered with clay and painted in yellow, white and red pigments. Sunken plazas were lined with stone and filled with clean sand, suggesting they were kept clear for gatherings. No defensive walls or weapons have been found, so the layout points to civic and religious use rather than warfare.\n\n## Life in the city\n\nArchaeologists estimate that several thousand people lived at Caral and in nearby settlements. They grew cotton, squash, beans and guava, and caught anchovies and sardines from the Pacific coast about 20 kilometres away. Cotton nets and lines were traded with fishing communities in exchange for dried fish and shellfish. Small rooms held hearths, grinding stones and storage pits, while larger rooms may have housed leaders or priests. Flutes made from pelican and condor bones were found in one building, along with a knotted cord device that may have recorded numbers or events. No writing system has been identified at the site.\n\n## Discovery and dating\n\nPeruvian archaeologist Ruth Shady began excavations at Caral in 1994, after earlier visitors had noted the mounds without recognising their age. Radiocarbon tests on reeds from the shicra bags returned dates around 2600 BCE, placing Caral at the same time as the pyramids of Egypt and the early cities of Mesopotamia. The finding pushed back the known origins of urban life in the Americas by more than a thousand years. Some scholars initially doubted the early dates, but repeated tests on different materials confirmed them. UNESCO added Caral to the World Heritage List in 2009 as the Sacred City of Caral-Supe.\n\n## Caral and later Andean cultures\n\nCaral belonged to the Norte Chico civilisation, a group of contemporary settlements along the Peruvian coast that shared mound-building and plaza design. Unlike later Andean societies, Caral left no evidence of pottery, metallurgy or a state bureaucracy. Its influence can be seen in later coastal centres that reused the same architectural forms, though no direct political link has been proved. The site declined around 1800 BCE, when people gradually left the valley, possibly because of changing river courses or drought. Today Caral is protected as an archaeological zone, and visitors can walk along marked paths between the mounds.",
+ "related": [
+  "Poverty Point",
+  "Cities and Urban Planning",
+  "Wari Empire",
+  "Tiwanaku",
+  "Chachapoya Culture",
+  "Paracas Culture",
+  "Ancestral Puebloans",
+  "Chimú Culture",
+  "Inca Empire"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 2,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/place",
+ "created": "2026-12-28 00:04:07",
+ "gate_problems": []
+}

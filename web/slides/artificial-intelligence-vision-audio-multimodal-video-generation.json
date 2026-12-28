@@ -1,0 +1,172 @@
+{
+ "v": 1,
+ "id": "artificial-intelligence-vision-audio-multimodal-video-generation",
+ "title": "Video Generation",
+ "hook": "Video generation synthesizes moving images from text or visual inputs while keeping motion coherent across frames.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "2022",
+     "label": "year Make-A-Video and Imagen Video extended image diffusion"
+    },
+    {
+     "value": "2023",
+     "label": "year Stability AI released Stable Video Diffusion"
+    },
+    {
+     "value": "2024",
+     "label": "year OpenAI previewed Sora, with clips up to about a minute"
+    }
+   ],
+   "narration": "Video generation has a few key dates. Meta's Make-A-Video and Google's Imagen Video appeared in 2022. Stability AI released Stable Video Diffusion in 2023. In February 2024, OpenAI previewed Sora, which generated clips up to about a minute long."
+  },
+  {
+   "type": "definition",
+   "title": "Technical foundations",
+   "term": "Diffusion models",
+   "text": "They iteratively denoise random noise into structured video frames conditioned on text prompts or images.",
+   "src": "Technical foundations",
+   "narration": "Video generation models learn the statistical structure of visual data across space and time. More recent systems are built on diffusion models, which iteratively denoise random noise into structured video frames. They must keep objects, lighting, and camera motion coherent across successive frames."
+  },
+  {
+   "type": "timeline",
+   "title": "Notable systems",
+   "events": [
+    {
+     "when": "2022",
+     "what": "Meta's Make-A-Video and Google's Imagen Video extended image diffusion models with temporal layers."
+    },
+    {
+     "when": "2023",
+     "what": "Stability AI released Stable Video Diffusion."
+    },
+    {
+     "when": "2024",
+     "what": "OpenAI previewed Sora, which generated clips up to about a minute long."
+    }
+   ],
+   "src": "Notable systems",
+   "narration": "Public text-to-video research accelerated in 2022 with systems that extended image diffusion models with temporal layers. Stability AI released Stable Video Diffusion in 2023. In 2024, OpenAI previewed Sora, a diffusion transformer that generated clips up to about a minute long."
+  },
+  {
+   "type": "compare",
+   "title": "Conditioning and control",
+   "columns": [
+    {
+     "head": "Text-to-video",
+     "points": [
+      "Accepts natural language descriptions",
+      "Aligns language with visual motion and object interactions"
+     ]
+    },
+    {
+     "head": "Image-to-video",
+     "points": [
+      "Takes a static image as a starting frame",
+      "Useful for animating illustrations or photographs"
+     ]
+    }
+   ],
+   "src": "Conditioning and control",
+   "narration": "Video generation can be conditioned on different input types. Text-to-video systems accept natural language descriptions and synthesize corresponding scenes. Image-to-video systems take a static image as a starting frame and generate a plausible continuation."
+  },
+  {
+   "type": "process",
+   "title": "Model architectures",
+   "steps": [
+    {
+     "head": "Spatial",
+     "text": "A spatial diffusion process handles frame-level appearance."
+    },
+    {
+     "head": "Temporal",
+     "text": "Temporal attention or convolutional modules propagate information across time."
+    },
+    {
+     "head": "Refine",
+     "text": "Super-resolution or temporal refinement networks improve sharpness and motion."
+    }
+   ],
+   "src": "Model architectures",
+   "narration": "Diffusion-based video generators commonly extend image diffusion models by adding temporal layers. A spatial diffusion process handles frame-level appearance. Temporal attention or convolutional modules propagate information across the time dimension. Refinement networks then improve sharpness and motion fluidity."
+  },
+  {
+   "type": "bullets",
+   "title": "Datasets and training",
+   "bullets": [
+    {
+     "term": "Captioned clips",
+     "text": "Training requires large collections of captioned video clips."
+    },
+    {
+     "term": "Frame skipping",
+     "text": "Frame skipping and patch-based processing manage memory and compute demands."
+    },
+    {
+     "term": "Human judgment",
+     "text": "Evaluation typically involves human judgment of realism and prompt adherence."
+    }
+   ],
+   "src": "Datasets and training",
+   "narration": "Training video generation models requires large-scale datasets of video clips paired with text descriptions. The computational cost of training is significant. Techniques such as frame skipping and patch-based processing are used to manage memory and compute demands."
+  },
+  {
+   "type": "list",
+   "title": "Applications and impact",
+   "items": [
+    {
+     "label": "Entertainment",
+     "text": "Used for previsualization, special effects, and animated content prototyping."
+    },
+    {
+     "label": "Education",
+     "text": "Illustrates scenarios that are difficult or expensive to film."
+    },
+    {
+     "label": "Advertising",
+     "text": "Enables rapid production of short-form visual content."
+    }
+   ],
+   "src": "Applications and impact",
+   "narration": "Video generation is used in entertainment for previsualization and special effects. Educational and simulation contexts use generated video to illustrate scenarios that are difficult or expensive to film. Advertising platforms employ the technology for rapid production of short-form content."
+  },
+  {
+   "type": "callout",
+   "variant": "remember",
+   "text": "Generated videos often show morphing objects and unnatural motion when clips exceed a few seconds.",
+   "src": "Current limitations",
+   "narration": "Despite rapid progress, video generation still faces challenges in maintaining long-term temporal consistency. Generated videos often exhibit morphing objects or unnatural motion when clips exceed a few seconds. High-resolution, long-duration generation remains computationally expensive."
+  },
+  {
+   "type": "quiz",
+   "question": "What problem do generated videos often show beyond a few seconds?",
+   "choices": [
+    "Morphing objects and unnatural motion",
+    "Perfect causality",
+    "No motion at all"
+   ],
+   "answer": "Generated videos often exhibit morphing objects, unnatural motion, or violations of causality when clips exceed a few seconds.",
+   "src": "Current limitations",
+   "narration": "The question checks a known limitation of current systems. Generated videos often show morphing objects and unnatural motion. Violations of causality can also appear when clips run longer than a few seconds."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Video generation extends diffusion and transformer models across space and time.",
+    "Conditioning on text, images, or video allows control over the result.",
+    "Long-term consistency and misuse risks remain active areas of work."
+   ],
+   "narration": "Video generation extends diffusion and transformer models across space and time. Conditioning on text, images, or video allows control over the result. Long-term consistency and misuse risks remain active areas of work."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:10:25",
+  "tries": 1
+ }
+}

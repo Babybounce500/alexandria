@@ -1,0 +1,214 @@
+{
+ "v": 1,
+ "id": "cartography-and-surveying-tissot-s-indicatrix",
+ "title": "Tissot's Indicatrix",
+ "hook": "Tissot's indicatrix is a geometric tool used to show how a map projection distorts angles, areas and distances across the surface of a map",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1859",
+     "label": "who published it in and 1871"
+    },
+    {
+     "value": "1569",
+     "label": "by Gerardus Mercator in , the indicatrices remain circles"
+    },
+    {
+     "value": "1973",
+     "label": "by Arno Peters in , every indicatrix has the"
+    }
+   ],
+   "narration": "Tissot's indicatrix is a geometric tool used to show how a map projection distorts angles, areas and distances across the surface of a map. It consists of small circles drawn on the Earth that appear as ellipses when projected, with each ellipse revealing the local scale and direction of distortion."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Tissot's Indicatrix",
+   "text": "Tissot's indicatrix is a geometric tool used to show how a map projection distorts angles, areas and distances across the surface of a map",
+   "src": "",
+   "narration": "Tissot's indicatrix is a geometric tool used to show how a map projection distorts angles, areas and distances across the surface of a map. It consists of small circles drawn on the Earth that appear as ellipses when projected, with each ellipse revealing the local scale and direction of distortion."
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline",
+   "events": [
+    {
+     "when": "1859",
+     "what": "The method is named after the French mathematician Nicolas Auguste Tissot, who published it in 1859 and 1871"
+    },
+    {
+     "when": "1569",
+     "what": "On the Mercator projection, published by Gerardus Mercator in 1569, the indicatrices remain circles everywhere…"
+    },
+    {
+     "when": "1973",
+     "what": "On the Gall-Peters projection, promoted by Arno Peters in 1973, every indicatrix has the same area…"
+    }
+   ],
+   "narration": "Tissot's indicatrix is a geometric tool used to show how a map projection distorts angles, areas and distances across the surface of a map. It consists of small circles drawn on the Earth that appear as ellipses when projected, with each ellipse revealing the local scale and direction of distortion."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Tissot's",
+     "text": "Tissot's indicatrix is a geometric tool used to show how a map projection distorts angles…"
+    },
+    {
+     "term": "Earth",
+     "text": "It consists of small circles drawn on the Earth that appear as ellipses when projected…"
+    },
+    {
+     "term": "French",
+     "text": "The method is named after the French mathematician Nicolas Auguste Tissot, who published it in 1859 and 1871"
+    }
+   ],
+   "src": "",
+   "narration": "Tissot's indicatrix is a geometric tool used to show how a map projection distorts angles, areas and distances across the surface of a map. It consists of small circles drawn on the Earth that appear as ellipses when projected, with each ellipse revealing the local scale and direction of distortion."
+  },
+  {
+   "type": "bullets",
+   "title": "What the ellipses show",
+   "bullets": [
+    {
+     "term": "direction",
+     "text": "On a sphere, a small circle has the same radius in every direction"
+    },
+    {
+     "term": "transferred",
+     "text": "When that circle is transferred onto a flat map by a projection, it generally becomes an ellipse"
+    },
+    {
+     "term": "direction",
+     "text": "The long axis of the ellipse points in the direction where distances are stretched most…"
+    },
+    {
+     "term": "projection",
+     "text": "The area of the ellipse indicates whether the projection enlarges or shrinks area at that point"
+    }
+   ],
+   "src": "What the ellipses show",
+   "narration": "On a sphere, a small circle has the same radius in every direction. When that circle is transferred onto a flat map by a projection, it generally becomes an ellipse."
+  },
+  {
+   "type": "bullets",
+   "title": "How it is built",
+   "bullets": [
+    {
+     "term": "intersections",
+     "text": "A cartographer first chooses a regular grid of points across the globe, such as intersections of latitude and longitude spaced ten degrees…"
+    },
+    {
+     "term": "typically",
+     "text": "At each point a tiny circle is drawn on the sphere, typically with a radius of one degree or less so that…"
+    },
+    {
+     "term": "Each",
+     "text": "Each circle is then projected using the same equations that produce the map"
+    },
+    {
+     "term": "resulting",
+     "text": "The resulting ellipses are plotted at their projected positions"
+    }
+   ],
+   "src": "How it is built",
+   "narration": "A cartographer first chooses a regular grid of points across the globe, such as intersections of latitude and longitude spaced ten degrees apart. At each point a tiny circle is drawn on the sphere, typically with a radius of one degree or less so that curvature within the circle is negligible."
+  },
+  {
+   "type": "bullets",
+   "title": "Mercator and Gall-Peters compared",
+   "bullets": [
+    {
+     "term": "Gerardus Mercator",
+     "text": "On the Mercator projection, published by Gerardus Mercator in 1569, the indicatrices remain circles everywhere…"
+    },
+    {
+     "term": "Greenland",
+     "text": "However, their area grows steadily toward the poles, so Greenland appears far larger than it is relative to equatorial regions"
+    },
+    {
+     "term": "Arno Peters",
+     "text": "On the Gall-Peters projection, promoted by Arno Peters in 1973, every indicatrix has the same area…"
+    },
+    {
+     "term": "stretched",
+     "text": "The price is that the ellipses are strongly stretched away from the equator, meaning shapes and angles are badly distorted"
+    }
+   ],
+   "src": "Mercator and Gall-Peters compared",
+   "narration": "On the Mercator projection, published by Gerardus Mercator in 1569, the indicatrices remain circles everywhere, confirming that the projection preserves angles and is useful for navigation."
+  },
+  {
+   "type": "bullets",
+   "title": "Limits of the tool",
+   "bullets": [
+    {
+     "term": "indicatrix",
+     "text": "The indicatrix reveals local distortion but does not show how distances between two distant points are affected…"
+    },
+    {
+     "term": "mathematical",
+     "text": "It also assumes a smooth mathematical surface, so it says nothing about errors introduced by surveying, printing or folding a paper map"
+    },
+    {
+     "term": "Different",
+     "text": "Different choices of standard line or standard parallel move the ellipses around: a projection can be made accurate along one meridian or…"
+    },
+    {
+     "term": "projection",
+     "text": "The tool does not declare one projection best; it makes the trade-offs visible so a user can choose the projection suited to…"
+    }
+   ],
+   "src": "Limits of the tool",
+   "narration": "The indicatrix reveals local distortion but does not show how distances between two distant points are affected, nor does it capture the overall appearance of continents."
+  },
+  {
+   "type": "bullets",
+   "title": "Why it still matters",
+   "bullets": [
+    {
+     "term": "Map",
+     "text": "Map projections are used in navigation, weather charts, electoral districting and global data displays, and each task tolerates different kinds of distortion"
+    },
+    {
+     "term": "Tissot's",
+     "text": "Tissot's indicatrix gives a single visual language for comparing them"
+    },
+    {
+     "term": "Modern",
+     "text": "Modern geographic information systems can generate the ellipses automatically for any projection…"
+    }
+   ],
+   "src": "Why it still matters",
+   "narration": "Map projections are used in navigation, weather charts, electoral districting and global data displays, and each task tolerates different kinds of distortion. Tissot's indicatrix gives a single visual language for comparing them."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: On the Mercator projection, published by Gerardus Mercator in ____, the indicatrices remain circles everywhere, confirming that the projection preserves angles and is useful for navigation.",
+   "answer": "1569 - On the Mercator projection, published by Gerardus Mercator in 1569, the indicatrices remain circles everywhere, confirming that the projection preserves angles and is useful for navigation",
+   "src": "Mercator and Gall-Peters compared",
+   "narration": "On the Mercator projection, published by Gerardus Mercator in 1569, the indicatrices remain circles everywhere, confirming that the projection preserves angles and is useful for navigation."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Tissot's indicatrix is a geometric tool used to show how a map projection distorts angles…",
+    "On a sphere, a small circle has the same radius in every direction",
+    "A cartographer first chooses a regular grid of points across the globe, such as intersections of latitude and longitude spaced ten degrees…"
+   ],
+   "narration": "Tissot's indicatrix is a geometric tool used to show how a map projection distorts angles, areas and distances across the surface of a map. It consists of small circles drawn on the Earth that appear as ellipses when projected, with each ellipse revealing the local scale and direction of distortion."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 01:13:18",
+  "tries": 0,
+  "noquiz": false
+ }
+}

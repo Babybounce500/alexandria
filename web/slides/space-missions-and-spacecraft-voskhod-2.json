@@ -1,0 +1,198 @@
+{
+ "v": 1,
+ "id": "space-missions-and-spacecraft-voskhod-2",
+ "title": "Voskhod 2",
+ "hook": "Voskhod 2 was a Soviet crewed spaceflight in March 1965",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1965",
+     "label": "crewed spaceflight in March"
+    },
+    {
+     "value": "18",
+     "label": "Cosmodrome in Kazakhstan on March 1965"
+    },
+    {
+     "value": "1961",
+     "label": "Gagarin's orbital flight in"
+    }
+   ],
+   "narration": "Voskhod 2 was a Soviet crewed spaceflight in March 1965. It carried cosmonauts Pavel Belyayev and Alexei Leonov, and Leonov became the first person to leave a spacecraft and float in open space."
+  },
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Voskhod 2",
+   "text": "Voskhod 2 was a Soviet crewed spaceflight in March 1965",
+   "src": "",
+   "narration": "Voskhod 2 was a Soviet crewed spaceflight in March 1965. It carried cosmonauts Pavel Belyayev and Alexei Leonov, and Leonov became the first person to leave a spacecraft and float in open space."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "Voskhod",
+     "text": "Voskhod 2 was a Soviet crewed spaceflight in March 1965"
+    },
+    {
+     "term": "Pavel Belyayev and Alexei Leonov",
+     "text": "It carried cosmonauts Pavel Belyayev and Alexei Leonov, and Leonov became the first person to leave a spacecraft and float in open…"
+    },
+    {
+     "term": "snow-covered",
+     "text": "The mission ended with a difficult manual re-entry and a landing deep in a snow-covered forest"
+    }
+   ],
+   "src": "",
+   "narration": "Voskhod 2 was a Soviet crewed spaceflight in March 1965. It carried cosmonauts Pavel Belyayev and Alexei Leonov, and Leonov became the first person to leave a spacecraft and float in open space."
+  },
+  {
+   "type": "bullets",
+   "title": "The spacecraft and its crew",
+   "bullets": [
+    {
+     "term": "Voskhod",
+     "text": "Voskhod 2 was based on the Vostok capsule, a single-seat craft adapted to carry two people"
+    },
+    {
+     "term": "inflatable",
+     "text": "The Soviet space programme modified it by adding an inflatable airlock, a fabric cylinder about two metres long that extended from the…"
+    },
+    {
+     "term": "Pavel Belyayev",
+     "text": "Pavel Belyayev commanded the flight, and Alexei Leonov served as pilot and spacewalker"
+    },
+    {
+     "term": "cosmonaut",
+     "text": "Both men were military pilots selected for the cosmonaut corps"
+    }
+   ],
+   "src": "The spacecraft and its crew",
+   "narration": "Voskhod 2 was based on the Vostok capsule, a single-seat craft adapted to carry two people. The Soviet space programme modified it by adding an inflatable airlock, a fabric cylinder about two metres long that extended from the side of the capsule."
+  },
+  {
+   "type": "bullets",
+   "title": "The first spacewalk",
+   "bullets": [
+    {
+     "term": "Leonov",
+     "text": "Leonov left the spacecraft on 18 March, about ninety minutes after launch"
+    },
+    {
+     "term": "five-metre",
+     "text": "He floated outside for roughly twelve minutes, connected to the capsule by a five-metre tether"
+    },
+    {
+     "term": "pressurised",
+     "text": "His suit was pressurised with oxygen, and he carried a camera mounted on his chest"
+    },
+    {
+     "term": "stiffened",
+     "text": "In the vacuum his suit stiffened, making it hard to bend his arms and legs"
+    }
+   ],
+   "src": "The first spacewalk",
+   "narration": "Leonov left the spacecraft on 18 March, about ninety minutes after launch. He floated outside for roughly twelve minutes, connected to the capsule by a five-metre tether."
+  },
+  {
+   "type": "bullets",
+   "title": "Re-entry problems",
+   "bullets": [
+    {
+     "term": "prepared",
+     "text": "After one day in orbit the crew prepared to return"
+    },
+    {
+     "term": "Belyayev",
+     "text": "The automatic system for orienting the capsule failed, so Belyayev had to turn the spacecraft manually using the thrusters"
+    },
+    {
+     "term": "separate",
+     "text": "The service module did not separate cleanly from the descent module, and the two parts remained linked by a cable as they…"
+    },
+    {
+     "term": "through",
+     "text": "The craft spun wildly until the cable burned through"
+    }
+   ],
+   "src": "Re-entry problems",
+   "narration": "After one day in orbit the crew prepared to return. The automatic system for orienting the capsule failed, so Belyayev had to turn the spacecraft manually using the thrusters."
+  },
+  {
+   "type": "bullets",
+   "title": "Landing in the taiga",
+   "bullets": [
+    {
+     "term": "Voskhod",
+     "text": "Voskhod 2 touched down in a remote forest in the Perm region, hundreds of kilometres from the recovery zone"
+    },
+    {
+     "term": "Deep",
+     "text": "Deep snow and trees prevented helicopters from landing nearby"
+    },
+    {
+     "term": "cosmonauts",
+     "text": "The cosmonauts spent the night in the capsule, with wolves heard howling in the woods around them"
+    },
+    {
+     "term": "Rescuers",
+     "text": "Rescuers reached them on skis the next day, chopped a clearing in the forest, and helped them out"
+    }
+   ],
+   "src": "Landing in the taiga",
+   "narration": "Voskhod 2 touched down in a remote forest in the Perm region, hundreds of kilometres from the recovery zone. Deep snow and trees prevented helicopters from landing nearby."
+  },
+  {
+   "type": "bullets",
+   "title": "What the mission changed",
+   "bullets": [
+    {
+     "term": "Voskhod",
+     "text": "Voskhod 2 gave the Soviet Union another first in the space race, coming after Yuri Gagarin's orbital flight in 1961"
+    },
+    {
+     "term": "American",
+     "text": "The spacewalk demonstrated that extravehicular activity was possible, though American astronaut Ed White performed his own spacewalk only months later…"
+    },
+    {
+     "term": "Soviet",
+     "text": "The difficult return led designers to improve re-entry systems and landing accuracy on later Soviet craft"
+    },
+    {
+     "term": "Voskhod",
+     "text": "Voskhod was soon replaced by the Soyuz programme, which carried the Soviet effort toward longer missions and space stations"
+    }
+   ],
+   "src": "What the mission changed",
+   "narration": "Voskhod 2 gave the Soviet Union another first in the space race, coming after Yuri Gagarin's orbital flight in 1961. The spacewalk demonstrated that extravehicular activity was possible, though American astronaut Ed White performed his own spacewalk only months later, in June 1965."
+  },
+  {
+   "type": "quiz",
+   "question": "Fill in the blank: The mission launched from the Baikonur Cosmodrome in Kazakhstan on 18 March ____.",
+   "answer": "1965 - The mission launched from the Baikonur Cosmodrome in Kazakhstan on 18 March 1965",
+   "src": "The spacecraft and its crew",
+   "narration": "Voskhod 2 was based on the Vostok capsule, a single-seat craft adapted to carry two people. The Soviet space programme modified it by adding an inflatable airlock, a fabric cylinder about two metres long that extended from the side of the capsule."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Voskhod 2 was a Soviet crewed spaceflight in March 1965",
+    "Voskhod 2 was based on the Vostok capsule, a single-seat craft adapted to carry two people",
+    "Leonov left the spacecraft on 18 March, about ninety minutes after launch"
+   ],
+   "narration": "Voskhod 2 was a Soviet crewed spaceflight in March 1965. It carried cosmonauts Pavel Belyayev and Alexei Leonov, and Leonov became the first person to leave a spacecraft and float in open space."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-27 20:43:37",
+  "tries": 3
+ }
+}

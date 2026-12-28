@@ -1,0 +1,169 @@
+{
+ "v": 1,
+ "id": "knots-and-ropework-monkeys-fist",
+ "title": "Monkey's Fist",
+ "hook": "A monkey's fist is a weighted knot tied at the end of a rope to make it heavy enough to throw",
+ "slides": [
+  {
+   "type": "definition",
+   "title": "What is it?",
+   "term": "Monkey's Fist",
+   "text": "A monkey's fist is a weighted knot tied at the end of a rope to make it heavy enough to throw",
+   "src": "",
+   "narration": "A monkey's fist is a weighted knot tied at the end of a rope to make it heavy enough to throw. Sailors use it as the weight on a heaving line, a light line cast between ship and shore so a heavier mooring line can follow."
+  },
+  {
+   "type": "bullets",
+   "title": "Introduction",
+   "bullets": [
+    {
+     "term": "monkey's",
+     "text": "A monkey's fist is a weighted knot tied at the end of a rope to make it heavy enough to throw"
+    },
+    {
+     "term": "Sailors",
+     "text": "Sailors use it as the weight on a heaving line, a light line cast between ship and shore so a heavier mooring…"
+    },
+    {
+     "term": "compact",
+     "text": "The knot forms a compact ball around a core, often a stone or a piece of lead…"
+    }
+   ],
+   "src": "",
+   "narration": "A monkey's fist is a weighted knot tied at the end of a rope to make it heavy enough to throw. Sailors use it as the weight on a heaving line, a light line cast between ship and shore so a heavier mooring line can follow."
+  },
+  {
+   "type": "bullets",
+   "title": "Tying the knot",
+   "bullets": [
+    {
+     "term": "fingers",
+     "text": "The worker takes a length of rope and wraps it three times around the fingers of the left hand…"
+    },
+    {
+     "term": "passing",
+     "text": "A second set of three turns is laid across the first at right angles, passing around the outside of the bundle"
+    },
+    {
+     "term": "lengthwise",
+     "text": "A third set of three turns follows, running lengthwise through the centre of the first set and crossing the second"
+    },
+    {
+     "term": "inserted",
+     "text": "A heavy core, such as a stone or a lead weight, is then inserted into the hollow centre"
+    }
+   ],
+   "src": "Tying the knot",
+   "narration": "The worker takes a length of rope and wraps it three times around the fingers of the left hand, keeping the turns flat and side by side."
+  },
+  {
+   "type": "bullets",
+   "title": "Why it works",
+   "bullets": [
+    {
+     "term": "through",
+     "text": "The weight of the core gives the knot enough mass to carry through the air…"
+    },
+    {
+     "term": "well-tied",
+     "text": "A well-tied monkey's fist feels solid and round, with no loose turns or soft spots"
+    },
+    {
+     "term": "straight",
+     "text": "The knot must be heavy enough to fly straight but not so heavy that it injures someone or damages a ship's rail"
+    },
+    {
+     "term": "thickness",
+     "text": "The size of the core and the thickness of the rope are matched to the distance the line must travel"
+    }
+   ],
+   "src": "Why it works",
+   "narration": "The weight of the core gives the knot enough mass to carry through the air, while the tight turns keep the core from shifting and spoiling the balance."
+  },
+  {
+   "type": "bullets",
+   "title": "Heaving a line",
+   "bullets": [
+    {
+     "term": "monkey's",
+     "text": "A sailor coils the light heaving line in one hand, leaving the monkey's fist free in the other"
+    },
+    {
+     "term": "underhand",
+     "text": "The line is swung underhand or overhand and released toward the shore or another vessel"
+    },
+    {
+     "term": "If",
+     "text": "If the throw falls short, the line can be hauled back and thrown again"
+    },
+    {
+     "term": "Once",
+     "text": "Once someone on the other end catches the light line, they use it to pull across a heavier mooring line or a…"
+    }
+   ],
+   "src": "Heaving a line",
+   "narration": "A sailor coils the light heaving line in one hand, leaving the monkey's fist free in the other. The line is swung underhand or overhand and released toward the shore or another vessel."
+  },
+  {
+   "type": "bullets",
+   "title": "Risks and faults",
+   "bullets": [
+    {
+     "term": "monkey's",
+     "text": "A monkey's fist with a hard core can cause serious injury if it strikes a person…"
+    },
+    {
+     "term": "unevenly",
+     "text": "A knot tied too loosely lets the core rattle inside and makes the line fly unevenly"
+    },
+    {
+     "term": "Turns",
+     "text": "Turns that overlap or cross unevenly create weak spots that can slip under load"
+    },
+    {
+     "term": "secured",
+     "text": "The free end must be secured firmly, or the knot can unravel after the first throw"
+    }
+   ],
+   "src": "Risks and faults",
+   "narration": "A monkey's fist with a hard core can cause serious injury if it strikes a person, and ports have rules about throwing weighted lines near crowds."
+  },
+  {
+   "type": "bullets",
+   "title": "Relatives and appearance",
+   "bullets": [
+    {
+     "term": "cylinder",
+     "text": "The Turk's head knot is tied around a cylinder in a similar woven pattern…"
+    },
+    {
+     "term": "monkey's",
+     "text": "A monkey's fist in a finished piece looks like a small, dense ball at the end of a line…"
+    },
+    {
+     "term": "overhand",
+     "text": "It differs from a simple overhand knot with a stone tied inside, which holds less securely and comes apart more easily"
+    }
+   ],
+   "src": "Relatives and appearance",
+   "narration": "The Turk's head knot is tied around a cylinder in a similar woven pattern, but it does not enclose a weight and is used as a decorative grip or a marker on a rope."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "A monkey's fist is a weighted knot tied at the end of a rope to make it heavy enough to throw",
+    "The worker takes a length of rope and wraps it three times around the fingers of the left hand…",
+    "The weight of the core gives the knot enough mass to carry through the air…"
+   ],
+   "narration": "A monkey's fist is a weighted knot tied at the end of a rope to make it heavy enough to throw. Sailors use it as the weight on a heaving line, a light line cast between ship and shore so a heavier mooring line can follow."
+  }
+ ],
+ "generator": {
+  "mode": "auto",
+  "model": null,
+  "created": "2026-12-28 00:47:41",
+  "tries": 0,
+  "noquiz": true
+ }
+}

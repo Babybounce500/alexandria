@@ -1,0 +1,26 @@
+{
+ "id": "robotics-and-autonomous-systems-atlas-robot",
+ "title": "Atlas (robot)",
+ "path": [
+  "Robotics and Autonomous Systems",
+  "Atlas (robot)"
+ ],
+ "tier": "normal",
+ "markdown": "Atlas is a bipedal humanoid robot developed by Boston Dynamics, an American engineering company based in Waltham, Massachusetts. It stands about 1.5 metres tall and weighs roughly 80 kilograms. The machine is built to walk, run, jump and climb over uneven ground without a human pilot guiding each step. Its public reputation rests on videos showing it performing backflips, vaults and parkour-style movements.\n\n## Body and power\n\nAtlas has a metal frame covered in composite panels, with joints at the neck, shoulders, elbows, hips, knees and ankles. Each joint is driven by an electric motor rather than hydraulic fluid, a change introduced in the all-electric version unveiled in 2024. The robot carries batteries on board, so it does not need a power cable during demonstrations. Its torso holds the main computer and control electronics, while its head contains a sensor array rather than a face.\n\n## Sensing and balance\n\nThe robot perceives its surroundings with lidar, which measures distance by timing laser pulses, and with stereo cameras that give it depth vision. Onboard computers combine these readings with data from gyroscopes and accelerometers, which track tilt and acceleration. A controller calculates where to place each foot hundreds of times per second, shifting the centre of mass so the robot does not fall when it pushes off a ledge or lands from a jump. This continuous adjustment is what allows dynamic movement on irregular surfaces.\n\n## From hydraulics to electricity\n\nThe first Atlas appeared in 2013, built under contract for the United States Defense Advanced Research Projects Agency. It used hydraulic actuators powered by an external pump and was tethered by hoses and wires. Over the next decade Boston Dynamics made it lighter, quieter and fully self-contained. In 2024 the company retired the hydraulic model and introduced an all-electric design with smoother joints and a wider range of motion. Patent filings and product announcements mark different stages, but the company has not said how many units exist or whether it sells them to outside customers.\n\n## Demonstrations and limits\n\nBoston Dynamics has shown Atlas running across grass, jumping between platforms, performing a backflip and manipulating objects such as tool bags. These clips are carefully staged and edited, and they do not prove that the robot can operate unsupervised in a factory, a disaster zone or a home. Battery life, sensor range and the cost of the hardware remain practical barriers. Researchers elsewhere use open-source simulation software to test walking algorithms, but no public evidence shows Atlas operating outside company-controlled settings.",
+ "related": [
+  "Boston Dynamics",
+  "Humanoid robot",
+  "Legged robot",
+  "Robot locomotion",
+  "Optimus (robot)"
+ ],
+ "ai_generated": true,
+ "source": null,
+ "imported": null,
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "lane": 3,
+ "endpoint": "integrate.api.nvidia.com",
+ "prompt_version": "v3.0/object-invention",
+ "created": "2026-12-28 00:43:45",
+ "gate_problems": []
+}

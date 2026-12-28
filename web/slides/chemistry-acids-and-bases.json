@@ -1,0 +1,144 @@
+{
+ "v": 1,
+ "id": "chemistry-acids-and-bases",
+ "title": "Acids and Bases",
+ "hook": "Acids and bases are two complementary classes of chemical substances defined by their behavior in reactions.",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Early concepts",
+   "bullets": [
+    {
+     "term": "acidus",
+     "text": "The word acid derived from the Latin acidus, meaning sour."
+    },
+    {
+     "term": "Antoine Lavoisier",
+     "text": "Proposed that all acids contained oxygen, a theory later disproved."
+    },
+    {
+     "term": "Humphry Davy",
+     "text": "Suggested that hydrogen was the essential acidic constituent."
+    }
+   ],
+   "src": "Early concepts",
+   "narration": "The word acid derives from the Latin acidus, meaning sour. In the eighteenth century, Antoine Lavoisier proposed that all acids contained oxygen. Humphry Davy subsequently suggested that hydrogen was the essential acidic constituent. The definition also proved incomplete as chemistry advanced."
+  },
+  {
+   "type": "definition",
+   "title": "Arrhenius theory",
+   "term": "Arrhenius theory",
+   "text": "acids increase the concentration of hydrogen ions in water, while bases increase hydroxide ion concentration.",
+   "src": "Arrhenius theory",
+   "narration": "In 1884, Svante Arrhenius proposed that acids are substances that increase the concentration of hydrogen ions in water. Bases increase the concentration of hydroxide ions. The Arrhenius model explained neutralization as the combination of hydrogen and hydroxide ions to form water. The model was limited to aqueous solutions."
+  },
+  {
+   "type": "bullets",
+   "title": "Brønsted–Lowry theory",
+   "bullets": [
+    {
+     "term": "proton donor",
+     "text": "In the Brønsted–Lowry theory, an acid is a proton donor."
+    },
+    {
+     "term": "proton acceptor",
+     "text": "A base is a proton acceptor."
+    },
+    {
+     "term": "amphoteric substances",
+     "text": "Such as water, which can act as either an acid or a base."
+    }
+   ],
+   "src": "Brønsted–Lowry theory",
+   "narration": "In 1923, Johannes Nicolaus Brønsted and Thomas Martin Lowry independently proposed a broader definition. In this framework, an acid is a proton donor and a base is a proton acceptor. Ammonia, for example, acts as a base by accepting a proton from water. The theory also introduced amphoteric substances, such as water."
+  },
+  {
+   "type": "bullets",
+   "title": "Lewis theory",
+   "bullets": [
+    {
+     "term": "Lewis acid",
+     "text": "An electron-pair acceptor."
+    },
+    {
+     "term": "Lewis base",
+     "text": "An electron-pair donor."
+    },
+    {
+     "term": "coordinate covalent bonds",
+     "text": "Lewis theory is widely used to describe their formation."
+    }
+   ],
+   "src": "Lewis theory",
+   "narration": "Also in 1923, Gilbert N. Lewis proposed an even more general definition based on electron pairs rather than protons. A Lewis acid is an electron-pair acceptor, while a Lewis base is an electron-pair donor. The definition encompasses reactions that involve no proton transfer at all."
+  },
+  {
+   "type": "bullets",
+   "title": "pH and measurement",
+   "bullets": [
+    {
+     "term": "pH",
+     "text": "A logarithmic scale introduced by Søren Peder Lauritz Sørensen in 1909."
+    },
+    {
+     "term": "neutrality",
+     "text": "Pure water at room temperature has a pH of 7."
+    },
+    {
+     "term": "acidic and basic",
+     "text": "Solutions with a pH below 7 are acidic, while those above 7 are basic or alkaline."
+    }
+   ],
+   "src": "pH and measurement",
+   "narration": "The acidity or basicity of an aqueous solution is commonly expressed as pH. The logarithmic scale was introduced by Søren Peder Lauritz Sørensen in 1909. Pure water at room temperature has a pH of 7, representing neutrality. Solutions with a pH below 7 are acidic."
+  },
+  {
+   "type": "bullets",
+   "title": "Applications",
+   "bullets": [
+    {
+     "term": "Sulfuric acid",
+     "text": "Used in fertilizer production, petroleum refining, and metal processing."
+    },
+    {
+     "term": "Sodium hydroxide",
+     "text": "Employed in soap manufacture, paper production, and aluminum refining."
+    },
+    {
+     "term": "buffer systems",
+     "text": "Maintain blood pH in biology."
+    }
+   ],
+   "src": "Applications",
+   "narration": "Acids and bases are central to numerous industrial and biological processes. Sulfuric acid is used in fertilizer production, petroleum refining, and metal processing. Sodium hydroxide is employed in soap manufacture and paper production. In biology, acids and bases regulate enzyme activity and maintain blood pH through buffer systems."
+  },
+  {
+   "type": "quiz",
+   "question": "The Arrhenius model explained neutralization as the combination of which ions?",
+   "choices": [
+    "hydrogen and hydroxide ions",
+    "protons and electrons",
+    "electron pairs"
+   ],
+   "answer": "Hydrogen and hydroxide ions to form water.",
+   "src": "Arrhenius theory",
+   "narration": "The Arrhenius model explained neutralization as the combination of hydrogen and hydroxide ions to form water. The model was limited to aqueous solutions. The question asks which ions combine during neutralization in this model."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "acids increase hydrogen ion concentration and bases increase hydroxide ion concentration",
+    "Brønsted–Lowry theory defines acids as proton donors and bases as proton acceptors",
+    "the pH scale is logarithmic and expresses the acidity or basicity of aqueous solutions"
+   ],
+   "narration": "Acids and bases are two complementary classes of chemical substances. The Brønsted–Lowry theory defines an acid as a proton donor. Lewis theory defines acids as electron-pair acceptors. The pH scale is logarithmic and expresses the acidity or basicity of an aqueous solution."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:42:40",
+  "tries": 1
+ }
+}

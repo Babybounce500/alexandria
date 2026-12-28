@@ -1,0 +1,172 @@
+{
+ "v": 1,
+ "id": "minerals-and-rocks-moldavite",
+ "title": "Moldavite",
+ "hook": "A green glass born from an asteroid strike fifteen million years ago, moldavite flew hundreds of kilometres before cooling into teardrops and shards.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "fifteen million",
+     "label": "years ago the asteroid struck"
+    },
+    {
+     "value": "twenty-four",
+     "label": "kilometres across the Ries crater"
+    },
+    {
+     "value": "five and a half",
+     "label": "Mohs scale rating"
+    },
+    {
+     "value": "two million",
+     "label": "start of Pleistocene sediment range"
+    },
+    {
+     "value": "eleven thousand",
+     "label": "end of Pleistocene sediment range"
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "How the glass formed",
+   "steps": [
+    {
+     "head": "Impact",
+     "text": "An asteroid struck southern Germany about fifteen million years ago."
+    },
+    {
+     "head": "Melt",
+     "text": "The blast melted sandstone and other surface rock."
+    },
+    {
+     "head": "Eject",
+     "text": "Molten material flew hundreds of kilometres eastward."
+    },
+    {
+     "head": "Cool",
+     "text": "Droplets cooled quickly, trapping bubbles and wrinkling surfaces."
+    }
+   ],
+   "src": "How the glass formed"
+  },
+  {
+   "type": "list",
+   "title": "What the pieces look like",
+   "items": [
+    {
+     "label": "Surfaces",
+     "text": "Often pitted, grooved or sculpted by flight through hot air."
+    },
+    {
+     "label": "Undersides",
+     "text": "May be smooth where they melted against the ground."
+    },
+    {
+     "label": "Shapes",
+     "text": "Spheres, teardrops, discs and irregular fragments, many thinner than a centimetre."
+    },
+    {
+     "label": "Hardness",
+     "text": "Rates about five and a half on the Mohs scale."
+    }
+   ],
+   "src": "What the pieces look like"
+  },
+  {
+   "type": "list",
+   "title": "Where it is found",
+   "items": [
+    {
+     "label": "Main deposits",
+     "text": "Southern Bohemia in the Czech Republic around Besednice, Chlum and Slavče."
+    },
+    {
+     "label": "Smaller occurrences",
+     "text": "Moravia and parts of Austria and Germany near the Ries crater."
+    },
+    {
+     "label": "Search spots",
+     "text": "Ploughed fields and river gravels after rain."
+    },
+    {
+     "label": "Sediment age",
+     "text": "Upper layers of Pleistocene sediments between about two million and eleven thousand years ago."
+    }
+   ],
+   "src": "Where it is found"
+  },
+  {
+   "type": "bullets",
+   "title": "Human use and trade",
+   "bullets": [
+    {
+     "term": "ornaments",
+     "text": "People have shaped moldavite into ornaments since at least the eighteenth century."
+    },
+    {
+     "term": "settings",
+     "text": "Cutters often set it in pendants rather than rings because it is brittle and soft."
+    },
+    {
+     "term": "supply",
+     "text": "The supply is finite, and high-quality pieces have become more expensive as collecting grew."
+    },
+    {
+     "term": "authenticity",
+     "text": "Buyers rely on bubble patterns, surface texture and specific gravity to judge authenticity."
+    }
+   ],
+   "src": "Human use and trade"
+  },
+  {
+   "type": "bullets",
+   "title": "What science says about its origin",
+   "bullets": [
+    {
+     "term": "chemistry",
+     "text": "The glass matches the composition of local Ries target rock."
+    },
+    {
+     "term": "argon-argon dating",
+     "text": "It gives both the crater and the tektites an age of about fourteen point eight million years."
+    },
+    {
+     "term": "Ries connection",
+     "text": "Most researchers now accept that moldavite came from the Ries impact."
+    }
+   ],
+   "src": "What science says about its origin"
+  },
+  {
+   "type": "quiz",
+   "question": "Why do most researchers accept that moldavite came from the Ries impact?",
+   "choices": [
+    "Because its chemistry matches local Ries target rock",
+    "Because it was found in volcanoes",
+    "Because it is softer than quartz",
+    "Because dealers sell it as jewellery"
+   ],
+   "answer": "The glass matches the composition of local Ries target rock, and argon-argon dating gives both the crater and the tektites an age of about fourteen point eight million years.",
+   "src": "What science says about its origin"
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "Moldavite is a green natural glass formed by a meteorite impact about fifteen million years ago.",
+    "Most pieces are found in the Czech Republic, with smaller amounts in Austria and Germany.",
+    "Science links moldavite to the Ries crater through chemistry, age and distribution."
+   ]
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "created": "2026-12-27 19:34:49",
+  "tries": 3
+ }
+}

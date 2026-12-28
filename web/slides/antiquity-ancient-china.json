@@ -1,0 +1,155 @@
+{
+ "v": 1,
+ "id": "antiquity-ancient-china",
+ "title": "Ancient China",
+ "hook": "Ancient China developed along the Yellow River and Yangtze valleys, and its imperial system shaped East Asian political culture for over two millennia.",
+ "slides": [
+  {
+   "type": "keyfacts",
+   "title": "At a glance",
+   "facts": [
+    {
+     "value": "1046",
+     "label": "Zhou overthrew the Shang around 1046 BCE"
+    },
+    {
+     "value": "221",
+     "label": "Qin Shi Huang proclaimed himself the First Emperor"
+    },
+    {
+     "value": "202",
+     "label": "Han dynasty founded by Liu Bang in 202 BCE"
+    }
+   ],
+   "narration": "Ancient China developed along the Yellow River and Yangtze River valleys. The Zhou dynasty overthrew the Shang around 1046 BCE. In 221 BCE the king of Qin proclaimed himself Qin Shi Huang. The Han dynasty was founded by Liu Bang in 202 BCE."
+  },
+  {
+   "type": "bullets",
+   "title": "Early states and dynasties",
+   "bullets": [
+    {
+     "term": "Xia",
+     "text": "Traditional historiography begins with the Xia dynasty, regarded as the first hereditary state."
+    },
+    {
+     "term": "Shang",
+     "text": "The Shang dynasty, centered around Anyang, is the earliest state with written records."
+    },
+    {
+     "term": "Bronze",
+     "text": "Bronze casting reached a high level of sophistication during the Shang."
+    }
+   ],
+   "src": "Early states and dynasties",
+   "narration": "Traditional Chinese historiography begins with the Xia dynasty, regarded as the first hereditary state. The Shang dynasty, centered around Anyang, is the earliest Chinese state supported by written records. Bronze casting reached a high level of sophistication during the Shang."
+  },
+  {
+   "type": "list",
+   "title": "Philosophy and thought",
+   "items": [
+    {
+     "label": "Confucius",
+     "text": "Taught ethics centered on filial piety and ritual propriety."
+    },
+    {
+     "label": "Daoism",
+     "text": "Emphasized harmony with the Dao, naturalness, and non-action."
+    },
+    {
+     "label": "Legalism",
+     "text": "Advocated strict laws, centralized authority, and state control."
+    }
+   ],
+   "src": "Philosophy and thought",
+   "narration": "The political fragmentation of the Eastern Zhou stimulated a flourishing of intellectual activity. Confucius taught ethics centered on filial piety and ritual propriety. Daoism emphasized harmony with the Dao. Legalism advocated strict laws and centralized authority."
+  },
+  {
+   "type": "timeline",
+   "title": "Imperial unification and the Qin",
+   "events": [
+    {
+     "when": "fourth century BCE",
+     "what": "Legalist reforms under Shang Yang in the state of Qin"
+    },
+    {
+     "when": "221 BCE",
+     "what": "The king of Qin proclaimed himself Qin Shi Huang, the First Emperor"
+    },
+    {
+     "when": "206 BCE",
+     "what": "The Qin dynasty collapsed shortly after the emperor's death"
+    }
+   ],
+   "src": "Imperial unification and the Qin",
+   "narration": "The state of Qin implemented Legalist reforms under Shang Yang in the fourth century BCE. In 221 BCE the king of Qin proclaimed himself Qin Shi Huang, the First Emperor. The dynasty collapsed in 206 BCE shortly after the emperor's death."
+  },
+  {
+   "type": "bullets",
+   "title": "Han dynasty and expansion",
+   "bullets": [
+    {
+     "term": "Liu Bang",
+     "text": "The Han dynasty was founded by Liu Bang in 202 BCE."
+    },
+    {
+     "term": "Confucianism",
+     "text": "Han emperors adopted Confucianism as the state ideology."
+    },
+    {
+     "term": "paper",
+     "text": "The invention of paper is traditionally credited to Cai Lun around 105 CE."
+    }
+   ],
+   "src": "Han dynasty and expansion",
+   "narration": "The Han dynasty was founded by Liu Bang in 202 BCE. Han emperors adopted Confucianism as the state ideology while retaining Legalist administrative structures. The invention of paper is traditionally credited to Cai Lun around 105 CE."
+  },
+  {
+   "type": "list",
+   "title": "Society, economy, and culture",
+   "items": [
+    {
+     "label": "Family",
+     "text": "Society was organized around the family, with ancestor worship central to religious life."
+    },
+    {
+     "label": "Taxes",
+     "text": "The state collected taxes in grain, silk, and labor service."
+    },
+    {
+     "label": "Sima Qian",
+     "text": "His Records of the Grand Historian established the format for later dynastic histories."
+    }
+   ],
+   "src": "Society, economy, and culture",
+   "narration": "Ancient Chinese society was organized around the family, with ancestor worship central to religious life. The state collected taxes in grain, silk, and labor service. Sima Qian's Records of the Grand Historian established the format for later dynastic histories."
+  },
+  {
+   "type": "quiz",
+   "question": "Who proclaimed himself Qin Shi Huang?",
+   "choices": [
+    "the king of Qin",
+    "Liu Bang",
+    "Confucius"
+   ],
+   "answer": "In 221 BCE the king of Qin proclaimed himself Qin Shi Huang, the First Emperor.",
+   "src": "Imperial unification and the Qin",
+   "narration": "This question checks the unification under Qin. In 221 BCE the king of Qin proclaimed himself Qin Shi Huang, the First Emperor. The Qin standardized the script, currency, and legal codes across the empire."
+  },
+  {
+   "type": "summary",
+   "title": "Take away",
+   "points": [
+    "The Shang and Zhou dynasties laid the foundations of Chinese states.",
+    "Philosophical schools such as Confucianism shaped the Han state.",
+    "The imperial system established under the Qin and consolidated under the Han shaped East Asian politics."
+   ],
+   "narration": "The Shang and Zhou dynasties laid the foundations of Chinese states. Philosophical schools such as Confucianism shaped the Han state. The imperial system established under the Qin and consolidated under the Han shaped East Asian politics."
+  }
+ ],
+ "generator": {
+  "mode": "ai",
+  "model": "claude-haiku",
+  "created": "2026-12-28 00:15:54",
+  "tries": 1
+ }
+}
