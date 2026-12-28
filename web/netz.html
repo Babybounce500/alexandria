@@ -57,6 +57,26 @@
     </span>
   </div>
 
+  <div class="nz-bar nz-tools" role="group" aria-label="Edge types, export and sharing">
+    <fieldset class="nz-et"><legend>Show connections</legend>
+      <label><input type="checkbox" data-et="m" checked> Mention</label>
+      <label><input type="checkbox" data-et="s" checked> Similarity</label>
+      <label><input type="checkbox" data-et="y" checked> Year/place</label>
+      <label><input type="checkbox" data-et="n" checked> Neighboring domain</label>
+      <label><input type="checkbox" data-et="d" checked> Same domain</label>
+    </fieldset>
+    <span class="nz-exp">
+      <label for="nzx-scope">Export</label>
+      <select id="nzx-scope"><option value="view">current view</option><option value="sel">selected article + neighbors</option><option value="path">current learning path</option></select>
+      <label class="vh" for="nzx-fmt">Format</label>
+      <select id="nzx-fmt"><option value="json">JSON</option><option value="csv">CSV (zip)</option><option value="graphml">GraphML</option><option value="gexf">GEXF</option><option value="cyto">Cytoscape JSON</option><option value="svg">SVG</option><option value="png">PNG</option></select>
+      <button id="nzx-go" type="button" class="nz-btn">Download</button>
+      <button id="nzx-link" type="button" class="nz-btn">Copy link</button>
+      <button id="nzx-cite" type="button" class="nz-btn">Copy citation</button>
+      <span id="nzx-info" class="nz-t" role="status" aria-live="polite"></span>
+    </span>
+  </div>
+
   <div class="nz-grid">
     <section class="nz-stage" aria-label="Network map">
       <canvas id="nz-cv" tabindex="0" role="application" aria-label="Network map of the articles. Arrow keys pan, plus and minus zoom, N and P switch between neighbors, Enter opens the details. A list view is available as an alternative." aria-describedby="nz-hint"></canvas>
@@ -83,8 +103,9 @@
 </main>
 <footer class="fuss">
   <a class="logo" href="../index.html#/"><span>Alexandria</span></a>
-  <p>The network is computed automatically from the article texts (mentions, TF-IDF similarity, domains, years/places). It may contain gaps and false connections.</p>
+  <p>The network is computed automatically from the article texts (mentions, TF-IDF similarity, domains, years/places). It may contain gaps and false connections. Text and data: CC BY-SA 4.0; exports carry the license and the source. Learning-path progress is stored only in your browser.</p>
 </footer>
 <script src="netz.js"></script>
+<script src="netz-export.js"></script>
 </body>
 </html>

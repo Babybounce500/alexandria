@@ -50,7 +50,7 @@
     farFrom: ") is far from ",
     noMatch: "No match",
     paths: "Learning paths",
-    pathsLead: "Computed automatically from the network: short routes between domains. Each step leads to the article and its slides.",
+    pathsLead: "Computed automatically from the network. Topic paths walk through the core articles of one domain, starting at its hub; bridges connect two domains. Each step leads to the article and its slides. Your progress is stored only in this browser.",
     noPaths: "No paths computed yet.",
     steps: " steps",
     back: "Back",
@@ -195,7 +195,7 @@
     G.edges.forEach(function (e) {
       if (!(e[2] & CONTENT)) return;
       var cross = ndom[e[0]] !== ndom[e[1]];
-      GS.edges.push(e[0], e[1], cross ? 60 : 22 + (1 - e[3] / 100) * 40, (0.05 + e[3] / 100 * 0.12) * (cross ? 0.18 : 1));
+      GS.edges.push(e[0], e[1], cross ? 60 : 22 + (1 - e[3] / 100) * 40, (0.05 + e[3] / 100 * 0.12) * (cross ? 0.10 : 1));
     });
     X = GS.x; Y = GS.y;
   }
@@ -204,6 +204,7 @@
   var mode = 'global';      // global | ego
   var ego = null;           // {c, idx[], pos map, S, edges:[a,b,mask,w] (lokal)}
   var view = { s: 1, tx: 0, ty: 0 };
+  var etOn = { m: 1, s: 1, y: 1, n: 1, d: 1 };   // aktive Kantenarten (Filter)
   var sel = -1, hov = -1, domFilter = -1, pathSet = null, pathArr = null, pathNo = -1, pathStep = -1;
   var hops = 2, listMode = false;
   var act = null, pulses = [], running = false, needDraw = true, layoutLeft = 0, raf = 0;
@@ -305,6 +306,7 @@
     for (k = 0; k < EL.length; k++) {
       e = EL[k]; var t = prim(e[2]);
       if (mode === 'global' && t === 'd') continue;
+      if (!etOn[t]) continue;
       groups[t].push(e);
     }
     ['d', 'n', 'y', 's', 'm'].forEach(function (t) {
@@ -359,6 +361,24 @@
       if (i === sel || i === hov) { ctx.globalAlpha = 1; ctx.lineWidth = 2.5; ctx.strokeStyle = i === sel ? COL.warn : COL.acc; ctx.beginPath(); ctx.arc(x, y, r + 4, 0, 6.2832); ctx.stroke(); }
       if (mode === 'ego' || (fset && fset[i]) || (pathSet && pathSet[g]) || i === sel || i === hov) labels.push([i, x, y, r, (i === sel || i === hov) ? 2 : 1]);
       else if (s > 0.9 && ndeg[g] >= Math.max(6, 28 / s)) labels.push([i, x, y, r, 0]);
+    }
+    // Domaenen-Inseln beschriften (nur globale Ansicht, herausgezoomt)
+    if (mode === 'global' && s < 1.6) {
+      var sx = new Float32Array(doms.length), sy = new Float32Array(doms.length), sc = new Uint16Array(doms.length), dl = [];
+      for (i = 0; i < n; i++) { var dd_ = ndom[i]; sx[dd_] += X[i]; sy[dd_] += Y[i]; sc[dd_]++; }
+      for (i = 0; i < doms.length; i++) if (sc[i] >= 3 && (domFilter < 0 || i === domFilter)) dl.push([i, sx[i] / sc[i] * s + tx, sy[i] / sc[i] * s + ty, doms[i].c]);
+      dl.sort(function (a, b) { return b[3] - a[3]; });
+      ctx.font = '600 ' + Math.round(11 + Math.min(4, s * 2)) + 'px system-ui,Segoe UI,sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      var docc = [];
+      for (i = 0; i < dl.length && i < 36; i++) {
+        var D_ = dl[i], nm = doms[D_[0]].n.toUpperCase(); if (nm.length > 30) nm = nm.slice(0, 29) + '\u2026';
+        var dw = ctx.measureText(nm).width; if (D_[1] < -dw || D_[2] < 0 || D_[1] > W + dw || D_[2] > Hh) continue;
+        var dh = false; for (k = 0; k < docc.length; k++) { var q = docc[k]; if (D_[1] - dw / 2 < q[2] && D_[1] + dw / 2 > q[0] && D_[2] - 10 < q[3] && D_[2] + 10 > q[1]) { dh = true; break; } }
+        if (dh) continue; docc.push([D_[1] - dw / 2, D_[2] - 8, D_[1] + dw / 2, D_[2] + 8]);
+        ctx.lineWidth = 4; ctx.strokeStyle = COL.bg; ctx.globalAlpha = .8; ctx.strokeText(nm, D_[1], D_[2]);
+        ctx.globalAlpha = .7; ctx.fillStyle = COL.text; ctx.fillText(nm, D_[1], D_[2]);
+      }
+      ctx.textAlign = 'start';
     }
     // Beschriftung (einfache Kollisionsvermeidung)
     ctx.globalAlpha = 1; ctx.font = (mode === 'ego' ? '12px ' : '11px ') + 'system-ui,Segoe UI,sans-serif'; ctx.textBaseline = 'middle';
@@ -684,29 +704,65 @@
   }
 
   // ---------- Lernpfade ----------
+  var pathQ = '', pathKind = '', PKEY = 'alex-netz-paths-v1';
+  function pgLoad() { try { return JSON.parse(localStorage.getItem(PKEY)) || {}; } catch (e) { return {}; } }
+  function pgSave(o) { try { localStorage.setItem(PKEY, JSON.stringify(o)); } catch (e) { } }
+  function pgDone(pt) { var o = pgLoad()[pt.id] || {}; var c = 0; pt.steps.forEach(function (id) { if (o[id]) c++; }); return c; }
+  function pgMark(pt, id) { var o = pgLoad(); o[pt.id] = o[pt.id] || {}; o[pt.id][id] = 1; pgSave(o); }
+  function pathUrl(pt, i) { return location.origin + location.pathname + '?path=' + encodeURIComponent(pt.id) + (i > 0 ? '&step=' + (i + 1) : ''); }
+  function copyText(t, ok) { try { navigator.clipboard.writeText(t).then(function () { say(ok); }, function () { say(t); }); } catch (e) { say(t); } }
+  function fillPathList() {
+    var ul = $('nz-plistwrap'); if (!ul) return; clear(ul);
+    var q = pathQ.trim().toLowerCase(), shown = 0, doneAll = pgLoad();
+    G.paths.forEach(function (pt, k) {
+      if (pathKind && (pt.k || 'b') !== pathKind) return;
+      if (q && pt.t.toLowerCase().indexOf(q) < 0) return;
+      shown++;
+      var dn_ = pgDone(pt), tot = pt.steps.length;
+      var meta = [h('b', { text: tot + T.steps })];
+      if (pt.m) meta.push(document.createTextNode(' · ' + pt.m + ' min'));
+      if (dn_) meta.push(document.createTextNode(' · ' + dn_ + '/' + tot + ' done'));
+      var b = h('button', { type: 'button', 'data-path': pt.id, 'aria-current': k === pathNo ? 'true' : null }, [h('span', { class: 'nz-t', text: pt.t }), h('span', { class: 'nz-b' }, meta)]);
+      b.addEventListener('click', function () { openPath(k); });
+      ul.appendChild(h('li', null, b));
+    });
+    if (!shown) ul.appendChild(h('li', { class: 'nz-t', text: T.noMatch }));
+  }
   function renderPaths() {
     var p = $('pan-p'); clear(p);
     p.appendChild(h('h2', { text: T.paths }));
     p.appendChild(h('p', { text: T.pathsLead }));
     if (!G.paths.length) { p.appendChild(h('p', { text: T.noPaths })); return; }
-    var ul = h('ul', { class: 'nz-plist' });
-    G.paths.forEach(function (pt, k) {
-      var b = h('button', { type: 'button', 'data-path': pt.id, 'aria-current': k === pathNo ? 'true' : null }, [h('span', { class: 'nz-t', text: pt.t }), h('span', { class: 'nz-b' }, h('b', { text: pt.steps.length + T.steps }))]);
-      b.addEventListener('click', function () { openPath(k); });
-      ul.appendChild(h('li', null, b));
-    });
-    p.appendChild(ul);
+    var bar = h('div', { class: 'nz-acts' });
+    var qi = h('input', { type: 'search', class: 'nz-pq', placeholder: 'Filter paths…', 'aria-label': 'Filter learning paths', value: pathQ });
+    qi.addEventListener('input', function () { pathQ = qi.value; fillPathList(); });
+    var sel_ = h('select', { class: 'nz-pk', 'aria-label': 'Path type' }, [h('option', { value: '', text: 'All paths' }), h('option', { value: 'd', text: 'Topic paths (per domain)' }), h('option', { value: 'b', text: 'Bridges between domains' })]);
+    sel_.value = pathKind; sel_.addEventListener('change', function () { pathKind = sel_.value; fillPathList(); });
+    bar.appendChild(qi); bar.appendChild(sel_); p.appendChild(bar);
+    p.appendChild(h('ul', { class: 'nz-plist', id: 'nz-plistwrap' }));
+    fillPathList();
     if (pathNo >= 0) {
-      var pt = G.paths[pathNo];
+      var pt = G.paths[pathNo], done = pgLoad()[pt.id] || {}, dc = pgDone(pt);
       p.appendChild(h('h3', { text: pt.t }));
+      p.appendChild(h('p', { class: 'nz-t', text: pt.steps.length + T.steps + (pt.m ? ' · about ' + pt.m + ' min reading' : '') + ' · ' + dc + ' of ' + pt.steps.length + ' visited' }));
+      p.appendChild(h('progress', { max: String(pt.steps.length), value: String(dc), 'aria-label': 'Path progress' }));
       var nav = h('div', { class: 'nz-acts' });
       var bp = h('button', { type: 'button', class: 'nz-btn nz-pprev', text: T.back }), bn = h('button', { type: 'button', class: 'nz-btn nz-hot nz-pnext', text: T.next });
       bp.addEventListener('click', function () { goStep(pathStep - 1); }); bn.addEventListener('click', function () { goStep(pathStep + 1); });
       nav.appendChild(bp); nav.appendChild(h('span', { class: 'nz-pill nz-pcount', text: T.stepWord + (pathStep + 1) + T.of2 + pt.steps.length })); nav.appendChild(bn); p.appendChild(nav);
+      var ac = h('div', { class: 'nz-acts' });
+      var bs = h('button', { type: 'button', class: 'nz-btn', text: 'Copy link' }), bl = h('button', { type: 'button', class: 'nz-btn', text: 'Copy as list' }), br = h('button', { type: 'button', class: 'nz-btn', text: 'Reset progress' });
+      bs.addEventListener('click', function () { copyText(pathUrl(pt, pathStep), 'Link copied'); });
+      bl.addEventListener('click', function () {
+        var base = location.origin + location.pathname.replace(/[^\/]*$/, '');
+        copyText(pt.t + '\n' + pt.steps.map(function (id, i) { var g = idIdx[id]; return (i + 1) + '. ' + (g === undefined ? id : ntitle[g]) + ' - ' + base + HREF_A(id); }).join('\n') + '\nAlexandria Knowledge network (as of ' + (G.built || '') + '), text CC BY-SA 4.0', 'List copied');
+      });
+      br.addEventListener('click', function () { var o = pgLoad(); delete o[pt.id]; pgSave(o); renderPaths(); });
+      ac.appendChild(bs); ac.appendChild(bl); ac.appendChild(br); p.appendChild(ac);
       var ol = h('ol', { class: 'nz-psteps' });
       pt.steps.forEach(function (id, i) {
         var g = idIdx[id]; if (g === undefined) return;
-        var b = h('button', { type: 'button', 'data-id': id, 'aria-current': i === pathStep ? 'true' : null }, [dotEl(g), h('span', { class: 'nz-t', text: ntitle[g] })]);
+        var b = h('button', { type: 'button', 'data-id': id, 'aria-current': i === pathStep ? 'true' : null }, [dotEl(g), h('span', { class: 'nz-t', text: (done[id] ? '\u2713 ' : '') + ntitle[g] })]);
         b.addEventListener('click', function () { goStep(i); });
         ol.appendChild(h('li', { class: 'nz-step' + (i === pathStep ? ' on' : '') }, [h('span', { class: 'n', text: String(i + 1) }), b,
           h('span', { class: 'lnk' }, [h('a', { href: HREF_A(id), text: T.article }), h('a', { href: HREF_S(id), text: T.slides }), h('span', { class: 'nz-t', text: doms[ndom[g]].n })])]));
@@ -714,18 +770,19 @@
       p.appendChild(ol);
     }
   }
-  function openPath(k) {
+  function openPath(k, step) {
     pathNo = k; var pt = G.paths[k];
     if (mode === 'ego') { mode = 'global'; ego = null; $('nz-hops').hidden = true; $('nz-dom').disabled = false; }
     $('nz-dom').value = ''; domFilter = -1;
     pathArr = pt.steps.map(function (id) { return idIdx[id]; }).filter(function (x) { return x !== undefined; });
     pathSet = {}; pathArr.forEach(function (g) { pathSet[g] = 1; });
     fitTo(pathArr); view.s = Math.min(view.s, 3);
-    goStep(0); say(T.pathSay + pt.t);
+    var first = step !== undefined ? step : Math.max(0, pt.steps.findIndex(function (id) { return !((pgLoad()[pt.id] || {})[id]); }));
+    goStep(first < 0 ? 0 : first); say(T.pathSay + pt.t);
   }
   function goStep(i) {
-    if (pathNo < 0) return; var m = G.paths[pathNo].steps.length; i = Math.max(0, Math.min(m - 1, i)); pathStep = i;
-    var g = idIdx[G.paths[pathNo].steps[i]]; sel = g; activate(g);
+    if (pathNo < 0) return; var pt = G.paths[pathNo], m = pt.steps.length; i = Math.max(0, Math.min(m - 1, i)); pathStep = i;
+    var g = idIdx[pt.steps[i]]; sel = g; activate(g); pgMark(pt, pt.steps[i]);
     renderDetail(); renderPaths(); if (!inView(g)) centerOn(g); dirty(); say(T.stepWord + (i + 1) + T.of2 + m + ': ' + ntitle[g]);
     if (listMode) renderList();
   }
@@ -751,9 +808,13 @@
   // ---------- Start ----------
   function applyUrl() {
     var q = new URLSearchParams(location.search), id = q.get('id'), tab = q.get('tab');
+    var kq = q.get('k'); etOn = { m: 1, s: 1, y: 1, n: 1, d: 1 }; if (kq) { etOn = { m: 0, s: 0, y: 0, n: 0, d: 0 }; kq.split(',').forEach(function (c) { if (c in etOn) etOn[c] = 1; }); }
+    document.querySelectorAll('[data-et]').forEach(function (b) { b.checked = !!etOn[b.getAttribute('data-et')]; });
     hops = q.get('hops') === '1' ? 1 : 2; $('nz-hops').textContent = hops + (hops === 1 ? T.hop : T.hops); $('nz-hops').setAttribute('aria-pressed', hops === 2 ? 'true' : 'false');
     if (id && idIdx[id] !== undefined) openEgo(id, true); else openGlobal(true);
     setTab(tab === 'p' || tab === 'q' ? tab : 'd');
+    var dq = q.get('dom'); if (dq && mode === 'global') { var di = -1; doms.forEach(function (d, i) { if (d.s === dq) di = i; }); if (di >= 0) { $('nz-dom').value = String(di); setDomain(di); } }
+    var pq_ = q.get('path'); if (pq_) { var pk = -1; G.paths.forEach(function (x, ii) { if (x.id === pq_) pk = ii; }); if (pk >= 0) { var st = parseInt(q.get('step'), 10); setTab('p'); openPath(pk, st > 0 ? st - 1 : undefined); } }
   }
   function init(g) {
     build(g); readColors();
@@ -774,11 +835,14 @@
     $('nz-hops').addEventListener('click', function () { hops = hops === 2 ? 1 : 2; this.textContent = hops + (hops === 1 ? T.hop : T.hops); this.setAttribute('aria-pressed', hops === 2 ? 'true' : 'false'); openEgo(nid[ego.c]); });
     $('nz-listbtn').addEventListener('click', function () { setList(!listMode); });
     $('nz-dom').addEventListener('change', function () { setDomain(this.value === '' ? -1 : +this.value); });
+    document.querySelectorAll('[data-et]').forEach(function (b) { b.addEventListener('change', function () { etOn[b.getAttribute('data-et')] = b.checked ? 1 : 0; dirty(); }); });
     $('nz-zin').addEventListener('click', function () { zoomAt(1.3, W / 2, Hh / 2); });
     $('nz-zout').addEventListener('click', function () { zoomAt(1 / 1.3, W / 2, Hh / 2); });
     $('nz-zfit').addEventListener('click', function () { fitTo(); });
     window.addEventListener('popstate', function () { applyUrl(); });
-    window.__netz = { ready: true, n: n, mode: function () { return mode; }, sel: function () { return sel >= 0 ? nid[gi(sel)] : null; },
+    window.__netz = { ready: true, n: n,
+      data: function () { return { G: G, n: n, nid: nid, ntitle: ntitle, ndom: ndom, ndeg: ndeg, doms: doms, X: px(), Y: py(), view: view, W: W, Hh: Hh, mode: mode, ego: ego, selId: sel >= 0 ? nid[gi(sel)] : null, domFilter: domFilter, pathArr: pathArr, etOn: etOn, hops: hops, cv: cv, COL: COL, gi: gi, li: li, curN: curN, nodeColor: nodeColor }; },
+      share: function () { var q = new URLSearchParams(); if (mode === 'ego' && ego) q.set('id', nid[gi(0)]); if (mode === 'ego') q.set('hops', String(hops)); if (domFilter >= 0) q.set('dom', doms[domFilter].s); var k = Object.keys(etOn).filter(function (c) { return etOn[c]; }); if (k.length && k.length < 5) q.set('k', k.join(',')); var qs = q.toString(); return location.origin + location.pathname + (qs ? '?' + qs : ''); }, mode: function () { return mode; }, sel: function () { return sel >= 0 ? nid[gi(sel)] : null; },
       screen: function (id) { var l = li(idIdx[id]); if (l < 0) return null; var r = cv.getBoundingClientRect(); return { x: r.left + px()[l] * view.s + view.tx, y: r.top + py()[l] * view.s + view.ty }; },
       top: function () { var b = 0; for (var i = 1; i < n; i++) if (ndeg[i] > ndeg[b]) b = i; return nid[b]; } };
   }

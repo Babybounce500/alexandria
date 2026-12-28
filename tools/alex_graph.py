@@ -265,6 +265,8 @@ def main():
     print('Kanten gesamt:', len(edges), ' mittlerer Grad (inhaltlich): %.1f' % (sum(deg) / n))
 
     # ---- Pfade ----
+    dn = {a['d']: a['dn'] for a in arts}
+    dix = {d: i for i, d in enumerate(doms)}
     def dijkstra(src):
         dist = {src: 0.0}; prev = {}
         pq = [(0.0, src)]
@@ -306,16 +308,47 @@ def main():
         if len(set(p) & seen) > len(p) // 2: continue
         chosen.append(p); used[da] += 1; used[db] += 1; seen |= set(p)
         if len(chosen) >= args.paths: break
-    paths = [{'id': 'p%02d' % (k + 1), 't': arts[p[0]]['t'] + ' \u2192 ' + arts[p[-1]]['t'], 'steps': [arts[x]['id'] for x in p]}
+    paths = [{'id': 'p%02d' % (k + 1), 'k': 'b', 't': arts[p[0]]['t'] + ' \u2192 ' + arts[p[-1]]['t'], 'steps': [arts[x]['id'] for x in p],
+              'm': round(sum(arts[x]['w'] for x in p) / 200.0)}
              for k, p in enumerate(chosen)]
-    print('Lernpfade:', len(paths))
+    nb_ = len(paths)
+    # Themenpfade je Domaene: vom Knotenpunkt (Ueberblick) aus Schritt fuer Schritt zum engsten Nachbarn (Prim-artig)
+    dpaths = []
+    for d in doms:
+        mem = members[d]
+        if len(mem) < 5: continue
+        ms = set(mem)
+        cur = [max(mem, key=lambda i: (deg[i], arts[i]['w']))]
+        inpath = set(cur)
+        while len(cur) < 7:
+            best, bw = None, 0.0
+            for u in cur:
+                for v, _, w in adj[u]:
+                    if v in ms and v not in inpath:
+                        sc_ = w + 0.00005 * deg[v]
+                        if sc_ > bw: best, bw = v, sc_
+            if best is None: break
+            cur.append(best); inpath.add(best)
+        if len(cur) < 4: continue
+        dpaths.append({'id': 'd-' + d[:40], 'k': 'd', 'dom': dix[d], 't': dn[d] + ' \u2013 core topics', 'steps': [arts[x]['id'] for x in cur],
+                       'm': round(sum(arts[x]['w'] for x in cur) / 200.0)})
+    dpaths.sort(key=lambda x: x['t'].lower())
+    paths += dpaths
+    print('Lernpfade:', nb_, 'Bruecken +', len(dpaths), 'Themenpfade')
 
     # ---- Ausgabe ----
     hue = domain_hues(doms)
     dn = {a['d']: a['dn'] for a in arts}
     domains = [{'s': d, 'n': dn[d], 'h': hue[d], 'c': len(members[d]), 'hub': arts[hub[d]]['id'],
                 'nb': [dix[x] for x in neighbors[d]]} for d in doms]
-    nodes = [[a['id'], a['t'], dix[a['d']], deg[i], a['w']] for i, a in enumerate(arts)]
+    tcount = Counter(a['t'].strip().lower() for a in arts)   # doppelte Titel eindeutig machen (Anzeigename mit Domaene)
+    def disp(a):
+        t = a['t']
+        if tcount[t.strip().lower()] == 1: return t
+        same = [b for b in arts if b['t'].strip().lower() == t.strip().lower() and b['d'] == a['d']]
+        if len(same) == 1: return t + ' (' + a['dn'] + ')'
+        return t + (' (overview)' if a['w'] <= min(b['w'] for b in same) else ' (in depth)')   # gleicher Titel in derselben Domaene
+    nodes = [[a['id'], disp(a), dix[a['d']], deg[i], a['w']] for i, a in enumerate(arts)]
     back = {}
     for j, src in mention_from.items():
         back[arts[j]['id']] = [arts[i]['id'] for i in sorted(src, key=lambda i: -deg[i])[:30]]

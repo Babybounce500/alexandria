@@ -74,3 +74,9 @@
 @media (max-width:980px){.nz-grid{grid-template-columns:minmax(0,1fr)}.nz-stage{height:clamp(380px,62dvh,640px)}.nz-side{max-height:none}.nz-pan{overflow:visible}}
 @media (max-width:640px){.nz-lead{display:none}.nz-head h1{font-size:28px}.nz-zoom{margin-left:0}.nz-bar{gap:6px}.nz-btn{padding:0 10px}.nz-lead{font-size:14px}.nz-legend{font-size:10.5px;gap:2px 8px}.nz-legend i{width:12px}.nz{padding-top:10px}}
 @media (prefers-reduced-motion:reduce){.nz-btn,.nz-sr button{transition:none}}
+
+.nz-pq{flex:1 1 140px;min-width:0;padding:6px 8px}.nz-pk{padding:6px}
+#pan-p progress{width:100%;height:8px;accent-color:var(--akzent)}
+.nz-plist{max-height:260px;overflow:auto}
+@media (pointer:coarse){#nz-cv{touch-action:pan-y}}
+.nz-tools{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:8px 0}.nz-et{border:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px}.nz-et legend{float:left;margin-right:8px;color:var(--gedaempft)}.nz-exp{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px}
