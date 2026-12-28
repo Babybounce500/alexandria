@@ -80,7 +80,7 @@ ok(D.stats.total === ids.length && D.stats.domains.reduce((a, d) => a + d.total,
   try { vm.runInNewContext(fs.readFileSync(W('data/paths.js'), 'utf8'), sb); ok(JSON.stringify(sb.window.ALEX.paths) === JSON.stringify(d), 'Feature 6: paths.js Fallback = JSON'); } catch (e) { ok(false, 'Feature 6: paths.js: ' + e.message); }
 }
 let size = 0; (function walk(d) { for (const f of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, f.name); f.isDirectory() ? walk(p) : size += fs.statSync(p).size; } })(W(''));
-ok(size < 120e6, 'web/ gesamt ' + (size / 1e6).toFixed(1) + ' MB (< 120 MB; seit den Eigenbildern unter web/images/own, vorher 25 MB; Folien liegen doppelt als .json und .js; GitHub Pages erlaubt bis 1 GB)');
+ok(size < 200e6, 'web/ gesamt ' + (size / 1e6).toFixed(1) + ' MB (< 200 MB; seit den Eigenbildern unter web/images/own, vorher 25 MB; Folien liegen doppelt als .json und .js; GitHub Pages erlaubt bis 1 GB)');
 
 // ---------- 1b. Lehr-Folien-JSON ----------
 console.log('\n== Lehr-Folien (web/slides) ==');

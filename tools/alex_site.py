@@ -158,6 +158,12 @@ def change_entry(a, dt, kind):
 
 def main():
     cat = load(os.path.join(ROOT, 'catalog.json'))
+    # Optional curated build: ALEX_PUBLISH_IDS = text file with one article id per line. Drafts that are not listed stay out of the site.
+    allow_file = os.environ.get('ALEX_PUBLISH_IDS', '').strip()
+    if allow_file:
+        allow = set(open(allow_file, encoding='utf-8').read().split())
+        cat = [c for c in cat if c['status'] == 'planned' or c['id'] in allow]
+        print('curated build:', len(allow), 'ids allowed')
     ids = [c['id'] for c in cat]
     assert len(ids) == len(set(ids)), 'duplicate ids'
     # domain slug from works dir

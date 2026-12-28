@@ -79,6 +79,7 @@
     if (!current) current = list[0] || null;
     if (!current) { root.appendChild(el('p', { class: 'meta', text: T.empty })); return; }
     var c = current, s = stateFor(c.id);
+    root.setAttribute('data-card-id', c.id);
     root.appendChild(el('p', { 'class': 'augenbraue', text: c.domain + ' · ' + (c.kind === 'glossary' ? T.glossary : T.keyfacts) }));
     root.appendChild(el('h2', { 'class': 'card-question', text: c.question }));
     var answer = el('div', { 'class': 'card-answer', hidden: !answerVisible }, el('p', { text: c.answer }));
