@@ -1082,14 +1082,16 @@
     function show(node) { if (shown.parentNode === body) body.replaceChild(node, shown); shown = node; }
     btn.addEventListener('click', function () {
       var lang = sel.value; btn.disabled = true; status.textContent = 'Translating to ' + lang + ' ...';
-      fetch(TRANSLATE_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ article_id: a.id, lang: TR_CODES[lang] }) })
+      var pre = TR_CODES[lang] === 'de' ? fetch(BASE + 'tr/de/' + encodeURIComponent(a.id) + '.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }) : Promise.resolve(null);
+      var fixed = false;
+      pre.then(function (st) { if (st && typeof st.md === 'string') { fixed = true; return { ok: true, status: 200, json: function () { return Promise.resolve({ md: st.md, cached: true, stored: true }); } }; } return fetch(TRANSLATE_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ article_id: a.id, lang: TR_CODES[lang] }) }); })
         .then(function (r) { if (r.status === 429) throw new Error('Too many requests, please try again later.'); if (r.status === 404) throw new Error('This article cannot be translated yet.'); if (!r.ok) throw new Error('Translation is unavailable right now.'); return r.json(); })
         .then(function (j) {
           if (!j || typeof j.md !== 'string') throw new Error('Unexpected answer.');
           j.text = j.md; cur = { lang: lang, text: j.text };
           var tn = el('div', { class: 'tr-text' }); tn.appendChild(renderMarkdown(j.text, ctx).node); tn.setAttribute('lang', lang === 'Chinese' ? 'zh' : lang === 'Japanese' ? 'ja' : lang === 'Arabic' ? 'ar' : '');
-          show(tn); banner.textContent = 'Machine translation (' + lang + '). It may contain errors; the English article is the reference.';
-          banner.hidden = false; exp.hidden = false; back.hidden = false; status.textContent = j.cached ? 'Loaded from cache.' : 'Done.';
+          show(tn); banner.textContent = fixed ? 'AI-written German version based on the English article (rewritten for clarity, not a literal translation). It may contain errors; the English article is the reference.' : 'Machine translation (' + lang + '). It may contain errors; the English article is the reference.';
+          banner.hidden = false; exp.hidden = false; back.hidden = false; status.textContent = j.stored ? 'Done.' : j.cached ? 'Loaded from cache.' : 'Done.';
         })
         .catch(function (e) { status.textContent = e && e.message ? e.message : 'Translation failed.'; })
         .then(function () { btn.disabled = false; });
