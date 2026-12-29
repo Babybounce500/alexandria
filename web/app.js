@@ -1102,7 +1102,10 @@
       downloadText(a.t.replace(/[^\w-]+/g, '-').toLowerCase() + '.' + cur.lang.toLowerCase() + '.md', 'text/markdown;charset=utf-8',
         '# ' + a.t + '\n\n> Machine translation (' + cur.lang + ') of an Alexandria article. The English original is the reference.\n\n' + cur.text + '\n');
     });
-    return el('div', { class: 'knopf-reihe translate-row' }, sel, btn, back, exp, status, banner);
+    var deBtn = el('button', { type: 'button', class: 'knopf knopf-zweit', id: 'tr-de', text: 'Auf Deutsch lesen', hidden: 'hidden', lang: 'de' });
+    deBtn.addEventListener('click', function () { sel.value = 'German'; btn.click(); });
+    fetch(BASE + 'tr/de/' + encodeURIComponent(a.id) + '.json', { method: 'HEAD' }).then(function (r) { if (r.ok) deBtn.hidden = false; }).catch(function () {});
+    return el('div', { class: 'knopf-reihe translate-row' }, deBtn, sel, btn, back, exp, status, banner);
   }
 
   function viewArticle(id) {
