@@ -39,8 +39,8 @@
     loadErr: "Could not load data: ",
     loadErrHint: ". Please run tools/alex_site.py.",
     qb2: "AI review",
-    sensitive: "Sensitive",
-    sensitiveTip: "Sensitive area: needs human review",
+    sensitive: "Sensitive \u00b7 Caution",
+    sensitiveTip: "Sensitive topic: raw AI draft, not reviewed by humans",
     openChecks: "Open fact checks",
     moreTopics: "More topics",
     minShort: " min",
@@ -103,7 +103,7 @@
     of: " of ",
     domainsSfx: " domains",
     domainEyebrow: "Domain",
-    sensDomainNote: ". Sensitive area: human review required.",
+    sensDomainNote: ". Sensitive area, use with caution: AI drafts not reviewed by humans.",
     articlesCap: "Articles",
     subtopics: "Subtopics",
     startHere: "Start here",
@@ -125,11 +125,11 @@
     factCheckTip: "Automated comparison against web search (AI-assisted)",
     factsFixed: "Facts corrected",
     factsFixedTip: "Statements were corrected after the fact check",
-    sensTipFull: "Religion, law, medicine or finance: 100 % human review planned",
+    sensTipFull: "Sensitive topic (for example religion, medicine, law, finance or conflict): raw AI draft, not reviewed by humans",
     verifyTip: "Flagged statements could not be confirmed",
     noticeStrong: "AI-generated, not approved by humans. ",
     noticeText: "This text was written by a language model and has not been reviewed by humans. Mistakes are possible",
-    noticeSens: "; please do not use it for medical, legal, financial or religious decisions.",
+    noticeSens: ". Caution, sensitive topic: statements may be wrong, one-sided or incomplete. Do not use it for medical, legal, financial or religious decisions; check reliable sources.",
     slidesBtnTip: "Read the article as slides (key S)",
     readAsSlides: "Read as slides ",
     toc: "Table of contents",
@@ -564,6 +564,51 @@
       if (matched) { frag.appendChild(document.createTextNode(text.slice(last))); n.parentNode.replaceChild(frag, n); }
     });
   }
+  /* wikilinks:start  Erstes Vorkommen eines Wortes mit eigenem Artikel wird verlinkt. */
+  var WL_STOP = ' time set work form state group order field power light point line case part system model value number term type use area base mass force change process study method result example history world life water energy space level rate code data function structure theory practice century modern ancient early late north south east west people man woman city country language music art book name word day year other bond current charge cell class key tree map play game test control design style market right law kilometre kilometres metre metres mathematics literature human dialogue festival debate management communications communication artist artists scaffolding instrumental internet insurance '.split(' ');
+  function wikiMatches(text, titleMap, a, used, norm) {
+    var toks = [], re = /[\p{L}\p{N}][\p{L}\p{N}'’\-]*/gu, m, out = [];
+    while ((m = re.exec(text))) toks.push([m.index, m.index + m[0].length]);
+    var near = {}; (a.rel || []).forEach(function (r) { near[r.id] = 1; });
+    for (var i = 0; i < toks.length; i++) {
+      for (var n = Math.min(6, toks.length - i); n > 0; n--) {
+        var from = toks[i][0], to = toks[i + n - 1][1], raw = text.slice(from, to), key = norm(raw).replace(/\s+/g, ' ');
+        var list = titleMap[key] || (/[^s]s$/.test(key) ? titleMap[key.slice(0, -1)] : null);
+        if (!list) continue;
+        var same = list.filter(function (x) { return x.d === a.d || near[x.id]; }), hit = same[0] || (list.length === 1 ? list[0] : null);
+        if (!hit || hit.id === a.id || used[hit.id] || norm(hit.t) === norm(a.t)) break;
+        if (n === 1) {
+          if (raw.length < 4 || WL_STOP.indexOf(key) >= 0 || WL_STOP.indexOf(key.replace(/s$/, '')) >= 0) break;
+          if (!same.length && raw.length < 8) break;   /* kurze Einzelwörter nur im selben Gebiet */
+        }
+        used[hit.id] = 1; out.push([from, to, hit.id]); i += n - 1; break;
+      }
+    }
+    return out;
+  }
+  /* wikilinks:end */
+  function linkArticleTerms(root, a) {
+    if (!APP.titleMap) return;
+    var used = {}, nodes = [], walker = document.createTreeWalker(root, 4, null), count = 0;
+    while (walker.nextNode()) {
+      var node = walker.currentNode, p = node.parentNode, skip = false;
+      while (p && p !== root) { if (/^(A|H[1-6]|CODE|PRE|SCRIPT|STYLE|BUTTON|TEXTAREA)$/.test(p.tagName)) { skip = true; break; } p = p.parentNode; }
+      if (!skip && node.nodeValue) nodes.push(node);
+    }
+    nodes.forEach(function (node) {
+      if (count >= 40) return;
+      var text = node.nodeValue, found = wikiMatches(text, APP.titleMap, a, used, window.AlexSearch.norm), last = 0;
+      if (!found.length) return;
+      var frag = document.createDocumentFragment();
+      found.forEach(function (f) {
+        frag.appendChild(document.createTextNode(text.slice(last, f[0])));
+        frag.appendChild(el('a', { href: '#/a/' + f[2], class: 'wikilink', text: text.slice(f[0], f[1]), title: APP.byId[f[2]].t }));
+        last = f[1]; count++;
+      });
+      frag.appendChild(document.createTextNode(text.slice(last)));
+      node.parentNode.replaceChild(frag, node);
+    });
+  }
   function inline(str, ctx) {
     var out = [], re = /(`[^`\n]+`)|(\*\*[^*\n]+\*\*)|(\*[^*\n]+\*)|((?<![\w])_[^_\n]+_(?![\w]))|(\[[^\]\n]+\]\([^)\s]+\))|(\[VERIFY\])/g, last = 0, m;
     while ((m = re.exec(str))) {
@@ -706,7 +751,6 @@
   }
 
   // ---------- design helpers (Kursstil) ----------
-  var AIC = 'https://babybounce500.github.io/ai-course-en-preview/';
   var HUE = { 'artificial-intelligence': 172, 'antiquity': 38, 'middle-ages': 22, 'crafts-and-trades': 12, 'medieval-and-ancient-technology': 48, 'catholicism': 285, 'religions-and-philosophy': 265,
     'mathematics': 228, 'physics': 205, 'chemistry': 188, 'biology-and-nature': 138, 'earth-and-space': 215, 'medicine-and-health': 350, 'engineering-and-technology': 28, 'computing-and-programming': 155,
     'economics-finance-business': 95, 'law-and-politics': 250, 'languages-and-linguistics': 318, 'literature-and-arts': 300, 'music': 332, 'food-farming-and-home': 110, 'geography-and-cultures': 62,
@@ -779,7 +823,7 @@
     nav.appendChild(el('div', { class: 'navtop' }, el('span', { class: 'navtitle', text: 'Navigation' }),
       el('button', { id: 'navclose', class: 'icon', type: 'button', 'aria-label': T.navClose, onclick: function () { closeNav(); $('#burger').focus(); } }, svgIcon('<path d="M6 6l12 12M18 6L6 18"/>'))));
     nav.appendChild(el('div', { class: 'navhead' }, A('#/', T.home, null, { 'data-nav': 'home' }), A('#/domains', T.domains, null, { 'data-nav': 'domains' }),
-      A('#/stats', T.statistics, null, { 'data-nav': 'stats' }), A('#/search?q=', T.search, null, { 'data-nav': 'search' }), A(AIC, 'AI Course ↗', null, { rel: 'noopener' })));
+      A('#/stats', T.statistics, null, { 'data-nav': 'stats' }), A('#/search?q=', T.search, null, { 'data-nav': 'search' }), A('https://babybounce500.github.io/alexandria-apps/', 'Code ↗', null, { rel: 'noopener' })));
     nav.appendChild(el('h2', { class: 'navh', text: T.knowledgeTree }));
     var ul = el('ul', { class: 'tree', role: 'tree', 'aria-label': T.domainsAria });
     APP.tree.forEach(function (d) {
@@ -1146,6 +1190,7 @@
       var layout = el('div', { class: 'alayout' });
       var body = el('div', { class: 'abody' });
       var aim = imgFor(id); if (aim) body.appendChild(articleFigure(aim, a.t));
+      linkArticleTerms(r.node, a);
       linkGlossaryTerms(r.node, APP.glossary && APP.glossary.items);
       var origWrap = el('div', { class: 'tr-orig' }); origWrap.appendChild(r.node); body.appendChild(origWrap);   // fragment -> element, so Translate can swap it
       var trBox = translateControls(a, ctx, origWrap, body);
