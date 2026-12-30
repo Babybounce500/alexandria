@@ -9,20 +9,24 @@
    "title": "Buffer overflow protection basics",
    "facts": [
     {
-     "value": "stop a program from writing data past the…",
-     "label": "what it does"
+     "value": "prevent buffer overflow",
+     "label": "what it does",
+     "full": "stop a program from writing data past the…"
     },
     {
-     "value": "extra bytes spill into neighbouring memory and can…",
-     "label": "what happens"
+     "value": "Buffer overflow",
+     "label": "what happens",
+     "full": "extra bytes spill into neighbouring memory and can…"
     },
     {
-     "value": "attackers use this to redirect execution to their…",
-     "label": "attacker goal"
+     "value": "execution redirection",
+     "label": "attacker goal",
+     "full": "attackers use this to redirect execution to their…"
     },
     {
-     "value": "defences arrange memory so that overwriting it either…",
-     "label": "how defences work"
+     "value": "Memory layout prevents overwrite",
+     "label": "how defences work",
+     "full": "defences arrange memory so that overwriting it either…"
     }
    ],
    "narration": "Buffer overflow protection is a set of techniques that stop a program from writing data past the end of a fixed area of memory. When input is longer than the space reserved for it, the extra bytes spill into neighbouring memory and can overwrite return addresses or security flags. Attackers use this to redirect execution to their own code."

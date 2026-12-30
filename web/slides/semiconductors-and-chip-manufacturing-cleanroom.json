@@ -13,16 +13,19 @@
      "label": "Definition"
     },
     {
-     "value": "It is used mainly in semiconductor manufacturing",
-     "label": "Main use"
+     "value": "Semiconductor manufacturing",
+     "label": "Main use",
+     "full": "It is used mainly in semiconductor manufacturing"
     },
     {
-     "value": "Workers wear special garments to limit contamination",
-     "label": "Worker protection"
+     "value": "Protective garments",
+     "label": "Worker protection",
+     "full": "Workers wear special garments to limit contamination"
     },
     {
-     "value": "Every surface, tool and process is designed to…",
-     "label": "Design goal"
+     "value": "Every surface, tool and process",
+     "label": "Design goal",
+     "full": "Every surface, tool and process is designed to…"
     }
    ],
    "narration": "A cleanroom is a sealed room where air is filtered and airborne particles stay below set limits. It is used mainly in semiconductor manufacturing. Workers wear special garments, and every surface, tool and process is designed to limit contamination."

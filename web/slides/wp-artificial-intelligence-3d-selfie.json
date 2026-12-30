@@ -9,20 +9,24 @@
    "title": "What Is a 3D Selfie",
    "facts": [
     {
-     "value": "Digital representation of a person's physical form",
-     "label": "definition"
+     "value": "Digital human representation",
+     "label": "definition",
+     "full": "Digital representation of a person's physical form"
     },
     {
-     "value": "Generated through computer vision techniques",
-     "label": "method"
+     "value": "Computer vision techniques",
+     "label": "method",
+     "full": "Generated through computer vision techniques"
     },
     {
-     "value": "Captures depth, volume, and surface geometry",
-     "label": "features"
+     "value": "Depth volume surface geometry",
+     "label": "features",
+     "full": "Captures depth, volume, and surface geometry"
     },
     {
-     "value": "Viewed from any angle within a virtual space",
-     "label": "capability"
+     "value": "Viewed from any angle",
+     "label": "capability",
+     "full": "Viewed from any angle within a virtual space"
     }
    ],
    "narration": "A 3D selfie is a digital representation of a person's physical form generated through computer vision techniques rather than traditional two-dimensional photography. Unlike a standard portrait, this model captures depth, volume, and surface geometry, allowing the subject to be viewed from any angle within a virtual space."

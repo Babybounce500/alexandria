@@ -9,20 +9,24 @@
    "title": "Diffusion-weighted MRI basics",
    "facts": [
     {
-     "value": "measures how water molecules move through tissue",
-     "label": "what it measures"
+     "value": "Water molecule movement",
+     "label": "what it measures",
+     "full": "measures how water molecules move through tissue"
     },
     {
-     "value": "produces contrast from microscopic motion rather than blood…",
-     "label": "contrast source"
+     "value": "Microscopic motion contrast",
+     "label": "contrast source",
+     "full": "produces contrast from microscopic motion rather than blood…"
     },
     {
-     "value": "chiefly used to spot acute stroke within minutes…",
-     "label": "main clinical use"
+     "value": "Acute stroke detection",
+     "label": "main clinical use",
+     "full": "chiefly used to spot acute stroke within minutes…"
     },
     {
-     "value": "used by neuroscientists to trace paths of nerve…",
-     "label": "research use"
+     "value": "neuroscience nerve tracing",
+     "label": "research use",
+     "full": "used by neuroscientists to trace paths of nerve…"
     }
    ],
    "narration": "Diffusion-weighted magnetic resonance imaging is an MRI technique that measures how water molecules move through tissue. It produces contrast from microscopic motion rather than from blood flow or anatomy alone. Doctors use it chiefly to spot acute stroke within minutes of onset, and neuroscientists use it to trace the paths of nerve fibres in the living brain."

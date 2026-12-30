@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "keeps data encrypted while a computer processes it",
-     "label": "definition"
+     "value": "Encrypted data processing",
+     "label": "definition",
+     "full": "keeps data encrypted while a computer processes it"
     },
     {
-     "value": "ordinary encryption protects information when stored or sent…",
-     "label": "limitation"
+     "value": "Encryption limits",
+     "label": "limitation",
+     "full": "ordinary encryption protects information when stored or sent…"
     },
     {
-     "value": "processors normally need unencrypted data to work on…",
-     "label": "challenge"
+     "value": "unencrypted data needed",
+     "label": "challenge",
+     "full": "processors normally need unencrypted data to work on…"
     },
     {
-     "value": "isolates both the data and the code that…",
-     "label": "mechanism"
+     "value": "data and code isolation",
+     "label": "mechanism",
+     "full": "isolates both the data and the code that…"
     }
    ],
    "narration": "Confidential computing is a security approach that keeps data encrypted while a computer processes it. Ordinary encryption protects information when it is stored or sent across a network, but processors normally need unencrypted data to work on it. Confidential computing aims to close that gap by isolating both the data and the code that handles it inside a protected region of the processor."

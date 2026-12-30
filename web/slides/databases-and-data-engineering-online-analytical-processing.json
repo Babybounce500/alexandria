@@ -9,20 +9,24 @@
    "title": "Online analytical processing",
    "facts": [
     {
-     "value": "class of software that lets users explore large…",
-     "label": "definition"
+     "value": "Exploration software",
+     "label": "definition",
+     "full": "class of software that lets users explore large…"
     },
     {
-     "value": "built for reading and summarising, not recording individual…",
-     "label": "purpose"
+     "value": "Reading and summarising",
+     "label": "purpose",
+     "full": "built for reading and summarising, not recording individual…"
     },
     {
-     "value": "term dates to 1993, used by computer scientist…",
-     "label": "origin"
+     "value": "1993",
+     "label": "origin",
+     "full": "term dates to 1993, used by computer scientist…"
     },
     {
-     "value": "distinguishes analytical work from transaction processing",
-     "label": "distinction"
+     "value": "Analytical vs transactional",
+     "label": "distinction",
+     "full": "distinguishes analytical work from transaction processing"
     }
    ],
    "narration": "Online analytical processing is a class of software that lets users explore large collections of business data by slicing them along dimensions such as time, product, customer and region. It is built for reading and summarising, not for recording individual sales or payments. The term dates to 1993, when the computer scientist E. F. Codd used it to distinguish analytical work from transaction processing."

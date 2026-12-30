@@ -13,8 +13,9 @@
      "label": "Location"
     },
     {
-     "value": "RIKEN Center for Computational Science in Kobe",
-     "label": "Location"
+     "value": "RIKEN Center for Computational",
+     "label": "Location",
+     "full": "RIKEN Center for Computational Science in Kobe"
     },
     {
      "value": "ARM processors",

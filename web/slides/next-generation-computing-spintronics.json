@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "uses electron spin to store and process information",
-     "label": "definition"
+     "value": "electron spin storage",
+     "label": "definition",
+     "full": "uses electron spin to store and process information"
     },
     {
-     "value": "conventional electronics relies only on electron charge",
-     "label": "contrast"
+     "value": "electron charge only",
+     "label": "contrast",
+     "full": "conventional electronics relies only on electron charge"
     },
     {
      "value": "emerged in the late twentieth century",
      "label": "history"
     },
     {
-     "value": "promises lower power consumption and non-volatile memory",
-     "label": "benefit"
+     "value": "lower power non-volatile memory",
+     "label": "benefit",
+     "full": "promises lower power consumption and non-volatile memory"
     }
    ],
    "narration": "Spintronics is a branch of electronics that uses the spin of electrons to store and process information. Unlike conventional electronics, which relies only on charge, spintronics adds spin as a second variable. The field emerged in the late twentieth century and now underpins devices such as magnetic memory and disk-drive read heads."

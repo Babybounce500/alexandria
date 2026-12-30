@@ -9,24 +9,27 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Block Buzz is short for block-based buzzword",
-     "label": "definition"
+     "value": "Block-based buzzword",
+     "label": "definition",
+     "full": "Block Buzz is short for block-based buzzword"
     },
     {
      "value": "It is a jargon term used in some…",
      "label": "context"
     },
     {
-     "value": "It describes a sudden spike in attention around…",
-     "label": "meaning"
+     "value": "Sudden attention spike",
+     "label": "meaning",
+     "full": "It describes a sudden spike in attention around…"
     },
     {
      "value": "It is not a formal concept…",
      "label": "status"
     },
     {
-     "value": "It carries no guarantees about performance or reproducibility",
-     "label": "limitation"
+     "value": "No performance guarantees",
+     "label": "limitation",
+     "full": "It carries no guarantees about performance or reproducibility"
     }
    ],
    "narration": "Block Buzz is short for block-based buzzword. It is a jargon term used in some machine-learning circles to describe a sudden spike in attention around a technical phrase that is catchy but loosely defined. It is not a formal concept, product or standard and carries no guarantees about performance or reproducibility."

@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "protecting information and information systems from unauthorised access…",
-     "label": "definition"
+     "value": "Information security",
+     "label": "definition",
+     "full": "protecting information and information systems from unauthorised access…"
     },
     {
-     "value": "data stored on paper, in databases and on…",
-     "label": "scope"
+     "value": "data stored on paper databases and more",
+     "label": "scope",
+     "full": "data stored on paper, in databases and on…"
     },
     {
      "value": "governments, businesses and individuals",
      "label": "applies to"
     },
     {
-     "value": "preserve confidentiality, integrity and availability",
-     "label": "central aim"
+     "value": "CIA triad",
+     "label": "central aim",
+     "full": "preserve confidentiality, integrity and availability"
     }
    ],
    "narration": "Information security is the practice of protecting information and information systems from unauthorised access, use, disclosure, disruption, modification or destruction. It covers data stored on paper, in databases and on networked computers, and it applies to governments, businesses and individuals. Its central aim is to preserve confidentiality, integrity and availability."

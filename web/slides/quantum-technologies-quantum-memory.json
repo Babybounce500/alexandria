@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "stores a quantum state and releases it later…",
-     "label": "definition"
+     "value": "Quantum state storage",
+     "label": "definition",
+     "full": "stores a quantum state and releases it later…"
     },
     {
-     "value": "keeps superpositions and entanglement intact",
-     "label": "unlike ordinary memory"
+     "value": "Quantum coherence",
+     "label": "unlike ordinary memory",
+     "full": "keeps superpositions and entanglement intact"
     },
     {
-     "value": "needed whenever quantum information must wait while other…",
-     "label": "purpose"
+     "value": "Quantum memory",
+     "label": "purpose",
+     "full": "needed whenever quantum information must wait while other…"
     },
     {
-     "value": "unknown quantum state cannot be copied to a…",
-     "label": "no-cloning theorem"
+     "value": "No-cloning theorem",
+     "label": "no-cloning theorem",
+     "full": "unknown quantum state cannot be copied to a…"
     }
    ],
    "narration": "Quantum memory is a device that stores a quantum state and releases it later without measuring it. Unlike ordinary computer memory, it keeps superpositions and entanglement intact. Such storage is needed whenever quantum information must wait while other parts of a quantum computer or network finish their work."

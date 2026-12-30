@@ -9,8 +9,9 @@
    "title": "Apache Kafka at a glance",
    "facts": [
     {
-     "value": "open-source platform for storing and moving streams of…",
-     "label": "What it is"
+     "value": "Open-source streaming platform",
+     "label": "What it is",
+     "full": "open-source platform for storing and moving streams of…"
     },
     {
      "value": "created at LinkedIn in the early 2010s",
@@ -21,12 +22,14 @@
      "label": "Release"
     },
     {
-     "value": "defining feature is a distributed commit log",
-     "label": "Core design"
+     "value": "Distributed commit log",
+     "label": "Core design",
+     "full": "defining feature is a distributed commit log"
     },
     {
-     "value": "one of the most widely used platforms for…",
-     "label": "Adoption"
+     "value": "Adoption Platform",
+     "label": "Adoption",
+     "full": "one of the most widely used platforms for…"
     }
    ],
    "narration": "Apache Kafka is an open-source platform for storing and moving streams of data between computer systems. It was created at LinkedIn in the early 2010s and released as free software in 2011. Its defining feature is a distributed commit log, and it remains one of the most widely used platforms for event streaming."

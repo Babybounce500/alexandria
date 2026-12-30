@@ -13,16 +13,19 @@
      "label": "label"
     },
     {
-     "value": "industrial robot designed to work directly alongside people…",
-     "label": "label"
+     "value": "collaborative robot",
+     "label": "label",
+     "full": "industrial robot designed to work directly alongside people…"
     },
     {
-     "value": "emerged in the mid-1990s at Northwestern University",
-     "label": "label"
+     "value": "Northwestern mid-1990s",
+     "label": "label",
+     "full": "emerged in the mid-1990s at Northwestern University"
     },
     {
-     "value": "limit force and speed so contact does not…",
-     "label": "label"
+     "value": "limit force and speed",
+     "label": "label",
+     "full": "limit force and speed so contact does not…"
     }
    ],
    "narration": "A cobot is a collaborative robot made to work directly alongside people without a safety cage. The idea emerged in the mid-1990s at Northwestern University. Unlike traditional robots, cobots limit force and speed so contact does not injure a person."

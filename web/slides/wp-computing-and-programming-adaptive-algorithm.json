@@ -9,20 +9,24 @@
    "title": "Adapting During Execution",
    "facts": [
     {
-     "value": "Modifies internal parameters or logic in response to…",
-     "label": "Definition"
+     "value": "Parameter adjustment",
+     "label": "Definition",
+     "full": "Modifies internal parameters or logic in response to…"
     },
     {
-     "value": "Adjusts behavior to optimize performance for changing environments",
-     "label": "Purpose"
+     "value": "Adaptive performance optimization",
+     "label": "Purpose",
+     "full": "Adjusts behavior to optimize performance for changing environments"
     },
     {
-     "value": "Signal processing, network routing, and machine learning",
-     "label": "Fields"
+     "value": "Signal processing, network",
+     "label": "Fields",
+     "full": "Signal processing, network routing, and machine learning"
     },
     {
-     "value": "Maintains efficiency without manual recalibration",
-     "label": "Benefit"
+     "value": "No manual recalibration",
+     "label": "Benefit",
+     "full": "Maintains efficiency without manual recalibration"
     }
    ],
    "narration": "An adaptive algorithm changes its internal parameters or logic while it runs. These systems adjust their behavior for changing environments and are used in fields such as signal processing, network routing, and machine learning, where data properties shift over time."

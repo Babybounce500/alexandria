@@ -9,8 +9,9 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "American internet company founded in 1994",
-     "label": "founding"
+     "value": "Founded 1994",
+     "label": "founding",
+     "full": "American internet company founded in 1994"
     },
     {
      "value": "Based in Sunnyvale, California",

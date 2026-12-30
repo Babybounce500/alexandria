@@ -9,20 +9,24 @@
    "title": "Security through obscurity basics",
    "facts": [
     {
-     "value": "Protecting a system by keeping its design…",
-     "label": "definition"
+     "value": "Security through obscurity",
+     "label": "definition",
+     "full": "Protecting a system by keeping its design…"
     },
     {
-     "value": "Belongs to network and application defence",
-     "label": "context"
+     "value": "Network and application defence",
+     "label": "context",
+     "full": "Belongs to network and application defence"
     },
     {
-     "value": "Secrecy can slow an attacker down but does…",
-     "label": "limitation"
+     "value": "Secrecy slows attackers",
+     "label": "limitation",
+     "full": "Secrecy can slow an attacker down but does…"
     },
     {
-     "value": "Administrators sometimes hide software versions…",
-     "label": "examples"
+     "value": "Hidden software versions",
+     "label": "examples",
+     "full": "Administrators sometimes hide software versions…"
     }
    ],
    "narration": "Security through obscurity means protecting a system by keeping its design, implementation or configuration secret rather than by making the system itself resistant to attack. The phrase belongs to network and application defence, where administrators sometimes hide software versions, network ports or administrative addresses in the hope that attackers will not find them. Secrecy can slow an attacker down, but it does not remove a vulnerability once it is discovered."

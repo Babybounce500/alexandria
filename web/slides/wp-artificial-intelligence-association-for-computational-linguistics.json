@@ -13,12 +13,14 @@
      "label": "Year"
     },
     {
-     "value": "Primary international professional society",
-     "label": "Role"
+     "value": "Primary international",
+     "label": "Role",
+     "full": "Primary international professional society"
     },
     {
-     "value": "Intersection of computer science and human language",
-     "label": "Focus"
+     "value": "Computational linguistics",
+     "label": "Focus",
+     "full": "Intersection of computer science and human language"
     },
     {
      "value": "Non-profit entity",

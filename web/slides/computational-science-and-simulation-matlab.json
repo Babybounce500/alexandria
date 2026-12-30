@@ -9,8 +9,9 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "numerical computing environment and programming language",
-     "label": "category"
+     "value": "Numerical computing environment",
+     "label": "category",
+     "full": "numerical computing environment and programming language"
     },
     {
      "value": "developed by MathWorks",

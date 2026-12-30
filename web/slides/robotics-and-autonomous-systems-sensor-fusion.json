@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "combines measurements from several sensors into one estimate",
-     "label": "definition"
+     "value": "Multi-sensor fusion",
+     "label": "definition",
+     "full": "combines measurements from several sensors into one estimate"
     },
     {
-     "value": "more reliable than any reading taken alone",
-     "label": "benefit"
+     "value": "most reliable reading",
+     "label": "benefit",
+     "full": "more reliable than any reading taken alone"
     },
     {
-     "value": "belongs to robotics and autonomous systems",
-     "label": "field"
+     "value": "Robotics and autonomous systems",
+     "label": "field",
+     "full": "belongs to robotics and autonomous systems"
     },
     {
-     "value": "cameras, radar, lidar and inertial sensors are used",
-     "label": "sensors"
+     "value": "cameras radar lidar inertial sensors",
+     "label": "sensors",
+     "full": "cameras, radar, lidar and inertial sensors are used"
     }
    ],
    "narration": "Sensor fusion combines measurements from several sensors into one estimate of position, speed or surroundings. A robot or vehicle uses cameras, radar, lidar and inertial sensors because no single instrument sees everything or works in every condition. The combined estimate is more reliable than any reading taken alone. The method belongs to robotics and autonomous systems."

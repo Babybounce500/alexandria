@@ -9,12 +9,14 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Publicly traded company based in Berkeley, California",
-     "label": "Company location"
+     "value": "Berkeley California",
+     "label": "Company location",
+     "full": "Publicly traded company based in Berkeley, California"
     },
     {
-     "value": "Designs and manufactures superconducting quantum processors",
-     "label": "Core product"
+     "value": "Superconducting quantum processors",
+     "label": "Core product",
+     "full": "Designs and manufactures superconducting quantum processors"
     },
     {
      "value": "Offers access through a cloud platform",

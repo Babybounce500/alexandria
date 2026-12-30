@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "It is a method for designing artificial neural…",
-     "label": "Definition"
+     "value": "Artificial neural network design method",
+     "label": "Definition",
+     "full": "It is a method for designing artificial neural…"
     },
     {
-     "value": "It searches among possible arrangements of layers and…",
-     "label": "What it searches"
+     "value": "Layer arrangements",
+     "label": "What it searches",
+     "full": "It searches among possible arrangements of layers and…"
     },
     {
-     "value": "The field belongs to machine learning and artificial…",
-     "label": "Field"
+     "value": "Machine learning and AI",
+     "label": "Field",
+     "full": "The field belongs to machine learning and artificial…"
     },
     {
-     "value": "It usually optimises against accuracy on a validation…",
-     "label": "Goal"
+     "value": "Goal: validation accuracy optimisation",
+     "label": "Goal",
+     "full": "It usually optimises against accuracy on a validation…"
     }
    ],
    "narration": "Neural architecture search is a method for designing artificial neural networks by computer instead of by hand. It searches among possible arrangements of layers and connections to find one that performs well on a given task. The field belongs to machine learning and artificial intelligence."

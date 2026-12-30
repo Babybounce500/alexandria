@@ -9,24 +9,29 @@
    "title": "Core facts",
    "facts": [
     {
-     "value": "A cryptographically secure pseudorandom number generator produces sequences…",
-     "label": "definition"
+     "value": "CSPRNG",
+     "label": "definition",
+     "full": "A cryptographically secure pseudorandom number generator produces sequences…"
     },
     {
-     "value": "Its output must remain unpredictable even when an…",
-     "label": "unpredictability"
+     "value": "Unpredictable output",
+     "label": "unpredictability",
+     "full": "Its output must remain unpredictable even when an…"
     },
     {
-     "value": "It starts from a short secret value called…",
-     "label": "seed"
+     "value": "seed",
+     "label": "seed",
+     "full": "It starts from a short secret value called…"
     },
     {
-     "value": "The stream passes the next-bit test if no…",
-     "label": "next-bit test"
+     "value": "next-bit test passed",
+     "label": "next-bit test",
+     "full": "The stream passes the next-bit test if no…"
     },
     {
-     "value": "It resists state compromise so learning the internal…",
-     "label": "state compromise"
+     "value": "Resists state compromise",
+     "label": "state compromise",
+     "full": "It resists state compromise so learning the internal…"
     }
    ],
    "narration": "A cryptographically secure pseudorandom number generator is an algorithm that produces a sequence of numbers which no efficient adversary can distinguish from truly random values. Unlike ordinary random number generators used in simulations or games, its output must remain unpredictable even when an attacker knows earlier outputs and the algorithm itself."

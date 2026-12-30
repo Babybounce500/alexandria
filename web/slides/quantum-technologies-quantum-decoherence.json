@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "loss of quantum behaviour because a system exchanges…",
-     "label": "definition"
+     "value": "Quantum decoherence",
+     "label": "definition",
+     "full": "loss of quantum behaviour because a system exchanges…"
     },
     {
-     "value": "system becomes entangled with air molecules…",
-     "label": "mechanism"
+     "value": "system-air entanglement",
+     "label": "mechanism",
+     "full": "system becomes entangled with air molecules…"
     },
     {
-     "value": "process is extremely fast for macroscopic objects",
-     "label": "speed"
+     "value": "fast macroscopic processing",
+     "label": "speed",
+     "full": "process is extremely fast for macroscopic objects"
     },
     {
      "value": "does not require a conscious observer",

@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Control method where a robot moves by watching…",
-     "label": "Definition"
+     "value": "Robot visual servoing",
+     "label": "Definition",
+     "full": "Control method where a robot moves by watching…"
     },
     {
-     "value": "Camera image supplies the error between where the…",
-     "label": "Mechanism"
+     "value": "Camera image error",
+     "label": "Mechanism",
+     "full": "Camera image supplies the error between where the…"
     },
     {
-     "value": "Controller adjusts the joints until that error disappears",
-     "label": "Goal"
+     "value": "Controller eliminates error",
+     "label": "Goal",
+     "full": "Controller adjusts the joints until that error disappears"
     },
     {
-     "value": "Used in assembly, inspection and mobile navigation",
-     "label": "Applications"
+     "value": "Assembly inspection navigation",
+     "label": "Applications",
+     "full": "Used in assembly, inspection and mobile navigation"
     }
    ],
    "narration": "Visual servoing is a control method in which a robot moves by watching its target through one or more cameras. The camera image supplies the error between where the robot is and where it should be, and the controller adjusts the joints until that error disappears. The technique is used in assembly, inspection and mobile navigation."

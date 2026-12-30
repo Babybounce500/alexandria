@@ -13,8 +13,9 @@
      "label": "Start year"
     },
     {
-     "value": "United States National Institutes of Health",
-     "label": "Funder"
+     "value": "US National Institutes of Health",
+     "label": "Funder",
+     "full": "United States National Institutes of Health"
     },
     {
      "value": "More than one thousand healthy adults",
@@ -25,8 +26,9 @@
      "label": "Technology used"
     },
     {
-     "value": "About forty million dollars over five years",
-     "label": "First phase funding"
+     "value": "$40M over five years",
+     "label": "First phase funding",
+     "full": "About forty million dollars over five years"
     }
    ],
    "narration": "The Human Connectome Project was a large research effort to map the wiring of the living human brain. It launched in 2009 and used magnetic resonance imaging to trace nerve fibres and record brain activity in more than one thousand healthy adults."

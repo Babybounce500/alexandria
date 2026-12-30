@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "A population of candidate programs is tested against…",
-     "label": "Definition"
+     "value": "Candidate program population",
+     "label": "Definition",
+     "full": "A population of candidate programs is tested against…"
     },
     {
-     "value": "The best ones are combined and altered to…",
-     "label": "Process"
+     "value": "Combined and altered",
+     "label": "Process",
+     "full": "The best ones are combined and altered to…"
     },
     {
-     "value": "The technique was developed by John Koza at…",
-     "label": "Origin"
+     "value": "John Koza",
+     "label": "Origin",
+     "full": "The technique was developed by John Koza at…"
     },
     {
-     "value": "Each candidate program is stored as a tree…",
-     "label": "Structure"
+     "value": "Tree-structured programs",
+     "label": "Structure",
+     "full": "Each candidate program is stored as a tree…"
     }
    ],
    "narration": "Genetic programming is a method of writing computer code by letting programs compete and change over many generations, rather than by writing every instruction by hand. The technique was developed by John Koza at Stanford University in the early 1990s."

@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "studies attacks on models that learn from data…",
-     "label": "field definition"
+     "value": "Machine learning security",
+     "label": "field definition",
+     "full": "studies attacks on models that learn from data…"
     },
     {
      "value": "an input changed by a small…",
      "label": "adversarial example"
     },
     {
-     "value": "sits at the intersection of machine learning and…",
-     "label": "field position"
+     "value": "ML intersection",
+     "label": "field position",
+     "full": "sits at the intersection of machine learning and…"
     },
     {
-     "value": "adds noise in the direction that most increases…",
-     "label": "fast gradient sign method"
+     "value": "Fast Gradient Sign Method",
+     "label": "fast gradient sign method",
+     "full": "adds noise in the direction that most increases…"
     }
    ],
    "narration": "Adversarial machine learning studies attacks on models that learn from data and the defences built against them. An adversarial example is an input changed by a small, often invisible amount so that the model misclassifies it while a human still sees the original object. The field sits at the intersection of machine learning and computer security."

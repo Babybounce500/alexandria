@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Data validation checks data entering a system meets…",
-     "label": "definition"
+     "value": "Data validation checks",
+     "label": "definition",
+     "full": "Data validation checks data entering a system meets…"
     },
     {
-     "value": "Malformed, incomplete or impossible values are rejected or…",
-     "label": "purpose"
+     "value": "Rejected invalid values",
+     "label": "purpose",
+     "full": "Malformed, incomplete or impossible values are rejected or…"
     },
     {
-     "value": "Validation applies to web forms, financial transfers…",
-     "label": "scope"
+     "value": "Validation scope",
+     "label": "scope",
+     "full": "Validation applies to web forms, financial transfers…"
     },
     {
-     "value": "Client-side checking improves the experience; server-side checking protects…",
-     "label": "layers"
+     "value": "Client-side and server-side checking",
+     "label": "layers",
+     "full": "Client-side checking improves the experience; server-side checking protects…"
     }
    ],
    "narration": "Data validation is the process of checking that data entering a system meets defined rules before it is stored or used. It is a defensive measure that rejects or corrects malformed, incomplete or impossible values at the point of entry. The practice applies to web forms, financial transfers, medical records and any software that accepts information from outside its own memory."

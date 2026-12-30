@@ -17,8 +17,9 @@
      "label": "tells the browser to remember the rule for a set period"
     },
     {
-     "value": "standardised by the Internet Engineering Task Force",
-     "label": "in 2012"
+     "value": "IETF standardised 2012",
+     "label": "in 2012",
+     "full": "standardised by the Internet Engineering Task Force"
     }
    ],
    "narration": "HTTP Strict Transport Security is a web security feature that forces browsers to use encrypted HTTPS connections instead of unencrypted HTTP. A website sends a response header telling the browser to remember the rule for a set period. The mechanism was standardised by the Internet Engineering Task Force in 2012."

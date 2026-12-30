@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "mathematical operation applied to the output of a…",
-     "label": "definition"
+     "value": "mathematical operation applied to output",
+     "label": "definition",
+     "full": "mathematical operation applied to the output of a…"
     },
     {
-     "value": "determines whether a neuron should be activated",
-     "label": "role"
+     "value": "Neuron activation decision",
+     "label": "role",
+     "full": "determines whether a neuron should be activated"
     },
     {
      "value": "introduces non-linearity into the system",
      "label": "purpose"
     },
     {
-     "value": "allows networks to learn complex non-linear patterns in…",
-     "label": "benefit"
+     "value": "non-linear pattern learning",
+     "label": "benefit",
+     "full": "allows networks to learn complex non-linear patterns in…"
     }
    ],
    "narration": "An activation function is a mathematical operation applied to the output of a node in an artificial neural network. It determines whether a neuron should be activated by calculating a weighted sum of its inputs and adding a bias term. By introducing non-linearity into the system, these functions allow networks to learn complex non-linear patterns in data."

@@ -9,8 +9,9 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Process of arranging tables in a relational database",
-     "label": "Definition"
+     "value": "Database table arrangement",
+     "label": "Definition",
+     "full": "Process of arranging tables in a relational database"
     },
     {
      "value": "Removes redundant copies of data",
@@ -25,8 +26,9 @@
      "label": "History"
     },
     {
-     "value": "Measured in normal forms, each stricter than the…",
-     "label": "Measurement"
+     "value": "Normal forms",
+     "label": "Measurement",
+     "full": "Measured in normal forms, each stricter than the…"
     }
    ],
    "narration": "Database normalization is the process of arranging tables in a relational database so that each fact is stored in one place and nowhere else. It removes redundant copies of data and prevents update anomalies. The method was introduced by Edgar F. Codd in 1970 and is measured in normal forms, each stricter than the last."

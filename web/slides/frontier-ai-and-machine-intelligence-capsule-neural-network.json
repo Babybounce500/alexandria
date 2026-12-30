@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "represents objects as groups of neurons called capsules",
-     "label": "definition"
+     "value": "capsule-based object representation",
+     "label": "definition",
+     "full": "represents objects as groups of neurons called capsules"
     },
     {
-     "value": "introduced by Geoffrey Hinton and colleagues in 2017",
-     "label": "origin"
+     "value": "Geoffrey Hinton 2017",
+     "label": "origin",
+     "full": "introduced by Geoffrey Hinton and colleagues in 2017"
     },
     {
      "value": "tracks part-whole relationships",
      "label": "defining feature"
     },
     {
-     "value": "alternative to conventional convolutional networks",
-     "label": "comparison"
+     "value": "CNN alternative",
+     "label": "comparison",
+     "full": "alternative to conventional convolutional networks"
     }
    ],
    "narration": "A capsule neural network is an artificial neural network that represents objects as groups of neurons called capsules. Each capsule encodes an object's properties and its pose relative to other objects. The design was introduced by Geoffrey Hinton and colleagues in 2017 as an alternative to conventional convolutional networks."

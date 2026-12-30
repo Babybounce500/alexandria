@@ -9,24 +9,29 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "mathematical definition of privacy for statistical releases about…",
-     "label": "definition"
+     "value": "Differential privacy definition",
+     "label": "definition",
+     "full": "mathematical definition of privacy for statistical releases about…"
     },
     {
-     "value": "bounds change so any single person's presence or…",
-     "label": "guarantee"
+     "value": "guarantee",
+     "label": "guarantee",
+     "full": "bounds change so any single person's presence or…"
     },
     {
-     "value": "factor written as e raised to epsilon where…",
-     "label": "privacy parameter"
+     "value": "e^epsilon",
+     "label": "privacy parameter",
+     "full": "factor written as e raised to epsilon where…"
     },
     {
-     "value": "smaller epsilon means stronger privacy but noisier results",
-     "label": "trade-off"
+     "value": "Smaller epsilon, stronger privacy",
+     "label": "trade-off",
+     "full": "smaller epsilon means stronger privacy but noisier results"
     },
     {
-     "value": "used in cybersecurity and cryptography to publish useful…",
-     "label": "application"
+     "value": "Cybersecurity and cryptography",
+     "label": "application",
+     "full": "used in cybersecurity and cryptography to publish useful…"
     }
    ],
    "narration": "Differential privacy is a mathematical definition of privacy for statistical releases about a population. It bounds how much an individual's data can change the outcome of a published statistic. The method is used in cybersecurity and cryptography to publish useful data without exposing personal records."

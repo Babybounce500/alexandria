@@ -13,8 +13,9 @@
      "label": "type"
     },
     {
-     "value": "adopted as a United States federal standard in…",
-     "label": "year"
+     "value": "1970",
+     "label": "year",
+     "full": "adopted as a United States federal standard in…"
     },
     {
      "value": "encrypts data in 64-bit blocks",
@@ -25,8 +26,9 @@
      "label": "key size"
     },
     {
-     "value": "first publicly available encryption standard issued by the…",
-     "label": "significance"
+     "value": "first public encryption standard",
+     "label": "significance",
+     "full": "first publicly available encryption standard issued by the…"
     }
    ],
    "narration": "The Data Encryption Standard is a symmetric-key block cipher adopted as a United States federal standard in 1977. It encrypts data in 64-bit blocks using a 56-bit key. It was the first publicly available encryption standard issued by the federal government."

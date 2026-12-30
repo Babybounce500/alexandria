@@ -17,12 +17,14 @@
      "label": "category"
     },
     {
-     "value": "governs who speaks first, what each message must…",
-     "label": "scope"
+     "value": "governs speaking order and message rules",
+     "label": "scope",
+     "full": "governs who speaks first, what each message must…"
     },
     {
-     "value": "combines cryptographic primitives into a sequence of steps",
-     "label": "construction"
+     "value": "cryptographic primitive sequence",
+     "label": "construction",
+     "full": "combines cryptographic primitives into a sequence of steps"
     }
    ],
    "narration": "A cryptographic protocol is a set of rules that lets two or more parties exchange messages while keeping them secret, intact and authentic. It belongs to applied cryptography, where mathematical tools are turned into working systems. Unlike an encryption algorithm, which scrambles a single block of data, a protocol governs the whole conversation."

@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "A block cipher mode lets a fixed-size block…",
-     "label": "definition"
+     "value": "block cipher mode",
+     "label": "definition",
+     "full": "A block cipher mode lets a fixed-size block…"
     },
     {
-     "value": "AES transforms one block of plaintext into one…",
-     "label": "example"
+     "value": "AES block cipher",
+     "label": "example",
+     "full": "AES transforms one block of plaintext into one…"
     },
     {
-     "value": "Modes chain or combine blocks so identical plaintext…",
-     "label": "purpose"
+     "value": "Modes chain or combine blocks",
+     "label": "purpose",
+     "full": "Modes chain or combine blocks so identical plaintext…"
     },
     {
-     "value": "Without a mode, a long message would leak…",
-     "label": "risk"
+     "value": "Mode prevents message leaks",
+     "label": "risk",
+     "full": "Without a mode, a long message would leak…"
     }
    ],
    "narration": "A block cipher mode of operation is the rule that lets a fixed-size block cipher scramble messages longer than one block. A block cipher such as AES transforms one block of plaintext into one block of ciphertext under a secret key, but it cannot encrypt a whole document directly. The mode chains or combines blocks so that identical plaintext blocks do not always produce identical ciphertext blocks."

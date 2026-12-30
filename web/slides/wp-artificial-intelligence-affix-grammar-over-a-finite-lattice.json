@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "formal framework used to describe and process natural…",
-     "label": "definition"
+     "value": "Natural language processing framework",
+     "label": "definition",
+     "full": "formal framework used to describe and process natural…"
     },
     {
-     "value": "combines context-free rules with algebraic structures",
-     "label": "method"
+     "value": "Combines context-free rules",
+     "label": "method",
+     "full": "combines context-free rules with algebraic structures"
     },
     {
      "value": "attaches affixes to non-terminal symbols",
      "label": "mechanism"
     },
     {
-     "value": "affixes take values from a finite lattice",
-     "label": "data structure"
+     "value": "finite lattice values",
+     "label": "data structure",
+     "full": "affixes take values from a finite lattice"
     }
    ],
    "narration": "Affix grammar over a finite lattice is a formal framework used to describe and process natural language by combining context-free rules with algebraic structures. It extends traditional grammar by attaching affixes to non-terminal symbols. These affixes take values from a finite lattice."

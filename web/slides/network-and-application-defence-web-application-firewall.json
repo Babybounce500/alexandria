@@ -9,24 +9,28 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "filter that sits between users and a web…",
-     "label": "what it is"
+     "value": "web proxy filter",
+     "label": "what it is",
+     "full": "filter that sits between users and a web…"
     },
     {
-     "value": "inspects every request before it reaches the application",
-     "label": "function"
+     "value": "Request inspection",
+     "label": "function",
+     "full": "inspects every request before it reaches the application"
     },
     {
-     "value": "blocks traffic matching known attack patterns or breaking…",
-     "label": "action"
+     "value": "blocks attack traffic",
+     "label": "action",
+     "full": "blocks traffic matching known attack patterns or breaking…"
     },
     {
      "value": "works at the application layer",
      "label": "where it operates"
     },
     {
-     "value": "understands web addresses, form fields and cookies",
-     "label": "what it reads"
+     "value": "Web addresses, form fields, cookies",
+     "label": "what it reads",
+     "full": "understands web addresses, form fields and cookies"
     }
    ],
    "narration": "A web application firewall is a filter that sits between users and a web application. It inspects every request before it reaches the application. It blocks traffic that matches known attack patterns or breaks rules set by the operator. Unlike a network firewall, it understands the meaning of web traffic such as web addresses, form fields and cookies."

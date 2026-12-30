@@ -9,20 +9,23 @@
    "title": "Wafer-scale integration basics",
    "facts": [
     {
-     "value": "builds one giant processor from an entire silicon…",
-     "label": "definition"
+     "value": "monolithic processor",
+     "label": "definition",
+     "full": "builds one giant processor from an entire silicon…"
     },
     {
      "value": "typically about 300 millimetres across",
      "label": "wafer size"
     },
     {
-     "value": "developed in the 1980s and revived in the…",
-     "label": "history"
+     "value": "1980s revival",
+     "label": "history",
+     "full": "developed in the 1980s and revived in the…"
     },
     {
-     "value": "skips sawing the wafer into individual dies",
-     "label": "manufacturing difference"
+     "value": "wafer not diced",
+     "label": "manufacturing difference",
+     "full": "skips sawing the wafer into individual dies"
     }
    ],
    "narration": "Wafer-scale integration builds one giant processor from an entire silicon wafer instead of cutting it into hundreds of separate chips. The wafer is a thin disc of crystalline silicon, typically about 300 millimetres across. The approach was developed in the 1980s and revived in the 2010s for artificial-intelligence work."

@@ -9,24 +9,28 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Robot locomotion is the means by which a…",
-     "label": "definition"
+     "value": "Robot locomotion",
+     "label": "definition",
+     "full": "Robot locomotion is the means by which a…"
     },
     {
      "value": "Engineers choose among wheels, tracks…",
      "label": "design factors"
     },
     {
-     "value": "The field sits at the intersection of mechanics…",
-     "label": "disciplines"
+     "value": "Mechanics intersection",
+     "label": "disciplines",
+     "full": "The field sits at the intersection of mechanics…"
     },
     {
-     "value": "Wheeled robots are the simplest and most energy-efficient…",
-     "label": "wheels"
+     "value": "Wheeled robots",
+     "label": "wheels",
+     "full": "Wheeled robots are the simplest and most energy-efficient…"
     },
     {
-     "value": "Legged robots can step over obstacles and cross…",
-     "label": "legs"
+     "value": "Legged robots cross obstacles",
+     "label": "legs",
+     "full": "Legged robots can step over obstacles and cross…"
     }
    ],
    "narration": "Robot locomotion describes how a robot moves through its environment. Engineers select wheels, tracks, legs or other mechanisms based on terrain, load and energy available. This field combines mechanics, control theory and computer science. Wheeled robots are simple and energy-efficient on flat ground. Legged robots can navigate obstacles where wheels would fail."

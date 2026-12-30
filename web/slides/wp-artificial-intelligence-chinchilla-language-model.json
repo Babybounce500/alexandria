@@ -13,16 +13,19 @@
      "label": "model size"
     },
     {
-     "value": "Introduced in a 2022 paper titled \"Training Compute-Optimal…",
-     "label": "introduction"
+     "value": "2022 paper",
+     "label": "introduction",
+     "full": "Introduced in a 2022 paper titled \"Training Compute-Optimal…"
     },
     {
-     "value": "Developed by the research laboratory DeepMind",
-     "label": "developer"
+     "value": "DeepMind",
+     "label": "developer",
+     "full": "Developed by the research laboratory DeepMind"
     },
     {
-     "value": "Designed to investigate training compute, model size…",
-     "label": "research focus"
+     "value": "Training compute model size",
+     "label": "research focus",
+     "full": "Designed to investigate training compute, model size…"
     }
    ],
    "narration": "Chinchilla is a transformer-based model developed by DeepMind. Its study examined training compute, model size, and training tokens, and showed that many previous models were undertrained."

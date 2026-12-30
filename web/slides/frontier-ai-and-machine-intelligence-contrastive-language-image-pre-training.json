@@ -13,16 +13,19 @@
      "label": "Method"
     },
     {
-     "value": "It was introduced in 2021 by researchers at…",
-     "label": "Introduction"
+     "value": "Introduced in 2021",
+     "label": "Introduction",
+     "full": "It was introduced in 2021 by researchers at…"
     },
     {
-     "value": "CLIP was trained on about 400 million image-text…",
-     "label": "Training"
+     "value": "CLIP trained on 400M image-text pairs",
+     "label": "Training",
+     "full": "CLIP was trained on about 400 million image-text…"
     },
     {
-     "value": "It can recognize objects and scenes without labelled…",
-     "label": "Result"
+     "value": "Unlabelled object and scene recognition",
+     "label": "Result",
+     "full": "It can recognize objects and scenes without labelled…"
     }
    ],
    "narration": "Contrastive language–image pre-training teaches a model to match images with natural-language descriptions. CLIP was trained on about 400 million image-text pairs gathered from the internet."

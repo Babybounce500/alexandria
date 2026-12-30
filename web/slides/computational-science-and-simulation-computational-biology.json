@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "uses mathematical models and computer simulations to study…",
-     "label": "definition"
+     "value": "mathematical modeling and simulation",
+     "label": "definition",
+     "full": "uses mathematical models and computer simulations to study…"
     },
     {
      "value": "sits at the intersection of biology…",
      "label": "field"
     },
     {
-     "value": "researchers translate biological observations into data",
-     "label": "process"
+     "value": "biological observations to data",
+     "label": "process",
+     "full": "researchers translate biological observations into data"
     },
     {
-     "value": "build rules that describe how the system behaves",
-     "label": "process"
+     "value": "system behavior rules",
+     "label": "process",
+     "full": "build rules that describe how the system behaves"
     },
     {
      "value": "test those rules against experiments",

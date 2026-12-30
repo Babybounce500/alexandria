@@ -9,24 +9,28 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "pixel-matching cost used mainly in stereo vision",
-     "label": "what it is"
+     "value": "Stereo vision pixel-matching cost",
+     "label": "what it is",
+     "full": "pixel-matching cost used mainly in stereo vision"
     },
     {
      "value": "measures how well a pixel in one image…",
      "label": "purpose"
     },
     {
-     "value": "local comparison rule, not a complete method for…",
-     "label": "scope"
+     "value": "local comparison rule",
+     "label": "scope",
+     "full": "local comparison rule, not a complete method for…"
     },
     {
-     "value": "introduced by Stan Birchfield and Carlo Tomasi in…",
-     "label": "origin"
+     "value": "Stan Birchfield and Carlo Tomasi",
+     "label": "origin",
+     "full": "introduced by Stan Birchfield and Carlo Tomasi in…"
     },
     {
-     "value": "resulting number is a dissimilarity cost…",
-     "label": "output type"
+     "value": "dissimilarity cost",
+     "label": "output type",
+     "full": "resulting number is a dissimilarity cost…"
     }
    ],
    "narration": "Birchfield–Tomasi dissimilarity is a pixel-matching cost used mainly in stereo vision. It measures how well a pixel in one image matches a candidate pixel in the other. It is a local comparison rule, not a complete method for finding depth. Stan Birchfield and Carlo Tomasi introduced it in 1998. The output is a dissimilarity cost, not a probability or direct physical distance estimate."

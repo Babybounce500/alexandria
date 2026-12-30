@@ -9,24 +9,29 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "linear operation on quantum computer state",
-     "label": "definition"
+     "value": "Quantum linear operation",
+     "label": "definition",
+     "full": "linear operation on quantum computer state"
     },
     {
-     "value": "quantum analogue of discrete Fourier transform",
-     "label": "definition"
+     "value": "Quantum Fourier Transform",
+     "label": "definition",
+     "full": "quantum analogue of discrete Fourier transform"
     },
     {
-     "value": "maps basis states to weighted sums using complex…",
-     "label": "what the transform does"
+     "value": "maps basis states to weighted sums",
+     "label": "what the transform does",
+     "full": "maps basis states to weighted sums using complex…"
     },
     {
-     "value": "circuit size grows quadratically with number of qubits",
-     "label": "how it is built"
+     "value": "Quadratic circuit growth",
+     "label": "how it is built",
+     "full": "circuit size grows quadratically with number of qubits"
     },
     {
-     "value": "enables Shor's algorithm and phase estimation",
-     "label": "where it is used"
+     "value": "Shor's algorithm and phase estimation",
+     "label": "where it is used",
+     "full": "enables Shor's algorithm and phase estimation"
     }
    ],
    "narration": "The quantum Fourier transform is a linear operation on the state of a quantum computer that changes amplitudes from the computational basis into a frequency basis. It is the quantum analogue of the discrete Fourier transform, which converts a list of numbers into a sum of waves. As a core subroutine it enables several quantum algorithms to find hidden periodic structure much faster than any known classical method."

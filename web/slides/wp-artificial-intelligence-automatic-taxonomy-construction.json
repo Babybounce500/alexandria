@@ -9,20 +9,23 @@
    "title": "Automatic taxonomy construction",
    "facts": [
     {
-     "value": "use of computer methods to build a hierarchy…",
-     "label": "definition"
+     "value": "computer hierarchy building",
+     "label": "definition",
+     "full": "use of computer methods to build a hierarchy…"
     },
     {
-     "value": "usual goal is to identify “is a” relations",
-     "label": "goal"
+     "value": "identify is-a relations",
+     "label": "goal",
+     "full": "usual goal is to identify “is a” relations"
     },
     {
      "value": "output is usually a proposed structure…",
      "label": "output"
     },
     {
-     "value": "ambiguous words and mistaken relationships still need review",
-     "label": "limitation"
+     "value": "Ambiguous words and mistaken",
+     "label": "limitation",
+     "full": "ambiguous words and mistaken relationships still need review"
     }
    ],
    "narration": "Automatic taxonomy construction uses computer methods to build a hierarchy of concepts or terms from text or other data. The usual goal is to identify “is a” relations, such as “a robin is a bird,” and arrange the narrower category under the broader one. Systems can find candidate terms and links at scale, but their output is usually a proposed structure, not a finished reference work."

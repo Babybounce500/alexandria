@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "physically enlarges a tissue sample before viewing under…",
-     "label": "technique"
+     "value": "tissue expansion",
+     "label": "technique",
+     "full": "physically enlarges a tissue sample before viewing under…"
     },
     {
-     "value": "developed at the Massachusetts Institute of Technology",
-     "label": "origin"
+     "value": "MIT origin",
+     "label": "origin",
+     "full": "developed at the Massachusetts Institute of Technology"
     },
     {
      "value": "first described in 2015",
      "label": "year"
     },
     {
-     "value": "expansion factors of about four times are routine",
-     "label": "typical expansion"
+     "value": "4x expansion",
+     "label": "typical expansion",
+     "full": "expansion factors of about four times are routine"
     }
    ],
    "narration": "Expansion microscopy is a technique for imaging fine biological structure by physically enlarging a tissue sample before viewing it under a standard light microscope. The method was developed at the Massachusetts Institute of Technology and first described in 2015."

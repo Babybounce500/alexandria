@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "electronic circuit that takes one or more binary…",
-     "label": "definition"
+     "value": "binary logic circuit",
+     "label": "definition",
+     "full": "electronic circuit that takes one or more binary…"
     },
     {
      "value": "low or high, representing zero or one",
      "label": "input and output states"
     },
     {
-     "value": "basic building blocks of digital circuits",
-     "label": "role"
+     "value": "Logic gates",
+     "label": "role",
+     "full": "basic building blocks of digital circuits"
     },
     {
-     "value": "combinations perform arithmetic, store memory and control processors",
-     "label": "function"
+     "value": "Combinational logic functions",
+     "label": "function",
+     "full": "combinations perform arithmetic, store memory and control processors"
     }
    ],
    "narration": "A logic gate is an electronic circuit that takes one or more binary signals and produces one output signal according to a fixed rule. Each input and output is either low or high, representing zero or one. Gates are the basic building blocks of digital circuits, and combinations of them perform arithmetic, store memory and control processors."

@@ -9,20 +9,24 @@
    "title": "What BuddhaBot Means",
    "facts": [
     {
-     "value": "software that takes a user's question and generates…",
-     "label": "definition"
+     "value": "question-answering software",
+     "label": "definition",
+     "full": "software that takes a user's question and generates…"
     },
     {
-     "value": "not a standard technical category or the name…",
-     "label": "status"
+     "value": "not standard technical category",
+     "label": "status",
+     "full": "not a standard technical category or the name…"
     },
     {
-     "value": "public descriptions do not establish a single model…",
-     "label": "origin"
+     "value": "Public descriptions do not",
+     "label": "origin",
+     "full": "public descriptions do not establish a single model…"
     },
     {
-     "value": "claims about a particular BuddhaBot need to be…",
-     "label": "caution"
+     "value": "BuddhaBot claims",
+     "label": "caution",
+     "full": "claims about a particular BuddhaBot need to be…"
     }
    ],
    "narration": "BuddhaBot describes a Buddhist-themed conversational AI. It is not a standard technical category or one recognized system. Public descriptions do not establish a single model, developer, or body of teachings behind every use of the name."

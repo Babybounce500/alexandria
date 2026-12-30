@@ -13,16 +13,18 @@
      "label": "definition"
     },
     {
-     "value": "Applies to operating systems, applications…",
-     "label": "scope"
+     "value": "OSes and apps",
+     "label": "scope",
+     "full": "Applies to operating systems, applications…"
     },
     {
      "value": "Shrinks the attack surface",
      "label": "goal"
     },
     {
-     "value": "Raises the cost and difficulty of an attack",
-     "label": "effect"
+     "value": "Raises attack cost and difficulty",
+     "label": "effect",
+     "full": "Raises the cost and difficulty of an attack"
     }
    ],
    "narration": "Hardening is the practice of reducing a computer system's weaknesses by removing unnecessary functions, restricting access and applying security settings. It applies to operating systems, applications, network devices and cloud services. The aim is to shrink the attack surface, meaning the parts of a system that an intruder could reach and misuse. Hardening does not remove every flaw, but it raises the cost and difficulty of an attack."

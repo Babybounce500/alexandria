@@ -13,16 +13,18 @@
      "label": "type"
     },
     {
-     "value": "democratizing access to artificial intelligence technologies",
-     "label": "goal"
+     "value": "AI access democratization",
+     "label": "goal",
+     "full": "democratizing access to artificial intelligence technologies"
     },
     {
      "value": "mid-2010s",
      "label": "emergence period"
     },
     {
-     "value": "inclusive datasets, accessible educational resources, and open-source tools",
-     "label": "key elements"
+     "value": "Inclusive datasets, accessible",
+     "label": "key elements",
+     "full": "inclusive datasets, accessible educational resources, and open-source tools"
     }
    ],
    "narration": "AI for All is a global movement and policy framework aimed at democratizing access to artificial intelligence technologies. It ensures that the benefits of machine learning are distributed across diverse socioeconomic groups."

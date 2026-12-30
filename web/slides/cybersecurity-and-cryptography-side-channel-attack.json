@@ -9,16 +9,19 @@
    "title": "Side-channel attack basics",
    "facts": [
     {
-     "value": "reads information that leaks from a computer or…",
-     "label": "definition"
+     "value": "computer leaks",
+     "label": "definition",
+     "full": "reads information that leaks from a computer or…"
     },
     {
-     "value": "timing, power draw, electromagnetic radiation…",
-     "label": "channels"
+     "value": "timing power radiation",
+     "label": "channels",
+     "full": "timing, power draw, electromagnetic radiation…"
     },
     {
-     "value": "targets the physical implementation of cryptography…",
-     "label": "target"
+     "value": "Physical crypto implementation",
+     "label": "target",
+     "full": "targets the physical implementation of cryptography…"
     }
    ],
    "narration": "A side-channel attack reads information that leaks from a computer or device while it runs, rather than breaking the mathematics of its code. Timing, power draw, electromagnetic radiation, sound and heat can all betray secret keys. The attack targets the physical implementation of cryptography, not the algorithm itself."

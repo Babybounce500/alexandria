@@ -9,16 +9,19 @@
    "title": "What is executable-space protection",
    "facts": [
     {
-     "value": "marks regions of memory as either executable or…",
-     "label": "definition"
+     "value": "Executable memory regions",
+     "label": "definition",
+     "full": "marks regions of memory as either executable or…"
     },
     {
-     "value": "prevents a program from running code stored in…",
-     "label": "purpose"
+     "value": "prevents code execution",
+     "label": "purpose",
+     "full": "prevents a program from running code stored in…"
     },
     {
-     "value": "used by operating systems and processors to block…",
-     "label": "usage"
+     "value": "OS and processor blocking",
+     "label": "usage",
+     "full": "used by operating systems and processors to block…"
     },
     {
      "value": "sets the execute bit off for pages that…",

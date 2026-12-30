@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "operation runs as soon as its required data…",
-     "label": "definition"
+     "value": "operation runs when data ready",
+     "label": "definition",
+     "full": "operation runs as soon as its required data…"
     },
     {
-     "value": "instructions are represented as nodes in a graph",
-     "label": "structure"
+     "value": "Graph nodes",
+     "label": "structure",
+     "full": "instructions are represented as nodes in a graph"
     },
     {
      "value": "data move along the edges between nodes",
      "label": "structure"
     },
     {
-     "value": "contrasts with conventional von Neumann model",
-     "label": "comparison"
+     "value": "Non-von Neumann architecture",
+     "label": "comparison",
+     "full": "contrasts with conventional von Neumann model"
     }
    ],
    "narration": "Dataflow architecture is a computer design in which an operation runs as soon as its required data are ready, rather than at a fixed point in a program sequence. Instructions are represented as nodes in a graph, and data move along the edges between them."

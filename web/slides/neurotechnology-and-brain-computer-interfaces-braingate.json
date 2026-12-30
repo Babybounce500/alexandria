@@ -13,16 +13,18 @@
      "label": "what BrainGate is"
     },
     {
-     "value": "move a computer cursor or robotic arm by…",
-     "label": "what it lets people do"
+     "value": "cursor or robotic arm control",
+     "label": "what it lets people do",
+     "full": "move a computer cursor or robotic arm by…"
     },
     {
      "value": "severe paralysis",
      "label": "who it is for"
     },
     {
-     "value": "tiny electrode array implanted in the motor cortex",
-     "label": "how signals are captured"
+     "value": "motor cortex electrode array",
+     "label": "how signals are captured",
+     "full": "tiny electrode array implanted in the motor cortex"
     },
     {
      "value": "late 1990s at Brown University",

@@ -9,16 +9,19 @@
    "title": "Gaussian splatting basics",
    "facts": [
     {
-     "value": "represents a three-dimensional scene as millions of small…",
-     "label": "definition"
+     "value": "3D scene as millions of voxels",
+     "label": "definition",
+     "full": "represents a three-dimensional scene as millions of small…"
     },
     {
-     "value": "each Gaussian has a position, size, orientation…",
-     "label": "properties"
+     "value": "Gaussian position size orientation",
+     "label": "properties",
+     "full": "each Gaussian has a position, size, orientation…"
     },
     {
-     "value": "used mainly in extended reality and spatial computing",
-     "label": "application"
+     "value": "Extended reality and spatial computing",
+     "label": "application",
+     "full": "used mainly in extended reality and spatial computing"
     },
     {
      "value": "appeared in a 2023 research paper",

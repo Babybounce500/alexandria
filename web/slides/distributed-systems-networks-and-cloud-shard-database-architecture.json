@@ -13,8 +13,9 @@
      "label": "what a shard is"
     },
     {
-     "value": "whole database is spread across many servers",
-     "label": "how sharding works"
+     "value": "Database spread across servers",
+     "label": "how sharding works",
+     "full": "whole database is spread across many servers"
     },
     {
      "value": "fragment of broken pottery",

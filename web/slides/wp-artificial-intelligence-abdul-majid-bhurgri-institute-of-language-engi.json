@@ -21,8 +21,9 @@
      "label": "type"
     },
     {
-     "value": "builds software for understanding and generating human language",
-     "label": "purpose"
+     "value": "NLP software development",
+     "label": "purpose",
+     "full": "builds software for understanding and generating human language"
     },
     {
      "value": "named after Abdul Majid Bhurgri",

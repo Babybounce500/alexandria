@@ -9,16 +9,18 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "An unmanned aerial vehicle is an aircraft flown…",
-     "label": "Definition"
+     "value": "UAV",
+     "label": "Definition",
+     "full": "An unmanned aerial vehicle is an aircraft flown…"
     },
     {
      "value": "It is controlled either by a person on…",
      "label": "Control"
     },
     {
-     "value": "The vehicle carries sensors, cameras or other equipment",
-     "label": "Equipment"
+     "value": "Vehicle sensors cameras equipment",
+     "label": "Equipment",
+     "full": "The vehicle carries sensors, cameras or other equipment"
     },
     {
      "value": "It is part of a larger system that…",

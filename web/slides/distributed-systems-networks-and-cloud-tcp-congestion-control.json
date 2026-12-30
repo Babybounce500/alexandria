@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "It lives inside the Transmission Control Protocol",
-     "label": "protocol location"
+     "value": "Transmission Control Protocol",
+     "label": "protocol location",
+     "full": "It lives inside the Transmission Control Protocol"
     },
     {
-     "value": "It carries most web traffic and file transfers",
-     "label": "usage"
+     "value": "Web traffic and file transfers",
+     "label": "usage",
+     "full": "It carries most web traffic and file transfers"
     },
     {
-     "value": "It prevents a single fast sender from flooding…",
-     "label": "purpose"
+     "value": "Prevents sender flooding",
+     "label": "purpose",
+     "full": "It prevents a single fast sender from flooding…"
     },
     {
-     "value": "It stops everyone's data from being dropped",
-     "label": "outcome"
+     "value": "Data loss prevention",
+     "label": "outcome",
+     "full": "It stops everyone's data from being dropped"
     }
    ],
    "narration": "TCP congestion control is a set of rules that lets computers sharing a network slow down when too many packets are competing for the same path. It lives inside the Transmission Control Protocol, which carries most web traffic and file transfers. The mechanism prevents a single fast sender from flooding routers and dropping everyone's data."

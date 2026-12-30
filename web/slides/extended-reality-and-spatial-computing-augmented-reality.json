@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "places computer-generated images over a view of the…",
-     "label": "definition"
+     "value": "Augmented reality overlay",
+     "label": "definition",
+     "full": "places computer-generated images over a view of the…"
     },
     {
-     "value": "keeps the real environment visible and adds digital…",
-     "label": "contrast with virtual reality"
+     "value": "Real environment with digital overlays",
+     "label": "contrast with virtual reality",
+     "full": "keeps the real environment visible and adds digital…"
     },
     {
      "value": "term dates to the early 1990s",
      "label": "origin"
     },
     {
-     "value": "researchers at Boeing described a system for aircraft…",
-     "label": "first use"
+     "value": "Boeing aircraft system",
+     "label": "first use",
+     "full": "researchers at Boeing described a system for aircraft…"
     }
    ],
    "narration": "Augmented reality is a technology that places computer-generated images, sounds or other data over a view of the physical world. Unlike virtual reality, it keeps the real environment visible and adds digital layers to it. The term dates to the early 1990s, when researchers at Boeing described a system that guided aircraft assembly workers through their tasks."

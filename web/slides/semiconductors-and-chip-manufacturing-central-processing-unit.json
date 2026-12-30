@@ -13,12 +13,14 @@
      "label": "Definition"
     },
     {
-     "value": "Fetches, decodes, performs arithmetic and logic, writes results",
-     "label": "Working principle"
+     "value": "Fetch decode execute writeback",
+     "label": "Working principle",
+     "full": "Fetches, decodes, performs arithmetic and logic, writes results"
     },
     {
-     "value": "Built from billions of transistors etched onto silicon…",
-     "label": "Construction"
+     "value": "Billions of silicon transistors",
+     "label": "Construction",
+     "full": "Built from billions of transistors etched onto silicon…"
     },
     {
      "value": "Clock speed measured in hertz",

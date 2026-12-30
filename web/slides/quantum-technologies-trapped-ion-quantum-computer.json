@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "stores quantum information in electrically charged atoms held…",
-     "label": "what it stores"
+     "value": "Quantum information in ions",
+     "label": "what it stores",
+     "full": "stores quantum information in electrically charged atoms held…"
     },
     {
-     "value": "lasers manipulate the ions' internal states to perform…",
-     "label": "control method"
+     "value": "Laser manipulation of ions",
+     "label": "control method",
+     "full": "lasers manipulate the ions' internal states to perform…"
     },
     {
-     "value": "shared motion couples separate qubits together",
-     "label": "qubit coupling"
+     "value": "shared motion coupling",
+     "label": "qubit coupling",
+     "full": "shared motion couples separate qubits together"
     },
     {
      "value": "approach dates to proposals in the 1990s",

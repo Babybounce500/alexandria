@@ -25,8 +25,9 @@
      "label": "history"
     },
     {
-     "value": "John von Neumann explored computing with unreliable components",
-     "label": "origin"
+     "value": "John von Neumann unreliable computing",
+     "label": "origin",
+     "full": "John von Neumann explored computing with unreliable components"
     }
    ],
    "narration": "Stochastic computing represents numbers as probabilities encoded in random bit streams, where the fraction of ones equals the value. A stream with half its bits set to one stands for 0.5, and multiplication becomes a single AND gate. The idea dates to the 1950s, when John von Neumann explored computing with unreliable components."

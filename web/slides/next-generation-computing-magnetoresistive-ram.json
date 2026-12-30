@@ -21,12 +21,14 @@
      "label": "endurance"
     },
     {
-     "value": "emerged from research laboratories in the 1990s",
-     "label": "origin"
+     "value": "1990s research labs",
+     "label": "origin",
+     "full": "emerged from research laboratories in the 1990s"
     },
     {
-     "value": "reached commercial production in the early 2000s",
-     "label": "commercialisation"
+     "value": "Commercial production early 2000s",
+     "label": "commercialisation",
+     "full": "reached commercial production in the early 2000s"
     }
    ],
    "narration": "Magnetoresistive random-access memory stores each bit as the magnetic orientation of a thin film rather than as an electric charge. It keeps its contents when power is removed, unlike ordinary computer memory, and it can be read and written very many times with little wear. The technology emerged from research laboratories in the 1990s and reached commercial production in the early 2000s."

@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "The initial stage in natural language generation",
-     "label": "Stage"
+     "value": "Initial NLG stage",
+     "label": "Stage",
+     "full": "The initial stage in natural language generation"
     },
     {
-     "value": "Decides what information to convey to a user",
-     "label": "Purpose"
+     "value": "Information conveyed to user",
+     "label": "Purpose",
+     "full": "Decides what information to convey to a user"
     },
     {
-     "value": "Distinct from realization, which focuses on phrasing and…",
-     "label": "Contrast"
+     "value": "Contrast vs realization",
+     "label": "Contrast",
+     "full": "Distinct from realization, which focuses on phrasing and…"
     }
    ],
    "narration": "Content determination is the initial stage in natural language generation. It decides what information to convey to a user and selects relevant facts before grammatical structure or vocabulary is applied. Realization is distinct: it focuses on the actual phrasing and syntax of generated text."

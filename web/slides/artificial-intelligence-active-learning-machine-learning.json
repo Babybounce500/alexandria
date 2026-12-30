@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Active learning is a machine-learning approach",
-     "label": "definition"
+     "value": "Active learning",
+     "label": "definition",
+     "full": "Active learning is a machine-learning approach"
     },
     {
      "value": "A model chooses examples from a pool of…",
      "label": "mechanism"
     },
     {
-     "value": "A human expert labels the chosen examples",
-     "label": "role"
+     "value": "Human expert labels examples",
+     "label": "role",
+     "full": "A human expert labels the chosen examples"
     },
     {
-     "value": "Labelled data are expensive or slow to obtain",
-     "label": "problem"
+     "value": "Expensive labelled data",
+     "label": "problem",
+     "full": "Labelled data are expensive or slow to obtain"
     },
     {
      "value": "Unlabelled data are plentiful",

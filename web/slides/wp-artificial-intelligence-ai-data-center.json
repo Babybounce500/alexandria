@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "houses computers, storage, and networking gear needed to…",
-     "label": "definition"
+     "value": "Data center infrastructure",
+     "label": "definition",
+     "full": "houses computers, storage, and networking gear needed to…"
     },
     {
-     "value": "built around thousands of accelerators, often graphics processing…",
-     "label": "hardware"
+     "value": "thousands of accelerators",
+     "label": "hardware",
+     "full": "built around thousands of accelerators, often graphics processing…"
     },
     {
-     "value": "located near cheap power and cool climates to…",
-     "label": "location"
+     "value": "Cheap power cool climates",
+     "label": "location",
+     "full": "located near cheap power and cool climates to…"
     },
     {
      "value": "racks draw between 10 and 20 megawatts",

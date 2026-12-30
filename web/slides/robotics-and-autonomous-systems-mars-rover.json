@@ -13,16 +13,19 @@
      "label": "definition"
     },
     {
-     "value": "Rovers study rocks, soil and atmosphere with cameras…",
-     "label": "purpose"
+     "value": "Rovers study rocks soil atmosphere",
+     "label": "purpose",
+     "full": "Rovers study rocks, soil and atmosphere with cameras…"
     },
     {
-     "value": "The first successful rover landed in 1997",
-     "label": "history"
+     "value": "1997",
+     "label": "history",
+     "full": "The first successful rover landed in 1997"
     },
     {
-     "value": "Radio signals take between three and twenty-two minutes…",
-     "label": "communication"
+     "value": "Radio signal delay 3-22 minutes",
+     "label": "communication",
+     "full": "Radio signals take between three and twenty-two minutes…"
     }
    ],
    "narration": "A Mars rover is a wheeled robot that drives across the surface of Mars and studies its rocks, soil and atmosphere with cameras and instruments. Unlike orbiters, which look down from space, rovers move across the ground and examine details up close. The first successful rover landed in 1997, and several later rovers have operated for years beyond their planned lifetimes."

@@ -9,20 +9,24 @@
    "title": "Neural decoding basics",
    "facts": [
     {
-     "value": "process of inferring what a person perceives, intends…",
-     "label": "definition"
+     "value": "inferring perceptions and intentions",
+     "label": "definition",
+     "full": "process of inferring what a person perceives, intends…"
     },
     {
-     "value": "researchers place electrodes on the scalp or inside…",
-     "label": "method"
+     "value": "Scalp or intracranial electrodes",
+     "label": "method",
+     "full": "researchers place electrodes on the scalp or inside…"
     },
     {
-     "value": "use statistical models to link patterns of activity…",
-     "label": "method"
+     "value": "statistical models",
+     "label": "method",
+     "full": "use statistical models to link patterns of activity…"
     },
     {
-     "value": "sits at the intersection of neuroscience, engineering…",
-     "label": "field"
+     "value": "Neuroengineering",
+     "label": "field",
+     "full": "sits at the intersection of neuroscience, engineering…"
     }
    ],
    "narration": "Neural decoding is the process of inferring what a person perceives, intends, or plans from recorded brain activity. Researchers place electrodes on the scalp or inside the brain, capture electrical signals, and use statistical models to link patterns of activity to movements, images, or words. The field sits at the intersection of neuroscience, engineering, and machine learning."

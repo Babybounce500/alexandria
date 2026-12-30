@@ -9,20 +9,24 @@
    "title": "Automatic image annotation basics",
    "facts": [
     {
-     "value": "assigning descriptive labels to regions or whole images…",
-     "label": "definition"
+     "value": "Image labeling",
+     "label": "definition",
+     "full": "assigning descriptive labels to regions or whole images…"
     },
     {
-     "value": "bridges pixels and words, turning photographs into searchable…",
-     "label": "purpose"
+     "value": "Photo-to-text search",
+     "label": "purpose",
+     "full": "bridges pixels and words, turning photographs into searchable…"
     },
     {
-     "value": "grew from early object-detection systems in the 1990s…",
-     "label": "history"
+     "value": "1990s object-detection systems",
+     "label": "history",
+     "full": "grew from early object-detection systems in the 1990s…"
     },
     {
-     "value": "can label thousands of object classes across diverse…",
-     "label": "capability"
+     "value": "thousands of object classes",
+     "label": "capability",
+     "full": "can label thousands of object classes across diverse…"
     }
    ],
    "narration": "Automatic image annotation is the task of assigning descriptive labels to regions or whole images using computer vision and machine learning. It bridges pixels and words, turning photographs into searchable text without human tagging. The field grew from early object-detection systems in the 1990s to modern deep-learning models that can label thousands of object classes across diverse scenes."

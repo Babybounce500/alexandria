@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "fixed number of numbered storage locations called registers",
-     "label": "memory"
+     "value": "numbered registers",
+     "label": "memory",
+     "full": "fixed number of numbered storage locations called registers"
     },
     {
-     "value": "each register holds a non-negative integer",
-     "label": "capacity"
+     "value": "Non-negative integer",
+     "label": "capacity",
+     "full": "each register holds a non-negative integer"
     },
     {
-     "value": "program changes values through a short list of…",
-     "label": "operation"
+     "value": "program changes values",
+     "label": "operation",
+     "full": "program changes values through a short list of…"
     },
     {
-     "value": "can compute any partial recursive function",
-     "label": "capability"
+     "value": "Turing complete",
+     "label": "capability",
+     "full": "can compute any partial recursive function"
     }
    ],
    "narration": "A register machine is an abstract computing device whose memory consists of a fixed number of numbered storage locations called registers. Each register holds a non-negative integer, and a program changes those values through a short list of simple instructions."

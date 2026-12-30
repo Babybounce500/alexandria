@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Key size is the length of a cryptographic…",
-     "label": "definition"
+     "value": "Key size",
+     "label": "definition",
+     "full": "Key size is the length of a cryptographic…"
     },
     {
-     "value": "Each added bit doubles the number of possible…",
-     "label": "growth"
+     "value": "Each bit doubles possibilities",
+     "label": "growth",
+     "full": "Each added bit doubles the number of possible…"
     },
     {
-     "value": "Symmetric systems use the same key to lock…",
-     "label": "type"
+     "value": "Same key for lock and unlock",
+     "label": "type",
+     "full": "Symmetric systems use the same key to lock…"
     },
     {
      "value": "Public systems use one key to lock and…",

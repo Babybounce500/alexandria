@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "An integer counter used by concurrent programs to…",
-     "label": "What is it"
+     "value": "Concurrency counter",
+     "label": "What is it",
+     "full": "An integer counter used by concurrent programs to…"
     },
     {
-     "value": "Controls how many threads or processes may enter…",
-     "label": "Purpose"
+     "value": "Thread entry limit",
+     "label": "Purpose",
+     "full": "Controls how many threads or processes may enter…"
     },
     {
-     "value": "Prevents race conditions where two tasks change the…",
-     "label": "Benefit"
+     "value": "Race condition prevention",
+     "label": "Benefit",
+     "full": "Prevents race conditions where two tasks change the…"
     },
     {
-     "value": "Supports two atomic operations called wait and signal",
-     "label": "Mechanism"
+     "value": "wait and signal",
+     "label": "Mechanism",
+     "full": "Supports two atomic operations called wait and signal"
     }
    ],
    "narration": "A semaphore is an integer counter used by concurrent programs to coordinate access to shared resources. It controls how many threads or processes may enter a critical section at once. The mechanism prevents race conditions, in which two tasks change the same data at the same time and produce results that depend on timing."

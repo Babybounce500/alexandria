@@ -21,8 +21,9 @@
      "label": "Location"
     },
     {
-     "value": "Represents companies involved in machine vision",
-     "label": "Focus"
+     "value": "Machine vision companies",
+     "label": "Focus",
+     "full": "Represents companies involved in machine vision"
     }
    ],
    "narration": "The Automated Imaging Association is a North American trade organization that represents companies involved in machine vision. Founded in 1984 and based in Ann Arbor, Michigan, it provides standards, market research, and networking opportunities for manufacturers and system integrators."

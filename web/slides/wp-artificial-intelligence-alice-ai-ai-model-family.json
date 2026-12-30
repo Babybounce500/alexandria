@@ -21,8 +21,9 @@
      "label": "model type"
     },
     {
-     "value": "Integrates symbolic logic with neural networks",
-     "label": "architecture"
+     "value": "Symbolic-neural integration",
+     "label": "architecture",
+     "full": "Integrates symbolic logic with neural networks"
     }
    ],
    "narration": "Alice AI is a family of large language models developed by Synthetica. It was first introduced in early 2023. These models combine symbolic logic with neural network architectures."

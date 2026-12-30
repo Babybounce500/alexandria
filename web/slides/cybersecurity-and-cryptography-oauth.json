@@ -17,8 +17,9 @@
      "label": "a third-party application can receive limited permission to read or change data held elsewhere"
     },
     {
-     "value": "protocol separates identity from permission",
-     "label": "the application never sees the login credentials"
+     "value": "Protocol separates identity",
+     "label": "the application never sees the login credentials",
+     "full": "protocol separates identity from permission"
     },
     {
      "value": "second major version",

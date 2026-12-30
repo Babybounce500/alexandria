@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Extract, transform, load is a process that moves…",
-     "label": "definition"
+     "value": "ETL process",
+     "label": "definition",
+     "full": "Extract, transform, load is a process that moves…"
     },
     {
-     "value": "A company pulls records from sales databases…",
-     "label": "sources"
+     "value": "Sales database records",
+     "label": "sources",
+     "full": "A company pulls records from sales databases…"
     },
     {
      "value": "Data is cleaned into a common form",
      "label": "transformation"
     },
     {
-     "value": "Data is written into a central store such…",
-     "label": "destination"
+     "value": "Central data store",
+     "label": "destination",
+     "full": "Data is written into a central store such…"
     },
     {
      "value": "The three steps run in order…",

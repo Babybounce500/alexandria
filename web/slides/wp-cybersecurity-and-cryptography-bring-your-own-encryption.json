@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Users or departments supply their own encryption tools…",
-     "label": "Policy"
+     "value": "User-supplied encryption tools",
+     "label": "Policy",
+     "full": "Users or departments supply their own encryption tools…"
     },
     {
-     "value": "Organizations may use BYOE to meet specific regulatory…",
-     "label": "Purpose"
+     "value": "BYOE for regulatory compliance",
+     "label": "Purpose",
+     "full": "Organizations may use BYOE to meet specific regulatory…"
     },
     {
      "value": "BYOE can keep control of keys that a…",
      "label": "Key control"
     },
     {
-     "value": "BYOE is not the same as client-side encryption…",
-     "label": "Distinction"
+     "value": "BYOE vs client-side encryption",
+     "label": "Distinction",
+     "full": "BYOE is not the same as client-side encryption…"
     }
    ],
    "narration": "BYOE is a policy in which users or departments supply their own encryption tools for data at rest or in transit. Organizations may use it to meet specific regulatory requirements or keep control of keys. It differs from client-side encryption and end-to-end encryption."

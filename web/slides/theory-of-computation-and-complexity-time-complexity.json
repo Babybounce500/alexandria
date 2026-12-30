@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Time complexity describes how running time grows as…",
-     "label": "definition"
+     "value": "Time complexity",
+     "label": "definition",
+     "full": "Time complexity describes how running time grows as…"
     },
     {
-     "value": "It counts basic operations such as comparisons or…",
-     "label": "measurement"
+     "value": "Basic operation count",
+     "label": "measurement",
+     "full": "It counts basic operations such as comparisons or…"
     },
     {
-     "value": "Results are expressed as a function of input…",
-     "label": "notation"
+     "value": "Results as function of input",
+     "label": "notation",
+     "full": "Results are expressed as a function of input…"
     },
     {
-     "value": "It compares algorithms independently of processor speed or…",
-     "label": "purpose"
+     "value": "It compares algorithms",
+     "label": "purpose",
+     "full": "It compares algorithms independently of processor speed or…"
     }
    ],
    "narration": "Time complexity describes how the running time of an algorithm grows as the size of its input increases. It is measured by counting basic operations rather than seconds on a clock. The result is expressed as a function of input length, usually written with big O notation."

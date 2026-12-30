@@ -9,24 +9,28 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "stores data as nodes and edges rather than…",
-     "label": "core idea"
+     "value": "nodes and edges",
+     "label": "core idea",
+     "full": "stores data as nodes and edges rather than…"
     },
     {
      "value": "nodes represent entities such as person…",
      "label": "node role"
     },
     {
-     "value": "edges record relationships such as knows…",
-     "label": "edge role"
+     "value": "edge role relationships",
+     "label": "edge role",
+     "full": "edges record relationships such as knows…"
     },
     {
-     "value": "both nodes and edges can carry named properties",
-     "label": "properties"
+     "value": "Node and edge properties",
+     "label": "properties",
+     "full": "both nodes and edges can carry named properties"
     },
     {
-     "value": "treats connections as first-class data instead of reconstructing…",
-     "label": "storage approach"
+     "value": "Connections as first-class data",
+     "label": "storage approach",
+     "full": "treats connections as first-class data instead of reconstructing…"
     }
    ],
    "narration": "A graph database stores data as nodes and edges rather than as rows in tables. Each node represents an entity such as a person, product or sensor reading, while each edge records a relationship between two nodes, such as knows, bought or measures. Both nodes and edges can carry named properties, and the database treats connections as first-class data instead of reconstructing them at query time."

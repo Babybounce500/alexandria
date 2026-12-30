@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Stores data using electric polarisation of a crystalline…",
-     "label": "What it uses"
+     "value": "Electric polarisation of crystals",
+     "label": "What it uses",
+     "full": "Stores data using electric polarisation of a crystalline…"
     },
     {
-     "value": "Keeps contents when power is switched off",
-     "label": "Non-volatile"
+     "value": "Non-volatile memory",
+     "label": "Non-volatile",
+     "full": "Keeps contents when power is switched off"
     },
     {
-     "value": "Combines fast read and write speeds with retention…",
-     "label": "Key benefit"
+     "value": "Fast read write retention",
+     "label": "Key benefit",
+     "full": "Combines fast read and write speeds with retention…"
     },
     {
-     "value": "Does not need refreshing unlike dynamic RAM capacitors",
-     "label": "Advantage"
+     "value": "No refresh needed",
+     "label": "Advantage",
+     "full": "Does not need refreshing unlike dynamic RAM capacitors"
     }
    ],
    "narration": "Ferroelectric RAM is a type of computer memory that stores data using the electric polarisation of a crystalline material rather than electrical charge alone. Unlike ordinary RAM, it keeps its contents when the power is switched off, making it non-volatile. It combines fast read and write speeds with the ability to retain information without a battery."

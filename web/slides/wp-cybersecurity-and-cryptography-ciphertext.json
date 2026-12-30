@@ -13,16 +13,19 @@
      "label": "Definition"
     },
     {
-     "value": "A string of bits or characters that appears…",
-     "label": "Form"
+     "value": "Bit string",
+     "label": "Form",
+     "full": "A string of bits or characters that appears…"
     },
     {
-     "value": "Only someone with the correct key can recover…",
-     "label": "Key"
+     "value": "Key holder recovery only",
+     "label": "Key",
+     "full": "Only someone with the correct key can recover…"
     },
     {
-     "value": "Can be transmitted or stored safely even if…",
-     "label": "Use"
+     "value": "Safe transmission and storage",
+     "label": "Use",
+     "full": "Can be transmitted or stored safely even if…"
     }
    ],
    "narration": "Ciphertext is the scrambled form of a message after encryption. It is a string of bits or characters that appears random, but it is not itself a code. Without the correct key, it reveals nothing about the plaintext."

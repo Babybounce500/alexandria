@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "task designed to show photons can sample probability…",
-     "label": "definition"
+     "value": "photon probability sampling task",
+     "label": "definition",
+     "full": "task designed to show photons can sample probability…"
     },
     {
-     "value": "device sends identical photons through beam splitters and…",
-     "label": "mechanism"
+     "value": "identical photons through beam splitters",
+     "label": "mechanism",
+     "full": "device sends identical photons through beam splitters and…"
     },
     {
-     "value": "belongs to quantum technologies and is studied as…",
-     "label": "purpose"
+     "value": "quantum technologies",
+     "label": "purpose",
+     "full": "belongs to quantum technologies and is studied as…"
     },
     {
-     "value": "probability of output pattern given by permanent of…",
-     "label": "mathematics"
+     "value": "Permanent of matrix",
+     "label": "mathematics",
+     "full": "probability of output pattern given by permanent of…"
     }
    ],
    "narration": "Boson sampling is a task designed to show that photons can sample from probability distributions that classical computers cannot reproduce efficiently. A device sends identical photons through a network of beam splitters and phase shifters, then counts how many photons emerge at each output. It belongs to quantum technologies and is studied as a possible route to demonstrating quantum advantage without building a full-scale quantum computer."

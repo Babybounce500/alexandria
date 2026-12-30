@@ -9,20 +9,23 @@
    "title": "Kalman filter basics",
    "facts": [
     {
-     "value": "An algorithm that estimates the changing state of…",
-     "label": "What it is"
+     "value": "State estimation algorithm",
+     "label": "What it is",
+     "full": "An algorithm that estimates the changing state of…"
     },
     {
      "value": "Developed by Rudolf E. Kalman in 1960",
      "label": "Origin"
     },
     {
-     "value": "Used in navigation, robotics, economics and signal processing",
-     "label": "Applications"
+     "value": "Used in navigation, robotics,",
+     "label": "Applications",
+     "full": "Used in navigation, robotics, economics and signal processing"
     },
     {
-     "value": "Combines predictions from a physical model with new…",
-     "label": "How it works"
+     "value": "Physical model predictions",
+     "label": "How it works",
+     "full": "Combines predictions from a physical model with new…"
     }
    ],
    "narration": "A Kalman filter is an algorithm that estimates the changing state of a system from a series of noisy measurements. Developed by Rudolf E. Kalman in 1960, it combines predictions from a physical model with new observations to produce an estimate better than either source alone. It is used in navigation, robotics, economics and signal processing."

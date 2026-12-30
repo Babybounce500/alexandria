@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "A method for solving optimisation problems by exploiting…",
-     "label": "definition"
+     "value": "Optimisation problem-solving method",
+     "label": "definition",
+     "full": "A method for solving optimisation problems by exploiting…"
     },
     {
-     "value": "Encodes a problem as an energy landscape and…",
-     "label": "mechanism"
+     "value": "Energy landscape encoding",
+     "label": "mechanism",
+     "full": "Encodes a problem as an energy landscape and…"
     },
     {
-     "value": "Developed in the late 1980s and early 1990s…",
-     "label": "history"
+     "value": "Late 1980s–early 1990s",
+     "label": "history",
+     "full": "Developed in the late 1980s and early 1990s…"
     },
     {
-     "value": "Commercial annealers use superconducting loops cooled near absolute…",
-     "label": "hardware"
+     "value": "Superconducting annealers",
+     "label": "hardware",
+     "full": "Commercial annealers use superconducting loops cooled near absolute…"
     }
    ],
    "narration": "Quantum annealing is a method for solving optimisation problems by exploiting quantum fluctuations to move between candidate solutions. A problem is encoded as an energy landscape, and the machine seeks its lowest point, which corresponds to the best answer. The technique was developed in the late 1980s and early 1990s by several research groups."

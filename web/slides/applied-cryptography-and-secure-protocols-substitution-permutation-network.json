@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "A design for block ciphers that scrambles data…",
-     "label": "Definition"
+     "value": "Block cipher design",
+     "label": "Definition",
+     "full": "A design for block ciphers that scrambles data…"
     },
     {
-     "value": "Each round replaces small blocks of bits using…",
-     "label": "Mechanism"
+     "value": "Bit block substitution",
+     "label": "Mechanism",
+     "full": "Each round replaces small blocks of bits using…"
     },
     {
-     "value": "The pattern underlies the Advanced Encryption Standard",
-     "label": "Standard"
+     "value": "Advanced Encryption Standard",
+     "label": "Standard",
+     "full": "The pattern underlies the Advanced Encryption Standard"
     },
     {
-     "value": "Adopted by the United States National Institute of…",
-     "label": "Adoption"
+     "value": "US NIST Adoption",
+     "label": "Adoption",
+     "full": "Adopted by the United States National Institute of…"
     }
    ],
    "narration": "A substitution-permutation network is a design for block ciphers that scrambles data through repeated rounds of substitution and permutation. Each round replaces small blocks of bits using fixed tables and then rearranges the bits across the whole block. The pattern underlies the Advanced Encryption Standard, adopted by the United States National Institute of Standards and Technology in 2001."

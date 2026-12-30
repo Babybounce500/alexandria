@@ -9,16 +9,18 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Formal system for proving program behavior",
-     "label": "What it is"
+     "value": "Formal verification system",
+     "label": "What it is",
+     "full": "Formal system for proving program behavior"
     },
     {
      "value": "Developed by Tony Hoare in 1969",
      "label": "Origin"
     },
     {
-     "value": "Attaches precondition and postcondition to each command",
-     "label": "Core mechanism"
+     "value": "Attaches precondition",
+     "label": "Core mechanism",
+     "full": "Attaches precondition and postcondition to each command"
     },
     {
      "value": "Foundation of program verification",

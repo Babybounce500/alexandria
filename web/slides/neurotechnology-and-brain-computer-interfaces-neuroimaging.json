@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "set of techniques used to make pictures of…",
-     "label": "definition"
+     "value": "imaging techniques",
+     "label": "definition",
+     "full": "set of techniques used to make pictures of…"
     },
     {
-     "value": "began with X-ray computed tomography in the early…",
-     "label": "origin"
+     "value": "X-ray computed tomography",
+     "label": "origin",
+     "full": "began with X-ray computed tomography in the early…"
     },
     {
-     "value": "includes magnetic resonance imaging, positron emission tomography…",
-     "label": "methods"
+     "value": "MRI PET imaging",
+     "label": "methods",
+     "full": "includes magnetic resonance imaging, positron emission tomography…"
     },
     {
-     "value": "lets researchers and doctors see where blood flows…",
-     "label": "purpose"
+     "value": "Blood flow visualization",
+     "label": "purpose",
+     "full": "lets researchers and doctors see where blood flows…"
     }
    ],
    "narration": "Neuroimaging is the set of techniques used to make pictures of the living brain's structure and activity. It began with X-ray computed tomography in the early 1970s and now includes magnetic resonance imaging, positron emission tomography, electroencephalography and magnetoencephalography. These methods let researchers and doctors see where blood flows, where neurons fire, and how different regions connect, without opening the skull."

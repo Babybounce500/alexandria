@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "links computers in different locations so they work…",
-     "label": "definition"
+     "value": "computer network",
+     "label": "definition",
+     "full": "links computers in different locations so they work…"
     },
     {
-     "value": "each machine keeps its own operating system and…",
-     "label": "architecture"
+     "value": "per-machine OS",
+     "label": "architecture",
+     "full": "each machine keeps its own operating system and…"
     },
     {
-     "value": "coordinating layer shares processors, storage and data across…",
-     "label": "mechanism"
+     "value": "shared processors storage data",
+     "label": "mechanism",
+     "full": "coordinating layer shares processors, storage and data across…"
     },
     {
-     "value": "idea grew out of scientific projects in the…",
-     "label": "origin"
+     "value": "scientific projects",
+     "label": "origin",
+     "full": "idea grew out of scientific projects in the…"
     }
    ],
    "narration": "Grid computing connects computers in different locations so they work together on one task. Each machine keeps its own operating system and administration. A coordinating layer shares processors, storage and data across the network. The idea grew out of scientific projects in the 1990s that needed more power than any single computer could supply."

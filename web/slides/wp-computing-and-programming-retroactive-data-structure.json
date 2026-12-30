@@ -9,20 +9,24 @@
    "title": "Changing Past Operations",
    "facts": [
     {
-     "value": "A computational object that allows for modification of…",
-     "label": "Definition"
+     "value": "Modifiable computational object",
+     "label": "Definition",
+     "full": "A computational object that allows for modification of…"
     },
     {
-     "value": "Insert, delete, or update an operation at a…",
-     "label": "Modification"
+     "value": "Operation modification",
+     "label": "Modification",
+     "full": "Insert, delete, or update an operation at a…"
     },
     {
-     "value": "Automatically updates all subsequent results",
-     "label": "Effect"
+     "value": "Auto-updates subsequent results",
+     "label": "Effect",
+     "full": "Automatically updates all subsequent results"
     },
     {
-     "value": "The current state remains consistent with the modified…",
-     "label": "Consistency"
+     "value": "Consistent state",
+     "label": "Consistency",
+     "full": "The current state remains consistent with the modified…"
     }
    ],
    "narration": "A retroactive data structure allows modification of past operations. A user can insert, delete, or update an operation at a specific point in the past, and the system automatically updates subsequent results to keep the current state consistent with the modified history of inputs."

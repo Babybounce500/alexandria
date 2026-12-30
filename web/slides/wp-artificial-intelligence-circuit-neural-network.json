@@ -9,12 +9,14 @@
    "title": "Neural Circuits",
    "facts": [
     {
-     "value": "A functional assembly of interconnected artificial neurons",
-     "label": "Structure"
+     "value": "Neural network",
+     "label": "Structure",
+     "full": "A functional assembly of interconnected artificial neurons"
     },
     {
-     "value": "Processes specific patterns of information",
-     "label": "Purpose"
+     "value": "Pattern processing",
+     "label": "Purpose",
+     "full": "Processes specific patterns of information"
     },
     {
      "value": "Performs a distinct computational task",

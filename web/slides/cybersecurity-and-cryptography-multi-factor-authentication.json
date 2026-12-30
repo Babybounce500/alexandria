@@ -9,16 +9,18 @@
    "title": "Multi-factor authentication basics",
    "facts": [
     {
-     "value": "A factor is a category of proof: something…",
-     "label": "definition"
+     "value": "factor category of proof",
+     "label": "definition",
+     "full": "A factor is a category of proof: something…"
     },
     {
      "value": "The goal is that losing one factor does…",
      "label": "purpose"
     },
     {
-     "value": "Multi-factor authentication requires presenting two or more separate…",
-     "label": "requirement"
+     "value": "Multi-factor authentication",
+     "label": "requirement",
+     "full": "Multi-factor authentication requires presenting two or more separate…"
     }
    ],
    "narration": "Multi-factor authentication is a method of proving identity by presenting two or more separate kinds of evidence. A factor is a category of proof: something the user knows, something the user has, or something the user is. The goal is that losing one factor does not by itself give an attacker access to an account or system."

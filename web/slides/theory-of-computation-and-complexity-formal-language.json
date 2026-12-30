@@ -13,16 +13,19 @@
      "label": "Definition"
     },
     {
-     "value": "It belongs to mathematical logic and computer science",
-     "label": "Field"
+     "value": "Mathematical logic and computer science",
+     "label": "Field",
+     "full": "It belongs to mathematical logic and computer science"
     },
     {
-     "value": "It describes the valid inputs and outputs of…",
-     "label": "Purpose"
+     "value": "Valid inputs and outputs",
+     "label": "Purpose",
+     "full": "It describes the valid inputs and outputs of…"
     },
     {
-     "value": "Unlike a natural language, it has no native…",
-     "label": "Contrast"
+     "value": "No native speakers",
+     "label": "Contrast",
+     "full": "Unlike a natural language, it has no native…"
     }
    ],
    "narration": "A formal language is a set of strings built from a fixed alphabet according to precise rules. It belongs to mathematical logic and computer science, where it describes the valid inputs and outputs of machines and programs. Unlike a natural language, it has no native speakers and no ambiguity."

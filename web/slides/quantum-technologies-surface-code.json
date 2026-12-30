@@ -17,12 +17,14 @@
      "label": "arrangement"
     },
     {
-     "value": "leading error-correcting code for superconducting qubits",
-     "label": "status"
+     "value": "surface code",
+     "label": "status",
+     "full": "leading error-correcting code for superconducting qubits"
     },
     {
-     "value": "detects errors without measuring the quantum state itself",
-     "label": "method"
+     "value": "indirect error detection",
+     "label": "method",
+     "full": "detects errors without measuring the quantum state itself"
     }
    ],
    "narration": "Surface code is a quantum error-correcting code that protects fragile quantum information by spreading it across many physical qubits arranged on a two-dimensional grid. It is the leading error-correcting code for superconducting qubits, the type used in many current quantum processors. The code detects errors without measuring the quantum state itself, which would destroy the computation."

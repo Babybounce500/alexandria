@@ -13,8 +13,9 @@
      "label": "origin"
     },
     {
-     "value": "Security rests on discrete logarithms in a finite…",
-     "label": "security basis"
+     "value": "Discrete logarithms",
+     "label": "security basis",
+     "full": "Security rests on discrete logarithms in a finite…"
     },
     {
      "value": "Public key y equals g raised to x…",

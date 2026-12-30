@@ -21,8 +21,9 @@
      "label": "Maintainer"
     },
     {
-     "value": "semantic search, recommendation systems and question answering",
-     "label": "Applications"
+     "value": "semantic search recommendation QA",
+     "label": "Applications",
+     "full": "semantic search, recommendation systems and question answering"
     }
    ],
    "narration": "ChromaDB is an open-source vector database designed to store, index and retrieve embeddings for machine learning workloads. The project began in 2021 and is maintained by Chroma, a company that offers hosted versions of the software."

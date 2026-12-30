@@ -13,16 +13,18 @@
      "label": "declarative language"
     },
     {
-     "value": "System decides which indexes to use, join order…",
-     "label": "optimizer tasks"
+     "value": "Index selection and join order",
+     "label": "optimizer tasks",
+     "full": "System decides which indexes to use, join order…"
     },
     {
      "value": "Poor plan can take hours where a good…",
      "label": "performance impact"
     },
     {
-     "value": "PostgreSQL keeps histograms of value distribution",
-     "label": "statistics example"
+     "value": "PostgreSQL value histograms",
+     "label": "statistics example",
+     "full": "PostgreSQL keeps histograms of value distribution"
     }
    ],
    "narration": "Query optimization is the process by which a database management system chooses the fastest way to answer a query written in a declarative language such as SQL. The user states what data is wanted, not how to find it, so the system must decide which indexes to use, which order to join tables, and how to filter rows."

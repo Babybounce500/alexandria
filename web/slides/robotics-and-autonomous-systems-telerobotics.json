@@ -13,16 +13,19 @@
      "label": "definition"
     },
     {
-     "value": "commands travel over a communication link",
-     "label": "mechanism"
+     "value": "command link",
+     "label": "mechanism",
+     "full": "commands travel over a communication link"
     },
     {
-     "value": "robot sends back information from its sensors",
-     "label": "feedback"
+     "value": "sensor feedback",
+     "label": "feedback",
+     "full": "robot sends back information from its sensors"
     },
     {
-     "value": "used in surgery, bomb disposal, spaceflight and deep-sea…",
-     "label": "applications"
+     "value": "Used in surgery, bomb disposal,",
+     "label": "applications",
+     "full": "used in surgery, bomb disposal, spaceflight and deep-sea…"
     }
    ],
    "narration": "Telerobotics lets a human operator control a robot from a distance. Commands travel over a communication link while the robot sends back information from its sensors. This allows the operator to act in places they cannot reach themselves. The field links robotics with teleoperation and is used in surgery, bomb disposal, spaceflight and deep-sea work."

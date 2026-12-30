@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "public platform for comparing artificial-intelligence models through human…",
-     "label": "What it is"
+     "value": "AI model comparison platform",
+     "label": "What it is",
+     "full": "public platform for comparing artificial-intelligence models through human…"
     },
     {
-     "value": "grew out of Chatbot Arena, associated with LMSYS…",
-     "label": "Origin"
+     "value": "Chatbot Arena",
+     "label": "Origin",
+     "full": "grew out of Chatbot Arena, associated with LMSYS…"
     },
     {
-     "value": "collects preferences from people who compare model outputs",
-     "label": "Method"
+     "value": "Pairwise preference collection",
+     "label": "Method",
+     "full": "collects preferences from people who compare model outputs"
     },
     {
-     "value": "rankings are useful evidence about perceived answer quality",
-     "label": "What rankings show"
+     "value": "Perceived answer quality",
+     "label": "What rankings show",
+     "full": "rankings are useful evidence about perceived answer quality"
     }
    ],
    "narration": "Arena.ai is a public platform for comparing artificial-intelligence models through human judgments of their answers. It grew out of Chatbot Arena, a research project associated with LMSYS and the University of California, Berkeley. Instead of scoring every model against a fixed answer key, Arena collects preferences from people who compare model outputs."

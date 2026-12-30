@@ -9,20 +9,24 @@
    "title": "Dynamic random-access memory basics",
    "facts": [
     {
-     "value": "It stores each bit as an electrical charge…",
-     "label": "storage mechanism"
+     "value": "Electrical charge storage",
+     "label": "storage mechanism",
+     "full": "It stores each bit as an electrical charge…"
     },
     {
-     "value": "It must be refreshed many times each second…",
-     "label": "refresh need"
+     "value": "Refresh many times per second",
+     "label": "refresh need",
+     "full": "It must be refreshed many times each second…"
     },
     {
-     "value": "The name dynamic refers to this need for…",
-     "label": "naming"
+     "value": "dynamic naming",
+     "label": "naming",
+     "full": "The name dynamic refers to this need for…"
     },
     {
-     "value": "It distinguishes DRAM from static memory that holds…",
-     "label": "contrast"
+     "value": "DRAM vs static memory",
+     "label": "contrast",
+     "full": "It distinguishes DRAM from static memory that holds…"
     }
    ],
    "narration": "Dynamic random-access memory is the main working memory of computers. It stores each bit as an electrical charge in a tiny capacitor paired with a transistor. Because the charge leaks away, it must be refreshed many times each second. The name dynamic refers to this need for continual renewal, which distinguishes it from static memory that holds its state without refreshing."

@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "A cloud computing model where a provider rents…",
-     "label": "Definition"
+     "value": "Cloud computing model",
+     "label": "Definition",
+     "full": "A cloud computing model where a provider rents…"
     },
     {
      "value": "Customer writes code and deploys it",
      "label": "Customer role"
     },
     {
-     "value": "Provider operates servers, operating systems, databases and middleware",
-     "label": "Provider role"
+     "value": "Provider operates servers,",
+     "label": "Provider role",
+     "full": "Provider operates servers, operating systems, databases and middleware"
     },
     {
-     "value": "Sits between infrastructure as a service and software…",
-     "label": "Position"
+     "value": "Between IaaS and SaaS",
+     "label": "Position",
+     "full": "Sits between infrastructure as a service and software…"
     }
    ],
    "narration": "Platform as a service is a cloud computing model in which a provider rents out a ready-made platform for building, running and managing applications. The customer writes code and deploys it, while the provider operates the servers, operating systems, databases and middleware underneath. It sits between infrastructure as a service, where the customer still configures virtual machines, and software as a service, where the customer only uses finished software."

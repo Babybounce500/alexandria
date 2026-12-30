@@ -17,8 +17,9 @@
      "label": "purpose"
     },
     {
-     "value": "guided by cameras, lidar and satellite navigation",
-     "label": "how it moves"
+     "value": "Camera lidar satellite navigation",
+     "label": "how it moves",
+     "full": "guided by cameras, lidar and satellite navigation"
     },
     {
      "value": "began appearing in the mid-2010s",

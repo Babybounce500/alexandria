@@ -9,20 +9,24 @@
    "title": "What Is a Chiplet",
    "facts": [
     {
-     "value": "A chiplet is a small, specialised piece of…",
-     "label": "definition"
+     "value": "chiplet",
+     "label": "definition",
+     "full": "A chiplet is a small, specialised piece of…"
     },
     {
-     "value": "Chiplets work together inside one electronic package",
-     "label": "function"
+     "value": "Chiplets in one package",
+     "label": "function",
+     "full": "Chiplets work together inside one electronic package"
     },
     {
-     "value": "Each chiplet may be only a few millimetres…",
-     "label": "size"
+     "value": "Chiplet size few millimetres",
+     "label": "size",
+     "full": "Each chiplet may be only a few millimetres…"
     },
     {
-     "value": "Manufacturers assemble several dies using connections that carry…",
-     "label": "assembly"
+     "value": "Multi-die assembly connections",
+     "label": "assembly",
+     "full": "Manufacturers assemble several dies using connections that carry…"
     }
    ],
    "narration": "A chiplet is a small, specialised piece of silicon that works together with other chiplets inside one electronic package to perform the job of a larger processor. Instead of carving every function from a single slab of silicon, manufacturers assemble several dies, each perhaps only a few millimetres across, using connections that carry signals between them."

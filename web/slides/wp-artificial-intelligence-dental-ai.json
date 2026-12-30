@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Machine-learning systems designed to assist or automate tasks…",
-     "label": "Definition"
+     "value": "Machine-learning systems",
+     "label": "Definition",
+     "full": "Machine-learning systems designed to assist or automate tasks…"
     },
     {
-     "value": "Detect cavities, bone loss or alignment issues",
-     "label": "Uses"
+     "value": "Cavity bone loss alignment detection",
+     "label": "Uses",
+     "full": "Detect cavities, bone loss or alignment issues"
     },
     {
-     "value": "Used in clinics, dental labs and dental schools",
-     "label": "Settings"
+     "value": "Clinics, dental labs, dental schools",
+     "label": "Settings",
+     "full": "Used in clinics, dental labs and dental schools"
     }
    ],
    "narration": "Dental AI refers to machine-learning systems designed to assist or automate tasks in dentistry. These tools analyse radiographs, intraoral scans and patient records to detect cavities, bone loss or alignment issues. As of the early 2020s, they are used in clinics, dental labs and dental schools."

@@ -13,8 +13,9 @@
      "label": "separates foreground objects from background"
     },
     {
-     "value": "surveillance, traffic analysis, gesture recognition",
-     "label": "common applications"
+     "value": "Surveillance, traffic analysis,",
+     "label": "common applications",
+     "full": "surveillance, traffic analysis, gesture recognition"
     },
     {
      "value": "labels each pixel",

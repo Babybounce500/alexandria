@@ -17,12 +17,14 @@
      "label": "application"
     },
     {
-     "value": "Patches are distributed as files that a program…",
-     "label": "distribution"
+     "value": "Patch distribution files",
+     "label": "distribution",
+     "full": "Patches are distributed as files that a program…"
     },
     {
-     "value": "Microsoft has issued security updates on the second…",
-     "label": "Patch Tuesday"
+     "value": "Microsoft Patch Tuesday",
+     "label": "Patch Tuesday",
+     "full": "Microsoft has issued security updates on the second…"
     }
    ],
    "narration": "A patch is a change to software that corrects a defect, closes a security hole or alters how a program works. It is applied to code already in use rather than replacing the whole product. Patches are distributed as files that a program or an installer applies to the existing copy on a computer or server. Microsoft has issued security updates on the second Tuesday of each month since 2003."

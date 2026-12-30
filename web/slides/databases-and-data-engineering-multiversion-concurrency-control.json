@@ -17,8 +17,9 @@
      "label": "storage method"
     },
     {
-     "value": "It is used in PostgreSQL, Oracle Database and…",
-     "label": "products"
+     "value": "PostgreSQL Oracle Database",
+     "label": "products",
+     "full": "It is used in PostgreSQL, Oracle Database and…"
     }
    ],
    "narration": "Multiversion concurrency control lets readers and writers work without blocking each other. It keeps several versions of each row so a reader sees the state that existed when its transaction began. Writers create new versions instead of overwriting old ones. The method is used in PostgreSQL, Oracle Database and Microsoft SQL Server."

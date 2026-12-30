@@ -21,8 +21,9 @@
      "label": "framework"
     },
     {
-     "value": "Represents data and operators entirely as functions",
-     "label": "method"
+     "value": "Functional data and operators",
+     "label": "method",
+     "full": "Represents data and operators entirely as functions"
     }
    ],
    "narration": "Church encoding is a way of representing data and operators entirely as functions, named after Alonzo Church, who introduced it in the 1930s as part of lambda calculus. A number, a Boolean value, or a list is not stored as a primitive object but as a higher-order function that tells another function how to act on it."

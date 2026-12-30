@@ -13,12 +13,14 @@
      "label": "maximum thickness over thousands of years"
     },
     {
-     "value": "clay minerals and iron and manganese oxides",
-     "label": "main components fixed by microbial activity"
+     "value": "clay minerals iron manganese oxides",
+     "label": "main components fixed by microbial activity",
+     "full": "clay minerals and iron and manganese oxides"
     },
     {
-     "value": "less than one micrometre per thousand years",
-     "label": "estimated growth rate"
+     "value": "<1 µm per 1000 years",
+     "label": "estimated growth rate",
+     "full": "less than one micrometre per thousand years"
     },
     {
      "value": "Mojave Desert",

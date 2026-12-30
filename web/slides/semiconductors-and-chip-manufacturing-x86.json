@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Family of instruction sets used by microprocessors in…",
-     "label": "What is x86"
+     "value": "x86 instruction set family",
+     "label": "What is x86",
+     "full": "Family of instruction sets used by microprocessors in…"
     },
     {
-     "value": "Began with Intel's 16-bit 8086 chip in 1978",
-     "label": "Origin"
+     "value": "Intel 8086 1978",
+     "label": "Origin",
+     "full": "Began with Intel's 16-bit 8086 chip in 1978"
     },
     {
-     "value": "Dominant architecture for desktop and laptop computing",
-     "label": "Market position"
+     "value": "Dominant desktop laptop architecture",
+     "label": "Market position",
+     "full": "Dominant architecture for desktop and laptop computing"
     },
     {
-     "value": "Programs tell the processor which operations to carry…",
-     "label": "Function"
+     "value": "Programs",
+     "label": "Function",
+     "full": "Programs tell the processor which operations to carry…"
     }
    ],
    "narration": "X86 is a family of instruction sets used by microprocessors in personal computers and servers. It began with Intel's 16-bit 8086 chip in 1978 and grew into the dominant architecture for desktop and laptop computing. Programs written for x86 tell the processor which operations to carry out."

@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "A vector clock records event order across computers…",
-     "label": "definition"
+     "value": "Vector clock event order",
+     "label": "definition",
+     "full": "A vector clock records event order across computers…"
     },
     {
      "value": "Each computer keeps a list of counters…",
      "label": "definition"
     },
     {
-     "value": "Colin Fidge and Friedemann Mattern introduced the method…",
-     "label": "history"
+     "value": "Fidge Mattern method",
+     "label": "history",
+     "full": "Colin Fidge and Friedemann Mattern introduced the method…"
     },
     {
-     "value": "Comparing lists shows causal order or concurrency",
-     "label": "comparison"
+     "value": "Causal order or concurrency",
+     "label": "comparison",
+     "full": "Comparing lists shows causal order or concurrency"
     }
    ],
    "narration": "A vector clock is a data structure that records the order of events across several computers that share no single clock. Each computer keeps a list of counters, one for every computer in the system, and updates its own counter whenever it acts. The method was introduced independently by Colin Fidge and Friedemann Mattern in 1988."

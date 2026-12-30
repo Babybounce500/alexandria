@@ -13,12 +13,14 @@
      "label": "definition"
     },
     {
-     "value": "uses beam splitters, phase shifters and detectors",
-     "label": "components"
+     "value": "beam splitters phase shifters detectors",
+     "label": "components",
+     "full": "uses beam splitters, phase shifters and detectors"
     },
     {
-     "value": "put on firm theoretical footing in 2001 by…",
-     "label": "history"
+     "value": "2001",
+     "label": "history",
+     "full": "put on firm theoretical footing in 2001 by…"
     },
     {
      "value": "photons interact only weakly with matter",

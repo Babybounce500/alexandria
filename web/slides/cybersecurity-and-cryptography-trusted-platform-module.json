@@ -9,24 +9,28 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "dedicated security chip built into a computer's motherboard…",
-     "label": "what it is"
+     "value": "TPM security chip",
+     "label": "what it is",
+     "full": "dedicated security chip built into a computer's motherboard…"
     },
     {
      "value": "generates and stores cryptographic keys",
      "label": "core function"
     },
     {
-     "value": "measures the software that starts the machine",
-     "label": "measured boot"
+     "value": "Measured boot",
+     "label": "measured boot",
+     "full": "measures the software that starts the machine"
     },
     {
-     "value": "releases secrets only when the system state matches…",
-     "label": "conditional release"
+     "value": "Conditional release",
+     "label": "conditional release",
+     "full": "releases secrets only when the system state matches…"
     },
     {
-     "value": "standard maintained by the Trusted Computing Group",
-     "label": "standards body"
+     "value": "Trusted Computing Group",
+     "label": "standards body",
+     "full": "standard maintained by the Trusted Computing Group"
     },
     {
      "value": "Trusted Computing Group formed in 2003",

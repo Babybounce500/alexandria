@@ -9,20 +9,23 @@
    "title": "Limited Memory AI",
    "facts": [
     {
-     "value": "learn from data but cannot store information indefinitely",
-     "label": "limited memory artificial intelligence (AI)"
+     "value": "learns from data, no long-term storage",
+     "label": "limited memory artificial intelligence (AI)",
+     "full": "learn from data but cannot store information indefinitely"
     },
     {
      "value": "keep only the most recent examples or a…",
      "label": "memory"
     },
     {
-     "value": "discard older data to stay within hardware limits",
-     "label": "hardware limits"
+     "value": "Discard older data",
+     "label": "hardware limits",
+     "full": "discard older data to stay within hardware limits"
     },
     {
-     "value": "robotics, recommendation engines and real-time control",
-     "label": "widely used"
+     "value": "Robotics, recommendation engines",
+     "label": "widely used",
+     "full": "robotics, recommendation engines and real-time control"
     }
    ],
    "narration": "Limited memory artificial intelligence systems learn from data but cannot store information indefinitely. They are used in robotics, recommendation engines and real-time control, where quick decisions matter more than historical recall."

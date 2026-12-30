@@ -21,8 +21,9 @@
      "label": "comparison"
     },
     {
-     "value": "works on ordinary digital hardware and novel devices",
-     "label": "platforms"
+     "value": "Digital hardware and novel devices",
+     "label": "platforms",
+     "full": "works on ordinary digital hardware and novel devices"
     }
    ],
    "narration": "Hyperdimensional computing processes information with vectors that have thousands of dimensions, far more than the two or three dimensions familiar from geometry. Each concept is stored as a single point in this vast space, and similarity between ideas is measured by how close their points lie. The approach draws on cognitive science and machine learning, and it works on ordinary digital hardware as well as on novel devices."

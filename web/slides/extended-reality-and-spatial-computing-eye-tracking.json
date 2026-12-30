@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "measures where a person looks by recording the…",
-     "label": "definition"
+     "value": "eye tracking",
+     "label": "definition",
+     "full": "measures where a person looks by recording the…"
     },
     {
-     "value": "used in psychology, accessibility technology…",
-     "label": "applications"
+     "value": "psychology accessibility tech",
+     "label": "applications",
+     "full": "used in psychology, accessibility technology…"
     },
     {
-     "value": "typical consumer devices report accuracy within about one…",
-     "label": "accuracy"
+     "value": "accuracy within one meter",
+     "label": "accuracy",
+     "full": "typical consumer devices report accuracy within about one…"
     }
    ],
    "narration": "Eye tracking measures where a person looks by recording the position and movement of the eyes. It is used in psychology, accessibility technology, advertising research and extended reality systems. Typical consumer devices report accuracy within about one degree of visual angle."

@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "performs calculations inside memory chips instead of moving…",
-     "label": "definition"
+     "value": "in-memory computing",
+     "label": "definition",
+     "full": "performs calculations inside memory chips instead of moving…"
     },
     {
-     "value": "addresses the memory wall, the widening gap between…",
-     "label": "problem"
+     "value": "Memory wall gap",
+     "label": "problem",
+     "full": "addresses the memory wall, the widening gap between…"
     },
     {
      "value": "aims to cut energy use and latency for…",
      "label": "goal"
     },
     {
-     "value": "most systems use it as an accelerator alongside…",
-     "label": "deployment"
+     "value": "accelerator alongside",
+     "label": "deployment",
+     "full": "most systems use it as an accelerator alongside…"
     }
    ],
    "narration": "In-memory processing is a computing architecture that performs calculations inside memory chips instead of moving data to a separate processor. It addresses the memory wall, the widening gap between processor speed and the time needed to fetch data from memory. By reducing data movement, it aims to cut energy use and latency for workloads dominated by large arrays of numbers."

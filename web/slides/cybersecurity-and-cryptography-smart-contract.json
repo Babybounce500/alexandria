@@ -13,20 +13,23 @@
      "label": "definition"
     },
     {
-     "value": "runs automatically when conditions written into its code…",
-     "label": "trigger"
+     "value": "auto-execution",
+     "label": "trigger",
+     "full": "runs automatically when conditions written into its code…"
     },
     {
-     "value": "transfers digital assets between parties without a person…",
-     "label": "function"
+     "value": "Digital asset transfer",
+     "label": "function",
+     "full": "transfers digital assets between parties without a person…"
     },
     {
      "value": "idea dates to the 1990s",
      "label": "origin"
     },
     {
-     "value": "became practical after blockchains such as Ethereum provided…",
-     "label": "practicality"
+     "value": "Ethereum practicality",
+     "label": "practicality",
+     "full": "became practical after blockchains such as Ethereum provided…"
     }
    ],
    "narration": "A smart contract is a computer program stored on a blockchain that runs automatically when conditions written into its code are met. It transfers digital assets between parties without a person or company acting as middleman. The idea dates to the 1990s, but it became practical only after blockchains such as Ethereum provided a shared ledger and a way to pay for execution."

@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Writing instructions for quantum computers",
-     "label": "Definition"
+     "value": "Quantum programming",
+     "label": "Definition",
+     "full": "Writing instructions for quantum computers"
     },
     {
-     "value": "Qubits hold superposition of zero and one",
-     "label": "Core concept"
+     "value": "Qubit superposition",
+     "label": "Core concept",
+     "full": "Qubits hold superposition of zero and one"
     },
     {
-     "value": "Programs exploit interference to favor correct answers",
-     "label": "Mechanism"
+     "value": "Interference favors correct answers",
+     "label": "Mechanism",
+     "full": "Programs exploit interference to favor correct answers"
     },
     {
      "value": "Field emerged in the 1990s",

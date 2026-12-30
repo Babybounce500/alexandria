@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Software that wraps internet traffic in encryption",
-     "label": "Definition"
+     "value": "Encrypted traffic software",
+     "label": "Definition",
+     "full": "Software that wraps internet traffic in encryption"
     },
     {
-     "value": "Sends traffic through a remote server before public…",
-     "label": "Mechanism"
+     "value": "Remote server routing",
+     "label": "Mechanism",
+     "full": "Sends traffic through a remote server before public…"
     },
     {
      "value": "Server acts as the user's point of exit",
      "label": "Function"
     },
     {
-     "value": "Websites see the server's address rather than the…",
-     "label": "Privacy"
+     "value": "Server address visible",
+     "label": "Privacy",
+     "full": "Websites see the server's address rather than the…"
     }
    ],
    "narration": "A virtual private network is software that wraps a user's internet traffic in encryption and sends it through a remote server before it reaches the public internet. The server acts as the user's point of exit, so websites see the server's address rather than the user's own."

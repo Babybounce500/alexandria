@@ -9,12 +9,14 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Launched by the University of California, Berkeley…",
-     "label": "Launch"
+     "value": "UC Berkeley Launch",
+     "label": "Launch",
+     "full": "Launched by the University of California, Berkeley…"
     },
     {
-     "value": "Searched radio telescope recordings for narrowband signals",
-     "label": "Purpose"
+     "value": "Radio telescope narrowband signal search",
+     "label": "Purpose",
+     "full": "Searched radio telescope recordings for narrowband signals"
     },
     {
      "value": "Used data from the Arecibo Observatory",
@@ -25,8 +27,9 @@
      "label": "Duration"
     },
     {
-     "value": "One of the largest public science experiments ever…",
-     "label": "Scale"
+     "value": "Largest public science experiment",
+     "label": "Scale",
+     "full": "One of the largest public science experiments ever…"
     }
    ],
    "narration": "SETI@home was a volunteer computing project that searched radio telescope recordings for narrowband signals that might indicate extraterrestrial technology. Launched by the University of California, Berkeley, in May 1999, it divided data from the Arecibo Observatory into small packets and sent them to personal computers around the world. Each computer ran a screen-saver-like program during idle time and returned its results to a central server."

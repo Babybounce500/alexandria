@@ -9,20 +9,24 @@
    "title": "AI observability basics",
    "facts": [
     {
-     "value": "collecting and interpreting evidence about an artificial-intelligence system…",
-     "label": "definition"
+     "value": "Collecting and interpreting",
+     "label": "definition",
+     "full": "collecting and interpreting evidence about an artificial-intelligence system…"
     },
     {
-     "value": "includes the model, the data supplied to it…",
-     "label": "scope"
+     "value": "Model and input data",
+     "label": "scope",
+     "full": "includes the model, the data supplied to it…"
     },
     {
-     "value": "follows performance and operation across many inputs and…",
-     "label": "approach"
+     "value": "multi-input performance tracking",
+     "label": "approach",
+     "full": "follows performance and operation across many inputs and…"
     },
     {
-     "value": "does not, by itself, explain why a model…",
-     "label": "limitation"
+     "value": "Limitation: incomplete explanation",
+     "label": "limitation",
+     "full": "does not, by itself, explain why a model…"
     }
    ],
    "narration": "AI observability is the practice of collecting and interpreting evidence about an artificial-intelligence system while it runs. It covers the model, the data supplied to it, and the surrounding software that serves its results. Unlike a single accuracy score, observability follows performance and operation across many inputs and over time. It does not, by itself, explain why a model made a particular decision."

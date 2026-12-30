@@ -17,8 +17,9 @@
      "label": "deployment"
     },
     {
-     "value": "combines Double Ratchet Algorithm, prekeys…",
-     "label": "components"
+     "value": "Double Ratchet Algorithm",
+     "label": "components",
+     "full": "combines Double Ratchet Algorithm, prekeys…"
     },
     {
      "value": "defining feature is forward secrecy",

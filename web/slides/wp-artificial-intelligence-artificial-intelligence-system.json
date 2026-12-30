@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "computational framework designed to perform tasks that typically…",
-     "label": "definition"
+     "value": "computational framework",
+     "label": "definition",
+     "full": "computational framework designed to perform tasks that typically…"
     },
     {
-     "value": "uses mathematical models to identify trends within large…",
-     "label": "method"
+     "value": "Mathematical trend modeling",
+     "label": "method",
+     "full": "uses mathematical models to identify trends within large…"
     },
     {
-     "value": "adjusts internal parameters based on incoming information to…",
-     "label": "learning"
+     "value": "parameter adjustment",
+     "label": "learning",
+     "full": "adjusts internal parameters based on incoming information to…"
     },
     {
-     "value": "operates within defined environments ranging from narrow applications…",
-     "label": "scope"
+     "value": "Defined environments",
+     "label": "scope",
+     "full": "operates within defined environments ranging from narrow applications…"
     }
    ],
    "narration": "An artificial intelligence system is a computational framework designed to perform tasks that typically require human cognition. Unlike traditional software, these systems use mathematical models to identify trends within large datasets. By adjusting their internal parameters based on incoming information, they improve their performance over time."

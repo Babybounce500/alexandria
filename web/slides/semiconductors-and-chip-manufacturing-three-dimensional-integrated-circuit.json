@@ -9,12 +9,14 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Stacks several active silicon layers vertically",
-     "label": "definition"
+     "value": "Vertically stacked silicon layers",
+     "label": "definition",
+     "full": "Stacks several active silicon layers vertically"
     },
     {
-     "value": "Connects layers with conductive paths through silicon",
-     "label": "definition"
+     "value": "Silicon conductive paths",
+     "label": "definition",
+     "full": "Connects layers with conductive paths through silicon"
     },
     {
      "value": "Raises computing density and speed",

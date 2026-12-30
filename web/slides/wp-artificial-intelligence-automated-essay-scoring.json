@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "use of computer programs to assign scores to…",
-     "label": "definition"
+     "value": "computer program scoring",
+     "label": "definition",
+     "full": "use of computer programs to assign scores to…"
     },
     {
-     "value": "usually against a rubric and a scale also…",
-     "label": "scoring basis"
+     "value": "rubric and scale",
+     "label": "scoring basis",
+     "full": "usually against a rubric and a scale also…"
     },
     {
-     "value": "measures features such as organization, grammar…",
-     "label": "measured features"
+     "value": "Organization grammar",
+     "label": "measured features",
+     "full": "measures features such as organization, grammar…"
     },
     {
      "value": "score is an estimate of quality…",

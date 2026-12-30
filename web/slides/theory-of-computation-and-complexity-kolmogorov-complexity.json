@@ -13,20 +13,23 @@
      "label": "definition"
     },
     {
-     "value": "length of shortest computer program that prints string…",
-     "label": "definition"
+     "value": "Kolmogorov complexity",
+     "label": "definition",
+     "full": "length of shortest computer program that prints string…"
     },
     {
      "value": "introduced by Andrey Kolmogorov in 1965",
      "label": "history"
     },
     {
-     "value": "belongs to algorithmic information theory",
-     "label": "field"
+     "value": "algorithmic information theory",
+     "label": "field",
+     "full": "belongs to algorithmic information theory"
     },
     {
-     "value": "value depends on chosen machine by fixed constant",
-     "label": "invariance"
+     "value": "machine-dependent constant offset",
+     "label": "invariance",
+     "full": "value depends on chosen machine by fixed constant"
     }
    ],
    "narration": "Kolmogorov complexity measures the information in a finite string by the length of the shortest computer program that prints that string and then stops. The idea belongs to algorithmic information theory and was introduced by Andrey Kolmogorov in 1965."

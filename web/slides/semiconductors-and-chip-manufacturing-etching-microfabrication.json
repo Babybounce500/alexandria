@@ -9,16 +9,18 @@
    "title": "Etching in Microfabrication",
    "facts": [
     {
-     "value": "Controlled removal of thin layers from a silicon…",
-     "label": "Definition"
+     "value": "Silicon layer removal",
+     "label": "Definition",
+     "full": "Controlled removal of thin layers from a silicon…"
     },
     {
      "value": "Follows lithography",
      "label": "Process order"
     },
     {
-     "value": "Central to making transistors and interconnects",
-     "label": "Role"
+     "value": "Transistor and interconnect fabrication",
+     "label": "Role",
+     "full": "Central to making transistors and interconnects"
     },
     {
      "value": "Wet etching uses liquid chemicals",

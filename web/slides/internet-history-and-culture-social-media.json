@@ -9,8 +9,9 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Internet services that let people create profiles",
-     "label": "definition"
+     "value": "Profile-creating internet services",
+     "label": "definition",
+     "full": "Internet services that let people create profiles"
     },
     {
      "value": "Post text, images or video",
@@ -21,8 +22,9 @@
      "label": "definition"
     },
     {
-     "value": "Growth from the early 2000s reshaped news spread",
-     "label": "history"
+     "value": "Early 2000s news growth",
+     "label": "history",
+     "full": "Growth from the early 2000s reshaped news spread"
     }
    ],
    "narration": "Social media describes internet services that let people create profiles, post text, images or video, and connect with other users. Their growth from the early 2000s reshaped how news spreads, how public opinion forms and how people maintain relationships across distance."

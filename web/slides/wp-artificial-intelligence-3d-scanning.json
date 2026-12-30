@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "process of analyzing a physical object or environment…",
-     "label": "definition"
+     "value": "object analysis",
+     "label": "definition",
+     "full": "process of analyzing a physical object or environment…"
     },
     {
-     "value": "digital representation known as a point cloud",
-     "label": "output"
+     "value": "point cloud",
+     "label": "output",
+     "full": "digital representation known as a point cloud"
     },
     {
-     "value": "foundational tool in manufacturing, heritage preservation, medical diagnostics…",
-     "label": "uses"
+     "value": "Foundational tool",
+     "label": "uses",
+     "full": "foundational tool in manufacturing, heritage preservation, medical diagnostics…"
     },
     {
      "value": "as of the early 2020s",

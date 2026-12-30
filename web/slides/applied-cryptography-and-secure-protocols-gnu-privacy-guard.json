@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Free software for encrypting and signing data using…",
-     "label": "What it is"
+     "value": "Free encryption software",
+     "label": "What it is",
+     "full": "Free software for encrypting and signing data using…"
     },
     {
      "value": "Begun by Werner Koch in 1997",
      "label": "Origin"
     },
     {
-     "value": "Replacement for proprietary encryption tools",
-     "label": "Purpose"
+     "value": "Proprietary encryption replacement",
+     "label": "Purpose",
+     "full": "Replacement for proprietary encryption tools"
     },
     {
-     "value": "Protects email, files and software packages",
-     "label": "Uses"
+     "value": "Email, files, software packages",
+     "label": "Uses",
+     "full": "Protects email, files and software packages"
     }
    ],
    "narration": "GNU Privacy Guard is free software for encrypting and signing data using the OpenPGP standard. It was begun by Werner Koch in 1997 as a replacement for proprietary encryption tools. The program lets users protect email, files and software packages so that only intended recipients can read them and recipients can verify who sent them."

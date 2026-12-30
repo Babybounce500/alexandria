@@ -17,16 +17,18 @@
      "label": "year"
     },
     {
-     "value": "Shrinking transistors lets them run faster while keeping…",
-     "label": "observation"
+     "value": "Shrinking transistors run faster",
+     "label": "observation",
+     "full": "Shrinking transistors lets them run faster while keeping…"
     },
     {
      "value": "Broke down in the mid-2000s",
      "label": "timing"
     },
     {
-     "value": "Applied to metal-oxide-semiconductor field-effect transistors",
-     "label": "device type"
+     "value": "MOSFETs",
+     "label": "device type",
+     "full": "Applied to metal-oxide-semiconductor field-effect transistors"
     }
    ],
    "narration": "Dennard scaling is an observation in semiconductor engineering that shrinking transistors lets them run faster while keeping power density roughly constant. Named after Robert H. Dennard, who described it in 1974, the rule held for several decades and guided the design of computer chips. It broke down in the mid-2000s as leakage current and heat became harder to control at smaller sizes."

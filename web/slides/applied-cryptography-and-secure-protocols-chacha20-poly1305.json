@@ -13,12 +13,14 @@
      "label": "Designer"
     },
     {
-     "value": "Standardised for internet protocols in 2015",
-     "label": "Standardisation year"
+     "value": "2015",
+     "label": "Standardisation year",
+     "full": "Standardised for internet protocols in 2015"
     },
     {
-     "value": "Combines a stream cipher with a message authentication…",
-     "label": "Algorithm type"
+     "value": "Stream cipher with MAC",
+     "label": "Algorithm type",
+     "full": "Combines a stream cipher with a message authentication…"
     },
     {
      "value": "Widely used in Transport Layer Security",

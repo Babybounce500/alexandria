@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "highly entangled quantum state of many qubits",
-     "label": "definition"
+     "value": "many-qubit entangled state",
+     "label": "definition",
+     "full": "highly entangled quantum state of many qubits"
     },
     {
-     "value": "resource for measurement-based quantum computing",
-     "label": "use"
+     "value": "MBQC resource",
+     "label": "use",
+     "full": "resource for measurement-based quantum computing"
     },
     {
-     "value": "introduced by Robert Raussendorf and Hans Briegel in…",
-     "label": "origin"
+     "value": "Raussendorf and Briegel",
+     "label": "origin",
+     "full": "introduced by Robert Raussendorf and Hans Briegel in…"
     },
     {
      "value": "model of one-way quantum computation",

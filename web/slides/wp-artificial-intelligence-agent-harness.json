@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "A software layer that links an artificial agent…",
-     "label": "definition"
+     "value": "Artificial agent software layer",
+     "label": "definition",
+     "full": "A software layer that links an artificial agent…"
     },
     {
-     "value": "Provides sensors, memory, tools and communication channels",
-     "label": "contents"
+     "value": "Sensors memory tools communication",
+     "label": "contents",
+     "full": "Provides sensors, memory, tools and communication channels"
     },
     {
-     "value": "Keeps the agent's design separate from the specifics…",
-     "label": "purpose"
+     "value": "Design separation",
+     "label": "purpose",
+     "full": "Keeps the agent's design separate from the specifics…"
     },
     {
      "value": "Not part of the agent's reasoning…",

@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Process of using computer programs to distill long…",
-     "label": "Definition"
+     "value": "Text summarization",
+     "label": "Definition",
+     "full": "Process of using computer programs to distill long…"
     },
     {
      "value": "Field of natural language processing",
      "label": "Field"
     },
     {
-     "value": "Relies heavily on machine learning models",
-     "label": "Technology"
+     "value": "Machine learning models",
+     "label": "Technology",
+     "full": "Relies heavily on machine learning models"
     },
     {
-     "value": "Predicts most relevant segments based on patterns",
-     "label": "Method"
+     "value": "Pattern-based segment prediction",
+     "label": "Method",
+     "full": "Predicts most relevant segments based on patterns"
     }
    ],
    "narration": "Automatic summarization uses computer programs to shorten long documents while keeping key information. It is part of natural language processing. Modern systems use machine learning models trained on vast datasets of human-written summaries."

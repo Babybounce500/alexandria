@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Quantum error correction protects fragile quantum information from…",
-     "label": "topic"
+     "value": "Quantum error correction",
+     "label": "topic",
+     "full": "Quantum error correction protects fragile quantum information from…"
     },
     {
-     "value": "A quantum bit can hold a superposition of…",
-     "label": "qubit"
+     "value": "quantum bit superposition",
+     "label": "qubit",
+     "full": "A quantum bit can hold a superposition of…"
     },
     {
-     "value": "Contact with the environment scrambles that state through…",
-     "label": "cause"
+     "value": "Environmental decoherence",
+     "label": "cause",
+     "full": "Contact with the environment scrambles that state through…"
     },
     {
-     "value": "The method spreads one logical qubit across several…",
-     "label": "method"
+     "value": "Distributed logical qubit",
+     "label": "method",
+     "full": "The method spreads one logical qubit across several…"
     }
    ],
    "narration": "Quantum error correction protects fragile quantum information from noise. A quantum bit can hold a superposition of zero and one, but contact with the environment scrambles that state through decoherence. The method spreads one logical qubit across several physical qubits so that errors can be found and fixed without measuring the logical state itself."

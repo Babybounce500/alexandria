@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Software architecture and analytical framework",
-     "label": "What it is"
+     "value": "Software architecture framework",
+     "label": "What it is",
+     "full": "Software architecture and analytical framework"
     },
     {
-     "value": "Extracts structured information from unstructured text",
-     "label": "Core function"
+     "value": "Text information extraction",
+     "label": "Core function",
+     "full": "Extracts structured information from unstructured text"
     },
     {
-     "value": "Focuses on who, what, when, where, and why",
-     "label": "Key elements"
+     "value": "5 Ws",
+     "label": "Key elements",
+     "full": "Focuses on who, what, when, where, and why"
     },
     {
      "value": "Emerging in the early 2000s",

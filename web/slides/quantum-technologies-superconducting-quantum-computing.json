@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "uses electrical circuits cooled to near absolute zero…",
-     "label": "definition"
+     "value": "Cryogenic electrical circuits",
+     "label": "definition",
+     "full": "uses electrical circuits cooled to near absolute zero…"
     },
     {
-     "value": "made from superconducting metals such as niobium and…",
-     "label": "materials"
+     "value": "superconducting metals",
+     "label": "materials",
+     "full": "made from superconducting metals such as niobium and…"
     },
     {
-     "value": "one of the leading routes to a general-purpose…",
-     "label": "status"
+     "value": "leading route to general-purpose AI",
+     "label": "status",
+     "full": "one of the leading routes to a general-purpose…"
     },
     {
-     "value": "processors built by IBM, Google and Rigetti",
-     "label": "builders"
+     "value": "IBM Google Rigetti processors",
+     "label": "builders",
+     "full": "processors built by IBM, Google and Rigetti"
     }
    ],
    "narration": "Superconducting quantum computing uses electrical circuits cooled to near absolute zero as quantum bits, or qubits, which store information in quantum states rather than ordinary electric charge. These circuits are made from superconducting metals such as niobium and aluminium, which lose all electrical resistance when chilled inside a dilution refrigerator."

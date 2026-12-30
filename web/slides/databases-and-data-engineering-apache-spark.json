@@ -13,12 +13,14 @@
      "label": "processing large collections of data across many computers at once"
     },
     {
-     "value": "created at the University of California, Berkeley",
-     "label": "in 2009"
+     "value": "UC Berkeley 2009",
+     "label": "in 2009",
+     "full": "created at the University of California, Berkeley"
     },
     {
-     "value": "became an Apache Software Foundation project",
-     "label": "in 2013"
+     "value": "Apache project since 2013",
+     "label": "in 2013",
+     "full": "became an Apache Software Foundation project"
     },
     {
      "value": "defining feature",

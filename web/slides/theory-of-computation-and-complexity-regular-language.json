@@ -13,16 +13,19 @@
      "label": "definition"
     },
     {
-     "value": "It can be recognised by a finite automaton",
-     "label": "definition"
+     "value": "Finite automaton recognisable",
+     "label": "definition",
+     "full": "It can be recognised by a finite automaton"
     },
     {
-     "value": "Finite automata have a fixed number of states…",
-     "label": "definition"
+     "value": "Fixed number of states",
+     "label": "definition",
+     "full": "Finite automata have a fixed number of states…"
     },
     {
-     "value": "Regular languages form the simplest class in the…",
-     "label": "definition"
+     "value": "Regular languages",
+     "label": "definition",
+     "full": "Regular languages form the simplest class in the…"
     }
    ],
    "narration": "A regular language is a set of strings over a finite alphabet that can be recognised by a finite automaton. These machines have a fixed number of states and no extra memory. Regular languages form the simplest class in the Chomsky hierarchy."

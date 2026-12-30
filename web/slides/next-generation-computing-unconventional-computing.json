@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Depart from standard model of digital silicon logic",
-     "label": "definition"
+     "value": "Non-standard digital silicon logic",
+     "label": "definition",
+     "full": "Depart from standard model of digital silicon logic"
     },
     {
-     "value": "Transistors switch between two states to process binary…",
-     "label": "definition"
+     "value": "Binary state switching",
+     "label": "definition",
+     "full": "Transistors switch between two states to process binary…"
     },
     {
-     "value": "May use chemical reactions, light, quantum effects…",
-     "label": "definition"
+     "value": "Chemical reactions light quantum effects",
+     "label": "definition",
+     "full": "May use chemical reactions, light, quantum effects…"
     },
     {
-     "value": "Explores new hardware and new ways of representing…",
-     "label": "definition"
+     "value": "New hardware representation",
+     "label": "definition",
+     "full": "Explores new hardware and new ways of representing…"
     }
    ],
    "narration": "Unconventional computing describes systems that depart from the standard model of digital silicon logic. These systems may use chemical reactions, light, quantum effects, or biological molecules instead of conventional chips. The field explores both new hardware and new ways of representing information."

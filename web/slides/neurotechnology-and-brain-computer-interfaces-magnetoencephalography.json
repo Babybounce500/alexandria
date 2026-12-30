@@ -9,24 +9,27 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "measures tiny magnetic fields produced by electrical currents…",
-     "label": "what it measures"
+     "value": "Magnetic fields from electrical currents",
+     "label": "what it measures",
+     "full": "measures tiny magnetic fields produced by electrical currents…"
     },
     {
      "value": "sensors cooled to near absolute zero",
      "label": "sensor temperature"
     },
     {
-     "value": "detects changes as small as a few femtoteslas",
-     "label": "sensitivity"
+     "value": "femtotesla sensitivity",
+     "label": "sensitivity",
+     "full": "detects changes as small as a few femtoteslas"
     },
     {
      "value": "follows activity with millisecond timing",
      "label": "timing precision"
     },
     {
-     "value": "locates activity to within a few millimetres",
-     "label": "spatial precision"
+     "value": "millimetre-level precision",
+     "label": "spatial precision",
+     "full": "locates activity to within a few millimetres"
     }
    ],
    "narration": "Magnetoencephalography measures the tiny magnetic fields produced by electrical currents in the brain. A person sits inside a helmet-shaped sensor array while the machine records changes in field strength across the scalp. The technique is used in neuroscience and in hospitals to locate sources of activity before surgery."

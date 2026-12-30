@@ -13,16 +13,18 @@
      "label": "Claude Mythos"
     },
     {
-     "value": "released by Anthropic between March 2023 and early…",
-     "label": "Release"
+     "value": "Anthropic March 2023",
+     "label": "Release",
+     "full": "released by Anthropic between March 2023 and early…"
     },
     {
      "value": "trained to refuse harmful requests",
      "label": "Safety"
     },
     {
-     "value": "explain their reasoning in plain language",
-     "label": "Explanations"
+     "value": "Plain language reasoning",
+     "label": "Explanations",
+     "full": "explain their reasoning in plain language"
     },
     {
      "value": "named after the Greek word for “key”",

@@ -13,12 +13,14 @@
      "label": "definition"
     },
     {
-     "value": "Users sign one another's keys, creating chains of…",
-     "label": "mechanism"
+     "value": "Key signing chains",
+     "label": "mechanism",
+     "full": "Users sign one another's keys, creating chains of…"
     },
     {
-     "value": "Unlike a central directory run by one authority…",
-     "label": "contrast"
+     "value": "Decentralized directory",
+     "label": "contrast",
+     "full": "Unlike a central directory run by one authority…"
     }
    ],
    "narration": "A web of trust is a decentralised way of deciding whether a public key really belongs to the person named on it. Users sign one another's keys, creating chains of signatures that link an unknown key to one already trusted. Unlike a central directory run by one authority, trust spreads person to person through these signatures."

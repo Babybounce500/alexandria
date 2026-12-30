@@ -13,16 +13,18 @@
      "label": "definition"
     },
     {
-     "value": "Changes range from synapses to whole networks",
-     "label": "scope"
+     "value": "Synapses to whole networks",
+     "label": "scope",
+     "full": "Changes range from synapses to whole networks"
     },
     {
      "value": "Occurs across the human lifespan",
      "label": "timing"
     },
     {
-     "value": "Contrasts with fixed adult neural circuits view",
-     "label": "older belief"
+     "value": "Fixed adult neural circuits view",
+     "label": "older belief",
+     "full": "Contrasts with fixed adult neural circuits view"
     }
    ],
    "narration": "Neuroplasticity is the brain's capacity to reorganise its structure and function in response to experience, injury or learning. It covers changes from microscopic shifts at synapses to the rewiring of whole networks across the human lifespan."

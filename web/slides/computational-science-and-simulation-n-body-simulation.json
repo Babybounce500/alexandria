@@ -9,8 +9,9 @@
    "title": "N-body simulation basics",
    "facts": [
     {
-     "value": "models how many objects pull on each other…",
-     "label": "definition"
+     "value": "models gravitational pull",
+     "label": "definition",
+     "full": "models how many objects pull on each other…"
     },
     {
      "value": "used to follow stars in galaxies…",
@@ -21,8 +22,9 @@
      "label": "core challenge"
     },
     {
-     "value": "calculation grows quickly as more bodies are added",
-     "label": "scaling"
+     "value": "Calculation grows with bodies",
+     "label": "scaling",
+     "full": "calculation grows quickly as more bodies are added"
     }
    ],
    "narration": "An N-body simulation models how many objects pull on each other through gravity. It follows stars in galaxies, galaxies in clusters, and dark matter through the expanding universe. Because every body affects every other body, the calculation grows quickly as more bodies are added."

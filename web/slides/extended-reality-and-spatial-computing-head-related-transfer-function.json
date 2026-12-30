@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Describes how head, torso, and outer ears change…",
-     "label": "Definition"
+     "value": "Head torso outer ear changes",
+     "label": "Definition",
+     "full": "Describes how head, torso, and outer ears change…"
     },
     {
-     "value": "Brain compares two ears to tell if sound…",
-     "label": "Function"
+     "value": "Sound localization",
+     "label": "Function",
+     "full": "Brain compares two ears to tell if sound…"
     },
     {
-     "value": "Central to spatial audio in virtual reality and…",
-     "label": "Application"
+     "value": "Spatial audio VR",
+     "label": "Application",
+     "full": "Central to spatial audio in virtual reality and…"
     },
     {
-     "value": "Filters differ from person to person because every…",
-     "label": "Individuality"
+     "value": "Filters differ per person",
+     "label": "Individuality",
+     "full": "Filters differ from person to person because every…"
     }
    ],
    "narration": "A head-related transfer function describes how the head, torso, and outer ears change the loudness and timing of a sound before it reaches the eardrum. The brain compares the two ears and uses these direction-dependent changes to tell whether a sound is above, below, in front of, or behind the listener. It is central to spatial audio in virtual reality and hearing research."

@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "basic operation that changes the state of one…",
-     "label": "definition"
+     "value": "state change operation",
+     "label": "definition",
+     "full": "basic operation that changes the state of one…"
     },
     {
      "value": "units of quantum information",
      "label": "qubits"
     },
     {
-     "value": "acts on superpositions and entanglement through unitary transformations",
-     "label": "mechanism"
+     "value": "unitary transformations",
+     "label": "mechanism",
+     "full": "acts on superpositions and entanglement through unitary transformations"
     },
     {
-     "value": "elementary building block of a quantum circuit",
-     "label": "role"
+     "value": "quantum gate",
+     "label": "role",
+     "full": "elementary building block of a quantum circuit"
     }
    ],
    "narration": "A quantum logic gate is a basic operation that changes the state of one or more qubits, the units of quantum information. Unlike ordinary logic gates, it acts on superpositions and entanglement through unitary transformations. It is the elementary building block of a quantum circuit."

@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "An organisation pays security researchers for responsibly reporting…",
-     "label": "Definition"
+     "value": "Bug bounty program",
+     "label": "Definition",
+     "full": "An organisation pays security researchers for responsibly reporting…"
     },
     {
-     "value": "Rewards range from a few hundred dollars for…",
-     "label": "Payment range"
+     "value": "Rewards range from a few hundred dollars",
+     "label": "Payment range",
+     "full": "Rewards range from a few hundred dollars for…"
     },
     {
-     "value": "Many programs set a deadline, often ninety days…",
-     "label": "Disclosure deadline"
+     "value": "Disclosure deadline 90 days",
+     "label": "Disclosure deadline",
+     "full": "Many programs set a deadline, often ninety days…"
     },
     {
-     "value": "Researchers who break the rules can be barred…",
-     "label": "Consequences"
+     "value": "Researchers barred",
+     "label": "Consequences",
+     "full": "Researchers who break the rules can be barred…"
     }
    ],
    "narration": "A bug bounty program is an arrangement where an organisation pays security researchers for responsibly reporting software vulnerabilities. Companies and government bodies run these programs to find flaws before attackers can exploit them. Researchers who follow the program's rules receive rewards based on the severity of the flaw."

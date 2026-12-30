@@ -13,8 +13,9 @@
      "label": "definition"
     },
     {
-     "value": "who may collect, change or delete information",
-     "label": "scope"
+     "value": "Authorized users",
+     "label": "scope",
+     "full": "who may collect, change or delete information"
     },
     {
      "value": "how quality is checked",
@@ -25,8 +26,9 @@
      "label": "protection"
     },
     {
-     "value": "companies, government agencies and research institutions",
-     "label": "applies inside"
+     "value": "Companies, government agencies",
+     "label": "applies inside",
+     "full": "companies, government agencies and research institutions"
     }
    ],
    "narration": "Data governance is the set of rules, roles and procedures that an organisation uses to manage its data. It covers who may collect, change or delete information, how quality is checked, and how privacy and security are protected. The rules apply inside companies, government agencies and research institutions, and they shape how data moves between systems."

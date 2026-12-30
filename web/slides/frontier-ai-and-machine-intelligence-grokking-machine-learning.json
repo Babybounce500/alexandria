@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "sudden jump in generalisation long after memorisation",
-     "label": "definition"
+     "value": "Delayed generalisation jump",
+     "label": "definition",
+     "full": "sudden jump in generalisation long after memorisation"
     },
     {
-     "value": "test accuracy stays near chance then climbs abruptly",
-     "label": "pattern"
+     "value": "Abrupt accuracy climb",
+     "label": "pattern",
+     "full": "test accuracy stays near chance then climbs abruptly"
     },
     {
-     "value": "training loss falls smoothly during the delay",
-     "label": "observation"
+     "value": "training loss falls smoothly",
+     "label": "observation",
+     "full": "training loss falls smoothly during the delay"
     },
     {
-     "value": "reported for modular division and composition of permutations",
-     "label": "examples"
+     "value": "Reported for modular division",
+     "label": "examples",
+     "full": "reported for modular division and composition of permutations"
     }
    ],
    "narration": "Grokking is a sudden jump in generalisation that happens long after a neural network has memorised its training data. A model trained on a small algorithmic task may show high training accuracy while its test accuracy stays near chance, then improve sharply after many more training steps."

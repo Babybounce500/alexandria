@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "A cache language model uses a temporary record…",
-     "label": "definition"
+     "value": "cache language model",
+     "label": "definition",
+     "full": "A cache language model uses a temporary record…"
     },
     {
      "value": "It is useful when a word or phrase…",
      "label": "definition"
     },
     {
-     "value": "The cache changes with the passage being read…",
-     "label": "definition"
+     "value": "Passage-dependent cache",
+     "label": "definition",
+     "full": "The cache changes with the passage being read…"
     },
     {
-     "value": "It is distinct from a computer’s key-value cache…",
-     "label": "definition"
+     "value": "Not a key-value cache",
+     "label": "definition",
+     "full": "It is distinct from a computer’s key-value cache…"
     }
    ],
    "narration": "A cache language model is a language model that uses a temporary record of recent text to help predict what comes next. It is useful when a word or phrase that appeared earlier is more likely to recur than a model trained on general text would expect. The cache changes with the passage being read, rather than requiring the model to learn new permanent parameters."

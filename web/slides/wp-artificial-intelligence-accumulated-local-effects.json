@@ -9,20 +9,24 @@
    "title": "Accumulated local effects",
    "facts": [
     {
-     "value": "Explains how a single prediction depends on each…",
-     "label": "What it does"
+     "value": "Prediction feature dependence",
+     "label": "What it does",
+     "full": "Explains how a single prediction depends on each…"
     },
     {
-     "value": "Splits overall change into contributions from each feature",
-     "label": "Core idea"
+     "value": "Feature contributions",
+     "label": "Core idea",
+     "full": "Splits overall change into contributions from each feature"
     },
     {
-     "value": "Measures locally around the point of interest",
-     "label": "Scope"
+     "value": "Local measures",
+     "label": "Scope",
+     "full": "Measures locally around the point of interest"
     },
     {
-     "value": "Shows how influence can vary across input space",
-     "label": "Difference from global scores"
+     "value": "Influence variation across input space",
+     "label": "Difference from global scores",
+     "full": "Shows how influence can vary across input space"
     }
    ],
    "narration": "Accumulated local effects explain how a single prediction from a trained machine-learning model depends on each input feature. The method splits the overall change in the prediction into contributions from each feature, measured locally around the point of interest. Unlike global importance scores, it shows how the influence of a feature can vary across the input space."

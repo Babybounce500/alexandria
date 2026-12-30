@@ -9,8 +9,9 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Circuit complexity measures how hard a computational problem…",
-     "label": "definition"
+     "value": "Circuit complexity",
+     "label": "definition",
+     "full": "Circuit complexity measures how hard a computational problem…"
     },
     {
      "value": "A circuit is a network of logic gates…",

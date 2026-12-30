@@ -9,12 +9,14 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "finding useful patterns in large collections of stored…",
-     "label": "definition"
+     "value": "data mining",
+     "label": "definition",
+     "full": "finding useful patterns in large collections of stored…"
     },
     {
-     "value": "intersection of databases, statistics and machine learning",
-     "label": "field"
+     "value": "Databases Statistics Machine Learning",
+     "label": "field",
+     "full": "intersection of databases, statistics and machine learning"
     },
     {
      "value": "support, confidence and lift",

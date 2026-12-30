@@ -17,12 +17,14 @@
      "label": "material"
     },
     {
-     "value": "Some wafers use gallium arsenide or silicon carbide",
-     "label": "materials"
+     "value": "GaAs or SiC wafers",
+     "label": "materials",
+     "full": "Some wafers use gallium arsenide or silicon carbide"
     },
     {
-     "value": "Wafers are typically 200 or 300 millimetres across",
-     "label": "sizes"
+     "value": "200 or 300 mm",
+     "label": "sizes",
+     "full": "Wafers are typically 200 or 300 millimetres across"
     }
    ],
    "narration": "A wafer is a thin circular slice of semiconductor material on which integrated circuits are built. Most wafers are made of silicon, though some use gallium arsenide or silicon carbide. A single wafer can hold hundreds of identical chips."

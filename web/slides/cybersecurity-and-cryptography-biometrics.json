@@ -9,8 +9,9 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "measurement and analysis of physical or behavioural traits",
-     "label": "definition"
+     "value": "Biometric measurement",
+     "label": "definition",
+     "full": "measurement and analysis of physical or behavioural traits"
     },
     {
      "value": "fingerprint, iris pattern or voice",
@@ -21,8 +22,9 @@
      "label": "field intersection"
     },
     {
-     "value": "digital templates compared against stored records",
-     "label": "how it works"
+     "value": "Digital template matching",
+     "label": "how it works",
+     "full": "digital templates compared against stored records"
     }
    ],
    "narration": "Biometrics measures physical or behavioural traits to identify or verify a person. Fingerprints, iris patterns and voices serve as identifiers because they are hard to copy and stay stable over time. The field sits at the intersection of cybersecurity and cryptography, where captured traits are turned into digital templates and compared against stored records."

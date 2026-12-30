@@ -9,24 +9,28 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Endianness is the order in which a computer…",
-     "label": "definition"
+     "value": "Endianness byte order",
+     "label": "definition",
+     "full": "Endianness is the order in which a computer…"
     },
     {
      "value": "A byte is the smallest unit of memory…",
      "label": "unit"
     },
     {
-     "value": "Memory is the hardware that holds data while…",
-     "label": "hardware"
+     "value": "Memory hardware",
+     "label": "hardware",
+     "full": "Memory is the hardware that holds data while…"
     },
     {
-     "value": "In big-endian order, the most significant byte comes…",
-     "label": "big-endian"
+     "value": "most significant byte first",
+     "label": "big-endian",
+     "full": "In big-endian order, the most significant byte comes…"
     },
     {
-     "value": "In little-endian order, the least significant byte comes…",
-     "label": "little-endian"
+     "value": "least significant byte first",
+     "label": "little-endian",
+     "full": "In little-endian order, the least significant byte comes…"
     }
    ],
    "narration": "Endianness describes how a computer arranges the bytes of a multi-byte number in memory. A byte is the smallest unit of memory a processor normally addresses. Memory holds data while programs run. Big-endian places the most significant byte first. Little-endian places the least significant byte first."

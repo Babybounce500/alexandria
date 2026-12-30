@@ -13,8 +13,9 @@
      "label": "stands in for an expensive computer simulation"
     },
     {
-     "value": "Weather forecasting, aircraft design, materials science",
-     "label": "common application areas"
+     "value": "Weather forecasting, aircraft",
+     "label": "common application areas",
+     "full": "Weather forecasting, aircraft design, materials science"
     },
     {
      "value": "Gaussian process regression",

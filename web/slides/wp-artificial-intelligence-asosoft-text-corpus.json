@@ -9,24 +9,28 @@
    "title": "AsoSoft text corpus overview",
    "facts": [
     {
-     "value": "A software company based in Ankara, Turkey",
-     "label": "Assembler"
+     "value": "Assembler Ankara Turkey",
+     "label": "Assembler",
+     "full": "A software company based in Ankara, Turkey"
     },
     {
      "value": "Released in stages between 2019 and 2023",
      "label": "Release period"
     },
     {
-     "value": "1.8 billion tokens after deduplication and filtering",
-     "label": "Final release size"
+     "value": "1.8 billion tokens",
+     "label": "Final release size",
+     "full": "1.8 billion tokens after deduplication and filtering"
     },
     {
-     "value": "12 terabytes of uncompressed text by 2023",
-     "label": "Corpus size"
+     "value": "12 terabytes by 2023",
+     "label": "Corpus size",
+     "full": "12 terabytes of uncompressed text by 2023"
     },
     {
-     "value": "Cited in at least 47 peer-reviewed papers",
-     "label": "Academic reach"
+     "value": "Cited in 47 peer-reviewed papers",
+     "label": "Academic reach",
+     "full": "Cited in at least 47 peer-reviewed papers"
     }
    ],
    "narration": "The AsoSoft text corpus is a structured collection of written and transcribed texts used to train and evaluate language models and other text-processing systems. It was assembled by AsoSoft, a software company based in Ankara, Turkey, and released in stages between 2019 and 2023."

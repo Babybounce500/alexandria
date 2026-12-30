@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "A transaction is a group of operations that…",
-     "label": "definition"
+     "value": "transaction group of operations",
+     "label": "definition",
+     "full": "A transaction is a group of operations that…"
     },
     {
-     "value": "It keeps the database consistent even if power…",
-     "label": "purpose"
+     "value": "Database consistency",
+     "label": "purpose",
+     "full": "It keeps the database consistent even if power…"
     },
     {
-     "value": "If every step finishes, the transaction commits and…",
-     "label": "commit"
+     "value": "Transaction commits",
+     "label": "commit",
+     "full": "If every step finishes, the transaction commits and…"
     },
     {
-     "value": "If any step fails, the transaction rolls back…",
-     "label": "rollback"
+     "value": "Transaction rollback",
+     "label": "rollback",
+     "full": "If any step fails, the transaction rolls back…"
     }
    ],
    "narration": "A database transaction is a group of operations that succeed or fail together. It lets programs read and change stored data while keeping the database consistent, even if the power fails or many users act at once."

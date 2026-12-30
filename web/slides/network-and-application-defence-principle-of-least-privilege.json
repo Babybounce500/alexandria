@@ -9,20 +9,23 @@
    "title": "Principle of Least Privilege",
    "facts": [
     {
-     "value": "Gives a user, program or system only the…",
-     "label": "Core rule"
+     "value": "Least privilege access",
+     "label": "Core rule",
+     "full": "Gives a user, program or system only the…"
     },
     {
-     "value": "Belongs to access control, the practice of deciding…",
-     "label": "Category"
+     "value": "Access control",
+     "label": "Category",
+     "full": "Belongs to access control, the practice of deciding…"
     },
     {
      "value": "Reduces the harm that a mistake or an…",
      "label": "Main benefit"
     },
     {
-     "value": "Emerged in the 1970s from work on secure…",
-     "label": "Origin"
+     "value": "1970s secure origins",
+     "label": "Origin",
+     "full": "Emerged in the 1970s from work on secure…"
     }
    ],
    "narration": "The principle of least privilege is a security rule that gives a user, program or system only the access it needs to do its job, and nothing more. It belongs to access control, the practice of deciding who or what may enter or change a resource. By limiting each actor, the principle reduces the harm that a mistake or an attack can cause."

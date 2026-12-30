@@ -9,16 +9,18 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "A Bell test checks whether properties of two…",
-     "label": "definition"
+     "value": "Bell test properties",
+     "label": "definition",
+     "full": "A Bell test checks whether properties of two…"
     },
     {
      "value": "It tests quantum non-locality",
      "label": "concept"
     },
     {
-     "value": "Results rule out a broad class of hidden-variable…",
-     "label": "implication"
+     "value": "Hidden-variable models ruled out",
+     "label": "implication",
+     "full": "Results rule out a broad class of hidden-variable…"
     },
     {
      "value": "Results support quantum mechanics",

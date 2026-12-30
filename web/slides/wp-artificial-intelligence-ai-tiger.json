@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "machine-learning system imitating a single human expert or…",
-     "label": "definition"
+     "value": "machine-learning expert system",
+     "label": "definition",
+     "full": "machine-learning system imitating a single human expert or…"
     },
     {
      "value": "trained on data produced by one or a…",
      "label": "limit one"
     },
     {
-     "value": "deployed in the same environment where the experts…",
-     "label": "limit two"
+     "value": "same environment",
+     "label": "limit two",
+     "full": "deployed in the same environment where the experts…"
     },
     {
-     "value": "not allowed to combine knowledge from unrelated domains",
-     "label": "limit three"
+     "value": "No cross-domain knowledge",
+     "label": "limit three",
+     "full": "not allowed to combine knowledge from unrelated domains"
     }
    ],
    "narration": "An AI tiger is a focused machine-learning system trained to imitate the behaviour of a single human expert or a small team of experts in a narrow domain. It performs one task at a level comparable to its human counterpart rather than acting as a general-purpose assistant."

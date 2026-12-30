@@ -9,8 +9,9 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "stores information in tables made of rows and…",
-     "label": "definition"
+     "value": "Relational database",
+     "label": "definition",
+     "full": "stores information in tables made of rows and…"
     },
     {
      "value": "links tables through keys",
@@ -25,8 +26,9 @@
      "label": "definition"
     },
     {
-     "value": "a primary key identifies every row uniquely",
-     "label": "definition"
+     "value": "primary key identifies rows uniquely",
+     "label": "definition",
+     "full": "a primary key identifies every row uniquely"
     }
    ],
    "narration": "A relational database stores information in tables made of rows and columns, and links those tables through keys. Each row holds one record, each column holds one attribute, and a primary key identifies every row uniquely."

@@ -9,20 +9,23 @@
    "title": "Application-Specific Integrated Circuit",
    "facts": [
     {
-     "value": "silicon chip built to perform one narrow task",
-     "label": "definition"
+     "value": "ASIC chip",
+     "label": "definition",
+     "full": "silicon chip built to perform one narrow task"
     },
     {
      "value": "wiring fixed during manufacture",
      "label": "characteristic"
     },
     {
-     "value": "early commercial examples appeared in the 1970s",
-     "label": "history"
+     "value": "1970s",
+     "label": "history",
+     "full": "early commercial examples appeared in the 1970s"
     },
     {
-     "value": "cannot be reprogrammed like a processor that runs…",
-     "label": "limitation"
+     "value": "non-reprogrammable",
+     "label": "limitation",
+     "full": "cannot be reprogrammed like a processor that runs…"
     }
    ],
    "narration": "An application-specific integrated circuit is a silicon chip built to perform one narrow task rather than many different jobs. Unlike a general-purpose processor, its wiring is fixed during manufacture, so it can run faster and use less power for that task. Early commercial examples appeared in the 1970s."

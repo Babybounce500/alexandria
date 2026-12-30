@@ -9,20 +9,23 @@
    "title": "Aggregation in Linguistics",
    "facts": [
     {
-     "value": "process of combining related pieces of information into…",
-     "label": "definition"
+     "value": "information combination",
+     "label": "definition",
+     "full": "process of combining related pieces of information into…"
     },
     {
-     "value": "used especially in natural-language generation",
-     "label": "application"
+     "value": "natural-language generation",
+     "label": "application",
+     "full": "used especially in natural-language generation"
     },
     {
      "value": "changes how information is expressed…",
      "label": "function"
     },
     {
-     "value": "distinct from statistical data aggregation and bag-of-words model",
-     "label": "distinction"
+     "value": "Distinct from statistical data",
+     "label": "distinction",
+     "full": "distinct from statistical data aggregation and bag-of-words model"
     }
    ],
    "narration": "Aggregation is a process in computational linguistics that combines related pieces of information into fewer, more compact sentences. It is used especially in natural-language generation where software turns data or structured facts into text. It changes how information is expressed, not which facts are meant to be conveyed."

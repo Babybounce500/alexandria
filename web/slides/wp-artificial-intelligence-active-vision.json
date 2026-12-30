@@ -9,12 +9,14 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "system changes how it senses to improve what…",
-     "label": "definition"
+     "value": "adaptive sensing",
+     "label": "definition",
+     "full": "system changes how it senses to improve what…"
     },
     {
-     "value": "feedback loop uses what has been seen to…",
-     "label": "key difference"
+     "value": "feedback loop uses seen data",
+     "label": "key difference",
+     "full": "feedback loop uses what has been seen to…"
     },
     {
      "value": "camera direction, distance, focus…",

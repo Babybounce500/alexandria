@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "field of digital forensics and machine learning",
-     "label": "field"
+     "value": "Digital forensics and ML",
+     "label": "field",
+     "full": "field of digital forensics and machine learning"
     },
     {
-     "value": "deliberate manipulation of linguistic features",
-     "label": "purpose"
+     "value": "linguistic manipulation",
+     "label": "purpose",
+     "full": "deliberate manipulation of linguistic features"
     },
     {
-     "value": "hide or mimic an author's unique writing style",
-     "label": "goal"
+     "value": "Style masking",
+     "label": "goal",
+     "full": "hide or mimic an author's unique writing style"
     },
     {
-     "value": "evade automated authorship attribution systems",
-     "label": "actor attempt"
+     "value": "evade authorship attribution",
+     "label": "actor attempt",
+     "full": "evade automated authorship attribution systems"
     }
    ],
    "narration": "Adversarial stylometry is a field of digital forensics and machine learning focused on the deliberate manipulation of a text's linguistic features to hide or mimic an author's unique writing style. By altering patterns such as vocabulary choice, sentence length, and punctuation habits, an actor attempts to evade automated authorship attribution systems."

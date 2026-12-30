@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Robot kinematics is the mathematics of robot arm…",
-     "label": "definition"
+     "value": "Robot kinematics",
+     "label": "definition",
+     "full": "Robot kinematics is the mathematics of robot arm…"
     },
     {
-     "value": "Forward kinematics calculates hand position from known joint…",
-     "label": "forward kinematics"
+     "value": "Forward kinematics hand position",
+     "label": "forward kinematics",
+     "full": "Forward kinematics calculates hand position from known joint…"
     },
     {
-     "value": "Inverse kinematics finds joint angles for a target…",
-     "label": "inverse kinematics"
+     "value": "Joint angles for target pose",
+     "label": "inverse kinematics",
+     "full": "Inverse kinematics finds joint angles for a target…"
     },
     {
-     "value": "The Jacobian connects small changes in joint angles…",
-     "label": "Jacobian"
+     "value": "Jacobian joint angle mapping",
+     "label": "Jacobian",
+     "full": "The Jacobian connects small changes in joint angles…"
     }
    ],
    "narration": "Robot kinematics describes how joint positions relate to the position and orientation of a tool or gripper in space. Engineers use it to move a robot precisely and to check whether a desired movement is possible."

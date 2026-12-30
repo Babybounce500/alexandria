@@ -9,12 +9,14 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Bayesian Confidence Propagation Neural Network",
-     "label": "full name"
+     "value": "BCPNN",
+     "label": "full name",
+     "full": "Bayesian Confidence Propagation Neural Network"
     },
     {
-     "value": "associative memory and learning processes",
-     "label": "purpose"
+     "value": "associative memory and learning",
+     "label": "purpose",
+     "full": "associative memory and learning processes"
     },
     {
      "value": "Bayesian probability theory",

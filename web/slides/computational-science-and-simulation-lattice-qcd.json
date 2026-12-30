@@ -9,16 +9,18 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "computational method for studying the strong force",
-     "label": "what it is"
+     "value": "Strong force computational method",
+     "label": "what it is",
+     "full": "computational method for studying the strong force"
     },
     {
      "value": "binds quarks into protons and neutrons",
      "label": "what strong force does"
     },
     {
-     "value": "one of the main tools of computational particle…",
-     "label": "role"
+     "value": "Computational particle physics",
+     "label": "role",
+     "full": "one of the main tools of computational particle…"
     },
     {
      "value": "space-time replaced by a grid of points",

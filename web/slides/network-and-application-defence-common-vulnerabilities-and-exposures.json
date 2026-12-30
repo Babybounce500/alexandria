@@ -9,16 +9,18 @@
    "title": "What is CVE",
    "facts": [
     {
-     "value": "public catalogue of security flaws in software and…",
-     "label": "definition"
+     "value": "software vulnerability catalogue",
+     "label": "definition",
+     "full": "public catalogue of security flaws in software and…"
     },
     {
      "value": "maintained by the MITRE Corporation",
      "label": "maintainer"
     },
     {
-     "value": "funding from the United States government",
-     "label": "funder"
+     "value": "US government funding",
+     "label": "funder",
+     "full": "funding from the United States government"
     },
     {
      "value": "each entry receives a unique identifier",

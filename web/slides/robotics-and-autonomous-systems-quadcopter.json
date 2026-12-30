@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "uncrewed aircraft with four rotors arranged at the…",
-     "label": "definition"
+     "value": "quadcopter",
+     "label": "definition",
+     "full": "uncrewed aircraft with four rotors arranged at the…"
     },
     {
-     "value": "flies by changing the speed of each motor",
-     "label": "flight method"
+     "value": "Motor speed control",
+     "label": "flight method",
+     "full": "flies by changing the speed of each motor"
     },
     {
      "value": "no moving control surfaces",
      "label": "control feature"
     },
     {
-     "value": "small quadcopters became common in the 2010s",
-     "label": "era"
+     "value": "2010s quadcopters",
+     "label": "era",
+     "full": "small quadcopters became common in the 2010s"
     }
    ],
    "narration": "A quadcopter is an uncrewed aircraft with four rotors arranged at the corners of a square frame. It flies by changing the speed of each motor, which tilts, turns, lifts or lowers the craft without any moving control surfaces. Small quadcopters became common in the 2010s after lightweight batteries, microprocessors and low-cost sensors made stable flight possible for hobbyists and professionals alike."

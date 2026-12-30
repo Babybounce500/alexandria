@@ -9,8 +9,9 @@
    "title": "Time-sharing basics",
    "facts": [
     {
-     "value": "several people can use one computer at once",
-     "label": "definition"
+     "value": "Multi-user computer",
+     "label": "definition",
+     "full": "several people can use one computer at once"
     },
     {
      "value": "each user has their own terminal",

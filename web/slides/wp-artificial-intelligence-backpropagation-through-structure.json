@@ -9,16 +9,19 @@
    "title": "Backpropagation through structure",
    "facts": [
     {
-     "value": "trains neural networks whose architectures change during learning",
-     "label": "definition"
+     "value": "Neural architecture search",
+     "label": "definition",
+     "full": "trains neural networks whose architectures change during learning"
     },
     {
-     "value": "computes gradients across structural modifications",
-     "label": "mechanism"
+     "value": "structural gradient computation",
+     "label": "mechanism",
+     "full": "computes gradients across structural modifications"
     },
     {
-     "value": "used in constructive algorithms, neuroevolution…",
-     "label": "applications"
+     "value": "constructive algorithms neuroevolution",
+     "label": "applications",
+     "full": "used in constructive algorithms, neuroevolution…"
     }
    ],
    "narration": "Backpropagation through structure is a method for training neural networks whose architectures change during learning, such as those that grow new nodes or layers. Unlike standard backpropagation, which assumes a fixed graph, it computes gradients across structural modifications so the network can adapt its shape as well as its weights. The technique is used in constructive algorithms, neuroevolution, and lifelong learning systems."

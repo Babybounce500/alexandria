@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Brain simulation is the use of computer models…",
-     "label": "definition"
+     "value": "Brain simulation",
+     "label": "definition",
+     "full": "Brain simulation is the use of computer models…"
     },
     {
-     "value": "Models range from simplified networks of artificial neurons…",
-     "label": "scope"
+     "value": "Artificial neuron networks",
+     "label": "scope",
+     "full": "Models range from simplified networks of artificial neurons…"
     },
     {
-     "value": "The field sits at the intersection of neuroscience…",
-     "label": "field"
+     "value": "Neuroscience intersection",
+     "label": "field",
+     "full": "The field sits at the intersection of neuroscience…"
     }
    ],
    "narration": "Brain simulation uses computer models to reproduce the structure and activity of a brain. Models range from simplified networks of artificial neurons to detailed reconstructions of millions of biological cells and their connections. The field sits at the intersection of neuroscience, computer science and medicine."

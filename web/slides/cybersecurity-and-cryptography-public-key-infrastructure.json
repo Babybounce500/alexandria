@@ -9,8 +9,9 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "system of digital certificates, issuing authorities and verification…",
-     "label": "definition"
+     "value": "digital certificate system",
+     "label": "definition",
+     "full": "system of digital certificates, issuing authorities and verification…"
     },
     {
      "value": "binds a public key to a named person…",
@@ -21,8 +22,9 @@
      "label": "trust decision"
     },
     {
-     "value": "term dates from the late twentieth century",
-     "label": "origin"
+     "value": "late twentieth century",
+     "label": "origin",
+     "full": "term dates from the late twentieth century"
     }
    ],
    "narration": "Public key infrastructure is a system of digital certificates, issuing authorities and verification rules that lets strangers prove each other’s identity across a network. It binds a public key to a named person, device or service, and it decides which issuers may be trusted. The term dates from the late twentieth century, when secure electronic commerce first required a way to distribute public keys without meeting in person."

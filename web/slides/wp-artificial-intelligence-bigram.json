@@ -13,12 +13,14 @@
      "label": "definition"
     },
     {
-     "value": "In natural language processing it is usually two…",
-     "label": "field"
+     "value": "two",
+     "label": "field",
+     "full": "In natural language processing it is usually two…"
     },
     {
-     "value": "In bioinformatics it can be two nucleotides or…",
-     "label": "field"
+     "value": "Two nucleotides",
+     "label": "field",
+     "full": "In bioinformatics it can be two nucleotides or…"
     },
     {
      "value": "The count of each bigram in a corpus…",

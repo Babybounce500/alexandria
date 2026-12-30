@@ -9,8 +9,9 @@
    "title": "What is information retrieval",
    "facts": [
     {
-     "value": "finding documents that match a user's need",
-     "label": "definition"
+     "value": "document retrieval",
+     "label": "definition",
+     "full": "finding documents that match a user's need"
     },
     {
      "value": "stores texts, images or other items",
@@ -21,12 +22,14 @@
      "label": "output"
     },
     {
-     "value": "sits between database search and human reading",
-     "label": "position"
+     "value": "Between search and reading",
+     "label": "position",
+     "full": "sits between database search and human reading"
     },
     {
-     "value": "underlies web search engines, digital libraries and legal…",
-     "label": "uses"
+     "value": "Underlies web search engines,",
+     "label": "uses",
+     "full": "underlies web search engines, digital libraries and legal…"
     }
    ],
    "narration": "Information retrieval is the task of finding documents that match a user's need. A system stores texts, images or other items and returns a ranked list when given a query. It sits between database search and human reading, and it underlies web search engines, digital libraries and legal discovery tools."

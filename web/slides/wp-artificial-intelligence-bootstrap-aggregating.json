@@ -13,16 +13,19 @@
      "label": "type"
     },
     {
-     "value": "improves stability and accuracy of predictive models",
-     "label": "purpose"
+     "value": "model stability and accuracy",
+     "label": "purpose",
+     "full": "improves stability and accuracy of predictive models"
     },
     {
-     "value": "reduces variance and helps prevent overfitting",
-     "label": "effect"
+     "value": "reduces variance",
+     "label": "effect",
+     "full": "reduces variance and helps prevent overfitting"
     },
     {
-     "value": "particularly effective for high-variance models such as decision…",
-     "label": "best use"
+     "value": "High-variance models",
+     "label": "best use",
+     "full": "particularly effective for high-variance models such as decision…"
     }
    ],
    "narration": "Bootstrap aggregating, commonly known as bagging, is a machine learning ensemble technique designed to improve the stability and accuracy of predictive models. By training multiple versions of a base algorithm on different subsets of the training data and averaging their outputs, bagging reduces variance and helps prevent overfitting, a condition where a model learns noise rather than the underlying pattern."

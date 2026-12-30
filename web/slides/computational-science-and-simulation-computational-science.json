@@ -13,16 +13,19 @@
      "label": "definition"
     },
     {
-     "value": "It draws on computer science, applied mathematics and…",
-     "label": "fields"
+     "value": "Computer science, applied mathematics",
+     "label": "fields",
+     "full": "It draws on computer science, applied mathematics and…"
     },
     {
-     "value": "Computation is a third pillar of science alongside…",
-     "label": "history"
+     "value": "Computation third pillar of science",
+     "label": "history",
+     "full": "Computation is a third pillar of science alongside…"
     },
     {
-     "value": "Rounding errors can accumulate over millions of steps",
-     "label": "limits"
+     "value": "Rounding error accumulation",
+     "label": "limits",
+     "full": "Rounding errors can accumulate over millions of steps"
     }
    ],
    "narration": "Computational science uses computers to build and solve mathematical models of scientific problems. It turns equations into numbers that can be compared with observation. The field combines computer science, applied mathematics and a domain such as physics or biology."

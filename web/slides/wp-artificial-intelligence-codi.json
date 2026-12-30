@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "CoDi combines compositional diffusion and discrete coding",
-     "label": "Design"
+     "value": "Compositional diffusion discrete coding",
+     "label": "Design",
+     "full": "CoDi combines compositional diffusion and discrete coding"
     },
     {
      "value": "Introduced in 2023",
      "label": "Introduction"
     },
     {
-     "value": "Researchers at DeepMind and the University of Cambridge",
-     "label": "Researchers"
+     "value": "DeepMind Cambridge researchers",
+     "label": "Researchers",
+     "full": "Researchers at DeepMind and the University of Cambridge"
     },
     {
-     "value": "Generates text, molecules or program code",
-     "label": "Outputs"
+     "value": "Text, molecules, code",
+     "label": "Outputs",
+     "full": "Generates text, molecules or program code"
     }
    ],
    "narration": "CoDi combines compositional diffusion and discrete coding to generate structured outputs. Researchers at DeepMind and the University of Cambridge introduced it in 2023 to bridge continuous diffusion models and discrete symbolic representations."

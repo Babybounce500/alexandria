@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Technology of guiding and manipulating light on silicon…",
-     "label": "Definition"
+     "value": "Silicon photonics",
+     "label": "Definition",
+     "full": "Technology of guiding and manipulating light on silicon…"
     },
     {
-     "value": "Silicon waveguides carry infrared light instead of electrons",
-     "label": "Core component"
+     "value": "Silicon waveguides carry infrared light",
+     "label": "Core component",
+     "full": "Silicon waveguides carry infrared light instead of electrons"
     },
     {
-     "value": "Silicon is transparent to near-infrared wavelengths around 1…",
-     "label": "Wavelengths"
+     "value": "Silicon transparent near-infrared",
+     "label": "Wavelengths",
+     "full": "Silicon is transparent to near-infrared wavelengths around 1…"
     },
     {
-     "value": "Combines standard chip fabrication with optical devices such…",
-     "label": "Integration"
+     "value": "Chip-scale optical integration",
+     "label": "Integration",
+     "full": "Combines standard chip fabrication with optical devices such…"
     }
    ],
    "narration": "Silicon photonics is the technology of guiding and manipulating light on silicon chips. It uses silicon waveguides to carry infrared light instead of electrons. Because silicon is transparent to near-infrared wavelengths around 1,310 and 1,550 nanometres, light can travel through it with relatively low loss."

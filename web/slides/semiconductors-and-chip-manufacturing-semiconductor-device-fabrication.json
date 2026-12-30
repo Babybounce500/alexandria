@@ -9,16 +9,19 @@
    "title": "Semiconductor Device Fabrication",
    "facts": [
     {
-     "value": "multi-step process of building integrated circuits",
-     "label": "definition"
+     "value": "IC fabrication process",
+     "label": "definition",
+     "full": "multi-step process of building integrated circuits"
     },
     {
-     "value": "thin discs of crystalline silicon called wafers",
-     "label": "base material"
+     "value": "silicon wafers",
+     "label": "base material",
+     "full": "thin discs of crystalline silicon called wafers"
     },
     {
-     "value": "measured in nanometres, billionths of a metre",
-     "label": "circuit scale"
+     "value": "nanometres",
+     "label": "circuit scale",
+     "full": "measured in nanometres, billionths of a metre"
     },
     {
      "value": "Taiwan, South Korea, the United States…",

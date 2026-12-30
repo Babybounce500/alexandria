@@ -9,8 +9,9 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "open-source distributed database management system",
-     "label": "type"
+     "value": "open-source distributed DBMS",
+     "label": "type",
+     "full": "open-source distributed database management system"
     },
     {
      "value": "created at Facebook",
@@ -21,8 +22,9 @@
      "label": "year"
     },
     {
-     "value": "accepted into the Apache Incubator in 2009",
-     "label": "year"
+     "value": "2009",
+     "label": "year",
+     "full": "accepted into the Apache Incubator in 2009"
     },
     {
      "value": "wide-column model",

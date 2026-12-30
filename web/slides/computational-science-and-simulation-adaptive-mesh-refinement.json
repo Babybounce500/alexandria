@@ -9,20 +9,23 @@
    "title": "Adaptive Mesh Refined",
    "facts": [
     {
-     "value": "concentrates computing effort where a solution changes quickly",
-     "label": "definition"
+     "value": "Adaptive mesh refinement",
+     "label": "definition",
+     "full": "concentrates computing effort where a solution changes quickly"
     },
     {
-     "value": "coarsens effort where the solution is smooth",
-     "label": "definition"
+     "value": "Smooth solution coarsening",
+     "label": "definition",
+     "full": "coarsens effort where the solution is smooth"
     },
     {
      "value": "splits cells only where they are needed",
      "label": "method"
     },
     {
-     "value": "keeps accuracy high while avoiding the cost of…",
-     "label": "benefit"
+     "value": "High accuracy low cost",
+     "label": "benefit",
+     "full": "keeps accuracy high while avoiding the cost of…"
     }
    ],
    "narration": "Adaptive mesh refinement is a numerical technique that concentrates computing effort where a solution changes quickly and coarsens it where the solution is smooth. By splitting cells only where they are needed, the method keeps accuracy high while avoiding the cost of a uniformly fine grid across the whole domain."

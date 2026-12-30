@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "stores information in collective states of exotic particles…",
-     "label": "design"
+     "value": "exotic particle states",
+     "label": "design",
+     "full": "stores information in collective states of exotic particles…"
     },
     {
-     "value": "braiding anyons changes system in ways that depend…",
-     "label": "mechanism"
+     "value": "braiding anyons",
+     "label": "mechanism",
+     "full": "braiding anyons changes system in ways that depend…"
     },
     {
-     "value": "aims to make quantum computation naturally resistant to…",
-     "label": "goal"
+     "value": "quantum computation resistance",
+     "label": "goal",
+     "full": "aims to make quantum computation naturally resistant to…"
     },
     {
-     "value": "Microsoft's Station Q research group has pursued this…",
-     "label": "history"
+     "value": "Station Q",
+     "label": "history",
+     "full": "Microsoft's Station Q research group has pursued this…"
     }
    ],
    "narration": "A topological quantum computer is a proposed design for a quantum computer. It stores information in the collective states of exotic particles called anyons rather than in single atoms or circuits. Braiding anyons changes the system in ways that depend only on the overall path, not on small disturbances along it. This approach aims to make quantum computation naturally resistant to errors that destroy information in other designs."

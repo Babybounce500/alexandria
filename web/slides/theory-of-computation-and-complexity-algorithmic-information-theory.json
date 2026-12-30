@@ -9,8 +9,9 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "measures information by shortest program length",
-     "label": "definition"
+     "value": "Kolmogorov complexity",
+     "label": "definition",
+     "full": "measures information by shortest program length"
     },
     {
      "value": "random string has high information",
@@ -21,8 +22,9 @@
      "label": "property"
     },
     {
-     "value": "intersection of computation, information, and probability",
-     "label": "field"
+     "value": "Computation Information Probability",
+     "label": "field",
+     "full": "intersection of computation, information, and probability"
     }
    ],
    "narration": "Algorithmic information theory measures the information in an object by the length of the shortest computer program that produces it. A random string has high information because no program shorter than the string itself can generate it, while a repeating pattern has low information because a short loop can recreate it. The field lies at the intersection of computation, information, and probability."

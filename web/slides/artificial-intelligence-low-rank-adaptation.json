@@ -17,8 +17,9 @@
      "label": "updated in large language models"
     },
     {
-     "value": "Introduced by researchers at Microsoft in 2021",
-     "label": "technique origin"
+     "value": "Microsoft 2021",
+     "label": "technique origin",
+     "full": "Introduced by researchers at Microsoft in 2021"
     },
     {
      "value": "Adapters often stored as files of a few…",

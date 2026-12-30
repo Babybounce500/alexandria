@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Records information throughout the volume of a light-sensitive…",
-     "label": "Definition"
+     "value": "Volumetric light-sensitive recording",
+     "label": "Definition",
+     "full": "Records information throughout the volume of a light-sensitive…"
     },
     {
      "value": "Uses a laser beam carrying data and a…",
      "label": "Recording method"
     },
     {
-     "value": "Creates a three-dimensional pattern inside the medium",
-     "label": "Storage pattern"
+     "value": "3D pattern inside medium",
+     "label": "Storage pattern",
+     "full": "Creates a three-dimensional pattern inside the medium"
     },
     {
-     "value": "Promises much higher density than conventional optical discs",
-     "label": "Advantage"
+     "value": "Higher density than optical discs",
+     "label": "Advantage",
+     "full": "Promises much higher density than conventional optical discs"
     }
    ],
    "narration": "Holographic data storage records information throughout the volume of a light-sensitive material rather than on its surface. A laser beam carrying data interferes with a reference beam inside the medium, creating a three-dimensional pattern that can be read back by shining the reference beam through it. The approach promises much higher density than conventional optical discs."

@@ -9,16 +9,19 @@
    "title": "Hidden in Plain Sight",
    "facts": [
     {
-     "value": "Secret information is embedded within a larger…",
-     "label": "Purpose"
+     "value": "Steganography",
+     "label": "Purpose",
+     "full": "Secret information is embedded within a larger…"
     },
     {
-     "value": "Two or more distinct encoding methods are mathematically…",
-     "label": "Structure"
+     "value": "Multiple encoding methods",
+     "label": "Structure",
+     "full": "Two or more distinct encoding methods are mathematically…"
     },
     {
-     "value": "A specific conjugate key lets the recipient reverse…",
-     "label": "Recovery"
+     "value": "Recovery key",
+     "label": "Recovery",
+     "full": "A specific conjugate key lets the recipient reverse…"
     }
    ],
    "narration": "Conjugate coding embeds secret information within a larger, seemingly innocuous data stream. Its distinct encoding methods are mathematically linked, and the recipient needs the specific conjugate key to reverse the process and retrieve the original data."

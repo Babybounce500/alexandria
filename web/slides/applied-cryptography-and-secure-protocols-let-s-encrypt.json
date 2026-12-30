@@ -21,8 +21,9 @@
      "label": "founder"
     },
     {
-     "value": "public-benefit corporation based in California",
-     "label": "organization"
+     "value": "California public-benefit corporation",
+     "label": "organization",
+     "full": "public-benefit corporation based in California"
     },
     {
      "value": "issues public key certificates",

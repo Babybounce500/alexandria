@@ -17,12 +17,14 @@
      "label": "platform"
     },
     {
-     "value": "tokenising text, splitting sentences, tagging parts of speech",
-     "label": "tools"
+     "value": "NLP text processing",
+     "label": "tools",
+     "full": "tokenising text, splitting sentences, tagging parts of speech"
     },
     {
-     "value": "finding names, parsing sentences and classifying documents",
-     "label": "tools"
+     "value": "NLP tools",
+     "label": "tools",
+     "full": "finding names, parsing sentences and classifying documents"
     },
     {
      "value": "Apache License 2.0",

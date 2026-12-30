@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "short value computed from a message and a…",
-     "label": "definition"
+     "value": "message digest",
+     "label": "definition",
+     "full": "short value computed from a message and a…"
     },
     {
-     "value": "proves a message has not been altered and…",
-     "label": "purpose"
+     "value": "Message integrity",
+     "label": "purpose",
+     "full": "proves a message has not been altered and…"
     },
     {
      "value": "does not bind a message to a named…",
      "label": "unlike digital signature"
     },
     {
-     "value": "core tool in applied cryptography and secure protocols",
-     "label": "role"
+     "value": "core tool in applied cryptography",
+     "label": "role",
+     "full": "core tool in applied cryptography and secure protocols"
     }
    ],
    "narration": "A message authentication code is a short value computed from a message and a secret key. It proves that a message has not been altered and that it came from someone holding the same key. Unlike a digital signature, it does not bind a message to a named individual because both sender and receiver share the key. It is a core tool in applied cryptography and secure protocols."

@@ -9,20 +9,24 @@
    "title": "Smoothed-particle hydrodynamics basics",
    "facts": [
     {
-     "value": "models fluids as collections of particles",
-     "label": "method type"
+     "value": "Particle-based fluid modeling",
+     "label": "method type",
+     "full": "models fluids as collections of particles"
     },
     {
-     "value": "used mainly in astrophysics and computational fluid dynamics",
-     "label": "main fields"
+     "value": "Astrophysics and CFD",
+     "label": "main fields",
+     "full": "used mainly in astrophysics and computational fluid dynamics"
     },
     {
-     "value": "expresses conservation of mass, momentum and energy",
-     "label": "governing equations"
+     "value": "Mass momentum energy conservation",
+     "label": "governing equations",
+     "full": "expresses conservation of mass, momentum and energy"
     },
     {
-     "value": "smoothing length sets how far influence extends",
-     "label": "key parameter"
+     "value": "smoothing length",
+     "label": "key parameter",
+     "full": "smoothing length sets how far influence extends"
     }
    ],
    "narration": "Smoothed-particle hydrodynamics is a computational method that models fluids as collections of particles rather than as a continuous grid. Each particle carries mass, velocity, temperature and pressure. Its properties are estimated from nearby particles using a smoothing function."

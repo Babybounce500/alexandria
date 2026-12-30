@@ -9,20 +9,23 @@
    "title": "Two-Photon Excitation Microscopy",
    "facts": [
     {
-     "value": "Optical imaging method used to look deep inside…",
-     "label": "Definition"
+     "value": "Optical imaging method",
+     "label": "Definition",
+     "full": "Optical imaging method used to look deep inside…"
     },
     {
      "value": "Especially used to image the brain",
      "label": "Application"
     },
     {
-     "value": "Infrared light scatters less in tissue than visible…",
-     "label": "Physics"
+     "value": "Infrared scatters less in tissue",
+     "label": "Physics",
+     "full": "Infrared light scatters less in tissue than visible…"
     },
     {
-     "value": "Useful imaging in mouse brain is generally limited…",
-     "label": "Limit"
+     "value": "Mouse brain imaging limit",
+     "label": "Limit",
+     "full": "Useful imaging in mouse brain is generally limited…"
     }
    ],
    "narration": "Two-photon excitation microscopy is an optical imaging method used to look deep inside living tissue, especially the brain. It uses infrared light because it scatters less than visible light and penetrates farther. Useful imaging in mouse brain is generally limited to roughly the first millimetre."

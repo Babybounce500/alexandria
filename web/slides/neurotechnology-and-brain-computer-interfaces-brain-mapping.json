@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "set of techniques used to locate brain structures",
-     "label": "definition"
+     "value": "Brain structure localization techniques",
+     "label": "definition",
+     "full": "set of techniques used to locate brain structures"
     },
     {
-     "value": "combines anatomy, imaging and electrical recording",
-     "label": "methods"
+     "value": "anatomy imaging electrical recording",
+     "label": "methods",
+     "full": "combines anatomy, imaging and electrical recording"
     },
     {
-     "value": "sits at intersection of neuroscience, medicine and neurotechnology",
-     "label": "field"
+     "value": "Neuroscience Medicine Neurotechnology",
+     "label": "field",
+     "full": "sits at intersection of neuroscience, medicine and neurotechnology"
     }
    ],
    "narration": "Brain mapping is the set of techniques used to locate brain structures and show which regions support which mental functions. It combines anatomy, imaging and electrical recording to turn the living brain into a chart of activity. The field sits at the intersection of neuroscience, medicine and neurotechnology."

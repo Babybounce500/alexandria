@@ -9,12 +9,14 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "finding a collision-free path for a robot from…",
-     "label": "definition"
+     "value": "robot collision-free path planning",
+     "label": "definition",
+     "full": "finding a collision-free path for a robot from…"
     },
     {
-     "value": "represents every possible position and orientation of its…",
-     "label": "configuration space"
+     "value": "configuration space",
+     "label": "configuration space",
+     "full": "represents every possible position and orientation of its…"
     },
     {
      "value": "states the robot cannot enter",
@@ -25,8 +27,9 @@
      "label": "free space"
     },
     {
-     "value": "continuous curve through free space that never touches…",
-     "label": "path"
+     "value": "continuous curve through free space",
+     "label": "path",
+     "full": "continuous curve through free space that never touches…"
     }
    ],
    "narration": "Motion planning is the task of finding a collision-free path for a robot from a start state to a goal state. A robot moves through a configuration space that represents every possible position and orientation of its body, while obstacles mark the states it cannot enter."

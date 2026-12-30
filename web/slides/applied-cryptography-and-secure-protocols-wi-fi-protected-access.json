@@ -13,16 +13,19 @@
      "label": "launch year"
     },
     {
-     "value": "interim replacement for Wired Equivalent Privacy",
-     "label": "predecessor"
+     "value": "WEP replacement",
+     "label": "predecessor",
+     "full": "interim replacement for Wired Equivalent Privacy"
     },
     {
-     "value": "encrypts each frame with a key derived from…",
-     "label": "protection method"
+     "value": "per-frame key encryption",
+     "label": "protection method",
+     "full": "encrypts each frame with a key derived from…"
     },
     {
-     "value": "family of security standards for wireless local area…",
-     "label": "category"
+     "value": "Wi-Fi security standards family",
+     "label": "category",
+     "full": "family of security standards for wireless local area…"
     }
    ],
    "narration": "Wi-Fi Protected Access is a family of security standards for wireless local area networks. It was introduced in 2003 as an interim replacement for Wired Equivalent Privacy. WPA protects data sent between a wireless access point and a client device by encrypting each frame with a key derived from a shared password or an authentication server."

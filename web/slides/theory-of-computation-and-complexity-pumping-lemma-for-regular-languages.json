@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "tool used to prove certain formal languages are…",
-     "label": "purpose"
+     "value": "tool for proving formal languages",
+     "label": "purpose",
+     "full": "tool used to prove certain formal languages are…"
     },
     {
-     "value": "every sufficiently long string accepted by a regular…",
-     "label": "core statement"
+     "value": "regular language pumping lemma",
+     "label": "core statement",
+     "full": "every sufficiently long string accepted by a regular…"
     },
     {
-     "value": "middle part repeated any number of times while…",
-     "label": "pumping property"
+     "value": "middle part repeated any number of times",
+     "label": "pumping property",
+     "full": "middle part repeated any number of times while…"
     },
     {
      "value": "belongs to theoretical computer science",

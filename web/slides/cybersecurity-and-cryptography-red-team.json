@@ -9,16 +9,18 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "A group of security professionals who test an…",
-     "label": "Definition"
+     "value": "Red team",
+     "label": "Definition",
+     "full": "A group of security professionals who test an…"
     },
     {
      "value": "They try to break into networks…",
      "label": "Activity"
     },
     {
-     "value": "Red team work is authorised by the organisation…",
-     "label": "Authorisation"
+     "value": "Organisation-authorised red team work",
+     "label": "Authorisation",
+     "full": "Red team work is authorised by the organisation…"
     },
     {
      "value": "The term comes from military exercises…",

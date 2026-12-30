@@ -9,20 +9,23 @@
    "title": "Foveated rendering basics",
    "facts": [
     {
-     "value": "spends computing power only where the user is…",
-     "label": "definition"
+     "value": "user-focused computing power",
+     "label": "definition",
+     "full": "spends computing power only where the user is…"
     },
     {
-     "value": "used mainly in virtual and augmented reality headsets",
-     "label": "main use"
+     "value": "VR and AR headsets",
+     "label": "main use",
+     "full": "used mainly in virtual and augmented reality headsets"
     },
     {
      "value": "can cut the number of shaded pixels by…",
      "label": "savings"
     },
     {
-     "value": "established in high-end virtual reality headsets",
-     "label": "present use"
+     "value": "High-end VR headsets",
+     "label": "present use",
+     "full": "established in high-end virtual reality headsets"
     }
    ],
    "narration": "Foveated rendering is a graphics technique that spends computing power only where the user is looking. It takes advantage of human vision, which sees sharp detail in a small central region and blurry detail at the edges. The method is used mainly in virtual and augmented reality headsets to make high-resolution images affordable."

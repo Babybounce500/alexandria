@@ -9,12 +9,14 @@
    "title": "What is 3D pose estimation",
    "facts": [
     {
-     "value": "identifies three-dimensional position and orientation",
-     "label": "task definition"
+     "value": "3D position and orientation",
+     "label": "task definition",
+     "full": "identifies three-dimensional position and orientation"
     },
     {
-     "value": "calculates spatial coordinates of key anatomical points",
-     "label": "joints, limbs, head"
+     "value": "Anatomical point coordinates",
+     "label": "joints, limbs, head",
+     "full": "calculates spatial coordinates of key anatomical points"
     },
     {
      "value": "creates a digital skeleton",

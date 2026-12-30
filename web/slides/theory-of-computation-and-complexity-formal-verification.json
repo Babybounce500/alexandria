@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "use of mathematical proof to show that a…",
-     "label": "definition"
+     "value": "mathematical proof",
+     "label": "definition",
+     "full": "use of mathematical proof to show that a…"
     },
     {
-     "value": "grew out of logic in the mid-twentieth century",
-     "label": "origin"
+     "value": "Logic mid-twentieth century",
+     "label": "origin",
+     "full": "grew out of logic in the mid-twentieth century"
     },
     {
-     "value": "applies to hardware, software and security protocols",
-     "label": "application areas"
+     "value": "Hardware software security protocols",
+     "label": "application areas",
+     "full": "applies to hardware, software and security protocols"
     },
     {
      "value": "a proof covers every possible execution",

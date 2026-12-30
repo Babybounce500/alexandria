@@ -9,16 +9,18 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "curve in a digital image that moves under…",
-     "label": "definition"
+     "value": "Digital image curve",
+     "label": "definition",
+     "full": "curve in a digital image that moves under…"
     },
     {
      "value": "introduced in the mid-1980s",
      "label": "origin"
     },
     {
-     "value": "balances internal tension with external image force",
-     "label": "mechanism"
+     "value": "internal-external tension balance",
+     "label": "mechanism",
+     "full": "balances internal tension with external image force"
     },
     {
      "value": "proposed in 1987 by Michael Kass…",

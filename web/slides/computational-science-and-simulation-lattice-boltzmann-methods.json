@@ -9,24 +9,29 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "simulate fluids by tracking particle-like populations on a…",
-     "label": "definition"
+     "value": "Particle-based fluid simulation",
+     "label": "definition",
+     "full": "simulate fluids by tracking particle-like populations on a…"
     },
     {
-     "value": "each population moves along lattice links and collides…",
-     "label": "mechanism"
+     "value": "population moves along lattice links",
+     "label": "mechanism",
+     "full": "each population moves along lattice links and collides…"
     },
     {
-     "value": "belongs to computational fluid dynamics and statistical physics",
-     "label": "field"
+     "value": "computational fluid dynamics",
+     "label": "field",
+     "full": "belongs to computational fluid dynamics and statistical physics"
     },
     {
-     "value": "fluid density is the sum of all populations…",
-     "label": "quantity"
+     "value": "fluid density sum",
+     "label": "quantity",
+     "full": "fluid density is the sum of all populations…"
     },
     {
-     "value": "kinematic viscosity is controlled by the relaxation time",
-     "label": "parameter"
+     "value": "relaxation time",
+     "label": "parameter",
+     "full": "kinematic viscosity is controlled by the relaxation time"
     }
    ],
    "narration": "Lattice Boltzmann methods simulate fluids by tracking particle-like populations on a fixed grid rather than solving equations for continuous velocity and pressure. Each population moves along lattice links and collides with neighbours at each time step, and the fluid behaviour emerges from these local rules. The approach belongs to computational fluid dynamics and statistical physics."

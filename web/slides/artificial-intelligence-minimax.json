@@ -9,8 +9,9 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "decision rule for choosing moves in two-player games",
-     "label": "definition"
+     "value": "two-player game decision rule",
+     "label": "definition",
+     "full": "decision rule for choosing moves in two-player games"
     },
     {
      "value": "one player's gain is the other's loss",
@@ -21,12 +22,14 @@
      "label": "core assumption"
     },
     {
-     "value": "belongs to game theory and artificial intelligence",
-     "label": "field"
+     "value": "Game theory and AI",
+     "label": "field",
+     "full": "belongs to game theory and artificial intelligence"
     },
     {
-     "value": "underlies many programs that play board games",
-     "label": "application"
+     "value": "board game programs",
+     "label": "application",
+     "full": "underlies many programs that play board games"
     }
    ],
    "narration": "Minimax is a decision rule for choosing moves in two-player games where one player's gain is the other's loss. It assumes both players act rationally and looks ahead through possible moves to pick the one that minimises the worst possible outcome. The rule belongs to game theory and artificial intelligence, and it underlies many programs that play board games."

@@ -9,12 +9,14 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Glass plate patterned with opaque and transparent areas",
-     "label": "Definition"
+     "value": "Patterned glass plate",
+     "label": "Definition",
+     "full": "Glass plate patterned with opaque and transparent areas"
     },
     {
-     "value": "Transfers circuit design onto silicon wafers",
-     "label": "Function"
+     "value": "Silicon wafer circuit transfer",
+     "label": "Function",
+     "full": "Transfers circuit design onto silicon wafers"
     },
     {
      "value": "Acts as a stencil in photolithography",
@@ -25,8 +27,9 @@
      "label": "Capacity"
     },
     {
-     "value": "Modern processors require dozens of masks",
-     "label": "Scale"
+     "value": "Dozens of masks",
+     "label": "Scale",
+     "full": "Modern processors require dozens of masks"
     }
    ],
    "narration": "A photomask is a glass plate patterned with opaque and transparent areas that transfers a circuit design onto silicon wafers during chip manufacturing. It acts as a stencil in photolithography, where light shines through the mask to expose light-sensitive resist on the wafer. Each mask holds one layer of a chip's design, and modern processors require dozens of masks stacked in sequence."

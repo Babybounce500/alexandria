@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "SPARQL is a query language for linked data",
-     "label": "type"
+     "value": "SPARQL query language",
+     "label": "type",
+     "full": "SPARQL is a query language for linked data"
     },
     {
-     "value": "Standardised by the World Wide Web Consortium in…",
-     "label": "standardisation"
+     "value": "W3C standardisation",
+     "label": "standardisation",
+     "full": "Standardised by the World Wide Web Consortium in…"
     },
     {
-     "value": "Stands for SPARQL Protocol and RDF Query Language",
-     "label": "name"
+     "value": "SPARQL Protocol and RDF Query Language",
+     "label": "name",
+     "full": "Stands for SPARQL Protocol and RDF Query Language"
     },
     {
-     "value": "Retrieves subject-predicate-object statements in RDF format",
-     "label": "function"
+     "value": "RDF triples",
+     "label": "function",
+     "full": "Retrieves subject-predicate-object statements in RDF format"
     }
    ],
    "narration": "SPARQL is a query language for linked data. It retrieves information stored as subject-predicate-object statements in Resource Description Framework format. The World Wide Web Consortium standardised it in 2008. The name is a recursive acronym standing for SPARQL Protocol and RDF Query Language."

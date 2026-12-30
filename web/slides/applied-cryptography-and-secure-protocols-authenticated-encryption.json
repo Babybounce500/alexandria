@@ -9,20 +9,23 @@
    "title": "Authenticated encryption essentials",
    "facts": [
     {
-     "value": "scrambles data and attaches a tamper-evident tag in…",
-     "label": "definition"
+     "value": "Tamper-evident data scrambling",
+     "label": "definition",
+     "full": "scrambles data and attaches a tamper-evident tag in…"
     },
     {
      "value": "protects both secrecy and integrity",
      "label": "purpose"
     },
     {
-     "value": "attacker who alters ciphertext causes decryption to fail",
-     "label": "security property"
+     "value": "Ciphertext tampering detection",
+     "label": "security property",
+     "full": "attacker who alters ciphertext causes decryption to fail"
     },
     {
-     "value": "distinguishes combined approach from encryption alone",
-     "label": "distinction"
+     "value": "Combined approach vs encryption alone",
+     "label": "distinction",
+     "full": "distinguishes combined approach from encryption alone"
     }
    ],
    "narration": "Authenticated encryption is a cryptographic scheme that scrambles data and attaches a tamper-evident tag in one step. It protects both secrecy and integrity, meaning that an attacker who alters the ciphertext will cause decryption to fail. The term distinguishes this combined approach from encryption alone, which hides content but does not detect changes."

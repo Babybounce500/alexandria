@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "assumes no user, device or network connection is…",
-     "label": "core idea"
+     "value": "zero trust model",
+     "label": "core idea",
+     "full": "assumes no user, device or network connection is…"
     },
     {
-     "value": "every request to access data or systems must…",
-     "label": "verification rule"
+     "value": "Data access verification rule",
+     "label": "verification rule",
+     "full": "every request to access data or systems must…"
     },
     {
-     "value": "applies regardless of whether it comes from inside…",
-     "label": "scope"
+     "value": "applies regardless of source",
+     "label": "scope",
+     "full": "applies regardless of whether it comes from inside…"
     },
     {
-     "value": "trust should never be granted automatically based on…",
-     "label": "origin idea"
+     "value": "Trust never automatic",
+     "label": "origin idea",
+     "full": "trust should never be granted automatically based on…"
     }
    ],
    "narration": "Zero trust architecture is a security model that assumes no user, device or network connection is trustworthy by default. Every request to access data or systems must be verified each time, regardless of whether it comes from inside or outside an organisation's own network. The phrase comes from the idea that trust should never be granted automatically based on location alone."

@@ -21,8 +21,9 @@
      "label": "source of the name"
     },
     {
-     "value": "Declarative constructs and imperative elements",
-     "label": "combined for system description and control"
+     "value": "Declarative and imperative elements",
+     "label": "combined for system description and control",
+     "full": "Declarative constructs and imperative elements"
     }
    ],
    "narration": "DARSIMCO was designed in the late 1970s at the Technical University of Berlin for writing discrete-event simulations. Its name is an acronym from “Discrete-Event Simulation Model Compiler.” It combines declarative constructs for system description with imperative elements for control."

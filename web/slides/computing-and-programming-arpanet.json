@@ -25,8 +25,9 @@
      "label": "Demonstrated"
     },
     {
-     "value": "technical ancestor of the modern internet",
-     "label": "Became"
+     "value": "Internet ancestor",
+     "label": "Became",
+     "full": "technical ancestor of the modern internet"
     }
    ],
    "narration": "Built by the United States Department of Defense in the late 1960s, ARPANET linked research universities and laboratories, demonstrated packet switching, and became the technical ancestor of the modern internet."

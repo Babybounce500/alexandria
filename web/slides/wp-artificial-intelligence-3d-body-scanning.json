@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "process of using sensors and software to capture…",
-     "label": "definition"
+     "value": "sensor data capture",
+     "label": "definition",
+     "full": "process of using sensors and software to capture…"
     },
     {
-     "value": "collects millions of spatial coordinates to generate a…",
-     "label": "data collection"
+     "value": "millions of spatial coordinates",
+     "label": "data collection",
+     "full": "collects millions of spatial coordinates to generate a…"
     },
     {
      "value": "processed into a continuous surface mesh",
      "label": "data processing"
     },
     {
-     "value": "used in medicine, manufacturing, and digital entertainment",
-     "label": "applications"
+     "value": "Used in medicine, manufacturing,",
+     "label": "applications",
+     "full": "used in medicine, manufacturing, and digital entertainment"
     }
    ],
    "narration": "3D body scanning is the process of using sensors and software to capture the precise physical shape and dimensions of a human body as a digital model. By collecting millions of spatial coordinates, the technology generates a high-fidelity point cloud, which is then processed into a continuous surface mesh."

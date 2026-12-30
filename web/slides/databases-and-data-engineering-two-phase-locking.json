@@ -9,8 +9,9 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Concurrency-control rule used by database systems",
-     "label": "What it is"
+     "value": "Concurrency control rule",
+     "label": "What it is",
+     "full": "Concurrency-control rule used by database systems"
     },
     {
      "value": "Keeps transactions serialisable",
@@ -21,8 +22,9 @@
      "label": "History"
     },
     {
-     "value": "Remains a standard topic in transaction processing",
-     "label": "Status"
+     "value": "Standard topic in transaction processing",
+     "label": "Status",
+     "full": "Remains a standard topic in transaction processing"
     }
    ],
    "narration": "Two-phase locking is a concurrency-control rule used by database systems to keep transactions serialisable. The protocol was formalised in the 1970s and remains a standard topic in transaction processing."

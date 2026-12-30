@@ -9,8 +9,9 @@
    "title": "Brooks's law basics",
    "facts": [
     {
-     "value": "Adding staff to a late software project makes…",
-     "label": "law statement"
+     "value": "Adding staff to late project",
+     "label": "law statement",
+     "full": "Adding staff to a late software project makes…"
     },
     {
      "value": "Frederick P. Brooks Jr",

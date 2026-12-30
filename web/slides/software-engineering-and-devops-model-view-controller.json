@@ -9,8 +9,9 @@
    "title": "Model–view–controller",
    "facts": [
     {
-     "value": "The pattern divides an interactive application into three…",
-     "label": "division"
+     "value": "Three-layer architecture",
+     "label": "division",
+     "full": "The pattern divides an interactive application into three…"
     },
     {
      "value": "The model holds data and business rules",
@@ -25,8 +26,9 @@
      "label": "controller"
     },
     {
-     "value": "It originated in the Smalltalk programming environment at…",
-     "label": "origin"
+     "value": "Smalltalk programming environment",
+     "label": "origin",
+     "full": "It originated in the Smalltalk programming environment at…"
     }
    ],
    "narration": "Model–view–controller separates what an application knows from how it looks and how it is operated. Its three parts are the model, the view and the controller. The pattern originated in the Smalltalk programming environment at Xerox PARC in the 1970s."

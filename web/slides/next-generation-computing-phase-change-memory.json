@@ -13,16 +13,19 @@
      "label": "type"
     },
     {
-     "value": "stores data by switching a glassy material between…",
-     "label": "mechanism"
+     "value": "glassy material phase switching",
+     "label": "mechanism",
+     "full": "stores data by switching a glassy material between…"
     },
     {
-     "value": "each state has a different electrical resistance",
-     "label": "readout"
+     "value": "State electrical resistance varies",
+     "label": "readout",
+     "full": "each state has a different electrical resistance"
     },
     {
-     "value": "usually a chalcogenide alloy containing germanium…",
-     "label": "material"
+     "value": "chalcogenide alloy",
+     "label": "material",
+     "full": "usually a chalcogenide alloy containing germanium…"
     }
    ],
    "narration": "Phase-change memory is a non-volatile computer memory that stores data by switching a glassy material between a disordered state and an ordered crystalline state. Each state has a different electrical resistance, which the device reads as a zero or a one. The material is usually a chalcogenide alloy containing germanium, antimony and tellurium."

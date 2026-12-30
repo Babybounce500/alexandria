@@ -21,8 +21,9 @@
      "label": "security goal"
     },
     {
-     "value": "users reach internal systems without exposing them directly…",
-     "label": "purpose"
+     "value": "Secure internal system access",
+     "label": "purpose",
+     "full": "users reach internal systems without exposing them directly…"
     }
    ],
    "narration": "A bastion host is a single computer placed at the edge of a private network to mediate access from outside. It runs as few services as possible and is configured to resist attack, so users can reach internal systems without exposing those systems directly to the internet."

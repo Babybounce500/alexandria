@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Physical separation from all other networks",
-     "label": "Definition"
+     "value": "Network isolation",
+     "label": "Definition",
+     "full": "Physical separation from all other networks"
     },
     {
-     "value": "No cable, wireless signal or shared storage crosses",
-     "label": "Boundary"
+     "value": "No cross-boundary connections",
+     "label": "Boundary",
+     "full": "No cable, wireless signal or shared storage crosses"
     },
     {
-     "value": "Firewalls and encryption alone do not create one",
-     "label": "Logic"
+     "value": "Firewalls and encryption alone",
+     "label": "Logic",
+     "full": "Firewalls and encryption alone do not create one"
     },
     {
-     "value": "Remote attackers cannot reach through ordinary paths",
-     "label": "Protection"
+     "value": "Remote attackers blocked",
+     "label": "Protection",
+     "full": "Remote attackers cannot reach through ordinary paths"
     }
    ],
    "narration": "An air gap is a security measure that keeps a computer or network physically separated from all other networks, especially the internet. Because no cable, wireless signal or shared storage device crosses the boundary, remote attackers cannot reach the system through ordinary network paths. The gap is physical rather than logical, meaning that firewalls and encryption alone do not create one."

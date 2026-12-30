@@ -17,8 +17,9 @@
      "label": "Location"
     },
     {
-     "value": "Before it is transmitted to a remote server…",
-     "label": "Timing"
+     "value": "Pre-transmission",
+     "label": "Timing",
+     "full": "Before it is transmitted to a remote server…"
     },
     {
      "value": "Cryptographic keys",

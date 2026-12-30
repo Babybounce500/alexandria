@@ -9,20 +9,24 @@
    "title": "Lattice-based cryptography basics",
    "facts": [
     {
-     "value": "family of public-key encryption, digital signature and key-establishment…",
-     "label": "category"
+     "value": "Public-key cryptography",
+     "label": "category",
+     "full": "family of public-key encryption, digital signature and key-establishment…"
     },
     {
-     "value": "security rests on mathematical problems involving lattices",
-     "label": "foundation"
+     "value": "Lattice-based security",
+     "label": "foundation",
+     "full": "security rests on mathematical problems involving lattices"
     },
     {
-     "value": "infinite grid of points formed by all whole-number…",
-     "label": "lattice definition"
+     "value": "infinite grid of whole-number points",
+     "label": "lattice definition",
+     "full": "infinite grid of points formed by all whole-number…"
     },
     {
-     "value": "leading candidates for post-quantum cryptography",
-     "label": "status"
+     "value": "post-quantum cryptography candidates",
+     "label": "status",
+     "full": "leading candidates for post-quantum cryptography"
     }
    ],
    "narration": "Lattice-based cryptography is a family of public-key encryption, digital signature and key-establishment schemes whose security rests on mathematical problems involving lattices. A lattice is an infinite grid of points formed by all whole-number combinations of a set of basis vectors. These schemes are among the leading candidates for post-quantum cryptography because no known quantum algorithm solves the underlying lattice problems efficiently."

@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "numerical simulation of fluid flow using computers",
-     "label": "definition"
+     "value": "Computational fluid dynamics",
+     "label": "definition",
+     "full": "numerical simulation of fluid flow using computers"
     },
     {
-     "value": "solves conservation of mass, momentum and energy",
-     "label": "equations"
+     "value": "Conservation of mass momentum energy",
+     "label": "equations",
+     "full": "solves conservation of mass, momentum and energy"
     },
     {
-     "value": "belongs to computational science and engineering",
-     "label": "field"
+     "value": "Computational science and engineering",
+     "label": "field",
+     "full": "belongs to computational science and engineering"
     },
     {
-     "value": "most commonly uses Navier-Stokes equations",
-     "label": "governing equations"
+     "value": "Navier-Stokes equations",
+     "label": "governing equations",
+     "full": "most commonly uses Navier-Stokes equations"
     }
    ],
    "narration": "Computational fluid dynamics is the numerical simulation of fluid flow using computers. It answers how liquids and gases move around objects and through spaces by solving equations that describe conservation of mass, momentum and energy. The field belongs to computational science and engineering."

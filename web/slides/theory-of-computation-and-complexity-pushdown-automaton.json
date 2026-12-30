@@ -9,12 +9,14 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "finite-state machine equipped with a stack memory",
-     "label": "core model"
+     "value": "stack-based finite-state machine",
+     "label": "core model",
+     "full": "finite-state machine equipped with a stack memory"
     },
     {
-     "value": "recognises exactly the context-free languages",
-     "label": "capability"
+     "value": "context-free languages",
+     "label": "capability",
+     "full": "recognises exactly the context-free languages"
     },
     {
      "value": "stack is last-in, first-out",

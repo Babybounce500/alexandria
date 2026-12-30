@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "people donate spare processing time on their own…",
-     "label": "definition"
+     "value": "volunteer computing",
+     "label": "definition",
+     "full": "people donate spare processing time on their own…"
     },
     {
-     "value": "a central server divides a research problem into…",
-     "label": "how it works"
+     "value": "central server divides research problem",
+     "label": "how it works",
+     "full": "a central server divides a research problem into…"
     },
     {
-     "value": "home machines run tasks when idle and upload…",
-     "label": "process"
+     "value": "home machines run tasks when idle",
+     "label": "process",
+     "full": "home machines run tasks when idle and upload…"
     },
     {
-     "value": "scientists avoid expensive supercomputers",
-     "label": "benefit"
+     "value": "Scientists avoid expensive",
+     "label": "benefit",
+     "full": "scientists avoid expensive supercomputers"
     }
    ],
    "narration": "Volunteer computing is a form of distributed computing in which people donate spare processing time on their own computers to scientific projects. A central server divides a research problem into small tasks, sends them to home machines, and collects the results when they are finished. The approach lets scientists run calculations that would otherwise require expensive supercomputers."

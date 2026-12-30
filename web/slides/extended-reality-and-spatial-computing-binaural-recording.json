@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "captures sound with two microphones placed inside or…",
-     "label": "definition"
+     "value": "binaural recording",
+     "label": "definition",
+     "full": "captures sound with two microphones placed inside or…"
     },
     {
-     "value": "listener hears the recording as if sitting in…",
-     "label": "effect"
+     "value": "Listener hears the recording",
+     "label": "effect",
+     "full": "listener hears the recording as if sitting in…"
     },
     {
-     "value": "played back through headphones recreates a convincing sense…",
-     "label": "playback"
+     "value": "headphone playback",
+     "label": "playback",
+     "full": "played back through headphones recreates a convincing sense…"
     },
     {
-     "value": "depends on headphones and individual differences in ear…",
-     "label": "limits"
+     "value": "headphone and ear differences",
+     "label": "limits",
+     "full": "depends on headphones and individual differences in ear…"
     }
    ],
    "narration": "Binaural recording captures sound with two microphones placed inside or on a dummy head so that a listener hears the recording as if sitting in the same spot. Played back through headphones, the recording can recreate a convincing sense of space around the listener."

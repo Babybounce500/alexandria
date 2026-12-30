@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "point on the ground where horizontal component of…",
-     "label": "definition"
+     "value": "ground point of horizontal component",
+     "label": "definition",
+     "full": "point on the ground where horizontal component of…"
     },
     {
      "value": "balance criterion for walking robots",
      "label": "purpose"
     },
     {
-     "value": "inside support polygon means robot will not tip",
-     "label": "condition"
+     "value": "Inside support polygon",
+     "label": "condition",
+     "full": "inside support polygon means robot will not tip"
     },
     {
-     "value": "developed in late 1960s by Miomir Vukobratović",
-     "label": "origin"
+     "value": "Miomir Vukobratović",
+     "label": "origin",
+     "full": "developed in late 1960s by Miomir Vukobratović"
     }
    ],
    "narration": "The zero moment point is a balance criterion used to decide whether a walking robot will remain upright or tip over. It belongs to robotics and autonomous systems, particularly humanoid and legged robot locomotion."

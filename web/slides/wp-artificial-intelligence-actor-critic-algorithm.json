@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "actor proposes actions based on current state",
-     "label": "component role"
+     "value": "Actor proposes actions",
+     "label": "component role",
+     "full": "actor proposes actions based on current state"
     },
     {
-     "value": "critic evaluates actions by estimating expected reward",
-     "label": "component role"
+     "value": "critic evaluates expected reward",
+     "label": "component role",
+     "full": "critic evaluates actions by estimating expected reward"
     },
     {
-     "value": "combines policy-based and value-based methods",
-     "label": "architecture strength"
+     "value": "Policy-value hybrid",
+     "label": "architecture strength",
+     "full": "combines policy-based and value-based methods"
     },
     {
-     "value": "enables stable and efficient learning in complex systems",
-     "label": "outcome"
+     "value": "stable efficient learning",
+     "label": "outcome",
+     "full": "enables stable and efficient learning in complex systems"
     }
    ],
    "narration": "An actor-critic algorithm is a method in reinforcement learning where an agent learns to make decisions by balancing two distinct, interacting components. The actor proposes actions based on the current state of an environment, while the critic evaluates those actions by estimating the expected reward."

@@ -9,12 +9,14 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "emits light in the mid-infrared or terahertz range",
-     "label": "type"
+     "value": "mid-infrared or terahertz light",
+     "label": "type",
+     "full": "emits light in the mid-infrared or terahertz range"
     },
     {
-     "value": "first demonstrated at Bell Laboratories in 1994",
-     "label": "history"
+     "value": "Bell Labs 1994",
+     "label": "history",
+     "full": "first demonstrated at Bell Laboratories in 1994"
     },
     {
      "value": "colour is set by the thickness of its…",

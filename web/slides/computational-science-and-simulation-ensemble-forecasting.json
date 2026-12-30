@@ -9,20 +9,24 @@
    "title": "Ensemble forecasting basics",
    "facts": [
     {
-     "value": "Runs a computer model many times from slightly…",
-     "label": "definition"
+     "value": "Ensemble forecasting",
+     "label": "definition",
+     "full": "Runs a computer model many times from slightly…"
     },
     {
-     "value": "Each run follows the same physical rules but…",
-     "label": "method"
+     "value": "Same physical rules",
+     "label": "method",
+     "full": "Each run follows the same physical rules but…"
     },
     {
-     "value": "The spread between results measures how much the…",
-     "label": "uncertainty"
+     "value": "Result spread",
+     "label": "uncertainty",
+     "full": "The spread between results measures how much the…"
     },
     {
-     "value": "The average of all runs often performs better…",
-     "label": "performance"
+     "value": "Average run performance",
+     "label": "performance",
+     "full": "The average of all runs often performs better…"
     }
    ],
    "narration": "Ensemble forecasting runs a computer model many times from slightly different starting conditions to show how uncertain a prediction is. Each run follows the same physical rules but begins with a small change in temperature, pressure or wind. The spread between the results measures how much the forecast can be trusted, and the average of all runs often performs better than any single one."

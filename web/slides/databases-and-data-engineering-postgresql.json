@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "open-source relational database management system",
-     "label": "category"
+     "value": "open-source RDBMS",
+     "label": "category",
+     "full": "open-source relational database management system"
     },
     {
-     "value": "stores data in tables and queries with SQL",
-     "label": "core function"
+     "value": "SQL table storage",
+     "label": "core function",
+     "full": "stores data in tables and queries with SQL"
     },
     {
-     "value": "began at University of California, Berkeley in mid-1980s",
-     "label": "origin"
+     "value": "UC Berkeley mid-1980s",
+     "label": "origin",
+     "full": "began at University of California, Berkeley in mid-1980s"
     },
     {
      "value": "defining feature is extensibility",

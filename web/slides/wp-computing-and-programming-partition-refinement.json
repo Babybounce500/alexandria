@@ -9,12 +9,14 @@
    "title": "Why Refine Partitions",
    "facts": [
     {
-     "value": "increasingly smaller, more uniform groups",
-     "label": "Goal"
+     "value": "smaller uniform groups",
+     "label": "Goal",
+     "full": "increasingly smaller, more uniform groups"
     },
     {
-     "value": "splitting groups when members behave differently",
-     "label": "Method"
+     "value": "Behavior-based group splitting",
+     "label": "Method",
+     "full": "splitting groups when members behave differently"
     },
     {
      "value": "minimizing finite state machines",

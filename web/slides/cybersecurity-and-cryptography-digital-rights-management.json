@@ -9,24 +9,27 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Technology that controls how digital content can be…",
-     "label": "What it is"
+     "value": "Digital rights management",
+     "label": "What it is",
+     "full": "Technology that controls how digital content can be…"
     },
     {
      "value": "Applied to music, films, e-books…",
      "label": "Where used"
     },
     {
-     "value": "Usually through encryption and licence checks",
-     "label": "How applied"
+     "value": "Encryption and licence checks",
+     "label": "How applied",
+     "full": "Usually through encryption and licence checks"
     },
     {
      "value": "Describes a set of tools rather than a…",
      "label": "Nature"
     },
     {
-     "value": "Distinct from copyright law, which sets legal rules",
-     "label": "Relationship to law"
+     "value": "Distinct from copyright law",
+     "label": "Relationship to law",
+     "full": "Distinct from copyright law, which sets legal rules"
     }
    ],
    "narration": "Digital rights management is technology that controls how digital content can be copied, shared or used after purchase. It is applied to music, films, e-books, software and video games, usually through encryption and licence checks. The term describes a set of tools rather than a single product, and it is distinct from copyright law, which sets the legal rules that the technology tries to enforce."

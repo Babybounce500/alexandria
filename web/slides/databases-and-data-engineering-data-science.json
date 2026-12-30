@@ -9,16 +9,19 @@
    "title": "What is data science",
    "facts": [
     {
-     "value": "drawing conclusions from data using statistics…",
-     "label": "definition"
+     "value": "Statistical inference",
+     "label": "definition",
+     "full": "drawing conclusions from data using statistics…"
     },
     {
-     "value": "turns raw records into predictions, descriptions or decisions",
-     "label": "purpose"
+     "value": "Raw records to predictions",
+     "label": "purpose",
+     "full": "turns raw records into predictions, descriptions or decisions"
     },
     {
-     "value": "sits where statistics, computer science and a subject…",
-     "label": "field"
+     "value": "Data Science Intersection",
+     "label": "field",
+     "full": "sits where statistics, computer science and a subject…"
     }
    ],
    "narration": "Data science is the practice of drawing conclusions from data using statistics, computation and domain knowledge. It turns raw records into predictions, descriptions or decisions. The field sits where statistics, computer science and a subject area such as medicine or finance meet."

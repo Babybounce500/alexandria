@@ -9,16 +9,18 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "applying software engineering to the operation of large…",
-     "label": "definition"
+     "value": "software engineering operations",
+     "label": "definition",
+     "full": "applying software engineering to the operation of large…"
     },
     {
      "value": "began at Google in the early 2000s",
      "label": "origin"
     },
     {
-     "value": "treats servers, networks and services as problems to…",
-     "label": "approach"
+     "value": "Server network service problems",
+     "label": "approach",
+     "full": "treats servers, networks and services as problems to…"
     },
     {
      "value": "aims to keep toil below half of a…",

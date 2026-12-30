@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "present a three-dimensional image without requiring the viewer…",
-     "label": "definition"
+     "value": "3D image without viewer",
+     "label": "definition",
+     "full": "present a three-dimensional image without requiring the viewer…"
     },
     {
-     "value": "each eye receives a different image through optical…",
-     "label": "mechanism"
+     "value": "Different images per eye",
+     "label": "mechanism",
+     "full": "each eye receives a different image through optical…"
     },
     {
-     "value": "belongs to extended reality and spatial computing",
-     "label": "category"
+     "value": "Extended reality",
+     "label": "category",
+     "full": "belongs to extended reality and spatial computing"
     },
     {
-     "value": "each viewer must sit within a narrow zone…",
-     "label": "limitation"
+     "value": "narrow viewing zone",
+     "label": "limitation",
+     "full": "each viewer must sit within a narrow zone…"
     }
    ],
    "narration": "Autostereoscopy is a family of display technologies that present a three-dimensional image without requiring the viewer to wear glasses. Each eye receives a different image through optical elements built into the screen itself. It belongs to extended reality and spatial computing, where depth cues help users judge distance and shape."

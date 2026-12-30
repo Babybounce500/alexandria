@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Software defence that stops attackers from diverting a…",
-     "label": "definition"
+     "value": "Software defence that stops",
+     "label": "definition",
+     "full": "Software defence that stops attackers from diverting a…"
     },
     {
-     "value": "Checks that every jump follows paths fixed when…",
-     "label": "definition"
+     "value": "Jump path validation",
+     "label": "definition",
+     "full": "Checks that every jump follows paths fixed when…"
     },
     {
-     "value": "Emerged from academic research in the late 1990s…",
-     "label": "history"
+     "value": "Late 1990s academic research",
+     "label": "history",
+     "full": "Emerged from academic research in the late 1990s…"
     },
     {
      "value": "Does not remove the bug…",

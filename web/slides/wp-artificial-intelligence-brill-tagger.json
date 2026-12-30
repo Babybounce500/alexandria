@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Rule-based system for assigning grammatical labels to words…",
-     "label": "What it is"
+     "value": "POS tagging system",
+     "label": "What it is",
+     "full": "Rule-based system for assigning grammatical labels to words…"
     },
     {
      "value": "Introduced in the early 1990s",
      "label": "When"
     },
     {
-     "value": "Learns transformation rules from a tagged training text",
-     "label": "How it works"
+     "value": "Learns rules from tagged text",
+     "label": "How it works",
+     "full": "Learns transformation rules from a tagged training text"
     },
     {
-     "value": "Reached about 96% accuracy with fewer than 100…",
-     "label": "Penn Treebank result"
+     "value": "Penn Treebank 96% accuracy",
+     "label": "Penn Treebank result",
+     "full": "Reached about 96% accuracy with fewer than 100…"
     }
    ],
    "narration": "The Brill tagger is a rule-based system for assigning grammatical labels to words in running text. It was introduced in the early 1990s as a fast, accurate alternative to statistical taggers when large annotated corpora were scarce. The tagger learns a small set of transformation rules from a tagged training text and then applies them in sequence to untagged sentences."

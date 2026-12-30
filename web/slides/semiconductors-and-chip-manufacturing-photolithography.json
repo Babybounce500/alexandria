@@ -9,24 +9,29 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "transfers circuit patterns onto silicon wafers using light",
-     "label": "definition"
+     "value": "Photolithography",
+     "label": "definition",
+     "full": "transfers circuit patterns onto silicon wafers using light"
     },
     {
-     "value": "coated with a light-sensitive film called a photoresist",
-     "label": "wafer preparation"
+     "value": "photoresist coating",
+     "label": "wafer preparation",
+     "full": "coated with a light-sensitive film called a photoresist"
     },
     {
-     "value": "exposed through a mask that carries the design",
-     "label": "exposure"
+     "value": "Mask-carried design exposure",
+     "label": "exposure",
+     "full": "exposed through a mask that carries the design"
     },
     {
-     "value": "developed so the exposed or unexposed areas wash…",
-     "label": "development"
+     "value": "development washout",
+     "label": "development",
+     "full": "developed so the exposed or unexposed areas wash…"
     },
     {
-     "value": "remaining resist protects the silicon during etching or…",
-     "label": "protection"
+     "value": "remaining resist protects silicon",
+     "label": "protection",
+     "full": "remaining resist protects the silicon during etching or…"
     }
    ],
    "narration": "Photolithography transfers circuit patterns onto silicon wafers using light. A wafer is coated with a light-sensitive film called a photoresist, exposed through a mask that carries the design, and then developed so the exposed or unexposed areas wash away. The remaining resist protects the silicon during etching or doping."

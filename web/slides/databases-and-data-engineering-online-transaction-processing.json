@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "A class of database systems built to handle…",
-     "label": "Definition"
+     "value": "Distributed database systems",
+     "label": "Definition",
+     "full": "A class of database systems built to handle…"
     },
     {
-     "value": "A transaction is a group of operations that…",
-     "label": "Transaction"
+     "value": "Transaction: grouped operations",
+     "label": "Transaction",
+     "full": "A transaction is a group of operations that…"
     },
     {
-     "value": "Serves users in real time, unlike analytical systems…",
-     "label": "Contrast"
+     "value": "Real-time user serving",
+     "label": "Contrast",
+     "full": "Serves users in real time, unlike analytical systems…"
     },
     {
-     "value": "Follows ACID rules: atomicity, consistency, isolation and durability",
-     "label": "Reliability"
+     "value": "ACID compliant",
+     "label": "Reliability",
+     "full": "Follows ACID rules: atomicity, consistency, isolation and durability"
     }
    ],
    "narration": "Online transaction processing is a class of database systems built to handle many small, live transactions at once. A transaction is a group of operations that either completes fully or not at all. These systems serve users in real time, unlike analytical systems that study large batches of past data."

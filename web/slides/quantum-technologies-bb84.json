@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Published by Charles Bennett and Gilles Brassard in…",
-     "label": "Year"
+     "value": "1984",
+     "label": "Year",
+     "full": "Published by Charles Bennett and Gilles Brassard in…"
     },
     {
      "value": "Protocol for quantum key distribution",
      "label": "Type"
     },
     {
-     "value": "Uses single photons with random polarisation states",
-     "label": "Medium"
+     "value": "Single photons random polarisation",
+     "label": "Medium",
+     "full": "Uses single photons with random polarisation states"
     },
     {
-     "value": "Eavesdropping disturbs photons and can be detected",
-     "label": "Security"
+     "value": "Eavesdropping disturbs photons",
+     "label": "Security",
+     "full": "Eavesdropping disturbs photons and can be detected"
     }
    ],
    "narration": "BB84 is a protocol for quantum key distribution published by Charles Bennett and Gilles Brassard in 1984. It lets two parties create a shared secret key using single photons whose polarisation states are chosen at random. Any attempt to measure those photons disturbs them, so eavesdropping can be detected by comparing a sample of the results."

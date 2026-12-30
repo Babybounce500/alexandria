@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "formal system for reasoning about statements whose truth…",
-     "label": "definition"
+     "value": "formal system for reasoning",
+     "label": "definition",
+     "full": "formal system for reasoning about statements whose truth…"
     },
     {
-     "value": "extends ordinary logic with operators such as next…",
-     "label": "operators"
+     "value": "temporal logic operators",
+     "label": "operators",
+     "full": "extends ordinary logic with operators such as next…"
     },
     {
-     "value": "belongs to theoretical computer science and mathematical logic",
-     "label": "field"
+     "value": "theoretical computer science",
+     "label": "field",
+     "full": "belongs to theoretical computer science and mathematical logic"
     },
     {
-     "value": "used to specify and verify behaviour of computer…",
-     "label": "application"
+     "value": "computer behaviour specification",
+     "label": "application",
+     "full": "used to specify and verify behaviour of computer…"
     }
    ],
    "narration": "Temporal logic is a formal system for reasoning about statements whose truth changes over time. It extends ordinary logic with operators such as next, always, eventually and until. The field belongs to theoretical computer science and mathematical logic. It is used to specify and verify the behaviour of computer programs and hardware circuits."

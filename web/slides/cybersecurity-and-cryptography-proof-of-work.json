@@ -9,8 +9,9 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "A computer must spend time and energy solving…",
-     "label": "definition"
+     "value": "Computational cost",
+     "label": "definition",
+     "full": "A computer must spend time and energy solving…"
     },
     {
      "value": "The puzzle is easy for anyone to verify…",

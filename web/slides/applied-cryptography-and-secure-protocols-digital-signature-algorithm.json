@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Published by the National Institute of Standards and…",
-     "label": "origin"
+     "value": "NIST",
+     "label": "origin",
+     "full": "Published by the National Institute of Standards and…"
     },
     {
-     "value": "United States federal standard for creating and verifying…",
-     "label": "purpose"
+     "value": "US federal standard",
+     "label": "purpose",
+     "full": "United States federal standard for creating and verifying…"
     },
     {
-     "value": "Relies on modular arithmetic and discrete logarithms",
-     "label": "basis"
+     "value": "Relies on modular arithmetic",
+     "label": "basis",
+     "full": "Relies on modular arithmetic and discrete logarithms"
     },
     {
-     "value": "Produces a signature rather than hiding the message…",
-     "label": "distinction"
+     "value": "Signature not hidden message",
+     "label": "distinction",
+     "full": "Produces a signature rather than hiding the message…"
     }
    ],
    "narration": "The Digital Signature Algorithm is a United States federal standard published by the National Institute of Standards and Technology in 1994. It creates and verifies digital signatures using modular arithmetic and discrete logarithms. Unlike encryption schemes, it produces a signature rather than hiding the message itself."

@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "A software development process is a structured sequence…",
-     "label": "Definition"
+     "value": "Software development process",
+     "label": "Definition",
+     "full": "A software development process is a structured sequence…"
     },
     {
-     "value": "It covers planning, design, coding, testing and maintenance",
-     "label": "Scope"
+     "value": "It covers planning, design,",
+     "label": "Scope",
+     "full": "It covers planning, design, coding, testing and maintenance"
     },
     {
-     "value": "It differs from software engineering itself",
-     "label": "Distinction"
+     "value": "Distinction from software engineering",
+     "label": "Distinction",
+     "full": "It differs from software engineering itself"
     },
     {
-     "value": "Software engineering is the broader discipline of applying…",
-     "label": "Broader discipline"
+     "value": "Software engineering",
+     "label": "Broader discipline",
+     "full": "Software engineering is the broader discipline of applying…"
     }
    ],
    "narration": "A software development process is a structured sequence of activities used to create, test and release computer programs. It covers planning, design, coding, testing and maintenance. It differs from software engineering itself, which is the broader discipline of applying systematic methods to software."

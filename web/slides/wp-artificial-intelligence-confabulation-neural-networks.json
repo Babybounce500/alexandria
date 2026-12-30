@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Plausible but unverified or incorrect details",
-     "label": "Definition"
+     "value": "Unverified details",
+     "label": "Definition",
+     "full": "Plausible but unverified or incorrect details"
     },
     {
-     "value": "Internally consistent but unsupported claims",
-     "label": "How gaps are filled"
+     "value": "Unsupported claims",
+     "label": "How gaps are filled",
+     "full": "Internally consistent but unsupported claims"
     },
     {
      "value": "Coherent to human readers",
      "label": "Why detection is difficult"
     },
     {
-     "value": "Treat outputs as suggestive rather than authoritative",
-     "label": "User guidance"
+     "value": "Suggestive not authoritative",
+     "label": "User guidance",
+     "full": "Treat outputs as suggestive rather than authoritative"
     }
    ],
    "narration": "Confabulation means a model generates plausible but unverified or incorrect details and treats its own outputs as facts. These outputs can be coherent, difficult to detect, and harmful."

@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Deliberate introduction of impurity atoms into a semiconductor…",
-     "label": "Definition"
+     "value": "Semiconductor doping",
+     "label": "Definition",
+     "full": "Deliberate introduction of impurity atoms into a semiconductor…"
     },
     {
-     "value": "Silicon and germanium conduct poorly in their pure…",
-     "label": "Pure state"
+     "value": "Pure silicon and germanium",
+     "label": "Pure state",
+     "full": "Silicon and germanium conduct poorly in their pure…"
     },
     {
-     "value": "Technique underlies every modern transistor and integrated circuit",
-     "label": "Importance"
+     "value": "Transistor and IC foundation",
+     "label": "Importance",
+     "full": "Technique underlies every modern transistor and integrated circuit"
     },
     {
-     "value": "Dopant concentration is typically only a tiny fraction…",
-     "label": "Concentration"
+     "value": "Dopant concentration",
+     "label": "Concentration",
+     "full": "Dopant concentration is typically only a tiny fraction…"
     }
    ],
    "narration": "Doping is the deliberate introduction of impurity atoms into a semiconductor crystal to change how easily electricity flows through it. Silicon and germanium conduct poorly in their pure state. A small concentration of foreign atoms supplies extra charge carriers or removes them. The technique underlies every modern transistor and integrated circuit."

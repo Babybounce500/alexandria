@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "turns any digital input into a fixed-length string…",
-     "label": "definition"
+     "value": "fixed-length hash output",
+     "label": "definition",
+     "full": "turns any digital input into a fixed-length string…"
     },
     {
-     "value": "easy to compute in one direction and practically…",
-     "label": "property"
+     "value": "one-way computation",
+     "label": "property",
+     "full": "easy to compute in one direction and practically…"
     },
     {
-     "value": "belongs to cybersecurity and cryptography",
-     "label": "field"
+     "value": "Cybersecurity cryptography",
+     "label": "field",
+     "full": "belongs to cybersecurity and cryptography"
     },
     {
      "value": "SHA-256 produces a 256-bit digest",

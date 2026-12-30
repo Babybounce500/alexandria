@@ -9,16 +9,18 @@
    "title": "Apple silicon overview",
    "facts": [
     {
-     "value": "Family of system-on-chip processors designed by Apple Inc",
-     "label": "What it is"
+     "value": "Apple SoC processors",
+     "label": "What it is",
+     "full": "Family of system-on-chip processors designed by Apple Inc"
     },
     {
      "value": "Introduced in 2020",
      "label": "When introduced"
     },
     {
-     "value": "Replaced Intel processors in the Mac line",
-     "label": "What it replaced"
+     "value": "Intel processors",
+     "label": "What it replaced",
+     "full": "Replaced Intel processors in the Mac line"
     },
     {
      "value": "Designed for Mac computers, iPhones…",

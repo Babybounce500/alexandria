@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "portable magnetic storage medium enclosed in a flexible…",
-     "label": "definition"
+     "value": "flexible magnetic disk",
+     "label": "definition",
+     "full": "portable magnetic storage medium enclosed in a flexible…"
     },
     {
-     "value": "common in personal computing from the 1970s through…",
-     "label": "era"
+     "value": "1970s personal computing",
+     "label": "era",
+     "full": "common in personal computing from the 1970s through…"
     },
     {
-     "value": "disk drive spins the disk inside its jacket…",
-     "label": "operation"
+     "value": "Disk drive spins disk inside jacket",
+     "label": "operation",
+     "full": "disk drive spins the disk inside its jacket…"
     },
     {
-     "value": "recording surface is a thin circular sheet of…",
-     "label": "material"
+     "value": "thin circular sheet",
+     "label": "material",
+     "full": "recording surface is a thin circular sheet of…"
     }
    ],
    "narration": "A floppy disk is a portable magnetic storage medium enclosed in a flexible plastic jacket. It was common in personal computing from the 1970s through the 1990s. A disk drive spins the disk inside its jacket and reads or writes data by moving a magnetic head across its surface."

@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Robot learning is the study of how machines…",
-     "label": "definition"
+     "value": "Robot learning",
+     "label": "definition",
+     "full": "Robot learning is the study of how machines…"
     },
     {
-     "value": "The field sits at the intersection of robotics…",
-     "label": "field"
+     "value": "Robotics intersection",
+     "label": "field",
+     "full": "The field sits at the intersection of robotics…"
     },
     {
      "value": "A robot that learns can adjust its grip…",
      "label": "capability"
     },
     {
-     "value": "Learned behaviour works best in the conditions seen…",
-     "label": "limitation"
+     "value": "Learned behaviour conditions",
+     "label": "limitation",
+     "full": "Learned behaviour works best in the conditions seen…"
     }
    ],
    "narration": "Robot learning studies how machines acquire physical skills from data instead of fixed instructions. The field sits at the intersection of robotics, machine learning and control engineering. A robot that learns can adjust its grip, its gait or its route as it meets new objects and places."

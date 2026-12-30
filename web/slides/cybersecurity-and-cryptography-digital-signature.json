@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "proves authorship of an electronic message or file",
-     "label": "purpose"
+     "value": "electronic signature",
+     "label": "purpose",
+     "full": "proves authorship of an electronic message or file"
     },
     {
-     "value": "lets anyone verify it has not been altered…",
-     "label": "purpose"
+     "value": "Tamper-proof verification",
+     "label": "purpose",
+     "full": "lets anyone verify it has not been altered…"
     },
     {
-     "value": "belongs to cybersecurity and cryptography",
-     "label": "field"
+     "value": "Cybersecurity Cryptography",
+     "label": "field",
+     "full": "belongs to cybersecurity and cryptography"
     },
     {
-     "value": "answers who created the data and whether it…",
-     "label": "two questions"
+     "value": "Data creator and source",
+     "label": "two questions",
+     "full": "answers who created the data and whether it…"
     }
    ],
    "narration": "A digital signature is a cryptographic scheme that lets one person prove authorship of an electronic message or file and lets anyone verify that it has not been altered since signing. It answers two questions at once: who created the data, and whether it remains intact. The method belongs to cybersecurity and cryptography."

@@ -13,12 +13,14 @@
      "label": "definition"
     },
     {
-     "value": "position and direction described by a quantum state",
-     "label": "core concept"
+     "value": "Quantum state position direction",
+     "label": "core concept",
+     "full": "position and direction described by a quantum state"
     },
     {
-     "value": "walker can move along several paths at once",
-     "label": "key feature"
+     "value": "Multi-path movement",
+     "label": "key feature",
+     "full": "walker can move along several paths at once"
     },
     {
      "value": "paths interfering like waves",

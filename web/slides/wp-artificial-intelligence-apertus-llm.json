@@ -13,16 +13,19 @@
      "label": "model type"
     },
     {
-     "value": "Apertus prioritizes transparency in internal decision-making",
-     "label": "design goal"
+     "value": "Apertus transparency in decisions",
+     "label": "design goal",
+     "full": "Apertus prioritizes transparency in internal decision-making"
     },
     {
-     "value": "Apertus belongs to the class of open-weights models",
-     "label": "model class"
+     "value": "Open-weights model",
+     "label": "model class",
+     "full": "Apertus belongs to the class of open-weights models"
     },
     {
-     "value": "Apertus training cutoff occurred in late 2023",
-     "label": "data limit"
+     "value": "Late 2023",
+     "label": "data limit",
+     "full": "Apertus training cutoff occurred in late 2023"
     }
    ],
    "narration": "Apertus is a large language model designed to prioritize transparency in its internal decision-making processes and training data provenance. It belongs to the class of open-weights models, allowing researchers to inspect its neural architecture and fine-tune its parameters."

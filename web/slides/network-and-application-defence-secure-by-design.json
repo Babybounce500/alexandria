@@ -9,20 +9,24 @@
    "title": "Secure by design overview",
    "facts": [
     {
-     "value": "Security measures are planned into architecture from earliest…",
-     "label": "definition"
+     "value": "Security by design",
+     "label": "definition",
+     "full": "Security measures are planned into architecture from earliest…"
     },
     {
-     "value": "Applies to operating systems, networks, applications and physical…",
-     "label": "scope"
+     "value": "OS networks apps physical",
+     "label": "scope",
+     "full": "Applies to operating systems, networks, applications and physical…"
     },
     {
-     "value": "Assumes flaws will occur and limits what any…",
-     "label": "assumption"
+     "value": "Assumes flaws occur",
+     "label": "assumption",
+     "full": "Assumes flaws will occur and limits what any…"
     },
     {
-     "value": "Grew out of 1970s work on operating systems…",
-     "label": "origin"
+     "value": "1970s operating systems work",
+     "label": "origin",
+     "full": "Grew out of 1970s work on operating systems…"
     }
    ],
    "narration": "Secure by design is an approach to building computer systems in which security measures are planned into the architecture from the earliest stages rather than added after development. It treats protection as a property of the whole system, not an accessory to software or hardware. The method applies to operating systems, networks, applications and physical devices alike."

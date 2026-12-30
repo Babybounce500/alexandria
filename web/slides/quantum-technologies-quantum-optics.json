@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "study of light and its interaction with matter…",
-     "label": "definition"
+     "value": "Optics",
+     "label": "definition",
+     "full": "study of light and its interaction with matter…"
     },
     {
-     "value": "smallest units of electromagnetic radiation",
-     "label": "photons"
+     "value": "photons",
+     "label": "photons",
+     "full": "smallest units of electromagnetic radiation"
     },
     {
-     "value": "underpins quantum communication, precision measurement and quantum information…",
-     "label": "applications"
+     "value": "quantum communication",
+     "label": "applications",
+     "full": "underpins quantum communication, precision measurement and quantum information…"
     },
     {
      "value": "treats light as both a wave and a…",

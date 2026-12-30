@@ -17,12 +17,14 @@
      "label": "key component"
     },
     {
-     "value": "no full-scale quantum radar outside laboratory conditions as…",
-     "label": "status"
+     "value": "no full-scale quantum radar outside lab",
+     "label": "status",
+     "full": "no full-scale quantum radar outside laboratory conditions as…"
     },
     {
-     "value": "spot faint reflections against background noise",
-     "label": "purpose"
+     "value": "Spot faint reflections",
+     "label": "purpose",
+     "full": "spot faint reflections against background noise"
     }
    ],
    "narration": "Quantum radar is a proposed detection system that uses pairs of entangled photons to locate objects. One photon is sent toward a target while its partner is kept as a reference. As of the early 2020s, no full-scale quantum radar has been demonstrated outside laboratory conditions."

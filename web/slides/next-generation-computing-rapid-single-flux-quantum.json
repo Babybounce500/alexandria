@@ -13,16 +13,18 @@
      "label": "type"
     },
     {
-     "value": "carries information as single magnetic flux quanta",
-     "label": "mechanism"
+     "value": "single magnetic flux quanta",
+     "label": "mechanism",
+     "full": "carries information as single magnetic flux quanta"
     },
     {
      "value": "operates at cryogenic temperatures",
      "label": "condition"
     },
     {
-     "value": "developed at Moscow State University in the 1980s",
-     "label": "origin"
+     "value": "Moscow State University 1980s",
+     "label": "origin",
+     "full": "developed at Moscow State University in the 1980s"
     }
    ],
    "narration": "Rapid single flux quantum is a superconducting digital logic family that carries information as single magnetic flux quanta moving through Josephson junctions. It operates at cryogenic temperatures and can switch at speeds far beyond conventional semiconductor circuits. The approach was developed at Moscow State University in the 1980s."

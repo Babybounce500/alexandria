@@ -9,8 +9,9 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "turns names such as example.com into numeric addresses",
-     "label": "purpose"
+     "value": "DNS name resolution",
+     "label": "purpose",
+     "full": "turns names such as example.com into numeric addresses"
     },
     {
      "value": "devised in the early 1980s",

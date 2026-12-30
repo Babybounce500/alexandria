@@ -9,24 +9,28 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Head-mounted computer worn like spectacles",
-     "label": "Device type"
+     "value": "Smart glasses",
+     "label": "Device type",
+     "full": "Head-mounted computer worn like spectacles"
     },
     {
-     "value": "Small transparent display above the right eye",
-     "label": "Display location"
+     "value": "Right-eye transparent display",
+     "label": "Display location",
+     "full": "Small transparent display above the right eye"
     },
     {
      "value": "Announced in April 2012",
      "label": "Announcement date"
     },
     {
-     "value": "Sold Explorer Edition for US$1,500 in 2013",
-     "label": "Price and year"
+     "value": "US$1,500 in 2013",
+     "label": "Price and year",
+     "full": "Sold Explorer Edition for US$1,500 in 2013"
     },
     {
-     "value": "Discontinued Enterprise Edition sales in March 2023",
-     "label": "Discontinuation date"
+     "value": "Discontinued Enterprise Edition",
+     "label": "Discontinuation date",
+     "full": "Discontinued Enterprise Edition sales in March 2023"
     }
    ],
    "narration": "Google Glass is a head-mounted computer worn like spectacles with a small transparent display above the right eye. Google announced it in April 2012 and sold an early version to developers in 2013. It was one of the first consumer attempts at smartglasses."

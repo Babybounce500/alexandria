@@ -9,8 +9,9 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Run by the Association for Computational Linguistics",
-     "label": "Organization"
+     "value": "Run by the Association",
+     "label": "Organization",
+     "full": "Run by the Association for Computational Linguistics"
     },
     {
      "value": "Began in the 1960s",
@@ -21,8 +22,9 @@
      "label": "Scope"
     },
     {
-     "value": "Archives widely used in academic and industrial research",
-     "label": "Usage"
+     "value": "Academic and industrial research",
+     "label": "Usage",
+     "full": "Archives widely used in academic and industrial research"
     }
    ],
    "narration": "The ACL Data Collection Initiative is a long-running effort to assemble and share text corpora for training and evaluating natural language processing systems. It is run by the Association for Computational Linguistics and began in the 1960s."

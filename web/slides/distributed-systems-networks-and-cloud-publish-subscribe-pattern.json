@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "dispatch messages without naming any receiver",
-     "label": "Publishers"
+     "value": "Anonymous dispatch",
+     "label": "Publishers",
+     "full": "dispatch messages without naming any receiver"
     },
     {
-     "value": "express interest in categories called topics",
-     "label": "Subscribers"
+     "value": "Topic Subscribers",
+     "label": "Subscribers",
+     "full": "express interest in categories called topics"
     },
     {
-     "value": "matches each message to subscribers whose interests fit",
-     "label": "Message broker"
+     "value": "Message-to-subscriber matching",
+     "label": "Message broker",
+     "full": "matches each message to subscribers whose interests fit"
     },
     {
-     "value": "do not need to know each other's identities…",
-     "label": "Publishers and subscribers"
+     "value": "Anonymous publishers and subscribers",
+     "label": "Publishers and subscribers",
+     "full": "do not need to know each other's identities…"
     }
    ],
    "narration": "Publishers dispatch messages without naming any receiver, while subscribers express interest in topics. A broker matches each message to subscribers whose interests fit. Publishers and subscribers do not need to know each other's identities, locations or whether the other side is running."

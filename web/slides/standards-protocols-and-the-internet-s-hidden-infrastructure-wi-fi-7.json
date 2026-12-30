@@ -9,16 +9,18 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "seventh generation of wireless local-area networking",
-     "label": "generation"
+     "value": "7th gen WLAN",
+     "label": "generation",
+     "full": "seventh generation of wireless local-area networking"
     },
     {
      "value": "IEEE 802.11be standard",
      "label": "standard"
     },
     {
-     "value": "certified by the Wi-Fi Alliance as Wi-Fi 7",
-     "label": "certification"
+     "value": "Wi-Fi 7 certified",
+     "label": "certification",
+     "full": "certified by the Wi-Fi Alliance as Wi-Fi 7"
     },
     {
      "value": "operates across 2.4 gigahertz…",

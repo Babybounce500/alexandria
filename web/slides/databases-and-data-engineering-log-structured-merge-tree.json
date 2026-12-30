@@ -9,20 +9,23 @@
    "title": "Log-structured merge-tree basics",
    "facts": [
     {
-     "value": "Data structure for storing key-value pairs optimised for…",
-     "label": "What"
+     "value": "Key-value store",
+     "label": "What",
+     "full": "Data structure for storing key-value pairs optimised for…"
     },
     {
      "value": "Data is first kept in memory and then…",
      "label": "Storage"
     },
     {
-     "value": "Older files are merged in the background to…",
-     "label": "Maintenance"
+     "value": "Background merge of older files",
+     "label": "Maintenance",
+     "full": "Older files are merged in the background to…"
     },
     {
-     "value": "Trades slower reads and extra disk work for…",
-     "label": "Trade-off"
+     "value": "Slower reads and extra disk work",
+     "label": "Trade-off",
+     "full": "Trades slower reads and extra disk work for…"
     }
    ],
    "narration": "A log-structured merge-tree is a data structure for storing key-value pairs that is optimised for writing. Data is first kept in memory and then flushed to disk in sorted files called sorted string tables. Older files are merged in the background to remove duplicates and reclaim space. The design trades slower reads and extra disk work for very fast inserts and updates."

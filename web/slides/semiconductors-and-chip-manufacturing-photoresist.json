@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Light-sensitive material used to transfer circuit patterns onto…",
-     "label": "What it is"
+     "value": "Photoresist material",
+     "label": "What it is",
+     "full": "Light-sensitive material used to transfer circuit patterns onto…"
     },
     {
-     "value": "Central to photolithography, the process that defines microscopic…",
-     "label": "Role"
+     "value": "Photolithography",
+     "label": "Role",
+     "full": "Central to photolithography, the process that defines microscopic…"
     },
     {
      "value": "A thin film is coated on the wafer…",
      "label": "How it works"
     },
     {
-     "value": "Leaves a pattern that guides etching or ion…",
-     "label": "Purpose"
+     "value": "Etching pattern guide",
+     "label": "Purpose",
+     "full": "Leaves a pattern that guides etching or ion…"
     }
    ],
    "narration": "Photoresist is a light-sensitive material used to transfer circuit patterns onto silicon wafers in chip manufacturing. It is central to photolithography, the process that defines the microscopic features of modern semiconductors. A thin film is coated on the wafer, exposed through a mask, and developed so that exposed or unexposed areas dissolve, leaving a pattern that guides etching or ion implantation."

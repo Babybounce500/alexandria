@@ -13,16 +13,19 @@
      "label": "definition"
     },
     {
-     "value": "A decision problem asks for a yes-or-no answer",
-     "label": "example"
+     "value": "Decision problem",
+     "label": "example",
+     "full": "A decision problem asks for a yes-or-no answer"
     },
     {
-     "value": "Time counts the number of steps a Turing…",
-     "label": "resource"
+     "value": "Time counts Turing steps",
+     "label": "resource",
+     "full": "Time counts the number of steps a Turing…"
     },
     {
-     "value": "Space counts the number of tape cells used",
-     "label": "resource"
+     "value": "Tape cells used",
+     "label": "resource",
+     "full": "Space counts the number of tape cells used"
     }
    ],
    "narration": "A complexity class is a set of decision problems that can be solved within the same bounds on a computing resource, such as time or memory. Classes group problems by how their resource needs grow as the input grows larger."

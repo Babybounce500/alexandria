@@ -13,16 +13,19 @@
      "label": "structure"
     },
     {
-     "value": "pass data between neighbours in a fixed rhythm",
-     "label": "operation"
+     "value": "Neighbour data rhythm",
+     "label": "operation",
+     "full": "pass data between neighbours in a fixed rhythm"
     },
     {
-     "value": "developed in the late 1970s and early 1980s",
-     "label": "origin period"
+     "value": "late 1970s early 1980s",
+     "label": "origin period",
+     "full": "developed in the late 1970s and early 1980s"
     },
     {
-     "value": "speed up matrix multiplication and other regular calculations",
-     "label": "purpose"
+     "value": "matrix multiplication acceleration",
+     "label": "purpose",
+     "full": "speed up matrix multiplication and other regular calculations"
     }
    ],
    "narration": "A systolic array is a grid of simple processors that pass data between neighbours in a fixed rhythm. It was developed in the late 1970s and early 1980s to speed up matrix multiplication and other regular calculations. Each cell performs one small operation and sends results onward, so the whole grid works like an assembly line for numbers."

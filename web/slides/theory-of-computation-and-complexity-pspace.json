@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Decision problems ask for yes-or-no answers",
-     "label": "definition"
+     "value": "Decision problems",
+     "label": "definition",
+     "full": "Decision problems ask for yes-or-no answers"
     },
     {
-     "value": "Memory grows as a polynomial function of input…",
-     "label": "definition"
+     "value": "Memory grows polynomially with input",
+     "label": "definition",
+     "full": "Memory grows as a polynomial function of input…"
     },
     {
      "value": "Time is not limited",
      "label": "definition"
     },
     {
-     "value": "Working memory must stay within bounds such as…",
-     "label": "definition"
+     "value": "Working memory bounds",
+     "label": "definition",
+     "full": "Working memory must stay within bounds such as…"
     }
    ],
    "narration": "PSPACE is the class of decision problems solvable using polynomial memory. A decision problem asks for a yes-or-no answer. Time is unlimited, but working memory stays within bounds like n squared or n cubed."

@@ -13,16 +13,19 @@
      "label": "field definition"
     },
     {
-     "value": "Boundary of chemistry, physics and electronics",
-     "label": "work context"
+     "value": "Chemistry-physics-electronics boundary",
+     "label": "work context",
+     "full": "Boundary of chemistry, physics and electronics"
     },
     {
-     "value": "Molecule is about one to two nanometres across",
-     "label": "size"
+     "value": "1-2 nanometres across",
+     "label": "size",
+     "full": "Molecule is about one to two nanometres across"
     },
     {
-     "value": "Has not replaced silicon in any commercial product",
-     "label": "current status"
+     "value": "Not commercially replaced",
+     "label": "current status",
+     "full": "Has not replaced silicon in any commercial product"
     }
    ],
    "narration": "Molecular electronics is the field in which single molecules or small groups of molecules act as wires, switches, diodes or transistors in an electrical circuit. It asks whether the familiar silicon transistor can be replaced by a component measured in nanometres. The work sits at the boundary of chemistry, physics and electronics."

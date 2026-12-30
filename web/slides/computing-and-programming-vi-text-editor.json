@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "screen-oriented text editor for Unix and Unix-like operating…",
-     "label": "what is vi"
+     "value": "Unix screen text editor",
+     "label": "what is vi",
+     "full": "screen-oriented text editor for Unix and Unix-like operating…"
     },
     {
-     "value": "Bill Joy began writing it at the University…",
-     "label": "origin"
+     "value": "University of California Berkeley",
+     "label": "origin",
+     "full": "Bill Joy began writing it at the University…"
     },
     {
-     "value": "split between command mode and insert mode",
-     "label": "defining feature"
+     "value": "Command and insert modes",
+     "label": "defining feature",
+     "full": "split between command mode and insert mode"
     },
     {
-     "value": "shipped with BSD Unix from the late 1970s…",
-     "label": "distribution"
+     "value": "BSD Unix late 1970s",
+     "label": "distribution",
+     "full": "shipped with BSD Unix from the late 1970s…"
     }
    ],
    "narration": "Vi is a screen-oriented text editor for Unix and Unix-like operating systems. Bill Joy began writing it at the University of California, Berkeley, in 1976. Its defining feature is the split between command mode and insert mode. It shipped with BSD Unix from the late 1970s onward."

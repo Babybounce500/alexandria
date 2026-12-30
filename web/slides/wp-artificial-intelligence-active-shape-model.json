@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Statistical method used in computer vision",
-     "label": "Definition"
+     "value": "Computer vision statistics",
+     "label": "Definition",
+     "full": "Statistical method used in computer vision"
     },
     {
-     "value": "Identifies and tracks boundaries of objects in digital…",
-     "label": "Purpose"
+     "value": "Object boundary tracking",
+     "label": "Purpose",
+     "full": "Identifies and tracks boundaries of objects in digital…"
     },
     {
-     "value": "Learns typical geometry from annotated examples",
-     "label": "Training"
+     "value": "Geometry from examples",
+     "label": "Training",
+     "full": "Learns typical geometry from annotated examples"
     },
     {
      "value": "Allows flexible non-rigid deformations",

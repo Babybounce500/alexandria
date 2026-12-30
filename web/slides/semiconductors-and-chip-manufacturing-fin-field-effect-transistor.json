@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "A fin field-effect transistor is a three-dimensional transistor…",
-     "label": "definition"
+     "value": "FinFET",
+     "label": "definition",
+     "full": "A fin field-effect transistor is a three-dimensional transistor…"
     },
     {
-     "value": "Its conducting channel rises above the surface as…",
-     "label": "structure"
+     "value": "Raised conducting channel",
+     "label": "structure",
+     "full": "Its conducting channel rises above the surface as…"
     },
     {
      "value": "The gate wraps around the fin on three…",
      "label": "gate design"
     },
     {
-     "value": "The design became common in commercial processors around…",
-     "label": "adoption"
+     "value": "commercial processor adoption",
+     "label": "adoption",
+     "full": "The design became common in commercial processors around…"
     }
    ],
    "narration": "A FinFET is a three-dimensional transistor built on a silicon chip. Its conducting channel rises above the surface as a thin vertical fin. The gate wraps around it on three sides. The design became common in commercial processors around 2011."

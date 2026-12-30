@@ -9,20 +9,24 @@
    "title": "Boustrophedon Cell Decomposition",
    "facts": [
     {
-     "value": "geometric planning technique used in robotics",
-     "label": "definition"
+     "value": "geometric robotics planning",
+     "label": "definition",
+     "full": "geometric planning technique used in robotics"
     },
     {
-     "value": "partitions two-dimensional free space into simpler non-overlapping convex…",
-     "label": "purpose"
+     "value": "Convex decomposition",
+     "label": "purpose",
+     "full": "partitions two-dimensional free space into simpler non-overlapping convex…"
     },
     {
-     "value": "employed in autonomous navigation tasks such as floor…",
-     "label": "applications"
+     "value": "autonomous navigation",
+     "label": "applications",
+     "full": "employed in autonomous navigation tasks such as floor…"
     },
     {
-     "value": "formalized in the late 1990s by Howie Choset…",
-     "label": "origin"
+     "value": "late 1990s",
+     "label": "origin",
+     "full": "formalized in the late 1990s by Howie Choset…"
     }
    ],
    "narration": "Boustrophedon cell decomposition is a geometric planning technique used in robotics to partition complex two-dimensional free space into simpler non-overlapping convex polygons. It is primarily employed in autonomous navigation tasks such as floor cleaning, lawn mowing, or agricultural harvesting where complete coverage is required."

@@ -9,24 +9,28 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "message authentication code built from a cryptographic hash…",
-     "label": "What it is"
+     "value": "HMAC",
+     "label": "What it is",
+     "full": "message authentication code built from a cryptographic hash…"
     },
     {
-     "value": "published by Mihir Bellare, Ran Canetti and Hugo…",
-     "label": "Published"
+     "value": "Mihir Bellare Ran Canetti Hugo",
+     "label": "Published",
+     "full": "published by Mihir Bellare, Ran Canetti and Hugo…"
     },
     {
-     "value": "used in internet security protocols such as IPsec…",
-     "label": "Usage"
+     "value": "IPsec internet security",
+     "label": "Usage",
+     "full": "used in internet security protocols such as IPsec…"
     },
     {
      "value": "published as RFC 2104 in 1997",
      "label": "Standard"
     },
     {
-     "value": "adopted by the National Institute of Standards and…",
-     "label": "Standard"
+     "value": "NIST standard",
+     "label": "Standard",
+     "full": "adopted by the National Institute of Standards and…"
     }
    ],
    "narration": "HMAC is a message authentication code built from a cryptographic hash function. It lets a recipient check that a message has not changed and that it came from someone holding the same secret key. The scheme was published by Mihir Bellare, Ran Canetti and Hugo Krawczyk in 1996 and is used in internet security protocols such as IPsec and TLS."

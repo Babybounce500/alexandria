@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "names, stores, retrieves and organises data on disks…",
-     "label": "what it does"
+     "value": "Disk data management",
+     "label": "what it does",
+     "full": "names, stores, retrieves and organises data on disks…"
     },
     {
-     "value": "turns raw storage into files and directories",
-     "label": "core function"
+     "value": "Storage to files and directories",
+     "label": "core function",
+     "full": "turns raw storage into files and directories"
     },
     {
      "value": "keeps track of where each piece of data…",
      "label": "tracking"
     },
     {
-     "value": "without one, a disk holds only undifferentiated blocks…",
-     "label": "consequence"
+     "value": "undifferentiated blocks",
+     "label": "consequence",
+     "full": "without one, a disk holds only undifferentiated blocks…"
     }
    ],
    "narration": "A file system is the part of an operating system that names, stores, retrieves and organises data on disks and other storage media. It turns raw storage into files and directories, keeping track of where each piece of data lies and who may read or change it."

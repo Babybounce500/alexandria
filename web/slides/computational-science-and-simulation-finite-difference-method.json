@@ -9,24 +9,29 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "numerical technique for solving differential equations",
-     "label": "what it is"
+     "value": "Numerical ODE solver",
+     "label": "what it is",
+     "full": "numerical technique for solving differential equations"
     },
     {
-     "value": "replaces derivatives with differences between values at nearby…",
-     "label": "core mechanism"
+     "value": "Derivative differences",
+     "label": "core mechanism",
+     "full": "replaces derivatives with differences between values at nearby…"
     },
     {
-     "value": "turns a continuous problem into a large set…",
-     "label": "result"
+     "value": "continuous problem discretization",
+     "label": "result",
+     "full": "turns a continuous problem into a large set…"
     },
     {
-     "value": "used in computational science and engineering",
-     "label": "field"
+     "value": "computational science and engineering",
+     "label": "field",
+     "full": "used in computational science and engineering"
     },
     {
-     "value": "models heat flow, fluid motion, wave propagation and…",
-     "label": "applications"
+     "value": "applications",
+     "label": "applications",
+     "full": "models heat flow, fluid motion, wave propagation and…"
     }
    ],
    "narration": "The finite difference method is a numerical technique for solving differential equations by replacing derivatives with differences between values at nearby points on a grid. It turns a continuous problem into a large set of algebraic equations that a computer can solve. The method is used in computational science and engineering to model heat flow, fluid motion, wave propagation and financial option prices."

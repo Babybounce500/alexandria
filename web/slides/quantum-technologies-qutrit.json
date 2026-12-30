@@ -17,12 +17,14 @@
      "label": "states"
     },
     {
-     "value": "It belongs to quantum information science",
-     "label": "field"
+     "value": "Quantum information science",
+     "label": "field",
+     "full": "It belongs to quantum information science"
     },
     {
-     "value": "One qutrit holds more information than one qubit…",
-     "label": "information"
+     "value": "Qutrit holds more information than qubit",
+     "label": "information",
+     "full": "One qutrit holds more information than one qubit…"
     }
    ],
    "narration": "A qutrit is a quantum system with three distinct levels used as a unit of quantum information. Unlike a qubit, which encodes one of two states, a qutrit can represent three basis states, often written as zero, one and two. It belongs to quantum information science, where it is studied as a way to store and process data beyond binary logic."

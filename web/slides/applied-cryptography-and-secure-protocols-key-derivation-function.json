@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "turns a secret into one or more cryptographic…",
-     "label": "purpose"
+     "value": "cryptographic key derivation",
+     "label": "purpose",
+     "full": "turns a secret into one or more cryptographic…"
     },
     {
-     "value": "makes guessing weak human-chosen secrets expensive",
-     "label": "security goal"
+     "value": "Raise guessing cost",
+     "label": "security goal",
+     "full": "makes guessing weak human-chosen secrets expensive"
     },
     {
-     "value": "mixes in public data so identical secrets do…",
-     "label": "salt role"
+     "value": "salt role: prevents identical secrets",
+     "label": "salt role",
+     "full": "mixes in public data so identical secrets do…"
     },
     {
-     "value": "output feeds encryption, authentication or key agreement",
-     "label": "usage"
+     "value": "Encryption authentication key agreement",
+     "label": "usage",
+     "full": "output feeds encryption, authentication or key agreement"
     }
    ],
    "narration": "A key derivation function turns a secret such as a password or shared value into one or more cryptographic keys of the exact length and form an algorithm requires. It makes guessing weak human-chosen secrets expensive and mixes in public data so that two users starting from the same secret do not produce identical keys."

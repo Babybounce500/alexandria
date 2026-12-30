@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "builds a three-dimensional model of a scene or…",
-     "label": "definition"
+     "value": "3D scene model",
+     "label": "definition",
+     "full": "builds a three-dimensional model of a scene or…"
     },
     {
      "value": "taken from different viewpoints",
      "label": "photo condition"
     },
     {
-     "value": "widely used in archaeology, architecture, robotics…",
-     "label": "fields"
+     "value": "archaeology architecture robotics",
+     "label": "fields",
+     "full": "widely used in archaeology, architecture, robotics…"
     },
     {
-     "value": "relies on computer vision algorithms to estimate camera…",
-     "label": "method"
+     "value": "computer vision camera estimation",
+     "label": "method",
+     "full": "relies on computer vision algorithms to estimate camera…"
     }
    ],
    "narration": "This technique builds a three-dimensional model of a scene or object from a set of two-dimensional photographs taken from different viewpoints. It is widely used in fields such as archaeology, architecture, robotics, and visual effects. The method relies on computer vision algorithms to estimate camera positions, match points across images, and infer depth information."

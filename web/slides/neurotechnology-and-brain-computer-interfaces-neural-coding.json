@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Neural coding studies how groups of neurons turn…",
-     "label": "definition"
+     "value": "Neural coding",
+     "label": "definition",
+     "full": "Neural coding studies how groups of neurons turn…"
     },
     {
      "value": "Nerve impulses are called spikes",
      "label": "terminology"
     },
     {
-     "value": "The field sits at the intersection of neuroscience…",
-     "label": "context"
+     "value": "Neuroscience intersection",
+     "label": "context",
+     "full": "The field sits at the intersection of neuroscience…"
     },
     {
-     "value": "Information is represented in the timing and number…",
-     "label": "mechanism"
+     "value": "Timing and number of spikes",
+     "label": "mechanism",
+     "full": "Information is represented in the timing and number…"
     }
    ],
    "narration": "Neural coding is the study of how groups of neurons turn sights, sounds and movements into patterns of electrical activity. It asks how the brain represents information in the timing and number of nerve impulses, called spikes. The field sits at the intersection of neuroscience and neurotechnology."

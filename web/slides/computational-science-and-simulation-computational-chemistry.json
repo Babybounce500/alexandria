@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "uses computers to solve equations that describe atoms…",
-     "label": "definition"
+     "value": "Computational chemistry",
+     "label": "definition",
+     "full": "uses computers to solve equations that describe atoms…"
     },
     {
-     "value": "predicts structures, energies and reaction rates without mixing…",
-     "label": "capability"
+     "value": "predicts structures energies rates",
+     "label": "capability",
+     "full": "predicts structures, energies and reaction rates without mixing…"
     },
     {
-     "value": "belongs to computational science and simulation",
-     "label": "field"
+     "value": "Computational science",
+     "label": "field",
+     "full": "belongs to computational science and simulation"
     },
     {
-     "value": "mathematical models run on hardware instead of laboratory…",
-     "label": "approach"
+     "value": "Hardware-based mathematical models",
+     "label": "approach",
+     "full": "mathematical models run on hardware instead of laboratory…"
     }
    ],
    "narration": "Computational chemistry uses computers to solve equations that describe atoms and molecules. It predicts structures, energies and reaction rates without mixing chemicals in a flask. The field belongs to computational science and simulation, where mathematical models run on hardware instead of laboratory glassware."

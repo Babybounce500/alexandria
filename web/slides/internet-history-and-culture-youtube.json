@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Founded in San Mateo, California, in February 2005",
-     "label": "Founding"
+     "value": "San Mateo, CA, Feb 2005",
+     "label": "Founding",
+     "full": "Founded in San Mateo, California, in February 2005"
     },
     {
-     "value": "Founded by Chad Hurley, Steve Chen and Jawed…",
-     "label": "Founders"
+     "value": "Chad Hurley, Steve Chen, Jawed Karim",
+     "label": "Founders",
+     "full": "Founded by Chad Hurley, Steve Chen and Jawed…"
     },
     {
-     "value": "Google bought the company for $1.65 billion in…",
-     "label": "Acquisition"
+     "value": "$1.65 billion",
+     "label": "Acquisition",
+     "full": "Google bought the company for $1.65 billion in…"
     },
     {
-     "value": "More than two billion people use the service…",
-     "label": "Monthly users"
+     "value": "2 billion monthly users",
+     "label": "Monthly users",
+     "full": "More than two billion people use the service…"
     }
    ],
    "narration": "YouTube is an online video-sharing platform founded in San Mateo, California, in February 2005 by Chad Hurley, Steve Chen and Jawed Karim. Users upload videos that others can watch, comment on and share, while the site recommends further clips through an automated system. Google bought the company for $1.65 billion in November 2006."

@@ -9,16 +9,18 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "continuous physical quantities such as voltage…",
-     "label": "representation"
+     "value": "continuous physical quantities",
+     "label": "representation",
+     "full": "continuous physical quantities such as voltage…"
     },
     {
      "value": "late nineteenth century until the 1970s",
      "label": "main era"
     },
     {
-     "value": "one changing quantity stands for another changing quantity",
-     "label": "defining feature"
+     "value": "variable represents variable",
+     "label": "defining feature",
+     "full": "one changing quantity stands for another changing quantity"
     },
     {
      "value": "no rounding at each step",

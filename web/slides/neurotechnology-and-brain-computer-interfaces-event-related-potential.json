@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Measured change in brain electrical activity time-locked to…",
-     "label": "definition"
+     "value": "ERP brain activity change",
+     "label": "definition",
+     "full": "Measured change in brain electrical activity time-locked to…"
     },
     {
      "value": "Recorded with electrodes on the scalp",
      "label": "method"
     },
     {
-     "value": "Averaging many repetitions makes small response stand out…",
-     "label": "method"
+     "value": "Averaging repetitions",
+     "label": "method",
+     "full": "Averaging many repetitions makes small response stand out…"
     },
     {
-     "value": "Used in cognitive neuroscience, clinical testing and brain-computer…",
-     "label": "applications"
+     "value": "Cognitive neuroscience applications",
+     "label": "applications",
+     "full": "Used in cognitive neuroscience, clinical testing and brain-computer…"
     }
    ],
    "narration": "An event-related potential is a measured change in the brain's electrical activity that is time-locked to a specific stimulus, decision or action. Researchers record the signal with electrodes on the scalp and average many repetitions so that the small response stands out from the continuous background noise of the electroencephalogram. The method is used in cognitive neuroscience, clinical testing and brain-computer interface research."

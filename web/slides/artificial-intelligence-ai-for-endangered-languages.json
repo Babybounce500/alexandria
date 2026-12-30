@@ -9,20 +9,24 @@
    "title": "AI for Endangered Languages",
    "facts": [
     {
-     "value": "use of machine learning to document, transcribe…",
-     "label": "definition"
+     "value": "machine learning documentation",
+     "label": "definition",
+     "full": "use of machine learning to document, transcribe…"
     },
     {
-     "value": "sits between computational linguistics and language revitalisation",
-     "label": "field position"
+     "value": "Sits between computational",
+     "label": "field position",
+     "full": "sits between computational linguistics and language revitalisation"
     },
     {
-     "value": "depends as much on community consent as on…",
-     "label": "core principle"
+     "value": "community consent",
+     "label": "core principle",
+     "full": "depends as much on community consent as on…"
     },
     {
-     "value": "few written texts and few fluent speakers",
-     "label": "common challenge"
+     "value": "Limited texts and speakers",
+     "label": "common challenge",
+     "full": "few written texts and few fluent speakers"
     }
    ],
    "narration": "AI for endangered languages is the use of machine learning to document, transcribe, translate or revitalise languages spoken by small and shrinking communities. These languages often have few written texts and few fluent speakers. The field sits between computational linguistics and language revitalisation, and it depends as much on community consent as on data."

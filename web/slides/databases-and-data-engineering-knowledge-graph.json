@@ -9,16 +9,18 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "structured collection of facts about entities",
-     "label": "definition"
+     "value": "entity fact collection",
+     "label": "definition",
+     "full": "structured collection of facts about entities"
     },
     {
      "value": "subject, predicate and object",
      "label": "fact form"
     },
     {
-     "value": "entities as nodes and relationships as edges",
-     "label": "graph structure"
+     "value": "entities as nodes relationships as edges",
+     "label": "graph structure",
+     "full": "entities as nodes and relationships as edges"
     },
     {
      "value": "can infer new facts from existing ones",

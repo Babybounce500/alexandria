@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "insulating material whose relative permittivity is much higher…",
-     "label": "definition"
+     "value": "High-permittivity insulator",
+     "label": "definition",
+     "full": "insulating material whose relative permittivity is much higher…"
     },
     {
-     "value": "used as gate dielectric in metal-oxide-semiconductor field-effect transistors",
-     "label": "application"
+     "value": "MOSFET gate dielectric",
+     "label": "application",
+     "full": "used as gate dielectric in metal-oxide-semiconductor field-effect transistors"
     },
     {
      "value": "kappa refers to Greek letter κ…",
      "label": "term origin"
     },
     {
-     "value": "reduces leakage current as transistors shrink below ninety-nanometre…",
-     "label": "benefit"
+     "value": "reduces leakage current",
+     "label": "benefit",
+     "full": "reduces leakage current as transistors shrink below ninety-nanometre…"
     }
    ],
    "narration": "A high-kappa dielectric is an insulating material whose relative permittivity is much higher than that of silicon dioxide. It is used as the gate dielectric in metal-oxide-semiconductor field-effect transistors. The term kappa refers to the Greek letter κ, the symbol for dielectric constant."

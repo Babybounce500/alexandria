@@ -9,20 +9,24 @@
    "title": "Write-ahead logging basics",
    "facts": [
     {
-     "value": "crash-recovery method used by database systems",
-     "label": "definition"
+     "value": "Database crash recovery",
+     "label": "definition",
+     "full": "crash-recovery method used by database systems"
     },
     {
-     "value": "change written to durable log before changed page",
-     "label": "core rule"
+     "value": "Write-ahead logging",
+     "label": "core rule",
+     "full": "change written to durable log before changed page"
     },
     {
-     "value": "PostgreSQL, IBM Db2 and Microsoft SQL Server",
-     "label": "examples"
+     "value": "PostgreSQL Db2 SQL Server",
+     "label": "examples",
+     "full": "PostgreSQL, IBM Db2 and Microsoft SQL Server"
     },
     {
-     "value": "log sequence number identifies each record",
-     "label": "terminology"
+     "value": "log sequence number",
+     "label": "terminology",
+     "full": "log sequence number identifies each record"
     }
    ],
    "narration": "Write-ahead logging is a crash-recovery method used by database systems. A change to data is written to a durable log before the changed page itself is written to the database file. The technique is central to transactional databases such as PostgreSQL, IBM Db2 and Microsoft SQL Server."

@@ -9,20 +9,23 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "combines quantum computing with machine learning",
-     "label": "field definition"
+     "value": "Quantum Machine Learning",
+     "label": "field definition",
+     "full": "combines quantum computing with machine learning"
     },
     {
-     "value": "no quantum machine-learning system has yet shown a…",
-     "label": "current status"
+     "value": "No quantum advantage yet",
+     "label": "current status",
+     "full": "no quantum machine-learning system has yet shown a…"
     },
     {
      "value": "A state of n qubits is described by…",
      "label": "data capacity"
     },
     {
-     "value": "The barren plateau problem, identified in 2018",
-     "label": "gradient challenge"
+     "value": "2018 barren plateau problem",
+     "label": "gradient challenge",
+     "full": "The barren plateau problem, identified in 2018"
     }
    ],
    "narration": "Quantum machine learning is a research field that combines quantum computing with machine learning. It explores whether quantum processors can train models faster or represent certain data more compactly. The field remains experimental, and no quantum machine-learning system has yet shown a clear practical advantage over classical methods on a real-world task."

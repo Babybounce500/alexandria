@@ -21,8 +21,9 @@
      "label": "role"
     },
     {
-     "value": "built once, then updated as documents are added…",
-     "label": "lifecycle"
+     "value": "Lifecycle updates",
+     "label": "lifecycle",
+     "full": "built once, then updated as documents are added…"
     }
    ],
    "narration": "An inverted index is a data structure that maps each word appearing in a collection of documents to the list of documents containing that word. It reverses the natural order of a document so a search engine can find all matches for a query without reading every document. The structure underlies most full-text search systems and is built once, then updated as documents are added or removed."

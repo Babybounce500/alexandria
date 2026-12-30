@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "protecting software from threats throughout its life cycle",
-     "label": "definition"
+     "value": "Software threat protection lifecycle",
+     "label": "definition",
+     "full": "protecting software from threats throughout its life cycle"
     },
     {
-     "value": "desktop programs, mobile apps and services that run…",
-     "label": "scope"
+     "value": "desktop programs mobile apps services",
+     "label": "scope",
+     "full": "desktop programs, mobile apps and services that run…"
     },
     {
-     "value": "software contains flaws and works to find…",
-     "label": "assumption"
+     "value": "software flaws",
+     "label": "assumption",
+     "full": "software contains flaws and works to find…"
     },
     {
      "value": "before attackers can exploit them",

@@ -21,8 +21,9 @@
      "label": "shape of the large nucleus"
     },
     {
-     "value": "rotifers, small crustaceans and other protozoans",
-     "label": "predators of Stentor"
+     "value": "rotifers crustaceans protozoans",
+     "label": "predators of Stentor",
+     "full": "rotifers, small crustaceans and other protozoans"
     }
    ]
   },

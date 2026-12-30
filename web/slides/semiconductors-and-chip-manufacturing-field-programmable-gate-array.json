@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "integrated circuit whose logic and wiring can be…",
-     "label": "definition"
+     "value": "programmable IC",
+     "label": "definition",
+     "full": "integrated circuit whose logic and wiring can be…"
     },
     {
-     "value": "internal blocks and connections are set by loading…",
-     "label": "configuration"
+     "value": "Loading configuration",
+     "label": "configuration",
+     "full": "internal blocks and connections are set by loading…"
     },
     {
-     "value": "lets engineers prototype chips quickly and change hardware…",
-     "label": "benefit"
+     "value": "Rapid chip prototyping",
+     "label": "benefit",
+     "full": "lets engineers prototype chips quickly and change hardware…"
     }
    ],
    "narration": "A field-programmable gate array is an integrated circuit whose logic and wiring can be configured after it leaves the factory. Unlike a fixed processor, its internal blocks and connections are set by loading a design file. This flexibility lets engineers prototype chips quickly and change hardware in the field without making new silicon."

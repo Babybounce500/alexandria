@@ -9,8 +9,9 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Extension to the Java programming language",
-     "label": "Language"
+     "value": "Java language extension",
+     "label": "Language",
+     "full": "Extension to the Java programming language"
     },
     {
      "value": "Created in the late 1990s at Xerox PARC",

@@ -25,8 +25,9 @@
      "label": "Model size"
     },
     {
-     "value": "46 natural languages and 13 programming languages",
-     "label": "Language coverage"
+     "value": "46 natural and 13 programming languages",
+     "label": "Language coverage",
+     "full": "46 natural languages and 13 programming languages"
     }
    ],
    "narration": "BLOOM is a large-scale, multilingual autoregressive language model designed to predict the next token in a sequence based on a vast corpus of text. It was released in 2022 as the primary outcome of the BigScience research workshop."

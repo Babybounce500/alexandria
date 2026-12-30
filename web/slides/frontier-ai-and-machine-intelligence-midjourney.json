@@ -9,16 +9,18 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "A text-to-image generation service that turns written descriptions…",
-     "label": "Service"
+     "value": "Text-to-image generation service",
+     "label": "Service",
+     "full": "A text-to-image generation service that turns written descriptions…"
     },
     {
      "value": "Launched in open beta in July 2022…",
      "label": "Launch and operator"
     },
     {
-     "value": "Users interact through Discord; a separate web interface…",
-     "label": "Access"
+     "value": "Discord access",
+     "label": "Access",
+     "full": "Users interact through Discord; a separate web interface…"
     },
     {
      "value": "Known for a painterly, detailed style…",

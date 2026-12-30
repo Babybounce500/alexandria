@@ -9,20 +9,24 @@
    "title": "D at a glance",
    "facts": [
     {
-     "value": "General-purpose, systems-level programming language",
-     "label": "Language"
+     "value": "Systems programming language",
+     "label": "Language",
+     "full": "General-purpose, systems-level programming language"
     },
     {
-     "value": "Created by Walter Bright and first released in…",
-     "label": "Origin"
+     "value": "Walter Bright",
+     "label": "Origin",
+     "full": "Created by Walter Bright and first released in…"
     },
     {
-     "value": "Supports imperative, object-oriented, and functional styles",
-     "label": "Paradigms"
+     "value": "Imperative OO Functional",
+     "label": "Paradigms",
+     "full": "Supports imperative, object-oriented, and functional styles"
     },
     {
-     "value": "Designed for operating systems, game engines…",
-     "label": "Applications"
+     "value": "OS and game engines",
+     "label": "Applications",
+     "full": "Designed for operating systems, game engines…"
     }
    ],
    "narration": "D is a general-purpose, systems-level programming language created by Walter Bright and first released in 2001. It supports imperative, object-oriented, and functional styles, and is designed for applications including operating systems, game engines, and complex data-processing applications."

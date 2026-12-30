@@ -9,12 +9,14 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "study of quantum effects in living systems",
-     "label": "definition"
+     "value": "quantum biology",
+     "label": "definition",
+     "full": "study of quantum effects in living systems"
     },
     {
-     "value": "electron tunnelling, superposition and entanglement",
-     "label": "examples"
+     "value": "Quantum phenomena",
+     "label": "examples",
+     "full": "electron tunnelling, superposition and entanglement"
     },
     {
      "value": "between quantum physics and biology",

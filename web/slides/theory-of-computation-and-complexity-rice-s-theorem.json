@@ -9,16 +9,19 @@
    "title": "Rice's theorem basics",
    "facts": [
     {
-     "value": "Henry Gordon Rice proved the result in 1951",
-     "label": "year"
+     "value": "1951",
+     "label": "year",
+     "full": "Henry Gordon Rice proved the result in 1951"
     },
     {
-     "value": "Every non-trivial property of the function computed by…",
-     "label": "theorem statement"
+     "value": "Rice's theorem",
+     "label": "theorem statement",
+     "full": "Every non-trivial property of the function computed by…"
     },
     {
-     "value": "A property is non-trivial when some programs have…",
-     "label": "definition"
+     "value": "non-trivial property",
+     "label": "definition",
+     "full": "A property is non-trivial when some programs have…"
     }
    ],
    "narration": "Rice's theorem states that every non-trivial property of the function computed by a computer program is undecidable. Henry Gordon Rice proved the result in 1951. A property is non-trivial when some programs have it and some do not."

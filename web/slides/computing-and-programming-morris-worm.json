@@ -9,8 +9,9 @@
    "title": "The Morris Worm",
    "facts": [
     {
-     "value": "one of the first computer worms to spread…",
-     "label": "Description"
+     "value": "early computer worm",
+     "label": "Description",
+     "full": "one of the first computer worms to spread…"
     },
     {
      "value": "2 November 1988",
@@ -21,8 +22,9 @@
      "label": "Impact"
     },
     {
-     "value": "three years of probation, community service and a…",
-     "label": "Sentence"
+     "value": "three years probation community service",
+     "label": "Sentence",
+     "full": "three years of probation, community service and a…"
     }
    ],
    "narration": "The Morris Worm was one of the first computer worms to spread across the internet. It was released from Cornell University on 2 November 1988."

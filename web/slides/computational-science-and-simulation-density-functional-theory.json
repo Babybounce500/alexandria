@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "quantum mechanical method for calculating properties of many-electron…",
-     "label": "definition"
+     "value": "Quantum mechanical method",
+     "label": "definition",
+     "full": "quantum mechanical method for calculating properties of many-electron…"
     },
     {
-     "value": "uses electron density as central quantity",
-     "label": "core concept"
+     "value": "electron density",
+     "label": "core concept",
+     "full": "uses electron density as central quantity"
     },
     {
-     "value": "widely used tool in computational chemistry and materials…",
-     "label": "application"
+     "value": "Computational chemistry tool",
+     "label": "application",
+     "full": "widely used tool in computational chemistry and materials…"
     },
     {
-     "value": "ground-state energy determined uniquely by electron density",
-     "label": "Hohenberg-Kohn theorems"
+     "value": "Ground-state energy determined",
+     "label": "Hohenberg-Kohn theorems",
+     "full": "ground-state energy determined uniquely by electron density"
     }
    ],
    "narration": "Density functional theory is a quantum mechanical method for calculating the properties of many-electron systems such as molecules and solids. Instead of tracking every electron separately, it uses the electron density, the number of electrons per unit volume at each point in space, as the central quantity. It is one of the most widely used tools in computational chemistry and materials science."

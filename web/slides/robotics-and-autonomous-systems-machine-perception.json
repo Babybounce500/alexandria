@@ -9,12 +9,14 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Machine perception interprets signals from sensors such as…",
-     "label": "Definition"
+     "value": "Machine perception",
+     "label": "Definition",
+     "full": "Machine perception interprets signals from sensors such as…"
     },
     {
-     "value": "Perception assigns meaning, such as recognising a face…",
-     "label": "Contrast with measurement"
+     "value": "Face recognition",
+     "label": "Contrast with measurement",
+     "full": "Perception assigns meaning, such as recognising a face…"
     },
     {
      "value": "It sits at the intersection of robotics…",

@@ -17,12 +17,14 @@
      "label": "storage"
     },
     {
-     "value": "belongs to the family of non-relational databases",
-     "label": "category"
+     "value": "Non-relational database",
+     "label": "category",
+     "full": "belongs to the family of non-relational databases"
     },
     {
-     "value": "chosen when data arrives in irregular shapes or…",
-     "label": "use case"
+     "value": "Irregular data shapes",
+     "label": "use case",
+     "full": "chosen when data arrives in irregular shapes or…"
     }
    ],
    "narration": "A document-oriented database stores data as self-contained documents, usually in JSON or a similar format, rather than in fixed rows and columns. Each document can carry its own fields and nested structures, so records in the same collection need not match. It belongs to the family of non-relational databases and is often chosen when data arrives in irregular shapes or changes shape over time."

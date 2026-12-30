@@ -13,8 +13,9 @@
      "label": "moves goods along fixed routes inside factories and warehouses"
     },
     {
-     "value": "follows wires, magnetic tape or laser reflectors",
-     "label": "and stops when sensors detect an obstacle"
+     "value": "Wire-guided navigation",
+     "label": "and stops when sensors detect an obstacle",
+     "full": "follows wires, magnetic tape or laser reflectors"
     },
     {
      "value": "first commercial models",

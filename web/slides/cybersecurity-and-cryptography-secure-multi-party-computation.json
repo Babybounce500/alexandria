@@ -13,12 +13,14 @@
      "label": "field"
     },
     {
-     "value": "Several parties jointly compute a function",
-     "label": "action"
+     "value": "Joint function computation",
+     "label": "action",
+     "full": "Several parties jointly compute a function"
     },
     {
-     "value": "Private inputs are not revealed to one another",
-     "label": "privacy goal"
+     "value": "Private inputs hidden",
+     "label": "privacy goal",
+     "full": "Private inputs are not revealed to one another"
     },
     {
      "value": "All parties learn only the output",

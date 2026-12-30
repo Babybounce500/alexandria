@@ -9,12 +9,14 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "specialized software architecture developed by Amazon",
-     "label": "what it is"
+     "value": "Amazon software architecture",
+     "label": "what it is",
+     "full": "specialized software architecture developed by Amazon"
     },
     {
-     "value": "manages orchestration of large-scale machine learning workflows and…",
-     "label": "function"
+     "value": "ML workflow orchestration",
+     "label": "function",
+     "full": "manages orchestration of large-scale machine learning workflows and…"
     },
     {
      "value": "introduced in the early 2020s",
@@ -25,8 +27,9 @@
      "label": "role"
     },
     {
-     "value": "coordinates disparate artificial intelligence models, data pipelines…",
-     "label": "scope"
+     "value": "AI model coordination",
+     "label": "scope",
+     "full": "coordinates disparate artificial intelligence models, data pipelines…"
     }
    ],
    "narration": "Amazon Ergo is a specialized software architecture developed by Amazon to manage the orchestration of large-scale machine learning workflows and automated reasoning tasks. Introduced in the early 2020s, the system functions as a high-level control layer that coordinates disparate artificial intelligence models, data pipelines, and cloud-based computing resources."

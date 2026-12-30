@@ -17,16 +17,18 @@
      "label": "structure"
     },
     {
-     "value": "n-type and p-type metal-oxide-semiconductor field-effect transistors",
-     "label": "types"
+     "value": "n-type and p-type MOSFETs",
+     "label": "types",
+     "full": "n-type and p-type metal-oxide-semiconductor field-effect transistors"
     },
     {
      "value": "draws power mainly while switching",
      "label": "power behaviour"
     },
     {
-     "value": "dominant technology for processors, memory and sensors",
-     "label": "application"
+     "value": "Dominant technology",
+     "label": "application",
+     "full": "dominant technology for processors, memory and sensors"
     }
    ],
    "narration": "CMOS is a way of building digital logic circuits from pairs of complementary transistors, one of n-type and one of p-type metal-oxide-semiconductor field-effect transistors. A voltage applied to the gate of each transistor switches it on or off, and because the two types respond oppositely to the same signal, only one conducts at a time."

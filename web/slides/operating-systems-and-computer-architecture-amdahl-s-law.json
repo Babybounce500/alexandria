@@ -9,12 +9,14 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "Formula sets a ceiling on program speed-up",
-     "label": "definition"
+     "value": "Formula speed-up ceiling",
+     "label": "definition",
+     "full": "Formula sets a ceiling on program speed-up"
     },
     {
-     "value": "Used in operating systems and computer architecture",
-     "label": "usage"
+     "value": "OS and computer architecture",
+     "label": "usage",
+     "full": "Used in operating systems and computer architecture"
     },
     {
      "value": "Presented by Gene Amdahl in 1967",

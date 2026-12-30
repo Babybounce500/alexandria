@@ -9,20 +9,24 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "A central processing unit built on a single…",
-     "label": "definition"
+     "value": "Single-chip CPU",
+     "label": "definition",
+     "full": "A central processing unit built on a single…"
     },
     {
-     "value": "Carries out arithmetic, logic and control steps that…",
-     "label": "function"
+     "value": "Arithmetic logic control unit",
+     "label": "function",
+     "full": "Carries out arithmetic, logic and control steps that…"
     },
     {
-     "value": "The first commercial chip appeared in 1971",
-     "label": "history"
+     "value": "1971",
+     "label": "history",
+     "full": "The first commercial chip appeared in 1971"
     },
     {
-     "value": "By the early 2020s microprocessors power everything from…",
-     "label": "use"
+     "value": "Microprocessors power everything",
+     "label": "use",
+     "full": "By the early 2020s microprocessors power everything from…"
     }
    ],
    "narration": "A microprocessor is a central processing unit built on a single integrated circuit. It carries out the arithmetic, logic and control steps that run a computer. The first commercial chip appeared in 1971. By the early 2020s microprocessors power everything from washing machines to supercomputers."

@@ -9,16 +9,19 @@
    "title": "At a glance",
    "facts": [
     {
-     "value": "makes sound appear to come from directions around…",
-     "label": "definition"
+     "value": "3D surround sound",
+     "label": "definition",
+     "full": "makes sound appear to come from directions around…"
     },
     {
-     "value": "uses timing, volume and frequency changes to mimic…",
-     "label": "mechanism"
+     "value": "timing volume frequency modulation",
+     "label": "mechanism",
+     "full": "uses timing, volume and frequency changes to mimic…"
     },
     {
-     "value": "used in music, games, virtual reality and cinema",
-     "label": "applications"
+     "value": "Music, games, VR, cinema",
+     "label": "applications",
+     "full": "used in music, games, virtual reality and cinema"
     },
     {
      "value": "works best over headphones",

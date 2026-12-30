@@ -9,20 +9,23 @@
    "title": "Gödel's Two Theorems",
    "facts": [
     {
-     "value": "two results about formal systems of mathematics",
-     "label": "RESULTS"
+     "value": "Two formal math results",
+     "label": "RESULTS",
+     "full": "two results about formal systems of mathematics"
     },
     {
      "value": "proved by Kurt Gödel in 1931",
      "label": "PROVED"
     },
     {
-     "value": "belong to mathematical logic and the theory of…",
-     "label": "FIELDS"
+     "value": "mathematical logic",
+     "label": "FIELDS",
+     "full": "belong to mathematical logic and the theory of…"
     },
     {
-     "value": "consistent systems strong enough to express basic arithmetic…",
-     "label": "LIMIT"
+     "value": "LIMIT: Gödel incompleteness",
+     "label": "LIMIT",
+     "full": "consistent systems strong enough to express basic arithmetic…"
     }
    ],
    "narration": "These two results concern formal systems of mathematics. Kurt Gödel proved them in 1931. They show limits on proving arithmetical truths and on a system proving its own consistency."
