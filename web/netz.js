@@ -112,15 +112,19 @@
 
   // ---------- Daten ----------
   function loadScript(src) { return new Promise(function (res, rej) { var s = document.createElement('script'); s.src = src; s.onload = res; s.onerror = function () { rej(new Error('load')); }; document.head.appendChild(s); }); }
+  var level = 'full';   // islands (Gesamtansicht) | domain (Teilansicht) | full (alter Vollgraph, nur file://)
+  var curDom = -1, loadTok = 0;
+  function loadJson(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
   function loadGraph() {
     if (FILE) return loadScript('data/graph.js').then(function () { return window.ALEX.graph; });
-    return fetch('data/graph.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    return loadJson('data/net/islands.json').then(function (g) { level = 'islands'; return g; })
       .catch(function () { return loadScript('data/graph.js').then(function () { return window.ALEX.graph; }); });
   }
   var G, n, nid = [], ntitle = [], ndom = [], ndeg = [], idIdx = {}, adj = [], doms = [], nEdges;
   var X, Y, gview;  // globales Layout
   function build(g) {
-    G = g; n = g.nodes.length; doms = g.domains;
+    G = g; n = g.nodes.length; doms = g.domains || doms;
+    nid = []; ntitle = []; ndom = []; ndeg = []; idIdx = {}; adj = [];
     g.nodes.forEach(function (r, i) { nid[i] = r[0]; ntitle[i] = r[1]; ndom[i] = r[2]; ndeg[i] = r[3]; idIdx[r[0]] = i; adj[i] = []; });
     g.edges.forEach(function (e) { adj[e[0]].push([e[1], e[2], e[3]]); adj[e[1]].push([e[0], e[2], e[3]]); });
     nEdges = g.edges.length;
@@ -288,6 +292,7 @@
     var g = gi(l), k = mode === 'ego' ? 2.2 : 1;
     var rs = Math.max(0.55, Math.min(3, Math.pow(view.s, mode === 'ego' ? 0.35 : 0.5)));
     if (mode === 'ego' && l === 0) return 14;
+    if (level === 'islands') return 3.5 + 0.9 * Math.sqrt(ndeg[g]);   // Inseln: feste Größe, sonst bei Herauszoomen unsichtbar
     return (1.7 + 0.7 * Math.sqrt(ndeg[g])) * rs * k;
   }
   var EDGE_STYLE = { m: ['nv', 0.55, 1.1], s: ['acc', 0.34, 0.9], y: ['warn', 0.5, 1], n: ['a2', 0.4, 1], d: ['mut', 0.18, 0.8] };
@@ -526,6 +531,7 @@
 
   // ---------- Auswahl / Details ----------
   function selectLocal(l, center, keepNk) {
+    if (level === 'islands' && mode === 'global') { loadDomain(ndom[gi(l)]); return; }   // Insel anklicken -> Teilansicht laden
     sel = l; if (!keepNk) nk = -1;
     activate(l); if (center && view.s < 1 && mode === 'global') centerOn(l);
     if (!center && !inView(l)) centerOn(l);
@@ -629,17 +635,24 @@
     if (!noPush) urlState(true);
   }
   function openGlobal(noPush) {
+    if (level === 'domain') { loadIslands(noPush); return; }
     mode = 'global'; ego = null; sel = -1; hov = -1; act = null; pulses = [];
     $('nz-hops').hidden = true; $('nz-dom').disabled = false; document.title = T.pageName + ' · Alexandria';
     fitTo(); renderDetail(); if (listMode) renderList(); dirty(); say(T.fullNet);
     if (!noPush) urlState(true);
   }
   function setDomain(di) {
+    if (level !== 'full') {
+      if (di >= 0) { if (level !== 'domain' || di !== curDom) loadDomain(di); }
+      else if (level === 'domain') loadIslands();
+      return;
+    }
     domFilter = di; hov = -1; sel = -1; act = null; pulses = [];
     if (mode === 'global') { if (di >= 0) { var l = []; for (var i = 0; i < n; i++) if (ndom[i] === di) l.push(i); fitTo(l); say(doms[di].n + ': ' + l.length + T.articlesSfx); } else fitTo(); }
     renderDetail(); if (listMode) renderList(); dirty();
   }
   function surprise() {
+    if (level === 'islands') { loadDomain(ndom[Math.floor(rnd() * n)]); return; }
     var base = sel >= 0 ? gi(sel) : (mode === 'ego' ? ego.c : -1);
     if (base < 0) { var tries = 0; do { base = Math.floor(rnd() * n); tries++; } while (ndeg[base] < 2 && tries < 50); }
     var bd = ndom[base], near = {}; near[bd] = 1; doms[bd].nb.forEach(function (x) { near[x] = 1; }); doms.forEach(function (d, i) { if (d.nb.indexOf(bd) >= 0) near[i] = 1; });
@@ -816,15 +829,58 @@
     var dq = q.get('dom'); if (dq && mode === 'global') { var di = -1; doms.forEach(function (d, i) { if (d.s === dq) di = i; }); if (di >= 0) { $('nz-dom').value = String(di); setDomain(di); } }
     var pq_ = q.get('path'); if (pq_) { var pk = -1; G.paths.forEach(function (x, ii) { if (x.id === pq_) pk = ii; }); if (pk >= 0) { var st = parseInt(q.get('step'), 10); setTab('p'); openPath(pk, st > 0 ? st - 1 : undefined); } }
   }
+  // Vorlauf der Layout-Simulation (begrenzt synchron, Rest läuft in Zeitscheiben via tick)
+  function startLayout() {
+    initGlobal();
+    var t0 = performance.now(); layoutLeft = 260;
+    while (layoutLeft > 130 && performance.now() - t0 < 250) { GS.alpha = layoutLeft / 260; stepSim(GS, GS.alpha); layoutLeft--; }
+  }
+  function setMeta() {
+    $('nz-meta').textContent = level === 'islands'
+      ? '(' + G.articles + T.articlesSfx + ', ' + n + ' islands, ' + T.asOf + G.built + ')'
+      : '(' + n + T.articlesSfx + ', ' + nEdges + T.connSfx + ', ' + T.asOf + G.built + ')';
+  }
+  // Ebene wechseln: Zustand zurücksetzen, neuen (Teil-)Graphen aufbauen und layouten
+  function swapGraph(g, lvl, di) {
+    sel = -1; hov = -1; act = null; pulses = []; ego = null; mode = 'global';
+    pathArr = null; pathSet = null; pathNo = -1; pathStep = -1; nk = -1;
+    level = lvl; curDom = di;
+    build(g);
+    domFilter = lvl === 'domain' ? di : -1;
+    viewSet = false; userMoved = false;
+    startLayout();
+    resize();
+    setMeta(); renderPaths(); renderQuality();
+    if (listMode) renderList();
+    fitTo(); renderDetail(); dirty();
+  }
+  function loadIslands(noPush) {
+    var t = ++loadTok; say('Loading islands…');
+    return loadJson('data/net/islands.json').then(function (g) {
+      if (t !== loadTok) return;
+      swapGraph(g, 'islands', -1);
+      $('nz-dom').value = ''; $('nz-dom').disabled = false; $('nz-global').hidden = true; $('nz-hops').hidden = true;
+      say(n + ' domain islands · ' + G.articles + T.articlesSfx + ' · click an island to open its partial view');
+      if (!noPush) urlState(true);
+    });
+  }
+  function loadDomain(di, noPush) {
+    var t = ++loadTok; say('Loading ' + doms[di].n + '…');
+    return loadJson('data/net/d' + di + '.json').then(function (g) {
+      if (t !== loadTok) return;
+      swapGraph(g, 'domain', di);
+      $('nz-dom').value = String(di); $('nz-dom').disabled = false; $('nz-global').hidden = false; $('nz-hops').hidden = true;
+      say(doms[di].n + ': ' + n + T.articlesSfx + ' · ' + nEdges + T.connSfx + ' · partial view, other domains via overview');
+      if (!noPush) urlState(true);
+    });
+  }
+
   function init(g) {
     build(g); readColors();
-    $('nz-meta').textContent = '(' + n + T.articlesSfx + ', ' + nEdges + T.connSfx + ', ' + T.asOf + g.built + ')';
+    setMeta();
     var sel_ = $('nz-dom'); doms.map(function (d, i) { return [d.n, i, d.c]; }).sort(function (a, b) { return a[0].localeCompare(b[0]); }).forEach(function (r) { sel_.appendChild(h('option', { value: String(r[1]), text: r[0] + ' (' + r[2] + ')' })); });
     cv = $('nz-cv'); ctx = cv.getContext('2d'); bindCanvas(); bindSearch(); bindTabs();
-    initGlobal();
-    // Vorlauf synchron (begrenzt), Rest in Zeitscheiben
-    var t0 = performance.now(), it = 0; layoutLeft = 260;
-    while (layoutLeft > 130 && performance.now() - t0 < 250) { GS.alpha = layoutLeft / 260; stepSim(GS, GS.alpha); layoutLeft--; it++; }
+    startLayout();
     resize(); if (window.ResizeObserver) new ResizeObserver(resize).observe(cv); else window.addEventListener('resize', resize);
     renderPaths(); renderQuality();
     applyUrl(); if (mode === 'global') { fitTo(); }
