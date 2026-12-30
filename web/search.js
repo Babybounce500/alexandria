@@ -21,8 +21,8 @@
     ['physik', 'physics'], ['chemie', 'chemistry'], ['musik', 'music'], ['medizin', 'medicine'], ['recht', 'law'],
     ['wirtschaft', 'economics'], ['philosophie', 'philosophy'], ['sprache', 'language'], ['sprachen', 'languages'],
     ['handwerk', 'crafts'], ['schmied', 'blacksmith'], ['schmieden', 'blacksmithing'], ['tischler', 'carpentry'],
-    ['aegypten', 'egypt'], ['griechenland', 'greece'], ['roemisches reich', 'roman empire'], ['kreuzzuege', 'crusades'],
-    ['pest', 'black death'], ['wikinger', 'vikings'], ['ethik', 'ethics'], ['sicherheit', 'safety'], ['datenschutz', 'privacy'],
+    ['aegypten', 'egypt'], ['aegypten', 'ancient egypt'], ['griechenland', 'greece'], ['roemisches reich', 'roman empire'], ['kreuzzuege', 'crusades'],
+    ['pest', 'black death'], ['wikinger', 'vikings'], ['wikinger', 'vikings and norse culture'], ['ethik', 'ethics'], ['sicherheit', 'safety'], ['datenschutz', 'privacy'],
     ['urheberrecht', 'copyright'], ['robotik', 'robotics'], ['gehirn', 'brain'], ['krebs', 'cancer'], ['herz', 'heart'],
     ['weltraum', 'space'], ['sonne', 'sun'], ['erde', 'earth'], ['wahrscheinlichkeit', 'probability'], ['gleichung', 'equation'],
     ['bruchrechnung', 'fractions'], ['algorithmus', 'algorithm'], ['programmierung', 'programming'], ['datenbank', 'database'],
@@ -307,7 +307,7 @@
         var kk = x[0], d = docs[kk], s = x[1] * (n ? Math.pow(x[2] / n, 2) : 1);
         qkeys.forEach(function (qk) {
           var q1 = qk[0]; if (!q1) return;
-          if (d.tkey === q1) s += 12 * qk[1];
+          if (d.tkey === q1) s += (qk[1] < 1 ? 30 : 12) * qk[1];
           else if (d.tkey.indexOf(q1 + ' ') === 0) s += 4 * qk[1];
           else if ((' ' + d.tkey + ' ').indexOf(' ' + q1 + ' ') >= 0) s += 2 * qk[1];
           else if (q1.length >= 3 && q1.indexOf(' ') < 0 && d.tkey.split(' ').some(function (w) { return w.indexOf(q1) === 0; })) s += 4 * qk[1];
