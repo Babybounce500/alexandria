@@ -966,7 +966,7 @@
     initSearchBox(big, bs, form);
     var rev = S.q[2] + S.q[3];
     page.appendChild(el('ul', { class: 'kpis', 'aria-label': T.keyFigures },
-      kpi(S.total, T.articles), kpi(S.domains.length, T.domains), kpi(nf(S.words), T.words),
+      kpi(S.total, T.articles), kpi(S.domains.length, T.domains), kpi(compact(S.words), T.words),
       kpi(rev, T.aiReview + ' (' + pct(rev, S.total) + ' %)'), kpi(S.q[3], T.withFactCheck), kpi(S.verify, T.openVerify), kpi(0, T.humanApproved, 'leer')));
     var sec = el('section', { class: 'abschnitt', 'aria-labelledby': 'h-dom' });
     sec.appendChild(secHead(T.overviewEyebrow, T.domains, T.domainsLead));
@@ -1004,6 +1004,8 @@
     setPage('', page, null, null, false, 'home');
     return Promise.resolve();
   }
+  // Large totals as "17.5 M" so they fit the tile.
+  function compact(n) { return n >= 1e6 ? (n / 1e6).toFixed(1) + ' M' : nf(n); }
   function kpi(v, l, cls) { return el('li', { class: cls }, el('strong', { text: String(v) }), el('span', { text: l })); }
 
   // ---------- domains overview ----------
@@ -2130,7 +2132,7 @@
     page.appendChild(crumbs([[T.home, '#/'], [T.statistics, null]]));
     page.appendChild(el('header', { class: 'shead' }, el('span', { class: 'augenbraue', text: T.reviewStatus }), el('h1', { text: T.progressAndStatus }),
       el('p', { class: 'lead', text: T.asOf + S.built + T.noneApprovedA + S.total + T.noneApprovedB })));
-    page.appendChild(el('ul', { class: 'kpis' }, kpi(S.total, T.articles), kpi(nf(S.words), T.words), kpi(S.q[2] + S.q[3], T.aiReview), kpi(S.q[3], T.factCheck), kpi(S.verify, T.openVerify), kpi(S.domains.reduce(function (a, d) { return a + d.sens_open; }, 0), T.sensNoReview)));
+    page.appendChild(el('ul', { class: 'kpis' }, kpi(S.total, T.articles), kpi(compact(S.words), T.words), kpi(S.q[2] + S.q[3], T.aiReview), kpi(S.q[3], T.factCheck), kpi(S.verify, T.openVerify), kpi(S.domains.reduce(function (a, d) { return a + d.sens_open; }, 0), T.sensNoReview)));
     var qrows = el('div', { class: 'qrows' }, S.q.map(function (n, i) {
       return el('div', { class: 'qrow' }, el('span', null, el('span', { class: 'sw q' + i }), Q_LABEL[i]),
         el('div', { class: 'track', role: 'img', 'aria-label': Q_LABEL[i] + ': ' + n }, el('i', { class: 'seg q' + i, style: 'width:' + pct(n, S.total) + '%' })), el('b', { text: String(n) }));
