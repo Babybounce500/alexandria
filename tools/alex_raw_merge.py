@@ -7,7 +7,7 @@ Roh-Artikel sind damit ueber Titel, Thema und Kurztext auffindbar, nicht ueber d
 Zweiter Lauf ist ohne Wirkung (bereits erfasste IDs werden uebersprungen).
 Achtung: nach einem Neuaufbau mit alex_site.py erneut ausfuehren.
 """
-import collections, glob, json, os, re
+import collections, datetime, json, os, re
 
 WEB = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'web')
 DATA, NET = os.path.join(WEB, 'data'), os.path.join(WEB, 'data', 'net')
@@ -113,6 +113,8 @@ def main():
                  urls=[], fcs=[], rel=[], links={}, reviewed=None, reviewed_kind=None)
         dump(p, a)
 
+    today = datetime.date.today().isoformat()
+    stats['built'] = today
     data_out('index', index)
     data_out('tree', tree)
     data_out('stats', stats)
@@ -144,6 +146,7 @@ def main():
                 part['edges'].append([hub, k, 4, 30])
         dump(os.path.join(NET, 'd%d.json' % i), part)
     isl['articles'] += len(raw)
+    isl['built'] = today
     dump(os.path.join(NET, 'islands.json'), isl)
     print('gesamt Artikel:', len(index['items']), '| Domaenen:', len(isl['domains']),
           '| islands.json %.2f MB' % (os.path.getsize(os.path.join(NET, 'islands.json')) / 1e6))

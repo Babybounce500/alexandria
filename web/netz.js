@@ -557,7 +557,7 @@
     if (sel < 0) {
       p.appendChild(h('h2', { text: mode === 'ego' ? T.egoNet : T.fullNet }));
       p.appendChild(h('p', { text: mode === 'ego' ? T.pickNode : T.clickNode }));
-      var st = h('div', { class: 'nz-stats' }, [h('span', { class: 'nz-pill', text: n + T.articlesSfx }), h('span', { class: 'nz-pill', text: nEdges + T.connSfx }), h('span', { class: 'nz-pill', text: doms.length + T.domainsSfx })]);
+      var st = h('div', { class: 'nz-stats' }, [h('span', { class: 'nz-pill', text: (level === 'islands' ? G.articles : n) + T.articlesSfx }), h('span', { class: 'nz-pill', text: nEdges + T.connSfx }), h('span', { class: 'nz-pill', text: doms.length + T.domainsSfx })]);
       p.appendChild(st);
       var top = []; for (var i = 0; i < n; i++) top.push(i); top.sort(function (a, b) { return ndeg[b] - ndeg[a]; });
       p.appendChild(h('h3', { text: T.mostConnected }));
